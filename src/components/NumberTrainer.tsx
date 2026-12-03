@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Hash, Turtle, Volume2, X } from 'lucide-react'
 import { useSpeech } from '../hooks/useSpeech'
 import { speakSequence, stopSpeaking } from '../lib/tts'
-import { normalizeDe } from '../lib/goldlist'
+import { expandUmlauts } from '../lib/exercises'
 import { NUMBER_ANCHORS, NUMBER_RANGES, numberToGerman, type RangeId } from '../lib/numbers'
 
 /**
@@ -29,9 +29,9 @@ const typingIn = (e: KeyboardEvent): boolean => {
   return !!t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')
 }
 
-/** 抄写/拼写比对：忽略大小写、变音符号写法与标点 */
+/** 看数写词：大小写要一致。变音写法和标点仍按原来的方式折掉，不另加规则。 */
 const sameGerman = (a: string, b: string) => {
-  const norm = (s: string) => normalizeDe(s).replace(/[^a-z0-9 ]/g, '').trim()
+  const norm = (s: string) => expandUmlauts(s).replace(/[^0-9A-Za-z ]/g, '').replace(/\s+/g, ' ').trim()
   return norm(a) !== '' && norm(a) === norm(b)
 }
 

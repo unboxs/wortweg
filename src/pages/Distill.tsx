@@ -4,7 +4,8 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Check, FlaskConical, Gem, PenLine, Turtle, TrendingUp, Volume2, X } from 'lucide-react'
 import { useStore } from '../store'
 import { useSpeech } from '../hooks/useSpeech'
-import { activeEntries, canDistill, clampCooldown, daysLeft, normalizeDe, roundName, stageOf } from '../lib/goldlist'
+import { activeEntries, canDistill, clampCooldown, daysLeft, roundName, stageOf } from '../lib/goldlist'
+import { transcribed } from '../lib/exercises'
 import { Gloss } from '../components/Gloss'
 import { ExampleList } from '../components/ImportedBits'
 import { TtsNotice } from '../components/TtsNotice'
@@ -177,7 +178,7 @@ export default function Distill() {
     )
 
   // ── 蒸馏进行中 ──
-  const typedOk = settings.writeMode && normalizeDe(typed) === normalizeDe(entry?.german ?? '')
+  const typedOk = settings.writeMode && transcribed(typed, entry?.german ?? '')
 
   return (
     <div className="safe-top safe-bottom flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]">

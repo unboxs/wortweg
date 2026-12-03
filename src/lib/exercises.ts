@@ -130,15 +130,31 @@ export function shuffle<T>(arr: T[]): T[] {
   return a
 }
 
-/** 抄写/听写/填空的宽松比对：忽略大小写、ä/ae 等变音写法；
- *  标点替换为空格（"sich(Dat)" 与 "sich dat" 等价），避免剥标点后字母粘连 */
+/**
+ * 学习者打出的德语和词条比对。
+ * 大小写必须一致（Haus 不是 haus）。变音写法、ß/ss、连续空格和标点仍宽松：
+ * ä/ae、Ä/Ae、ß/ss，标点换成空格，避免剥掉标点后字母粘在一起。
+ */
+export function expandUmlauts(s: string): string {
+  return s
+    .replace(/ä/g, 'ae')
+    .replace(/Ä/g, 'Ae')
+    .replace(/ö/g, 'oe')
+    .replace(/Ö/g, 'Oe')
+    .replace(/ü/g, 'ue')
+    .replace(/Ü/g, 'Ue')
+    .replace(/ß/g, 'ss')
+    .replace(/ẞ/g, 'SS')
+}
+
 export const transcribed = (typed: string, german: string): boolean => {
   const norm = (s: string) =>
-    normalizeDe(s)
-      .replace(/[^a-z0-9 ]/g, ' ')
+    expandUmlauts(s)
+      .replace(/[^0-9A-Za-z ]/g, ' ')
       .replace(/\s+/g, ' ')
       .trim()
-  return norm(typed) !== '' && norm(typed) === norm(german)
+  const answer = norm(typed)
+  return answer !== '' && answer === norm(german)
 }
 
 function buildLetters(word: string): { skeleton: string; missing: string } | null {

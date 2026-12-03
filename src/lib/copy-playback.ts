@@ -56,7 +56,7 @@ export async function afterCorrectCopy(opts: {
 /**
  * 抄写输入和当前词对齐时，先等慢速朗读结束，再允许翻到下一个词。
  * 没抄完、抄错时返回 false，不播放。自动朗读关着时也不播放，但抄对了仍返回 true。
- * 比对用练习里的 transcribed，不另写一套正误规则。
+ * 比对用练习里的 transcribed：大小写要一致，变音和空格仍按原规则。
  */
 export async function finishAccurateCopy(opts: {
   typed: string

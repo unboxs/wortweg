@@ -18,6 +18,8 @@ describe('accurate copy starts the slow reading, then may advance', () => {
     await expect(finishAccurateCopy({ ...slow, typed: 'Hause', text: 'Haus', play })).resolves.toBe(false)
     await expect(finishAccurateCopy({ ...slow, typed: '   ', text: 'Haus', play })).resolves.toBe(false)
     await expect(finishAccurateCopy({ ...slow, typed: '', text: 'der Test', play })).resolves.toBe(false)
+    await expect(finishAccurateCopy({ ...slow, typed: 'haus', text: 'Haus', play })).resolves.toBe(false)
+    await expect(finishAccurateCopy({ ...slow, typed: 'der test', text: 'der Test', play })).resolves.toBe(false)
     expect(played).toEqual([])
   })
 
@@ -30,7 +32,7 @@ describe('accurate copy starts the slow reading, then may advance', () => {
     let settled = false
     const pending = finishAccurateCopy({
       ...slow,
-      typed: ' haus ',
+      typed: ' Haus ',
       text: 'Haus',
       play: async (cue) => {
         calls.push(cue)
@@ -49,7 +51,7 @@ describe('accurate copy starts the slow reading, then may advance', () => {
     expect(calls).toHaveLength(1)
   })
 
-  it('uses the existing loose match and still advances with autoplay off, without playing', async () => {
+  it('keeps umlaut and ß flexibility when the case matches, and does not advance on a case miss', async () => {
     let played = false
     const play = async () => {
       played = true
@@ -58,13 +60,16 @@ describe('accurate copy starts the slow reading, then may advance', () => {
       finishAccurateCopy({ ...slow, autoSpeak: false, typed: 'Kaese', text: 'Käse', play }),
     ).resolves.toBe(true)
     await expect(
-      finishAccurateCopy({ ...slow, autoSpeak: true, typed: 'strasse', text: 'Straße', play }),
+      finishAccurateCopy({ ...slow, autoSpeak: true, typed: 'Strasse', text: 'Straße', play }),
     ).resolves.toBe(true)
     expect(played).toBe(true)
     played = false
     await expect(
+      finishAccurateCopy({ ...slow, autoSpeak: true, typed: 'strasse', text: 'Straße', play }),
+    ).resolves.toBe(false)
+    await expect(
       finishAccurateCopy({ ...slow, autoSpeak: false, typed: 'der test', text: 'der Test', play }),
-    ).resolves.toBe(true)
+    ).resolves.toBe(false)
     expect(played).toBe(false)
   })
 })
