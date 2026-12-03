@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react'
 import { Volume2 } from 'lucide-react'
 import { useSpeech } from '../hooks/useSpeech'
 import { mediaObjectUrl } from '../lib/apkg/playback'
+import { isPlayingExample, subscribePlayingExample } from '../lib/example-playback'
 import type { EntryExample, ImportedGrammar } from '../types'
+import { ShadowRead } from './ShadowRead'
 
 export function DeckImage({
   deckId,
@@ -52,48 +54,79 @@ export function GrammarLine({ grammar, level }: { grammar?: ImportedGrammar; lev
   return <p className="mt-2 text-xs leading-relaxed text-zinc-400 dark:text-zinc-500">{parts.join(' · ')}</p>
 }
 
+function usePlayingExampleTick() {
+  const [, bump] = useState(0)
+  useEffect(() => subscribePlayingExample(() => bump((n) => n + 1)), [])
+}
+
 export function ExampleList({
   examples,
   fallback,
   deckId,
   align = 'center',
+  allowShadow = false,
 }: {
   examples?: EntryExample[]
   fallback?: string
   deckId?: string
   align?: 'center' | 'start'
+  /** 教学/蒸馏：例句存在时可以跟读。没有例句就不渲染按钮。 */
+  allowShadow?: boolean
 }) {
   const { speakExample } = useSpeech()
+  usePlayingExampleTick()
   const rows = examples?.filter((example) => example.de) ?? []
+  const shadow = (text: string, audioName?: string) =>
+    allowShadow ? (
+      <ShadowRead
+        text={text}
+        sourceDeckId={deckId}
+        audioName={audioName}
+        label="跟读例句"
+        compact
+        sessionKey={`ex:${deckId ?? ''}:${text}`}
+      />
+    ) : null
+
   if (rows.length === 0) {
     if (!fallback) return null
     const compact = align === 'start'
     return (
       <div className={`${compact ? 'mt-1 text-xs' : 'mt-3 text-sm'} italic text-zinc-400 dark:text-zinc-500 ${compact ? 'text-left' : ''}`}>
-        „{fallback}“
+        <div className={`flex items-start gap-2 ${align === 'center' && !compact ? 'justify-center' : 'justify-start'}`}>
+          <span>„{fallback}“</span>
+          {shadow(fallback)}
+        </div>
       </div>
     )
   }
   return (
     <ul className={`mt-3 space-y-2 text-sm ${align === 'center' ? '' : 'text-left'}`}>
-      {rows.map((example, index) => (
-        <li key={`${example.de}-${index}`} className="text-zinc-400 dark:text-zinc-500">
-          <div className={`flex items-start gap-2 italic ${align === 'center' ? 'justify-center' : 'justify-start'}`}>
-            <span>„{example.de}“</span>
-            {example.audioName && deckId && (
-              <button
-                type="button"
-                className="mt-0.5 shrink-0 cursor-pointer rounded-md p-1 text-zinc-400 hover:bg-amber-400/15 hover:text-amber-500 dark:hover:text-amber-300"
-                title="播放例句原声"
-                onClick={() => void speakExample(deckId, example.audioName!)}
-              >
-                <Volume2 size={14} />
-              </button>
-            )}
-          </div>
-          {example.zh && <div className={`text-xs not-italic text-zinc-500 ${align === 'center' ? 'text-center' : 'text-left'}`}>{example.zh}</div>}
-        </li>
-      ))}
+      {rows.map((example, index) => {
+        const playing = isPlayingExample(deckId, example.audioName)
+        return (
+          <li
+            key={`${example.de}-${index}`}
+            className={playing ? 'example-playing' : 'text-zinc-400 dark:text-zinc-500'}
+          >
+            <div className={`flex items-start gap-2 italic ${align === 'center' ? 'justify-center' : 'justify-start'}`}>
+              <span>„{example.de}“</span>
+              {example.audioName && deckId && (
+                <button
+                  type="button"
+                  className="mt-0.5 shrink-0 cursor-pointer rounded-md p-1 text-zinc-400 hover:bg-amber-400/15 hover:text-amber-500 dark:hover:text-amber-300"
+                  title="播放例句原声"
+                  onClick={() => void speakExample(deckId, example.audioName!)}
+                >
+                  <Volume2 size={14} />
+                </button>
+              )}
+              {shadow(example.de, example.audioName)}
+            </div>
+            {example.zh && <div className={`text-xs not-italic text-zinc-500 ${align === 'center' ? 'text-center' : 'text-left'}`}>{example.zh}</div>}
+          </li>
+        )
+      })}
     </ul>
   )
 }

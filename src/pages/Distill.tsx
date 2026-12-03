@@ -212,7 +212,7 @@ export default function Distill() {
             {/* 释义稍后浮现 —— 被动吸收，不逼抢答 */}
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }} className="mt-4">
               <Gloss>{(settings.meaningLang === 'en' && entry.en ? entry.en : entry.zh) || '—'}</Gloss>
-              <ExampleList examples={entry.examples} fallback={entry.example} deckId={entry.sourceDeckId} />
+              <ExampleList examples={entry.examples} fallback={entry.example} deckId={entry.sourceDeckId} allowShadow />
               {entry.note && <div className="mt-3 text-xs text-amber-700 dark:text-amber-200">笔记 · {entry.note}</div>}
             </motion.div>
 
@@ -252,14 +252,18 @@ export default function Distill() {
       <div className="px-5 pb-8">
         <div className="mx-auto flex max-w-xl gap-3">
           <button onClick={() => judge(false)} className="btn btn-ghost h-14 flex-1 text-base">
-            还没记住 <span className="kbd ml-1">N</span>
+            还没记住 <span className="shortcut-hint kbd ml-1">N</span>
           </button>
           <button onClick={() => judge(true)} className="btn btn-gold h-14 flex-1 text-base">
-            记住了 <span className="kbd ml-1 border-zinc-800/40 text-zinc-800">空格</span>
+            记住了 <span className="shortcut-hint kbd ml-1 border-zinc-800/40 text-zinc-800">空格</span>
           </button>
         </div>
         <p className="mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-          被动吸收 · 不闪卡 · 不自欺 —— <span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速
+          被动吸收 · 不闪卡 · 不自欺
+          <span className="shortcut-hint">
+            {' '}
+            —— <span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速
+          </span>
         </p>
       </div>
 

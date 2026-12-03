@@ -92,7 +92,7 @@ export default function ExerciseCard({
     setWrong(false)
   }
 
-  const inputCls = `input text-center font-mono ${wrong ? 'border-red-400 dark:border-red-500/60' : ''}`
+  const inputCls = `input text-center font-mono text-base ${wrong ? 'border-red-400 dark:border-red-500/60' : ''}`
   const badges = 'chip border border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
 
   // ── 解出后的标准面：完整词形 + 释义 + 例句 ──

@@ -1,4 +1,4 @@
-import { lazy, Suspense, useMemo, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import {
@@ -34,6 +34,13 @@ import { normalizeDe } from '../lib/goldlist'
 import { BANK } from '../data/bank'
 import { SpeakButtons } from '../components/ui'
 import type { BankEntry } from '../types'
+import {
+  backToCategories,
+  enterCategory,
+  showHeadlistCategories,
+  showHeadlistWords,
+  type HeadlistStep,
+} from '../lib/headlist-flow'
 
 const ImportedPicker = lazy(() => import('../components/ImportedPicker'))
 
@@ -134,6 +141,19 @@ function PathBanner({ from }: { from: string | null }) {
   return null
 }
 
+
+function useIsDesktop() {
+  const [desktop, setDesktop] = useState(() => typeof window !== 'undefined' && window.matchMedia('(min-width: 768px)').matches)
+  useEffect(() => {
+    const mq = window.matchMedia('(min-width: 768px)')
+    const onChange = () => setDesktop(mq.matches)
+    onChange()
+    mq.addEventListener('change', onChange)
+    return () => mq.removeEventListener('change', onChange)
+  }, [])
+  return desktop
+}
+
 // ─── 从内置词库挑选 ─────────────────────────────────────────────────────
 
 function BankPicker({ from }: { from: string | null }) {
@@ -145,6 +165,10 @@ function BankPicker({ from }: { from: string | null }) {
   const [query, setQuery] = useState('')
   const [picked, setPicked] = useState<Picked[]>([])
   const [name, setName] = useState('')
+  const [mobileStep, setMobileStep] = useState<HeadlistStep>('categories')
+  const isDesktop = useIsDesktop()
+  const showCats = showHeadlistCategories({ isDesktop, searching: query.trim().length > 0, mobileStep })
+  const showWords = showHeadlistWords({ isDesktop, searching: query.trim().length > 0, mobileStep })
 
   // 已在任何列表中的词条（含已掌握）不再重复推荐
   const used = useMemo(
@@ -190,41 +214,15 @@ function BankPicker({ from }: { from: string | null }) {
     nav(`/write/${id}`)
   }
 
+  const themes = BANK.filter((c) => {
+    if (!focusOnly) return true
+    if (from === 'zoubian') return c.id.startsWith('jc')
+    return B1_FOCUS.includes(c.id)
+  })
+  const currentTheme = BANK.find((x) => x.id === cat)
+
   return (
     <div>
-      {/* 分类 */}
-      {!searching && (
-        <div className="mb-4 flex flex-wrap gap-2">
-          {focusOnly && (
-            <button type="button" onClick={() => setFocusOnly(false)} className="chip border border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400">
-              显示全部主题
-            </button>
-          )}
-          {BANK.filter((c) => {
-            if (!focusOnly) return true
-            if (from === 'zoubian') return c.id.startsWith('jc')
-            return B1_FOCUS.includes(c.id)
-          }).map((c) => {
-            const Icon = CAT_ICONS[c.id] ?? Type
-            return (
-              <button
-                key={c.id}
-                onClick={() => setCat(c.id)}
-                className={`chip border ${
-                  cat === c.id
-                    ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
-                    : 'border-zinc-200 text-zinc-500 hover:border-zinc-300 dark:border-white/10 dark:text-zinc-400'
-                }`}
-              >
-                <Icon size={13} />
-                {c.name}
-                <span className="tabular-nums opacity-50">{c.entries.length}</span>
-              </button>
-            )
-          })}
-        </div>
-      )}
-
       {/* 搜索 */}
       <div className="relative mb-4">
         <Search size={15} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400" />
@@ -236,6 +234,58 @@ function BankPicker({ from }: { from: string | null }) {
         />
       </div>
 
+      <div className="md:grid md:grid-cols-[16rem_minmax(0,1fr)] md:items-start md:gap-4">
+      {showCats && (
+        <div className="mb-4 md:mb-0">
+          {focusOnly && (
+            <button type="button" onClick={() => setFocusOnly(false)} className="chip mb-2 border border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400">
+              显示全部主题
+            </button>
+          )}
+          <div className="flex flex-col gap-2">
+          {themes.map((c) => {
+            const Icon = CAT_ICONS[c.id] ?? Type
+            return (
+              <button
+                key={c.id}
+                type="button"
+                onClick={() => {
+                  setCat(c.id)
+                  setMobileStep(enterCategory())
+                }}
+                className={`flex w-full cursor-pointer items-center gap-3 rounded-xl border px-4 py-3 text-left transition ${
+                  cat === c.id
+                    ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                    : 'border-zinc-200 text-zinc-600 hover:border-zinc-300 dark:border-white/10 dark:text-zinc-300'
+                }`}
+              >
+                <Icon size={16} />
+                <span className="min-w-0 flex-1 font-medium">{c.name}</span>
+                <span className="tabular-nums text-xs opacity-50">{c.entries.length}</span>
+              </button>
+            )
+          })}
+          </div>
+        </div>
+      )}
+
+      {showWords && (
+        <div>
+          {!isDesktop && (
+            <button
+              type="button"
+              onClick={() => {
+                setQuery('')
+                setMobileStep(backToCategories())
+              }}
+              className="mb-3 cursor-pointer text-sm text-zinc-500 hover:text-zinc-800 dark:text-zinc-400 dark:hover:text-zinc-200"
+            >
+              ← 返回主题
+            </button>
+          )}
+          {!searching && currentTheme && (
+            <p className="mb-3 text-sm font-medium text-zinc-600 dark:text-zinc-300">{currentTheme.name}</p>
+          )}
       {/* 词条池 */}
       <div className="card max-h-[46vh] divide-y divide-zinc-100 overflow-y-auto dark:divide-white/5">
         {pool.map(({ cat: c, catName, e }) => {
@@ -276,9 +326,12 @@ function BankPicker({ from }: { from: string | null }) {
         })}
         {pool.length === 0 && <div className="p-8 text-center text-sm text-zinc-400">没有匹配的词条</div>}
       </div>
+        </div>
+      )}
+      </div>
 
-      {/* 底部操作条 */}
-      <div className="card sticky bottom-20 z-10 mt-4 flex flex-wrap items-center gap-3 p-3 md:bottom-4">
+      {/* 底部操作条：贴在底栏上方，避免被遮挡 */}
+      <div className="card headlist-dock mt-4 flex flex-wrap items-center gap-3 p-3">
         <div className="flex items-center gap-2">
           <motion.span
             key={picked.length}

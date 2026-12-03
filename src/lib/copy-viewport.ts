@@ -2,6 +2,7 @@
  * 抄写页跟住手机的可视区域。
  * 键盘弹出时浏览器会把整页往上滚，词会被顶出屏幕。
  * 外壳改跟 visual viewport：词钉在这块区域的顶部，就不会跑到可视区域上面。
+ * 定位只用 top/left/width/height，不用 transform，减少聚焦时闪动。
  */
 
 export interface ViewportSnapshot {
@@ -16,6 +17,21 @@ export interface CopyShellBox {
   left: number
   width: number
   height: number
+}
+
+export type CopyShellStyle = {
+  top: string
+  left: string
+  width: string
+  height: string
+}
+
+/** 可视区域快照；缺失或宽高非正时返回 null。 */
+export function visualSnapshot(
+  vv: { offsetTop: number; offsetLeft: number; width: number; height: number } | null | undefined,
+): ViewportSnapshot | null {
+  if (!vv || vv.width <= 0 || vv.height <= 0) return null
+  return { offsetTop: vv.offsetTop, offsetLeft: vv.offsetLeft, width: vv.width, height: vv.height }
 }
 
 export function copyShellBox(layout: { width: number; height: number }, visual: ViewportSnapshot | null): CopyShellBox {
@@ -43,10 +59,17 @@ export function promptInsideVisualViewport(box: CopyShellBox, visualTop: number,
   return box.top >= visualTop - 0.5 && box.top < visibleBottom
 }
 
-export function copyShellStyle(box: CopyShellBox): { transform: string; width: string; height: string } {
+/** 用 top/left 钉住外壳，避免 transform 在键盘弹出时闪一下。 */
+export function copyShellStyle(box: CopyShellBox): CopyShellStyle {
   return {
-    transform: `translate(${box.left}px, ${box.top}px)`,
-    width: `${box.width}px`,
-    height: `${box.height}px`,
+    top: `${Math.round(box.top)}px`,
+    left: `${Math.round(box.left)}px`,
+    width: `${Math.round(box.width)}px`,
+    height: `${Math.round(box.height)}px`,
   }
+}
+
+/** 值没变就不写 DOM，少一次重绘。 */
+export function stylesEqual(a: CopyShellStyle, b: CopyShellStyle): boolean {
+  return a.top === b.top && a.left === b.left && a.width === b.width && a.height === b.height
 }

@@ -114,10 +114,16 @@ export async function playExampleClips(
   rate: number,
   play: (deckId: string, name: string, rate: number) => Promise<DeckPlayEnd>,
   stillCurrent: () => boolean,
+  onClip?: (name: string | null) => void,
 ): Promise<void> {
-  for (const name of names) {
-    if (!stillCurrent()) return
-    const end = await play(deckId, name, rate)
-    if (end === 'stopped' || !stillCurrent()) return
+  try {
+    for (const name of names) {
+      if (!stillCurrent()) return
+      onClip?.(name)
+      const end = await play(deckId, name, rate)
+      if (end === 'stopped' || !stillCurrent()) return
+    }
+  } finally {
+    onClip?.(null)
   }
 }

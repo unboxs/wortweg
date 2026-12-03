@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { useStore } from '../store'
 import { playDeckAudio, stopDeckAudio } from '../lib/apkg/playback'
 import { exampleClips, interruptSpeech, playExampleClips, runSpeechPlan, speechPlan, speechTicket } from '../lib/deck-speech'
+import { clearPlayingExample, setPlayingExample } from '../lib/example-playback'
 import {
   germanVoices,
   initVoices,
@@ -42,6 +43,7 @@ export function useSpeech() {
   const speak = useCallback(
     async (text: string, r?: number) => {
       const ticket = interruptSpeech()
+    clearPlayingExample()
       stopDeckAudio()
       if (!text.trim()) return
       setBusy(true)
@@ -58,6 +60,7 @@ export function useSpeech() {
   const speakLesson = useCallback(
     async (text: string) => {
       const ticket = interruptSpeech()
+      clearPlayingExample()
       stopDeckAudio()
       if (!text.trim()) return
       setBusy(true)
@@ -91,12 +94,23 @@ export function useSpeech() {
     const deckId = entry.sourceDeckId?.trim()
     const names = exampleClips(entry.examples, deckId)
     if (!deckId || names.length === 0) return
-    await playExampleClips(deckId, names, useStore.getState().settings.rate, playDeckAudio, () => speechTicket() === ticket)
+    await playExampleClips(
+      deckId,
+      names,
+      useStore.getState().settings.rate,
+      playDeckAudio,
+      () => speechTicket() === ticket,
+      (name) => {
+        if (name) setPlayingExample({ deckId, audioName: name })
+        else clearPlayingExample()
+      },
+    )
   }, [])
 
   const speakEntry = useCallback(
     async (entry: SpokenEntry, r?: number) => {
       const ticket = interruptSpeech()
+      clearPlayingExample()
       setBusy(true)
       try {
         await playPlan(entry, r ?? useStore.getState().settings.rate)
@@ -111,6 +125,7 @@ export function useSpeech() {
   const speakEntryWithExamples = useCallback(
     async (entry: SpokenEntry) => {
       const ticket = interruptSpeech()
+      clearPlayingExample()
       setBusy(true)
       try {
         await playPlan(entry, useStore.getState().settings.rate)
@@ -127,6 +142,7 @@ export function useSpeech() {
   const speakEntryLesson = useCallback(
     async (entry: SpokenEntry) => {
       const ticket = interruptSpeech()
+      clearPlayingExample()
       setBusy(true)
       try {
         const settings = useStore.getState().settings
@@ -145,13 +161,18 @@ export function useSpeech() {
     const id = deckId.trim()
     if (!file || !id) return
     const ticket = interruptSpeech()
+      clearPlayingExample()
     setBusy(true)
+    setPlayingExample({ deckId: id, audioName: file })
     try {
       await playDeckAudio(id, file, useStore.getState().settings.rate)
     } catch {
       // 例句没有可用文件时保持安静，不改用 TTS。
     } finally {
-      if (speechTicket() === ticket) setBusy(false)
+      if (speechTicket() === ticket) {
+        clearPlayingExample()
+        setBusy(false)
+      }
     }
   }, [])
 
@@ -159,6 +180,7 @@ export function useSpeech() {
     interruptSpeech()
     stopDeckAudio()
     stopSpeaking()
+    clearPlayingExample()
   }, [])
 
   return {

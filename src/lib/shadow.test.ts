@@ -13,6 +13,15 @@ describe('跟读比对不分大小写', () => {
     expect(shadowMatch('der Punkt', 'Banane')).toBe(false)
   })
 
+  it('der Abend 和系统听成的 Der Abend 算接近', () => {
+    expect(shadowMatch('der Abend', 'Der Abend')).toBe(true)
+    expect(shadowMatch('der Abend', 'der Abend')).toBe(true)
+    expect(shadowMatch('der Abend', 'Der abend')).toBe(true)
+    expect(shadowMatch('der Abend', 'Abend')).toBe(true)
+    expect(transcribed('Der Abend', 'der Abend')).toBe(false)
+    expect(transcribed('der Abend', 'der Abend')).toBe(true)
+  })
+
   it('变音和 ß 仍然宽松，只是大小写不参与', () => {
     expect(shadowMatch('Straße', 'strasse')).toBe(true)
     expect(shadowMatch('Straße', 'STRASSE')).toBe(true)

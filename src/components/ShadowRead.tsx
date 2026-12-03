@@ -17,6 +17,7 @@ import {
   stoppedNote,
   type ShadowPhase,
 } from '../lib/shadow-session'
+import { stopRecognizer, stopRecorder } from '../lib/shadow-capture'
 
 interface Recog extends EventTarget {
   lang: string
@@ -54,10 +55,17 @@ export function ShadowRead({
   text,
   sourceDeckId,
   audioName,
+  sessionKey,
+  label = '跟读',
+  compact = false,
 }: {
   text: string
   sourceDeckId?: string
   audioName?: string
+  /** 换卡时即使德语相同也要停麦关弹层。 */
+  sessionKey?: string
+  label?: string
+  compact?: boolean
 }) {
   const { speakEntry, stop } = useSpeech()
   const titleId = useId()
@@ -72,6 +80,7 @@ export function ShadowRead({
   const session = useRef(0)
   const recogRef = useRef<Recog | null>(null)
   const recRef = useRef<MediaRecorder | null>(null)
+  const streamRef = useRef<MediaStream | null>(null)
   const urlRef = useRef<string | null>(null)
   const dialogRef = useRef<HTMLDivElement>(null)
 
@@ -82,21 +91,14 @@ export function ShadowRead({
 
   const beginSession = () => {
     session.current += 1
-    try {
-      recogRef.current?.abort()
-    } catch {
-      /* 还没 start */
-    }
+    const recog = recogRef.current
     recogRef.current = null
+    stopRecognizer(recog)
     const rec = recRef.current
     recRef.current = null
-    if (rec && rec.state === 'recording') {
-      try {
-        rec.stop()
-      } catch {
-        /* 已经停了 */
-      }
-    }
+    const stream = streamRef.current
+    streamRef.current = null
+    stopRecorder(rec, stream)
     return session.current
   }
 
@@ -113,27 +115,34 @@ export function ShadowRead({
       beginSession()
       releaseUrl()
     }
-    // 换词时收起弹层并停掉上一轮聆听。
+    // 换词或换卡时收起弹层并停掉上一轮聆听。
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [text])
+  }, [text, sessionKey])
 
   useEffect(() => {
     setShadowDialogOpen(open)
-    if (!open) return
+    if (!open) {
+      beginSession()
+      return
+    }
     const onKey = (event: KeyboardEvent) => {
       if (event.key !== 'Escape') return
       event.preventDefault()
       beginSession()
       setOpen(false)
     }
+    const halt = () => beginSession()
     window.addEventListener('keydown', onKey)
+    window.addEventListener('pagehide', halt)
     const previousOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     dialogRef.current?.focus()
     return () => {
       setShadowDialogOpen(false)
       window.removeEventListener('keydown', onKey)
+      window.removeEventListener('pagehide', halt)
       document.body.style.overflow = previousOverflow
+      beginSession()
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open])
@@ -224,6 +233,7 @@ export function ShadowRead({
         stream.getTracks().forEach((track) => track.stop())
         return
       }
+      streamRef.current = stream
       const rec = new MediaRecorder(stream)
       recRef.current = rec
       const chunks: Blob[] = []
@@ -232,6 +242,7 @@ export function ShadowRead({
       }
       rec.onstop = () => {
         stream.getTracks().forEach((track) => track.stop())
+        if (streamRef.current === stream) streamRef.current = null
         if (session.current !== id) return
         recRef.current = null
         const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' })
@@ -298,17 +309,23 @@ export function ShadowRead({
     <>
       <button
         type="button"
-        className={`btn h-11 shrink-0 gap-1.5 rounded-full px-3.5 ${
-          open
-            ? 'border border-amber-400/70 bg-amber-400/15 text-amber-800 dark:text-amber-100'
-            : 'btn-ghost'
-        }`}
+        className={
+          compact
+            ? `mt-0.5 shrink-0 cursor-pointer rounded-md px-1.5 py-1 text-[11px] font-medium ${
+                open ? 'bg-amber-400/15 text-amber-800 dark:text-amber-100' : 'text-zinc-400 hover:bg-amber-400/15 hover:text-amber-500 dark:hover:text-amber-300'
+              }`
+            : `btn h-11 shrink-0 gap-1.5 rounded-full px-3.5 ${
+                open
+                  ? 'border border-amber-400/70 bg-amber-400/15 text-amber-800 dark:text-amber-100'
+                  : 'btn-ghost'
+              }`
+        }
         aria-haspopup="dialog"
         aria-expanded={open}
         onClick={openPopup}
       >
-        <Mic size={17} />
-        跟读
+        {!compact && <Mic size={17} />}
+        {label}
       </button>
       {createPortal(
         <AnimatePresence>
@@ -335,7 +352,7 @@ export function ShadowRead({
               >
                 <div className="shadow-grab sm:hidden" aria-hidden />
                 <div className="flex shrink-0 items-start justify-between gap-3">
-                  <p className="text-xs font-semibold tracking-wide text-amber-700 dark:text-amber-300">跟读</p>
+                  <p className="text-xs font-semibold tracking-wide text-amber-700 dark:text-amber-300">{label}</p>
                   <button
                     type="button"
                     onClick={close}
