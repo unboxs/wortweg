@@ -334,6 +334,60 @@ check('已导入牌组按原顺序取下一批，不打乱', () => {
   )
 })
 
+await checkAsync('没抄完或不对时不朗读，也不能翻到下一个', async () => {
+  let played = false
+  const play = async () => {
+    played = true
+  }
+  assert.equal(await copyPlayback.finishAccurateCopy({
+    typed: 'Hau',
+    text: 'Haus',
+    autoSpeak: true,
+    slowRate: 0.6,
+    play,
+  }), false)
+  assert.equal(await copyPlayback.finishAccurateCopy({
+    typed: 'Hause',
+    text: 'Haus',
+    autoSpeak: true,
+    slowRate: 0.6,
+    play,
+  }), false)
+  assert.equal(played, false)
+})
+
+await checkAsync('抄对后先等慢速朗读结束，才允许进入下一个', async () => {
+  const calls: { text: string; rate: number }[] = []
+  let settled = false
+  let release: () => void = () => {}
+  const gate = new Promise<void>((resolve) => {
+    release = resolve
+  })
+  const pending = copyPlayback.finishAccurateCopy({
+    typed: ' der Test ',
+    text: 'der Test',
+    autoSpeak: true,
+    slowRate: 0.6,
+    sourceDeckId: 'deck-1',
+    audioName: 'test.mp3',
+    play: async (cue: { text: string; rate: number; sourceDeckId?: string; audioName?: string }) => {
+      calls.push({ text: cue.text, rate: cue.rate })
+      assert.equal(cue.sourceDeckId, 'deck-1')
+      assert.equal(cue.audioName, 'test.mp3')
+      await gate
+    },
+  }).then((ready: boolean) => {
+    settled = true
+    return ready
+  })
+  await Promise.resolve()
+  assert.equal(settled, false)
+  assert.deepEqual(calls, [{ text: 'der Test', rate: 0.6 }])
+  release()
+  assert.equal(await pending, true)
+  assert.equal(calls.length, 1)
+})
+
 await checkAsync('关掉自动朗读时，抄对后不播放并立刻可以翻页', async () => {
   let played = false
   await copyPlayback.afterCorrectCopy({

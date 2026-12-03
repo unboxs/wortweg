@@ -285,7 +285,7 @@ export default function Settings() {
             <span>
               出现词条时自动朗读
               <span className="mt-1 block text-[11px] font-normal leading-relaxed text-zinc-400 dark:text-zinc-500">
-                抄写页：词一出现读常速一遍，抄对后再读慢速一遍，读完才进入下一个。教学和蒸馏也会自动读。有牌组原声时播放原声，慢速是同一段音频的倍速；没有原声才用当前发音源。例句若带了原声，词读完后接着播放，没有就不读。关掉后这些不会自己开始，手动按钮仍然可用。
+                抄写页：词一出现读常速一遍。抄对后自动再读慢速一遍，读完自己进入下一个，不用点「下一个」。教学和蒸馏也会自动读。有牌组原声时播放原声，慢速是同一段音频的倍速；没有原声才用当前发音源。例句若带了原声，词读完后接着播放，没有就不读。关掉后这些不会自己开始，手动按钮仍然可用。
               </span>
             </span>
             <input type="checkbox" className="mt-1 h-4 w-4 shrink-0 accent-amber-400"
