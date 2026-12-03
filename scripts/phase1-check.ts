@@ -167,6 +167,19 @@ check('主题 id 显示中文名', () => {
   assert.equal(labels.tagLabel('自定义'), '自定义')
 })
 
+check('抄写比对区分大小写，变音和空格仍然宽松', () => {
+  assert.equal(exercises.transcribed('Haus', 'Haus'), true)
+  assert.equal(exercises.transcribed(' Haus ', 'Haus'), true)
+  assert.equal(exercises.transcribed('haus', 'Haus'), false)
+  assert.equal(exercises.transcribed('der test', 'der Test'), false)
+  assert.equal(exercises.transcribed('der  Test', 'der Test'), true)
+  assert.equal(exercises.transcribed('Kaese', 'Käse'), true)
+  assert.equal(exercises.transcribed('kaese', 'Käse'), false)
+  assert.equal(exercises.transcribed('Strasse', 'Straße'), true)
+  assert.equal(exercises.transcribed('strasse', 'Straße'), false)
+  assert.equal(exercises.transcribed('sich(Dat)', 'sich Dat'), true)
+})
+
 check('跟读宽松比对', () => {
   assert.equal(shadow.shadowMatch('der Punkt', 'Punkt'), true)
   assert.equal(shadow.shadowMatch('der Punkt', 'Banane'), false)
@@ -332,6 +345,20 @@ check('已导入牌组按原顺序取下一批，不打乱', () => {
     deckOrder.takeInDeckOrder(notes, ['c', 'a', 'b'], 2, 'c').map((note: { guid: string }) => note.guid),
     ['a', 'b'],
   )
+})
+
+await checkAsync('大小写不对时不朗读，也不能翻到下一个', async () => {
+  let played = false
+  assert.equal(await copyPlayback.finishAccurateCopy({
+    typed: 'haus',
+    text: 'Haus',
+    autoSpeak: true,
+    slowRate: 0.6,
+    play: async () => {
+      played = true
+    },
+  }), false)
+  assert.equal(played, false)
 })
 
 await checkAsync('没抄完或不对时不朗读，也不能翻到下一个', async () => {

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { X } from 'lucide-react'
@@ -6,6 +6,7 @@ import { useStore } from '../store'
 import { useSpeech } from '../hooks/useSpeech'
 import { transcribed } from '../lib/exercises'
 import { copyAutoCue, finishAccurateCopy } from '../lib/copy-playback'
+import { copyShellBox, copyShellStyle, keyboardOpen } from '../lib/copy-viewport'
 import { Gloss } from '../components/Gloss'
 import { TtsNotice } from '../components/TtsNotice'
 import { IpaLine } from '../components/IpaLine'
@@ -29,6 +30,8 @@ export default function WriteList() {
   const playedId = useRef<string | null>(null)
   const lock = useRef<string | null>(null)
   const inputRef = useRef<HTMLInputElement>(null)
+  const shellRef = useRef<HTMLDivElement>(null)
+  const fullHeight = useRef(0)
 
   const pending = useMemo(() => {
     if (!list) return []
@@ -49,6 +52,79 @@ export default function WriteList() {
     setSealed(false)
     lock.current = null
   }
+
+  const writing = Boolean(list?.writePending)
+  // 外壳跟可视区域。页面本身不滚动，词留在键盘上方的可见区里。
+  useLayoutEffect(() => {
+    const shell = shellRef.current
+    if (!shell || !writing) return
+    const html = document.documentElement
+    const body = document.body
+    const prev = {
+      htmlOverflow: html.style.overflow,
+      bodyOverflow: body.style.overflow,
+      bodyPosition: body.style.position,
+      bodyWidth: body.style.width,
+      bodyTop: body.style.top,
+    }
+    html.style.overflow = 'hidden'
+    body.style.overflow = 'hidden'
+    body.style.position = 'fixed'
+    body.style.top = '0'
+    body.style.width = '100%'
+
+    const apply = () => {
+      const vv = window.visualViewport
+      fullHeight.current = Math.max(fullHeight.current, window.innerHeight)
+      const box = copyShellBox(
+        { width: window.innerWidth, height: window.innerHeight },
+        vv
+          ? { offsetTop: vv.offsetTop, offsetLeft: vv.offsetLeft, width: vv.width, height: vv.height }
+          : null,
+      )
+      const style = copyShellStyle(box)
+      shell.style.transform = style.transform
+      shell.style.width = style.width
+      shell.style.height = style.height
+      // 有的手机会把 innerHeight 和可视高度一起缩小，差值要跟没开键盘时的高度比。
+      const open = box.top > 0 || keyboardOpen(fullHeight.current, box.height)
+      shell.classList.toggle('is-keyboard', open)
+      if (window.scrollX !== 0 || window.scrollY !== 0) window.scrollTo(0, 0)
+    }
+    apply()
+    const vv = window.visualViewport
+    vv?.addEventListener('resize', apply)
+    vv?.addEventListener('scroll', apply)
+    window.addEventListener('resize', apply)
+    window.addEventListener('scroll', apply)
+    const input = inputRef.current
+    let timer = 0
+    const onFocus = () => {
+      apply()
+      window.requestAnimationFrame(apply)
+      window.clearTimeout(timer)
+      timer = window.setTimeout(apply, 350)
+    }
+    input?.addEventListener('focus', onFocus)
+    if (input && !input.disabled) input.focus({ preventScroll: true })
+    return () => {
+      window.clearTimeout(timer)
+      vv?.removeEventListener('resize', apply)
+      vv?.removeEventListener('scroll', apply)
+      window.removeEventListener('resize', apply)
+      window.removeEventListener('scroll', apply)
+      input?.removeEventListener('focus', onFocus)
+      html.style.overflow = prev.htmlOverflow
+      body.style.overflow = prev.bodyOverflow
+      body.style.position = prev.bodyPosition
+      body.style.width = prev.bodyWidth
+      body.style.top = prev.bodyTop
+      shell.style.transform = ''
+      shell.style.width = ''
+      shell.style.height = ''
+      shell.classList.remove('is-keyboard')
+    }
+  }, [writing, entryId])
 
   // 词一出现：自动朗读开着时，只播一遍常速。有牌组原声就播原声。同一个词不重复自动播。
   useEffect(() => {
@@ -139,8 +215,8 @@ export default function WriteList() {
   }
 
   return (
-    <div className="safe-top safe-bottom flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
-      <div className="px-5 pt-5">
+    <div ref={shellRef} className="copy-shell safe-top">
+      <div className="shrink-0 px-5 pt-4">
         <div className="mx-auto flex max-w-2xl items-center gap-3">
           <button
             type="button"
@@ -157,9 +233,9 @@ export default function WriteList() {
         </div>
       </div>
 
-      <div className="flex flex-1 items-center justify-center px-5 py-8">
+      <div className="copy-slot">
         {!entry ? (
-          <div className="w-full max-w-md text-center">
+          <div className="copy-frame justify-center text-center">
             <h1 className="text-2xl font-bold">词都抄完了</h1>
             <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">点下面开始冷却。在这之前可以离开，进度还在。</p>
             <button type="button" className="btn btn-gold mt-6" onClick={beginCooldown}>
@@ -167,65 +243,72 @@ export default function WriteList() {
             </button>
           </div>
         ) : (
-          <motion.div key={entry.id} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="w-full max-w-xl text-center">
-            <p className="text-xs text-zinc-500 dark:text-zinc-400">看着这个词，抄写一遍。抄完冷却才开始。</p>
-            <h2 className="mt-4 px-2 text-4xl font-bold tracking-tight sm:text-5xl">{entry.german}</h2>
-            <IpaLine text={entry.german} ipa={entry.ipa} fromImport={Boolean(entry.sourceDeckId)} />
-            <Gloss className="mt-4">{entry.zh || '（释义待补充）'}</Gloss>
-            <div className="mt-3 flex justify-center">
-              <SpeakButtons text={entry.german} sourceDeckId={entry.sourceDeckId} audioName={entry.audioName} />
+          <div className="copy-frame">
+            <div className="copy-prompt">
+              <p className="text-xs text-zinc-500 dark:text-zinc-400">看着这个词，抄写一遍。抄完冷却才开始。</p>
+              <h2 className="mt-3 px-2 text-4xl font-bold tracking-tight sm:text-5xl">{entry.german}</h2>
             </div>
-            <p className="mt-2 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">
-              {autoSpeak
-                ? '出现时读一遍常速。抄对后自动再读一遍慢速，读完进入下一个。有牌组原声就播放原声。上面的按钮可以重听。'
-                : '自动朗读已关闭。抄对后自动进入下一个。上面的按钮仍然可以重听。'}
-            </p>
-            <TtsNotice text={entry.german} />
-            <div className="mx-auto mt-6 max-w-xs">
-              <input
-                ref={inputRef}
-                autoFocus
-                lang="de"
-                autoCapitalize="off"
-                autoCorrect="off"
-                spellCheck={false}
-                enterKeyHint="done"
-                disabled={sealed}
-                className={`input h-12 text-center font-mono text-base ${wrong ? 'border-red-400 dark:border-red-500/60' : ''}`}
-                placeholder="在这里抄一遍"
-                value={typed}
-                onChange={(e) => {
-                  const value = e.target.value
-                  if (lock.current) return
-                  setTyped(value)
-                  setWrong(false)
-                  if (transcribed(value, entry.german)) void commit(value)
-                }}
-                onKeyDown={(e) => {
-                  if (e.nativeEvent.isComposing || e.key !== 'Enter' || lock.current) return
-                  if (transcribed(typed, entry.german)) {
-                    e.preventDefault()
-                    void commit(typed)
-                    return
-                  }
-                  setWrong(true)
-                }}
-              />
+            <div className="copy-mid">
+              <motion.div key={entry.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}>
+                <IpaLine text={entry.german} ipa={entry.ipa} fromImport={Boolean(entry.sourceDeckId)} />
+                <Gloss className="mt-4">{entry.zh || '（释义待补充）'}</Gloss>
+                <div className="mt-3 flex justify-center">
+                  <SpeakButtons text={entry.german} sourceDeckId={entry.sourceDeckId} audioName={entry.audioName} />
+                </div>
+                <p className="mt-2 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">
+                  {autoSpeak
+                    ? '出现时读一遍常速。抄对后自动再读一遍慢速，读完进入下一个。有牌组原声就播放原声。上面的按钮可以重听。'
+                    : '自动朗读已关闭。抄对后自动进入下一个。上面的按钮仍然可以重听。'}
+                </p>
+                <TtsNotice text={entry.german} />
+                <p className="mt-4 text-[11px] leading-relaxed text-zinc-400 dark:text-zinc-500">
+                  纸上抄也很好。这里再打一遍，是为了确认抄写这一步真的发生了。长短不限，6 个词也可以。
+                </p>
+              </motion.div>
             </div>
-            {wrong && (
-              <p role="alert" className="mt-3 text-sm font-medium text-red-600 dark:text-red-300">
-                不对。对照上面的词再抄一遍。
-              </p>
-            )}
-            {holding && (
-              <p role="status" className="mt-5 text-sm text-zinc-500 dark:text-zinc-400">
-                慢速朗读中，读完自动到下一个。
-              </p>
-            )}
-            <p className="mt-4 text-[11px] leading-relaxed text-zinc-400 dark:text-zinc-500">
-              纸上抄也很好。这里再打一遍，是为了确认抄写这一步真的发生了。长短不限，6 个词也可以。
-            </p>
-          </motion.div>
+            <div className="copy-input">
+              <div className="mx-auto max-w-xs">
+                <input
+                  ref={inputRef}
+                  lang="de"
+                  autoCapitalize="off"
+                  autoCorrect="off"
+                  spellCheck={false}
+                  enterKeyHint="done"
+                  disabled={sealed}
+                  className={`input h-12 text-center font-mono text-base ${wrong ? 'border-red-400 dark:border-red-500/60' : ''}`}
+                  placeholder="在这里抄一遍"
+                  value={typed}
+                  onChange={(e) => {
+                    const value = e.target.value
+                    if (lock.current) return
+                    setTyped(value)
+                    setWrong(false)
+                    if (transcribed(value, entry.german)) void commit(value)
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.nativeEvent.isComposing || e.key !== 'Enter' || lock.current) return
+                    if (transcribed(typed, entry.german)) {
+                      e.preventDefault()
+                      void commit(typed)
+                      return
+                    }
+                    setWrong(true)
+                  }}
+                />
+              </div>
+              {wrong && (
+                <p role="alert" className="mt-3 text-sm font-medium text-red-600 dark:text-red-300">
+                  不对。对照上面的词再抄一遍。
+                </p>
+              )}
+              {holding && (
+                <p role="status" className="mt-3 text-sm text-zinc-500 dark:text-zinc-400">
+                  慢速朗读中，读完自动到下一个。
+                </p>
+              )}
+            </div>
+          </div>
         )}
       </div>
     </div>
