@@ -77,7 +77,7 @@ export default function ImportedPicker() {
     const byId = new Map(notes.map((note) => [note.id, note]))
     const seeds = picked.map((id) => byId.get(id)).filter((note): note is StoredNote => !!note).map((note) => noteToSeed(note, deck.name))
     const id = createList(name || `Headlist · ${deck.name}`, seeds, `import:${deck.id}`)
-    nav(`/lists/${id}`)
+    nav(`/write/${id}`)
   }
 
   return (
@@ -187,7 +187,7 @@ export default function ImportedPicker() {
             </button>
             <input className="input h-9 min-w-40 flex-1" placeholder="列表名（可留空自动生成）" value={name} onChange={(event) => setName(event.target.value)} />
             <button onClick={create} className="btn btn-gold h-9" disabled={picked.length === 0}>
-              <PlusCircle size={15} /> 创建
+              <PlusCircle size={15} /> 去抄写
             </button>
           </div>
         </>

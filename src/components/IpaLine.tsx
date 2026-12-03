@@ -2,7 +2,7 @@ import { ipaFor } from '../lib/ipa'
 
 function providedIpa(ipa?: string): string | undefined {
   const text = ipa?.trim()
-  if (!text) return undefined
+  if (!text || !text.replace(/[/\s]/g, '')) return undefined
   if (text.startsWith('/') || text.startsWith('[')) return text
   return `/${text}/`
 }
@@ -10,7 +10,7 @@ function providedIpa(ipa?: string): string | undefined {
 /**
  * 单词下方的音标。
  * 已导入词条只用牌组里的音标；没有就不显示，也不回退到词典。
- * 内置词库仍查词典，词典没有这条读音时不占位。
+ * 内置词库仍查词典。没有读音，或只剩空斜杠时，不占位。
  */
 export function IpaLine({
   text,
@@ -23,7 +23,8 @@ export function IpaLine({
   fromImport?: boolean
   align?: 'center' | 'start'
 }) {
-  const shown = providedIpa(ipa) ?? (fromImport ? undefined : ipaFor(text))
+  const raw = providedIpa(ipa) ?? (fromImport ? undefined : ipaFor(text))
+  const shown = raw && raw.replace(/[/\s]/g, '') ? raw : undefined
   if (!shown) return null
   return (
     <p
