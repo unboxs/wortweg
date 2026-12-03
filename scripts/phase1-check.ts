@@ -184,6 +184,11 @@ check('抄写比对区分大小写，变音和空格仍然宽松', () => {
 check('跟读宽松比对', () => {
   assert.equal(shadow.shadowMatch('der Punkt', 'Punkt'), true)
   assert.equal(shadow.shadowMatch('der Punkt', 'Banane'), false)
+  assert.equal(shadow.shadowMatch('Zug', 'zug'), true)
+  assert.equal(shadow.shadowMatch('Zug', 'ZUG'), true)
+  assert.equal(shadow.shadowMatch('Zug', 'Bahn'), false)
+  assert.equal(exercises.transcribed('haus', 'Haus'), false)
+  assert.equal(exercises.transcribed('Haus', 'Haus'), true)
 })
 
 check('跟读弹层把识别当成不准确的参考，语言仍是 de-DE', () => {
@@ -196,6 +201,10 @@ check('跟读弹层把识别当成不准确的参考，语言仍是 de-DE', () =
   assert.equal(shadowSession.shadowPanel('match', { heard: 'Zug' }).heardLine, '系统听成了：Zug')
   assert.equal(shadowSession.shadowPanel('mismatch', { heard: 'Banane' }).heardLine, '系统听成了：Banane')
   assert.equal(shadowSession.phaseAfterTranscript('der Punkt', 'Punkt'), 'match')
+  assert.equal(shadowSession.phaseAfterTranscript('Zug', 'zug'), 'match')
+  assert.equal(shadowSession.phaseAfterTranscript('Zug', 'ZUG'), 'match')
+  assert.equal(shadowSession.formatHeard('zug'), '系统听成了：zug')
+  assert.equal(shadowSession.formatHeard('ZUG'), '系统听成了：ZUG')
   assert.equal(shadowSession.shadowPanel('denied').primary, 'retry')
   shadowSession.setShadowDialogOpen(false)
 })
