@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { Check, X } from 'lucide-react'
+import { X } from 'lucide-react'
 import { useStore } from '../store'
 import { useSpeech } from '../hooks/useSpeech'
 import { transcribed } from '../lib/exercises'
-import { afterCorrectCopy, copyAutoCue } from '../lib/copy-playback'
+import { copyAutoCue, finishAccurateCopy } from '../lib/copy-playback'
 import { Gloss } from '../components/Gloss'
 import { TtsNotice } from '../components/TtsNotice'
 import { IpaLine } from '../components/IpaLine'
@@ -25,7 +25,10 @@ export default function WriteList() {
   const [typed, setTyped] = useState('')
   const [wrong, setWrong] = useState(false)
   const [holding, setHolding] = useState(false)
+  const [sealed, setSealed] = useState(false)
   const playedId = useRef<string | null>(null)
+  const lock = useRef<string | null>(null)
+  const inputRef = useRef<HTMLInputElement>(null)
 
   const pending = useMemo(() => {
     if (!list) return []
@@ -36,11 +39,16 @@ export default function WriteList() {
   const total = list?.entries.length ?? 0
   const doneCount = total - pending.length
 
-  useEffect(() => {
+  const entryId = entry?.id
+  const [draftId, setDraftId] = useState(entryId)
+  if (draftId !== entryId) {
+    setDraftId(entryId)
     setTyped('')
     setWrong(false)
     setHolding(false)
-  }, [entry?.id])
+    setSealed(false)
+    lock.current = null
+  }
 
   // 词一出现：自动朗读开着时，只播一遍常速。有牌组原声就播原声。同一个词不重复自动播。
   useEffect(() => {
@@ -77,14 +85,15 @@ export default function WriteList() {
     )
   }
 
-  const submit = async () => {
-    if (holding) return
-    if (!entry) {
-      finishWriting(list.id)
-      nav(`/lists/${list.id}`)
-      return
-    }
-    if (!transcribed(typed, entry.german)) {
+  const beginCooldown = () => {
+    finishWriting(list.id)
+    nav(`/lists/${list.id}`)
+  }
+
+  // 抄对从这次输入里开读，手机才把朗读当成用户手势。不要放到 effect 里。
+  const commit = async (value: string) => {
+    if (!entry || lock.current === entry.id) return
+    if (!transcribed(value, entry.german)) {
       setWrong(true)
       return
     }
@@ -92,25 +101,40 @@ export default function WriteList() {
     const entryId = entry.id
     const sourceDeckId = entry.sourceDeckId
     const audioName = entry.audioName
+    const listId = list.id
     const remaining = pending.length - 1
+    lock.current = entryId
+    const playback = finishAccurateCopy({
+      typed: value,
+      text: german,
+      autoSpeak,
+      slowRate,
+      sourceDeckId,
+      audioName,
+      play: (cue) =>
+        speakEntry({ german: cue.text, sourceDeckId: cue.sourceDeckId, audioName: cue.audioName }, cue.rate),
+    })
+    inputRef.current?.blur()
+    setSealed(true)
     if (autoSpeak) setHolding(true)
+    let ready = false
     try {
-      await afterCorrectCopy({
-        autoSpeak,
-        text: german,
-        slowRate,
-        sourceDeckId,
-        audioName,
-        play: (cue) =>
-          speakEntry({ german: cue.text, sourceDeckId: cue.sourceDeckId, audioName: cue.audioName }, cue.rate),
-      })
-    } finally {
-      if (autoSpeak) setHolding(false)
+      ready = await playback
+    } catch {
+      ready = false
     }
-    markCopied(list.id, entryId)
+    if (lock.current !== entryId) return
+    setHolding(false)
+    if (!ready) {
+      lock.current = null
+      setSealed(false)
+      setWrong(true)
+      return
+    }
+    markCopied(listId, entryId)
     if (remaining <= 0) {
-      finishWriting(list.id)
-      nav(`/lists/${list.id}`)
+      finishWriting(listId)
+      nav(`/lists/${listId}`)
     }
   }
 
@@ -138,7 +162,7 @@ export default function WriteList() {
           <div className="w-full max-w-md text-center">
             <h1 className="text-2xl font-bold">词都抄完了</h1>
             <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">点下面开始冷却。在这之前可以离开，进度还在。</p>
-            <button type="button" className="btn btn-gold mt-6" onClick={submit}>
+            <button type="button" className="btn btn-gold mt-6" onClick={beginCooldown}>
               开始冷却
             </button>
           </div>
@@ -153,26 +177,39 @@ export default function WriteList() {
             </div>
             <p className="mt-2 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">
               {autoSpeak
-                ? '自动朗读：出现时一遍常速，抄对后再一遍慢速。有牌组原声就播放原声。上面的按钮可以重听。'
-                : '自动朗读已关闭。上面的按钮仍然可以重听。'}
+                ? '出现时读一遍常速。抄对后自动再读一遍慢速，读完进入下一个。有牌组原声就播放原声。上面的按钮可以重听。'
+                : '自动朗读已关闭。抄对后自动进入下一个。上面的按钮仍然可以重听。'}
             </p>
             <TtsNotice text={entry.german} />
             <div className="mx-auto mt-6 max-w-xs">
               <input
+                ref={inputRef}
                 autoFocus
                 lang="de"
                 autoCapitalize="off"
                 autoCorrect="off"
                 spellCheck={false}
-                enterKeyHint={pending.length === 1 ? 'done' : 'next'}
+                enterKeyHint="done"
+                disabled={sealed}
                 className={`input h-12 text-center font-mono text-base ${wrong ? 'border-red-400 dark:border-red-500/60' : ''}`}
                 placeholder="在这里抄一遍"
                 value={typed}
                 onChange={(e) => {
-                  setTyped(e.target.value)
+                  const value = e.target.value
+                  if (lock.current) return
+                  setTyped(value)
                   setWrong(false)
+                  if (transcribed(value, entry.german)) void commit(value)
                 }}
-                onKeyDown={(e) => e.key === 'Enter' && void submit()}
+                onKeyDown={(e) => {
+                  if (e.nativeEvent.isComposing || e.key !== 'Enter' || lock.current) return
+                  if (transcribed(typed, entry.german)) {
+                    e.preventDefault()
+                    void commit(typed)
+                    return
+                  }
+                  setWrong(true)
+                }}
               />
             </div>
             {wrong && (
@@ -180,10 +217,11 @@ export default function WriteList() {
                 不对。对照上面的词再抄一遍。
               </p>
             )}
-            <button type="button" className="btn btn-gold mt-5 h-12 min-w-40" onClick={() => void submit()} disabled={holding}>
-              <Check size={16} />
-              {holding ? '慢速朗读中…' : pending.length === 1 ? '抄完，开始冷却' : '下一个'}
-            </button>
+            {holding && (
+              <p role="status" className="mt-5 text-sm text-zinc-500 dark:text-zinc-400">
+                慢速朗读中，读完自动到下一个。
+              </p>
+            )}
             <p className="mt-4 text-[11px] leading-relaxed text-zinc-400 dark:text-zinc-500">
               纸上抄也很好。这里再打一遍，是为了确认抄写这一步真的发生了。长短不限，6 个词也可以。
             </p>
