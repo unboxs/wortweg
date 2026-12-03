@@ -98,6 +98,15 @@ describe('跟读弹层', () => {
     expect(phaseAfterTranscript('der Zug', '   ')).toBe('empty')
   })
 
+  it('比较忽略大小写，弹层仍照浏览器的大小写显示', () => {
+    expect(phaseAfterTranscript('Zug', 'zug')).toBe('match')
+    expect(phaseAfterTranscript('Zug', 'ZUG')).toBe('match')
+    expect(phaseAfterTranscript('Zug', 'Bahn')).toBe('mismatch')
+    expect(formatHeard('zug')).toBe('系统听成了：zug')
+    expect(formatHeard('ZUG')).toBe('系统听成了：ZUG')
+    expect(shadowPanel('match', { heard: 'zug' }).heardLine).toBe('系统听成了：zug')
+  })
+
   it('权限、没说话、中断和主动停下都有退路', () => {
     expect(classifyRecogError('not-allowed')).toBe('denied')
     expect(classifyRecogError('service-not-allowed')).toBe('denied')
