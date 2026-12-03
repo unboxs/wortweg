@@ -75,7 +75,7 @@ export default function Study() {
   const createList = useStore((s) => s.createList)
   const recordStudy = useStore((s) => s.recordStudy)
   const { speakEntry, speakEntryLesson, speakEntryWithExamples } = useSpeech()
-  const { decks: importedDecks } = useImportedDecks()
+  const { decks: importedDecks, ready: decksReady } = useImportedDecks()
   const practice = settings.studyMode === 'practice'
   // 开场/翻页的自动朗读必须发生在点击调用栈里，iOS 才允许出声。
   // 随后的 effect 再读一次就会叠成两声，用这个标记跳过那一次。
@@ -92,9 +92,24 @@ export default function Study() {
   const [notesReady, setNotesReady] = useState(false)
   const studied = useRef(new Set<number>())
 
+  if (
+    decksReady &&
+    mode === 'explore' &&
+    theme?.startsWith('import:') &&
+    !importedDecks.some((deck) => deck.id === theme.slice('import:'.length))
+  ) {
+    setMode(null)
+    setTheme(null)
+    setPool([])
+    setIdx(0)
+    setFinished(false)
+    setSolved(new Set())
+  }
+
   useEffect(() => {
+    if (!decksReady) return
     if (importedDecks.length === 0) {
-      setNoteBank(new Map())
+      setNoteBank((prev) => (prev.size === 0 ? prev : new Map()))
       setNotesReady(true)
       return
     }
@@ -108,7 +123,7 @@ export default function Study() {
     return () => {
       cancelled = true
     }
-  }, [importedDecks])
+  }, [importedDecks, decksReady])
 
   const mastered = useMemo(() => lists.flatMap((l) => l.entries).filter((e) => e.mastered), [lists])
   const used = useMemo(() => new Set(lists.flatMap((l) => l.entries.map((e) => normalizeDe(e.german)))), [lists])

@@ -8,10 +8,12 @@ import { exportAppBackup, exportDeckArchive, exportImportedText, restoreImported
 import { mapNote } from './map'
 import type { RawNote } from './types'
 import { QUOTA_MESSAGE } from './messages'
+import { createDeckCatalog } from './deck-catalog'
 import { importApkgFile } from './import-run'
 import { openApkg, readNotes } from './parse'
 import { isQuotaError } from './quota'
-import { clearAllImported, getMediaBlob, listDecks, listNotes } from './storage'
+import { commitDeckRemoval } from './remove-deck'
+import { clearAllImported, deleteDeck, getMediaBlob, listDecks, listNotes } from './storage'
 
 const require = createRequire(import.meta.url)
 
@@ -319,6 +321,36 @@ describe('parse and import', () => {
     const notes = await listNotes(decks[0]!.id)
     expect(notes.some((note) => note.german === 'das Haus')).toBe(true)
     expect(await getMediaBlob(decks[0]!.id, 'haus.mp3')).toBeNull()
+  })
+
+  it('removes the deck, notes, and media and drops it from the open list before a later read', async () => {
+    const imported = await importApkgFile(await legacyApkg(), { sql: SQL })
+    expect(imported.deckId).toBeTruthy()
+    const catalog = createDeckCatalog(listDecks)
+    await catalog.reload()
+    const name = catalog.getSnapshot().decks[0]!.name
+    let droppedBeforeDelete = false
+    const result = await commitDeckRemoval(
+      { id: imported.deckId!, name },
+      {
+        deleteDeck: async (id) => {
+          droppedBeforeDelete = catalog.getSnapshot().decks.every((item) => item.id !== id)
+          await deleteDeck(id)
+        },
+        forget: catalog.forget,
+        restore: catalog.replace,
+        current: () => catalog.getSnapshot().decks,
+        reload: () => catalog.reload(),
+      },
+    )
+    expect(result.ok).toBe(true)
+    expect(result.message).toContain(`已移除「${name}」`)
+    expect(result.message).toContain('Headlist')
+    expect(droppedBeforeDelete).toBe(true)
+    expect(catalog.getSnapshot().decks).toHaveLength(0)
+    expect(await listDecks()).toHaveLength(0)
+    expect(await listNotes(imported.deckId!)).toHaveLength(0)
+    expect(await getMediaBlob(imported.deckId!, 'haus.mp3')).toBeNull()
   })
 })
 
