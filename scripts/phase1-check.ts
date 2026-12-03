@@ -31,6 +31,7 @@ const exercises = await server.ssrLoadModule('/src/lib/exercises.ts')
 const ipa = await server.ssrLoadModule('/src/lib/ipa.ts')
 const labels = await server.ssrLoadModule('/src/lib/labels.ts')
 const shadow = await server.ssrLoadModule('/src/lib/shadow.ts')
+const shadowSession = await server.ssrLoadModule('/src/lib/shadow-session.ts')
 const copyPlayback = await server.ssrLoadModule('/src/lib/copy-playback.ts')
 const deckSpeech = await server.ssrLoadModule('/src/lib/deck-speech.ts')
 const deckOrder = await server.ssrLoadModule('/src/lib/apkg/order.ts')
@@ -183,6 +184,20 @@ check('抄写比对区分大小写，变音和空格仍然宽松', () => {
 check('跟读宽松比对', () => {
   assert.equal(shadow.shadowMatch('der Punkt', 'Punkt'), true)
   assert.equal(shadow.shadowMatch('der Punkt', 'Banane'), false)
+})
+
+check('跟读弹层把识别当成不准确的参考，语言仍是 de-DE', () => {
+  assert.equal(shadowSession.SHADOW_RECOG_LANG, 'de-DE')
+  const recog = { lang: 'en-US', interimResults: true, continuous: true, maxAlternatives: 3 }
+  shadowSession.applyRecognitionConfig(recog)
+  assert.equal(recog.lang, 'de-DE')
+  assert.equal(shadowSession.initialShadowPhase(true, false), 'ready')
+  assert.equal(shadowSession.shadowPanel('ready').listening, false)
+  assert.equal(shadowSession.shadowPanel('match', { heard: 'Zug' }).heardLine, '系统听成了：Zug')
+  assert.equal(shadowSession.shadowPanel('mismatch', { heard: 'Banane' }).heardLine, '系统听成了：Banane')
+  assert.equal(shadowSession.phaseAfterTranscript('der Punkt', 'Punkt'), 'match')
+  assert.equal(shadowSession.shadowPanel('denied').primary, 'retry')
+  shadowSession.setShadowDialogOpen(false)
 })
 
 check('直接蒸馏冷却中的列表不会记成长期记忆', () => {
