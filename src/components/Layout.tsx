@@ -112,7 +112,7 @@ export default function Layout() {
       </aside>
 
       {/* ── 移动端顶栏 ── */}
-      <header className="sticky top-0 z-40 flex items-center justify-between border-b border-zinc-200 bg-white/80 px-4 py-3 backdrop-blur md:hidden dark:border-white/10 dark:bg-zinc-950/70">
+      <header className="app-header sticky top-0 z-40 flex items-center justify-between border-b border-zinc-200 bg-white pb-3 md:hidden dark:border-white/10 dark:bg-zinc-950">
         <div className="flex items-center gap-2">
           <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-amber-400 text-sm font-bold text-zinc-950">W</div>
           <span className="leading-tight">
@@ -131,7 +131,7 @@ export default function Layout() {
           initial={{ opacity: 0, y: 6 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.18 }}
-          className="mx-auto w-full max-w-5xl px-4 pb-28 pt-6 md:px-8 md:pb-16 md:pt-8"
+          className="page-pad mx-auto w-full max-w-5xl px-4 pt-6 md:px-8 md:pt-8"
         >
           <TtsNotice />
           <Outlet />
@@ -139,19 +139,19 @@ export default function Layout() {
       </div>
 
       {/* ── 移动端底部导航 ── */}
-      <nav className="fixed inset-x-0 bottom-0 z-40 flex justify-around border-t border-zinc-200 bg-white/90 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden dark:border-white/10 dark:bg-zinc-950/85">
+      <nav className="tab-bar fixed inset-x-0 bottom-0 z-40 flex justify-around border-t border-zinc-200 bg-white md:hidden dark:border-white/10 dark:bg-zinc-950">
         {NAV.map(({ to, label, icon: Icon, end }) => (
           <NavLink
             key={to}
             to={to}
             end={end}
             className={({ isActive }) =>
-              `flex flex-1 flex-col items-center gap-0.5 py-2.5 text-[10px] transition ${
+              `tab-link flex flex-1 flex-col items-center justify-center gap-1 px-0.5 text-center text-[11px] leading-tight transition ${
                 isActive ? 'text-amber-500 dark:text-amber-300' : 'text-zinc-400 dark:text-zinc-500'
               }`
             }
           >
-            <Icon size={19} />
+            <Icon size={22} />
             {label.replace(' Headlist', '')}
           </NavLink>
         ))}

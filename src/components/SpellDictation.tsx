@@ -125,7 +125,7 @@ export default function SpellDictation({ onExit }: { onExit: () => void }) {
   }, [q, result])
 
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-4 pb-10 pt-5">
+    <div className="drill-shell mx-auto flex min-h-dvh w-full max-w-xl flex-col">
       <div className="flex items-center justify-between">
         <button onClick={onExit} className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200">
           <X size={18} />

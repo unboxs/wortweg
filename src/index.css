@@ -10,12 +10,15 @@
 @layer base {
   html {
     -webkit-tap-highlight-color: transparent;
+    /* 与 body 同色，避免顶栏外的回弹露白边或纯黑 */
+    background-color: #f4f4f5;
   }
   html:not(.dark) {
     color-scheme: light;
   }
   html.dark {
     color-scheme: dark;
+    background-color: #09090b;
   }
   body {
     @apply bg-zinc-100 text-zinc-900 antialiased;
@@ -75,4 +78,96 @@
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+
+/* iPhone 主屏幕 PWA：viewport-fit=cover 后，安全区才有非零 inset。
+   这些规则放在 @layer 外，避免和 Tailwind 的 padding 工具类互相覆盖。 */
+
+.app-header {
+  padding-top: calc(0.75rem + env(safe-area-inset-top, 0px));
+  padding-left: max(1rem, env(safe-area-inset-left, 0px));
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
+}
+
+.tab-bar {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+.tab-link {
+  min-height: 4.5rem;
+}
+
+.page-pad {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.p-safe {
+  padding-top: max(1rem, env(safe-area-inset-top, 0px));
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
+  padding-bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+  padding-left: max(1rem, env(safe-area-inset-left, 0px));
+}
+
+.drill-shell {
+  padding-top: calc(1.25rem + env(safe-area-inset-top, 0px));
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
+  padding-bottom: max(2.5rem, env(safe-area-inset-bottom, 0px));
+  padding-left: max(1rem, env(safe-area-inset-left, 0px));
+}
+
+.toast-safe {
+  top: calc(1rem + env(safe-area-inset-top, 0px));
+  right: calc(1rem + env(safe-area-inset-right, 0px));
+}
+
+/* 上一词 / 下一词：手机上钉在视口底部，卡片区留出同等高度，避免被挡住。 */
+.word-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  border-top: 1px solid #e4e4e7;
+  background-color: #fafafa;
+  padding-top: 0.75rem;
+  padding-bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+  padding-left: max(1.25rem, env(safe-area-inset-left, 0px));
+  padding-right: max(1.25rem, env(safe-area-inset-right, 0px));
+}
+
+html.dark .word-nav {
+  border-top-color: rgb(255 255 255 / 0.1);
+  background-color: #0c0c0e;
+}
+
+.word-scroll {
+  padding-bottom: calc(8.5rem + max(1rem, env(safe-area-inset-bottom, 0px)));
+}
+
+@media (min-width: 768px) {
+  .page-pad {
+    padding-bottom: 4rem;
+  }
+  .word-nav,
+  html.dark .word-nav {
+    position: static;
+    z-index: auto;
+    border-top: 0;
+    background-color: transparent;
+    padding-top: 0;
+    padding-bottom: 2rem;
+  }
+  .word-scroll {
+    padding-bottom: 1.5rem;
+  }
 }

@@ -56,7 +56,7 @@ export default function WriteList() {
 
   if (!list)
     return (
-      <div className="flex min-h-dvh items-center justify-center p-4">
+      <div className="p-safe flex min-h-dvh items-center justify-center">
         <EmptyState title="列表不存在">
           <Link to="/lists" className="btn btn-ghost h-9">
             返回
@@ -67,7 +67,7 @@ export default function WriteList() {
 
   if (!list.writePending) {
     return (
-      <div className="flex min-h-dvh items-center justify-center p-4">
+      <div className="p-safe flex min-h-dvh items-center justify-center">
         <EmptyState title="这份列表已经抄过了" desc="冷却从抄写完成时开始算。">
           <Link to={`/lists/${list.id}`} className="btn btn-gold h-9">
             查看列表
@@ -115,7 +115,7 @@ export default function WriteList() {
   }
 
   return (
-    <div className="flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
+    <div className="safe-top safe-bottom flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
       <div className="px-5 pt-5">
         <div className="mx-auto flex max-w-2xl items-center gap-3">
           <button

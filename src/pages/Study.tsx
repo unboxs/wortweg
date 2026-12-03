@@ -278,7 +278,7 @@ export default function Study() {
   // ── 模式选择 ──
   if (!mode)
     return (
-      <div className="flex min-h-dvh items-center justify-center p-4">
+      <div className="p-safe flex min-h-dvh items-center justify-center">
         <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="w-full max-w-lg space-y-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2 text-lg font-bold tracking-tight">
@@ -396,7 +396,7 @@ export default function Study() {
   // ── 读完 ──
   if (finished)
     return (
-      <div className="flex min-h-dvh items-center justify-center p-4">
+      <div className="p-safe flex min-h-dvh items-center justify-center">
         <motion.div initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} className="card w-full max-w-md p-7 text-center">
           {mode === 'review' ? (
             <>
@@ -448,7 +448,7 @@ export default function Study() {
 
   // ── 学习流（教学 / 练习）──
   return (
-    <div className="flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
+    <div className="safe-top flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
       <div className="px-5 pt-5">
         <div className="mx-auto flex max-w-2xl items-center gap-3">
           <button onClick={() => setMode(null)} className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200">
@@ -492,11 +492,11 @@ export default function Study() {
         </div>
       ) : practice ? (
         <>
-          <div className="flex flex-1 items-center justify-center px-5 py-6">
+          <div className="word-scroll flex flex-1 items-center justify-center px-5 pt-6">
             <ExerciseCard key={`${idx}-${card.german}`} entry={card} ex={ex!} onSolved={() => { recordStudy(1); advance(true) }} />
           </div>
 
-          <div className="px-5 pb-8">
+          <div className="word-nav">
             <div className="mx-auto flex max-w-xl gap-3">
               <button onClick={() => (idx > 0 ? setIdx(idx - 1) : undefined)} disabled={idx === 0} className="btn btn-ghost h-12 flex-1 text-base">
                 上一词
@@ -514,7 +514,7 @@ export default function Study() {
       ) : (
         <>
           {/* 教学卡：看词 · 听音 · 释义延迟浮现 —— 不考试，先认识 */}
-          <div className="flex flex-1 items-center justify-center px-5 py-6">
+          <div className="word-scroll flex flex-1 items-center justify-center px-5 pt-6">
             <motion.div
               key={card.german}
               initial={{ opacity: 0, y: 14 }}
@@ -543,7 +543,7 @@ export default function Study() {
             </motion.div>
           </div>
 
-          <div className="px-5 pb-8">
+          <div className="word-nav">
             <div className="mx-auto flex max-w-xl gap-3">
               <button onClick={() => (idx > 0 ? setIdx(idx - 1) : undefined)} disabled={idx === 0} className="btn btn-ghost h-12 flex-1 text-base">
                 上一词
