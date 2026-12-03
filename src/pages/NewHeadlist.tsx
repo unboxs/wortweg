@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { lazy, Suspense, useMemo, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import {
@@ -34,6 +34,8 @@ import { normalizeDe } from '../lib/goldlist'
 import { BANK } from '../data/bank'
 import { SpeakButtons } from '../components/ui'
 import type { BankEntry } from '../types'
+
+const ImportedPicker = lazy(() => import('../components/ImportedPicker'))
 
 const CAT_ICONS: Record<string, LucideIcon> = {
   a1: Sprout,
@@ -71,7 +73,7 @@ const B1_FOCUS = ['alltag', 'arbeit', 'reisen', 'gesundheit', 'verben', 'meinung
 export default function NewHeadlist() {
   const [params] = useSearchParams()
   const from = params.get('from')
-  const [tab, setTab] = useState<'bank' | 'manual'>('bank')
+  const [tab, setTab] = useState<'bank' | 'imported' | 'manual'>('bank')
   return (
     <div className="mx-auto max-w-3xl">
       <PathBanner from={from} />
@@ -81,6 +83,7 @@ export default function NewHeadlist() {
           {(
             [
               ['bank', '内置词库'],
+              ['imported', '已导入'],
               ['manual', '手动 / 导入'],
             ] as const
           ).map(([k, label]) => (
@@ -96,7 +99,15 @@ export default function NewHeadlist() {
           ))}
         </div>
       </div>
-      {tab === 'bank' ? <BankPicker from={from} /> : <ManualInput />}
+      {tab === 'bank' ? (
+        <BankPicker from={from} />
+      ) : tab === 'imported' ? (
+        <Suspense fallback={<p className="text-sm text-zinc-400">正在打开已导入的牌组…</p>}>
+          <ImportedPicker />
+        </Suspense>
+      ) : (
+        <ManualInput />
+      )}
     </div>
   )
 }
@@ -346,7 +357,7 @@ function ManualInput() {
         </button>
       </div>
       <p className="text-xs text-zinc-400 dark:text-zinc-600">
-        粘贴后还要逐词抄写一遍，冷却才会开始。从别处复制的生词表（如 Anki 导出、课文词汇表）可以直接贴进来。
+        粘贴后还要逐词抄写一遍，冷却才会开始。完整的 Anki .apkg（含音频和图片）请用「已导入」，不要把整包贴在这里。
       </p>
     </div>
   )
