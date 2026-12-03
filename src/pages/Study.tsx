@@ -19,6 +19,7 @@ import { IpaLine } from '../components/IpaLine'
 import { Gloss } from '../components/Gloss'
 import { TtsNotice } from '../components/TtsNotice'
 import { ShadowRead } from '../components/ShadowRead'
+import { isShadowDialogOpen } from '../lib/shadow-session'
 import { Bar } from '../components/ui'
 import NumberTrainer from '../components/NumberTrainer'
 import MatchGame from '../components/MatchGame'
@@ -234,7 +235,7 @@ export default function Study() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (!card || finished || mode === 'numbers' || mode === 'match' || mode === 'spell') return
-      if (typingIn(e)) return
+      if (typingIn(e) || isShadowDialogOpen()) return
       if (e.key === 'ArrowRight') advance(false)
       else if (e.key === 'ArrowLeft') {
         if (idx > 0) setIdx(idx - 1)
@@ -530,16 +531,17 @@ export default function Study() {
                 <ExampleList examples={card.examples} fallback={card.example} deckId={card.sourceDeckId} />
                 <GrammarLine grammar={card.grammar} level={card.level} />
               </motion.div>
-              <div className="mt-7 flex items-center justify-center gap-3">
+              {/* 播放和跟读同一行。窄屏放不下时整颗换行，仍紧挨着播放。 */}
+              <div className="mt-7 flex flex-wrap items-center justify-center gap-2">
                 <button onClick={() => void speakEntry(card)} className="btn btn-gold h-11 w-11 rounded-full px-0" title={card.audioName ? '牌组原声' : '朗读'} aria-label={card.audioName ? '牌组原声' : '朗读'}>
                   <Volume2 size={18} />
                 </button>
                 <button onClick={() => void speakEntry(card, settings.slowRate)} className="btn btn-ghost h-11 w-11 rounded-full px-0" title={card.audioName ? '牌组原声慢放' : '慢速朗读'} aria-label={card.audioName ? '牌组原声慢放' : '慢速朗读'}>
                   <Turtle size={17} />
                 </button>
+                <ShadowRead text={card.german} sourceDeckId={card.sourceDeckId} audioName={card.audioName} />
               </div>
               <TtsNotice text={card.german} />
-              <ShadowRead text={card.german} sourceDeckId={card.sourceDeckId} audioName={card.audioName} />
             </motion.div>
           </div>
 
@@ -553,7 +555,7 @@ export default function Study() {
               </button>
             </div>
             <p className="mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-              看词 · 听音（先常速，再慢速；有例句原声就接着播）· 跟读 · 走到下一个。觉得记住了，再切到「练习」（<span className="kbd">S</span> 朗读
+              看词 · 听音（先常速，再慢速；有例句原声就接着播）· 播放旁边的跟读 · 走到下一个。觉得记住了，再切到「练习」（<span className="kbd">S</span> 朗读
               <span className="kbd ml-1">D</span> 慢速）
             </p>
           </div>

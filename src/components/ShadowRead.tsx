@@ -1,7 +1,22 @@
-import { useEffect, useRef, useState } from 'react'
-import { Mic } from 'lucide-react'
+import { useEffect, useId, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
+import { AnimatePresence, motion } from 'framer-motion'
+import { Mic, Volume2, X } from 'lucide-react'
 import { useSpeech } from '../hooks/useSpeech'
-import { shadowMatch } from '../lib/shadow'
+import {
+  SHADOW_RECORD_MS,
+  applyRecognitionConfig,
+  captureRoute,
+  classifyRecogError,
+  emptyRecordingNote,
+  initialShadowPhase,
+  phaseAfterTranscript,
+  phaseForMediaError,
+  setShadowDialogOpen,
+  shadowPanel,
+  stoppedNote,
+  type ShadowPhase,
+} from '../lib/shadow-session'
 
 interface Recog extends EventTarget {
   lang: string
@@ -15,18 +30,25 @@ interface Recog extends EventTarget {
   onend: (() => void) | null
 }
 
-function createRecog(): Recog | null {
+function recognitionCtor(): (new () => Recog) | null {
   const w = window as unknown as {
     SpeechRecognition?: new () => Recog
     webkitSpeechRecognition?: new () => Recog
   }
-  const Ctor = w.SpeechRecognition ?? w.webkitSpeechRecognition
-  return Ctor ? new Ctor() : null
+  return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null
+}
+
+function canRecordAudio(): boolean {
+  return typeof navigator.mediaDevices?.getUserMedia === 'function' && typeof MediaRecorder !== 'undefined'
+}
+
+function deviceSupport() {
+  return { canRecognize: Boolean(recognitionCtor()), canRecord: canRecordAudio() }
 }
 
 /**
- * 跟读：先听示范，再让学习者开口。
- * 优先用浏览器语音识别；没有识别时尽量录音回放；两者都没有就说明原因，仍可自己跟读。
+ * 跟读按钮：和播放放在同一组。点开是弹层，里面先给提示，再聆听。
+ * 识别语言由 applyRecognitionConfig 写成 de-DE。结果只供参考。
  */
 export function ShadowRead({
   text,
@@ -37,139 +59,357 @@ export function ShadowRead({
   sourceDeckId?: string
   audioName?: string
 }) {
-  const { speakEntry } = useSpeech()
-  const [phase, setPhase] = useState<'idle' | 'model' | 'you' | 'hearing' | 'done'>('idle')
-  const [note, setNote] = useState('')
+  const { speakEntry, stop } = useSpeech()
+  const titleId = useId()
+  const [open, setOpen] = useState(false)
+  const [phase, setPhase] = useState<ShadowPhase>(() => {
+    const support = deviceSupport()
+    return initialShadowPhase(support.canRecognize, support.canRecord)
+  })
+  const [heard, setHeard] = useState('')
+  const [notice, setNotice] = useState('')
   const [audioUrl, setAudioUrl] = useState<string | null>(null)
+  const session = useRef(0)
   const recogRef = useRef<Recog | null>(null)
+  const recRef = useRef<MediaRecorder | null>(null)
   const urlRef = useRef<string | null>(null)
+  const dialogRef = useRef<HTMLDivElement>(null)
+
+  const releaseUrl = () => {
+    if (urlRef.current) URL.revokeObjectURL(urlRef.current)
+    urlRef.current = null
+  }
+
+  const beginSession = () => {
+    session.current += 1
+    try {
+      recogRef.current?.abort()
+    } catch {
+      /* 还没 start */
+    }
+    recogRef.current = null
+    const rec = recRef.current
+    recRef.current = null
+    if (rec && rec.state === 'recording') {
+      try {
+        rec.stop()
+      } catch {
+        /* 已经停了 */
+      }
+    }
+    return session.current
+  }
 
   useEffect(() => {
-    setPhase('idle')
-    setNote('')
+    releaseUrl()
     setAudioUrl(null)
-    recogRef.current?.abort()
-    if (urlRef.current) URL.revokeObjectURL(urlRef.current)
-    urlRef.current = null
+    setHeard('')
+    setNotice('')
+    setOpen(false)
+    const support = deviceSupport()
+    setPhase(initialShadowPhase(support.canRecognize, support.canRecord))
+    beginSession()
+    return () => {
+      beginSession()
+      releaseUrl()
+    }
+    // 换词时收起弹层并停掉上一轮聆听。
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [text])
 
-  useEffect(
-    () => () => {
-      recogRef.current?.abort()
-      if (urlRef.current) URL.revokeObjectURL(urlRef.current)
-    },
-    [],
-  )
+  useEffect(() => {
+    setShadowDialogOpen(open)
+    if (!open) return
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return
+      event.preventDefault()
+      beginSession()
+      setOpen(false)
+    }
+    window.addEventListener('keydown', onKey)
+    const previousOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    dialogRef.current?.focus()
+    return () => {
+      setShadowDialogOpen(false)
+      window.removeEventListener('keydown', onKey)
+      document.body.style.overflow = previousOverflow
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [open])
 
-  const selfDone = () => {
-    recogRef.current?.abort()
-    setPhase('done')
-    setNote('这一轮跟读结束。浏览器没有采到可打分的声音，自己比着刚才的读音听辨即可。')
+  const support = deviceSupport()
+  const view = shadowPanel(phase, { heard, canRecognize: support.canRecognize, canRecord: support.canRecord })
+
+  const close = () => {
+    beginSession()
+    setOpen(false)
   }
 
-  const start = async () => {
-    recogRef.current?.abort()
-    if (urlRef.current) URL.revokeObjectURL(urlRef.current)
-    urlRef.current = null
+  const openPopup = () => {
+    beginSession()
+    const next = deviceSupport()
+    releaseUrl()
     setAudioUrl(null)
-    setNote('')
-    setPhase('model')
-    await speakEntry({ german: text, sourceDeckId, audioName })
-    setPhase('you')
+    setHeard('')
+    setNotice('')
+    setPhase(initialShadowPhase(next.canRecognize, next.canRecord))
+    setOpen(true)
+  }
 
-    const recog = createRecog()
-    if (recog) {
-      recog.lang = 'de-DE'
-      recog.interimResults = false
-      recog.continuous = false
-      recog.maxAlternatives = 1
-      let heard = ''
-      recog.onresult = (ev) => {
-        heard = ev.results?.[0]?.[0]?.transcript ?? ''
-      }
-      recog.onerror = (ev) => {
-        if (ev.error === 'not-allowed' || ev.error === 'service-not-allowed') {
-          setNote('浏览器拦住了麦克风。请再听一遍，自己跟着读，读完点「我读完了」。')
-        } else if (ev.error !== 'aborted') {
-          setNote('这次没有听清。再听一遍，然后跟着读。')
-        }
-        setPhase('you')
-      }
-      recog.onend = () => {
-        if (!heard) {
-          setPhase((current) => (current === 'hearing' ? 'you' : current))
-          setNote((prev) => prev || '没有听到内容。再听一遍跟着读，或点「我读完了」。')
-          return
-        }
-        if (shadowMatch(text, heard)) setNote(`听到了「${heard}」。和这个词比较接近。`)
-        else setNote(`听到了「${heard}」。听起来还不太像，再听一遍跟着读。`)
-        setPhase('done')
-      }
-      recogRef.current = recog
-      setPhase('hearing')
-      setNote('请跟着读。识别只在这台浏览器里进行，不会上传。')
-      try {
-        recog.start()
-      } catch {
-        setNote('这个浏览器没法开始语音识别。请自己跟着读，读完点「我读完了」。')
-        setPhase('you')
-      }
+  const replay = () => {
+    void speakEntry({ german: text, sourceDeckId, audioName })
+  }
+
+  const startRecognition = () => {
+    stop()
+    const id = beginSession()
+    releaseUrl()
+    setAudioUrl(null)
+    setHeard('')
+    setNotice('')
+    const Ctor = recognitionCtor()
+    if (!Ctor) {
+      setPhase(canRecordAudio() ? 'unsupported' : 'unavailable')
       return
     }
-
-    if (navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined') {
-      try {
-        const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
-        const rec = new MediaRecorder(stream)
-        const chunks: Blob[] = []
-        rec.ondataavailable = (e) => {
-          if (e.data.size) chunks.push(e.data)
-        }
-        rec.onstop = () => {
-          stream.getTracks().forEach((t) => t.stop())
-          const url = URL.createObjectURL(new Blob(chunks, { type: rec.mimeType || 'audio/webm' }))
-          urlRef.current = url
-          setAudioUrl(url)
-          setNote('这个浏览器不能给跟读打分，但录下了你的声音。放一遍，和刚才的读音比一比。录音不会上传。')
-          setPhase('done')
-        }
-        setPhase('hearing')
-        setNote('请跟着读。正在录音，大约三秒，不会上传。')
-        rec.start()
-        window.setTimeout(() => {
-          if (rec.state === 'recording') rec.stop()
-        }, 3500)
-        return
-      } catch {
-        setNote('这个浏览器不能采集语音。请再听一遍，自己跟着读，读完点「我读完了」。')
-        setPhase('you')
-        return
-      }
+    const recog = new Ctor()
+    applyRecognitionConfig(recog)
+    recogRef.current = recog
+    let transcript = ''
+    let settled = false
+    const settle = (next: ShadowPhase, heardText = '') => {
+      if (settled || session.current !== id) return
+      settled = true
+      setHeard(heardText)
+      setPhase(next)
     }
-
-    setNote('这个浏览器不能采集语音。请再听一遍，自己跟着读，读完点「我读完了」。')
-    setPhase('you')
+    recog.onresult = (ev) => {
+      transcript = ev.results?.[0]?.[0]?.transcript ?? ''
+    }
+    recog.onerror = (ev) => {
+      const kind = classifyRecogError(ev.error)
+      if (kind === 'aborted') return
+      if (kind === 'denied') settle('denied')
+      else if (kind === 'empty') settle('empty')
+      else settle('unclear')
+    }
+    recog.onend = () => {
+      if (session.current !== id || settled) return
+      const next = phaseAfterTranscript(text, transcript)
+      settle(next, next === 'empty' ? '' : transcript.trim())
+    }
+    setPhase('listening')
+    try {
+      recog.start()
+    } catch {
+      settle(canRecordAudio() ? 'unsupported' : 'unavailable')
+    }
   }
 
+  const startRecording = async () => {
+    stop()
+    const id = beginSession()
+    releaseUrl()
+    setAudioUrl(null)
+    setHeard('')
+    setNotice('')
+    if (!canRecordAudio()) {
+      setPhase('unavailable')
+      return
+    }
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+      if (session.current !== id) {
+        stream.getTracks().forEach((track) => track.stop())
+        return
+      }
+      const rec = new MediaRecorder(stream)
+      recRef.current = rec
+      const chunks: Blob[] = []
+      rec.ondataavailable = (event) => {
+        if (event.data.size) chunks.push(event.data)
+      }
+      rec.onstop = () => {
+        stream.getTracks().forEach((track) => track.stop())
+        if (session.current !== id) return
+        recRef.current = null
+        const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' })
+        if (!blob.size) {
+          setNotice(emptyRecordingNote())
+          setPhase(canRecordAudio() ? 'unsupported' : 'unavailable')
+          return
+        }
+        const url = URL.createObjectURL(blob)
+        urlRef.current = url
+        setAudioUrl(url)
+        setNotice('')
+        setPhase('recorded')
+      }
+      setPhase('recording')
+      rec.start()
+      window.setTimeout(() => {
+        if (session.current === id && rec.state === 'recording') rec.stop()
+      }, SHADOW_RECORD_MS)
+    } catch (err) {
+      if (session.current !== id) return
+      const name = err instanceof DOMException ? err.name : ''
+      setPhase(phaseForMediaError(name))
+    }
+  }
+
+  const stopCapture = () => {
+    if (phase === 'recording') {
+      const rec = recRef.current
+      if (rec && rec.state === 'recording') rec.stop()
+      return
+    }
+    beginSession()
+    setHeard('')
+    setNotice(stoppedNote())
+    setPhase('ready')
+  }
+
+  const onPrimary = () => {
+    if (view.primary === 'stop') {
+      stopCapture()
+      return
+    }
+    if (view.primary === 'record') {
+      void startRecording()
+      return
+    }
+    if (view.primary === 'done') {
+      setNotice('')
+      setPhase('self')
+      return
+    }
+    if (view.primary === 'listen' || view.primary === 'retry') {
+      const route = captureRoute(Boolean(recognitionCtor()), canRecordAudio())
+      if (route === 'recognize') startRecognition()
+      else if (route === 'record') void startRecording()
+      else setPhase('unavailable')
+    }
+  }
+
+  const primaryClass = view.primary === 'stop' ? 'btn btn-ghost h-11 w-full' : 'btn btn-gold h-11 w-full'
+
   return (
-    <div className="mx-auto mt-8 w-full max-w-md rounded-2xl border border-zinc-200 p-4 text-left dark:border-white/10">
-      <div className="flex items-center gap-2 text-sm font-semibold">
-        <Mic size={15} className="text-amber-500 dark:text-amber-300" />
+    <>
+      <button
+        type="button"
+        className={`btn h-11 shrink-0 gap-1.5 rounded-full px-3.5 ${
+          open
+            ? 'border border-amber-400/70 bg-amber-400/15 text-amber-800 dark:text-amber-100'
+            : 'btn-ghost'
+        }`}
+        aria-haspopup="dialog"
+        aria-expanded={open}
+        onClick={openPopup}
+      >
+        <Mic size={17} />
         跟读
-      </div>
-      <p className="mt-1 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">先听示范，再自己读一遍。</p>
-      <div className="mt-3 flex flex-wrap items-center gap-2">
-        <button type="button" className="btn btn-gold h-9" onClick={() => void start()} disabled={phase === 'model' || phase === 'hearing'}>
-          {phase === 'model' ? '正在朗读…' : phase === 'hearing' ? '请跟着读…' : '开始跟读'}
-        </button>
-        {phase === 'you' && (
-          <button type="button" className="btn btn-ghost h-9" onClick={selfDone}>
-            我读完了
-          </button>
-        )}
-      </div>
-      {note && <p className="mt-3 text-sm leading-relaxed text-zinc-900 dark:text-zinc-50">{note}</p>}
-      {audioUrl && <audio className="mt-3 w-full" src={audioUrl} controls />}
+      </button>
+      {createPortal(
+        <AnimatePresence>
+          {open && (
+            <motion.div
+              className="shadow-sheet-backdrop"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onClick={close}
+            >
+              <motion.div
+                ref={dialogRef}
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby={titleId}
+                tabIndex={-1}
+                className="shadow-sheet bg-white text-zinc-900 outline-none dark:bg-zinc-900 dark:text-zinc-100"
+                initial={{ y: 28, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                exit={{ y: 24, opacity: 0 }}
+                transition={{ type: 'spring', stiffness: 420, damping: 34 }}
+                onClick={(event) => event.stopPropagation()}
+              >
+                <div className="shadow-grab sm:hidden" aria-hidden />
+                <div className="flex shrink-0 items-start justify-between gap-3">
+                  <p className="text-xs font-semibold tracking-wide text-amber-700 dark:text-amber-300">跟读</p>
+                  <button
+                    type="button"
+                    onClick={close}
+                    className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-lg text-zinc-400 hover:bg-zinc-100 dark:hover:bg-white/10"
+                    aria-label="关闭"
+                  >
+                    <X size={16} />
+                  </button>
+                </div>
+                <div className="shadow-sheet-body">
+                  <div aria-live="polite">
+                    <h2 id={titleId} className="text-lg font-semibold tracking-tight">
+                      {view.title}
+                    </h2>
+                    <p lang="de" className="mt-3 px-1 text-3xl font-bold tracking-tight wrap-break-word">
+                      {text}
+                    </p>
+                    {view.listening && <ListeningMark />}
+                    {view.hints.length > 0 && (
+                      <ul className="mt-4 space-y-2 text-left text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                        {view.hints.map((hint) => (
+                          <li key={hint} className="flex gap-2">
+                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" />
+                            <span>{hint}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                    {view.message && (
+                      <p className="mt-3 text-left text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{view.message}</p>
+                    )}
+                    {notice && <p className="mt-3 text-left text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">{notice}</p>}
+                    {view.heardLine && (
+                      <div className="mt-4 rounded-2xl bg-amber-400/15 px-4 py-3 text-left">
+                        {view.heardNote && (
+                          <p className="text-[11px] font-medium text-amber-800 dark:text-amber-200">{view.heardNote}</p>
+                        )}
+                        <p className="mt-1 text-base font-semibold text-zinc-900 dark:text-zinc-50">{view.heardLine}</p>
+                      </div>
+                    )}
+                    {view.showAudio && audioUrl && <audio className="mt-4 w-full" src={audioUrl} controls />}
+                  </div>
+                </div>
+                <div className="mt-5 flex shrink-0 flex-col gap-2">
+                  {view.primaryLabel && view.primary && (
+                    <button type="button" className={primaryClass} onClick={onPrimary}>
+                      {view.listening && <Mic size={16} />}
+                      {view.primaryLabel}
+                    </button>
+                  )}
+                  {view.showReplay && (
+                    <button type="button" className="btn btn-ghost h-11 w-full" onClick={replay}>
+                      <Volume2 size={16} /> 再听一遍
+                    </button>
+                  )}
+                </div>
+              </motion.div>
+            </motion.div>
+          )}
+        </AnimatePresence>,
+        document.body,
+      )}
+    </>
+  )
+}
+
+function ListeningMark() {
+  return (
+    <div className="relative mx-auto mt-5 flex h-24 w-24 items-center justify-center" aria-hidden>
+      <span className="shadow-ring" />
+      <span className="shadow-ring shadow-ring-late" />
+      <span className="relative flex h-14 w-14 items-center justify-center rounded-full bg-amber-400 text-zinc-950 shadow-[0_0_24px_-6px_var(--color-amber-500)]">
+        <Mic size={26} />
+      </span>
     </div>
   )
 }

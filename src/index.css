@@ -251,3 +251,92 @@ html.dark .copy-shell {
     overflow: visible;
   }
 }
+
+/* 跟读弹层：手机从底部升起，桌面居中。盖住学习页底栏。 */
+.shadow-sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgb(9 9 11 / 0.55);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+.shadow-sheet {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 28rem;
+  max-height: min(92dvh, 40rem);
+  overflow: hidden;
+  border-top-left-radius: 1.75rem;
+  border-top-right-radius: 1.75rem;
+  padding: 0.75rem 1.25rem max(1.25rem, env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 -16px 48px rgb(0 0 0 / 0.18);
+}
+
+.shadow-sheet-body {
+  min-height: 0;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.shadow-grab {
+  width: 2.5rem;
+  height: 0.25rem;
+  margin: 0.15rem auto 0.85rem;
+  border-radius: 9999px;
+  background: rgb(161 161 170 / 0.7);
+}
+
+html.dark .shadow-grab {
+  background: rgb(255 255 255 / 0.2);
+}
+
+.shadow-ring {
+  position: absolute;
+  inset: 0.35rem;
+  border-radius: 9999px;
+  border: 2px solid rgb(251 191 36 / 0.75);
+  animation: shadow-ping 1.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.shadow-ring-late {
+  animation-delay: 0.55s;
+}
+
+@keyframes shadow-ping {
+  0% {
+    transform: scale(0.72);
+    opacity: 0.75;
+  }
+  80%,
+  100% {
+    transform: scale(1.28);
+    opacity: 0;
+  }
+}
+
+@media (min-width: 640px) {
+  .shadow-sheet-backdrop {
+    align-items: center;
+    padding: 1.5rem;
+  }
+
+  .shadow-sheet {
+    border-radius: 1.75rem;
+    padding-bottom: 1.25rem;
+    box-shadow: 0 24px 80px rgb(0 0 0 / 0.28);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shadow-ring {
+    animation: none;
+    opacity: 0.45;
+    transform: scale(1);
+  }
+}
