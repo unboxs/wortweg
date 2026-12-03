@@ -2,11 +2,12 @@ import { useState } from 'react'
 import { Download, Trash2 } from 'lucide-react'
 import ApkgImporter from './ApkgImporter'
 import { Modal, SectionTitle } from './ui'
-import { useImportedDecks, notifyApkgChanged } from '../hooks/useImportedDecks'
+import { forgetImportedDeck, getImportedDecks, reloadImportedDecks, restoreImportedDecks, useImportedDecks } from '../hooks/useImportedDecks'
 import { exportDeckArchive, FULL_EXPORT_WARN_BYTES } from '../lib/apkg/backup'
 import { formatBytes } from '../lib/apkg/format'
 import { FULL_EXPORT_FAILED, FULL_EXPORT_WARN } from '../lib/apkg/messages'
 import { revokeDeckObjectUrls } from '../lib/apkg/playback'
+import { commitDeckRemoval } from '../lib/apkg/remove-deck'
 import { deleteDeck } from '../lib/apkg/storage'
 import type { DeckRecord } from '../lib/apkg/types'
 
@@ -22,9 +23,35 @@ function downloadBlob(filename: string, blob: Blob) {
 export default function AnkiPanel() {
   const { decks } = useImportedDecks()
   const [pendingDelete, setPendingDelete] = useState<DeckRecord | null>(null)
+  const [removing, setRemoving] = useState(false)
+  const [removeError, setRemoveError] = useState<string | null>(null)
+  const [notice, setNotice] = useState<string | null>(null)
   const [pendingExport, setPendingExport] = useState<DeckRecord | null>(null)
   const [exportingId, setExportingId] = useState<string | null>(null)
   const [exportMsg, setExportMsg] = useState<string | null>(null)
+
+  const confirmRemove = async () => {
+    const deck = pendingDelete
+    if (!deck || removing) return
+    setRemoving(true)
+    setRemoveError(null)
+    setNotice(null)
+    const result = await commitDeckRemoval(deck, {
+      deleteDeck,
+      forget: forgetImportedDeck,
+      restore: restoreImportedDecks,
+      current: getImportedDecks,
+      reload: reloadImportedDecks,
+    })
+    setRemoving(false)
+    if (result.ok) {
+      revokeDeckObjectUrls(deck.id)
+      setNotice(result.message)
+      setPendingDelete(null)
+      return
+    }
+    setRemoveError(result.message)
+  }
 
   const runExport = async (deck: DeckRecord) => {
     setExportingId(deck.id)
@@ -77,7 +104,14 @@ export default function AnkiPanel() {
                   >
                     <Download size={14} /> {exportingId === deck.id ? '正在导出…' : '导出牌组包'}
                   </button>
-                  <button className="btn btn-danger h-9" onClick={() => setPendingDelete(deck)}>
+                  <button
+                    type="button"
+                    className="btn btn-danger h-9"
+                    onClick={() => {
+                      setRemoveError(null)
+                      setPendingDelete(deck)
+                    }}
+                  >
                     <Trash2 size={14} /> 移除
                   </button>
                 </div>
@@ -85,36 +119,39 @@ export default function AnkiPanel() {
             ))}
           </ul>
         )}
+        {notice && (
+          <p role="status" className="rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 text-xs leading-relaxed text-emerald-800 dark:text-emerald-100">
+            {notice}
+          </p>
+        )}
+        {removeError && !pendingDelete && (
+          <p role="alert" className="rounded-xl border border-red-300 bg-red-50 px-3 py-2 text-xs leading-relaxed text-red-700 dark:border-red-500/40 dark:bg-red-500/10 dark:text-red-200">
+            {removeError}
+          </p>
+        )}
         {exportMsg && <p className="text-xs leading-relaxed text-amber-700 dark:text-amber-200">{exportMsg}</p>}
       </div>
 
       <Modal
         open={!!pendingDelete}
         title="移除这套牌组？"
-        onClose={() => setPendingDelete(null)}
+        onClose={() => {
+          if (removing) return
+          setPendingDelete(null)
+        }}
         footer={
           <>
-            <button className="btn btn-ghost h-9" onClick={() => setPendingDelete(null)}>
+            <button type="button" className="btn btn-ghost h-9" disabled={removing} onClick={() => setPendingDelete(null)}>
               取消
             </button>
-            <button
-              className="btn btn-danger h-9"
-              onClick={() => {
-                const deck = pendingDelete
-                if (!deck) return
-                void deleteDeck(deck.id).then(() => {
-                  revokeDeckObjectUrls(deck.id)
-                  notifyApkgChanged()
-                  setPendingDelete(null)
-                })
-              }}
-            >
-              移除
+            <button type="button" className="btn btn-danger h-9" disabled={removing} onClick={() => void confirmRemove()}>
+              {removing ? '正在移除…' : '移除'}
             </button>
           </>
         }
       >
         「{pendingDelete?.name}」的词条、音频和图片会从这台浏览器删掉。已经放进 Headlist 的文字会留下，但原声和图片会失效。
+        {removeError && <p className="mt-3 text-xs leading-relaxed text-red-600 dark:text-red-300">{removeError}</p>}
       </Modal>
 
       <Modal

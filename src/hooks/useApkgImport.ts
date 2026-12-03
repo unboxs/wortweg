@@ -1,12 +1,18 @@
 import { useEffect, useRef, useState } from 'react'
 import { importApkgFile, type ImportProgress, type ImportResult } from '../lib/apkg/import-run'
-import { notifyApkgChanged } from './useImportedDecks'
+import { notifyApkgChanged, useImportedDecks } from './useImportedDecks'
 
 export function useApkgImport() {
+  const { removalEpoch } = useImportedDecks()
   const [busy, setBusy] = useState(false)
   const [progress, setProgress] = useState<ImportProgress | null>(null)
   const [result, setResult] = useState<ImportResult | null>(null)
+  const [seenRemoval, setSeenRemoval] = useState(removalEpoch)
   const abortRef = useRef<AbortController | null>(null)
+  if (seenRemoval !== removalEpoch) {
+    setSeenRemoval(removalEpoch)
+    setResult(null)
+  }
 
   useEffect(() => {
     if (!busy) return

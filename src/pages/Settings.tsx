@@ -1,7 +1,8 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { Download, FileUp, Moon, Sun, Trash2, Volume2 } from 'lucide-react'
 import { useStore, exportMasteredCSV } from '../store'
-import { BACKUP_MEDIA_NOTE } from '../lib/apkg/messages'
+import { BACKUP_MEDIA_NOTE, CLEAR_IMPORTED_FAILED_MESSAGE } from '../lib/apkg/messages'
+import { forgetAllImported, reloadImportedDecks } from '../hooks/useImportedDecks'
 import { revokeAllObjectUrls } from '../lib/apkg/playback'
 
 const AnkiPanel = lazy(() => import('../components/AnkiPanel'))
@@ -71,6 +72,7 @@ export default function Settings() {
   const fileRef = useRef<HTMLInputElement>(null)
   const [importMsg, setImportMsg] = useState<string | null>(null)
   const [confirmReset, setConfirmReset] = useState(false)
+  const [resetError, setResetError] = useState<string | null>(null)
   const masteredCount = lists.flatMap((l) => l.entries).filter((e) => e.mastered).length
 
   const onFile = async (f: File) => {
@@ -355,6 +357,11 @@ export default function Settings() {
             />
           </div>
           {importMsg && <p className="text-xs text-amber-600 dark:text-amber-300">{importMsg}</p>}
+          {resetError && (
+            <p role="alert" className="text-xs leading-relaxed text-red-600 dark:text-red-300">
+              {resetError}
+            </p>
+          )}
           <div className="flex items-center justify-between border-t border-zinc-100 pt-3 dark:border-white/5">
             <span className="text-xs text-zinc-400 dark:text-zinc-500">危险区</span>
             <button className="btn btn-danger h-9" onClick={() => setConfirmReset(true)}>
@@ -394,11 +401,22 @@ export default function Settings() {
             <button
               className="btn btn-danger h-9"
               onClick={() => {
-                void import('../lib/apkg/storage').then(({ clearAllImported }) => clearAllImported()).finally(() => {
-                  revokeAllObjectUrls()
-                  resetAll()
-                  setConfirmReset(false)
-                })
+                setResetError(null)
+                void (async () => {
+                  try {
+                    const { clearAllImported } = await import('../lib/apkg/storage')
+                    await clearAllImported()
+                    forgetAllImported()
+                    await reloadImportedDecks()
+                  } catch {
+                    setResetError(CLEAR_IMPORTED_FAILED_MESSAGE)
+                    await reloadImportedDecks()
+                  } finally {
+                    revokeAllObjectUrls()
+                    resetAll()
+                    setConfirmReset(false)
+                  }
+                })()
               }}
             >
               确认清空

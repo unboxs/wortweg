@@ -28,8 +28,14 @@ export default function ImportedPicker() {
   const deck = decks.find((item) => item.id === deckId) ?? null
 
   useEffect(() => {
-    if (!deckId && decks[0]) setDeckId(decks[0].id)
-  }, [deckId, decks])
+    if (!ready) return
+    if (deckId && decks.some((item) => item.id === deckId)) return
+    const next = decks[0]?.id ?? null
+    if (next !== deckId) setDeckId(next)
+    setNotes((prev) => (prev.length === 0 ? prev : []))
+    setPicked((prev) => (prev.length === 0 ? prev : []))
+    setLevel(null)
+  }, [ready, decks, deckId])
 
   useEffect(() => {
     if (!deckId) {
@@ -50,7 +56,10 @@ export default function ImportedPicker() {
     }
   }, [deckId])
 
-  const orderedNotes = useMemo(() => notesInDeckOrder(notes, deck?.guids ?? []), [notes, deck])
+  const orderedNotes = useMemo(
+    () => (deck ? notesInDeckOrder(notes.filter((note) => note.deckId === deck.id), deck.guids) : []),
+    [notes, deck],
+  )
   const used = useMemo(() => new Set(lists.flatMap((list) => list.entries.map((entry) => normalizeDe(entry.german)))), [lists])
   const q = query.trim().toLowerCase()
   const filtered = useMemo(() => {

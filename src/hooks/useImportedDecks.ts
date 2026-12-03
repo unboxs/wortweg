@@ -1,31 +1,42 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useEffect, useSyncExternalStore } from 'react'
+import { createDeckCatalog } from '../lib/apkg/deck-catalog'
 import { listDecks } from '../lib/apkg/storage'
-import type { DeckRecord } from '../lib/apkg/types'
 
-const EVENT = 'wortweg-apkg-changed'
+const catalog = createDeckCatalog(() => listDecks())
 
 export function notifyApkgChanged() {
-  window.dispatchEvent(new Event(EVENT))
+  void catalog.reload()
+}
+
+export function forgetImportedDeck(deckId: string) {
+  catalog.forget(deckId)
+}
+
+export function forgetAllImported() {
+  catalog.forgetAll()
+}
+
+export function restoreImportedDecks(decks: Parameters<typeof catalog.replace>[0]) {
+  catalog.replace(decks)
+}
+
+export function getImportedDecks() {
+  return catalog.getSnapshot().decks
+}
+
+export function reloadImportedDecks() {
+  return catalog.reload()
 }
 
 export function useImportedDecks() {
-  const [decks, setDecks] = useState<DeckRecord[]>([])
-  const [ready, setReady] = useState(false)
-  const reload = useCallback(async () => {
-    try {
-      setDecks(await listDecks())
-    } catch {
-      setDecks([])
-    }
-    setReady(true)
-  }, [])
+  const snapshot = useSyncExternalStore(catalog.subscribe, catalog.getSnapshot, catalog.getSnapshot)
   useEffect(() => {
-    void reload()
-    const onChange = () => {
-      void reload()
-    }
-    window.addEventListener(EVENT, onChange)
-    return () => window.removeEventListener(EVENT, onChange)
-  }, [reload])
-  return { decks, ready, reload }
+    if (!snapshot.ready) void catalog.reload()
+  }, [snapshot.ready])
+  return {
+    decks: snapshot.decks,
+    ready: snapshot.ready,
+    removalEpoch: snapshot.removalEpoch,
+    reload: reloadImportedDecks,
+  }
 }

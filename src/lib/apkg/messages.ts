@@ -28,3 +28,12 @@ export const FULL_EXPORT_FAILED =
   '完整包导出失败，音频和图片没有导出。文字备份仍然可用，原来的 .apkg 也还在你的电脑上。'
 
 export const ARCHIVE_INCOMPLETE_NOTE = '这个包只包含当时已经保存在本机的媒体。缺的音频和图片不会被说成已经导出。'
+
+export function removalSuccessMessage(name: string): string {
+  return `已移除「${name}」。这套牌组的词条、音频和图片已从这台浏览器删除。已经放进 Headlist 的文字还会留下，但原声和图片会失效。`
+}
+
+export const REMOVAL_FAILED_MESSAGE =
+  '移除失败，这套牌组还在这台浏览器里。页面没有把它算作已删除。请再试一次。'
+
+export const CLEAR_IMPORTED_FAILED_MESSAGE = '清空导入的牌组失败，这些牌组可能还在。请再试一次。'
