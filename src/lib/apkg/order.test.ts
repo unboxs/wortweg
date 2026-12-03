@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { notesInDeckOrder, takeInDeckOrder } from './order'
+import { guidsInDeckOrder, notesInDeckOrder, takeInDeckOrder } from './order'
 
 const notes = [
   { guid: 'b', german: 'B' },
@@ -18,5 +18,9 @@ describe('imported deck order', () => {
     expect(takeInDeckOrder(notes, ['c', 'a', 'b'], 2).map((note) => note.guid)).toEqual(['c', 'a'])
     expect(takeInDeckOrder(notes, ['c', 'a', 'b'], 2, 'a').map((note) => note.guid)).toEqual(['b', 'z'])
     expect(takeInDeckOrder(notes, ['c', 'a', 'b'], 2, 'z').map((note) => note.guid)).toEqual(['c', 'a'])
+  })
+
+  it('keeps a saved guid list ahead of a scrambled note array', () => {
+    expect(guidsInDeckOrder(['c', 'a', 'missing', 'b'], notes)).toEqual(['c', 'a', 'b', 'z'])
   })
 })

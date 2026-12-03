@@ -9,7 +9,7 @@ import { mapNote } from './map'
 import type { RawNote } from './types'
 import { QUOTA_MESSAGE } from './messages'
 import { importApkgFile } from './import-run'
-import { openApkg } from './parse'
+import { openApkg, readNotes } from './parse'
 import { isQuotaError } from './quota'
 import { clearAllImported, getMediaBlob, listDecks, listNotes } from './storage'
 
@@ -212,6 +212,34 @@ describe('mapNote', () => {
 })
 
 describe('parse and import', () => {
+  it('keeps the package card order (due, template, card id), not note-id order', () => {
+    const db = new SQL.Database()
+    db.run(`
+      CREATE TABLE notes (
+        id integer primary key, guid text, mid integer, mod integer, usn integer,
+        tags text, flds text, sfld text, csum integer, flags integer, data text
+      );
+      CREATE TABLE cards (
+        id integer primary key, nid integer, did integer, ord integer, mod integer, usn integer,
+        type integer, queue integer, due integer, ivl integer, factor integer, reps integer,
+        lapses integer, left integer, odue integer, odid integer, flags integer, data text
+      );
+    `)
+    insertNote(db, 1, 'first-note', 1, ['先写的', '一'].join('\x1f'))
+    insertNote(db, 2, 'second-note', 1, ['第二张', '二'].join('\x1f'))
+    insertNote(db, 3, 'third-note', 1, ['第三张', '三'].join('\x1f'))
+    db.run(
+      `INSERT INTO cards (id, nid, did, ord, mod, usn, type, queue, due, ivl, factor, reps, lapses, left, odue, odid, flags, data)
+       VALUES (30, 1, 1, 0, 0, 0, 0, 0, 30, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+              (11, 2, 1, 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+              (20, 3, 1, 1, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0, ''),
+              (12, 2, 1, 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0, '')`,
+    )
+    const notes = readNotes(db)
+    db.close()
+    expect(notes.map((note) => note.guid)).toEqual(['second-note', 'third-note', 'first-note'])
+  })
+
   it('reads a legacy collection and a simpler two-field note from one .apkg', async () => {
     const file = await legacyApkg()
     const calls: string[] = []

@@ -165,21 +165,29 @@ function readDecks(db: Database): Map<string, string> {
   return decks
 }
 
+/** 牌组里卡片的顺序：新卡队列位置 due，然后模板 ord，然后卡片 id。同一条笔记只保留第一张卡的位置。 */
+function cardRows(db: Database): { nid: string; did: string }[] {
+  if (!tableExists(db, 'cards')) return []
+  const queries = ['SELECT nid, did FROM cards ORDER BY due, ord, id', 'SELECT nid, did FROM cards ORDER BY id']
+  for (const sql of queries) {
+    try {
+      return rowsOf(db, sql).map((card) => ({ nid: textOf(card.nid), did: textOf(card.did) }))
+    } catch {
+      /* 旧集合缺列时退回下一档，仍然只用包里的列 */
+    }
+  }
+  return []
+}
+
 export function readNotes(db: Database): RawNote[] {
   if (!tableExists(db, 'notes')) throw new ApkgError(BAD_COLLECTION_MESSAGE)
   const models = readModels(db)
   const decks = readDecks(db)
-  const deckByNote = new Map<string, string>()
-  if (tableExists(db, 'cards')) {
-    for (const card of rowsOf(db, 'SELECT nid, did FROM cards')) {
-      const nid = textOf(card.nid)
-      if (!deckByNote.has(nid)) deckByNote.set(nid, textOf(card.did))
-    }
-  }
-  const notes: RawNote[] = []
-  for (const row of rowsOf(db, 'SELECT id, guid, mid, flds, tags FROM notes')) {
-    const guid = textOf(row.guid) || textOf(row.id)
-    if (!guid) continue
+  const byId = new Map<string, RawNote>()
+  for (const row of rowsOf(db, 'SELECT id, guid, mid, flds, tags FROM notes ORDER BY id')) {
+    const id = textOf(row.id)
+    const guid = textOf(row.guid) || id
+    if (!id || !guid || byId.has(id)) continue
     const model = models.get(textOf(row.mid))
     const names = model?.fields ?? []
     const parts = textOf(row.flds).split('\x1f')
@@ -187,16 +195,27 @@ export function readNotes(db: Database): RawNote[] {
       name: names[index] || `Field${index + 1}`,
       value,
     }))
-    const deckId = deckByNote.get(textOf(row.id))
-    const deckName = (deckId && decks.get(deckId)) || '已导入牌组'
     const tags = textOf(row.tags).split(/\s+/).map((tag) => tag.trim()).filter(Boolean)
-    notes.push({
+    byId.set(id, {
       guid,
       modelName: model?.name || 'Note',
-      deckName,
+      deckName: '已导入牌组',
       tags,
       fields,
     })
+  }
+  const notes: RawNote[] = []
+  const seen = new Set<string>()
+  for (const card of cardRows(db)) {
+    if (!card.nid || seen.has(card.nid)) continue
+    const note = byId.get(card.nid)
+    if (!note) continue
+    seen.add(card.nid)
+    const deckName = (card.did && decks.get(card.did)) || note.deckName
+    notes.push(deckName === note.deckName ? note : { ...note, deckName })
+  }
+  for (const [id, note] of byId) {
+    if (!seen.has(id)) notes.push(note)
   }
   return notes
 }
