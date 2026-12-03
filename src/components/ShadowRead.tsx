@@ -28,8 +28,16 @@ function createRecog(): Recog | null {
  * 跟读：先听示范，再让学习者开口。
  * 优先用浏览器语音识别；没有识别时尽量录音回放；两者都没有就说明原因，仍可自己跟读。
  */
-export function ShadowRead({ text }: { text: string }) {
-  const { speak } = useSpeech()
+export function ShadowRead({
+  text,
+  sourceDeckId,
+  audioName,
+}: {
+  text: string
+  sourceDeckId?: string
+  audioName?: string
+}) {
+  const { speakEntry } = useSpeech()
   const [phase, setPhase] = useState<'idle' | 'model' | 'you' | 'hearing' | 'done'>('idle')
   const [note, setNote] = useState('')
   const [audioUrl, setAudioUrl] = useState<string | null>(null)
@@ -66,7 +74,7 @@ export function ShadowRead({ text }: { text: string }) {
     setAudioUrl(null)
     setNote('')
     setPhase('model')
-    await speak(text)
+    await speakEntry({ german: text, sourceDeckId, audioName })
     setPhase('you')
 
     const recog = createRecog()

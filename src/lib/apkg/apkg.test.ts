@@ -128,6 +128,32 @@ describe('mapNote', () => {
     expect(bare?.grammar?.article).toBeUndefined()
   })
 
+  it('reads up to three example recordings, including audio embedded in the sentence', () => {
+    const note = mapNote({
+      guid: 'sentences',
+      modelName: 'Basic',
+      deckName: 'Deck',
+      tags: [],
+      fields: [
+        { name: 'Front', value: 'Haus' },
+        { name: 'Back', value: '房子' },
+        { name: 'Sentence', value: 'Das Haus ist groß. [sound:s1.mp3]' },
+        { name: 'Sentence2', value: 'Wir kaufen ein Haus.' },
+        { name: 'SentenceAudio2', value: '[sound:s2.mp3]' },
+        { name: 'Sentence3', value: 'Ein großes Haus.' },
+        { name: 'SentenceAudio3', value: '[sound:s3.mp3]' },
+        { name: 'Sentence4', value: 'Noch ein Haus.' },
+      ],
+    })
+    expect(note?.examples?.map((example) => example.audioName)).toEqual(['s1.mp3', 's2.mp3', 's3.mp3'])
+    expect(note?.examples?.map((example) => example.de)).toEqual([
+      'Das Haus ist groß.',
+      'Wir kaufen ein Haus.',
+      'Ein großes Haus.',
+    ])
+    expect(note?.audioName).toBeUndefined()
+  })
+
   it('best-effort maps a two-field note and skips an empty one', () => {
     const swapped = mapNote({
       guid: 'swap',

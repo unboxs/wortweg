@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Volume2 } from 'lucide-react'
-import { mediaObjectUrl, playDeckAudio } from '../lib/apkg/playback'
+import { useSpeech } from '../hooks/useSpeech'
+import { mediaObjectUrl } from '../lib/apkg/playback'
 import type { EntryExample, ImportedGrammar } from '../types'
 
 export function DeckImage({
@@ -62,6 +63,7 @@ export function ExampleList({
   deckId?: string
   align?: 'center' | 'start'
 }) {
+  const { speakExample } = useSpeech()
   const rows = examples?.filter((example) => example.de) ?? []
   if (rows.length === 0) {
     if (!fallback) return null
@@ -83,7 +85,7 @@ export function ExampleList({
                 type="button"
                 className="mt-0.5 shrink-0 cursor-pointer rounded-md p-1 text-zinc-400 hover:bg-amber-400/15 hover:text-amber-500 dark:hover:text-amber-300"
                 title="播放例句原声"
-                onClick={() => void playDeckAudio(deckId, example.audioName!, 1)}
+                onClick={() => void speakExample(deckId, example.audioName!)}
               >
                 <Volume2 size={14} />
               </button>

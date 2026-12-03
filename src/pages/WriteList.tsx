@@ -21,7 +21,7 @@ export default function WriteList() {
   const autoSpeak = useStore((s) => s.settings.autoSpeak)
   const rate = useStore((s) => s.settings.rate)
   const slowRate = useStore((s) => s.settings.slowRate)
-  const { speak } = useSpeech()
+  const { speakEntry } = useSpeech()
   const [typed, setTyped] = useState('')
   const [wrong, setWrong] = useState(false)
   const [holding, setHolding] = useState(false)
@@ -42,14 +42,17 @@ export default function WriteList() {
     setHolding(false)
   }, [entry?.id])
 
-  // 词一出现：自动朗读开着时，只读一遍常速。同一个词不重复自动读。
+  // 词一出现：自动朗读开着时，只播一遍常速。有牌组原声就播原声。同一个词不重复自动播。
   useEffect(() => {
     if (!list?.writePending || !entry) return
-    const cue = copyAutoCue(autoSpeak, entry.german, rate)
+    const cue = copyAutoCue(autoSpeak, entry.german, rate, entry)
     if (!cue || playedId.current === entry.id) return
     playedId.current = entry.id
-    void speak(cue.text, cue.rate)
-  }, [list?.writePending, entry?.id, entry?.german, autoSpeak, rate, speak])
+    void speakEntry(
+      { german: cue.text, sourceDeckId: cue.sourceDeckId, audioName: cue.audioName },
+      cue.rate,
+    )
+  }, [list?.writePending, entry?.id, entry?.german, entry?.sourceDeckId, entry?.audioName, autoSpeak, rate, speakEntry])
 
   if (!list)
     return (
@@ -87,6 +90,8 @@ export default function WriteList() {
     }
     const german = entry.german
     const entryId = entry.id
+    const sourceDeckId = entry.sourceDeckId
+    const audioName = entry.audioName
     const remaining = pending.length - 1
     if (autoSpeak) setHolding(true)
     try {
@@ -94,7 +99,10 @@ export default function WriteList() {
         autoSpeak,
         text: german,
         slowRate,
-        play: (text, playRate) => speak(text, playRate),
+        sourceDeckId,
+        audioName,
+        play: (cue) =>
+          speakEntry({ german: cue.text, sourceDeckId: cue.sourceDeckId, audioName: cue.audioName }, cue.rate),
       })
     } finally {
       if (autoSpeak) setHolding(false)
@@ -138,14 +146,14 @@ export default function WriteList() {
           <motion.div key={entry.id} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="w-full max-w-xl text-center">
             <p className="text-xs text-zinc-500 dark:text-zinc-400">看着这个词，抄写一遍。抄完冷却才开始。</p>
             <h2 className="mt-4 px-2 text-4xl font-bold tracking-tight sm:text-5xl">{entry.german}</h2>
-            <IpaLine text={entry.german} />
+            <IpaLine text={entry.german} ipa={entry.ipa} fromImport={Boolean(entry.sourceDeckId)} />
             <Gloss className="mt-4">{entry.zh || '（释义待补充）'}</Gloss>
             <div className="mt-3 flex justify-center">
-              <SpeakButtons text={entry.german} />
+              <SpeakButtons text={entry.german} sourceDeckId={entry.sourceDeckId} audioName={entry.audioName} />
             </div>
             <p className="mt-2 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">
               {autoSpeak
-                ? '自动朗读：出现时一遍常速，抄对后再一遍慢速。上面的按钮可以重听。'
+                ? '自动朗读：出现时一遍常速，抄对后再一遍慢速。有牌组原声就播放原声。上面的按钮可以重听。'
                 : '自动朗读已关闭。上面的按钮仍然可以重听。'}
             </p>
             <TtsNotice text={entry.german} />
