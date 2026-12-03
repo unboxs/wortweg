@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { useStore } from '../store'
-import { playDeckAudio, stopDeckAudio, type DeckPlayEnd } from '../lib/apkg/playback'
+import { playDeckAudio, stopDeckAudio } from '../lib/apkg/playback'
+import { exampleClips, interruptSpeech, playExampleClips, runSpeechPlan, speechPlan, speechTicket } from '../lib/deck-speech'
 import {
   germanVoices,
   initVoices,
@@ -17,6 +18,7 @@ export interface SpokenEntry {
   german: string
   sourceDeckId?: string
   audioName?: string
+  examples?: { audioName?: string }[]
 }
 
 /** 朗读 hook：读不出来时 ttsStatus 会变成 silent。有牌组原声时优先播原声。 */
@@ -32,15 +34,21 @@ export function useSpeech() {
     return () => window.removeEventListener(TTS_STATUS_EVENT, onStatus)
   }, [])
 
+  const speakText = useCallback(
+    (text: string, playRate: number, thenSlow: boolean) => say(text, { rate: playRate, voiceURI, thenSlow }),
+    [voiceURI],
+  )
+
   const speak = useCallback(
     async (text: string, r?: number) => {
+      const ticket = interruptSpeech()
       stopDeckAudio()
       if (!text.trim()) return
       setBusy(true)
       try {
         await say(text, { rate: r ?? rate, voiceURI })
       } finally {
-        setBusy(false)
+        if (speechTicket() === ticket) setBusy(false)
       }
     },
     [rate, voiceURI],
@@ -49,56 +57,106 @@ export function useSpeech() {
   /** 学习卡自动朗读：常速一遍，再用同一段音频慢速一遍。 */
   const speakLesson = useCallback(
     async (text: string) => {
+      const ticket = interruptSpeech()
       stopDeckAudio()
       if (!text.trim()) return
       setBusy(true)
       try {
         await say(text, { rate, voiceURI, thenSlow: true })
       } finally {
-        setBusy(false)
+        if (speechTicket() === ticket) setBusy(false)
       }
     },
     [rate, voiceURI],
   )
 
+  const playPlan = useCallback(
+    async (entry: SpokenEntry, playRate: number, thenSlow?: number) => {
+      const plan = speechPlan(entry, playRate, thenSlow)
+      if (!plan) return
+      try {
+        await runSpeechPlan(plan, {
+          playDeck: playDeckAudio,
+          stopDeck: stopDeckAudio,
+          speakText,
+        })
+      } catch {
+        // 播放中途出错也要结束。抄写页在这句返回之后才翻到下一个词。
+      }
+    },
+    [speakText],
+  )
+
+  const playExamples = useCallback(async (entry: SpokenEntry, ticket: number) => {
+    const deckId = entry.sourceDeckId?.trim()
+    const names = exampleClips(entry.examples, deckId)
+    if (!deckId || names.length === 0) return
+    await playExampleClips(deckId, names, useStore.getState().settings.rate, playDeckAudio, () => speechTicket() === ticket)
+  }, [])
+
   const speakEntry = useCallback(
     async (entry: SpokenEntry, r?: number) => {
-      if (entry.sourceDeckId && entry.audioName) {
-        setBusy(true)
-        let end: DeckPlayEnd = 'missing'
-        try {
-          end = await playDeckAudio(entry.sourceDeckId, entry.audioName, r ?? 1)
-        } finally {
-          setBusy(false)
-        }
-        if (end === 'ended' || end === 'stopped') return
+      const ticket = interruptSpeech()
+      setBusy(true)
+      try {
+        await playPlan(entry, r ?? useStore.getState().settings.rate)
+      } finally {
+        if (speechTicket() === ticket) setBusy(false)
       }
-      await speak(entry.german, r)
     },
-    [speak],
+    [playPlan],
   )
 
+  /** 词读一遍，再按顺序播已有的例句原声。没有例句音频就跳过，不合成。 */
+  const speakEntryWithExamples = useCallback(
+    async (entry: SpokenEntry) => {
+      const ticket = interruptSpeech()
+      setBusy(true)
+      try {
+        await playPlan(entry, useStore.getState().settings.rate)
+        if (speechTicket() !== ticket) return
+        await playExamples(entry, ticket)
+      } finally {
+        if (speechTicket() === ticket) setBusy(false)
+      }
+    },
+    [playExamples, playPlan],
+  )
+
+  /** 教学卡：词先常速再慢速，然后播放例句原声。没有原声的例句保持安静。 */
   const speakEntryLesson = useCallback(
     async (entry: SpokenEntry) => {
-      if (entry.sourceDeckId && entry.audioName) {
-        setBusy(true)
-        try {
-          const end = await playDeckAudio(entry.sourceDeckId, entry.audioName, 1)
-          if (end === 'stopped') return
-          if (end === 'ended') {
-            await playDeckAudio(entry.sourceDeckId, entry.audioName, useStore.getState().settings.slowRate)
-            return
-          }
-        } finally {
-          setBusy(false)
-        }
+      const ticket = interruptSpeech()
+      setBusy(true)
+      try {
+        const settings = useStore.getState().settings
+        await playPlan(entry, settings.rate, settings.slowRate)
+        if (speechTicket() !== ticket) return
+        await playExamples(entry, ticket)
+      } finally {
+        if (speechTicket() === ticket) setBusy(false)
       }
-      await speakLesson(entry.german)
     },
-    [speakLesson],
+    [playExamples, playPlan],
   )
 
+  const speakExample = useCallback(async (deckId: string, name: string) => {
+    const file = name.trim()
+    const id = deckId.trim()
+    if (!file || !id) return
+    const ticket = interruptSpeech()
+    setBusy(true)
+    try {
+      await playDeckAudio(id, file, useStore.getState().settings.rate)
+    } catch {
+      // 例句没有可用文件时保持安静，不改用 TTS。
+    } finally {
+      if (speechTicket() === ticket) setBusy(false)
+    }
+  }, [])
+
   const stop = useCallback(() => {
+    interruptSpeech()
     stopDeckAudio()
     stopSpeaking()
   }, [])
@@ -107,7 +165,9 @@ export function useSpeech() {
     speak,
     speakLesson,
     speakEntry,
+    speakEntryWithExamples,
     speakEntryLesson,
+    speakExample,
     stop,
     supported: ttsSupported() || isMobileSpeechDevice(),
     busy,

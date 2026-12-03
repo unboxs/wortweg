@@ -133,7 +133,7 @@ function buildSentences(get: (key: string) => string): EntryExample[] {
     const de = clean(firstRaw(get, deKeys))
     if (!de || found.some((item) => item.de === de)) return
     const zh = clean(firstRaw(get, zhKeys)) || undefined
-    const audioName = soundNames(firstRaw(get, audioKeys))[0]
+    const audioName = soundNames(firstRaw(get, audioKeys))[0] ?? soundNames(firstRaw(get, deKeys))[0]
     found.push({ de: cap(de, 500), zh: zh ? cap(zh, 500) : undefined, audioName })
   }
   push(

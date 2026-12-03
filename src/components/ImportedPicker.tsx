@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { Check, PlusCircle, Search, Shuffle } from 'lucide-react'
+import { Check, ListOrdered, PlusCircle, Search } from 'lucide-react'
 import ApkgImporter from './ApkgImporter'
 import { SpeakButtons } from './ui'
 import { useImportedDecks } from '../hooks/useImportedDecks'
 import { normalizeDe } from '../lib/goldlist'
+import { notesInDeckOrder } from '../lib/apkg/order'
 import { noteToSeed } from '../lib/apkg/seed'
 import { listNotes } from '../lib/apkg/storage'
 import type { StoredNote } from '../lib/apkg/types'
@@ -49,33 +50,31 @@ export default function ImportedPicker() {
     }
   }, [deckId])
 
+  const orderedNotes = useMemo(() => notesInDeckOrder(notes, deck?.guids ?? []), [notes, deck])
   const used = useMemo(() => new Set(lists.flatMap((list) => list.entries.map((entry) => normalizeDe(entry.german)))), [lists])
   const q = query.trim().toLowerCase()
   const filtered = useMemo(() => {
-    return notes.filter((note) => {
+    return orderedNotes.filter((note) => {
       if (level && note.level !== level) return false
       if (!q) return true
       return note.german.toLowerCase().includes(q) || note.zh.includes(query.trim()) || (note.en ?? '').toLowerCase().includes(q)
     })
-  }, [notes, level, q, query])
+  }, [orderedNotes, level, q, query])
   const visible = filtered.slice(0, 120)
   const pickedSet = useMemo(() => new Set(picked), [picked])
 
   const toggle = (id: string) => setPicked((prev) => (prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]))
 
-  const random25 = () => {
+  const takeNext25 = () => {
     const candidates = filtered.filter((note) => !used.has(normalizeDe(note.german)) && !pickedSet.has(note.id))
-    for (let index = candidates.length - 1; index > 0; index--) {
-      const swap = Math.floor(Math.random() * (index + 1))
-      ;[candidates[index], candidates[swap]] = [candidates[swap]!, candidates[index]!]
-    }
-    setPicked(candidates.slice(0, 25).map((note) => note.id))
+    setPicked((prev) => [...prev, ...candidates.slice(0, 25).map((note) => note.id)])
   }
 
   const create = () => {
     if (!deck || picked.length === 0) return
     const byId = new Map(notes.map((note) => [note.id, note]))
-    const seeds = picked.map((id) => byId.get(id)).filter((note): note is StoredNote => !!note).map((note) => noteToSeed(note, deck.name))
+    const selected = picked.map((id) => byId.get(id)).filter((note): note is StoredNote => !!note)
+    const seeds = notesInDeckOrder(selected, deck.guids).map((note) => noteToSeed(note, deck.name))
     const id = createList(name || `Headlist · ${deck.name}`, seeds, `import:${deck.id}`)
     nav(`/write/${id}`)
   }
@@ -182,8 +181,8 @@ export default function ImportedPicker() {
               </motion.span>
               <span className="text-xs text-zinc-400">已选 · 建议 20–25</span>
             </div>
-            <button onClick={random25} className="btn btn-ghost h-9">
-              <Shuffle size={14} /> 随机选 25
+            <button onClick={takeNext25} className="btn btn-ghost h-9">
+              <ListOrdered size={14} /> 按顺序选 25
             </button>
             <input className="input h-9 min-w-40 flex-1" placeholder="列表名（可留空自动生成）" value={name} onChange={(event) => setName(event.target.value)} />
             <button onClick={create} className="btn btn-gold h-9" disabled={picked.length === 0}>

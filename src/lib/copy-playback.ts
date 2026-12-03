@@ -2,18 +2,33 @@
  * 抄写页的自动朗读只有两个时刻：
  * 词出现时一遍常速，抄对后再一遍慢速。
  * 不在这里做「常速后再接慢速」的连读，那是教学卡的行为。
+ * 词条带了牌组原声时，cue 里带上文件名，播放层优先播这个文件。
  */
 
 export interface CopyCue {
   text: string
   rate: number
+  sourceDeckId?: string
+  audioName?: string
 }
 
 /** 自动朗读关闭，或没有词时，不产生自动播放。 */
-export function copyAutoCue(autoSpeak: boolean, text: string, rate: number): CopyCue | null {
+export function copyAutoCue(
+  autoSpeak: boolean,
+  text: string,
+  rate: number,
+  audio?: { sourceDeckId?: string; audioName?: string },
+): CopyCue | null {
   const german = text.trim()
   if (!autoSpeak || !german) return null
-  return { text: german, rate }
+  const cue: CopyCue = { text: german, rate }
+  const deckId = audio?.sourceDeckId?.trim()
+  const name = audio?.audioName?.trim()
+  if (deckId && name) {
+    cue.sourceDeckId = deckId
+    cue.audioName = name
+  }
+  return cue
 }
 
 /**
@@ -25,9 +40,11 @@ export async function afterCorrectCopy(opts: {
   autoSpeak: boolean
   text: string
   slowRate: number
-  play: (text: string, rate: number) => Promise<void>
+  sourceDeckId?: string
+  audioName?: string
+  play: (cue: CopyCue) => Promise<void>
 }): Promise<void> {
-  const cue = copyAutoCue(opts.autoSpeak, opts.text, opts.slowRate)
+  const cue = copyAutoCue(opts.autoSpeak, opts.text, opts.slowRate, opts)
   if (!cue) return
-  await opts.play(cue.text, cue.rate)
+  await opts.play(cue)
 }

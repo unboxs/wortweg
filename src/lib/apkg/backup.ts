@@ -15,6 +15,7 @@ import { useStore } from '../../store'
 import { ARCHIVE_INCOMPLETE_NOTE, BACKUP_MEDIA_NOTE } from './messages'
 import { fingerprint } from './fingerprint'
 import { deckTitle } from './map'
+import { guidsInDeckOrder, notesInDeckOrder } from './order'
 import {
   deleteDeckMedia,
   deleteDeckNotes,
@@ -67,7 +68,7 @@ export async function exportImportedText(): Promise<TextDeckBackup[]> {
   const decks = await listDecks()
   const backups: TextDeckBackup[] = []
   for (const deck of decks) {
-    const notes = await listNotes(deck.id)
+    const notes = notesInDeckOrder(await listNotes(deck.id), deck.guids)
     backups.push({
       id: deck.id,
       name: deck.name,
@@ -121,7 +122,7 @@ export async function exportDeckArchive(
 ): Promise<{ blob: Blob; mediaIncluded: boolean; mediaNote: string }> {
   const deck = await getDeck(deckId)
   if (!deck) throw new Error('找不到这套牌组')
-  const notes = await listNotes(deckId)
+  const notes = notesInDeckOrder(await listNotes(deckId), deck.guids)
   const wanted = referencedNames(notes)
   const present: string[] = []
   for (const name of wanted) {
@@ -193,7 +194,7 @@ export async function importDeckArchive(
     if (payload?.app !== 'wortweg-deck' || !Array.isArray(payload.notes)) throw new Error('牌组包格式不对')
     const notes = payload.notes.filter((note) => note && typeof note.german === 'string' && note.german.trim() && typeof note.guid === 'string')
     if (notes.length === 0) throw new Error('牌组包里没有词条')
-    const guids = notes.map((note) => note.guid)
+    const guids = guidsInDeckOrder(payload.deck?.guids, notes)
     const packId = payload.deck?.packId || (await fingerprint(guids))
     const existing = await findDeckForImport(packId, guids)
     const replaced = !!existing
@@ -285,7 +286,7 @@ async function restoreOne(item: unknown, _opts: { writeMedia: false }): Promise<
   if (typeof record.name !== 'string' || !Array.isArray(record.notes)) return null
   const notes = record.notes.filter((note): note is MappedNote => !!note && typeof note.german === 'string' && !!note.german.trim() && typeof note.guid === 'string')
   if (notes.length === 0) return null
-  const guids = notes.map((note) => note.guid)
+  const guids = guidsInDeckOrder(record.guids, notes)
   const packId = typeof record.packId === 'string' && record.packId ? record.packId : await fingerprint(guids)
   const existing = await findDeckForImport(packId, guids)
   const deckId = existing?.id ?? (typeof record.id === 'string' && record.id.startsWith('imp_') ? record.id : `imp_${packId.slice(0, 16)}`)

@@ -9,6 +9,7 @@ import { useImportedDecks } from '../hooks/useImportedDecks'
 import { unlockMobileSpeech } from '../lib/tts'
 import { normalizeDe } from '../lib/goldlist'
 import { buildExercise, shuffle, type ExEntry } from '../lib/exercises'
+import { takeInDeckOrder } from '../lib/apkg/order'
 import { listNotes } from '../lib/apkg/storage'
 import { noteToSeed } from '../lib/apkg/seed'
 import type { StoredNote } from '../lib/apkg/types'
@@ -73,7 +74,7 @@ export default function Study() {
   const setSettings = useStore((s) => s.setSettings)
   const createList = useStore((s) => s.createList)
   const recordStudy = useStore((s) => s.recordStudy)
-  const { speakEntry, speakEntryLesson } = useSpeech()
+  const { speakEntry, speakEntryLesson, speakEntryWithExamples } = useSpeech()
   const { decks: importedDecks } = useImportedDecks()
   const practice = settings.studyMode === 'practice'
   // 开场/翻页的自动朗读必须发生在点击调用栈里，iOS 才允许出声。
@@ -145,12 +146,12 @@ export default function Study() {
     speakFirstFromGesture(next)
   }
 
-  const startImported = (deckId: string) => {
+  const startImported = (deckId: string, afterGuid?: string) => {
     const deck = importedDecks.find((item) => item.id === deckId)
     const notes = noteBank.get(deckId)
     if (!deck || !notes) return
     const fresh = notes.filter((note) => !used.has(normalizeDe(note.german)))
-    const next = shuffle(fresh).slice(0, 25).map((note) => {
+    const next = takeInDeckOrder(fresh, deck.guids, 25, afterGuid).map((note) => {
       const seed = noteToSeed(note, deck.name)
       return { ...seed, fromImport: true }
     })
@@ -178,8 +179,9 @@ export default function Study() {
       return
     }
     if (settings.autoSpeak && (!practice || ex.speakOnEnter)) {
-      if (practice) void speakEntry(card)
-      else void speakEntryLesson(card)
+      if (!practice) void speakEntryLesson(card)
+      else if (ex.kind === 'copy') void speakEntryWithExamples(card)
+      else void speakEntry(card)
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [idx, card?.german, finished])
@@ -409,8 +411,14 @@ export default function Study() {
                   <PlusCircle size={15} /> 将这 {pool.length} 词建成 Headlist 并抄写
                 </button>
                 <div className="flex gap-2">
-                  <button className="btn btn-ghost flex-1" onClick={() => theme && startExplore(theme)}>
-                    <Shuffle size={15} /> 换一批
+                  <button
+                    className="btn btn-ghost flex-1"
+                    onClick={() => {
+                      if (importedDeck) startImported(importedDeck.id, pool[pool.length - 1]?.sourceGuid)
+                      else if (theme) startExplore(theme)
+                    }}
+                  >
+                    {importedDeck ? <ArrowRight size={15} /> : <Shuffle size={15} />} {importedDeck ? '下一批' : '换一批'}
                   </button>
                   <button className="btn btn-ghost flex-1" onClick={() => setMode(null)}>
                     换主题
@@ -516,7 +524,7 @@ export default function Study() {
                 </button>
               </div>
               <TtsNotice text={card.german} />
-              <ShadowRead text={card.german} />
+              <ShadowRead text={card.german} sourceDeckId={card.sourceDeckId} audioName={card.audioName} />
             </motion.div>
           </div>
 
@@ -530,7 +538,7 @@ export default function Study() {
               </button>
             </div>
             <p className="mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-              看词 · 听音（先常速，再慢速）· 跟读 · 走到下一个。觉得记住了，再切到「练习」（<span className="kbd">S</span> 朗读
+              看词 · 听音（先常速，再慢速；有例句原声就接着播）· 跟读 · 走到下一个。觉得记住了，再切到「练习」（<span className="kbd">S</span> 朗读
               <span className="kbd ml-1">D</span> 慢速）
             </p>
           </div>

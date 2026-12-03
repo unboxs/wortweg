@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import {
@@ -15,8 +15,9 @@ import {
   X,
 } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
+import { useSpeech } from '../hooks/useSpeech'
 import { stopDeckAudio } from '../lib/apkg/playback'
-import { speakSequence, stopSpeaking } from '../lib/tts'
+import { stopSpeaking } from '../lib/tts'
 import {
   activeEntries,
   ageDays,
@@ -49,10 +50,13 @@ export default function ListDetail() {
   const [quickAdd, setQuickAdd] = useState('')
   const [editing, setEditing] = useState<Entry | null>(null)
   const [playingIdx, setPlayingIdx] = useState<number | null>(null)
+  const { speakEntry } = useSpeech()
+  const playGen = useRef(0)
 
   // 离开页面时停止朗读
   useEffect(
     () => () => {
+      playGen.current++
       stopDeckAudio()
       stopSpeaking()
     },
@@ -68,13 +72,20 @@ export default function ListDetail() {
 
   const playAll = async () => {
     if (playingIdx !== null) {
+      playGen.current++
+      stopDeckAudio()
       stopSpeaking()
+      setPlayingIdx(null)
       return
     }
-    const texts = active.map((e) => e.german)
-    setPlayingIdx(0)
-    await speakSequence(texts, { rate: settings.rate, voiceURI: settings.voiceURI, onIndex: setPlayingIdx })
-    setPlayingIdx(null)
+    const gen = ++playGen.current
+    const items = active
+    for (let i = 0; i < items.length; i++) {
+      if (playGen.current !== gen) return
+      setPlayingIdx(i)
+      await speakEntry(items[i], settings.rate)
+    }
+    if (playGen.current === gen) setPlayingIdx(null)
   }
 
   const quickParse = (): NewEntrySeed[] => {

@@ -6,6 +6,7 @@ import { useStore } from '../store'
 import { useSpeech } from '../hooks/useSpeech'
 import { activeEntries, canDistill, clampCooldown, daysLeft, normalizeDe, roundName, stageOf } from '../lib/goldlist'
 import { Gloss } from '../components/Gloss'
+import { ExampleList } from '../components/ImportedBits'
 import { TtsNotice } from '../components/TtsNotice'
 import { IpaLine } from '../components/IpaLine'
 import { Bar, EmptyState, Modal } from '../components/ui'
@@ -17,7 +18,7 @@ export default function Distill() {
   const list = useStore((s) => s.lists.find((l) => l.id === id))
   const settings = useStore((s) => s.settings)
   const distillList = useStore((s) => s.distillList)
-  const { speakEntry } = useSpeech()
+  const { speakEntry, speakEntryWithExamples } = useSpeech()
   // 开始/翻到下一词时在点击里朗读；effect 再读会叠声，跳过那一次。
   const skipAutoRef = useRef(false)
 
@@ -42,14 +43,14 @@ export default function Distill() {
         const upcoming = active[idx + 1]
         if (settings.autoSpeak && upcoming) {
           skipAutoRef.current = true
-          void speakEntry(upcoming)
+          void speakEntryWithExamples(upcoming)
         }
         setRemembered(next)
         setIdx(idx + 1)
         setTyped('')
       }
     },
-    [list, entry, idx, remembered, active, distillList, settings.autoSpeak, speakEntry],
+    [list, entry, idx, remembered, active, distillList, settings.autoSpeak, speakEntryWithExamples],
   )
 
   // 每个词条出现时自动朗读（可在设置关闭）
@@ -59,7 +60,7 @@ export default function Distill() {
       skipAutoRef.current = false
       return
     }
-    if (settings.autoSpeak) void speakEntry(entry)
+    if (settings.autoSpeak) void speakEntryWithExamples(entry)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [started, idx, entry?.id, result])
 
@@ -163,7 +164,7 @@ export default function Distill() {
               onClick={() => {
                 if (settings.autoSpeak && active[0]) {
                   skipAutoRef.current = true
-                  void speakEntry(active[0])
+                  void speakEntryWithExamples(active[0])
                 }
                 setStarted(true)
               }}
@@ -210,7 +211,7 @@ export default function Distill() {
             {/* 释义稍后浮现 —— 被动吸收，不逼抢答 */}
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }} className="mt-4">
               <Gloss>{(settings.meaningLang === 'en' && entry.en ? entry.en : entry.zh) || '—'}</Gloss>
-              {entry.example && <div className="mt-3 text-sm italic text-zinc-600 dark:text-zinc-300">„{entry.example}“</div>}
+              <ExampleList examples={entry.examples} fallback={entry.example} deckId={entry.sourceDeckId} />
               {entry.note && <div className="mt-3 text-xs text-amber-700 dark:text-amber-200">笔记 · {entry.note}</div>}
             </motion.div>
 

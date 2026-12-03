@@ -32,6 +32,8 @@ const ipa = await server.ssrLoadModule('/src/lib/ipa.ts')
 const labels = await server.ssrLoadModule('/src/lib/labels.ts')
 const shadow = await server.ssrLoadModule('/src/lib/shadow.ts')
 const copyPlayback = await server.ssrLoadModule('/src/lib/copy-playback.ts')
+const deckSpeech = await server.ssrLoadModule('/src/lib/deck-speech.ts')
+const deckOrder = await server.ssrLoadModule('/src/lib/apkg/order.ts')
 const storeMod = await server.ssrLoadModule('/src/store.ts')
 
 const DAY = gold.DAY as number
@@ -206,6 +208,21 @@ check('抄写页出现时只安排一遍常速', () => {
   assert.equal(copyPlayback.copyAutoCue(true, '   ', 1), null)
 })
 
+check('抄写自动朗读带着牌组原声，关掉自动朗读则不播', () => {
+  assert.deepEqual(
+    copyPlayback.copyAutoCue(true, ' das Haus ', 1, { sourceDeckId: 'deck-1', audioName: 'haus.mp3' }),
+    { text: 'das Haus', rate: 1, sourceDeckId: 'deck-1', audioName: 'haus.mp3' },
+  )
+  assert.equal(
+    copyPlayback.copyAutoCue(false, 'das Haus', 1, { sourceDeckId: 'deck-1', audioName: 'haus.mp3' }),
+    null,
+  )
+  assert.deepEqual(copyPlayback.copyAutoCue(true, 'das Haus', 0.6, { sourceDeckId: 'deck-1' }), {
+    text: 'das Haus',
+    rate: 0.6,
+  })
+})
+
 await checkAsync('抄对后只读一遍慢速，播完才算结束', async () => {
   const calls: { text: string; rate: number }[] = []
   let settled = false
@@ -218,8 +235,8 @@ await checkAsync('抄对后只读一遍慢速，播完才算结束', async () =>
       autoSpeak: true,
       text: 'der Test',
       slowRate: 0.6,
-      play: async (text: string, rate: number) => {
-        calls.push({ text, rate })
+      play: async (cue: { text: string; rate: number }) => {
+        calls.push({ text: cue.text, rate: cue.rate })
         await gate
       },
     })
@@ -233,6 +250,88 @@ await checkAsync('抄对后只读一遍慢速，播完才算结束', async () =>
   await pending
   assert.equal(settled, true)
   assert.equal(calls.length, 1)
+})
+
+await checkAsync('抄对后的慢速也带着牌组原声', async () => {
+  const calls: { text: string; rate: number; sourceDeckId?: string; audioName?: string }[] = []
+  await copyPlayback.afterCorrectCopy({
+    autoSpeak: true,
+    text: 'Haus',
+    slowRate: 0.6,
+    sourceDeckId: 'deck-1',
+    audioName: 'haus.mp3',
+    play: async (cue: { text: string; rate: number; sourceDeckId?: string; audioName?: string }) => {
+      calls.push(cue)
+    },
+  })
+  assert.deepEqual(calls, [{ text: 'Haus', rate: 0.6, sourceDeckId: 'deck-1', audioName: 'haus.mp3' }])
+})
+
+await checkAsync('教学自动朗读有原声时用牌组文件的常速和慢速', async () => {
+  const plan = deckSpeech.speechPlan(
+    { german: ' das Haus ', sourceDeckId: 'deck-1', audioName: ' haus.mp3 ' },
+    1,
+    0.6,
+  )
+  assert.deepEqual(plan, {
+    text: 'das Haus',
+    rate: 1,
+    thenSlow: 0.6,
+    deck: { deckId: 'deck-1', name: 'haus.mp3' },
+  })
+  const played: { rate: number; thenSlow?: number }[] = []
+  let spoke = false
+  await deckSpeech.runSpeechPlan(plan, {
+    playDeck: async (_deckId: string, _name: string, rate: number, opts?: { thenSlow?: number }) => {
+      played.push({ rate, thenSlow: opts?.thenSlow })
+      return 'ended'
+    },
+    speakText: async () => {
+      spoke = true
+    },
+  })
+  assert.deepEqual(played, [{ rate: 1, thenSlow: 0.6 }])
+  assert.equal(spoke, false)
+
+  const fallback: { rate: number; thenSlow: boolean }[] = []
+  const plain = deckSpeech.speechPlan({ german: 'Haus' }, 1, 0.6)
+  assert.equal(plain.deck, undefined)
+  await deckSpeech.runSpeechPlan(plain, {
+    playDeck: async () => {
+      throw new Error('no deck file')
+    },
+    speakText: async (_text: string, rate: number, thenSlow: boolean) => {
+      fallback.push({ rate, thenSlow })
+    },
+  })
+  assert.deepEqual(fallback, [{ rate: 1, thenSlow: true }])
+})
+
+check('例句原声按牌组文件播放，没有文件的句子不补', () => {
+  assert.deepEqual(
+    deckSpeech.exampleClips(
+      [{ audioName: ' s1.mp3 ' }, {}, { audioName: 's2.mp3' }, { audioName: 's3.mp3' }, { audioName: 's4.mp3' }],
+      'deck-1',
+    ),
+    ['s1.mp3', 's2.mp3', 's3.mp3'],
+  )
+  assert.deepEqual(deckSpeech.exampleClips([{ audioName: 's1.mp3' }], undefined), [])
+})
+
+check('已导入牌组按原顺序取下一批，不打乱', () => {
+  const notes = [
+    { guid: 'b' },
+    { guid: 'c' },
+    { guid: 'a' },
+  ]
+  assert.deepEqual(
+    deckOrder.notesInDeckOrder(notes, ['c', 'a', 'b']).map((note: { guid: string }) => note.guid),
+    ['c', 'a', 'b'],
+  )
+  assert.deepEqual(
+    deckOrder.takeInDeckOrder(notes, ['c', 'a', 'b'], 2, 'c').map((note: { guid: string }) => note.guid),
+    ['a', 'b'],
+  )
 })
 
 await checkAsync('关掉自动朗读时，抄对后不播放并立刻可以翻页', async () => {
