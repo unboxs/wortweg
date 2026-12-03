@@ -6,14 +6,16 @@
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content="Wortweg — 用 Goldlist 蒸馏法学德语词汇，面向 B1 与 B2。数据只存在浏览器里。" />
     <meta name="theme-color" content="#09090b" />
     <meta name="application-name" content="Wortweg" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Wortweg" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <!-- 深色默认。black 会画一条纯黑状态栏，盖住 theme-color，和 zinc-950 顶栏对不上。
+         black-translucent 让顶栏画进状态栏，两者是同一块表面。 -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <title>Wortweg · 德语词汇蒸馏</title>
     <script>
       // 防闪烁：从持久化数据里读取主题偏好（默认深色）
@@ -22,9 +24,11 @@
         var light = s && s.state && s.state.settings && s.state.settings.theme === 'light'
         if (light) document.documentElement.classList.remove('dark')
         var theme = document.querySelector('meta[name="theme-color"]')
-        if (theme) theme.setAttribute('content', light ? '#f4f4f5' : '#09090b')
+        // 与顶栏实色一致：浅色白、深色 zinc-950
+        if (theme) theme.setAttribute('content', light ? '#ffffff' : '#09090b')
         var bar = document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]')
-        if (bar) bar.setAttribute('content', light ? 'default' : 'black')
+        // 浅色用 default，状态栏图标才是深色；black-translucent 的图标始终是白色
+        if (bar) bar.setAttribute('content', light ? 'default' : 'black-translucent')
       } catch (e) {}
     </script>
   </head>

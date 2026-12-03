@@ -38,7 +38,7 @@ function Toast({ t }: { t: ToastMsg }) {
 export default function Toasts() {
   const toasts = useStore((s) => s.toasts)
   return (
-    <div className="pointer-events-none fixed right-4 top-4 z-[60] flex flex-col items-end gap-2">
+    <div className="toast-safe pointer-events-none fixed z-[60] flex flex-col items-end gap-2">
       <AnimatePresence>
         {toasts.slice(-4).map((t) => (
           <Toast key={t.id} t={t} />

@@ -85,7 +85,7 @@ export default function Distill() {
   // ── 分支渲染（hook 已全部调用完毕，可以安全 return） ──
   if (!list)
     return (
-      <div className="flex min-h-dvh items-center justify-center p-4">
+      <div className="p-safe flex min-h-dvh items-center justify-center">
         <EmptyState title="列表不存在">
           <Link to="/lists" className="btn btn-ghost h-9">返回</Link>
         </EmptyState>
@@ -98,7 +98,7 @@ export default function Distill() {
   if (stage === 'writing' || stage === 'cooling') {
     const left = daysLeft(list, settings.cooldownDays)
     return (
-      <div className="flex min-h-dvh items-center justify-center p-4">
+      <div className="p-safe flex min-h-dvh items-center justify-center">
         <div className="card w-full max-w-md p-7">
           <h1 className="text-xl font-bold tracking-tight">{stage === 'writing' ? '还没抄写完' : '还在冷却'}</h1>
           <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
@@ -119,7 +119,7 @@ export default function Distill() {
 
   if (active.length === 0)
     return (
-      <div className="flex min-h-dvh items-center justify-center p-4">
+      <div className="p-safe flex min-h-dvh items-center justify-center">
         <EmptyState title="这份列表已全部入册" desc="所有词条都经受住了蒸馏，进入长期记忆。">
           <Link to={`/lists/${list.id}`} className="btn btn-gold h-9">查看列表</Link>
         </EmptyState>
@@ -129,7 +129,7 @@ export default function Distill() {
   // ── 开始前的仪式说明 ──
   if (!started)
     return (
-      <div className="flex min-h-dvh items-center justify-center p-4">
+      <div className="p-safe flex min-h-dvh items-center justify-center">
         <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="card w-full max-w-md p-7">
           <div className="flex items-center gap-2 text-xs text-zinc-400 dark:text-zinc-500">
             <FlaskConical size={14} className="text-amber-500 dark:text-amber-300" />
@@ -180,7 +180,7 @@ export default function Distill() {
   const typedOk = settings.writeMode && normalizeDe(typed) === normalizeDe(entry?.german ?? '')
 
   return (
-    <div className="flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
+    <div className="safe-top safe-bottom flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
       {/* 顶部：退出 + 进度 */}
       <div className="px-5 pt-5">
         <div className="mx-auto flex max-w-2xl items-center gap-3">
@@ -285,7 +285,7 @@ function Summary({ list, result }: { list: GList; result: DistillResult }) {
   const nav = useNavigate()
   const pct = Math.round(result.keptRatio * 100)
   return (
-    <div className="flex min-h-dvh items-center justify-center p-4">
+    <div className="p-safe flex min-h-dvh items-center justify-center">
       <motion.div initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} className="card w-full max-w-md overflow-hidden p-0">
         <div className="border-b border-zinc-100 p-7 text-center dark:border-white/5">
           {result.listDone ? (

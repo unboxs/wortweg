@@ -25,10 +25,15 @@ function ScrollToTop() {
 export default function App() {
   const theme = useStore((s) => s.settings.theme)
   useEffect(() => {
-    document.documentElement.classList.toggle('dark', theme === 'dark')
+    const dark = theme === 'dark'
+    document.documentElement.classList.toggle('dark', dark)
+    // 顶栏实色：浅色白、深色 zinc-950。状态栏跟这块颜色走，而不是纯黑。
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute('content', theme === 'dark' ? '#09090b' : '#f4f4f5')
+      ?.setAttribute('content', dark ? '#09090b' : '#ffffff')
+    document
+      .querySelector('meta[name="apple-mobile-web-app-status-bar-style"]')
+      ?.setAttribute('content', dark ? 'black-translucent' : 'default')
   }, [theme])
   useEffect(() => {
     initVoices()
