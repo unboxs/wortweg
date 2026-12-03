@@ -13,7 +13,12 @@
     "numbers:check": "node scripts/numbers-check.ts",
     "tts:check": "node scripts/tts-proxy-check.ts",
     "phase1:check": "node --experimental-strip-types scripts/phase1-check.ts",
-    "pdf:import": "node scripts/pdf-dump.cjs && node scripts/pdf-import.cjs"
+    "pdf:import": "node scripts/pdf-dump.cjs && node scripts/pdf-import.cjs",
+    "plugin:build": "tsc -p packages/capacitor-german-speech/tsconfig.json",
+    "pretypecheck": "npm run plugin:build",
+    "prebuild": "npm run plugin:build",
+    "cap:sync": "npm run build && npx cap sync ios && node scripts/patch-ios-info-plist.cjs",
+    "cap:open": "npx cap open ios"
   },
   "dependencies": {
     "@zip.js/zip.js": "^2.25.0",
@@ -24,7 +29,9 @@
     "react-dom": "^19.0.0",
     "react-router-dom": "^7.1.0",
     "sql.js": "^1.17.0",
-    "zustand": "^5.0.2"
+    "zustand": "^5.0.2",
+    "@capacitor/core": "^7.0.0",
+    "capacitor-german-speech": "file:packages/capacitor-german-speech"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
@@ -37,6 +44,8 @@
     "tailwindcss": "^4.0.0",
     "typescript": "^5.7.2",
     "vite": "^6.0.0",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
   }
 }

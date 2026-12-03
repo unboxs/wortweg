@@ -11,3 +11,9 @@ Thumbs.db
 # 教材词汇表原始材料（版权内容，不入库；本地重导入时放回项目根目录即可）
 dychb.pdf
 scripts/dychb.txt
+
+# Capacitor：ios 工程在 Mac 上用 `npx cap add ios` 生成
+/ios
+/android
+packages/capacitor-german-speech/dist
+packages/capacitor-german-speech/node_modules
