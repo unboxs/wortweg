@@ -17,7 +17,11 @@ import {
   stoppedNote,
   type ShadowPhase,
 } from '../lib/shadow-session'
-import { stopRecognizer, stopRecorder } from '../lib/shadow-capture'
+import { stopShadowCaptureNow } from '../lib/shadow-capture'
+import {
+  rememberMicPermission,
+  syncMicPermissionFromNavigator,
+} from '../lib/shadow-mic'
 
 interface Recog extends EventTarget {
   lang: string
@@ -97,13 +101,19 @@ export function ShadowRead({
     session.current += 1
     const recog = recogRef.current
     recogRef.current = null
-    stopRecognizer(recog)
     const rec = recRef.current
     recRef.current = null
     const stream = streamRef.current
     streamRef.current = null
-    stopRecorder(rec, stream)
+    // 立刻停麦：不等 onend。
+    stopShadowCaptureNow({ recog, recorder: rec, stream })
     return session.current
+  }
+
+  const rememberQuery = () => {
+    const perms = navigator.permissions
+    if (!perms?.query) return
+    void syncMicPermissionFromNavigator((name) => perms.query({ name: name as PermissionName }))
   }
 
   useEffect(() => {
@@ -168,6 +178,8 @@ export function ShadowRead({
     setNotice('')
     setPhase(initialShadowPhase(next.canRecognize, next.canRecord))
     setOpen(true)
+    // 只查询当前授权，不申请、不开麦。结果留给下一次点「开始聆听」。
+    rememberQuery()
   }
 
   const replay = () => {
@@ -203,7 +215,10 @@ export function ShadowRead({
     recog.onerror = (ev) => {
       const kind = classifyRecogError(ev.error)
       if (kind === 'aborted') return
-      if (kind === 'denied') settle('denied')
+      if (kind === 'denied') {
+        rememberMicPermission('denied')
+        settle('denied')
+      }
       else if (kind === 'empty') settle('empty')
       else settle('unclear')
     }
@@ -214,7 +229,9 @@ export function ShadowRead({
     }
     setPhase('listening')
     try {
+      // 必须在这次点击的调用栈里 start，不能拖到 setTimeout。
       recog.start()
+      rememberMicPermission('granted')
     } catch {
       settle(canRecordAudio() ? 'unsupported' : 'unavailable')
     }
@@ -233,6 +250,7 @@ export function ShadowRead({
     }
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+      rememberMicPermission('granted')
       if (session.current !== id) {
         stream.getTracks().forEach((track) => track.stop())
         return
@@ -269,7 +287,9 @@ export function ShadowRead({
     } catch (err) {
       if (session.current !== id) return
       const name = err instanceof DOMException ? err.name : ''
-      setPhase(phaseForMediaError(name))
+      const next = phaseForMediaError(name)
+      if (next === 'denied') rememberMicPermission('denied')
+      setPhase(next)
     }
   }
 

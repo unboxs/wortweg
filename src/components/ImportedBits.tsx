@@ -11,14 +11,17 @@ export function DeckImage({
   deckId,
   name,
   className = 'mx-auto mb-4 max-h-52 w-auto rounded-xl object-contain',
+  load = true,
 }: {
   deckId?: string
   name?: string
   className?: string
+  /** 远离当前牌时不读 IndexedDB、不解码图片，减轻翻卡卡顿。 */
+  load?: boolean
 }) {
   const [url, setUrl] = useState<string | null>(null)
   useEffect(() => {
-    if (!deckId || !name) {
+    if (!load || !deckId || !name) {
       setUrl(null)
       return
     }
@@ -29,7 +32,7 @@ export function DeckImage({
     return () => {
       cancelled = true
     }
-  }, [deckId, name])
+  }, [deckId, name, load])
   if (!url) return null
   return <img src={url} alt="" className={className} />
 }

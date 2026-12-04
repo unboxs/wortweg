@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { startTransition, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, PlusCircle, RefreshCw, Shuffle, SkipBack, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
@@ -8,6 +8,7 @@ import { useSpeech } from '../hooks/useSpeech'
 import { useVisualViewportLock } from '../hooks/useVisualViewportLock'
 import { useImportedDecks } from '../hooks/useImportedDecks'
 import { prefetchDeckAudio, primeDeckAudio } from '../lib/apkg/playback'
+import { scheduleTeachIdleWork, shouldRenderTeachCardMedia } from '../lib/teach-gesture'
 import { capsuleChrome } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
 import { normalizeDe } from '../lib/goldlist'
@@ -97,6 +98,7 @@ export default function Study() {
   const [theme, setTheme] = useState<string | null>(null)
   const [pool, setPool] = useState<StudyCard[]>([])
   const [idx, setIdx] = useState(0)
+  const [mediaIdx, setMediaIdx] = useState(0)
   const [finished, setFinished] = useState(false)
   // 已解出的下标集合；解出才能继续
   const [solved, setSolved] = useState<Set<number>>(() => new Set())
@@ -117,6 +119,7 @@ export default function Study() {
     setTheme(null)
     setPool([])
     setIdx(0)
+    setMediaIdx(0)
     setFinished(false)
     setSolved(new Set())
   }
@@ -148,7 +151,18 @@ export default function Study() {
     if (practice || !settings.autoSpeak || !cards[0]) return
     skipAutoRef.current = true
     lastAutoplayRef.current = 0
+    setMediaIdx(0)
     void speakEntryLesson(cards[0])
+    scheduleTeachIdleWork(() => {
+      const warm = (item: StudyCard | undefined) => {
+        if (item?.sourceDeckId && item.audioName) prefetchDeckAudio(item.sourceDeckId, item.audioName)
+        for (const example of item?.examples ?? []) {
+          if (item?.sourceDeckId && example.audioName) prefetchDeckAudio(item.sourceDeckId, example.audioName)
+        }
+      }
+      warm(cards[0])
+      warm(cards[1])
+    })
   }
 
   const startReview = () => {
@@ -156,6 +170,7 @@ export default function Study() {
     setMode('review')
     setPool(next)
     setIdx(0)
+    setMediaIdx(0)
     setFinished(false)
     setSolved(new Set())
     studied.current = new Set()
@@ -171,6 +186,7 @@ export default function Study() {
     setTheme(themeId)
     setPool(next)
     setIdx(0)
+    setMediaIdx(0)
     setFinished(false)
     setSolved(new Set())
     studied.current = new Set()
@@ -190,6 +206,7 @@ export default function Study() {
     setTheme(`import:${deckId}`)
     setPool(next)
     setIdx(0)
+    setMediaIdx(0)
     setFinished(false)
     setSolved(new Set())
     studied.current = new Set()
@@ -202,17 +219,22 @@ export default function Study() {
   // 每个词条随机派生一种题型（父级持有，便于按题型决定是否自动朗读）
   const ex = useMemo(() => (card ? buildExercise(card) : null), [card, idx])
 
-  useEffect(() => {
+  const prefetchAround = (index: number) => {
     const warm = (item: StudyCard | undefined) => {
       if (item?.sourceDeckId && item.audioName) prefetchDeckAudio(item.sourceDeckId, item.audioName)
       for (const example of item?.examples ?? []) {
         if (item?.sourceDeckId && example.audioName) prefetchDeckAudio(item.sourceDeckId, example.audioName)
       }
     }
-    warm(pool[idx])
-    warm(pool[idx + 1])
-    warm(pool[idx - 1])
-  }, [idx, pool])
+    warm(pool[index])
+    warm(pool[index + 1])
+    warm(pool[index - 1])
+  }
+
+  const queuePrefetch = (index: number) => {
+    setMediaIdx(index)
+    scheduleTeachIdleWork(() => prefetchAround(index))
+  }
 
   // 自动朗读：教学模式总是读（这就是"听"的部分）；练习模式只读不泄题的题型
   useEffect(() => {
@@ -269,6 +291,15 @@ export default function Study() {
       setFinished(true)
       return
     }
+    if (!practice) {
+      // 手指还在拖时只停掉上一张的声音并改下标；自动朗读和预取等到停稳。
+      stop()
+      lastAutoplayRef.current = null
+      skipAutoRef.current = true
+      idxRef.current = next
+      startTransition(() => setIdx(next))
+      return
+    }
     startTeachAutoplay(next)
     idxRef.current = next
     setIdx(next)
@@ -279,10 +310,10 @@ export default function Study() {
     if (finished) return
     if (visible !== idxRef.current) {
       goToTeachCard(visible)
-      return
     }
-    if (lastAutoplayRef.current === visible) return
-    startTeachAutoplay(visible)
+    if (practice) return
+    if (lastAutoplayRef.current !== visible) startTeachAutoplay(visible)
+    queuePrefetch(visible)
   }
 
   const advance = (mark: boolean) => {
@@ -671,7 +702,7 @@ export default function Study() {
                 {i + 1} / {pool.length}
               </span>
               <div className="teach-poker-body">
-                <DeckImage deckId={c.sourceDeckId} name={c.imageName} />
+                <DeckImage deckId={c.sourceDeckId} name={c.imageName} load={shouldRenderTeachCardMedia(i, mediaIdx)} />
                 <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{c.german}</h2>
                 <IpaLine text={c.german} ipa={c.ipa} fromImport={c.fromImport} />
                 <div className="teach-poker-reveal mt-4">

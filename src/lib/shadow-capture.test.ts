@@ -3,6 +3,7 @@ import {
   shouldResetShadowSession,
   stopRecognizer,
   stopRecorder,
+  stopShadowCaptureNow,
   stopTracks,
   type RecogLike,
   type RecorderLike,
@@ -133,5 +134,34 @@ describe('shouldResetShadowSession', () => {
 
   it('首次进入（空键）视为重置', () => {
     expect(shouldResetShadowSession('', 'card-1:der Abend')).toBe(true)
+  })
+})
+
+describe('stopShadowCaptureNow', () => {
+  it('关闭弹层时立刻 abort 识别器并停掉轨道，不等 onend', () => {
+    let onendCalled = false
+    const recog: RecogLike = {
+      onresult: () => {},
+      onerror: () => {},
+      onend: () => {
+        onendCalled = true
+      },
+      abort: vi.fn(),
+      stop: vi.fn(),
+    }
+    recog.abort = vi.fn(() => {
+      if (typeof recog.onend === 'function') (recog.onend as () => void)()
+    })
+    const track = vi.fn()
+    const result = stopShadowCaptureNow({
+      recog,
+      recorder: { state: 'recording', stop: vi.fn(), stream: { getTracks: () => [{ stop: track }] } },
+      stream: { getTracks: () => [{ stop: track }] },
+    })
+    expect(result.waitedForOnEnd).toBe(false)
+    expect(recog.abort).toHaveBeenCalledTimes(1)
+    expect(recog.onend).toBeNull()
+    expect(onendCalled).toBe(false)
+    expect(track).toHaveBeenCalled()
   })
 })
