@@ -9,6 +9,9 @@ const study = readFileSync(join(root, 'src/pages/Study.tsx'), 'utf8')
 const capture = readFileSync(join(root, 'src/lib/shadow-capture.ts'), 'utf8')
 const session = readFileSync(join(root, 'src/lib/shadow-session.ts'), 'utf8')
 const match = readFileSync(join(root, 'src/lib/shadow.ts'), 'utf8')
+const recog = readFileSync(join(root, 'src/lib/shadow-recog.ts'), 'utf8')
+const hook = readFileSync(join(root, 'src/hooks/useSpeech.ts'), 'utf8')
+const tts = readFileSync(join(root, 'src/lib/tts.ts'), 'utf8')
 const exercises = readFileSync(join(root, 'src/lib/exercises.ts'), 'utf8')
 
 describe('shadow and mic wiring', () => {
@@ -33,7 +36,7 @@ describe('shadow and mic wiring', () => {
     const recogStart = shadow.indexOf('const startRecognition')
     const recogEnd = shadow.indexOf('const startRecording')
     const recogBlock = shadow.slice(recogStart, recogEnd)
-    expect(recogBlock).toContain('recog.start()')
+    expect(recogBlock).toContain('attempt.start()')
     expect(recogBlock).not.toMatch(/setTimeout\s*\(/)
     expect(recogBlock).not.toContain('getUserMedia')
     expect(session).toContain("export const SHADOW_RECOG_LANG = 'de-DE'")
@@ -65,5 +68,22 @@ describe('swipe jank wiring', () => {
     expect(study).toContain('shouldRenderTeachCardMedia')
     expect(study).toContain('queuePrefetch(visible)')
     expect(study).toMatch(/if \(lastAutoplayRef\.current !== visible\) startTeachAutoplay\(visible\)/)
+  })
+})
+
+describe('bank TTS glow and 跟读 retry wiring', () => {
+  it('非 Anki 的 speak 路径把 onPlaying 接到播放态，慢速用 isSlowPlaybackRate', () => {
+    expect(hook).toContain('isSlowPlaybackRate')
+    expect(hook).toContain('speechPhaseForPass')
+    expect(hook).toContain('onPlaying:')
+    expect(tts).toContain('notifyPlaying')
+    expect(tts).toContain('onPlaying')
+  })
+
+  it('每次开始聆听都新建识别器并 bindShadowRecognition，结算不只靠 onend', () => {
+    expect(shadow).toContain('bindShadowRecognition')
+    expect(shadow).toContain('new Ctor()')
+    expect(recog).toContain('recognitionIsFinal')
+    expect(capture).toContain('opts?.running === false')
   })
 })
