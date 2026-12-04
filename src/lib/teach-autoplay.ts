@@ -79,13 +79,16 @@ export function resolveIndexAfterRapidSlides(input: {
 
 export type TeachSwipeAction = { type: 'stay' } | { type: 'goto'; index: number } | { type: 'finish' }
 
-/** Swiper onSlideChange 时该通知父级去哪一张。 */
+/**
+ * Swiper onSlideChange 时该通知父级去哪一张。
+ * 不能因为「父级正在 slideTo」就丢掉用户的下一次滑动：那个标志若没在
+ * transitionEnd 清掉，连续的下一个/上一个都会被吞掉，既不改下标也不朗读。
+ * 父级若已把 currentIndex 写成目标，activeIndex 相同则 stay，不会重复通知。
+ */
 export function teachSwipeAction(input: {
   activeIndex: number
   currentIndex: number
-  syncingFromParent: boolean
 }): TeachSwipeAction {
-  if (input.syncingFromParent) return { type: 'stay' }
   if (input.activeIndex === input.currentIndex) return { type: 'stay' }
   return { type: 'goto', index: input.activeIndex }
 }
@@ -94,4 +97,68 @@ export function teachSwipeAction(input: {
 export function teachLastCardFinishAction(isEnd: boolean, finishIntent: boolean): TeachSwipeAction {
   if (isEnd && finishIntent) return { type: 'finish' }
   return { type: 'stay' }
+}
+
+export type TeachAutoplayEvent =
+  | { type: 'change'; index: number }
+  | { type: 'settle'; index: number }
+  | { type: 'finish' }
+
+export interface TeachAutoplaySessionResult {
+  spoken: number[]
+  stops: number
+  finished: boolean
+  lastStarted: number | null
+}
+
+/**
+ * 模拟一串「下标变化 / 滑动停稳 / 结束会话」后的自动朗读。
+ * settle 时如果这张还没开读（例如中间的 slideChange 被丢掉），必须补读；
+ * 若已经在读同一张，则不要重头再读一遍。
+ */
+export function runTeachAutoplaySession(input: {
+  autoSpeak: boolean
+  practice?: boolean
+  poolLength: number
+  startIndex?: number
+  events: TeachAutoplayEvent[]
+}): TeachAutoplaySessionResult {
+  const practice = input.practice ?? false
+  let lastStarted: number | null = input.startIndex ?? null
+  let finished = false
+  const spoken: number[] = []
+  let stops = 0
+
+  const apply = (nextIndex: number, kind: 'change' | 'settle') => {
+    const decision = decideTeachAutoplay({
+      autoSpeak: input.autoSpeak,
+      practice,
+      finished,
+      nextIndex,
+      poolLength: input.poolLength,
+    })
+    if (decision.speakIndex == null) {
+      if (decision.stopPrevious) {
+        stops += 1
+        lastStarted = null
+      }
+      return
+    }
+    if (kind === 'settle' && lastStarted === decision.speakIndex) return
+    if (decision.stopPrevious) stops += 1
+    lastStarted = decision.speakIndex
+    spoken.push(decision.speakIndex)
+  }
+
+  for (const event of input.events) {
+    if (event.type === 'finish') {
+      finished = true
+      stops += 1
+      lastStarted = null
+      continue
+    }
+    apply(event.index, event.type)
+  }
+
+  return { spoken, stops, finished, lastStarted }
 }

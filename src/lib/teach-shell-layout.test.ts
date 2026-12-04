@@ -148,3 +148,31 @@ describe('teach mode switch size', () => {
     expect(minH).toMatch(/^(2rem|2\.25rem|2\.5rem|32px|36px|40px|min\()/)
   })
 })
+
+describe('teach capsule glow', () => {
+  const bar = 'div.teach-action-bar'
+  const pill = 'div.teach-capsules > button.teach-capsule'
+
+  it('底栏不裁剪播放光环：overflow 可见，顶部留出阴影空间', () => {
+    const overflow = winningValue(css, [bar], 'overflow')
+    expect(overflow).toBe('visible')
+    const padTop = winningValue(css, [bar], 'padding-top')
+    expect(padTop).toBeDefined()
+    const rem = padTop && padTop.endsWith('rem') ? Number.parseFloat(padTop) : NaN
+    const px = padTop && padTop.endsWith('px') ? Number.parseFloat(padTop) : NaN
+    if (!Number.isNaN(rem)) expect(rem).toBeGreaterThanOrEqual(0.75)
+    else if (!Number.isNaN(px)) expect(px).toBeGreaterThanOrEqual(12)
+    else throw new Error(`unexpected padding-top: ${padTop}`)
+
+    const pillOverflow = winningValue(css, [pill], 'overflow')
+    expect(pillOverflow).toBe('visible')
+    expect(css).toContain('.transport-playing')
+    expect(css).toMatch(/0\s+0\s+0\s+3px/)
+  })
+
+  it('放开 overflow 后三颗胶囊仍不能变成 100% 宽', () => {
+    const width = winningValue(css, [pill], 'width')
+    expect(width).toBeDefined()
+    expect(width).not.toMatch(/100\s*%/)
+  })
+})

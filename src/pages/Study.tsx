@@ -103,6 +103,7 @@ export default function Study() {
   const studied = useRef(new Set<number>())
   const idxRef = useRef(0)
   idxRef.current = idx
+  const lastAutoplayRef = useRef<number | null>(null)
 
   if (
     decksReady &&
@@ -144,6 +145,7 @@ export default function Study() {
     // 练习模式的题型要等渲染后才知道该不该读，避免在点击里泄题
     if (practice || !settings.autoSpeak || !cards[0]) return
     skipAutoRef.current = true
+    lastAutoplayRef.current = 0
     void speakEntryLesson(cards[0])
   }
 
@@ -213,6 +215,26 @@ export default function Study() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [idx, card?.german, finished])
 
+  const startTeachAutoplay = (visible: number) => {
+    const decision = decideTeachAutoplay({
+      autoSpeak: settings.autoSpeak,
+      practice,
+      finished: false,
+      nextIndex: visible,
+      poolLength: pool.length,
+    })
+    if (decision.speakIndex == null) {
+      if (decision.stopPrevious) {
+        stop()
+        lastAutoplayRef.current = null
+      }
+      return
+    }
+    skipAutoRef.current = true
+    lastAutoplayRef.current = decision.speakIndex
+    void speakEntryLesson(pool[decision.speakIndex])
+  }
+
   const goToTeachCard = (next: number) => {
     const current = idxRef.current
     if (next === current) return
@@ -223,24 +245,25 @@ export default function Study() {
     if (next < 0) return
     if (next >= pool.length) {
       skipAutoRef.current = true
+      lastAutoplayRef.current = null
       stop()
       setFinished(true)
       return
     }
-    const decision = decideTeachAutoplay({
-      autoSpeak: settings.autoSpeak,
-      practice,
-      finished: false,
-      nextIndex: next,
-      poolLength: pool.length,
-    })
-    if (decision.stopPrevious && decision.speakIndex == null) stop()
-    if (decision.speakIndex != null) {
-      skipAutoRef.current = true
-      void speakEntryLesson(pool[decision.speakIndex])
-    }
+    startTeachAutoplay(next)
     idxRef.current = next
     setIdx(next)
+  }
+
+  /** 滑动停稳后：若可见卡还没开读（连续滑时通知被丢掉），补读这一张。 */
+  const onTeachCardSettled = (visible: number) => {
+    if (finished) return
+    if (visible !== idxRef.current) {
+      goToTeachCard(visible)
+      return
+    }
+    if (lastAutoplayRef.current === visible) return
+    startTeachAutoplay(visible)
   }
 
   const advance = (mark: boolean) => {
@@ -621,6 +644,7 @@ export default function Study() {
           index={idx}
           onIndexChange={(next) => goToTeachCard(next)}
           onFinish={() => goToTeachCard(pool.length)}
+          onSettled={onTeachCardSettled}
           getKey={(c, i) => c.sourceGuid ?? `${c.german}-${i}`}
           renderItem={(c, i) => (
             <div className="teach-poker">

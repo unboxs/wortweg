@@ -3,6 +3,7 @@ import {
   autoplayAfterIndexBurst,
   decideTeachAutoplay,
   resolveIndexAfterRapidSlides,
+  runTeachAutoplaySession,
   teachLastCardFinishAction,
   teachSwipeAction,
 } from './teach-autoplay'
@@ -107,19 +108,20 @@ describe('resolveIndexAfterRapidSlides', () => {
 
 describe('teachSwipeAction', () => {
   it('把 slideChange 映射到明确的目标下标，而不是 +1/-1', () => {
-    expect(teachSwipeAction({ activeIndex: 5, currentIndex: 0, syncingFromParent: false })).toEqual({
+    expect(teachSwipeAction({ activeIndex: 5, currentIndex: 0 })).toEqual({
       type: 'goto',
       index: 5,
     })
-    expect(teachSwipeAction({ activeIndex: 2, currentIndex: 5, syncingFromParent: false })).toEqual({
+    expect(teachSwipeAction({ activeIndex: 2, currentIndex: 5 })).toEqual({
       type: 'goto',
       index: 2,
     })
   })
 
-  it('父级 slideTo 同步中或下标未变时不重复通知', () => {
-    expect(teachSwipeAction({ activeIndex: 3, currentIndex: 2, syncingFromParent: true })).toEqual({ type: 'stay' })
-    expect(teachSwipeAction({ activeIndex: 2, currentIndex: 2, syncingFromParent: false })).toEqual({ type: 'stay' })
+  it('下标未变时不重复通知；用户又滑到新卡时即使动画未结束也要通知，不能吞掉连续的下一个/上一个', () => {
+    expect(teachSwipeAction({ activeIndex: 2, currentIndex: 2 })).toEqual({ type: 'stay' })
+    expect(teachSwipeAction({ activeIndex: 3, currentIndex: 2 })).toEqual({ type: 'goto', index: 3 })
+    expect(teachSwipeAction({ activeIndex: 1, currentIndex: 2 })).toEqual({ type: 'goto', index: 1 })
   })
 
   it('末卡再向前滑则结束会话', () => {
@@ -161,5 +163,107 @@ describe('autoplay session log', () => {
     const { spoken, stops } = playBurst(false, [1, 2, 4])
     expect(spoken).toEqual([])
     expect(stops).toBe(3)
+  })
+})
+
+describe('runTeachAutoplaySession', () => {
+  it('连续下一个、下一个：每张在变化时开读，最终停在最后一张', () => {
+    const result = runTeachAutoplaySession({
+      autoSpeak: true,
+      poolLength: 10,
+      events: [
+        { type: 'change', index: 1 },
+        { type: 'settle', index: 1 },
+        { type: 'change', index: 2 },
+        { type: 'settle', index: 2 },
+      ],
+    })
+    expect(result.spoken).toEqual([1, 2])
+    expect(result.spoken.at(-1)).toBe(2)
+    expect(result.lastStarted).toBe(2)
+  })
+
+  it('连续上一个、上一个：同样朗读最终可见的那张', () => {
+    const result = runTeachAutoplaySession({
+      autoSpeak: true,
+      poolLength: 10,
+      startIndex: 4,
+      events: [
+        { type: 'change', index: 3 },
+        { type: 'settle', index: 3 },
+        { type: 'change', index: 2 },
+        { type: 'settle', index: 2 },
+      ],
+    })
+    expect(result.spoken).toEqual([3, 2])
+    expect(result.spoken.at(-1)).toBe(2)
+    expect(result.lastStarted).toBe(2)
+  })
+
+  it('一次滑过好几张后只保证最终可见的那张被朗读', () => {
+    const result = runTeachAutoplaySession({
+      autoSpeak: true,
+      poolLength: 10,
+      events: [
+        { type: 'change', index: 1 },
+        { type: 'change', index: 2 },
+        { type: 'change', index: 5 },
+        { type: 'settle', index: 5 },
+      ],
+    })
+    expect(result.spoken.at(-1)).toBe(5)
+    expect(result.lastStarted).toBe(5)
+  })
+
+  it('中间的 slideChange 被丢掉时，停稳后仍要补读当前可见的卡', () => {
+    const result = runTeachAutoplaySession({
+      autoSpeak: true,
+      poolLength: 10,
+      startIndex: 1,
+      events: [{ type: 'settle', index: 2 }],
+    })
+    expect(result.spoken).toEqual([2])
+    expect(result.lastStarted).toBe(2)
+  })
+
+  it('停稳时如果已经在读这一张，不要重头再读', () => {
+    const result = runTeachAutoplaySession({
+      autoSpeak: true,
+      poolLength: 10,
+      events: [
+        { type: 'change', index: 1 },
+        { type: 'settle', index: 1 },
+      ],
+    })
+    expect(result.spoken).toEqual([1])
+  })
+
+  it('关掉自动朗读时连续翻页都不读，只停掉残留语音', () => {
+    const result = runTeachAutoplaySession({
+      autoSpeak: false,
+      poolLength: 10,
+      events: [
+        { type: 'change', index: 1 },
+        { type: 'settle', index: 1 },
+        { type: 'change', index: 2 },
+        { type: 'settle', index: 2 },
+      ],
+    })
+    expect(result.spoken).toEqual([])
+    expect(result.stops).toBeGreaterThan(0)
+    expect(result.lastStarted).toBeNull()
+  })
+
+  it('末卡再向前结束会话时停掉语音，不再开读', () => {
+    const result = runTeachAutoplaySession({
+      autoSpeak: true,
+      poolLength: 5,
+      startIndex: 4,
+      events: [{ type: 'finish' }],
+    })
+    expect(result.finished).toBe(true)
+    expect(result.spoken).toEqual([])
+    expect(result.stops).toBeGreaterThan(0)
+    expect(result.lastStarted).toBeNull()
   })
 })
