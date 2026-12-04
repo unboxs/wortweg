@@ -172,6 +172,14 @@ function buildLetters(word: string): { skeleton: string; missing: string } | nul
   return { skeleton, missing }
 }
 
+/** 内置 example 或导入牌组 examples 里的第一句，没有就不造句。 */
+export function entryExampleText(entry: ExEntry): string | undefined {
+  const hit = entry.examples?.find((item) => item.de?.trim())
+  if (hit?.de?.trim()) return hit.de
+  const fallback = entry.example?.trim()
+  return fallback || undefined
+}
+
 function buildCloze(example: string, base: string): string | null {
   const i = example.toLowerCase().indexOf(base.toLowerCase())
   if (i === -1) return null
@@ -193,9 +201,10 @@ export function eligibleKinds(entry: ExEntry): ExerciseKind[] {
   const letters = buildLetters(noun ? noun.base : entry.german)
   if (noun) kinds.push('article', 'article') // 冠词是德语核心痛点，权重加倍
   if (letters) kinds.push('letters')
-  const clozeText = entry.example ? buildCloze(entry.example, noun ? noun.base : entry.german) : null
+  const exampleText = entryExampleText(entry)
+  const clozeText = exampleText ? buildCloze(exampleText, noun ? noun.base : entry.german) : null
   if (clozeText) kinds.push('cloze')
-  const sentence = entry.example ? buildSentence(entry.example) : null
+  const sentence = exampleText ? buildSentence(exampleText) : null
   if (sentence) kinds.push('sentence')
   return kinds
 }
@@ -205,8 +214,9 @@ export function buildExercise(entry: ExEntry): Exercise {
   const noun = nounPhrase(entry.german)
   const kinds = eligibleKinds(entry)
   const letters = buildLetters(noun ? noun.base : entry.german)
-  const clozeText = entry.example ? buildCloze(entry.example, noun ? noun.base : entry.german) : null
-  const sentence = entry.example ? buildSentence(entry.example) : null
+  const exampleText = entryExampleText(entry)
+  const clozeText = exampleText ? buildCloze(exampleText, noun ? noun.base : entry.german) : null
+  const sentence = exampleText ? buildSentence(exampleText) : null
 
   const kind = pick(kinds)
   switch (kind) {

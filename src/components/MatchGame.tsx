@@ -1,82 +1,99 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'framer-motion'
 import { Link2, X } from 'lucide-react'
 import { useStore } from '../store'
-import { normalizeDe } from '../lib/goldlist'
-import { shuffle } from '../lib/exercises'
-import { BANK } from '../data/bank'
+import { uniqueMatchPairs, makeMatchRound, gradeMatch, type MatchRound } from '../lib/practice-games'
+import { usePracticePool, type PracticeSource } from '../hooks/usePracticePool'
+import PracticeSourcePicker from './PracticeSourcePicker'
 
 /**
  * 连线练习：左词右义，点词点义配对。
- * 优先用已掌握的词（巩固长期记忆）；不足 4 个时从词库随机主题抽未学的词。
+ * 一轮 5–8 对（词少也可以更少）。词源可选已掌握、词库、已导入牌组或正在抄写的 Headlist。
  */
 
-interface Pair {
-  german: string
-  zh: string
-}
-
-function makeBatch(mastered: Pair[], used: Set<string>): { pairs: Pair[]; fromBank: boolean } {
-  if (mastered.length >= 4) return { pairs: shuffle(mastered).slice(0, 4), fromBank: false }
-  const cat = BANK[Math.floor(Math.random() * BANK.length)]
-  const fresh = cat.entries
-    .filter((e) => !used.has(normalizeDe(e.german)))
-    .map((e) => ({ german: e.german, zh: e.zh }))
-    .filter((p, i, arr) => arr.findIndex((x) => x.zh === p.zh) === i) // 释义去重，避免二义
-  return { pairs: shuffle(fresh).slice(0, 4), fromBank: true }
-}
-
 export default function MatchGame({ onExit }: { onExit: () => void }) {
-  const lists = useStore((s) => s.lists)
-  const mastered = useMemo(
-    () =>
-      lists
-        .flatMap((l) => l.entries)
-        .filter((e) => e.mastered)
-        .map((e) => ({ german: e.german, zh: e.zh })),
-    [lists],
-  )
-  const used = useMemo(() => new Set(lists.flatMap((l) => l.entries.map((e) => normalizeDe(e.german)))), [lists])
-
+  const recordStudy = useStore((s) => s.recordStudy)
+  const [source, setSource] = useState<PracticeSource | null>(null)
+  const [picking, setPicking] = useState(true)
+  const pool = usePracticePool(source)
   const [round, setRound] = useState(0)
-  const [batch, setBatch] = useState(() => makeBatch(mastered, used))
+  const [batch, setBatch] = useState<MatchRound | null>(null)
+  const [usedIds, setUsedIds] = useState<string[]>([])
   const [locked, setLocked] = useState<Set<string>>(new Set())
   const [selWord, setSelWord] = useState<string | null>(null)
   const [wrongZh, setWrongZh] = useState<string | null>(null)
+  const [complete, setComplete] = useState(false)
 
-  const rightCol = useMemo(() => shuffle(batch.pairs.map((p) => p.zh)), [batch])
+  const allPairs = uniqueMatchPairs(pool.entries)
+
+  const beginRound = (pairs = allPairs, used = usedIds) => {
+    const next = makeMatchRound(pairs, used)
+    setBatch(next)
+    setLocked(new Set())
+    setSelWord(null)
+    setWrongZh(null)
+    setComplete(false)
+    return next
+  }
+
+  // 词源载入完成后开第一轮
+  useEffect(() => {
+    if (picking || !source || pool.loading) return
+    setRound(0)
+    setUsedIds([])
+    beginRound(uniqueMatchPairs(pool.entries), [])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [picking, source, pool.loading, pool.entries])
+
+  const chooseSource = (next: PracticeSource) => {
+    setSource(next)
+    setPicking(false)
+  }
+
+  const changeSource = () => {
+    setPicking(true)
+    setBatch(null)
+    setRound(0)
+    setUsedIds([])
+    setLocked(new Set())
+    setSelWord(null)
+    setWrongZh(null)
+    setComplete(false)
+  }
 
   const tapWord = (g: string) => {
-    if (locked.has(g)) return
+    if (complete || locked.has(g)) return
     setSelWord(g === selWord ? null : g)
     setWrongZh(null)
   }
 
   const tapZh = (zh: string) => {
-    if (!selWord) return
-    const pair = batch.pairs.find((p) => p.german === selWord)
-    if (pair && pair.zh === zh) {
-      // 副作用不能放进 setState updater（StrictMode 双调用会重复触发）
+    if (complete || !selWord || !batch) return
+    const result = gradeMatch(selWord, zh, batch.pairs)
+    if (result === 'correct') {
       const willComplete = locked.size + 1 === batch.pairs.length
+      const word = selWord
       setLocked((prev) => {
         const next = new Set(prev)
-        next.add(selWord)
+        next.add(word)
         return next
       })
       setSelWord(null)
-      useStore.getState().recordStudy(1)
-      if (willComplete) {
-        window.setTimeout(() => {
-          setRound((r) => r + 1)
-          setBatch(makeBatch(mastered, used))
-          setLocked(new Set())
-        }, 700)
-      }
-    } else {
+      recordStudy(1)
+      if (willComplete) setComplete(true)
+    } else if (result === 'wrong') {
       setWrongZh(zh)
       window.setTimeout(() => setWrongZh(null), 550)
       setSelWord(null)
     }
+  }
+
+  const nextRound = () => {
+    if (!batch) return
+    const used = [...usedIds, ...batch.pairs.map((p) => p.id)]
+    setUsedIds(used)
+    const next = beginRound(allPairs, used)
+    if (next) setRound((r) => r + 1)
   }
 
   const cellCls = (state: 'idle' | 'sel' | 'locked' | 'wrong') =>
@@ -90,34 +107,104 @@ export default function MatchGame({ onExit }: { onExit: () => void }) {
             : 'hover:border-zinc-300 dark:hover:border-white/20'
     }`
 
+  const header = (title: string, right?: ReactNode) => (
+    <div className="flex items-center justify-between">
+      <button
+        type="button"
+        onClick={onExit}
+        className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200"
+        aria-label="退出"
+      >
+        <X size={18} />
+      </button>
+      <div className="flex items-center gap-2 text-sm font-semibold text-zinc-500 dark:text-zinc-400">
+        <Link2 size={16} className="text-amber-500 dark:text-amber-300" />
+        {title}
+      </div>
+      {right ?? <span className="w-8" />}
+    </div>
+  )
+
+  if (picking || !source) {
+    return (
+      <div className="drill-shell mx-auto flex min-h-dvh w-full max-w-lg flex-col">
+        {header('连线')}
+        <p className="mt-3 text-center text-xs text-zinc-400 dark:text-zinc-500">
+          先点一个德语词，再点它对应的释义。一轮 5–8 对，词少也可以更少。
+        </p>
+        <div className="mt-6 flex-1">
+          <PracticeSourcePicker value={source} onChange={chooseSource} mode="match" />
+        </div>
+      </div>
+    )
+  }
+
+  if (pool.loading) {
+    return (
+      <div className="drill-shell mx-auto flex min-h-dvh w-full max-w-lg flex-col">
+        {header('连线')}
+        <div className="flex flex-1 items-center justify-center">
+          <p className="text-sm text-zinc-400 dark:text-zinc-500">正在载入…</p>
+        </div>
+      </div>
+    )
+  }
+
+  if (!batch || allPairs.length < 2) {
+    return (
+      <div className="drill-shell mx-auto flex min-h-dvh w-full max-w-lg flex-col">
+        {header('连线')}
+        <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
+          <p className="text-sm text-zinc-500 dark:text-zinc-400">
+            {pool.emptyHint || '可用词条不足 2 个，换一个词源试试。'}
+          </p>
+          <button type="button" className="btn btn-ghost" onClick={changeSource}>
+            换词源
+          </button>
+          <button type="button" className="btn btn-ghost" onClick={onExit}>
+            返回
+          </button>
+        </div>
+      </div>
+    )
+  }
+
   return (
     <div className="drill-shell mx-auto flex min-h-dvh w-full max-w-lg flex-col">
-      <div className="flex items-center justify-between">
-        <button onClick={onExit} className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200">
-          <X size={18} />
-        </button>
-        <div className="flex items-center gap-2 text-sm font-semibold text-zinc-500 dark:text-zinc-400">
-          <Link2 size={16} className="text-amber-500 dark:text-amber-300" />
-          连线练习 · 第 {round + 1} 轮 · {locked.size}/{batch.pairs.length}
-        </div>
-        <span className="text-[10px] text-zinc-400 dark:text-zinc-600">
-          {batch.fromBank ? '词库新词' : '已掌握'}
-        </span>
-      </div>
+      {header(
+        `连线 · 第 ${round + 1} 轮 · ${locked.size}/${batch.pairs.length}`,
+        <button
+          type="button"
+          onClick={changeSource}
+          className="cursor-pointer text-[11px] text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200"
+        >
+          换词源
+        </button>,
+      )}
 
-      <p className="mt-3 text-center text-xs text-zinc-400 dark:text-zinc-500">先点一个德语词，再点它对应的释义</p>
+      <p className="mt-3 text-center text-xs text-zinc-400 dark:text-zinc-500">
+        {pool.label} · 先点一个德语词，再点它对应的释义
+      </p>
 
-      {batch.pairs.length < 4 ? (
-        <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
-          <p className="text-sm text-zinc-500 dark:text-zinc-400">可用词条不足 4 个，先去蒸馏或扩充列表吧。</p>
-          <button className="btn btn-ghost" onClick={onExit}>返回</button>
+      {complete ? (
+        <div className="flex flex-1 flex-col items-center justify-center gap-4 text-center">
+          <p className="text-lg font-semibold text-emerald-600 dark:text-emerald-400">本轮完成</p>
+          <div className="flex gap-3">
+            <button type="button" className="btn btn-gold" onClick={nextRound}>
+              下一轮
+            </button>
+            <button type="button" className="btn btn-ghost" onClick={onExit}>
+              结束
+            </button>
+          </div>
         </div>
       ) : (
         <div className="mt-6 grid flex-1 grid-cols-2 content-start gap-2">
           <div className="space-y-2">
-            {batch.pairs.map((p) => (
+            {batch.left.map((p) => (
               <motion.button
-                key={p.german}
+                type="button"
+                key={p.id}
                 layout
                 onClick={() => tapWord(p.german)}
                 className={`${cellCls(locked.has(p.german) ? 'locked' : selWord === p.german ? 'sel' : 'idle')} block w-full`}
@@ -127,11 +214,12 @@ export default function MatchGame({ onExit }: { onExit: () => void }) {
             ))}
           </div>
           <div className="space-y-2">
-            {rightCol.map((zh) => {
+            {batch.right.map((zh) => {
               const pairZh = batch.pairs.find((p) => p.zh === zh)
               const isLocked = pairZh ? locked.has(pairZh.german) : false
               return (
                 <motion.button
+                  type="button"
                   key={zh}
                   layout
                   onClick={() => tapZh(zh)}
