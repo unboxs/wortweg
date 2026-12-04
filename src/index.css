@@ -137,17 +137,20 @@
   right: calc(1rem + env(safe-area-inset-right, 0px));
 }
 
-/* 上一词 / 下一词：手机上钉在视口底部，卡片区留出同等高度，避免被挡住。 */
+/* 学习页底部传输条（上一词 · 播放/慢速/跟读 · 下一词）。
+   手机上钉在视口底部、坐在应用底栏之上：bottom 只算底栏占位（底栏已吃掉安全区），
+   自己用普通紧凑内边距，不再叠加一次 safe-area-inset-bottom，否则会浮太高留缝。
+   与 src/lib/chrome.ts 的 wordNavBottomCss() 一致。 */
 .word-nav {
   position: fixed;
   left: 0;
   right: 0;
-  bottom: 0;
+  bottom: calc(3.5rem + env(safe-area-inset-bottom, 0px));
   z-index: 30;
   border-top: 1px solid #e4e4e7;
   background-color: #fafafa;
   padding-top: 0.75rem;
-  padding-bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+  padding-bottom: 0.75rem;
   padding-left: max(1.25rem, env(safe-area-inset-left, 0px));
   padding-right: max(1.25rem, env(safe-area-inset-right, 0px));
 }
@@ -157,8 +160,30 @@ html.dark .word-nav {
   background-color: #0c0c0e;
 }
 
+/* 传输条里的跳轨按钮：圆形描边，禁用时降透明度。 */
+.word-nav .transport-skip {
+  border-radius: 9999px;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* 正在朗读：主控加一圈琥珀光环，表示按下/发声中（不改变点击行为）。 */
+.transport-playing {
+  box-shadow:
+    0 0 0 3px rgb(251 191 36 / 0.45),
+    0 0 28px -4px var(--color-amber-500);
+}
+
+html.dark .transport-playing {
+  box-shadow:
+    0 0 0 3px rgb(251 191 36 / 0.35),
+    0 0 28px -4px var(--color-amber-500);
+}
+
+/* 卡片区留出传输条 + 底栏 + 安全区的高度，内容不被挡住。
+   与 src/lib/chrome.ts 的 wordScrollSpacerCss() 一致（7.5rem + 3.5rem + 安全区）。 */
 .word-scroll {
-  padding-bottom: calc(8.5rem + max(1rem, env(safe-area-inset-bottom, 0px)));
+  padding-bottom: calc(11rem + env(safe-area-inset-bottom, 0px));
 }
 
 @media (min-width: 768px) {

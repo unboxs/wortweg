@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, PlusCircle, RefreshCw, Shuffle, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
+import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, PlusCircle, RefreshCw, Shuffle, SkipBack, SkipForward, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
 import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
@@ -78,7 +78,7 @@ export default function Study() {
   const setSettings = useStore((s) => s.setSettings)
   const createList = useStore((s) => s.createList)
   const recordStudy = useStore((s) => s.recordStudy)
-  const { speakEntry, speakEntryLesson, speakEntryWithExamples } = useSpeech()
+  const { speakEntry, speakEntryLesson, speakEntryWithExamples, busy } = useSpeech()
   const { decks: importedDecks, ready: decksReady } = useImportedDecks()
   const practice = settings.studyMode === 'practice'
   // 开场/翻页的自动朗读必须发生在点击调用栈里，iOS 才允许出声。
@@ -545,11 +545,17 @@ export default function Study() {
           </div>
 
           <div className="word-nav">
-            <div className="mx-auto flex max-w-xl gap-3">
-              <button onClick={() => (idx > 0 ? setIdx(idx - 1) : undefined)} disabled={idx === 0} className="btn btn-ghost h-12 flex-1 text-base">
-                上一词
+            <div className="mx-auto flex max-w-xl items-center gap-3">
+              <button
+                onClick={() => (idx > 0 ? setIdx(idx - 1) : undefined)}
+                disabled={idx === 0}
+                className="btn btn-ghost transport-skip h-11 w-11 shrink-0 px-0"
+                aria-label="上一词"
+                title="上一词"
+              >
+                <SkipBack size={20} />
               </button>
-              <button onClick={() => advance(true)} className="btn btn-ghost h-12 px-5 text-xs">
+              <button onClick={() => advance(true)} className="btn btn-ghost h-12 flex-1 text-xs">
                 跳过此题
               </button>
             </div>
@@ -565,7 +571,8 @@ export default function Study() {
         </>
       ) : (
         <>
-          {/* 教学卡：看词 · 听音 · 释义延迟浮现 —— 不考试，先认识 */}
+          {/* 教学卡：看词 · 听音 · 释义延迟浮现 —— 不考试，先认识。
+              播放 / 慢速 / 跟读已移到底部传输条，卡面只留词、释义和例句，不再跳动。 */}
           <div className="word-scroll flex flex-1 items-center justify-center px-5 pt-6">
             <motion.div
               key={card.german}
@@ -582,31 +589,55 @@ export default function Study() {
                 <ExampleList examples={card.examples} fallback={card.example} deckId={card.sourceDeckId} allowShadow />
                 <GrammarLine grammar={card.grammar} level={card.level} />
               </motion.div>
-              {/* 播放和跟读同一行。窄屏放不下时整颗换行，仍紧挨着播放。 */}
-              <div className="mt-7 flex flex-wrap items-center justify-center gap-2">
-                <button onClick={() => void speakEntry(card)} className="btn btn-gold h-11 w-11 rounded-full px-0" title={card.audioName ? '牌组原声' : '朗读'} aria-label={card.audioName ? '牌组原声' : '朗读'}>
-                  <Volume2 size={18} />
-                </button>
-                <button onClick={() => void speakEntry(card, settings.slowRate)} className="btn btn-ghost h-11 w-11 rounded-full px-0" title={card.audioName ? '牌组原声慢放' : '慢速朗读'} aria-label={card.audioName ? '牌组原声慢放' : '慢速朗读'}>
-                  <Turtle size={17} />
-                </button>
-                <ShadowRead text={card.german} sourceDeckId={card.sourceDeckId} audioName={card.audioName} sessionKey={sessionKey} />
-              </div>
               <TtsNotice text={card.german} />
             </motion.div>
           </div>
 
+          {/* 底部传输条：左上一词 · 中间 慢速/朗读/跟读 · 右下一词。
+              两侧等宽（各一颗圆钮），中间簇始终光学居中；朗读为主控，做得更大。 */}
           <div className="word-nav">
-            <div className="mx-auto flex max-w-xl gap-3">
-              <button onClick={() => (idx > 0 ? setIdx(idx - 1) : undefined)} disabled={idx === 0} className="btn btn-ghost h-12 flex-1 text-base">
-                上一词
+            <div className="mx-auto flex max-w-xl items-center gap-2">
+              <button
+                onClick={() => (idx > 0 ? setIdx(idx - 1) : undefined)}
+                disabled={idx === 0}
+                className="btn btn-ghost transport-skip h-11 w-11 shrink-0 px-0"
+                aria-label="上一词"
+                title="上一词"
+              >
+                <SkipBack size={20} />
               </button>
-              <button onClick={() => advance(false)} className="btn btn-gold h-12 flex-1 text-base">
-                下一词 <ArrowRight size={17} />
+
+              <div className="flex min-w-0 flex-1 items-center justify-center gap-3">
+                <button
+                  onClick={() => void speakEntry(card, settings.slowRate)}
+                  className="btn btn-ghost h-11 w-11 shrink-0 rounded-full px-0"
+                  title={card.audioName ? '牌组原声慢放' : '慢速朗读'}
+                  aria-label={card.audioName ? '牌组原声慢放' : '慢速朗读'}
+                >
+                  <Turtle size={18} />
+                </button>
+                <button
+                  onClick={() => void speakEntry(card)}
+                  className={`btn btn-gold h-14 w-14 shrink-0 rounded-full px-0 ${busy ? 'transport-playing' : ''}`}
+                  title={card.audioName ? '牌组原声' : '朗读'}
+                  aria-label={card.audioName ? '牌组原声' : '朗读'}
+                >
+                  <Volume2 size={22} />
+                </button>
+                <ShadowRead text={card.german} sourceDeckId={card.sourceDeckId} audioName={card.audioName} sessionKey={sessionKey} />
+              </div>
+
+              <button
+                onClick={() => advance(false)}
+                className="btn btn-ghost transport-skip h-11 w-11 shrink-0 px-0"
+                aria-label="下一词"
+                title="下一词"
+              >
+                <SkipForward size={20} />
               </button>
             </div>
-            <p className="mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-              看词 · 听音（先常速，再慢速；有例句原声就接着播）· 播放旁边的跟读 · 走到下一个。觉得记住了，再切到「练习」。
+            <p className="mt-2.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
+              先听再跟读，觉得记住了再切到「练习」。
               <span className="shortcut-hint">
                 （<span className="kbd">S</span> 朗读
                 <span className="kbd ml-1">D</span> 慢速）
