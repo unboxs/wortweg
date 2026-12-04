@@ -65,3 +65,21 @@ export function stopRecorder(rec: RecorderLike | null | undefined, extraStream?:
 export function shouldResetShadowSession(prevKey: string, nextKey: string): boolean {
   return prevKey !== nextKey
 }
+
+export interface ShadowCaptureHandles {
+  recog?: RecogLike | null
+  recorder?: RecorderLike | null
+  stream?: StreamLike | null
+}
+
+/**
+ * 弹层一关就同步停麦：立刻 abort/stop 识别器、停掉录音器和全部轨道。
+ * 先清 onend，不等识别器自己结束。
+ */
+export function stopShadowCaptureNow(handles: ShadowCaptureHandles): {
+  waitedForOnEnd: false
+} {
+  stopRecognizer(handles.recog)
+  stopRecorder(handles.recorder, handles.stream)
+  return { waitedForOnEnd: false }
+}

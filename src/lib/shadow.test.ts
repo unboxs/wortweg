@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { transcribed } from './exercises'
-import { shadowMatch } from './shadow'
+import { normalizeShadowText, shadowMatch } from './shadow'
 
 describe('跟读比对不分大小写', () => {
   it('Zug、zug、ZUG 都算接近，别的词仍然不算', () => {
@@ -36,5 +36,46 @@ describe('跟读比对不分大小写', () => {
     expect(transcribed('strasse', 'Straße')).toBe(false)
     expect(transcribed('Strasse', 'Straße')).toBe(true)
     expect(shadowMatch('Haus', 'haus')).toBe(true)
+  })
+})
+
+describe('跟读去掉标点后再比', () => {
+  it('先统一小写，再删掉两边的标点', () => {
+    expect(normalizeShadowText('Haus!')).toBe('haus')
+    expect(normalizeShadowText('„Guten Tag!“')).toBe('guten tag')
+    expect(normalizeShadowText('Wie geht\'s?')).toBe('wie gehts')
+    expect(shadowMatch('Haus!', 'haus')).toBe(true)
+    expect(shadowMatch('„Guten Tag!“', 'guten tag')).toBe(true)
+    expect(shadowMatch('Guten Tag.', 'GUTEN TAG')).toBe(true)
+  })
+
+  it("删掉撇号后 geht's 变成 gehts，不是 geht s；另一侧的 geht s 靠去空格仍能对上", () => {
+    expect(normalizeShadowText("geht's")).toBe('gehts')
+    expect(normalizeShadowText('geht’s')).toBe('gehts')
+    expect(normalizeShadowText("Wie geht's?")).toBe('wie gehts')
+    expect(normalizeShadowText('wie geht s')).toBe('wie geht s')
+    expect(shadowMatch("Wie geht's?", 'wie gehts')).toBe(true)
+    expect(shadowMatch("Wie geht's?", 'wie geht s')).toBe(true)
+    expect(shadowMatch('wie gehts', "Wie geht's?")).toBe(true)
+  })
+
+  it('德语变音和 ß 在折叠后保留为已有的 ae/oe/ue/ss，不当成标点丢掉', () => {
+    expect(normalizeShadowText('Äpfel')).toBe('aepfel')
+    expect(normalizeShadowText('Straße!')).toBe('strasse')
+    expect(normalizeShadowText('Größe')).toBe('groesse')
+    expect(shadowMatch('Straße!', 'strasse')).toBe(true)
+    expect(shadowMatch('Äpfel?', 'AEPFEL')).toBe(true)
+  })
+
+  it('词条跟读和例句跟读用同一套比对', () => {
+    expect(shadowMatch('der Zug.', 'DER ZUG')).toBe(true)
+    expect(shadowMatch('Das ist ein Haus!', 'das ist ein haus')).toBe(true)
+    expect(shadowMatch('„Guten Morgen.“', 'guten morgen')).toBe(true)
+  })
+
+  it('中文和排版标点也会被去掉', () => {
+    expect(normalizeShadowText('Hallo……')).toBe('hallo')
+    expect(normalizeShadowText('（Haus）')).toBe('haus')
+    expect(shadowMatch('Hallo——', 'hallo')).toBe(true)
   })
 })
