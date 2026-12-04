@@ -10,9 +10,10 @@ export const TAB_BAR_PAGE_GAP_REM = 1
 // 选择坞距底栏的间隙
 export const HEADLIST_DOCK_GAP_REM = 0.75
 
-// 学习页底部传输条（播放 / 慢速 / 跟读 + 上一词 / 下一词）自身的内容高度估算（不含安全区）
-// 紧凑播放器行：一行约 3rem 的主控（48px）+ 上下各 0.45rem 内边距，提示文字只在桌面出现
-export const WORD_NAV_TRANSPORT_REM = 4
+// 学习页底部传输条（常速播放 / 慢速播放 / 跟读）自身的内容高度估算（不含安全区）
+// 三个等大的 44px（2.75rem）圆钮 + 上下各 0.45rem 内边距 ≈ 3.65rem，取 3.75rem 留一点余量。
+// 翻卡已交给卡面手势与键盘，这一行不再有上一词/下一词，提示文字只在桌面出现。
+export const WORD_NAV_TRANSPORT_REM = 3.75
 
 // 底栏总占位
 export function tabBarClearanceCss(): string {

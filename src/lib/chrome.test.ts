@@ -18,8 +18,8 @@ describe('底栏布局常量', () => {
     expect(HEADLIST_DOCK_GAP_REM).toBe(0.75)
   })
 
-  it('学习页传输条内容高 4rem（紧凑播放器行）', () => {
-    expect(WORD_NAV_TRANSPORT_REM).toBe(4)
+  it('学习页传输条内容高 3.75rem（三个等大 44px 圆钮 + 紧凑内边距）', () => {
+    expect(WORD_NAV_TRANSPORT_REM).toBe(3.75)
   })
 })
 
@@ -48,7 +48,7 @@ describe('CSS 生成', () => {
 
   it('学习页滚动留白覆盖传输条 + 底栏 + 安全区', () => {
     const css = wordScrollSpacerCss()
-    expect(css).toBe('calc(4rem + 3.5rem + env(safe-area-inset-bottom, 0px))')
+    expect(css).toBe('calc(3.75rem + 3.5rem + env(safe-area-inset-bottom, 0px))')
     expect(css).toContain('safe-area-inset-bottom')
     expect(WORD_NAV_TRANSPORT_REM + TAB_BAR_CONTENT_REM).toBeGreaterThan(TAB_BAR_CONTENT_REM)
   })
