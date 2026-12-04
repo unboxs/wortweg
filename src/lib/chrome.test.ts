@@ -3,9 +3,12 @@ import {
   HEADLIST_DOCK_GAP_REM,
   TAB_BAR_CONTENT_REM,
   TAB_BAR_PAGE_GAP_REM,
+  WORD_NAV_TRANSPORT_REM,
   headlistDockBottomCss,
   pagePadBottomCss,
   tabBarClearanceCss,
+  wordNavBottomCss,
+  wordScrollSpacerCss,
 } from './chrome'
 
 describe('底栏布局常量', () => {
@@ -13,6 +16,10 @@ describe('底栏布局常量', () => {
     expect(TAB_BAR_CONTENT_REM).toBe(3.5)
     expect(TAB_BAR_PAGE_GAP_REM).toBe(1)
     expect(HEADLIST_DOCK_GAP_REM).toBe(0.75)
+  })
+
+  it('学习页传输条内容高 7.5rem', () => {
+    expect(WORD_NAV_TRANSPORT_REM).toBe(7.5)
   })
 })
 
@@ -31,5 +38,18 @@ describe('CSS 生成', () => {
     expect(css).toContain('3.5rem')
     expect(css).toContain('safe-area-inset-bottom')
     expect(TAB_BAR_CONTENT_REM + HEADLIST_DOCK_GAP_REM).toBeGreaterThan(TAB_BAR_CONTENT_REM)
+  })
+
+  it('学习页传输条坐在底栏之上，且不再叠加安全区', () => {
+    const css = wordNavBottomCss()
+    expect(css).toBe('calc(3.5rem + env(safe-area-inset-bottom, 0px))')
+    expect(css).toBe(tabBarClearanceCss())
+  })
+
+  it('学习页滚动留白覆盖传输条 + 底栏 + 安全区', () => {
+    const css = wordScrollSpacerCss()
+    expect(css).toBe('calc(7.5rem + 3.5rem + env(safe-area-inset-bottom, 0px))')
+    expect(css).toContain('safe-area-inset-bottom')
+    expect(WORD_NAV_TRANSPORT_REM + TAB_BAR_CONTENT_REM).toBeGreaterThan(TAB_BAR_CONTENT_REM)
   })
 })

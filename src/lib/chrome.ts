@@ -10,6 +10,10 @@ export const TAB_BAR_PAGE_GAP_REM = 1
 // 选择坞距底栏的间隙
 export const HEADLIST_DOCK_GAP_REM = 0.75
 
+// 学习页底部传输条（播放 / 慢速 / 跟读 + 上一词 / 下一词）自身的内容高度估算（不含安全区）
+// 一行 3.5rem 的主控 + 上下内边距 + 一行提示文字
+export const WORD_NAV_TRANSPORT_REM = 7.5
+
 // 底栏总占位
 export function tabBarClearanceCss(): string {
   return `calc(${TAB_BAR_CONTENT_REM}rem + env(safe-area-inset-bottom, 0px))`
@@ -23,4 +27,15 @@ export function pagePadBottomCss(): string {
 // 选择坞底部定位（“已选 · 建议 20–25，短列表也可以”保持在底栏之上）
 export function headlistDockBottomCss(): string {
   return `calc(${TAB_BAR_CONTENT_REM}rem + ${HEADLIST_DOCK_GAP_REM}rem + env(safe-area-inset-bottom, 0px))`
+}
+
+// 学习页传输条底部定位：坐在底栏之上。底栏已经吃掉了安全区，
+// 所以这里直接复用底栏占位，传输条自己只用普通内边距，不再叠加一次安全区。
+export function wordNavBottomCss(): string {
+  return tabBarClearanceCss()
+}
+
+// 学习页滚动区的底部留白：传输条 + 底栏 + 安全区，避免卡片内容被挡住
+export function wordScrollSpacerCss(): string {
+  return `calc(${WORD_NAV_TRANSPORT_REM}rem + ${TAB_BAR_CONTENT_REM}rem + env(safe-area-inset-bottom, 0px))`
 }
