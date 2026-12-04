@@ -630,6 +630,82 @@ html.dark .teach-card-frac {
   }
 }
 
+
+/* 例句区：不要跟释义一起延迟 0.4s 才出现。非当前牌保持透明，以免叠在后面露出来。 */
+.teach-example-slot {
+  min-height: 2.5rem;
+}
+
+.swiper-slide:not(.swiper-slide-active) .teach-example-slot {
+  opacity: 0;
+}
+
+/* 发音胶囊右上角：音频还在加载时的小角标，不改变按钮尺寸。 */
+.teach-audio-badge {
+  position: absolute;
+  top: -0.15rem;
+  right: -0.15rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  box-sizing: border-box;
+  border-radius: 9999px;
+  border: 2px solid rgb(228 228 231);
+  border-top-color: rgb(217 119 6);
+  background: transparent;
+  pointer-events: none;
+  animation: teach-audio-spin 0.7s linear infinite;
+}
+
+html.dark .teach-audio-badge {
+  border-color: rgb(63 63 70);
+  border-top-color: rgb(251 191 36);
+}
+
+@keyframes teach-audio-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .teach-audio-badge {
+    animation: none;
+    border-top-color: rgb(217 119 6);
+    opacity: 0.85;
+  }
+}
+
+/* 例句骨架：两行圆角灰条，宽度贴近例句排版，浅色/深色都可读。 */
+.teach-example-skeleton {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  min-height: 2.5rem;
+}
+
+.teach-example-skeleton-start {
+  align-items: flex-start;
+}
+
+.teach-example-skeleton-line {
+  display: block;
+  height: 0.7rem;
+  border-radius: 9999px;
+  background-color: rgb(228 228 231);
+}
+
+html.dark .teach-example-skeleton-line {
+  background-color: rgb(63 63 70);
+}
+
+.teach-example-skeleton-line:nth-child(1) {
+  width: 86%;
+}
+
+.teach-example-skeleton-line:nth-child(2) {
+  width: 62%;
+}
+
 /* 下 10%：三个较窄等权胶囊。padding-bottom 用安全区（含在 10% 里）。
    overflow 必须 visible：播放光环是 box-shadow（3px 描边 + 约 24px 柔光），
    hidden 会沿底栏上沿裁掉光环。多留 padding-top，胶囊略偏下，光环落在
@@ -673,6 +749,7 @@ html.dark .teach-card-frac {
 
 /* 胶囊：圆角全圆，图标 + 文字，三个同尺寸同字重；播放/展开态不改宽高。 */
 .teach-capsule {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;

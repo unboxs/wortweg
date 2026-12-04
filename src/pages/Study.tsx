@@ -7,6 +7,8 @@ import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
 import { useVisualViewportLock } from '../hooks/useVisualViewportLock'
 import { useImportedDecks } from '../hooks/useImportedDecks'
+import { prefetchDeckAudio, primeDeckAudio } from '../lib/apkg/playback'
+import { capsuleChrome } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
 import { normalizeDe } from '../lib/goldlist'
 import { buildExercise, shuffle, type ExEntry } from '../lib/exercises'
@@ -84,7 +86,7 @@ export default function Study() {
   const setSettings = useStore((s) => s.setSettings)
   const createList = useStore((s) => s.createList)
   const recordStudy = useStore((s) => s.recordStudy)
-  const { speakEntry, speakEntryLesson, speakEntryWithExamples, stop, busy } = useSpeech()
+  const { speakEntry, speakEntryLesson, speakEntryWithExamples, stop, speechUi } = useSpeech()
   const { decks: importedDecks, ready: decksReady } = useImportedDecks()
   const practice = settings.studyMode === 'practice'
   // 开场/翻页的自动朗读必须发生在点击调用栈里，iOS 才允许出声。
@@ -200,6 +202,18 @@ export default function Study() {
   // 每个词条随机派生一种题型（父级持有，便于按题型决定是否自动朗读）
   const ex = useMemo(() => (card ? buildExercise(card) : null), [card, idx])
 
+  useEffect(() => {
+    const warm = (item: StudyCard | undefined) => {
+      if (item?.sourceDeckId && item.audioName) prefetchDeckAudio(item.sourceDeckId, item.audioName)
+      for (const example of item?.examples ?? []) {
+        if (item?.sourceDeckId && example.audioName) prefetchDeckAudio(item.sourceDeckId, example.audioName)
+      }
+    }
+    warm(pool[idx])
+    warm(pool[idx + 1])
+    warm(pool[idx - 1])
+  }, [idx, pool])
+
   // 自动朗读：教学模式总是读（这就是"听"的部分）；练习模式只读不泄题的题型
   useEffect(() => {
     if (!card || finished || !ex || mode === 'numbers' || mode === 'match' || mode === 'spell' || mode === 'cloze' || mode === 'listen') return
@@ -232,7 +246,12 @@ export default function Study() {
     }
     skipAutoRef.current = true
     lastAutoplayRef.current = decision.speakIndex
-    void speakEntryLesson(pool[decision.speakIndex])
+    const target = decision.speakIndex
+    void speakEntryLesson(pool[target]).then((result) => {
+      if (result === 'blocked' || result === 'error' || result === 'empty') {
+        if (lastAutoplayRef.current === target) lastAutoplayRef.current = null
+      }
+    })
   }
 
   const goToTeachCard = (next: number) => {
@@ -657,7 +676,11 @@ export default function Study() {
                 <IpaLine text={c.german} ipa={c.ipa} fromImport={c.fromImport} />
                 <div className="teach-poker-reveal mt-4">
                   <Gloss>{c.zh}</Gloss>
+                </div>
+                <div className="teach-example-slot">
                   <ExampleList examples={c.examples} fallback={c.example} deckId={c.sourceDeckId} allowShadow />
+                </div>
+                <div className="teach-poker-reveal">
                   <GrammarLine grammar={c.grammar} level={c.level} />
                 </div>
                 <TtsNotice text={c.german} />
@@ -669,26 +692,38 @@ export default function Study() {
 
       <div className="teach-action-bar">
         <div className="teach-capsules">
+          {(() => {
+            const normal = capsuleChrome(speechUi, 'normal', card.audioName ? '牌组原声' : '常速朗读')
+            const slow = capsuleChrome(speechUi, 'slow', card.audioName ? '牌组原声慢放' : '慢速朗读')
+            return (
+              <>
           <button
             type="button"
+            onPointerDown={() => primeDeckAudio()}
             onClick={() => void speakEntry(card)}
-            className={`teach-capsule ${busy ? 'transport-playing' : ''}`}
-            title={card.audioName ? '牌组原声' : '常速朗读'}
-            aria-label={card.audioName ? '牌组原声' : '常速朗读'}
+            className={`teach-capsule ${normal.glow ? 'transport-playing' : ''}`}
+            title={normal.ariaLabel}
+            aria-label={normal.ariaLabel}
           >
             <Volume2 size={16} />
             <span>常速</span>
+            {normal.badge ? <span className="teach-audio-badge" aria-hidden="true" /> : null}
           </button>
           <button
             type="button"
+            onPointerDown={() => primeDeckAudio()}
             onClick={() => void speakEntry(card, settings.slowRate)}
-            className="teach-capsule"
-            title={card.audioName ? '牌组原声慢放' : '慢速朗读'}
-            aria-label={card.audioName ? '牌组原声慢放' : '慢速朗读'}
+            className={`teach-capsule ${slow.glow ? 'transport-playing' : ''}`}
+            title={slow.ariaLabel}
+            aria-label={slow.ariaLabel}
           >
             <Turtle size={16} />
             <span>慢速</span>
+            {slow.badge ? <span className="teach-audio-badge" aria-hidden="true" /> : null}
           </button>
+              </>
+            )
+          })()}
           <ShadowRead
             text={card.german}
             sourceDeckId={card.sourceDeckId}

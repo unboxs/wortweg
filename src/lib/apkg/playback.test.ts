@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
-import { playDeckAudio, stopDeckAudio } from './playback'
+import { playDeckAudio, primeDeckAudio, resetSharedDeckAudio, stopDeckAudio } from './playback'
 import { clearAllImported, putMedia } from './storage'
 
 interface PlaySnap {
@@ -89,12 +89,12 @@ beforeEach(async () => {
   URL.createObjectURL = () => `blob:deck-${++urls}`
   URL.revokeObjectURL = () => {}
   globalThis.Audio = FakeAudio as unknown as typeof Audio
-  stopDeckAudio()
+  resetSharedDeckAudio()
   await clearAllImported()
 })
 
 afterEach(() => {
-  stopDeckAudio()
+  resetSharedDeckAudio()
   URL.createObjectURL = originalCreate
   URL.revokeObjectURL = originalRevoke
 })
@@ -131,5 +131,47 @@ describe('deck audio playbackRate', () => {
     audio.onended?.()
     await expect(pending).resolves.toBe('slow-failed')
     expect(urls).toBe(1)
+  })
+})
+
+describe('primed shared element autoplay', () => {
+  it('reuses the element primed during a gesture, and actually calls play after the blob arrives', async () => {
+    primeDeckAudio()
+    expect(FakeAudio.instances).toHaveLength(1)
+    const primed = FakeAudio.instances[0]!
+    await putMedia('deck-1', 'haus.mp3', new Blob([Uint8Array.from([1, 2, 3])], { type: 'audio/mpeg' }))
+    const phases: string[] = []
+    const pending = playDeckAudio('deck-1', 'haus.mp3', 1, {
+      onLoading: () => phases.push('loading'),
+      onPlaying: (phase) => phases.push(`playing:${phase}`),
+    })
+    await until(() => primed.plays.some((snap) => snap.src === 'blob:deck-1'))
+    expect(FakeAudio.instances).toHaveLength(1)
+    expect(primed.plays.some((snap) => snap.src === 'blob:deck-1')).toBe(true)
+    expect(phases[0]).toBe('loading')
+    expect(phases).toContain('playing:normal')
+    primed.onended?.()
+    await expect(pending).resolves.toBe('ended')
+  })
+
+  it('NotAllowedError is blocked, not treated as already playing, and a later play on the same element still works', async () => {
+    await putMedia('deck-1', 'haus.mp3', new Blob([Uint8Array.from([1])], { type: 'audio/mpeg' }))
+    primeDeckAudio()
+    const audio = FakeAudio.instances[0]!
+    // FakeAudio rejects with a plain Error; force a NotAllowedError on the next play().
+    const original = audio.play.bind(audio)
+    audio.play = () => {
+      audio.play = original
+      const err = new Error('NotAllowedError')
+      err.name = 'NotAllowedError'
+      return Promise.reject(err)
+    }
+    await expect(playDeckAudio('deck-1', 'haus.mp3', 1)).resolves.toBe('blocked')
+
+    const pending = playDeckAudio('deck-1', 'haus.mp3', 1)
+    await until(() => audio.plays.some((snap) => snap.src.startsWith('blob:deck-')))
+    audio.onended?.()
+    await expect(pending).resolves.toBe('ended')
+    expect(FakeAudio.instances).toHaveLength(1)
   })
 })

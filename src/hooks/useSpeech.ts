@@ -1,8 +1,16 @@
 import { useCallback, useEffect, useState } from 'react'
 import { useStore } from '../store'
-import { playDeckAudio, stopDeckAudio } from '../lib/apkg/playback'
+import { playDeckAudio, stopDeckAudio, type DeckPlayPhase } from '../lib/apkg/playback'
 import { exampleClips, interruptSpeech, playExampleClips, runSpeechPlan, speechPlan, speechTicket } from '../lib/deck-speech'
 import { clearPlayingExample, setPlayingExample } from '../lib/example-playback'
+import {
+  clearSpeechUi,
+  readSpeechUi,
+  setSpeechUi,
+  subscribeSpeechUi,
+  type AudioUiPhase,
+  type AudioUiState,
+} from '../lib/teach-playback-ui'
 import {
   germanVoices,
   initVoices,
@@ -27,6 +35,7 @@ export function useSpeech() {
   const voiceURI = useStore((s) => s.settings.voiceURI)
   const rate = useStore((s) => s.settings.rate)
   const [busy, setBusy] = useState(false)
+  const [speechUi, setSpeechUiState] = useState<AudioUiState>(() => readSpeechUi())
   const [ttsStatus, setTtsStatus] = useState<TtsStatus>(() => readTtsStatus())
 
   useEffect(() => {
@@ -34,6 +43,30 @@ export function useSpeech() {
     window.addEventListener(TTS_STATUS_EVENT, onStatus)
     return () => window.removeEventListener(TTS_STATUS_EVENT, onStatus)
   }, [])
+
+  useEffect(() => subscribeSpeechUi(() => setSpeechUiState(readSpeechUi())), [])
+
+  const beginUi = (phase: AudioUiPhase) => {
+    setBusy(true)
+    setSpeechUi({ mode: 'loading', phase })
+  }
+
+  const endUi = (ticket: number) => {
+    if (speechTicket() !== ticket) return
+    setBusy(false)
+    clearSpeechUi()
+  }
+
+  const playDeckTracked = (phase: AudioUiPhase) =>
+    (deckId: string, name: string, rate: number, opts?: { thenSlow?: number }) =>
+      playDeckAudio(deckId, name, rate, {
+        ...opts,
+        onLoading: () => setSpeechUi({ mode: 'loading', phase: phase === 'example' ? 'example' : phase === 'slow' ? 'slow' : 'normal' }),
+        onPlaying: (pass: DeckPlayPhase) => {
+          const next: AudioUiPhase = phase === 'example' ? 'example' : phase === 'slow' ? 'slow' : pass
+          setSpeechUi({ mode: 'playing', phase: next })
+        },
+      })
 
   const speakText = useCallback(
     (text: string, playRate: number, thenSlow: boolean) => say(text, { rate: playRate, voiceURI, thenSlow }),
@@ -46,11 +79,12 @@ export function useSpeech() {
     clearPlayingExample()
       stopDeckAudio()
       if (!text.trim()) return
-      setBusy(true)
+      beginUi('normal')
       try {
+        setSpeechUi({ mode: 'playing', phase: 'normal' })
         await say(text, { rate: r ?? rate, voiceURI })
       } finally {
-        if (speechTicket() === ticket) setBusy(false)
+        endUi(ticket)
       }
     },
     [rate, voiceURI],
@@ -63,28 +97,36 @@ export function useSpeech() {
       clearPlayingExample()
       stopDeckAudio()
       if (!text.trim()) return
-      setBusy(true)
+      beginUi('normal')
       try {
+        setSpeechUi({ mode: 'playing', phase: 'normal' })
         await say(text, { rate, voiceURI, thenSlow: true })
       } finally {
-        if (speechTicket() === ticket) setBusy(false)
+        endUi(ticket)
       }
     },
     [rate, voiceURI],
   )
 
   const playPlan = useCallback(
-    async (entry: SpokenEntry, playRate: number, thenSlow?: number) => {
+    async (entry: SpokenEntry, playRate: number, thenSlow?: number, phase: AudioUiPhase = 'normal') => {
       const plan = speechPlan(entry, playRate, thenSlow)
-      if (!plan) return
+      if (!plan) return 'empty' as const
       try {
-        await runSpeechPlan(plan, {
-          playDeck: playDeckAudio,
+        const end = await runSpeechPlan(plan, {
+          playDeck: playDeckTracked(phase),
           stopDeck: stopDeckAudio,
-          speakText,
+          speakText: async (text, rate, slow) => {
+            setSpeechUi({ mode: 'playing', phase })
+            await speakText(text, rate, slow)
+          },
         })
+        if (end === 'blocked') return 'blocked' as const
+        if (end === 'stopped') return 'stopped' as const
+        return 'played' as const
       } catch {
         // 播放中途出错也要结束。抄写页在这句返回之后才翻到下一个词。
+        return 'error' as const
       }
     },
     [speakText],
@@ -98,7 +140,7 @@ export function useSpeech() {
       deckId,
       names,
       useStore.getState().settings.rate,
-      playDeckAudio,
+      playDeckTracked('example'),
       () => speechTicket() === ticket,
       (name) => {
         if (name) setPlayingExample({ deckId, audioName: name })
@@ -111,11 +153,13 @@ export function useSpeech() {
     async (entry: SpokenEntry, r?: number) => {
       const ticket = interruptSpeech()
       clearPlayingExample()
-      setBusy(true)
+      const settings = useStore.getState().settings
+      const phase: AudioUiPhase = r != null && r === settings.slowRate ? 'slow' : 'normal'
+      beginUi(phase)
       try {
-        await playPlan(entry, r ?? useStore.getState().settings.rate)
+        await playPlan(entry, r ?? settings.rate, undefined, phase)
       } finally {
-        if (speechTicket() === ticket) setBusy(false)
+        endUi(ticket)
       }
     },
     [playPlan],
@@ -126,13 +170,14 @@ export function useSpeech() {
     async (entry: SpokenEntry) => {
       const ticket = interruptSpeech()
       clearPlayingExample()
-      setBusy(true)
+      beginUi('normal')
       try {
-        await playPlan(entry, useStore.getState().settings.rate)
+        const result = await playPlan(entry, useStore.getState().settings.rate, undefined, 'normal')
         if (speechTicket() !== ticket) return
+        if (result === 'blocked') return
         await playExamples(entry, ticket)
       } finally {
-        if (speechTicket() === ticket) setBusy(false)
+        endUi(ticket)
       }
     },
     [playExamples, playPlan],
@@ -143,14 +188,16 @@ export function useSpeech() {
     async (entry: SpokenEntry) => {
       const ticket = interruptSpeech()
       clearPlayingExample()
-      setBusy(true)
+      beginUi('normal')
       try {
         const settings = useStore.getState().settings
-        await playPlan(entry, settings.rate, settings.slowRate)
-        if (speechTicket() !== ticket) return
+        const result = await playPlan(entry, settings.rate, settings.slowRate, 'normal')
+        if (speechTicket() !== ticket) return result === 'blocked' ? result : 'stopped'
+        if (result === 'blocked') return result
         await playExamples(entry, ticket)
+        return result
       } finally {
-        if (speechTicket() === ticket) setBusy(false)
+        endUi(ticket)
       }
     },
     [playExamples, playPlan],
@@ -162,16 +209,19 @@ export function useSpeech() {
     if (!file || !id) return
     const ticket = interruptSpeech()
       clearPlayingExample()
-    setBusy(true)
+    beginUi('example')
     setPlayingExample({ deckId: id, audioName: file })
     try {
-      await playDeckAudio(id, file, useStore.getState().settings.rate)
+      await playDeckAudio(id, file, useStore.getState().settings.rate, {
+        onLoading: () => setSpeechUi({ mode: 'loading', phase: 'example' }),
+        onPlaying: () => setSpeechUi({ mode: 'playing', phase: 'example' }),
+      })
     } catch {
       // 例句没有可用文件时保持安静，不改用 TTS。
     } finally {
       if (speechTicket() === ticket) {
         clearPlayingExample()
-        setBusy(false)
+        endUi(ticket)
       }
     }
   }, [])
@@ -181,6 +231,8 @@ export function useSpeech() {
     stopDeckAudio()
     stopSpeaking()
     clearPlayingExample()
+    setBusy(false)
+    clearSpeechUi()
   }, [])
 
   return {
@@ -193,6 +245,7 @@ export function useSpeech() {
     stop,
     supported: ttsSupported() || isMobileSpeechDevice(),
     busy,
+    speechUi,
     ttsStatus,
   }
 }

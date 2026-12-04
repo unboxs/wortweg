@@ -77,6 +77,15 @@ describe('autoplay uses deck audio', () => {
     expect(speakText).not.toHaveBeenCalled()
   })
 
+  it('does not start TTS when deck play is blocked by the browser', async () => {
+    const speakText = vi.fn(async () => {})
+    await runSpeechPlan(speechPlan(haus, 1, 0.6)!, {
+      playDeck: async () => 'blocked',
+      speakText,
+    })
+    expect(speakText).not.toHaveBeenCalled()
+  })
+
   it('plays one deck pass at the requested rate for a single replay', async () => {
     const playDeck = vi.fn(async () => 'ended' as const)
     await runSpeechPlan(speechPlan(haus, 0.6)!, { playDeck, speakText: async () => {} })
