@@ -3,6 +3,7 @@ import { Volume2 } from 'lucide-react'
 import { useSpeech } from '../hooks/useSpeech'
 import { mediaObjectUrl } from '../lib/apkg/playback'
 import { isPlayingExample, subscribePlayingExample } from '../lib/example-playback'
+import { exampleSectionState } from '../lib/teach-playback-ui'
 import type { EntryExample, ImportedGrammar } from '../types'
 import { ShadowRead } from './ShadowRead'
 
@@ -59,12 +60,26 @@ function usePlayingExampleTick() {
   useEffect(() => subscribePlayingExample(() => bump((n) => n + 1)), [])
 }
 
+function ExampleSkeleton({ align }: { align: 'center' | 'start' }) {
+  return (
+    <div
+      className={`teach-example-skeleton ${align === 'start' ? 'teach-example-skeleton-start' : ''}`}
+      aria-hidden="true"
+      data-testid="example-skeleton"
+    >
+      <span className="teach-example-skeleton-line" />
+      <span className="teach-example-skeleton-line" />
+    </div>
+  )
+}
+
 export function ExampleList({
   examples,
   fallback,
   deckId,
   align = 'center',
   allowShadow = false,
+  pending = false,
 }: {
   examples?: EntryExample[]
   fallback?: string
@@ -72,9 +87,13 @@ export function ExampleList({
   align?: 'center' | 'start'
   /** 教学/蒸馏：例句存在时可以跟读。没有例句就不渲染按钮。 */
   allowShadow?: boolean
+  /** 例句还没就绪时用骨架占位；确认没有例句则不要一直转。 */
+  pending?: boolean
 }) {
   const { speakExample } = useSpeech()
   usePlayingExampleTick()
+  const section = exampleSectionState({ pending, examples, fallback })
+  if (section === 'skeleton') return <ExampleSkeleton align={align} />
   const rows = examples?.filter((example) => example.de) ?? []
   const shadow = (text: string, audioName?: string) =>
     allowShadow ? (

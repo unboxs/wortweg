@@ -58,7 +58,7 @@ export function speechPlan(
 /**
  * 先播牌组文件。missing / error 时整段回落 TTS（教学卡仍是常速再慢速）。
  * 常速已经播完、只有慢速失败时，只把慢速这一遍交给 TTS。
- * stopped 表示被跳过或被下一次播放打断，不再补 TTS。
+ * stopped / blocked 不再补 TTS：被打断或被自动播放策略拦住时保持安静，让界面清掉播放态。
  */
 export async function runSpeechPlan(
   plan: SpeechPlan,
@@ -67,7 +67,7 @@ export async function runSpeechPlan(
     speakText: (text: string, rate: number, thenSlow: boolean) => Promise<void>
     stopDeck?: () => void
   },
-): Promise<void> {
+): Promise<DeckPlayEnd | 'tts'> {
   if (plan.deck) {
     let end: DeckPlayEnd
     try {
@@ -80,15 +80,16 @@ export async function runSpeechPlan(
     } catch {
       end = 'error'
     }
-    if (end === 'ended' || end === 'stopped') return
+    if (end === 'ended' || end === 'stopped' || end === 'blocked') return end
     if (end === 'slow-failed' && plan.thenSlow != null) {
       await deps.speakText(plan.text, plan.thenSlow, false)
-      return
+      return 'tts'
     }
   } else {
     deps.stopDeck?.()
   }
   await deps.speakText(plan.text, plan.rate, plan.thenSlow != null)
+  return 'tts'
 }
 
 /** 例句上已有的牌组音频，最多三句。没有文件名的句子不补。 */

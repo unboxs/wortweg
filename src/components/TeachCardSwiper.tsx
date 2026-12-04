@@ -7,6 +7,7 @@ import 'swiper/css/effect-cards'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import { swipeIntent } from '../lib/card-swipe'
 import { teachLastCardFinishAction, teachSwipeAction } from '../lib/teach-autoplay'
+import { primeDeckAudio } from '../lib/apkg/playback'
 import { unlockMobileSpeech } from '../lib/tts'
 
 interface TeachCardSwiperProps<T> {
@@ -80,6 +81,7 @@ export default function TeachCardSwiper<T>({
             touchStart.current = null
             return
           }
+          primeDeckAudio()
           unlockMobileSpeech()
           touchStart.current = { x: s.touches.currentX, t: performance.now() }
         }}
