@@ -1,6 +1,7 @@
 import { useRef, useState, type PointerEvent, type ReactNode } from 'react'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import { dragTranslateX, swipeAxis, swipeIntent, type SwipeAxis } from '../lib/card-swipe'
+import { visibleDotWindow } from '../lib/card-dots'
 
 interface TeachCardSwiperProps {
   isFirst: boolean
@@ -9,15 +10,28 @@ interface TeachCardSwiperProps {
   /** 下一张；末卡时由父级走 advance(false)（含 setFinished） */
   onNext: () => void
   children: ReactNode
+  /** 当前词下标，用于底部分页圆点 */
+  index?: number
+  /** 词表总数，用于底部分页圆点 */
+  count?: number
 }
 
 /**
  * 教学卡翻卡容器：一屏一卡，左右拖动/轻扫翻页。
  * 手机用手指、桌面用鼠标按住拖，同一套 pointer 逻辑；键盘 ← / → 仍由 Study 处理。
- * touch-action: pan-y 让竖向滚动（长释义/例句/Anki 文本）照常交给浏览器，
- * 只有横向锁定后才接管，避免和页面滚动打架。
+ * touch-action: pan-y 让竖向滚动（长释义/例句/Anki 文本在扑克牌内滚动）照常交给浏览器，
+ * 只有横向锁定后才接管，避免和牌内竖向滚动打架。
+ * 底部渲染分页圆点（窗口化，长词表也保持一行），替代旧的 n / total。
  */
-export default function TeachCardSwiper({ isFirst, isLast, onPrev, onNext, children }: TeachCardSwiperProps) {
+export default function TeachCardSwiper({
+  isFirst,
+  isLast,
+  onPrev,
+  onNext,
+  children,
+  index = 0,
+  count = 0,
+}: TeachCardSwiperProps) {
   const stageRef = useRef<HTMLDivElement>(null)
   const start = useRef<{ x: number; y: number; t: number } | null>(null)
   const axis = useRef<SwipeAxis>(null)
@@ -78,10 +92,14 @@ export default function TeachCardSwiper({ isFirst, isLast, onPrev, onNext, child
     // stay / resist：dx 已归零，卡片弹回原位
   }
 
+  const dots = count > 1 ? visibleDotWindow(count, index, 11) : null
+
   return (
     <div
       ref={stageRef}
       className={`teach-swiper ${dragging ? 'is-dragging' : ''}`}
+      role="group"
+      aria-label={count > 0 ? `第 ${index + 1} 张，共 ${count} 张` : undefined}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
       onPointerUp={settle}
@@ -93,6 +111,15 @@ export default function TeachCardSwiper({ isFirst, isLast, onPrev, onNext, child
       >
         {children}
       </div>
+      {dots && (
+        <div className="teach-dots" aria-hidden="true">
+          {dots.hasLeftEllipsis && <span className="teach-dot-ellipsis">…</span>}
+          {dots.indices.map((i) => (
+            <span key={i} className={`teach-dot${i === index ? ' is-active' : ''}`} />
+          ))}
+          {dots.hasRightEllipsis && <span className="teach-dot-ellipsis">…</span>}
+        </div>
+      )}
     </div>
   )
 }

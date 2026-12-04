@@ -36,6 +36,9 @@ import SentencePractice from '../components/SentencePractice'
  * 字母听写、数字训练为独立模式。
  * 刻意不含"冷却中的列表"——保护 Goldlist 的自然遗忘筛选。
  * 卡片切换用"只进不出"动画（mode="wait" 在失焦窗口会永久卡死）。
+ * 教学会话用 90/10 外壳（teach-shell）：上 90% 是牌桌（扑克牌 + 翻卡圆点），
+ * 下 10% 是传输条（常速 / 慢速 / 跟读胶囊）。外壳盖住应用底栏与桌面侧栏，
+ * 安全区只算在各自区域内（顶在 90% 里、底在 10% 里）。练习仍用 practice-shell / word-nav。
  */
 
 type Mode = 'review' | 'explore' | 'match' | 'spell' | 'numbers' | 'cloze' | 'listen'
@@ -489,150 +492,170 @@ export default function Study() {
   // ── 学习流（教学 / 练习）──
   const sessionKey = `${idx}|${card?.sourceGuid ?? ''}|${card?.german ?? ''}`
 
+  if (pool.length === 0)
+    return (
+      <div className="p-safe flex min-h-dvh flex-col items-center justify-center gap-4 text-center">
+        <p className="text-sm text-zinc-500 dark:text-zinc-400">
+          {mode === 'review' ? '还没有已掌握的词 —— 先去蒸馏几份列表吧。' : '这个主题的词都已在你的学习中，换一个主题试试。'}
+        </p>
+        <button className="btn btn-ghost" onClick={() => setMode(null)}>
+          返回选择
+        </button>
+        <Link to="/new" className="btn btn-gold">
+          <PlusCircle size={15} /> 从词库创建 Headlist
+        </Link>
+      </div>
+    )
+
+  if (practice)
+    return (
+      <div ref={practiceShellRef} className="practice-shell safe-top bg-zinc-50 dark:bg-[#0c0c0e]">
+        <div className="px-5 pt-5">
+          <div className="mx-auto flex max-w-2xl items-center gap-3">
+            <button onClick={() => setMode(null)} className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200">
+              <X size={18} />
+            </button>
+            <span className="shrink-0 text-xs tabular-nums text-zinc-400">
+              {mode === 'review' ? '温习' : `探索 · ${catName}`} · {idx + 1} / {pool.length}
+            </span>
+            <Bar pct={(idx + 1) / pool.length} gold />
+            <span className="shrink-0 text-xs tabular-nums text-amber-500 dark:text-amber-300">{solved.size} 已练习</span>
+            <span className="flex-1" />
+            <div className="flex shrink-0 gap-1">
+              <button
+                onClick={() => setSettings({ studyMode: 'teach' })}
+                className="chip border border-zinc-200 px-2.5 py-1 text-[11px] text-zinc-500 dark:border-white/10 dark:text-zinc-400"
+              >
+                教学
+              </button>
+              <button
+                onClick={() => setSettings({ studyMode: 'practice' })}
+                className="chip border border-amber-400/60 bg-amber-400/10 px-2.5 py-1 text-[11px] text-amber-600 dark:text-amber-300"
+              >
+                练习
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div className="word-scroll flex flex-1 items-center justify-center px-5 pt-6">
+          <ExerciseCard key={`${idx}-${card.german}`} entry={card} ex={ex!} onSolved={() => { recordStudy(1); advance(true) }} />
+        </div>
+
+        <div className="word-nav">
+          <div className="mx-auto flex max-w-xl items-center gap-3">
+            <button
+              onClick={() => (idx > 0 ? setIdx(idx - 1) : undefined)}
+              disabled={idx === 0}
+              className="btn btn-ghost transport-skip h-11 w-11 shrink-0 px-0"
+              aria-label="上一词"
+              title="上一词"
+            >
+              <SkipBack size={20} />
+            </button>
+            <button onClick={() => advance(true)} className="btn btn-ghost h-12 flex-1 text-xs">
+              跳过此题
+            </button>
+          </div>
+          <p className="shortcut-hint mt-1.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
+            {solved.has(idx) ? 'Enter / → 继续' : '解出这道题自动翻页'}
+            {' '}—— <span className="kbd">S</span> 朗读
+            <span className="kbd ml-1">D</span> 慢速
+          </p>
+        </div>
+      </div>
+    )
+
+  // 教学卡：90/10 外壳。上 90% 牌桌（poker card + 翻卡圆点），下 10% 传输条。
+  // 播放 / 慢速 / 跟读是三个等权等大的胶囊；翻卡交给卡面手势与键盘，传输条不再放上一词/下一词。
   return (
-    <div
-      ref={lockPractice ? practiceShellRef : undefined}
-      className={
-        lockPractice
-          ? 'practice-shell safe-top bg-zinc-50 dark:bg-[#0c0c0e]'
-          : 'safe-top flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]'
-      }
-    >
-      <div className="px-5 pt-5">
-        <div className="mx-auto flex max-w-2xl items-center gap-3">
-          <button onClick={() => setMode(null)} className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200">
-            <X size={18} />
+    <div className="teach-shell">
+      <div className="teach-stage">
+        <TeachCardSwiper
+          isFirst={idx === 0}
+          isLast={idx === pool.length - 1}
+          onPrev={() => { if (idx > 0) setIdx(idx - 1) }}
+          onNext={() => advance(false)}
+          index={idx}
+          count={pool.length}
+        >
+          <motion.div
+            key={card.german}
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.22 }}
+            className="teach-poker"
+          >
+            <div className="teach-poker-body">
+              <DeckImage deckId={card.sourceDeckId} name={card.imageName} />
+              <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{card.german}</h2>
+              <IpaLine text={card.german} ipa={card.ipa} fromImport={card.fromImport} />
+              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mt-4">
+                <Gloss>{card.zh}</Gloss>
+                <ExampleList examples={card.examples} fallback={card.example} deckId={card.sourceDeckId} allowShadow />
+                <GrammarLine grammar={card.grammar} level={card.level} />
+              </motion.div>
+              <TtsNotice text={card.german} />
+            </div>
+          </motion.div>
+        </TeachCardSwiper>
+      </div>
+
+      <div className="teach-action-bar">
+        <div className="teach-action-meta">
+          <button type="button" onClick={() => setMode(null)} aria-label="关闭" title="关闭" className="teach-action-close">
+            <X size={15} />
           </button>
-          <span className="shrink-0 text-xs tabular-nums text-zinc-400">
-            {mode === 'review' ? '温习' : `探索 · ${catName}`} · {idx + 1} / {pool.length}
-          </span>
-          <Bar pct={(idx + 1) / pool.length} gold />
-          {practice && <span className="shrink-0 text-xs tabular-nums text-amber-500 dark:text-amber-300">{solved.size} 已练习</span>}
-          <span className="flex-1" />
-          {/* 教学默认：先看词听音认识；主动选择才进入练习检验 */}
-          <div className="flex shrink-0 gap-1">
+          <span className="teach-action-title">{mode === 'review' ? '温习' : `探索 · ${catName}`}</span>
+          <div className="teach-mode-switch">
             <button
               onClick={() => setSettings({ studyMode: 'teach' })}
-              className={`chip border px-2.5 py-1 text-[11px] ${!practice ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300' : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'}`}
+              className="chip border border-amber-400/60 bg-amber-400/10 px-2 py-0.5 text-[11px] text-amber-600 dark:text-amber-300"
             >
               教学
             </button>
             <button
               onClick={() => setSettings({ studyMode: 'practice' })}
-              className={`chip border px-2.5 py-1 text-[11px] ${practice ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300' : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'}`}
+              className="chip border border-zinc-200 px-2 py-0.5 text-[11px] text-zinc-500 dark:border-white/10 dark:text-zinc-400"
             >
               练习
             </button>
           </div>
         </div>
-      </div>
 
-      {pool.length === 0 ? (
-        <div className="flex flex-1 flex-col items-center justify-center gap-4 p-8 text-center">
-          <p className="text-sm text-zinc-500 dark:text-zinc-400">
-            {mode === 'review' ? '还没有已掌握的词 —— 先去蒸馏几份列表吧。' : '这个主题的词都已在你的学习中，换一个主题试试。'}
-          </p>
-          <button className="btn btn-ghost" onClick={() => setMode(null)}>
-            返回选择
+        <div className="teach-capsules">
+          <button
+            onClick={() => void speakEntry(card)}
+            className={`teach-capsule ${busy ? 'transport-playing' : ''}`}
+            title={card.audioName ? '牌组原声' : '常速朗读'}
+            aria-label={card.audioName ? '牌组原声' : '常速朗读'}
+          >
+            <Volume2 size={16} />
+            <span>常速</span>
           </button>
-          <Link to="/new" className="btn btn-gold">
-            <PlusCircle size={15} /> 从词库创建 Headlist
-          </Link>
+          <button
+            onClick={() => void speakEntry(card, settings.slowRate)}
+            className="teach-capsule"
+            title={card.audioName ? '牌组原声慢放' : '慢速朗读'}
+            aria-label={card.audioName ? '牌组原声慢放' : '慢速朗读'}
+          >
+            <Turtle size={16} />
+            <span>慢速</span>
+          </button>
+          <ShadowRead
+            text={card.german}
+            sourceDeckId={card.sourceDeckId}
+            audioName={card.audioName}
+            sessionKey={sessionKey}
+            capsule
+            label="跟读"
+          />
         </div>
-      ) : practice ? (
-        <>
-          <div className="word-scroll flex flex-1 items-center justify-center px-5 pt-6">
-            <ExerciseCard key={`${idx}-${card.german}`} entry={card} ex={ex!} onSolved={() => { recordStudy(1); advance(true) }} />
-          </div>
 
-          <div className="word-nav">
-            <div className="mx-auto flex max-w-xl items-center gap-3">
-              <button
-                onClick={() => (idx > 0 ? setIdx(idx - 1) : undefined)}
-                disabled={idx === 0}
-                className="btn btn-ghost transport-skip h-11 w-11 shrink-0 px-0"
-                aria-label="上一词"
-                title="上一词"
-              >
-                <SkipBack size={20} />
-              </button>
-              <button onClick={() => advance(true)} className="btn btn-ghost h-12 flex-1 text-xs">
-                跳过此题
-              </button>
-            </div>
-            {/* 快捷键提示只在桌面出现，手机上整行塌陷，不给传输条留空带 */}
-            <p className="shortcut-hint mt-1.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-              {solved.has(idx) ? 'Enter / → 继续' : '解出这道题自动翻页'}
-              {' '}—— <span className="kbd">S</span> 朗读
-              <span className="kbd ml-1">D</span> 慢速
-            </p>
-          </div>
-        </>
-      ) : (
-        <>
-          {/* 教学卡：看词 · 听音 · 释义延迟浮现 —— 不考试，先认识。
-              播放 / 慢速 / 跟读已移到底部传输条，卡面只留词、释义和例句，不再跳动。
-              左右拖动/轻扫翻卡，键盘 ← / → 仍可用。 */}
-          <div className="word-scroll flex flex-1 items-center justify-center px-5 pt-6">
-            <TeachCardSwiper
-              isFirst={idx === 0}
-              isLast={idx === pool.length - 1}
-              onPrev={() => {
-                if (idx > 0) setIdx(idx - 1)
-              }}
-              onNext={() => advance(false)}
-            >
-              <motion.div
-                key={card.german}
-                initial={{ opacity: 0, y: 14 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.22 }}
-                className="w-full max-w-xl text-center"
-              >
-                <DeckImage deckId={card.sourceDeckId} name={card.imageName} />
-                <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{card.german}</h2>
-                <IpaLine text={card.german} ipa={card.ipa} fromImport={card.fromImport} />
-                <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mt-4">
-                  <Gloss>{card.zh}</Gloss>
-                  <ExampleList examples={card.examples} fallback={card.example} deckId={card.sourceDeckId} allowShadow />
-                  <GrammarLine grammar={card.grammar} level={card.level} />
-                </motion.div>
-                <TtsNotice text={card.german} />
-              </motion.div>
-            </TeachCardSwiper>
-          </div>
-
-          {/* 底部传输条：三个等权等大的同级控件 —— 常速播放 · 慢速播放 · 跟读。
-              翻卡交给卡面手势与键盘，这里不再放上一词/下一词，整行更矮。 */}
-          <div className="word-nav">
-            <div className="mx-auto flex max-w-xl items-center justify-center gap-3">
-              <button
-                onClick={() => void speakEntry(card)}
-                className={`btn btn-ghost h-11 w-11 shrink-0 rounded-full px-0 ${busy ? 'transport-playing' : ''}`}
-                title={card.audioName ? '牌组原声' : '常速朗读'}
-                aria-label={card.audioName ? '牌组原声' : '常速朗读'}
-              >
-                <Volume2 size={18} />
-              </button>
-              <button
-                onClick={() => void speakEntry(card, settings.slowRate)}
-                className="btn btn-ghost h-11 w-11 shrink-0 rounded-full px-0"
-                title={card.audioName ? '牌组原声慢放' : '慢速朗读'}
-                aria-label={card.audioName ? '牌组原声慢放' : '慢速朗读'}
-              >
-                <Turtle size={18} />
-              </button>
-              <ShadowRead text={card.german} sourceDeckId={card.sourceDeckId} audioName={card.audioName} sessionKey={sessionKey} />
-            </div>
-            {/* 快捷键提示只在桌面出现，手机上整行塌陷，不给传输条留空带 */}
-            <p className="shortcut-hint mt-1.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-              左右滑动或 ← / → 翻卡；先听再跟读，觉得记住了再切到「练习」。
-              （<span className="kbd">S</span> 朗读
-              <span className="kbd ml-1">D</span> 慢速）
-            </p>
-          </div>
-        </>
-      )}
+        <p className="shortcut-hint mt-1 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
+          左右滑动或 ← / → 翻卡；<span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速。觉得记住了再切到「练习」。
+        </p>
+      </div>
     </div>
   )
 }
