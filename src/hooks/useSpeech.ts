@@ -11,6 +11,7 @@ import {
   type AudioUiPhase,
   type AudioUiState,
 } from '../lib/teach-playback-ui'
+import { isSlowPlaybackRate, speechPhaseForPass } from '../lib/tts-play-ui'
 import {
   germanVoices,
   initVoices,
@@ -69,7 +70,14 @@ export function useSpeech() {
       })
 
   const speakText = useCallback(
-    (text: string, playRate: number, thenSlow: boolean) => say(text, { rate: playRate, voiceURI, thenSlow }),
+    (text: string, playRate: number, thenSlow: boolean, phase: AudioUiPhase = 'normal') =>
+      say(text, {
+        rate: playRate,
+        voiceURI,
+        thenSlow,
+        onLoading: () => setSpeechUi({ mode: 'loading', phase: thenSlow ? 'normal' : phase }),
+        onPlaying: (pass) => setSpeechUi({ mode: 'playing', phase: speechPhaseForPass({ entryPhase: phase, pass }) }),
+      }),
     [voiceURI],
   )
 
@@ -81,8 +89,19 @@ export function useSpeech() {
       if (!text.trim()) return
       beginUi('normal')
       try {
-        setSpeechUi({ mode: 'playing', phase: 'normal' })
-        await say(text, { rate: r ?? rate, voiceURI })
+        await say(text, {
+          rate: r ?? rate,
+          voiceURI,
+          onLoading: () => setSpeechUi({ mode: 'loading', phase: isSlowPlaybackRate(r ?? rate, useStore.getState().settings.slowRate) ? 'slow' : 'normal' }),
+          onPlaying: (pass) =>
+            setSpeechUi({
+              mode: 'playing',
+              phase: speechPhaseForPass({
+                entryPhase: isSlowPlaybackRate(r ?? rate, useStore.getState().settings.slowRate) ? 'slow' : 'normal',
+                pass,
+              }),
+            }),
+        })
       } finally {
         endUi(ticket)
       }
@@ -99,8 +118,13 @@ export function useSpeech() {
       if (!text.trim()) return
       beginUi('normal')
       try {
-        setSpeechUi({ mode: 'playing', phase: 'normal' })
-        await say(text, { rate, voiceURI, thenSlow: true })
+        await say(text, {
+          rate,
+          voiceURI,
+          thenSlow: true,
+          onLoading: () => setSpeechUi({ mode: 'loading', phase: 'normal' }),
+          onPlaying: (pass) => setSpeechUi({ mode: 'playing', phase: speechPhaseForPass({ entryPhase: 'normal', pass }) }),
+        })
       } finally {
         endUi(ticket)
       }
@@ -117,8 +141,7 @@ export function useSpeech() {
           playDeck: playDeckTracked(phase),
           stopDeck: stopDeckAudio,
           speakText: async (text, rate, slow) => {
-            setSpeechUi({ mode: 'playing', phase })
-            await speakText(text, rate, slow)
+            await speakText(text, rate, slow, phase)
           },
         })
         if (end === 'blocked') return 'blocked' as const
@@ -154,7 +177,7 @@ export function useSpeech() {
       const ticket = interruptSpeech()
       clearPlayingExample()
       const settings = useStore.getState().settings
-      const phase: AudioUiPhase = r != null && r === settings.slowRate ? 'slow' : 'normal'
+      const phase: AudioUiPhase = isSlowPlaybackRate(r, settings.slowRate) ? 'slow' : 'normal'
       beginUi(phase)
       try {
         await playPlan(entry, r ?? settings.rate, undefined, phase)

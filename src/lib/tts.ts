@@ -4,6 +4,7 @@
 
 import { isProxySource, missingProxySecret, proxyTtsPath, type ProxySource } from '../../functions/tts-contract.ts'
 import { useStore } from '../store'
+import { isSlowPlaybackRate } from './tts-play-ui'
 
 type VoicePick = SpeechSynthesisVoice | null
 
@@ -224,7 +225,26 @@ function warnProxyProblem(problem: { kind: 'unconfigured'; secret: string } | { 
 
 let audioEl: HTMLAudioElement | null = null
 
-type SpeakOpts = { rate?: number; voiceURI?: string; thenSlow?: boolean }
+type SpeakOpts = {
+  rate?: number
+  voiceURI?: string
+  thenSlow?: boolean
+  onLoading?: () => void
+  onPlaying?: (phase: 'normal' | 'slow') => void
+}
+
+function ratePass(rate: number | undefined, pass: 'normal' | 'slow' = 'normal'): 'normal' | 'slow' {
+  if (pass === 'slow') return 'slow'
+  return isSlowPlaybackRate(rate, useStore.getState().settings.slowRate) ? 'slow' : 'normal'
+}
+
+function notifyLoading(opts?: SpeakOpts): void {
+  opts?.onLoading?.()
+}
+
+function notifyPlaying(opts: SpeakOpts | undefined, pass: 'normal' | 'slow' = 'normal'): void {
+  opts?.onPlaying?.(ratePass(opts?.rate, pass))
+}
 
 function activeSource(): 'system' | ProxySource {
   const source = useStore.getState().settings.ttsSource
@@ -237,7 +257,7 @@ function onlineUrl(text: string, source: ProxySource, voice: string): string {
 
 /** 用 <audio> 播放一段在线语音；失败（网络/超时）reject 以便回落系统语音。
  *  thenSlow 时同一段音频再以慢速播一遍，不改 src，因此不会再请求一次合成。 */
-function playOne(text: string, source: ProxySource, voice: string, rate?: number, thenSlow?: boolean): Promise<void> {
+function playOne(text: string, source: ProxySource, voice: string, rate?: number, thenSlow?: boolean, hooks?: SpeakOpts): Promise<void> {
   const url = onlineUrl(text, source, voice)
   const my = token
   return new Promise((resolve, reject) => {
@@ -274,6 +294,7 @@ function playOne(text: string, source: ProxySource, voice: string, rate?: number
         } catch {
           /* 还没准备好就结束这次，不要再发一次请求 */
         }
+        notifyPlaying(hooks, 'slow')
         el.play().catch(() => ok())
         return
       }
@@ -283,6 +304,7 @@ function playOne(text: string, source: ProxySource, voice: string, rate?: number
     el.src = url
     apply()
     el.addEventListener('loadedmetadata', apply)
+    el.addEventListener('playing', () => notifyPlaying(hooks, thenSlow && slowed ? 'slow' : 'normal'), { once: true })
     el.play().catch((err) => bad(err instanceof Error ? err : new Error('online tts failed')))
     window.setTimeout(() => {
       if (!settled && el.readyState < 2) bad(new Error('online tts timeout'))
@@ -290,18 +312,19 @@ function playOne(text: string, source: ProxySource, voice: string, rate?: number
   })
 }
 
-function playOnline(text: string, rate?: number, thenSlow?: boolean): Promise<void> {
+function playOnline(text: string, rate?: number, thenSlow?: boolean, hooks?: SpeakOpts): Promise<void> {
   const s = useStore.getState().settings
   const source = activeSource()
   if (!isProxySource(source)) return Promise.reject(new Error('not an online source'))
+  notifyLoading(hooks)
   const chunks = speechChunks(text, 280)
   const my = token
-  const first = playOne(chunks[0] || text, source, s.onlineVoice, rate, thenSlow)
+  const first = playOne(chunks[0] || text, source, s.onlineVoice, rate, thenSlow, hooks)
   if (chunks.length <= 1) return first
   return first.then(async () => {
     for (let i = 1; i < chunks.length; i++) {
       if (my !== token) return
-      await playOne(chunks[i], source, s.onlineVoice, rate, thenSlow)
+      await playOne(chunks[i], source, s.onlineVoice, rate, thenSlow, hooks)
     }
   })
 }
@@ -428,6 +451,7 @@ function playMobileOnline(
   my: number,
   source: ProxySource,
   thenSlow?: boolean,
+  hooks?: SpeakOpts,
 ): Promise<void> {
   if (my !== token) return Promise.resolve()
   if (typeof document === 'undefined' || !document.body) return Promise.reject(new Error('no document'))
@@ -461,7 +485,14 @@ function playMobileOnline(
     let playResult: Promise<void> | undefined
     try {
       const started = el.play()
-      if (started) playResult = started.then(() => applyRate())
+      if (started) {
+        playResult = started.then(() => {
+          applyRate()
+          notifyPlaying(hooks, slowed ? 'slow' : 'normal')
+        })
+      } else {
+        notifyPlaying(hooks, slowed ? 'slow' : 'normal')
+      }
     } catch (err) {
       el.removeEventListener('loadedmetadata', applyRate)
       return Promise.reject(err instanceof Error ? err : new Error('online tts failed'))
@@ -501,6 +532,7 @@ function playMobileOnline(
           } catch {
             /* 同一元素接着慢速，不换 src */
           }
+          notifyPlaying(hooks, 'slow')
           const again = el.play()
           if (again) again.catch(() => finishOk())
           return
@@ -527,8 +559,9 @@ function playMobileOnline(
 
 function utterMobileSystem(
   text: string,
-  opts: { rate?: number; voiceURI?: string },
+  opts: { rate?: number; voiceURI?: string; onPlaying?: SpeakOpts['onPlaying'] },
   my: number,
+  pass: 'normal' | 'slow' = 'normal',
 ): Promise<void> {
   return new Promise((resolve) => {
     if (!ttsSupported() || my !== token) {
@@ -555,6 +588,7 @@ function utterMobileSystem(
       u.lang = 'de-DE'
     }
     u.rate = opts.rate ?? 1
+    u.onstart = () => notifyPlaying(opts, pass)
 
     let settled = false
     const finish = () => {
@@ -571,6 +605,7 @@ function utterMobileSystem(
         synth.speak(u)
         // resume 只能放在 speak 之后。空队列上先 resume() 会让 iOS 丢掉下一条。
         if (synth.paused) synth.resume()
+        notifyPlaying(opts, pass)
       } catch {
         finish()
       }
@@ -610,8 +645,8 @@ async function utterOnMobile(text: string, opts: SpeakOpts, my: number): Promise
 
   if (source === 'system' && voice) {
     publishTtsStatus({ state: 'ok' })
-    await utterMobileSystem(text, opts, my)
-    if (opts.thenSlow && my === token) await utterMobileSystem(text, { ...opts, rate: slow }, my)
+    await utterMobileSystem(text, opts, my, 'normal')
+    if (opts.thenSlow && my === token) await utterMobileSystem(text, { ...opts, rate: slow }, my, 'slow')
     return
   }
 
@@ -622,7 +657,8 @@ async function utterOnMobile(text: string, opts: SpeakOpts, my: number): Promise
       window.speechSynthesis.cancel()
     }
     try {
-      await playMobileOnline(text, opts.rate, my, source, opts.thenSlow)
+      notifyLoading(opts)
+      await playMobileOnline(text, opts.rate, my, source, opts.thenSlow, opts)
       return
     } catch {
       if (my !== token) return
@@ -632,8 +668,8 @@ async function utterOnMobile(text: string, opts: SpeakOpts, my: number): Promise
       if (lateVoice) {
         publishTtsStatus({ state: 'ok' })
         void problem.then(warnProxyProblem)
-        await utterMobileSystem(text, opts, my)
-        if (opts.thenSlow && my === token) await utterMobileSystem(text, { ...opts, rate: slow }, my)
+        await utterMobileSystem(text, opts, my, 'normal')
+        if (opts.thenSlow && my === token) await utterMobileSystem(text, { ...opts, rate: slow }, my, 'slow')
         return
       }
       const settled = await problem
@@ -693,7 +729,7 @@ export function unlockMobileSpeech(): void {
 }
 
 /** 发出一条系统话语并等待结束：纯排队，不取消、不动令牌（序列内部复用） */
-function utterSystem(text: string, opts: { rate?: number; voiceURI?: string }): Promise<void> {
+function utterSystem(text: string, opts: { rate?: number; voiceURI?: string; onPlaying?: SpeakOpts['onPlaying'] }, pass: 'normal' | 'slow' = 'normal'): Promise<void> {
   return new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(text)
     const v = resolveVoice(opts.voiceURI ?? '')
@@ -702,9 +738,14 @@ function utterSystem(text: string, opts: { rate?: number; voiceURI?: string }): 
       u.lang = v.lang
     }
     u.rate = opts.rate ?? 1
+    u.onstart = () => notifyPlaying(opts, pass)
     u.onend = () => resolve()
     u.onerror = () => resolve()
     window.speechSynthesis.speak(u)
+    // 有的引擎不触发 onstart，speak 之后若已开始就补一次。
+    queueMicrotask(() => {
+      if (window.speechSynthesis.speaking) notifyPlaying(opts, pass)
+    })
     // 兜底：引擎静默失败 3.5s 后 resolve，避免 UI 卡住
     window.setTimeout(() => {
       if (!window.speechSynthesis.speaking) resolve()
@@ -742,15 +783,15 @@ async function utterSystemPair(text: string, opts: SpeakOpts): Promise<void> {
     return
   }
   publishTtsStatus({ state: 'ok' })
-  await utterSystem(text, opts)
+  await utterSystem(text, opts, 'normal')
   if (!opts.thenSlow || my !== token) return
-  await utterSystem(text, { ...opts, rate: useStore.getState().settings.slowRate })
+  await utterSystem(text, { ...opts, rate: useStore.getState().settings.slowRate }, 'slow')
 }
 
 function utterAny(text: string, opts: SpeakOpts): Promise<void> {
   const source = activeSource()
   if (source === 'system') return utterSystemPair(text, opts)
-  return playOnline(text, opts.rate, opts.thenSlow).catch(async () => {
+  return playOnline(text, opts.rate, opts.thenSlow, opts).catch(async () => {
     const url = onlineUrl(text, source, useStore.getState().settings.onlineVoice)
     warnProxyProblem(await explainProxyFailure(url))
     return utterSystemPair(text, opts)
@@ -772,6 +813,7 @@ function noteUnsupported(): void {
  *  没有可用德语语音时拒绝发声并在界面上说明——绝不用错误语言的嗓音读德语，也不静默跳过。 */
 export function speak(text: string, opts: SpeakOpts = {}): Promise<void> {
   if (!text.trim()) return Promise.resolve()
+  notifyLoading(opts)
   // 手机走独立路径：同步开声、无语音时改播在线音频。桌面逻辑保持原样。
   if (isMobileSpeechDevice()) return speakOnMobile(text, opts)
   const source = activeSource()

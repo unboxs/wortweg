@@ -7,10 +7,8 @@ import {
   SHADOW_RECORD_MS,
   applyRecognitionConfig,
   captureRoute,
-  classifyRecogError,
   emptyRecordingNote,
   initialShadowPhase,
-  phaseAfterTranscript,
   phaseForMediaError,
   setShadowDialogOpen,
   shadowPanel,
@@ -18,6 +16,7 @@ import {
   type ShadowPhase,
 } from '../lib/shadow-session'
 import { stopShadowCaptureNow } from '../lib/shadow-capture'
+import { bindShadowRecognition } from '../lib/shadow-recog'
 import {
   rememberMicPermission,
   syncMicPermissionFromNavigator,
@@ -91,6 +90,7 @@ export function ShadowRead({
   const streamRef = useRef<MediaStream | null>(null)
   const urlRef = useRef<string | null>(null)
   const dialogRef = useRef<HTMLDivElement>(null)
+  const captureRunningRef = useRef(false)
 
   const releaseUrl = () => {
     if (urlRef.current) URL.revokeObjectURL(urlRef.current)
@@ -105,8 +105,10 @@ export function ShadowRead({
     recRef.current = null
     const stream = streamRef.current
     streamRef.current = null
-    // 立刻停麦：不等 onend。
-    stopShadowCaptureNow({ recog, recorder: rec, stream })
+    const running = captureRunningRef.current
+    captureRunningRef.current = false
+    // 立刻停麦：不等 onend。已结束的识别器不再 abort，免得下一次 start 被立刻 aborted。
+    stopShadowCaptureNow({ recog, recorder: rec, stream, running })
     return session.current
   }
 
@@ -201,39 +203,25 @@ export function ShadowRead({
     const recog = new Ctor()
     applyRecognitionConfig(recog)
     recogRef.current = recog
-    let transcript = ''
-    let settled = false
-    const settle = (next: ShadowPhase, heardText = '') => {
-      if (settled || session.current !== id) return
-      settled = true
-      setHeard(heardText)
-      setPhase(next)
-    }
-    recog.onresult = (ev) => {
-      transcript = ev.results?.[0]?.[0]?.transcript ?? ''
-    }
-    recog.onerror = (ev) => {
-      const kind = classifyRecogError(ev.error)
-      if (kind === 'aborted') return
-      if (kind === 'denied') {
-        rememberMicPermission('denied')
-        settle('denied')
-      }
-      else if (kind === 'empty') settle('empty')
-      else settle('unclear')
-    }
-    recog.onend = () => {
-      if (session.current !== id || settled) return
-      const next = phaseAfterTranscript(text, transcript)
-      settle(next, next === 'empty' ? '' : transcript.trim())
-    }
+    const attempt = bindShadowRecognition({
+      recog,
+      isCurrent: () => session.current === id,
+      target: text,
+      onSettle: (next, heardText) => {
+        captureRunningRef.current = false
+        setHeard(heardText)
+        setPhase(next)
+      },
+      onDenied: () => rememberMicPermission('denied'),
+    })
     setPhase('listening')
-    try {
-      // 必须在这次点击的调用栈里 start，不能拖到 setTimeout。
-      recog.start()
-      rememberMicPermission('granted')
-    } catch {
-      settle(canRecordAudio() ? 'unsupported' : 'unavailable')
+    captureRunningRef.current = true
+    // 必须在这次点击的调用栈里 start，不能拖到 setTimeout。每次都用新的识别器并重新绑回调。
+    const started = attempt.start()
+    if (started === 'started') rememberMicPermission('granted')
+    else {
+      captureRunningRef.current = false
+      if (session.current === id) setPhase(canRecordAudio() ? 'unsupported' : 'unavailable')
     }
   }
 
@@ -266,6 +254,7 @@ export function ShadowRead({
         stream.getTracks().forEach((track) => track.stop())
         if (streamRef.current === stream) streamRef.current = null
         if (session.current !== id) return
+        captureRunningRef.current = false
         recRef.current = null
         const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' })
         if (!blob.size) {
@@ -280,6 +269,7 @@ export function ShadowRead({
         setPhase('recorded')
       }
       setPhase('recording')
+      captureRunningRef.current = true
       rec.start()
       window.setTimeout(() => {
         if (session.current === id && rec.state === 'recording') rec.stop()
