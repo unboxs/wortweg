@@ -559,13 +559,11 @@ export default function Study() {
                 跳过此题
               </button>
             </div>
-            <p className="mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-              {solved.has(idx) ? <span className="shortcut-hint">Enter / → 继续</span> : '解出这道题自动翻页'}
-              <span className="shortcut-hint">
-                {' '}
-                —— <span className="kbd">S</span> 朗读
-                <span className="kbd ml-1">D</span> 慢速
-              </span>
+            {/* 快捷键提示只在桌面出现，手机上整行塌陷，不给传输条留空带 */}
+            <p className="shortcut-hint mt-1.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
+              {solved.has(idx) ? 'Enter / → 继续' : '解出这道题自动翻页'}
+              {' '}—— <span className="kbd">S</span> 朗读
+              <span className="kbd ml-1">D</span> 慢速
             </p>
           </div>
         </>
@@ -594,7 +592,7 @@ export default function Study() {
           </div>
 
           {/* 底部传输条：左上一词 · 中间 慢速/朗读/跟读 · 右下一词。
-              两侧等宽（各一颗圆钮），中间簇始终光学居中；朗读为主控，做得更大。 */}
+              两侧等宽（各一颗圆钮），中间簇始终光学居中；朗读为主控，略大一号。 */}
           <div className="word-nav">
             <div className="mx-auto flex max-w-xl items-center gap-2">
               <button
@@ -618,7 +616,7 @@ export default function Study() {
                 </button>
                 <button
                   onClick={() => void speakEntry(card)}
-                  className={`btn btn-gold h-14 w-14 shrink-0 rounded-full px-0 ${busy ? 'transport-playing' : ''}`}
+                  className={`btn btn-gold h-12 w-12 shrink-0 rounded-full px-0 ${busy ? 'transport-playing' : ''}`}
                   title={card.audioName ? '牌组原声' : '朗读'}
                   aria-label={card.audioName ? '牌组原声' : '朗读'}
                 >
@@ -636,12 +634,11 @@ export default function Study() {
                 <SkipForward size={20} />
               </button>
             </div>
-            <p className="mt-2.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
+            {/* 快捷键提示只在桌面出现，手机上整行塌陷，不给传输条留空带 */}
+            <p className="shortcut-hint mt-1.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
               先听再跟读，觉得记住了再切到「练习」。
-              <span className="shortcut-hint">
-                （<span className="kbd">S</span> 朗读
-                <span className="kbd ml-1">D</span> 慢速）
-              </span>
+              （<span className="kbd">S</span> 朗读
+              <span className="kbd ml-1">D</span> 慢速）
             </p>
           </div>
         </>

@@ -11,8 +11,8 @@ export const TAB_BAR_PAGE_GAP_REM = 1
 export const HEADLIST_DOCK_GAP_REM = 0.75
 
 // 学习页底部传输条（播放 / 慢速 / 跟读 + 上一词 / 下一词）自身的内容高度估算（不含安全区）
-// 一行 3.5rem 的主控 + 上下内边距 + 一行提示文字
-export const WORD_NAV_TRANSPORT_REM = 7.5
+// 紧凑播放器行：一行约 3rem 的主控（48px）+ 上下各 0.45rem 内边距，提示文字只在桌面出现
+export const WORD_NAV_TRANSPORT_REM = 4
 
 // 底栏总占位
 export function tabBarClearanceCss(): string {
