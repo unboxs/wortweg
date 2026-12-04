@@ -181,33 +181,6 @@ html.dark .transport-playing {
     0 0 28px -4px var(--color-amber-500);
 }
 
-/* 教学卡翻卡容器：一屏一卡，左右拖动/轻扫翻页。
-   touch-action: pan-y 让竖向滚动（长释义/例句/Anki 文本）照常交给浏览器，
-   横向锁定后由 JS 接管；overflow hidden 让拖动的卡片不盖住底部传输条。 */
-.teach-swiper {
-  width: 100%;
-  max-width: 36rem;
-  touch-action: pan-y;
-  cursor: grab;
-  overflow: hidden;
-}
-
-.teach-swiper.is-dragging {
-  cursor: grabbing;
-  user-select: none;
-  -webkit-user-select: none;
-  touch-action: none;
-}
-
-.teach-swiper-card {
-  will-change: transform;
-}
-
-/* 松手后的回弹/吸附动画；拖动中不加过渡，手指到哪卡到哪。 */
-.teach-swiper-snap {
-  transition: transform 0.22s cubic-bezier(0, 0, 0.2, 1);
-}
-
 /* 卡片区留出传输条 + 底栏 + 安全区的高度，内容不被挡住。
    与 src/lib/chrome.ts 的 wordScrollSpacerCss() 一致（3.75rem + 3.5rem + 安全区）。 */
 .word-scroll {
@@ -441,11 +414,11 @@ html.dark .example-playing {
   color: #fde68a;
 }
 
-/* ── 90/10 教学会话外壳 ──────────────────────────────────────────────
-   把可视视口竖切成两块：上 90% 牌桌（poker card + 翻卡圆点），下 10% 传输条。
-   position:fixed 盖住应用底栏（z-40）与桌面侧栏，90/10 是整个可视视口的切分。
-   安全区只算两次：顶部一次（含在 90% 里）、底部一次（含在 10% 里），
-   不再出现第三条 notch 空带，也没有底栏占位。 */
+/* ── 10/80/10 教学会话外壳 ──────────────────────────────────────────
+   可视视口竖切三块：顶栏 10%（标题、退出、教学/练习），中间 80% 牌桌
+   （扑克牌 + Swiper cards 3D 翻卡），底栏 10%（较窄胶囊 + 几分之几进度条）。
+   position:fixed 盖住应用底栏（z-40）与桌面侧栏。
+   安全区只算两次：顶栏吃 safe-area-inset-top，底栏吃 safe-area-inset-bottom。 */
 
 .teach-shell {
   position: fixed;
@@ -463,144 +436,23 @@ html.dark .teach-shell {
   background-color: #09090b;
 }
 
-/* 上 90%：牌桌。padding-top 用安全区（含在 90% 里，不再另立 notch 区）。 */
-.teach-stage {
-  flex: 0 0 90%;
-  height: 90%;
-  min-height: 0;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  padding-top: env(safe-area-inset-top, 0px);
-  padding-right: max(1rem, env(safe-area-inset-right, 0px));
-  padding-bottom: 0.5rem;
-  padding-left: max(1rem, env(safe-area-inset-left, 0px));
-}
-
-/* 翻卡容器填满牌桌：卡占满、圆点一行贴底，都在 90% 里。 */
-.teach-stage .teach-swiper {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  flex: 1 1 auto;
-  min-height: 0;
-  max-width: 36rem;
-  margin-inline: auto;
-}
-
-.teach-stage .teach-swiper-card {
-  flex: 1 1 auto;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-}
-
-/* 扑克牌：白/深卡面与页面底色区分，圆角 + 细描边 + 柔和投影。
-   卡身内部滚动，长释义/例句不撑破 90%。 */
-.teach-poker {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  flex: 1 1 auto;
-  min-height: 0;
-  box-sizing: border-box;
-  border-radius: 1.375rem;
-  border: 1px solid rgb(228 228 231);
-  background-color: #ffffff;
-  box-shadow:
-    0 1px 2px rgb(0 0 0 / 0.04),
-    0 12px 32px -12px rgb(0 0 0 / 0.14);
-}
-
-html.dark .teach-poker {
-  border-color: rgb(255 255 255 / 0.1);
-  background-color: #18181b;
-  box-shadow:
-    0 1px 2px rgb(0 0 0 / 0.4),
-    0 12px 32px -12px rgb(0 0 0 / 0.6);
-}
-
-.teach-poker-body {
-  flex: 1 1 auto;
-  min-height: 0;
-  overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
-  overscroll-behavior: contain;
-  touch-action: pan-y;
-  padding: 1.5rem 1.25rem;
-  text-align: center;
-}
-
-/* 翻卡圆点：一行居中，紧凑，贴在牌桌底部（不在 10% 条里）。 */
-.teach-dots {
-  flex: 0 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.3rem;
-  padding-top: 0.6rem;
-  padding-bottom: 0.1rem;
-  line-height: 1;
-}
-
-.teach-dot {
-  width: 0.375rem;
-  height: 0.375rem;
-  border-radius: 9999px;
-  background-color: rgb(161 161 170 / 0.55);
-  transition: background-color 0.2s, width 0.2s;
-}
-
-html.dark .teach-dot {
-  background-color: rgb(255 255 255 / 0.28);
-}
-
-.teach-dot.is-active {
-  width: 1rem;
-  background-color: var(--color-amber-400);
-}
-
-.teach-dot-ellipsis {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 0.05rem;
-  font-size: 10px;
-  line-height: 1;
-  color: rgb(161 161 170 / 0.7);
-}
-
-html.dark .teach-dot-ellipsis {
-  color: rgb(255 255 255 / 0.4);
-}
-
-/* 下 10%：传输条。padding-bottom 用安全区（含在 10% 里，不再另立底部垫片）。 */
-.teach-action-bar {
+/* 顶 10%：标题、退出、教学/练习。padding-top 用安全区（含在 10% 里）。 */
+.teach-top-bar {
   flex: 0 0 10%;
   height: 10%;
   min-height: 0;
   box-sizing: border-box;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.3rem;
-  overflow: hidden;
-  padding-top: 0.25rem;
-  padding-bottom: env(safe-area-inset-bottom, 0px);
-}
-
-/* 元信息行：关闭 · 标题 · 教学/练习，一行不换行，小字，不当第二块顶栏用。 */
-.teach-action-meta {
-  display: flex;
   align-items: center;
   gap: 0.5rem;
   width: 100%;
-  box-sizing: border-box;
-  padding-left: 5%;
-  padding-right: 5%;
+  overflow: hidden;
   white-space: nowrap;
   font-size: 11px;
   line-height: 1.2;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-right: max(5%, env(safe-area-inset-right, 0px));
+  padding-left: max(5%, env(safe-area-inset-left, 0px));
 }
 
 .teach-action-close {
@@ -650,19 +502,144 @@ html.dark .teach-action-title {
   line-height: 1.2;
 }
 
-/* 三个等权等大的同级胶囊：常速 · 慢速 · 跟读，各占整条宽度的 30%。 */
+/* 中 80%：牌桌。扑克牌 inset，不拉满屏幕边缘。 */
+.teach-stage {
+  flex: 0 0 80%;
+  height: 80%;
+  min-height: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding-top: 0.6rem;
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
+  padding-bottom: 0.6rem;
+  padding-left: max(1rem, env(safe-area-inset-left, 0px));
+}
+
+.teach-swiper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 0;
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+.teach-swiper .swiper {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.teach-swiper .swiper-slide,
+.teach-swiper-slide {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  border-radius: 1.375rem;
+}
+
+.teach-swiper .swiper-slide-shadow,
+.teach-swiper .swiper-slide-shadow-left,
+.teach-swiper .swiper-slide-shadow-right,
+.teach-swiper .swiper-slide-shadow-cards {
+  border-radius: 1.375rem;
+}
+
+/* 扑克牌：白/深卡面与页面底色区分，圆角 + 细描边 + 柔和投影。
+   卡身内部滚动，长释义/例句不撑破 80%。 */
+.teach-poker {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  flex: 1 1 auto;
+  min-height: 0;
+  box-sizing: border-box;
+  border-radius: 1.375rem;
+  border: 1px solid rgb(228 228 231);
+  background-color: #ffffff;
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 0.04),
+    0 12px 32px -12px rgb(0 0 0 / 0.14);
+}
+
+html.dark .teach-poker {
+  border-color: rgb(255 255 255 / 0.1);
+  background-color: #18181b;
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 0.4),
+    0 12px 32px -12px rgb(0 0 0 / 0.6);
+}
+
+.teach-poker-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+}
+
+/* 释义延迟浮现：只在当前激活的那张牌上播，避免预渲染的 25 张一起闪。 */
+.teach-poker-reveal {
+  opacity: 0;
+}
+
+.swiper-slide-active .teach-poker-reveal {
+  animation: teach-poker-reveal 0.4s ease 0.4s both;
+}
+
+@keyframes teach-poker-reveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .teach-poker-reveal,
+  .swiper-slide-active .teach-poker-reveal {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* 下 10%：较窄胶囊 + 几分之几进度条。padding-bottom 用安全区（含在 10% 里）。 */
+.teach-action-bar {
+  flex: 0 0 10%;
+  height: 10%;
+  min-height: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.28rem;
+  overflow: hidden;
+  padding-top: 0.2rem;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* 三个等权等大的紧凑胶囊：宽度跟随内容，在条内均匀散开，两侧留出更多呼吸。 */
 .teach-capsules {
   display: flex;
   align-items: center;
+  justify-content: space-evenly;
   width: 100%;
   box-sizing: border-box;
-  padding-left: 5%;
-  padding-right: 5%;
+  padding-left: 8%;
+  padding-right: 8%;
+  gap: 0.75rem;
 }
 
 .teach-capsules > * {
-  flex: 1 1 0;
-  min-width: 0;
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 5.75rem;
 }
 
 /* 胶囊：圆角全圆，图标 + 文字，三个同尺寸同字重；播放/展开态不改宽高。 */
@@ -672,10 +649,11 @@ html.dark .teach-action-title {
   justify-content: center;
   gap: 0.375rem;
   width: 100%;
+  min-width: 5.75rem;
   height: clamp(1.75rem, 4.5vh, 2.25rem);
   box-sizing: border-box;
+  padding: 0 0.85rem;
   overflow: hidden;
-  padding: 0 0.75rem;
   border-radius: 9999px;
   border: 1px solid rgb(228 228 231);
   background-color: #ffffff;
@@ -716,7 +694,51 @@ html.dark .teach-capsule.teach-capsule-active {
   color: rgb(252 211 77);
 }
 
-/* 桌面上若 10% 条高度吃紧，快捷键提示让位给胶囊，不撑破条。 */
+/* 几分之几进度条：细轨道 + 当前/总数，跟胶囊同在 10% 底栏。 */
+.teach-progress {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  box-sizing: border-box;
+  padding-left: 8%;
+  padding-right: 8%;
+}
+
+.teach-progress-track {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 0.25rem;
+  border-radius: 9999px;
+  background-color: rgb(228 228 231);
+  overflow: hidden;
+}
+
+html.dark .teach-progress-track {
+  background-color: rgb(255 255 255 / 0.12);
+}
+
+.teach-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background-color: var(--color-amber-400);
+  transition: width 0.28s ease;
+}
+
+.teach-progress-frac {
+  flex: 0 0 auto;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  color: rgb(113 113 122);
+  font-variant-numeric: tabular-nums;
+}
+
+html.dark .teach-progress-frac {
+  color: rgb(161 161 170);
+}
+
+/* 桌面上若 10% 条高度吃紧，快捷键提示让位给胶囊和进度条。 */
 @media (max-height: 560px) {
   .teach-action-bar .shortcut-hint {
     display: none;
