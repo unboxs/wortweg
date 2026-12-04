@@ -7,6 +7,7 @@ import 'swiper/css/effect-cards'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import { swipeIntent } from '../lib/card-swipe'
 import { teachLastCardFinishAction, teachSwipeAction } from '../lib/teach-autoplay'
+import { unlockMobileSpeech } from '../lib/tts'
 
 interface TeachCardSwiperProps<T> {
   items: T[]
@@ -16,6 +17,8 @@ interface TeachCardSwiperProps<T> {
   onIndexChange: (index: number) => void
   /** 已在末卡再向前滑，父级走结束会话 */
   onFinish: () => void
+  /** 滑动停稳后把当前可见下标交给父级，补读被中途丢掉的自动朗读 */
+  onSettled?: (index: number) => void
   getKey: (item: T, index: number) => string
   renderItem: (item: T, index: number) => ReactNode
 }
@@ -31,25 +34,22 @@ export default function TeachCardSwiper<T>({
   index,
   onIndexChange,
   onFinish,
+  onSettled,
   getKey,
   renderItem,
 }: TeachCardSwiperProps<T>) {
   const swiperRef = useRef<SwiperType | null>(null)
   const indexRef = useRef(index)
-  const syncingFromParent = useRef(false)
   const touchStart = useRef<{ x: number; t: number } | null>(null)
   indexRef.current = index
 
   useEffect(() => {
     const s = swiperRef.current
     if (!s || s.destroyed || s.activeIndex === index) return
-    syncingFromParent.current = true
+    // 键盘翻页：用 slideTo 播放同一套 3D 动画。不要设「禁止通知」标志，
+    // 否则若 transitionEnd 没来，下一次手指滑会被吞掉且不朗读。
     s.slideTo(index)
   }, [index])
-
-  const finishParentSync = () => {
-    syncingFromParent.current = false
-  }
 
   return (
     <div
@@ -80,6 +80,7 @@ export default function TeachCardSwiper<T>({
             touchStart.current = null
             return
           }
+          unlockMobileSpeech()
           touchStart.current = { x: s.touches.currentX, t: performance.now() }
         }}
         onTouchEnd={(s) => {
@@ -102,14 +103,14 @@ export default function TeachCardSwiper<T>({
           const action = teachSwipeAction({
             activeIndex: s.activeIndex,
             currentIndex: indexRef.current,
-            syncingFromParent: syncingFromParent.current,
           })
           if (action.type !== 'goto') return
           indexRef.current = action.index
           onIndexChange(action.index)
         }}
-        onTransitionEnd={finishParentSync}
-        onSlideChangeTransitionEnd={finishParentSync}
+        onSlideChangeTransitionEnd={(s) => {
+          onSettled?.(s.activeIndex)
+        }}
       >
         {items.map((item, i) => (
           <SwiperSlide key={getKey(item, i)} className="teach-swiper-slide">

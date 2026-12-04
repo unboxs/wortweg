@@ -630,7 +630,10 @@ html.dark .teach-card-frac {
   }
 }
 
-/* 下 10%：三个较窄等权胶囊。padding-bottom 用安全区（含在 10% 里）。 */
+/* 下 10%：三个较窄等权胶囊。padding-bottom 用安全区（含在 10% 里）。
+   overflow 必须 visible：播放光环是 box-shadow（3px 描边 + 约 24px 柔光），
+   hidden 会沿底栏上沿裁掉光环。多留 padding-top，胶囊略偏下，光环落在
+   底栏顶部与牌桌底部 gutter 里，不盖住扑克牌。三钮宽度仍靠 width:auto，不靠裁剪。 */
 .teach-action-bar {
   flex: 0 0 10%;
   height: 10%;
@@ -640,8 +643,8 @@ html.dark .teach-card-frac {
   flex-direction: column;
   justify-content: center;
   gap: 0.28rem;
-  overflow: hidden;
-  padding-top: 0.2rem;
+  overflow: visible;
+  padding-top: 0.85rem;
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
@@ -654,6 +657,7 @@ html.dark .teach-card-frac {
   justify-content: space-evenly;
   width: 100%;
   box-sizing: border-box;
+  overflow: visible;
   padding-left: 8%;
   padding-right: 8%;
   gap: 0.75rem;
@@ -679,7 +683,7 @@ html.dark .teach-card-frac {
   height: clamp(1.75rem, 4.5vh, 2.25rem);
   box-sizing: border-box;
   padding: 0 0.85rem;
-  overflow: hidden;
+  overflow: visible;
   border-radius: 9999px;
   border: 1px solid rgb(228 228 231);
   background-color: #ffffff;
