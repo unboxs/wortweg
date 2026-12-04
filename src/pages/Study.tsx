@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, PlusCircle, RefreshCw, Shuffle, SkipBack, SkipForward, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
+import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, PlusCircle, RefreshCw, Shuffle, SkipBack, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
 import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
@@ -20,6 +20,7 @@ import { IpaLine } from '../components/IpaLine'
 import { Gloss } from '../components/Gloss'
 import { TtsNotice } from '../components/TtsNotice'
 import { ShadowRead } from '../components/ShadowRead'
+import TeachCardSwiper from '../components/TeachCardSwiper'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import { Bar } from '../components/ui'
 import NumberTrainer from '../components/NumberTrainer'
@@ -570,73 +571,62 @@ export default function Study() {
       ) : (
         <>
           {/* 教学卡：看词 · 听音 · 释义延迟浮现 —— 不考试，先认识。
-              播放 / 慢速 / 跟读已移到底部传输条，卡面只留词、释义和例句，不再跳动。 */}
+              播放 / 慢速 / 跟读已移到底部传输条，卡面只留词、释义和例句，不再跳动。
+              左右拖动/轻扫翻卡，键盘 ← / → 仍可用。 */}
           <div className="word-scroll flex flex-1 items-center justify-center px-5 pt-6">
-            <motion.div
-              key={card.german}
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.22 }}
-              className="w-full max-w-xl text-center"
+            <TeachCardSwiper
+              isFirst={idx === 0}
+              isLast={idx === pool.length - 1}
+              onPrev={() => {
+                if (idx > 0) setIdx(idx - 1)
+              }}
+              onNext={() => advance(false)}
             >
-              <DeckImage deckId={card.sourceDeckId} name={card.imageName} />
-              <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{card.german}</h2>
-              <IpaLine text={card.german} ipa={card.ipa} fromImport={card.fromImport} />
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mt-4">
-                <Gloss>{card.zh}</Gloss>
-                <ExampleList examples={card.examples} fallback={card.example} deckId={card.sourceDeckId} allowShadow />
-                <GrammarLine grammar={card.grammar} level={card.level} />
+              <motion.div
+                key={card.german}
+                initial={{ opacity: 0, y: 14 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.22 }}
+                className="w-full max-w-xl text-center"
+              >
+                <DeckImage deckId={card.sourceDeckId} name={card.imageName} />
+                <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{card.german}</h2>
+                <IpaLine text={card.german} ipa={card.ipa} fromImport={card.fromImport} />
+                <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mt-4">
+                  <Gloss>{card.zh}</Gloss>
+                  <ExampleList examples={card.examples} fallback={card.example} deckId={card.sourceDeckId} allowShadow />
+                  <GrammarLine grammar={card.grammar} level={card.level} />
+                </motion.div>
+                <TtsNotice text={card.german} />
               </motion.div>
-              <TtsNotice text={card.german} />
-            </motion.div>
+            </TeachCardSwiper>
           </div>
 
-          {/* 底部传输条：左上一词 · 中间 慢速/朗读/跟读 · 右下一词。
-              两侧等宽（各一颗圆钮），中间簇始终光学居中；朗读为主控，略大一号。 */}
+          {/* 底部传输条：三个等权等大的同级控件 —— 常速播放 · 慢速播放 · 跟读。
+              翻卡交给卡面手势与键盘，这里不再放上一词/下一词，整行更矮。 */}
           <div className="word-nav">
-            <div className="mx-auto flex max-w-xl items-center gap-2">
+            <div className="mx-auto flex max-w-xl items-center justify-center gap-3">
               <button
-                onClick={() => (idx > 0 ? setIdx(idx - 1) : undefined)}
-                disabled={idx === 0}
-                className="btn btn-ghost transport-skip h-11 w-11 shrink-0 px-0"
-                aria-label="上一词"
-                title="上一词"
+                onClick={() => void speakEntry(card)}
+                className={`btn btn-ghost h-11 w-11 shrink-0 rounded-full px-0 ${busy ? 'transport-playing' : ''}`}
+                title={card.audioName ? '牌组原声' : '常速朗读'}
+                aria-label={card.audioName ? '牌组原声' : '常速朗读'}
               >
-                <SkipBack size={20} />
+                <Volume2 size={18} />
               </button>
-
-              <div className="flex min-w-0 flex-1 items-center justify-center gap-3">
-                <button
-                  onClick={() => void speakEntry(card, settings.slowRate)}
-                  className="btn btn-ghost h-11 w-11 shrink-0 rounded-full px-0"
-                  title={card.audioName ? '牌组原声慢放' : '慢速朗读'}
-                  aria-label={card.audioName ? '牌组原声慢放' : '慢速朗读'}
-                >
-                  <Turtle size={18} />
-                </button>
-                <button
-                  onClick={() => void speakEntry(card)}
-                  className={`btn btn-gold h-12 w-12 shrink-0 rounded-full px-0 ${busy ? 'transport-playing' : ''}`}
-                  title={card.audioName ? '牌组原声' : '朗读'}
-                  aria-label={card.audioName ? '牌组原声' : '朗读'}
-                >
-                  <Volume2 size={22} />
-                </button>
-                <ShadowRead text={card.german} sourceDeckId={card.sourceDeckId} audioName={card.audioName} sessionKey={sessionKey} />
-              </div>
-
               <button
-                onClick={() => advance(false)}
-                className="btn btn-ghost transport-skip h-11 w-11 shrink-0 px-0"
-                aria-label="下一词"
-                title="下一词"
+                onClick={() => void speakEntry(card, settings.slowRate)}
+                className="btn btn-ghost h-11 w-11 shrink-0 rounded-full px-0"
+                title={card.audioName ? '牌组原声慢放' : '慢速朗读'}
+                aria-label={card.audioName ? '牌组原声慢放' : '慢速朗读'}
               >
-                <SkipForward size={20} />
+                <Turtle size={18} />
               </button>
+              <ShadowRead text={card.german} sourceDeckId={card.sourceDeckId} audioName={card.audioName} sessionKey={sessionKey} />
             </div>
             {/* 快捷键提示只在桌面出现，手机上整行塌陷，不给传输条留空带 */}
             <p className="shortcut-hint mt-1.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-              先听再跟读，觉得记住了再切到「练习」。
+              左右滑动或 ← / → 翻卡；先听再跟读，觉得记住了再切到「练习」。
               （<span className="kbd">S</span> 朗读
               <span className="kbd ml-1">D</span> 慢速）
             </p>

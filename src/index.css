@@ -137,10 +137,10 @@
   right: calc(1rem + env(safe-area-inset-right, 0px));
 }
 
-/* 学习页底部传输条（上一词 · 播放/慢速/跟读 · 下一词）。
+/* 学习页底部传输条（常速播放 · 慢速播放 · 跟读，三个等大同级控件）。
    手机上钉在视口底部、坐在应用底栏之上：bottom 只算底栏占位（底栏已吃掉安全区），
    自己用普通紧凑内边距，不再叠加一次 safe-area-inset-bottom，否则会浮太高留缝。
-   紧凑播放器行：上下各 0.45rem，刚好包住 44–48px 的圆钮，不留空带。
+   紧凑行：上下各 0.45rem，刚好包住 44px 的圆钮，不留空带。
    与 src/lib/chrome.ts 的 wordNavBottomCss() 一致。 */
 .word-nav {
   position: fixed;
@@ -161,14 +161,14 @@ html.dark .word-nav {
   background-color: #0c0c0e;
 }
 
-/* 传输条里的跳轨按钮：圆形描边，禁用时降透明度。 */
+/* 传输条里的跳轨按钮（练习模式仍在用）：圆形描边，禁用时降透明度。 */
 .word-nav .transport-skip {
   border-radius: 9999px;
   padding-left: 0;
   padding-right: 0;
 }
 
-/* 正在朗读：主控加一圈琥珀光环，表示按下/发声中（不改变点击行为）。 */
+/* 正在朗读：按钮加一圈琥珀光环，表示按下/发声中（不改变点击行为，也不改宽高）。 */
 .transport-playing {
   box-shadow:
     0 0 0 3px rgb(251 191 36 / 0.45),
@@ -181,10 +181,37 @@ html.dark .transport-playing {
     0 0 28px -4px var(--color-amber-500);
 }
 
+/* 教学卡翻卡容器：一屏一卡，左右拖动/轻扫翻页。
+   touch-action: pan-y 让竖向滚动（长释义/例句/Anki 文本）照常交给浏览器，
+   横向锁定后由 JS 接管；overflow hidden 让拖动的卡片不盖住底部传输条。 */
+.teach-swiper {
+  width: 100%;
+  max-width: 36rem;
+  touch-action: pan-y;
+  cursor: grab;
+  overflow: hidden;
+}
+
+.teach-swiper.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.teach-swiper-card {
+  will-change: transform;
+}
+
+/* 松手后的回弹/吸附动画；拖动中不加过渡，手指到哪卡到哪。 */
+.teach-swiper-snap {
+  transition: transform 0.22s cubic-bezier(0, 0, 0.2, 1);
+}
+
 /* 卡片区留出传输条 + 底栏 + 安全区的高度，内容不被挡住。
-   与 src/lib/chrome.ts 的 wordScrollSpacerCss() 一致（4rem + 3.5rem + 安全区）。 */
+   与 src/lib/chrome.ts 的 wordScrollSpacerCss() 一致（3.75rem + 3.5rem + 安全区）。 */
 .word-scroll {
-  padding-bottom: calc(7.5rem + env(safe-area-inset-bottom, 0px));
+  padding-bottom: calc(7.25rem + env(safe-area-inset-bottom, 0px));
 }
 
 @media (min-width: 768px) {
