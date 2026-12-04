@@ -107,10 +107,10 @@ export function ExampleList({
         return (
           <li
             key={`${example.de}-${index}`}
-            className={playing ? 'example-playing' : 'text-zinc-400 dark:text-zinc-500'}
+            className="text-zinc-400 dark:text-zinc-500"
           >
             <div className={`flex items-start gap-2 italic ${align === 'center' ? 'justify-center' : 'justify-start'}`}>
-              <span>„{example.de}“</span>
+              <span className={playing ? 'example-playing' : undefined}>„{example.de}“</span>
               {example.audioName && deckId && (
                 <button
                   type="button"
