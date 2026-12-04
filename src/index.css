@@ -137,7 +137,7 @@
   right: calc(1rem + env(safe-area-inset-right, 0px));
 }
 
-/* 学习页底部传输条（常速播放 · 慢速播放 · 跟读，三个等大同级控件）。
+/* 学习页底部传输条（练习分支仍在用：上一词 · 跳过此题）。
    手机上钉在视口底部、坐在应用底栏之上：bottom 只算底栏占位（底栏已吃掉安全区），
    自己用普通紧凑内边距，不再叠加一次 safe-area-inset-bottom，否则会浮太高留缝。
    紧凑行：上下各 0.45rem，刚好包住 44px 的圆钮，不留空带。
@@ -439,4 +439,286 @@ html.dark .shadow-grab {
 
 html.dark .example-playing {
   color: #fde68a;
+}
+
+/* ── 90/10 教学会话外壳 ──────────────────────────────────────────────
+   把可视视口竖切成两块：上 90% 牌桌（poker card + 翻卡圆点），下 10% 传输条。
+   position:fixed 盖住应用底栏（z-40）与桌面侧栏，90/10 是整个可视视口的切分。
+   安全区只算两次：顶部一次（含在 90% 里）、底部一次（含在 10% 里），
+   不再出现第三条 notch 空带，也没有底栏占位。 */
+
+.teach-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+  background-color: #f4f4f5;
+}
+
+html.dark .teach-shell {
+  background-color: #09090b;
+}
+
+/* 上 90%：牌桌。padding-top 用安全区（含在 90% 里，不再另立 notch 区）。 */
+.teach-stage {
+  flex: 0 0 90%;
+  height: 90%;
+  min-height: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
+  padding-bottom: 0.5rem;
+  padding-left: max(1rem, env(safe-area-inset-left, 0px));
+}
+
+/* 翻卡容器填满牌桌：卡占满、圆点一行贴底，都在 90% 里。 */
+.teach-stage .teach-swiper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 0;
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+.teach-stage .teach-swiper-card {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 扑克牌：白/深卡面与页面底色区分，圆角 + 细描边 + 柔和投影。
+   卡身内部滚动，长释义/例句不撑破 90%。 */
+.teach-poker {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 0;
+  box-sizing: border-box;
+  border-radius: 1.375rem;
+  border: 1px solid rgb(228 228 231);
+  background-color: #ffffff;
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 0.04),
+    0 12px 32px -12px rgb(0 0 0 / 0.14);
+}
+
+html.dark .teach-poker {
+  border-color: rgb(255 255 255 / 0.1);
+  background-color: #18181b;
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 0.4),
+    0 12px 32px -12px rgb(0 0 0 / 0.6);
+}
+
+.teach-poker-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+}
+
+/* 翻卡圆点：一行居中，紧凑，贴在牌桌底部（不在 10% 条里）。 */
+.teach-dots {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.1rem;
+  line-height: 1;
+}
+
+.teach-dot {
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 9999px;
+  background-color: rgb(161 161 170 / 0.55);
+  transition: background-color 0.2s, width 0.2s;
+}
+
+html.dark .teach-dot {
+  background-color: rgb(255 255 255 / 0.28);
+}
+
+.teach-dot.is-active {
+  width: 1rem;
+  background-color: var(--color-amber-400);
+}
+
+.teach-dot-ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.05rem;
+  font-size: 10px;
+  line-height: 1;
+  color: rgb(161 161 170 / 0.7);
+}
+
+html.dark .teach-dot-ellipsis {
+  color: rgb(255 255 255 / 0.4);
+}
+
+/* 下 10%：传输条。padding-bottom 用安全区（含在 10% 里，不再另立底部垫片）。 */
+.teach-action-bar {
+  flex: 0 0 10%;
+  height: 10%;
+  min-height: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.3rem;
+  overflow: hidden;
+  padding-top: 0.25rem;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* 元信息行：关闭 · 标题 · 教学/练习，一行不换行，小字，不当第二块顶栏用。 */
+.teach-action-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  box-sizing: border-box;
+  padding-left: 5%;
+  padding-right: 5%;
+  white-space: nowrap;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.teach-action-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0.5rem;
+  color: rgb(161 161 170);
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.teach-action-close:hover {
+  color: rgb(63 63 70);
+}
+
+html.dark .teach-action-close:hover {
+  color: rgb(228 228 231);
+}
+
+.teach-action-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+  color: rgb(113 113 122);
+}
+
+html.dark .teach-action-title {
+  color: rgb(161 161 170);
+}
+
+.teach-mode-switch {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 0.25rem;
+}
+
+.teach-mode-switch .chip {
+  padding: 0.125rem 0.5rem;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+/* 三个等权等大的同级胶囊：常速 · 慢速 · 跟读，各占整条宽度的 30%。 */
+.teach-capsules {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+.teach-capsules > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* 胶囊：圆角全圆，图标 + 文字，三个同尺寸同字重；播放/展开态不改宽高。 */
+.teach-capsule {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  width: 100%;
+  height: clamp(1.75rem, 4.5vh, 2.25rem);
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 0 0.75rem;
+  border-radius: 9999px;
+  border: 1px solid rgb(228 228 231);
+  background-color: #ffffff;
+  color: rgb(82 82 91);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.teach-capsule:hover {
+  border-color: rgb(251 191 36 / 0.6);
+  color: rgb(217 119 6);
+}
+
+html.dark .teach-capsule {
+  border-color: rgb(255 255 255 / 0.1);
+  background-color: rgb(255 255 255 / 0.04);
+  color: rgb(212 212 216);
+}
+
+html.dark .teach-capsule:hover {
+  border-color: rgb(251 191 36 / 0.45);
+  color: rgb(252 211 77);
+}
+
+.teach-capsule.teach-capsule-active {
+  border-color: rgb(251 191 36 / 0.7);
+  background-color: rgb(251 191 36 / 0.12);
+  color: rgb(185 129 8);
+}
+
+html.dark .teach-capsule.teach-capsule-active {
+  border-color: rgb(251 191 36 / 0.5);
+  background-color: rgb(251 191 36 / 0.14);
+  color: rgb(252 211 77);
+}
+
+/* 桌面上若 10% 条高度吃紧，快捷键提示让位给胶囊，不撑破条。 */
+@media (max-height: 560px) {
+  .teach-action-bar .shortcut-hint {
+    display: none;
+  }
 }

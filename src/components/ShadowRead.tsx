@@ -50,7 +50,8 @@ function deviceSupport() {
 /**
  * 跟读按钮：和播放放在同一组。点开是弹层，里面先给提示，再聆听。
  * 识别语言由 applyRecognitionConfig 写成 de-DE。结果只供参考。
- * 触发器是图标按钮（Mic），文字标签只用于无障碍名称和弹层标题。
+ * 触发器默认是图标按钮（Mic），文字标签只用于无障碍名称和弹层标题。
+ * capsule 变体用于教学底部胶囊条：和常速/慢速同款药丸，图标 + 文字标签。
  */
 export function ShadowRead({
   text,
@@ -59,6 +60,7 @@ export function ShadowRead({
   sessionKey,
   label = '跟读',
   compact = false,
+  capsule = false,
 }: {
   text: string
   sourceDeckId?: string
@@ -67,6 +69,7 @@ export function ShadowRead({
   sessionKey?: string
   label?: string
   compact?: boolean
+  capsule?: boolean
 }) {
   const { speakEntry, stop } = useSpeech()
   const titleId = useId()
@@ -311,15 +314,17 @@ export function ShadowRead({
       <button
         type="button"
         className={
-          compact
-            ? `mt-0.5 shrink-0 cursor-pointer rounded-md p-1 ${
-                open ? 'bg-amber-400/15 text-amber-800 dark:text-amber-100' : 'text-zinc-400 hover:bg-amber-400/15 hover:text-amber-500 dark:hover:text-amber-300'
-              }`
-            : `btn h-11 w-11 shrink-0 rounded-full px-0 ${
-                open
-                  ? 'border border-amber-400/70 bg-amber-400/15 text-amber-800 dark:text-amber-100'
-                  : 'btn-ghost'
-              }`
+          capsule
+            ? `teach-capsule ${open ? 'teach-capsule-active' : ''}`
+            : compact
+              ? `mt-0.5 shrink-0 cursor-pointer rounded-md p-1 ${
+                  open ? 'bg-amber-400/15 text-amber-800 dark:text-amber-100' : 'text-zinc-400 hover:bg-amber-400/15 hover:text-amber-500 dark:hover:text-amber-300'
+                }`
+              : `btn h-11 w-11 shrink-0 rounded-full px-0 ${
+                  open
+                    ? 'border border-amber-400/70 bg-amber-400/15 text-amber-800 dark:text-amber-100'
+                    : 'btn-ghost'
+                }`
         }
         aria-haspopup="dialog"
         aria-expanded={open}
@@ -327,7 +332,14 @@ export function ShadowRead({
         title={label}
         onClick={openPopup}
       >
-        <Mic size={compact ? 14 : 17} />
+        {capsule ? (
+          <>
+            <Mic size={15} />
+            <span>{label}</span>
+          </>
+        ) : (
+          <Mic size={compact ? 14 : 17} />
+        )}
       </button>
       {createPortal(
         <AnimatePresence>
