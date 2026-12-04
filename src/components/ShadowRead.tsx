@@ -50,6 +50,7 @@ function deviceSupport() {
 /**
  * 跟读按钮：和播放放在同一组。点开是弹层，里面先给提示，再聆听。
  * 识别语言由 applyRecognitionConfig 写成 de-DE。结果只供参考。
+ * 触发器是图标按钮（Mic），文字标签只用于无障碍名称和弹层标题。
  */
 export function ShadowRead({
   text,
@@ -311,10 +312,10 @@ export function ShadowRead({
         type="button"
         className={
           compact
-            ? `mt-0.5 shrink-0 cursor-pointer rounded-md px-1.5 py-1 text-[11px] font-medium ${
+            ? `mt-0.5 shrink-0 cursor-pointer rounded-md p-1 ${
                 open ? 'bg-amber-400/15 text-amber-800 dark:text-amber-100' : 'text-zinc-400 hover:bg-amber-400/15 hover:text-amber-500 dark:hover:text-amber-300'
               }`
-            : `btn h-11 shrink-0 gap-1.5 rounded-full px-3.5 ${
+            : `btn h-11 w-11 shrink-0 rounded-full px-0 ${
                 open
                   ? 'border border-amber-400/70 bg-amber-400/15 text-amber-800 dark:text-amber-100'
                   : 'btn-ghost'
@@ -322,10 +323,11 @@ export function ShadowRead({
         }
         aria-haspopup="dialog"
         aria-expanded={open}
+        aria-label={label}
+        title={label}
         onClick={openPopup}
       >
-        {!compact && <Mic size={17} />}
-        {label}
+        <Mic size={compact ? 14 : 17} />
       </button>
       {createPortal(
         <AnimatePresence>

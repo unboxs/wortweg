@@ -378,11 +378,9 @@ html.dark .shadow-grab {
   }
 }
 
-/* 正在播放的例句 */
+/* 正在播放的例句：只变色，不加背景/内边距，避免换行和高度跳动。
+   类挂在德语句子 span 上，不影响整行、按钮和中文释义。 */
 .example-playing {
-  border-radius: 0.9rem;
-  background: color-mix(in oklab, var(--color-amber-400) 18%, transparent);
-  padding: 0.4rem 0.6rem;
   color: #92400e;
 }
 
