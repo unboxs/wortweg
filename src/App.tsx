@@ -12,6 +12,7 @@ import Study from './pages/Study'
 import WriteList from './pages/WriteList'
 import Progress from './pages/Progress'
 import Settings from './pages/Settings'
+import ScenePlayer from './pages/ScenePlayer'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -57,6 +58,8 @@ export default function App() {
         <Route path="distill/:id" element={<Distill />} />
         {/* 学习模式：冷却期的沉浸温习/探索，无导航 */}
         <Route path="study" element={<Study />} />
+        {/* 生活场景：对话课，沉浸全屏 */}
+        <Route path="scene/:id" element={<ScenePlayer />} />
         {/* 抄写：新建列表后、冷却开始前 */}
         <Route path="write/:id" element={<WriteList />} />
       </Routes>

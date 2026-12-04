@@ -1,7 +1,7 @@
 import { startTransition, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, PlusCircle, RefreshCw, Shuffle, SkipBack, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
+import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
 import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
@@ -18,6 +18,7 @@ import { listNotes } from '../lib/apkg/storage'
 import { noteToSeed } from '../lib/apkg/seed'
 import type { StoredNote } from '../lib/apkg/types'
 import { BANK } from '../data/bank'
+import { SCENES } from '../data/scenes'
 import { DeckImage, ExampleList, GrammarLine } from '../components/ImportedBits'
 import { IpaLine } from '../components/IpaLine'
 import { Gloss } from '../components/Gloss'
@@ -462,6 +463,27 @@ export default function Study() {
               </div>
             )}
           </div>
+
+          <section className="card w-full p-5">
+            <div className="flex items-center gap-2 font-semibold">
+              <MapPin size={16} className="text-amber-500 dark:text-amber-300" /> 生活场景
+            </div>
+            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
+              把词句放进正在发生的小事里听、跟读、再练。现有词库和练习入口都还在。
+            </p>
+            <div className="mt-4 grid gap-2 sm:grid-cols-2">
+              {SCENES.map((scene) => (
+                <Link
+                  key={scene.id}
+                  to={`/scene/${scene.id}`}
+                  className="card block w-full p-3 text-left transition hover:border-amber-400/60"
+                >
+                  <div className="text-sm font-semibold">{scene.title}</div>
+                  <p className="mt-1 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">{scene.hook}</p>
+                </Link>
+              ))}
+            </div>
+          </section>
 
           <button onClick={() => setMode('match')} className="card block w-full p-5 text-left transition hover:border-amber-400/60">
             <div className="flex items-center gap-2 font-semibold">
