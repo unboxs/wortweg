@@ -1,125 +1,118 @@
-import { useRef, useState, type PointerEvent, type ReactNode } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
+import { EffectCards } from 'swiper/modules'
+import { Swiper, SwiperSlide } from 'swiper/react'
+import type { Swiper as SwiperType } from 'swiper'
+import 'swiper/css'
+import 'swiper/css/effect-cards'
 import { isShadowDialogOpen } from '../lib/shadow-session'
-import { dragTranslateX, swipeAxis, swipeIntent, type SwipeAxis } from '../lib/card-swipe'
-import { visibleDotWindow } from '../lib/card-dots'
+import { swipeIntent } from '../lib/card-swipe'
 
-interface TeachCardSwiperProps {
-  isFirst: boolean
-  isLast: boolean
+interface TeachCardSwiperProps<T> {
+  items: T[]
+  /** 当前词下标；键盘翻页时由父级更新，这里用 slideTo 带动画跟上 */
+  index: number
+  /** 滑到上一张时通知父级 setIdx */
   onPrev: () => void
-  /** 下一张；末卡时由父级走 advance(false)（含 setFinished） */
+  /** 滑到下一张，或在末卡再向前滑以结束会话；父级走 advance(false) */
   onNext: () => void
-  children: ReactNode
-  /** 当前词下标，用于底部分页圆点 */
-  index?: number
-  /** 词表总数，用于底部分页圆点 */
-  count?: number
+  getKey: (item: T, index: number) => string
+  renderItem: (item: T, index: number) => ReactNode
 }
 
 /**
- * 教学卡翻卡容器：一屏一卡，左右拖动/轻扫翻页。
- * 手机用手指、桌面用鼠标按住拖，同一套 pointer 逻辑；键盘 ← / → 仍由 Study 处理。
- * touch-action: pan-y 让竖向滚动（长释义/例句/Anki 文本在扑克牌内滚动）照常交给浏览器，
- * 只有横向锁定后才接管，避免和牌内竖向滚动打架。
- * 底部渲染分页圆点（窗口化，长词表也保持一行），替代旧的 n / total。
+ * 教学卡翻卡：用 Swiper 的 cards 效果做有透视的 3D 叠牌，
+ * 手指/鼠标拖动过程跟手，松手后吸附；键盘 ← / → 仍由 Study 处理。
+ * 竖向滚动交给牌面，跟读弹层打开时不翻卡。
+ * 不循环：首卡橡皮筋回弹，末卡再向前滑则结束本次学习。
  */
-export default function TeachCardSwiper({
-  isFirst,
-  isLast,
+export default function TeachCardSwiper<T>({
+  items,
+  index,
   onPrev,
   onNext,
-  children,
-  index = 0,
-  count = 0,
-}: TeachCardSwiperProps) {
-  const stageRef = useRef<HTMLDivElement>(null)
-  const start = useRef<{ x: number; y: number; t: number } | null>(null)
-  const axis = useRef<SwipeAxis>(null)
-  const [dx, setDx] = useState(0)
-  const [dragging, setDragging] = useState(false)
+  getKey,
+  renderItem,
+}: TeachCardSwiperProps<T>) {
+  const swiperRef = useRef<SwiperType | null>(null)
+  const indexRef = useRef(index)
+  const syncingFromParent = useRef(false)
+  const touchStart = useRef<{ x: number; t: number } | null>(null)
+  indexRef.current = index
 
-  const reset = () => {
-    start.current = null
-    axis.current = null
-    setDx(0)
-    setDragging(false)
+  useEffect(() => {
+    const s = swiperRef.current
+    if (!s || s.destroyed || s.activeIndex === index) return
+    syncingFromParent.current = true
+    s.slideTo(index)
+  }, [index])
+
+  const finishParentSync = () => {
+    syncingFromParent.current = false
   }
-
-  const onPointerDown = (e: PointerEvent<HTMLDivElement>) => {
-    if (isShadowDialogOpen()) return
-    // 跟读弹层打开时不翻卡；鼠标只认左键
-    if (e.pointerType === 'mouse' && e.button !== 0) return
-    start.current = { x: e.clientX, y: e.clientY, t: e.timeStamp }
-    axis.current = null
-  }
-
-  const onPointerMove = (e: PointerEvent<HTMLDivElement>) => {
-    const s = start.current
-    if (!s) return
-    const ddx = e.clientX - s.x
-    const ddy = e.clientY - s.y
-    if (!axis.current) {
-      const a = swipeAxis(ddx, ddy)
-      if (!a) return
-      axis.current = a
-      if (a === 'horizontal') {
-        setDragging(true)
-        try {
-          stageRef.current?.setPointerCapture(e.pointerId)
-        } catch {
-          /* 某些浏览器在指针已释放时会抛错，忽略 */
-        }
-      }
-    }
-    if (axis.current === 'horizontal') setDx(dragTranslateX(ddx, isFirst))
-  }
-
-  const settle = (e: PointerEvent<HTMLDivElement>) => {
-    const s = start.current
-    if (!s) return
-    const ddx = e.clientX - s.x
-    const elapsed = Math.max(1, e.timeStamp - s.t)
-    const intent = swipeIntent({
-      dx: ddx,
-      vx: ddx / elapsed,
-      axis: axis.current,
-      isFirst,
-      isLast,
-    })
-    reset()
-    if (intent === 'prev') onPrev()
-    else if (intent === 'next' || intent === 'finish') onNext()
-    // stay / resist：dx 已归零，卡片弹回原位
-  }
-
-  const dots = count > 1 ? visibleDotWindow(count, index, 11) : null
 
   return (
     <div
-      ref={stageRef}
-      className={`teach-swiper ${dragging ? 'is-dragging' : ''}`}
+      className="teach-swiper"
       role="group"
-      aria-label={count > 0 ? `第 ${index + 1} 张，共 ${count} 张` : undefined}
-      onPointerDown={onPointerDown}
-      onPointerMove={onPointerMove}
-      onPointerUp={settle}
-      onPointerCancel={reset}
+      aria-label={items.length > 0 ? `第 ${index + 1} 张，共 ${items.length} 张` : undefined}
     >
-      <div
-        className={`teach-swiper-card ${dragging ? '' : 'teach-swiper-snap'}`}
-        style={{ transform: `translateX(${dx}px)` }}
+      <Swiper
+        modules={[EffectCards]}
+        effect="cards"
+        cardsEffect={{ perSlideRotate: 2, perSlideOffset: 8, rotate: true, slideShadows: true }}
+        loop={false}
+        resistance
+        resistanceRatio={0.85}
+        simulateTouch
+        grabCursor
+        speed={420}
+        initialSlide={index}
+        threshold={12}
+        touchAngle={35}
+        touchStartPreventDefault={false}
+        onSwiper={(s) => {
+          swiperRef.current = s
+        }}
+        onTouchStart={(s) => {
+          s.allowTouchMove = !isShadowDialogOpen()
+          if (!s.allowTouchMove) {
+            touchStart.current = null
+            return
+          }
+          touchStart.current = { x: s.touches.currentX, t: performance.now() }
+        }}
+        onTouchEnd={(s) => {
+          const start = touchStart.current
+          touchStart.current = null
+          if (!start || isShadowDialogOpen() || !s.isEnd) return
+          const dx = s.touches.currentX - start.x
+          const elapsed = Math.max(1, performance.now() - start.t)
+          const intent = swipeIntent({
+            dx,
+            vx: dx / elapsed,
+            axis: 'horizontal',
+            isFirst: false,
+            isLast: true,
+          })
+          if (intent === 'next' || intent === 'finish') onNext()
+        }}
+        onSlideChange={(s) => {
+          if (syncingFromParent.current) return
+          const i = s.activeIndex
+          const cur = indexRef.current
+          if (i === cur) return
+          if (i < cur) onPrev()
+          else onNext()
+        }}
+        onTransitionEnd={finishParentSync}
+        onSlideChangeTransitionEnd={finishParentSync}
       >
-        {children}
-      </div>
-      {dots && (
-        <div className="teach-dots" aria-hidden="true">
-          {dots.hasLeftEllipsis && <span className="teach-dot-ellipsis">…</span>}
-          {dots.indices.map((i) => (
-            <span key={i} className={`teach-dot${i === index ? ' is-active' : ''}`} />
-          ))}
-          {dots.hasRightEllipsis && <span className="teach-dot-ellipsis">…</span>}
-        </div>
-      )}
+        {items.map((item, i) => (
+          <SwiperSlide key={getKey(item, i)} className="teach-swiper-slide">
+            {renderItem(item, i)}
+          </SwiperSlide>
+        ))}
+      </Swiper>
     </div>
   )
 }

@@ -36,9 +36,10 @@ import SentencePractice from '../components/SentencePractice'
  * 字母听写、数字训练为独立模式。
  * 刻意不含"冷却中的列表"——保护 Goldlist 的自然遗忘筛选。
  * 卡片切换用"只进不出"动画（mode="wait" 在失焦窗口会永久卡死）。
- * 教学会话用 90/10 外壳（teach-shell）：上 90% 是牌桌（扑克牌 + 翻卡圆点），
- * 下 10% 是传输条（常速 / 慢速 / 跟读胶囊）。外壳盖住应用底栏与桌面侧栏，
- * 安全区只算在各自区域内（顶在 90% 里、底在 10% 里）。练习仍用 practice-shell / word-nav。
+ * 教学会话用 10/80/10 外壳（teach-shell）：顶栏 10%（标题、退出、教学/练习），
+ * 中间 80% 是牌桌（扑克牌 + Swiper cards 3D 翻卡），底栏 10% 是常速/慢速/跟读胶囊和几分之几进度条。
+ * 外壳盖住应用底栏与桌面侧栏。安全区只算在各自区域内（顶在顶栏里、底在底栏里）。
+ * 练习仍用 practice-shell / word-nav。
  */
 
 type Mode = 'review' | 'explore' | 'match' | 'spell' | 'numbers' | 'cloze' | 'listen'
@@ -566,65 +567,62 @@ export default function Study() {
       </div>
     )
 
-  // 教学卡：90/10 外壳。上 90% 牌桌（poker card + 翻卡圆点），下 10% 传输条。
-  // 播放 / 慢速 / 跟读是三个等权等大的胶囊；翻卡交给卡面手势与键盘，传输条不再放上一词/下一词。
+  // 教学卡：10/80/10 外壳。顶栏放标题、退出、教学/练习；牌桌用 Swiper cards 做 3D 翻卡；
+  // 底栏是三个较窄的等权胶囊和「几分之几」进度条。
   return (
     <div className="teach-shell">
+      <div className="teach-top-bar">
+        <button type="button" onClick={() => setMode(null)} aria-label="关闭" title="关闭" className="teach-action-close">
+          <X size={15} />
+        </button>
+        <span className="teach-action-title">{mode === 'review' ? '温习' : `探索 · ${catName}`}</span>
+        <div className="teach-mode-switch">
+          <button
+            onClick={() => setSettings({ studyMode: 'teach' })}
+            className="chip border border-amber-400/60 bg-amber-400/10 px-2 py-0.5 text-[11px] text-amber-600 dark:text-amber-300"
+          >
+            教学
+          </button>
+          <button
+            onClick={() => setSettings({ studyMode: 'practice' })}
+            className="chip border border-zinc-200 px-2 py-0.5 text-[11px] text-zinc-500 dark:border-white/10 dark:text-zinc-400"
+          >
+            练习
+          </button>
+        </div>
+      </div>
+
       <div className="teach-stage">
         <TeachCardSwiper
-          isFirst={idx === 0}
-          isLast={idx === pool.length - 1}
-          onPrev={() => { if (idx > 0) setIdx(idx - 1) }}
-          onNext={() => advance(false)}
+          items={pool}
           index={idx}
-          count={pool.length}
-        >
-          <motion.div
-            key={card.german}
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.22 }}
-            className="teach-poker"
-          >
-            <div className="teach-poker-body">
-              <DeckImage deckId={card.sourceDeckId} name={card.imageName} />
-              <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{card.german}</h2>
-              <IpaLine text={card.german} ipa={card.ipa} fromImport={card.fromImport} />
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mt-4">
-                <Gloss>{card.zh}</Gloss>
-                <ExampleList examples={card.examples} fallback={card.example} deckId={card.sourceDeckId} allowShadow />
-                <GrammarLine grammar={card.grammar} level={card.level} />
-              </motion.div>
-              <TtsNotice text={card.german} />
+          onPrev={() => {
+            if (idx > 0) setIdx(idx - 1)
+          }}
+          onNext={() => advance(false)}
+          getKey={(c, i) => c.sourceGuid ?? `${c.german}-${i}`}
+          renderItem={(c) => (
+            <div className="teach-poker">
+              <div className="teach-poker-body">
+                <DeckImage deckId={c.sourceDeckId} name={c.imageName} />
+                <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{c.german}</h2>
+                <IpaLine text={c.german} ipa={c.ipa} fromImport={c.fromImport} />
+                <div className="teach-poker-reveal mt-4">
+                  <Gloss>{c.zh}</Gloss>
+                  <ExampleList examples={c.examples} fallback={c.example} deckId={c.sourceDeckId} allowShadow />
+                  <GrammarLine grammar={c.grammar} level={c.level} />
+                </div>
+                <TtsNotice text={c.german} />
+              </div>
             </div>
-          </motion.div>
-        </TeachCardSwiper>
+          )}
+        />
       </div>
 
       <div className="teach-action-bar">
-        <div className="teach-action-meta">
-          <button type="button" onClick={() => setMode(null)} aria-label="关闭" title="关闭" className="teach-action-close">
-            <X size={15} />
-          </button>
-          <span className="teach-action-title">{mode === 'review' ? '温习' : `探索 · ${catName}`}</span>
-          <div className="teach-mode-switch">
-            <button
-              onClick={() => setSettings({ studyMode: 'teach' })}
-              className="chip border border-amber-400/60 bg-amber-400/10 px-2 py-0.5 text-[11px] text-amber-600 dark:text-amber-300"
-            >
-              教学
-            </button>
-            <button
-              onClick={() => setSettings({ studyMode: 'practice' })}
-              className="chip border border-zinc-200 px-2 py-0.5 text-[11px] text-zinc-500 dark:border-white/10 dark:text-zinc-400"
-            >
-              练习
-            </button>
-          </div>
-        </div>
-
         <div className="teach-capsules">
           <button
+            type="button"
             onClick={() => void speakEntry(card)}
             className={`teach-capsule ${busy ? 'transport-playing' : ''}`}
             title={card.audioName ? '牌组原声' : '常速朗读'}
@@ -634,6 +632,7 @@ export default function Study() {
             <span>常速</span>
           </button>
           <button
+            type="button"
             onClick={() => void speakEntry(card, settings.slowRate)}
             className="teach-capsule"
             title={card.audioName ? '牌组原声慢放' : '慢速朗读'}
@@ -651,11 +650,19 @@ export default function Study() {
             label="跟读"
           />
         </div>
-
-        <p className="shortcut-hint mt-1 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
+        <div className="teach-progress" aria-label={`第 ${idx + 1} 张，共 ${pool.length} 张`}>
+          <div className="teach-progress-track">
+            <div className="teach-progress-fill" style={{ width: `${((idx + 1) / Math.max(pool.length, 1)) * 100}%` }} />
+          </div>
+          <span className="teach-progress-frac tabular-nums">
+            {idx + 1} / {pool.length}
+          </span>
+        </div>
+        <p className="shortcut-hint mt-0.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
           左右滑动或 ← / → 翻卡；<span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速。觉得记住了再切到「练习」。
         </p>
       </div>
     </div>
   )
+
 }
