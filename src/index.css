@@ -140,6 +140,7 @@
 /* 学习页底部传输条（上一词 · 播放/慢速/跟读 · 下一词）。
    手机上钉在视口底部、坐在应用底栏之上：bottom 只算底栏占位（底栏已吃掉安全区），
    自己用普通紧凑内边距，不再叠加一次 safe-area-inset-bottom，否则会浮太高留缝。
+   紧凑播放器行：上下各 0.45rem，刚好包住 44–48px 的圆钮，不留空带。
    与 src/lib/chrome.ts 的 wordNavBottomCss() 一致。 */
 .word-nav {
   position: fixed;
@@ -149,8 +150,8 @@
   z-index: 30;
   border-top: 1px solid #e4e4e7;
   background-color: #fafafa;
-  padding-top: 0.75rem;
-  padding-bottom: 0.75rem;
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
   padding-left: max(1.25rem, env(safe-area-inset-left, 0px));
   padding-right: max(1.25rem, env(safe-area-inset-right, 0px));
 }
@@ -181,9 +182,9 @@ html.dark .transport-playing {
 }
 
 /* 卡片区留出传输条 + 底栏 + 安全区的高度，内容不被挡住。
-   与 src/lib/chrome.ts 的 wordScrollSpacerCss() 一致（7.5rem + 3.5rem + 安全区）。 */
+   与 src/lib/chrome.ts 的 wordScrollSpacerCss() 一致（4rem + 3.5rem + 安全区）。 */
 .word-scroll {
-  padding-bottom: calc(11rem + env(safe-area-inset-bottom, 0px));
+  padding-bottom: calc(7.5rem + env(safe-area-inset-bottom, 0px));
 }
 
 @media (min-width: 768px) {
