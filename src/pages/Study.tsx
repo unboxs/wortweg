@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, PlusCircle, RefreshCw, Shuffle, Turtle, Volume2, X } from 'lucide-react'
+import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, PlusCircle, RefreshCw, Shuffle, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
 import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
@@ -26,16 +26,18 @@ import NumberTrainer from '../components/NumberTrainer'
 import MatchGame from '../components/MatchGame'
 import ExerciseCard from '../components/ExerciseCard'
 import SpellDictation from '../components/SpellDictation'
+import SentencePractice from '../components/SentencePractice'
 
 /**
  * 学习区（全屏沉浸）：冷却期里唯一该待的地方。
  * 温习已掌握词 / 探索词库 —— 七题型练习流（抄写、冠词、补字母、听写、
- * 例句填空、释义→德语、句子重组），解出自动翻页；连线练习、数字训练为独立模式。
+ * 例句填空、释义→德语、句子重组），解出自动翻页；连线、句子补齐（补缺 / 组句）、
+ * 字母听写、数字训练为独立模式。
  * 刻意不含"冷却中的列表"——保护 Goldlist 的自然遗忘筛选。
  * 卡片切换用"只进不出"动画（mode="wait" 在失焦窗口会永久卡死）。
  */
 
-type Mode = 'review' | 'explore' | 'match' | 'spell' | 'numbers'
+type Mode = 'review' | 'explore' | 'match' | 'spell' | 'numbers' | 'cloze' | 'listen'
 
 function entryToCard(entry: Entry): StudyCard {
   return {
@@ -190,7 +192,7 @@ export default function Study() {
 
   // 自动朗读：教学模式总是读（这就是"听"的部分）；练习模式只读不泄题的题型
   useEffect(() => {
-    if (!card || finished || !ex || mode === 'numbers' || mode === 'match' || mode === 'spell') return
+    if (!card || finished || !ex || mode === 'numbers' || mode === 'match' || mode === 'spell' || mode === 'cloze' || mode === 'listen') return
     if (skipAutoRef.current) {
       skipAutoRef.current = false
       return
@@ -235,7 +237,7 @@ export default function Study() {
   // 键盘：→ 在练习模式需已解出，教学模式自由；← 回看；S/D 朗读。正在输入时忽略。
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!card || finished || mode === 'numbers' || mode === 'match' || mode === 'spell') return
+      if (!card || finished || mode === 'numbers' || mode === 'match' || mode === 'spell' || mode === 'cloze' || mode === 'listen') return
       if (typingIn(e) || isShadowDialogOpen()) return
       if (e.key === 'ArrowRight') advance(false)
       else if (e.key === 'ArrowLeft') {
@@ -280,6 +282,8 @@ export default function Study() {
   if (mode === 'numbers') return <NumberTrainer onExit={() => setMode(null)} />
   if (mode === 'match') return <MatchGame onExit={() => setMode(null)} />
   if (mode === 'spell') return <SpellDictation onExit={() => setMode(null)} />
+  if (mode === 'cloze') return <SentencePractice kind="cloze" onExit={() => setMode(null)} />
+  if (mode === 'listen') return <SentencePractice kind="listen" onExit={() => setMode(null)} />
 
   // ── 模式选择 ──
   if (!mode)
@@ -360,12 +364,41 @@ export default function Study() {
 
           <button onClick={() => setMode('match')} className="card block w-full p-5 text-left transition hover:border-amber-400/60">
             <div className="flex items-center gap-2 font-semibold">
-              <Link2 size={16} className="text-amber-500 dark:text-amber-300" /> 连线练习
+              <Link2 size={16} className="text-amber-500 dark:text-amber-300" /> 连线
             </div>
             <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              左词右义点选配对，一轮 4 词。优先配已掌握的词，不够则从词库抽新词。
+              左词右义点选配对，一轮 5–8 对（词少也可以更少）。可选已掌握的词、词库主题、已导入牌组或正在抄写的 Headlist。
             </p>
           </button>
+
+          <div className="card w-full p-5">
+            <div className="flex items-center gap-2 font-semibold">
+              <TextCursorInput size={16} className="text-amber-500 dark:text-amber-300" /> 句子补齐
+            </div>
+            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
+              用当前词源里的例句练习。没有例句的词会跳过，不会凭空造句。
+            </p>
+            <div className="mt-4 grid grid-cols-2 gap-2">
+              <button
+                onClick={() => setMode('cloze')}
+                className="card block w-full p-3 text-left transition hover:border-amber-400/60"
+              >
+                <div className="flex items-center gap-1.5 text-sm font-semibold">
+                  <TextCursorInput size={14} className="text-amber-500 dark:text-amber-300" /> 补缺
+                </div>
+                <p className="mt-1 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">看例句，把空出来的词填上。</p>
+              </button>
+              <button
+                onClick={() => setMode('listen')}
+                className="card block w-full p-3 text-left transition hover:border-amber-400/60"
+              >
+                <div className="flex items-center gap-1.5 text-sm font-semibold">
+                  <ListOrdered size={14} className="text-amber-500 dark:text-amber-300" /> 组句
+                </div>
+                <p className="mt-1 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">听例句，按顺序点回散落的单词。</p>
+              </button>
+            </div>
+          </div>
 
           <button onClick={() => setMode('spell')} className="card block w-full p-5 text-left transition hover:border-amber-400/60">
             <div className="flex items-center gap-2 font-semibold">
