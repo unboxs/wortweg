@@ -416,7 +416,7 @@ html.dark .example-playing {
 
 /* ── 10/80/10 教学会话外壳 ──────────────────────────────────────────
    可视视口竖切三块：顶栏 10%（标题、退出、教学/练习），中间 80% 牌桌
-   （扑克牌 + Swiper cards 3D 翻卡），底栏 10%（较窄胶囊 + 几分之几进度条）。
+   （扑克牌 + Swiper cards 3D 翻卡），底栏 10%（较窄胶囊）。几分之几在扑克牌角落。
    position:fixed 盖住应用底栏（z-40）与桌面侧栏。
    安全区只算两次：顶栏吃 safe-area-inset-top，底栏吃 safe-area-inset-bottom。 */
 
@@ -497,8 +497,9 @@ html.dark .teach-action-title {
 }
 
 .teach-mode-switch .chip {
-  padding: 0.125rem 0.5rem;
-  font-size: 11px;
+  min-height: 2rem;
+  padding: 0.35rem 0.85rem;
+  font-size: 13px;
   line-height: 1.2;
 }
 
@@ -553,6 +554,7 @@ html.dark .teach-action-title {
 /* 扑克牌：白/深卡面与页面底色区分，圆角 + 细描边 + 柔和投影。
    卡身内部滚动，长释义/例句不撑破 80%。 */
 .teach-poker {
+  position: relative;
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -574,6 +576,25 @@ html.dark .teach-poker {
   box-shadow:
     0 1px 2px rgb(0 0 0 / 0.4),
     0 12px 32px -12px rgb(0 0 0 / 0.6);
+}
+
+/* 几分之几钉在扑克牌角落，不随牌面正文滚动，浅色/深色都可读。 */
+.teach-card-frac {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.8rem;
+  z-index: 1;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: rgb(113 113 122);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+html.dark .teach-card-frac {
+  color: rgb(212 212 216 / 0.85);
 }
 
 .teach-poker-body {
@@ -609,7 +630,7 @@ html.dark .teach-poker {
   }
 }
 
-/* 下 10%：较窄胶囊 + 几分之几进度条。padding-bottom 用安全区（含在 10% 里）。 */
+/* 下 10%：三个较窄等权胶囊。padding-bottom 用安全区（含在 10% 里）。 */
 .teach-action-bar {
   flex: 0 0 10%;
   height: 10%;
@@ -624,9 +645,11 @@ html.dark .teach-poker {
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
-/* 三个等权等大的紧凑胶囊：宽度跟随内容，在条内均匀散开，两侧留出更多呼吸。 */
+/* 三个等权等大的紧凑胶囊：宽度跟随内容，在条内均匀散开。
+   不能写 width:100% —— 与子项 width:auto 特异性相同，后写的 100% 会让每个按钮撑满整条。 */
 .teach-capsules {
   display: flex;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-evenly;
   width: 100%;
@@ -636,10 +659,12 @@ html.dark .teach-poker {
   gap: 0.75rem;
 }
 
-.teach-capsules > * {
+.teach-capsules > *,
+.teach-capsules .teach-capsule {
   flex: 0 0 auto;
   width: auto;
-  min-width: 5.75rem;
+  min-width: min(5.5rem, 26%);
+  max-width: 8.5rem;
 }
 
 /* 胶囊：圆角全圆，图标 + 文字，三个同尺寸同字重；播放/展开态不改宽高。 */
@@ -648,8 +673,9 @@ html.dark .teach-poker {
   align-items: center;
   justify-content: center;
   gap: 0.375rem;
-  width: 100%;
-  min-width: 5.75rem;
+  width: auto;
+  min-width: min(5.5rem, 26%);
+  max-width: 8.5rem;
   height: clamp(1.75rem, 4.5vh, 2.25rem);
   box-sizing: border-box;
   padding: 0 0.85rem;
@@ -694,51 +720,7 @@ html.dark .teach-capsule.teach-capsule-active {
   color: rgb(252 211 77);
 }
 
-/* 几分之几进度条：细轨道 + 当前/总数，跟胶囊同在 10% 底栏。 */
-.teach-progress {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  width: 100%;
-  box-sizing: border-box;
-  padding-left: 8%;
-  padding-right: 8%;
-}
-
-.teach-progress-track {
-  flex: 1 1 auto;
-  min-width: 0;
-  height: 0.25rem;
-  border-radius: 9999px;
-  background-color: rgb(228 228 231);
-  overflow: hidden;
-}
-
-html.dark .teach-progress-track {
-  background-color: rgb(255 255 255 / 0.12);
-}
-
-.teach-progress-fill {
-  height: 100%;
-  border-radius: inherit;
-  background-color: var(--color-amber-400);
-  transition: width 0.28s ease;
-}
-
-.teach-progress-frac {
-  flex: 0 0 auto;
-  font-size: 11px;
-  font-weight: 500;
-  line-height: 1;
-  color: rgb(113 113 122);
-  font-variant-numeric: tabular-nums;
-}
-
-html.dark .teach-progress-frac {
-  color: rgb(161 161 170);
-}
-
-/* 桌面上若 10% 条高度吃紧，快捷键提示让位给胶囊和进度条。 */
+/* 桌面上若 10% 条高度吃紧，快捷键提示让位给胶囊。 */
 @media (max-height: 560px) {
   .teach-action-bar .shortcut-hint {
     display: none;

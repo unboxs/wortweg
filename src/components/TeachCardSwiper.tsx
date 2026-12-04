@@ -6,15 +6,16 @@ import 'swiper/css'
 import 'swiper/css/effect-cards'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import { swipeIntent } from '../lib/card-swipe'
+import { teachLastCardFinishAction, teachSwipeAction } from '../lib/teach-autoplay'
 
 interface TeachCardSwiperProps<T> {
   items: T[]
   /** 当前词下标；键盘翻页时由父级更新，这里用 slideTo 带动画跟上 */
   index: number
-  /** 滑到上一张时通知父级 setIdx */
-  onPrev: () => void
-  /** 滑到下一张，或在末卡再向前滑以结束会话；父级走 advance(false) */
-  onNext: () => void
+  /** 滑到某一张（把 Swiper 的 activeIndex 传给父级，避免连翻时只 +1 落后） */
+  onIndexChange: (index: number) => void
+  /** 已在末卡再向前滑，父级走结束会话 */
+  onFinish: () => void
   getKey: (item: T, index: number) => string
   renderItem: (item: T, index: number) => ReactNode
 }
@@ -28,8 +29,8 @@ interface TeachCardSwiperProps<T> {
 export default function TeachCardSwiper<T>({
   items,
   index,
-  onPrev,
-  onNext,
+  onIndexChange,
+  onFinish,
   getKey,
   renderItem,
 }: TeachCardSwiperProps<T>) {
@@ -94,15 +95,18 @@ export default function TeachCardSwiper<T>({
             isFirst: false,
             isLast: true,
           })
-          if (intent === 'next' || intent === 'finish') onNext()
+          const action = teachLastCardFinishAction(true, intent === 'next' || intent === 'finish')
+          if (action.type === 'finish') onFinish()
         }}
         onSlideChange={(s) => {
-          if (syncingFromParent.current) return
-          const i = s.activeIndex
-          const cur = indexRef.current
-          if (i === cur) return
-          if (i < cur) onPrev()
-          else onNext()
+          const action = teachSwipeAction({
+            activeIndex: s.activeIndex,
+            currentIndex: indexRef.current,
+            syncingFromParent: syncingFromParent.current,
+          })
+          if (action.type !== 'goto') return
+          indexRef.current = action.index
+          onIndexChange(action.index)
         }}
         onTransitionEnd={finishParentSync}
         onSlideChangeTransitionEnd={finishParentSync}

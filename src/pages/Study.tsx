@@ -22,6 +22,7 @@ import { TtsNotice } from '../components/TtsNotice'
 import { ShadowRead } from '../components/ShadowRead'
 import TeachCardSwiper from '../components/TeachCardSwiper'
 import { isShadowDialogOpen } from '../lib/shadow-session'
+import { decideTeachAutoplay } from '../lib/teach-autoplay'
 import { Bar } from '../components/ui'
 import NumberTrainer from '../components/NumberTrainer'
 import MatchGame from '../components/MatchGame'
@@ -83,7 +84,7 @@ export default function Study() {
   const setSettings = useStore((s) => s.setSettings)
   const createList = useStore((s) => s.createList)
   const recordStudy = useStore((s) => s.recordStudy)
-  const { speakEntry, speakEntryLesson, speakEntryWithExamples, busy } = useSpeech()
+  const { speakEntry, speakEntryLesson, speakEntryWithExamples, stop, busy } = useSpeech()
   const { decks: importedDecks, ready: decksReady } = useImportedDecks()
   const practice = settings.studyMode === 'practice'
   // 开场/翻页的自动朗读必须发生在点击调用栈里，iOS 才允许出声。
@@ -100,6 +101,8 @@ export default function Study() {
   const [noteBank, setNoteBank] = useState<Map<string, StoredNote[]>>(new Map())
   const [notesReady, setNotesReady] = useState(false)
   const studied = useRef(new Set<number>())
+  const idxRef = useRef(0)
+  idxRef.current = idx
 
   if (
     decksReady &&
@@ -210,6 +213,36 @@ export default function Study() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [idx, card?.german, finished])
 
+  const goToTeachCard = (next: number) => {
+    const current = idxRef.current
+    if (next === current) return
+    if (!practice && !studied.current.has(current)) {
+      studied.current.add(current)
+      recordStudy(1)
+    }
+    if (next < 0) return
+    if (next >= pool.length) {
+      skipAutoRef.current = true
+      stop()
+      setFinished(true)
+      return
+    }
+    const decision = decideTeachAutoplay({
+      autoSpeak: settings.autoSpeak,
+      practice,
+      finished: false,
+      nextIndex: next,
+      poolLength: pool.length,
+    })
+    if (decision.stopPrevious && decision.speakIndex == null) stop()
+    if (decision.speakIndex != null) {
+      skipAutoRef.current = true
+      void speakEntryLesson(pool[decision.speakIndex])
+    }
+    idxRef.current = next
+    setIdx(next)
+  }
+
   const advance = (mark: boolean) => {
     if (!card) return
     if (!practice && !studied.current.has(idx)) {
@@ -225,18 +258,8 @@ export default function Study() {
         })
       } else if (!solved.has(idx)) return
     }
-    // 教学模式：自由翻页
-    const n = idx + 1
-    if (n >= pool.length) {
-      setFinished(true)
-      return
-    }
-    // 教学模式的「下一词」在这次点击里开读，手机自动播放策略才放行
-    if (!practice && settings.autoSpeak && pool[n]) {
-      skipAutoRef.current = true
-      void speakEntryLesson(pool[n])
-    }
-    setIdx(n)
+    // 教学模式：自由翻页，目标下标走 goToTeachCard（连翻时不会只 +1 落后）
+    goToTeachCard(idxRef.current + 1)
   }
 
   // 键盘：→ 在练习模式需已解出，教学模式自由；← 回看；S/D 朗读。正在输入时忽略。
@@ -246,7 +269,7 @@ export default function Study() {
       if (typingIn(e) || isShadowDialogOpen()) return
       if (e.key === 'ArrowRight') advance(false)
       else if (e.key === 'ArrowLeft') {
-        if (idx > 0) setIdx(idx - 1)
+        if (idxRef.current > 0) goToTeachCard(idxRef.current - 1)
       }       else if (e.key.toLowerCase() === 's') void speakEntry(card)
       else if (e.key.toLowerCase() === 'd') void speakEntry(card, settings.slowRate)
     }
@@ -568,7 +591,7 @@ export default function Study() {
     )
 
   // 教学卡：10/80/10 外壳。顶栏放标题、退出、教学/练习；牌桌用 Swiper cards 做 3D 翻卡；
-  // 底栏是三个较窄的等权胶囊和「几分之几」进度条。
+  // 底栏是三个较窄的等权胶囊。几分之几钉在扑克牌角落。
   return (
     <div className="teach-shell">
       <div className="teach-top-bar">
@@ -579,13 +602,13 @@ export default function Study() {
         <div className="teach-mode-switch">
           <button
             onClick={() => setSettings({ studyMode: 'teach' })}
-            className="chip border border-amber-400/60 bg-amber-400/10 px-2 py-0.5 text-[11px] text-amber-600 dark:text-amber-300"
+            className="chip border border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300"
           >
             教学
           </button>
           <button
             onClick={() => setSettings({ studyMode: 'practice' })}
-            className="chip border border-zinc-200 px-2 py-0.5 text-[11px] text-zinc-500 dark:border-white/10 dark:text-zinc-400"
+            className="chip border border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400"
           >
             练习
           </button>
@@ -596,13 +619,14 @@ export default function Study() {
         <TeachCardSwiper
           items={pool}
           index={idx}
-          onPrev={() => {
-            if (idx > 0) setIdx(idx - 1)
-          }}
-          onNext={() => advance(false)}
+          onIndexChange={(next) => goToTeachCard(next)}
+          onFinish={() => goToTeachCard(pool.length)}
           getKey={(c, i) => c.sourceGuid ?? `${c.german}-${i}`}
-          renderItem={(c) => (
+          renderItem={(c, i) => (
             <div className="teach-poker">
+              <span className="teach-card-frac tabular-nums">
+                {i + 1} / {pool.length}
+              </span>
               <div className="teach-poker-body">
                 <DeckImage deckId={c.sourceDeckId} name={c.imageName} />
                 <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{c.german}</h2>
@@ -649,14 +673,6 @@ export default function Study() {
             capsule
             label="跟读"
           />
-        </div>
-        <div className="teach-progress" aria-label={`第 ${idx + 1} 张，共 ${pool.length} 张`}>
-          <div className="teach-progress-track">
-            <div className="teach-progress-fill" style={{ width: `${((idx + 1) / Math.max(pool.length, 1)) * 100}%` }} />
-          </div>
-          <span className="teach-progress-frac tabular-nums">
-            {idx + 1} / {pool.length}
-          </span>
         </div>
         <p className="shortcut-hint mt-0.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
           左右滑动或 ← / → 翻卡；<span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速。觉得记住了再切到「练习」。
