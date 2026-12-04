@@ -105,6 +105,12 @@ describe('autoplay uses deck audio', () => {
       return 'stopped'
     }, () => true)
     expect(stopped).toEqual(['s1.mp3'])
+
+    const clips: Array<string | null> = []
+    await playExampleClips('deck-1', ['s1.mp3', 's2.mp3'], 1, async () => 'ended', () => true, (name) => {
+      clips.push(name)
+    })
+    expect(clips).toEqual(['s1.mp3', 's2.mp3', null])
   })
 
   it('puts the deck file on the copy cue, and skips the cue when autoplay is off', () => {

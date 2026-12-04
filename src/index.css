@@ -95,12 +95,19 @@
   padding-right: env(safe-area-inset-right, 0px);
 }
 
+/* 与 src/lib/chrome.ts 一致：3.5rem 内容高 + 安全区，介于过矮和 4.5rem 之间。 */
 .tab-link {
-  min-height: 4.5rem;
+  min-height: 3.5rem;
 }
 
 .page-pad {
-  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+  padding-bottom: calc(3.5rem + 1rem + env(safe-area-inset-bottom, 0px));
+}
+
+.headlist-dock {
+  position: sticky;
+  bottom: calc(3.5rem + 0.75rem + env(safe-area-inset-bottom, 0px));
+  z-index: 10;
 }
 
 .safe-top {
@@ -158,6 +165,9 @@ html.dark .word-nav {
   .page-pad {
     padding-bottom: 4rem;
   }
+  .headlist-dock {
+    bottom: 1rem;
+  }
   .word-nav,
   html.dark .word-nav {
     position: static;
@@ -173,7 +183,8 @@ html.dark .word-nav {
 }
 
 /* 抄写页：外壳跟可视区域走。词在顶部不滚动，输入在底部，中间释义可以收起来。 */
-.copy-shell {
+.copy-shell,
+.practice-shell {
   position: fixed;
   top: 0;
   right: 0;
@@ -185,9 +196,16 @@ html.dark .word-nav {
   overflow: hidden;
   background-color: #fafafa;
   overscroll-behavior: none;
+  transition: none;
+  touch-action: manipulation;
 }
 
-html.dark .copy-shell {
+.practice-shell {
+  z-index: 2;
+}
+
+html.dark .copy-shell,
+html.dark .practice-shell {
   background-color: #0c0c0e;
 }
 
@@ -237,6 +255,15 @@ html.dark .copy-shell {
 
 .copy-shell.is-keyboard .copy-input {
   padding-bottom: 0.75rem;
+}
+
+.practice-shell.is-keyboard .word-scroll {
+  align-items: flex-start;
+  padding-bottom: 1rem;
+}
+
+.practice-shell.is-keyboard .word-nav {
+  display: none;
 }
 
 @media (min-width: 768px) {
@@ -339,4 +366,26 @@ html.dark .shadow-grab {
     opacity: 0.45;
     transform: scale(1);
   }
+}
+
+/* 手机上隐藏电脑端快捷键提示；输入框至少 16px，避免 iOS 聚焦时放大页面。 */
+@media (max-width: 767px), (pointer: coarse) {
+  .shortcut-hint {
+    display: none;
+  }
+  .input {
+    font-size: 16px;
+  }
+}
+
+/* 正在播放的例句 */
+.example-playing {
+  border-radius: 0.9rem;
+  background: color-mix(in oklab, var(--color-amber-400) 18%, transparent);
+  padding: 0.4rem 0.6rem;
+  color: #92400e;
+}
+
+html.dark .example-playing {
+  color: #fde68a;
 }

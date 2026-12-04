@@ -5,6 +5,7 @@ import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, PlusCircl
 import { useStore, type NewEntrySeed } from '../store'
 import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
+import { useVisualViewportLock } from '../hooks/useVisualViewportLock'
 import { useImportedDecks } from '../hooks/useImportedDecks'
 import { unlockMobileSpeech } from '../lib/tts'
 import { normalizeDe } from '../lib/goldlist'
@@ -247,6 +248,10 @@ export default function Study() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [idx, card, finished, solved, settings.slowRate, practice])
 
+  const practiceShellRef = useRef<HTMLDivElement>(null)
+  const lockPractice = practice && (mode === 'review' || mode === 'explore') && !finished
+  useVisualViewportLock(practiceShellRef, Boolean(lockPractice))
+
   const createFromExplore = () => {
     if (!theme || pool.length === 0) return
     const seeds: NewEntrySeed[] = pool.map((c) => ({
@@ -448,8 +453,17 @@ export default function Study() {
     )
 
   // ── 学习流（教学 / 练习）──
+  const sessionKey = `${idx}|${card?.sourceGuid ?? ''}|${card?.german ?? ''}`
+
   return (
-    <div className="safe-top flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
+    <div
+      ref={lockPractice ? practiceShellRef : undefined}
+      className={
+        lockPractice
+          ? 'practice-shell safe-top bg-zinc-50 dark:bg-[#0c0c0e]'
+          : 'safe-top flex min-h-dvh flex-col bg-zinc-50 dark:bg-[#0c0c0e]'
+      }
+    >
       <div className="px-5 pt-5">
         <div className="mx-auto flex max-w-2xl items-center gap-3">
           <button onClick={() => setMode(null)} className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200">
@@ -507,8 +521,12 @@ export default function Study() {
               </button>
             </div>
             <p className="mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-              {solved.has(idx) ? 'Enter / → 继续' : '解出这道题自动翻页'} —— <span className="kbd">S</span> 朗读
-              <span className="kbd ml-1">D</span> 慢速
+              {solved.has(idx) ? <span className="shortcut-hint">Enter / → 继续</span> : '解出这道题自动翻页'}
+              <span className="shortcut-hint">
+                {' '}
+                —— <span className="kbd">S</span> 朗读
+                <span className="kbd ml-1">D</span> 慢速
+              </span>
             </p>
           </div>
         </>
@@ -528,7 +546,7 @@ export default function Study() {
               <IpaLine text={card.german} ipa={card.ipa} fromImport={card.fromImport} />
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mt-4">
                 <Gloss>{card.zh}</Gloss>
-                <ExampleList examples={card.examples} fallback={card.example} deckId={card.sourceDeckId} />
+                <ExampleList examples={card.examples} fallback={card.example} deckId={card.sourceDeckId} allowShadow />
                 <GrammarLine grammar={card.grammar} level={card.level} />
               </motion.div>
               {/* 播放和跟读同一行。窄屏放不下时整颗换行，仍紧挨着播放。 */}
@@ -539,7 +557,7 @@ export default function Study() {
                 <button onClick={() => void speakEntry(card, settings.slowRate)} className="btn btn-ghost h-11 w-11 rounded-full px-0" title={card.audioName ? '牌组原声慢放' : '慢速朗读'} aria-label={card.audioName ? '牌组原声慢放' : '慢速朗读'}>
                   <Turtle size={17} />
                 </button>
-                <ShadowRead text={card.german} sourceDeckId={card.sourceDeckId} audioName={card.audioName} />
+                <ShadowRead text={card.german} sourceDeckId={card.sourceDeckId} audioName={card.audioName} sessionKey={sessionKey} />
               </div>
               <TtsNotice text={card.german} />
             </motion.div>
@@ -555,8 +573,11 @@ export default function Study() {
               </button>
             </div>
             <p className="mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-              看词 · 听音（先常速，再慢速；有例句原声就接着播）· 播放旁边的跟读 · 走到下一个。觉得记住了，再切到「练习」（<span className="kbd">S</span> 朗读
-              <span className="kbd ml-1">D</span> 慢速）
+              看词 · 听音（先常速，再慢速；有例句原声就接着播）· 播放旁边的跟读 · 走到下一个。觉得记住了，再切到「练习」。
+              <span className="shortcut-hint">
+                （<span className="kbd">S</span> 朗读
+                <span className="kbd ml-1">D</span> 慢速）
+              </span>
             </p>
           </div>
         </>

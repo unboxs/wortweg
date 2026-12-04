@@ -4,9 +4,9 @@ import { motion } from 'framer-motion'
 import { X } from 'lucide-react'
 import { useStore } from '../store'
 import { useSpeech } from '../hooks/useSpeech'
+import { useVisualViewportLock } from '../hooks/useVisualViewportLock'
 import { transcribed } from '../lib/exercises'
 import { copyAutoCue, finishAccurateCopy } from '../lib/copy-playback'
-import { copyShellBox, copyShellStyle, keyboardOpen } from '../lib/copy-viewport'
 import { Gloss } from '../components/Gloss'
 import { TtsNotice } from '../components/TtsNotice'
 import { IpaLine } from '../components/IpaLine'
@@ -31,7 +31,6 @@ export default function WriteList() {
   const lock = useRef<string | null>(null)
   const inputRef = useRef<HTMLInputElement>(null)
   const shellRef = useRef<HTMLDivElement>(null)
-  const fullHeight = useRef(0)
 
   const pending = useMemo(() => {
     if (!list) return []
@@ -54,76 +53,13 @@ export default function WriteList() {
   }
 
   const writing = Boolean(list?.writePending)
-  // 外壳跟可视区域。页面本身不滚动，词留在键盘上方的可见区里。
-  useLayoutEffect(() => {
-    const shell = shellRef.current
-    if (!shell || !writing) return
-    const html = document.documentElement
-    const body = document.body
-    const prev = {
-      htmlOverflow: html.style.overflow,
-      bodyOverflow: body.style.overflow,
-      bodyPosition: body.style.position,
-      bodyWidth: body.style.width,
-      bodyTop: body.style.top,
-    }
-    html.style.overflow = 'hidden'
-    body.style.overflow = 'hidden'
-    body.style.position = 'fixed'
-    body.style.top = '0'
-    body.style.width = '100%'
+  // 外壳跟可视区域。锁与换词拆开，避免每抄完一个词都拆掉再装上，引起闪动。
+  useVisualViewportLock(shellRef, writing)
 
-    const apply = () => {
-      const vv = window.visualViewport
-      fullHeight.current = Math.max(fullHeight.current, window.innerHeight)
-      const box = copyShellBox(
-        { width: window.innerWidth, height: window.innerHeight },
-        vv
-          ? { offsetTop: vv.offsetTop, offsetLeft: vv.offsetLeft, width: vv.width, height: vv.height }
-          : null,
-      )
-      const style = copyShellStyle(box)
-      shell.style.transform = style.transform
-      shell.style.width = style.width
-      shell.style.height = style.height
-      // 有的手机会把 innerHeight 和可视高度一起缩小，差值要跟没开键盘时的高度比。
-      const open = box.top > 0 || keyboardOpen(fullHeight.current, box.height)
-      shell.classList.toggle('is-keyboard', open)
-      if (window.scrollX !== 0 || window.scrollY !== 0) window.scrollTo(0, 0)
-    }
-    apply()
-    const vv = window.visualViewport
-    vv?.addEventListener('resize', apply)
-    vv?.addEventListener('scroll', apply)
-    window.addEventListener('resize', apply)
-    window.addEventListener('scroll', apply)
+  useLayoutEffect(() => {
+    if (!writing) return
     const input = inputRef.current
-    let timer = 0
-    const onFocus = () => {
-      apply()
-      window.requestAnimationFrame(apply)
-      window.clearTimeout(timer)
-      timer = window.setTimeout(apply, 350)
-    }
-    input?.addEventListener('focus', onFocus)
     if (input && !input.disabled) input.focus({ preventScroll: true })
-    return () => {
-      window.clearTimeout(timer)
-      vv?.removeEventListener('resize', apply)
-      vv?.removeEventListener('scroll', apply)
-      window.removeEventListener('resize', apply)
-      window.removeEventListener('scroll', apply)
-      input?.removeEventListener('focus', onFocus)
-      html.style.overflow = prev.htmlOverflow
-      body.style.overflow = prev.bodyOverflow
-      body.style.position = prev.bodyPosition
-      body.style.width = prev.bodyWidth
-      body.style.top = prev.bodyTop
-      shell.style.transform = ''
-      shell.style.width = ''
-      shell.style.height = ''
-      shell.classList.remove('is-keyboard')
-    }
   }, [writing, entryId])
 
   // 词一出现：自动朗读开着时，只播一遍常速。有牌组原声就播原声。同一个词不重复自动播。
