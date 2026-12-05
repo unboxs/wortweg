@@ -191,13 +191,33 @@ describe('course practice from locked sentences only', () => {
   it('builds ~16 prompts using only locked German from unlocked pool', () => {
     for (const unit of A1_UNITS.filter((u) => u.kind === 'words')) {
       const practice = buildUnitPractice(unit)
-      expect(practice.length).toBeGreaterThanOrEqual(12)
-      expect(practice.length).toBeLessThanOrEqual(16)
+      expect(practice.length).toBe(16)
       expect(unitPracticeItemIdsBelongToUnit(unit, practice)).toBe(true)
       const pool = itemsThroughUnit(unit.order)
       expect(practiceUsesOnlyLockedGerman(unit, practice, pool)).toBe(true)
       for (const ex of practice) {
         expect(pool.some((p) => p.sentenceDe === ex.sentence.de)).toBe(true)
+      }
+    }
+  })
+
+  it('gives each word 1 comprehension + 1 production and no scored speak', () => {
+    for (let n = 0; n < 5; n++) {
+      for (const unit of A1_UNITS.filter((u) => u.kind === 'words')) {
+        const practice = buildUnitPractice(unit)
+        expect(practice.some((ex) => ex.kind === 'speak')).toBe(false)
+        for (const item of unit.items!) {
+          const mine = practice.filter((ex) => ex.itemId === item.id)
+          expect(mine.length).toBe(2)
+          const kinds = mine.map((ex) => ex.kind)
+          expect(kinds.some((k) => k === 'listen' || k === 'read')).toBe(true)
+          expect(kinds.some((k) => k === 'write' || k === 'cloze' || k === 'tiles')).toBe(true)
+          for (const ex of mine) {
+            if (ex.kind === 'cloze') {
+              expect(ex.answer === item.german || ex.answer.toLowerCase() === item.german.toLowerCase()).toBe(true)
+            }
+          }
+        }
       }
     }
   })

@@ -24,12 +24,13 @@ import { A1_COURSE, A1_UNITS } from '../data/courses/a1-path'
 import {
   completedCount,
   currentUnitId,
-  homePrimaryCta,
   isUnitCompleted,
   isUnitUnlocked,
   loadCourseProgress,
   unresolvedErrors,
-  hasCompletedWordsUnit,
+  pathCta,
+  reinforceCtas,
+  wordsInProgressFor,
 } from '../lib/course-progress'
 import { DeckImage, ExampleList, GrammarLine } from '../components/ImportedBits'
 import { IpaLine } from '../components/IpaLine'
@@ -445,7 +446,7 @@ export default function Study() {
           />
 
           <p className="px-1 text-center text-[11px] leading-relaxed text-zinc-400">
-            列表在冷却、还不能蒸馏时，这里练过的词计入今日目标。冷却中的列表不在这里出现。
+            在课程里练过的词会计入今日目标。
           </p>
         </motion.div>
       </div>
@@ -709,7 +710,7 @@ function MyDecksCourseEntries({
         <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> 我的牌组
       </div>
       <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-        已导入的 Anki 牌组也是课程的一部分：点进去用原声卡片精听，再练几题。
+        已导入的 Anki 牌组可以在这里用原声卡片学习。
       </p>
       <ul className="mt-3 space-y-1.5">
         {decks.map((deck) => (
@@ -733,20 +734,32 @@ function MyDecksCourseEntries({
   )
 }
 
+function kindLabel(kind: string): string {
+  switch (kind) {
+    case 'words':
+      return '词句'
+    case 'scene':
+      return '场景'
+    case 'skill-spell':
+      return '听写'
+    case 'skill-numbers':
+      return '数字'
+    case 'practice-match':
+      return '连线'
+    case 'practice-sentences':
+      return '句子'
+    default:
+      return '课程'
+  }
+}
+
 function CourseHomeCard() {
   const progress = loadCourseProgress()
-  const cta = homePrimaryCta(progress)
+  const path = pathCta(progress)
+  const reinforce = reinforceCtas(progress)
   const done = completedCount(progress)
   const errs = unresolvedErrors(progress)
   const cur = currentUnitId(progress)
-
-  const primary = (() => {
-    if (cta.kind === 'errors') return { to: '/course/errors', label: `${cta.label}（${cta.count}）` }
-    if (cta.kind === 'due') return { to: '/course/review', label: `${cta.label}（${cta.count}）` }
-    if (cta.kind === 'recent') return { to: '/course/review', label: cta.label }
-    if (cta.kind === 'start' || cta.kind === 'continue') return { to: `/course/${cta.unitId}`, label: cta.label }
-    return { to: '/study', label: cta.label }
-  })()
 
   return (
     <section className="card w-full border-amber-400/50 bg-gradient-to-br from-amber-50 via-white to-white p-5 dark:border-amber-400/30 dark:from-amber-400/15 dark:via-zinc-900/80 dark:to-zinc-900/60">
@@ -765,25 +778,31 @@ function CourseHomeCard() {
           const completed = isUnitCompleted(progress, unit.id)
           const unlocked = isUnitUnlocked(progress, unit.id)
           const isCurrent = cur === unit.id
+          const mid = wordsInProgressFor(progress, unit.id)
           return (
             <li key={unit.id}>
               {unlocked ? (
                 <Link
                   to={`/course/${unit.id}`}
-                  className={`flex items-center justify-between rounded-lg px-2.5 py-2 text-sm transition hover:bg-amber-400/10 ${
+                  className={`flex items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-sm transition hover:bg-amber-400/10 ${
                     isCurrent ? 'bg-amber-400/10 font-semibold text-amber-700 dark:text-amber-300' : ''
                   }`}
                 >
-                  <span>
+                  <span className="min-w-0">
                     {completed ? '✓ ' : isCurrent ? '● ' : ''}
                     {unit.order}. {unit.title}
+                    <span className="ml-1.5 text-[10px] font-normal text-zinc-400">{kindLabel(unit.kind)}</span>
+                    {mid && !completed ? <span className="ml-1 text-[10px] text-amber-600">学习中</span> : null}
                   </span>
-                  <span className="text-[11px] text-zinc-400">{completed ? '已完成' : isCurrent ? '当前' : '可学'}</span>
+                  <span className="shrink-0 text-[11px] text-zinc-400">
+                    {completed ? '已完成' : isCurrent ? '当前' : '可学'}
+                  </span>
                 </Link>
               ) : (
-                <div className="flex items-center justify-between rounded-lg px-2.5 py-2 text-sm text-zinc-400">
+                <div className="flex items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-sm text-zinc-400">
                   <span>
                     {unit.order}. {unit.title}
+                    <span className="ml-1.5 text-[10px]">{kindLabel(unit.kind)}</span>
                   </span>
                   <span className="text-[11px]">完成上一课后解锁</span>
                 </div>
@@ -793,30 +812,36 @@ function CourseHomeCard() {
         })}
       </ul>
       <div className="mt-4 flex flex-col gap-2">
-        {cta.kind !== 'done' ? (
-          <Link to={primary.to} className="btn btn-gold w-full">
-            {primary.label}
+        {path.kind !== 'done' ? (
+          <Link to={`/course/${path.unitId}`} className="btn btn-gold w-full">
+            {path.label}
           </Link>
         ) : (
           <div className="rounded-xl bg-emerald-50 px-3 py-2 text-center text-sm text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300">
             全部完成 · 可以复习或练错题
           </div>
         )}
-        {(cta.kind === 'start' || cta.kind === 'continue') && hasCompletedWordsUnit(progress) && (
-          <Link to="/course/review" className="btn btn-ghost w-full">
-            回顾刚才学过的
-          </Link>
-        )}
-        {errs.length > 0 && cta.kind !== 'errors' && (
-          <Link to="/course/errors" className="btn btn-ghost w-full">
-            错题本（{errs.length}）
-          </Link>
-        )}
-        {errs.length === 0 && done > 0 && (
-          <Link to="/course/errors" className="btn btn-ghost w-full text-zinc-500">
-            错题本
-          </Link>
-        )}
+        {reinforce.map((r) => {
+          if (r.kind === 'errors') {
+            return (
+              <Link key={r.kind} to="/course/errors" className="btn btn-ghost w-full border border-amber-400/40">
+                {r.label}（{r.count}）
+              </Link>
+            )
+          }
+          if (r.kind === 'due') {
+            return (
+              <Link key={r.kind} to="/course/review" className="btn btn-ghost w-full border border-amber-400/40">
+                {r.label}（{r.count}）
+              </Link>
+            )
+          }
+          return (
+            <Link key={r.kind} to="/course/review" className="btn btn-ghost w-full">
+              {r.label}
+            </Link>
+          )
+        })}
       </div>
     </section>
   )

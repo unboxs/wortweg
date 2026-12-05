@@ -13,11 +13,16 @@ import { useStore } from '../store'
 import { transcribed } from '../lib/exercises'
 import {
   addError,
+  clearWordsInProgress,
   completeUnit,
+  isUnitCompleted,
   isUnitUnlocked,
   loadCourseProgress,
   nextUnitId,
   saveCourseProgress,
+  saveWordsInProgress,
+  wordsInProgressFor,
+  type CourseWordsInProgress,
 } from '../lib/course-progress'
 import {
   buildUnitPractice,
@@ -158,7 +163,7 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
                 setPhase('activity')
               }}
             >
-              {progress.completedUnitIds.includes(unit.id) ? '继续' : '开始'}
+              {progress.completedUnitIds.includes(unit.id) ? '再学一次' : '开始'}
             </button>
           </section>
         )}
@@ -338,17 +343,41 @@ function CourseSentenceActivity({
 function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   const nav = useNavigate()
   const items = unit.items ?? []
-  const [step, setStep] = useState<CourseStep>('cover')
-  const [teachIdx, setTeachIdx] = useState(0)
-  const [practiceIdx, setPracticeIdx] = useState(0)
+  const initialProgress = loadCourseProgress()
+  const completedAlready = isUnitCompleted(initialProgress, unit.id)
+  const saved = !completedAlready ? wordsInProgressFor(initialProgress, unit.id) : null
+  const restoredPractice = Array.isArray(saved?.practiceItems)
+    ? (saved!.practiceItems as CoursePracticeItem[])
+    : null
+
+  const [step, setStep] = useState<CourseStep>(() => {
+    if (saved?.step === 'teach' || saved?.step === 'practice') return saved.step
+    return 'cover'
+  })
+  const [teachIdx, setTeachIdx] = useState(() => saved?.teachIdx ?? 0)
+  const [practiceIdx, setPracticeIdx] = useState(() => saved?.practiceIdx ?? 0)
   const [missed, setMissed] = useState<string[]>([])
-  const practice = useMemo(() => buildUnitPractice(unit), [unit])
+  const [practice, setPractice] = useState<CoursePracticeItem[]>(
+    () => restoredPractice && restoredPractice.length > 0 ? restoredPractice : buildUnitPractice(unit),
+  )
   const { speak, stop, speechUi } = useSpeech()
   const slowRate = useStore((s) => s.settings.slowRate)
   const recordStudy = useStore((s) => s.recordStudy)
   const playToken = useRef(0)
   const [activePass, setActivePass] = useState<'normal' | 'slow' | null>(null)
   const gestureSpeakDone = useRef(false)
+
+  const persistMid = (next: Partial<CourseWordsInProgress> & { step: 'teach' | 'practice' }) => {
+    if (completedAlready) return
+    const snap: CourseWordsInProgress = {
+      unitId: unit.id,
+      step: next.step,
+      teachIdx: next.teachIdx ?? teachIdx,
+      practiceIdx: next.practiceIdx ?? practiceIdx,
+      practiceItems: (next.practiceItems as unknown[]) ?? (practice as unknown[]),
+    }
+    saveCourseProgress(saveWordsInProgress(loadCourseProgress(), snap))
+  }
 
   const clearPlay = useCallback(() => {
     playToken.current += 1
@@ -384,20 +413,51 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
     return capsuleChrome(state, pass, pass === 'normal' ? '常速' : '慢速')
   }
 
-  const startLesson = () => {
+  const startLesson = (opts?: { resume?: boolean; replay?: boolean }) => {
     unlockMobileSpeech()
     gestureSpeakDone.current = true
+    if (opts?.replay || completedAlready) {
+      const fresh = buildUnitPractice(unit)
+      setPractice(fresh)
+      setTeachIdx(0)
+      setPracticeIdx(0)
+      setMissed([])
+      saveCourseProgress(clearWordsInProgress(loadCourseProgress()))
+      go('teach')
+      const first = items[0]
+      if (first) void playText(first.sentenceDe, 'normal')
+      return
+    }
+    if (opts?.resume && saved) {
+      go(saved.step)
+      return
+    }
     setTeachIdx(0)
+    persistMid({ step: 'teach', teachIdx: 0, practiceIdx: 0, practiceItems: practice as unknown[] })
     go('teach')
     const first = items[0]
     if (first) void playText(first.sentenceDe, 'normal')
   }
 
   const onPracticeFinished = (missIds: string[]) => {
-    const next = completeUnit(loadCourseProgress(), unit.id)
+    let next = completeUnit(loadCourseProgress(), unit.id)
+    next = clearWordsInProgress(next)
     saveCourseProgress(next)
     setMissed(missIds)
     go('recap')
+  }
+
+  const exitToStudy = () => {
+    clearPlay()
+    if (step === 'teach' || step === 'practice') {
+      persistMid({
+        step,
+        teachIdx,
+        practiceIdx,
+        practiceItems: practice as unknown[],
+      })
+    }
+    nav('/study')
   }
 
   return (
@@ -405,10 +465,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
       <header className="flex items-center justify-between gap-3 px-4 pt-3">
         <button
           type="button"
-          onClick={() => {
-            clearPlay()
-            nav('/study')
-          }}
+          onClick={exitToStudy}
           className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200"
           aria-label="返回学习模式"
         >
@@ -428,8 +485,20 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
             <h1 className="mt-4 text-2xl font-bold tracking-tight">{unit.title}</h1>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.hook}</p>
             <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {A1_COURSE.units.length} 课 · 8 个词</p>
-            <button type="button" className="btn btn-gold mt-8 self-center px-8" onClick={startLesson}>
-              {loadCourseProgress().completedUnitIds.includes(unit.id) ? '继续' : '开始'}
+            <button
+              type="button"
+              className="btn btn-gold mt-8 self-center px-8"
+              onClick={() =>
+                startLesson(
+                  completedAlready
+                    ? { replay: true }
+                    : saved
+                      ? { resume: true }
+                      : undefined,
+                )
+              }
+            >
+              {completedAlready ? '再学一次' : saved ? '接着学' : '开始'}
             </button>
           </section>
         )}
@@ -444,8 +513,10 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
             clearPlay={clearPlay}
             onDone={() => {
               setPracticeIdx(0)
+              persistMid({ step: 'practice', teachIdx, practiceIdx: 0, practiceItems: practice as unknown[] })
               go('practice')
             }}
+            onAdvanceTeach={(idx) => persistMid({ step: 'teach', teachIdx: idx, practiceItems: practice as unknown[] })}
           />
         )}
 
@@ -454,7 +525,18 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
             unit={unit}
             items={practice}
             index={practiceIdx}
-            setIndex={setPracticeIdx}
+            setIndex={(n) => {
+              setPracticeIdx((prev) => {
+                const nextIdx = typeof n === 'function' ? (n as (i: number) => number)(prev) : n
+                persistMid({
+                  step: 'practice',
+                  teachIdx,
+                  practiceIdx: nextIdx,
+                  practiceItems: practice as unknown[],
+                })
+                return nextIdx
+              })
+            }}
             playText={playText}
             chrome={chrome}
             clearPlay={clearPlay}
@@ -477,6 +559,7 @@ function TeachPane({
   playText,
   clearPlay,
   onDone,
+  onAdvanceTeach,
 }: {
   unit: CourseUnit
   index: number
@@ -485,6 +568,7 @@ function TeachPane({
   playText: (text: string, pass: 'normal' | 'slow') => Promise<void>
   clearPlay: () => void
   onDone: () => void
+  onAdvanceTeach?: (idx: number) => void
 }) {
   const teachItems = unit.items ?? []
   const item = teachItems[index]
@@ -534,7 +618,11 @@ function TeachPane({
         onClick={() => {
           clearPlay()
           if (last) onDone()
-          else setIndex((i) => i + 1)
+          else {
+            const next = index + 1
+            setIndex(next)
+            onAdvanceTeach?.(next)
+          }
         }}
       >
         {last ? '去练习' : '下一词'}
@@ -568,6 +656,7 @@ function PracticePane({
   const [typed, setTyped] = useState('')
   const [placed, setPlaced] = useState<number[]>([])
   const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
+  const [spokenOnce, setSpokenOnce] = useState(false)
   const [missSet, setMissSet] = useState<Set<string>>(() => new Set())
   const missRef = useRef<Set<string>>(new Set())
   const advanceTimer = useRef<number | null>(null)
@@ -577,6 +666,7 @@ function PracticePane({
     setTyped('')
     setPlaced([])
     setStatus('idle')
+    setSpokenOnce(false)
     clearPlay()
     return () => {
       if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
@@ -662,7 +752,8 @@ function PracticePane({
               <Volume2 size={15} /> 听句子
               {normal.badge && <span className="teach-audio-badge" aria-hidden />}
             </button>
-            <p className="mt-4 text-sm text-zinc-500">选出正确的中文：</p>
+            <p className="mt-4 text-sm text-zinc-500">听句子，选出句中这个词的意思。</p>
+            <p className="mt-1 text-[11px] text-zinc-400">选项是单词释义，不是整句翻译。</p>
             <div className="mt-3 grid gap-2">
               {current.options.map((zh) => (
                 <button
@@ -793,6 +884,7 @@ function PracticePane({
               {current.sentenceDe}
             </p>
             <p className="mt-2 text-sm text-zinc-500">{current.sentenceZh}</p>
+            <p className="mt-3 text-sm text-zinc-500">先跟读一次，再进入下一题。跟读结果只供参考，不记对错。</p>
             <div className="mt-4 flex flex-wrap gap-2">
               <button
                 type="button"
@@ -806,11 +898,20 @@ function PracticePane({
                 label="跟读"
                 compact
                 sessionKey={`course-practice:${unit.id}:${current.itemId}:${index}`}
+                onAttemptComplete={() => setSpokenOnce(true)}
               />
             </div>
-            {status === 'idle' && (
-              <button type="button" className="btn btn-gold mt-6 self-start" onClick={markCorrect}>
-                <Check size={15} /> 我读过了
+            {spokenOnce && status === 'idle' && (
+              <button
+                type="button"
+                className="btn btn-gold mt-6 self-start"
+                onClick={() => {
+                  // 口语练习不记分、不记错题
+                  setStatus('correct')
+                  advanceTimer.current = window.setTimeout(() => advance(), 400)
+                }}
+              >
+                下一题
               </button>
             )}
           </>
@@ -941,14 +1042,18 @@ function RecapPane({
           </div>
         )}
         <div className="mt-auto flex flex-col gap-2 pt-8">
-          {missItems.length > 0 && (
-            <Link to="/course/errors" className="btn btn-gold w-full" onClick={clearPlay}>
-              先练错题
-            </Link>
-          )}
-          {next && nextUnlocked && (
+          {next && nextUnlocked ? (
             <Link to={`/course/${next}`} className="btn btn-gold w-full" onClick={clearPlay}>
               下一课
+            </Link>
+          ) : null}
+          {missItems.length > 0 && (
+            <Link
+              to="/course/errors"
+              className={`w-full ${next && nextUnlocked ? 'btn btn-ghost border border-amber-400/40' : 'btn btn-gold'}`}
+              onClick={clearPlay}
+            >
+              先练错题
             </Link>
           )}
           <Link to="/study" className="btn btn-ghost w-full" onClick={clearPlay}>

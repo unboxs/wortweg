@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { A1_COURSE, A1_UNITS } from '../data/courses/a1-path'
 import {
   addError,
+  clearWordsInProgress,
   completeUnit,
   COURSE_PROGRESS_KEY,
   currentUnitId,
@@ -13,10 +14,14 @@ import {
   isUnitCompleted,
   isUnitUnlocked,
   loadCourseProgress,
+  pathCta,
   recordReviewCorrect,
+  reinforceCtas,
   resolveErrorCorrect,
   saveCourseProgress,
+  saveWordsInProgress,
   unresolvedErrors,
+  wordsInProgressFor,
 } from './course-progress'
 
 describe('course sequential unlock (15 mixed units)', () => {
@@ -112,19 +117,49 @@ describe('error book', () => {
 })
 
 describe('home CTA priority', () => {
-  it('prefers errors, then due, then continue over recent', () => {
-    expect(homePrimaryCta(emptyProgress()).kind).toBe('start')
+  it('keeps path CTA even when errors or due exist', () => {
+    expect(pathCta(emptyProgress()).kind).toBe('start')
     let s = completeUnit(emptyProgress(), 'a1-01-greetings', 100)
-    expect(homePrimaryCta(s, 100).kind).toBe('continue')
+    expect(pathCta(s).kind).toBe('continue')
     expect(hasCompletedWordsUnit(s)).toBe(true)
     s = addError(s, 'hallo', 150)
-    expect(homePrimaryCta(s, 150).kind).toBe('errors')
+    expect(pathCta(s).kind).toBe('continue')
+    expect(reinforceCtas(s, 150).some((c) => c.kind === 'errors')).toBe(true)
+    // homePrimaryCta still returns path when incomplete units remain
+    expect(homePrimaryCta(s, 150).kind).toBe('continue')
     s = resolveErrorCorrect(s, 'hallo', 160)
     s = {
       ...s,
       items: { ...s.items, hallo: { ...s.items.hallo, dueAt: 50 } },
     }
-    expect(homePrimaryCta(s, 200).kind).toBe('due')
+    expect(pathCta(s).kind).toBe('continue')
+    expect(reinforceCtas(s, 200).some((c) => c.kind === 'due')).toBe(true)
+  })
+
+  it('saves and restores words in-progress, clears on complete', () => {
+    let s = emptyProgress()
+    s = saveWordsInProgress(s, {
+      unitId: 'a1-01-greetings',
+      step: 'teach',
+      teachIdx: 3,
+      practiceIdx: 0,
+      practiceItems: [{ kind: 'read', itemId: 'hallo' }],
+    })
+    saveCourseProgress(s)
+    const loaded = loadCourseProgress()
+    expect(wordsInProgressFor(loaded, 'a1-01-greetings')?.teachIdx).toBe(3)
+    expect(wordsInProgressFor(loaded, 'a1-02-courtesy')).toBeNull()
+    s = completeUnit(loaded, 'a1-01-greetings', 100)
+    expect(s.inProgress).toBeNull()
+    s = saveWordsInProgress(emptyProgress(), {
+      unitId: 'a1-01-greetings',
+      step: 'practice',
+      teachIdx: 7,
+      practiceIdx: 2,
+      practiceItems: [],
+    })
+    s = clearWordsInProgress(s)
+    expect(s.inProgress).toBeNull()
   })
 
   it('covers fifteen units in locked order', () => {

@@ -35,10 +35,13 @@ export default function NumberTrainer({
   maxTasks?: number
   onCourseComplete?: () => void
 }) {
-  const [drill, setDrill] = useState<Drill>(initial?.drill ?? 'listen')
-  const [rangeId, setRangeId] = useState<RangeId>(initial?.rangeId ?? 'basic')
+  const courseMode = Boolean(onCourseComplete)
+  const [drill, setDrill] = useState<Drill>(
+    initial?.drill && initial.drill !== 'table' ? initial.drill : 'listen',
+  )
+  const [rangeId, setRangeId] = useState<RangeId>(courseMode ? 'basic' : (initial?.rangeId ?? 'basic'))
   const [score, setScore] = useState({ ok: 0, total: 0 })
-  const range = NUMBER_RANGES.find((r) => r.id === rangeId)!
+  const range = NUMBER_RANGES.find((r) => r.id === (courseMode ? 'basic' : rangeId))!
   const shellRef = useRef<HTMLDivElement>(null)
   useVisualViewportLock(shellRef, true)
 
@@ -76,7 +79,7 @@ export default function NumberTrainer({
         </div>
 
         <div className="mt-3 grid grid-cols-2 gap-1.5 sm:grid-cols-4">
-          {DRILLS.map((d) => (
+          {(courseMode ? DRILLS.filter((d) => d.id !== 'table') : DRILLS).map((d) => (
             <button
               key={d.id}
               type="button"
@@ -92,7 +95,7 @@ export default function NumberTrainer({
           ))}
         </div>
 
-        {drill !== 'table' && (
+        {drill !== 'table' && !courseMode && (
           <div className="mt-2 flex flex-wrap justify-center gap-1.5">
             {NUMBER_RANGES.map((r) => (
               <button
@@ -110,22 +113,30 @@ export default function NumberTrainer({
             ))}
           </div>
         )}
+        {courseMode && (
+          <p className="mt-2 text-center text-[11px] text-zinc-400">本课锁定：基础 0–20</p>
+        )}
 
         {onCourseComplete && (
           <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
-            <button
-              type="button"
-              className="btn btn-gold h-9"
-              onClick={() => {
-                stopSpeaking()
-                onCourseComplete()
-              }}
-            >
-              {maxTasks && score.total >= maxTasks ? '完成本课' : '完成本课'}
-            </button>
             {maxTasks ? (
-              <span className="text-[11px] text-zinc-400">建议完成 {maxTasks} 题（已练 {score.total}）</span>
+              <span className="text-[11px] text-zinc-400">
+                已练 {score.total} / {maxTasks} 题
+                {score.total < maxTasks ? ' · 做完才能完成本课' : ''}
+              </span>
             ) : null}
+            {(!maxTasks || score.total >= maxTasks) && (
+              <button
+                type="button"
+                className="btn btn-gold h-9"
+                onClick={() => {
+                  stopSpeaking()
+                  onCourseComplete()
+                }}
+              >
+                完成本课
+              </button>
+            )}
           </div>
         )}
 

@@ -23,6 +23,15 @@ export interface CourseErrorEntry {
   wrongCount: number
 }
 
+export interface CourseWordsInProgress {
+  unitId: string
+  step: 'teach' | 'practice'
+  teachIdx: number
+  practiceIdx: number
+  /** 已生成的练习题快照（JSON 可序列化） */
+  practiceItems: unknown[]
+}
+
 export interface CourseProgressState {
   version: 1
   courseId: 'a1-path'
@@ -30,6 +39,8 @@ export interface CourseProgressState {
   completedUnitIds: string[]
   items: Record<string, CourseItemProgress>
   errors: CourseErrorEntry[]
+  /** 词课中途进度；缺省兼容旧数据 */
+  inProgress?: CourseWordsInProgress | null
   updatedAt: number
 }
 
@@ -47,6 +58,7 @@ export function emptyProgress(now = Date.now()): CourseProgressState {
     completedUnitIds: [],
     items: {},
     errors: [],
+    inProgress: null,
     updatedAt: now,
   }
 }
@@ -62,6 +74,20 @@ export function loadCourseProgress(): CourseProgressState {
       return emptyProgress()
     }
     if (!Array.isArray(parsed.errors)) parsed.errors = []
+    if (!('inProgress' in parsed)) parsed.inProgress = null
+    else if (parsed.inProgress != null) {
+      const ip = parsed.inProgress as CourseWordsInProgress
+      if (
+        !ip ||
+        typeof ip.unitId !== 'string' ||
+        (ip.step !== 'teach' && ip.step !== 'practice') ||
+        typeof ip.teachIdx !== 'number' ||
+        typeof ip.practiceIdx !== 'number' ||
+        !Array.isArray(ip.practiceItems)
+      ) {
+        parsed.inProgress = null
+      }
+    }
     return parsed
   } catch {
     return emptyProgress()
@@ -152,7 +178,10 @@ export function completeUnit(
     ? state.completedUnitIds
     : [...state.completedUnitIds, unitId]
 
-  return { ...state, items, completedUnitIds, updatedAt: now }
+  const inProgress =
+    state.inProgress?.unitId === unitId ? null : state.inProgress ?? null
+
+  return { ...state, items, completedUnitIds, inProgress, updatedAt: now }
 }
 
 export function unresolvedErrors(state: CourseProgressState): CourseErrorEntry[] {
@@ -271,29 +300,70 @@ export function recentReviewItems(state: CourseProgressState, limit = 12): strin
   return ids.slice(-limit)
 }
 
-export type CourseHomeCta =
-  | { kind: 'errors'; label: '先练错题'; count: number }
-  | { kind: 'due'; label: '今日复习'; count: number }
-  | { kind: 'recent'; label: '回顾刚才学过的' }
+
+export function saveWordsInProgress(
+  state: CourseProgressState,
+  progress: CourseWordsInProgress,
+): CourseProgressState {
+  return { ...state, inProgress: progress, updatedAt: Date.now() }
+}
+
+export function clearWordsInProgress(state: CourseProgressState): CourseProgressState {
+  if (!state.inProgress) return state
+  return { ...state, inProgress: null, updatedAt: Date.now() }
+}
+
+export function wordsInProgressFor(
+  state: CourseProgressState,
+  unitId: string,
+): CourseWordsInProgress | null {
+  const ip = state.inProgress
+  if (!ip || ip.unitId !== unitId) return null
+  return ip
+}
+
+export type CoursePathCta =
   | { kind: 'start'; label: '开始第一课'; unitId: string }
   | { kind: 'continue'; label: '继续学习'; unitId: string }
   | { kind: 'done'; label: '全部完成' }
 
-export function homePrimaryCta(state: CourseProgressState, now = Date.now()): CourseHomeCta {
-  const errs = unresolvedErrors(state)
-  if (errs.length > 0) return { kind: 'errors', label: '先练错题', count: errs.length }
-  const due = dueItems(state, now)
-  if (due.length > 0) return { kind: 'due', label: '今日复习', count: due.length }
+export type CourseReinforceCta =
+  | { kind: 'errors'; label: '先练错题'; count: number }
+  | { kind: 'due'; label: '今日复习'; count: number }
+  | { kind: 'recent'; label: '回顾刚才学过的' }
+
+/** @deprecated 兼容旧测试：优先路径 CTA，否则巩固 */
+export type CourseHomeCta = CoursePathCta | CourseReinforceCta
+
+export function pathCta(state: CourseProgressState): CoursePathCta {
   const cur = currentUnitId(state)
   if (cur) {
     const anyDone = state.completedUnitIds.some((id) => A1_COURSE.units.includes(id))
     if (!anyDone) return { kind: 'start', label: '开始第一课', unitId: cur }
     return { kind: 'continue', label: '继续学习', unitId: cur }
   }
-  if (state.completedUnitIds.some((id) => A1_UNITS.find((u) => u.id === id)?.kind === 'words')) {
-    return { kind: 'recent', label: '回顾刚才学过的' }
-  }
   return { kind: 'done', label: '全部完成' }
+}
+
+export function reinforceCtas(state: CourseProgressState, now = Date.now()): CourseReinforceCta[] {
+  const out: CourseReinforceCta[] = []
+  const errs = unresolvedErrors(state)
+  if (errs.length > 0) out.push({ kind: 'errors', label: '先练错题', count: errs.length })
+  const due = dueItems(state, now)
+  if (due.length > 0) out.push({ kind: 'due', label: '今日复习', count: due.length })
+  if (hasCompletedWordsUnit(state) && due.length === 0) {
+    out.push({ kind: 'recent', label: '回顾刚才学过的' })
+  }
+  return out
+}
+
+/** 兼容：有未完成课时返回路径 CTA；全部完成后返回巩固或 done */
+export function homePrimaryCta(state: CourseProgressState, now = Date.now()): CourseHomeCta {
+  const path = pathCta(state)
+  if (path.kind !== 'done') return path
+  const reinforce = reinforceCtas(state, now)
+  if (reinforce[0]) return reinforce[0]
+  return path
 }
 
 /** 是否至少完成过一课词课（回顾次要入口用）。 */

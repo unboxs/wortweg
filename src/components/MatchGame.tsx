@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'framer-motion'
 import { Link2, X } from 'lucide-react'
 import { useStore } from '../store'
+import { addError, loadCourseProgress, saveCourseProgress } from '../lib/course-progress'
 import { uniqueMatchPairs, makeMatchRound, gradeMatch, type MatchRound } from '../lib/practice-games'
 import { usePracticePool, type PracticeSource } from '../hooks/usePracticePool'
 import PracticeSourcePicker from './PracticeSourcePicker'
@@ -17,8 +18,8 @@ export default function MatchGame({
   onCourseComplete,
 }: {
   onExit: () => void
-  /** 课程连线：固定词对，跳过词源选择，一轮后可完成本课 */
-  fixedEntries?: { german: string; zh: string }[]
+  /** 课程连线：固定词对（含 itemId），跳过词源选择，一轮后可完成本课 */
+  fixedEntries?: { id?: string; german: string; zh: string }[]
   onCourseComplete?: () => void
 }) {
   const recordStudy = useStore((s) => s.recordStudy)
@@ -34,9 +35,15 @@ export default function MatchGame({
   const [wrongZh, setWrongZh] = useState<string | null>(null)
   const [complete, setComplete] = useState(false)
 
-  const allPairs = uniqueMatchPairs(
-    courseMode ? (fixedEntries ?? []) : pool.entries.map((e) => ({ german: e.german, zh: e.zh })),
-  )
+  const allPairs = courseMode
+    ? (fixedEntries ?? [])
+        .filter((e) => e.german.trim() && e.zh.trim())
+        .map((e, i) => ({
+          id: e.id ?? String(i),
+          german: e.german.trim(),
+          zh: e.zh.trim(),
+        }))
+    : uniqueMatchPairs(pool.entries.map((e) => ({ german: e.german, zh: e.zh })))
 
   const beginRound = (pairs = allPairs, used = usedIds) => {
     const next = makeMatchRound(pairs, used)
@@ -53,7 +60,7 @@ export default function MatchGame({
     if (courseMode) {
       setRound(0)
       setUsedIds([])
-      beginRound(uniqueMatchPairs(fixedEntries ?? []), [])
+      beginRound(allPairs, [])
       return
     }
     if (picking || !source || pool.loading) return
@@ -100,6 +107,13 @@ export default function MatchGame({
       recordStudy(1)
       if (willComplete) setComplete(true)
     } else if (result === 'wrong') {
+      if (courseMode && selWord) {
+        const pair = (fixedEntries ?? []).find((p) => p.german === selWord)
+        if (pair?.id) {
+          const next = addError(loadCourseProgress(), pair.id)
+          saveCourseProgress(next)
+        }
+      }
       setWrongZh(zh)
       window.setTimeout(() => setWrongZh(null), 550)
       setSelWord(null)

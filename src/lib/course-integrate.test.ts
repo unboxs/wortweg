@@ -68,3 +68,26 @@ describe('migration current unit', () => {
     expect(currentUnitId(s)).toBe('a1-scene-directions')
   })
 })
+
+describe('sentence drills skip sie/Sie case trap', () => {
+  it('does not emit cloze whose display blank case disagrees with headword', () => {
+    const completed = [
+      'a1-01-greetings',
+      'a1-02-courtesy',
+      'a1-03-pronouns',
+      'a1-04-questions',
+      'a1-05-particles',
+      'a1-06-time',
+    ]
+    const drills = buildCourseSentenceDrills(completed, 50)
+    const cloze = drills.filter((d) => d.kind === 'cloze')
+    // 小写 sie 的句首是 Sie，补缺必须跳过；尊称 Sie 与句中一致，可以出
+    expect(cloze.some((d) => d.itemId === 'sie')).toBe(false)
+    for (const d of cloze) {
+      if (d.itemId === 'Sie') expect(d.answer).toBe('Sie')
+    }
+    // pair ids present for match
+    const pairs = matchPairsFromCourse(completed)
+    expect(pairs.every((p) => typeof p.id === 'string' && p.id.length > 0)).toBe(true)
+  })
+})

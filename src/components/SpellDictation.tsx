@@ -322,20 +322,6 @@ export default function SpellDictation({
               <button type="button" className="btn btn-gold h-10" onClick={() => nextQ()}>
                 {maxItems && score.total >= maxItems ? '完成本课' : '下一题'}
               </button>
-              {onCourseComplete && (
-                <button
-                  type="button"
-                  className="btn btn-ghost h-10"
-                  onClick={() => {
-                    if (!finishedRef.current) {
-                      finishedRef.current = true
-                      onCourseComplete()
-                    }
-                  }}
-                >
-                  完成本课
-                </button>
-              )}
             </div>
           </motion.div>
         )}

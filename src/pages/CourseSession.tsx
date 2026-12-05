@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { BookOpen, Check, ListOrdered, Volume2, X } from 'lucide-react'
+import { BookOpen, ListOrdered, Volume2, X } from 'lucide-react'
 import { A1_COURSE, findItemRef } from '../data/courses/a1-path'
 import { ShadowRead } from '../components/ShadowRead'
 import { useSpeech } from '../hooks/useSpeech'
@@ -65,6 +65,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
   const [typed, setTyped] = useState('')
   const [placed, setPlaced] = useState<number[]>([])
   const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
+  const [spokenOnce, setSpokenOnce] = useState(false)
   const { speak, stop, speechUi } = useSpeech()
   const recordStudy = useStore((s) => s.recordStudy)
   const playToken = useRef(0)
@@ -82,6 +83,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
     setTyped('')
     setPlaced([])
     setStatus('idle')
+    setSpokenOnce(false)
     clearPlay()
     return () => {
       if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
@@ -203,6 +205,8 @@ export default function CourseSession({ mode }: { mode: Mode }) {
               <button type="button" className={`btn btn-gold h-10 self-start ${normal.glow ? 'transport-playing' : ''}`} onClick={() => void playText(current.promptAudio)}>
                 <Volume2 size={15} /> 听句子
               </button>
+              <p className="mt-4 text-sm text-zinc-500">听句子，选出句中这个词的意思。</p>
+              <p className="mt-1 text-[11px] text-zinc-400">选项是单词释义，不是整句翻译。</p>
               <div className="mt-4 grid gap-2">
                 {current.options.map((zh) => (
                   <button key={zh} type="button" disabled={status !== 'idle'} className="card w-full p-3 text-left text-sm" onClick={() => (zh === current.answerZh ? markCorrect() : markWrong())}>
@@ -251,15 +255,28 @@ export default function CourseSession({ mode }: { mode: Mode }) {
             <>
               <p className="text-xl font-semibold" lang="de">{current.sentenceDe}</p>
               <p className="mt-2 text-sm text-zinc-500">{current.sentenceZh}</p>
+              <p className="mt-3 text-sm text-zinc-500">先跟读一次，再进入下一题。跟读结果只供参考，不记对错。</p>
               <div className="mt-4 flex gap-2">
                 <button type="button" className="btn btn-gold h-10" onClick={() => void playText(current.sentenceDe)}>
                   <Volume2 size={15} /> 常速
                 </button>
-                <ShadowRead text={current.sentenceDe} compact sessionKey={`course-session:${mode}:${current.itemId}:${index}`} />
+                <ShadowRead
+                  text={current.sentenceDe}
+                  compact
+                  sessionKey={`course-session:${mode}:${current.itemId}:${index}`}
+                  onAttemptComplete={() => setSpokenOnce(true)}
+                />
               </div>
-              {status === 'idle' && (
-                <button type="button" className="btn btn-gold mt-6 self-start" onClick={markCorrect}>
-                  <Check size={15} /> 我读过了
+              {spokenOnce && status === 'idle' && (
+                <button
+                  type="button"
+                  className="btn btn-gold mt-6 self-start"
+                  onClick={() => {
+                    setStatus('correct')
+                    advanceTimer.current = window.setTimeout(() => advance(), 400)
+                  }}
+                >
+                  下一题
                 </button>
               )}
             </>

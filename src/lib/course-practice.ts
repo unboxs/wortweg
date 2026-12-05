@@ -88,91 +88,23 @@ function isSingleTokenUtterance(sentenceDe: string): boolean {
 }
 
 /** 从本课词条生成约 2 题/词（约 16 题），打乱；干扰项仅来自本课及已解锁更早课。 */
-export function buildUnitPractice(unit: CourseUnit): CoursePracticeItem[] {
-  if (unit.kind !== 'words' || !unit.items) return []
-  const pool = itemsThroughUnit(unit.order)
-  const out: CoursePracticeItem[] = []
-
-  for (const item of unit.items) {
-    const sentence: PracticeSentence = { de: item.sentenceDe, zh: item.sentenceZh }
-    const kinds: CoursePracticeKind[] = ['listen', 'read', 'write', 'speak']
-    // 多词句才尝试 cloze / tiles
-    const cloze = buildCloze(item.sentenceDe, item.german)
-    // 句首大写会导致 cloze.answer 与 headword 大小写不一致（sie / Sie）；此种跳过补缺
-    if (cloze && (cloze.answer === item.german || transcribed(cloze.answer, item.german))) {
-      kinds.push('cloze')
-    }
-    if (canBuildTiles(item.sentenceDe) && !isSingleTokenUtterance(item.sentenceDe)) {
-      kinds.push('tiles')
-    }
-
-    // 每词抽 2 种题型；优先覆盖听读写说
-    const picked = shuffle(kinds).slice(0, 2)
-    // 保证至少覆盖：若抽到的太偏，仍用 picked
-    for (const kind of picked) {
-      if (kind === 'listen') {
-        out.push({
-          kind: 'listen',
-          itemId: item.id,
-          promptAudio: item.sentenceDe,
-          options: uniqueZhOptions(item.zh, pool),
-          answerZh: item.zh,
-          sentence,
-        })
-      } else if (kind === 'read') {
-        out.push({
-          kind: 'read',
-          itemId: item.id,
-          promptText: item.german,
-          options: uniqueZhOptions(item.zh, pool),
-          answerZh: item.zh,
-          sentence,
-        })
-      } else if (kind === 'write') {
-        out.push({
-          kind: 'write',
-          itemId: item.id,
-          promptZh: item.zh,
-          answer: item.german,
-          sentence,
-        })
-      } else if (kind === 'speak') {
-        out.push({
-          kind: 'speak',
-          itemId: item.id,
-          sentenceDe: item.sentenceDe,
-          sentenceZh: item.sentenceZh,
-          sentence,
-        })
-      } else if (kind === 'cloze' && cloze) {
-        out.push({
-          kind: 'cloze',
-          itemId: item.id,
-          display: cloze.display,
-          answer: item.german,
-          hint: item.zh,
-          sentence,
-        })
-      } else if (kind === 'tiles') {
-        const tiles = buildSentenceTiles(item.sentenceDe)
-        if (tiles) {
-          out.push({
-            kind: 'tiles',
-            itemId: item.id,
-            tiles: tiles.tiles,
-            answer: tiles.answer,
-            sentence,
-          })
-        }
-      }
-    }
-  }
-
-  // 若不足约 16，用剩余题型补齐（仍只来自本课）
-  const wordItems = unit.items ?? []
-  while (out.length < Math.min(16, wordItems.length * 2)) {
-    const item = wordItems[out.length % wordItems.length]
-    const sentence: PracticeSentence = { de: item.sentenceDe, zh: item.sentenceZh }
+function pushComprehension(
+  out: CoursePracticeItem[],
+  item: CourseItem,
+  pool: CourseItem[],
+  prefer: 'listen' | 'read',
+) {
+  const sentence: PracticeSentence = { de: item.sentenceDe, zh: item.sentenceZh }
+  if (prefer === 'listen') {
+    out.push({
+      kind: 'listen',
+      itemId: item.id,
+      promptAudio: item.sentenceDe,
+      options: uniqueZhOptions(item.zh, pool),
+      answerZh: item.zh,
+      sentence,
+    })
+  } else {
     out.push({
       kind: 'read',
       itemId: item.id,
@@ -182,8 +114,79 @@ export function buildUnitPractice(unit: CourseUnit): CoursePracticeItem[] {
       sentence,
     })
   }
+}
 
-  return shuffle(out).slice(0, Math.max(16, Math.min(out.length, wordItems.length * 2)))
+function pushProduction(
+  out: CoursePracticeItem[],
+  item: CourseItem,
+  prefer: 'write' | 'cloze' | 'tiles',
+) {
+  const sentence: PracticeSentence = { de: item.sentenceDe, zh: item.sentenceZh }
+  if (prefer === 'cloze') {
+    const cloze = buildCloze(item.sentenceDe, item.german)
+    if (cloze && (cloze.answer === item.german || transcribed(cloze.answer, item.german))) {
+      out.push({
+        kind: 'cloze',
+        itemId: item.id,
+        display: cloze.display,
+        answer: item.german,
+        hint: item.zh,
+        sentence,
+      })
+      return
+    }
+    prefer = 'write'
+  }
+  if (prefer === 'tiles') {
+    const tiles = buildSentenceTiles(item.sentenceDe)
+    if (tiles) {
+      out.push({
+        kind: 'tiles',
+        itemId: item.id,
+        tiles: tiles.tiles,
+        answer: tiles.answer,
+        sentence,
+      })
+      return
+    }
+    prefer = 'write'
+  }
+  out.push({
+    kind: 'write',
+    itemId: item.id,
+    promptZh: item.zh,
+    answer: item.german,
+    sentence,
+  })
+}
+
+/** 每词固定 1 理解 + 1 产出；整课轮换听/读与写/补缺/组句。不含计分「说」题。 */
+export function buildUnitPractice(unit: CourseUnit): CoursePracticeItem[] {
+  if (unit.kind !== 'words' || !unit.items) return []
+  const pool = itemsThroughUnit(unit.order)
+  const out: CoursePracticeItem[] = []
+  const wordItems = unit.items
+
+  wordItems.forEach((item, idx) => {
+    const comprehension: 'listen' | 'read' = idx % 2 === 0 ? 'listen' : 'read'
+    pushComprehension(out, item, pool, comprehension)
+
+    const cloze = buildCloze(item.sentenceDe, item.german)
+    const clozeOk = Boolean(
+      cloze && (cloze.answer === item.german || transcribed(cloze.answer, item.german)),
+    )
+    const tilesOk = canBuildTiles(item.sentenceDe) && !isSingleTokenUtterance(item.sentenceDe)
+    // 轮换产出：write → cloze(若可) → tiles(若可) → write…
+    const slot = idx % 3
+    let production: 'write' | 'cloze' | 'tiles' = 'write'
+    if (slot === 1 && clozeOk) production = 'cloze'
+    else if (slot === 2 && tilesOk) production = 'tiles'
+    else if (slot === 1 && tilesOk) production = 'tiles'
+    else if (slot === 2 && clozeOk) production = 'cloze'
+    pushProduction(out, item, production)
+  })
+
+  return shuffle(out)
 }
 
 /** 复习 / 错题：按 itemId 列表出题，同样只使用锁定句。 */
