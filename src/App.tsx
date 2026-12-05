@@ -13,6 +13,8 @@ import WriteList from './pages/WriteList'
 import Progress from './pages/Progress'
 import Settings from './pages/Settings'
 import ScenePlayer from './pages/ScenePlayer'
+import CoursePlayer from './pages/CoursePlayer'
+import CourseSession from './pages/CourseSession'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -60,6 +62,10 @@ export default function App() {
         <Route path="study" element={<Study />} />
         {/* 生活场景：对话课，沉浸全屏 */}
         <Route path="scene/:id" element={<ScenePlayer />} />
+        {/* A1 课程路径：单元 / 复习 / 错题 */}
+        <Route path="course/review" element={<CourseSession mode="review" />} />
+        <Route path="course/errors" element={<CourseSession mode="errors" />} />
+        <Route path="course/:unitId" element={<CoursePlayer />} />
         {/* 抄写：新建列表后、冷却开始前 */}
         <Route path="write/:id" element={<WriteList />} />
       </Routes>

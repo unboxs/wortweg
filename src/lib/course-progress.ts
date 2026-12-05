@@ -1,0 +1,291 @@
+/**
+ * 课程进度：顺序解锁、SRS 盒子、错题本。
+ * 使用独立 localStorage 键，不改 wortweg-storage。
+ */
+import type { CourseBox } from '../data/courses/types'
+import { A1_COURSE, A1_UNITS, findItemRef } from '../data/courses/a1-path'
+
+export const COURSE_PROGRESS_KEY = 'wortweg-course-progress'
+
+export interface CourseItemProgress {
+  box: CourseBox
+  dueAt: number
+  correctCount: number
+  wrongCount: number
+  lastResult: 'correct' | 'wrong' | null
+}
+
+export interface CourseErrorEntry {
+  itemId: string
+  unitId: string
+  unresolved: boolean
+  updatedAt: number
+  wrongCount: number
+}
+
+export interface CourseProgressState {
+  version: 1
+  courseId: 'a1-path'
+  /** 已完成练习的单元 id（按完成顺序） */
+  completedUnitIds: string[]
+  items: Record<string, CourseItemProgress>
+  errors: CourseErrorEntry[]
+  updatedAt: number
+}
+
+const BOX_INTERVAL_MS: Record<CourseBox, number> = {
+  1: 1 * 24 * 60 * 60 * 1000,
+  2: 3 * 24 * 60 * 60 * 1000,
+  3: 7 * 24 * 60 * 60 * 1000,
+  4: 14 * 24 * 60 * 60 * 1000,
+}
+
+export function emptyProgress(now = Date.now()): CourseProgressState {
+  return {
+    version: 1,
+    courseId: 'a1-path',
+    completedUnitIds: [],
+    items: {},
+    errors: [],
+    updatedAt: now,
+  }
+}
+
+export function loadCourseProgress(): CourseProgressState {
+  if (typeof localStorage === 'undefined') return emptyProgress()
+  try {
+    const raw = localStorage.getItem(COURSE_PROGRESS_KEY)
+    if (!raw) return emptyProgress()
+    const parsed = JSON.parse(raw) as CourseProgressState
+    if (parsed?.version !== 1 || parsed.courseId !== 'a1-path') return emptyProgress()
+    if (!Array.isArray(parsed.completedUnitIds) || typeof parsed.items !== 'object' || !parsed.items) {
+      return emptyProgress()
+    }
+    if (!Array.isArray(parsed.errors)) parsed.errors = []
+    return parsed
+  } catch {
+    return emptyProgress()
+  }
+}
+
+export function saveCourseProgress(state: CourseProgressState): void {
+  if (typeof localStorage === 'undefined') return
+  const next = { ...state, updatedAt: Date.now() }
+  localStorage.setItem(COURSE_PROGRESS_KEY, JSON.stringify(next))
+}
+
+export function completedCount(state: CourseProgressState): number {
+  return state.completedUnitIds.filter((id) => A1_COURSE.units.includes(id)).length
+}
+
+/** 单元是否已完成。 */
+export function isUnitCompleted(state: CourseProgressState, unitId: string): boolean {
+  return state.completedUnitIds.includes(unitId)
+}
+
+/**
+ * 顺序解锁：第一课永远可开；第 N 课需完成第 N-1 课。
+ * 返回 true 表示可进入。
+ */
+export function isUnitUnlocked(state: CourseProgressState, unitId: string): boolean {
+  const idx = A1_COURSE.units.indexOf(unitId)
+  if (idx < 0) return false
+  if (idx === 0) return true
+  const prev = A1_COURSE.units[idx - 1]
+  return isUnitCompleted(state, prev)
+}
+
+/** 当前应继续的课（第一个未完成且已解锁的单元）。 */
+export function currentUnitId(state: CourseProgressState): string | null {
+  for (const id of A1_COURSE.units) {
+    if (!isUnitCompleted(state, id) && isUnitUnlocked(state, id)) return id
+  }
+  return null
+}
+
+export function nextUnitId(unitId: string): string | null {
+  const idx = A1_COURSE.units.indexOf(unitId)
+  if (idx < 0 || idx >= A1_COURSE.units.length - 1) return null
+  return A1_COURSE.units[idx + 1]
+}
+
+function clampBox(n: number): CourseBox {
+  if (n <= 1) return 1
+  if (n === 2) return 2
+  if (n === 3) return 3
+  return 4
+}
+
+export function dueAfterBox(box: CourseBox, now = Date.now()): number {
+  return now + BOX_INTERVAL_MS[box]
+}
+
+/** 完成一课后：词条进入 box 1，due 一天后；不覆盖已有更高 box（复习留下的）。 */
+export function completeUnit(
+  state: CourseProgressState,
+  unitId: string,
+  now = Date.now()
+): CourseProgressState {
+  const unit = A1_UNITS.find((u) => u.id === unitId)
+  if (!unit) return state
+  if (!isUnitUnlocked(state, unitId)) return state
+
+  const items = { ...state.items }
+  for (const item of unit.items) {
+    const prev = items[item.id]
+    if (!prev) {
+      items[item.id] = {
+        box: 1,
+        dueAt: dueAfterBox(1, now),
+        correctCount: 0,
+        wrongCount: 0,
+        lastResult: null,
+      }
+    }
+  }
+
+  const completedUnitIds = state.completedUnitIds.includes(unitId)
+    ? state.completedUnitIds
+    : [...state.completedUnitIds, unitId]
+
+  return { ...state, items, completedUnitIds, updatedAt: now }
+}
+
+export function unresolvedErrors(state: CourseProgressState): CourseErrorEntry[] {
+  return state.errors.filter((e) => e.unresolved)
+}
+
+export function addError(
+  state: CourseProgressState,
+  itemId: string,
+  now = Date.now()
+): CourseProgressState {
+  const ref = findItemRef(itemId)
+  if (!ref) return state
+  const errors = state.errors.slice()
+  const idx = errors.findIndex((e) => e.itemId === itemId)
+  if (idx >= 0) {
+    const prev = errors[idx]
+    errors[idx] = {
+      ...prev,
+      unresolved: true,
+      updatedAt: now,
+      wrongCount: prev.wrongCount + 1,
+      unitId: ref.unit.id,
+    }
+  } else {
+    errors.push({
+      itemId,
+      unitId: ref.unit.id,
+      unresolved: true,
+      updatedAt: now,
+      wrongCount: 1,
+    })
+  }
+
+  const items = { ...state.items }
+  const prev = items[itemId]
+  items[itemId] = {
+    box: 1,
+    dueAt: now,
+    correctCount: prev?.correctCount ?? 0,
+    wrongCount: (prev?.wrongCount ?? 0) + 1,
+    lastResult: 'wrong',
+  }
+
+  return { ...state, errors, items, updatedAt: now }
+}
+
+/** 错题练对：标记 resolved，并按 SRS 提升一盒。 */
+export function resolveErrorCorrect(
+  state: CourseProgressState,
+  itemId: string,
+  now = Date.now()
+): CourseProgressState {
+  const errors = state.errors.map((e) =>
+    e.itemId === itemId ? { ...e, unresolved: false, updatedAt: now } : e
+  )
+  return recordReviewCorrect({ ...state, errors }, itemId, now)
+}
+
+/** 错题再错：保持 unresolved，降回 box 1。 */
+export function resolveErrorWrong(
+  state: CourseProgressState,
+  itemId: string,
+  now = Date.now()
+): CourseProgressState {
+  return addError(state, itemId, now)
+}
+
+export function recordReviewCorrect(
+  state: CourseProgressState,
+  itemId: string,
+  now = Date.now()
+): CourseProgressState {
+  const items = { ...state.items }
+  const prev = items[itemId]
+  const nextBox = clampBox((prev?.box ?? 1) + 1)
+  items[itemId] = {
+    box: nextBox,
+    dueAt: dueAfterBox(nextBox, now),
+    correctCount: (prev?.correctCount ?? 0) + 1,
+    wrongCount: prev?.wrongCount ?? 0,
+    lastResult: 'correct',
+  }
+  return { ...state, items, updatedAt: now }
+}
+
+export function recordReviewWrong(
+  state: CourseProgressState,
+  itemId: string,
+  now = Date.now()
+): CourseProgressState {
+  return addError(state, itemId, now)
+}
+
+export function dueItems(state: CourseProgressState, now = Date.now()): string[] {
+  const ids: string[] = []
+  for (const unitId of state.completedUnitIds) {
+    const unit = A1_UNITS.find((u) => u.id === unitId)
+    if (!unit) continue
+    for (const item of unit.items) {
+      const prog = state.items[item.id]
+      if (prog && prog.dueAt <= now) ids.push(item.id)
+    }
+  }
+  return ids
+}
+
+/** 刚学过的回顾：已完成单元的词条（不要求 due）。 */
+export function recentReviewItems(state: CourseProgressState, limit = 12): string[] {
+  const ids: string[] = []
+  for (const unitId of state.completedUnitIds) {
+    const unit = A1_UNITS.find((u) => u.id === unitId)
+    if (!unit) continue
+    for (const item of unit.items) ids.push(item.id)
+  }
+  return ids.slice(-limit)
+}
+
+export type CourseHomeCta =
+  | { kind: 'errors'; label: '先练错题'; count: number }
+  | { kind: 'due'; label: '今日复习'; count: number }
+  | { kind: 'recent'; label: '回顾刚才学过的' }
+  | { kind: 'start'; label: '开始第一课'; unitId: string }
+  | { kind: 'continue'; label: '继续学习'; unitId: string }
+  | { kind: 'done'; label: '全部完成' }
+
+export function homePrimaryCta(state: CourseProgressState, now = Date.now()): CourseHomeCta {
+  const errs = unresolvedErrors(state)
+  if (errs.length > 0) return { kind: 'errors', label: '先练错题', count: errs.length }
+  const due = dueItems(state, now)
+  if (due.length > 0) return { kind: 'due', label: '今日复习', count: due.length }
+  if (state.completedUnitIds.length > 0) {
+    return { kind: 'recent', label: '回顾刚才学过的' }
+  }
+  const first = A1_COURSE.units[0]
+  if (!isUnitCompleted(state, first)) return { kind: 'start', label: '开始第一课', unitId: first }
+  const cur = currentUnitId(state)
+  if (cur) return { kind: 'continue', label: '继续学习', unitId: cur }
+  return { kind: 'done', label: '全部完成' }
+}
