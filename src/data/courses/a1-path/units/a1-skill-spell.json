@@ -1,0 +1,9 @@
+{
+  "id": "a1-skill-spell",
+  "order": 9,
+  "title": "字母听写",
+  "hook": "用已经学过的词，听字母名字，把单词写下来。",
+  "tip": "听到的是德语字母名（be, ce, eff…），写出这个词。",
+  "recap": "你又练习了德语字母的读法。",
+  "kind": "skill-spell"
+}

@@ -5,6 +5,9 @@ import { A1_COURSE, unitById } from '../data/courses/a1-path'
 import type { CourseItem, CourseStep, CourseUnit } from '../data/courses/types'
 import { IpaLine } from '../components/IpaLine'
 import { ShadowRead } from '../components/ShadowRead'
+import MatchGame from '../components/MatchGame'
+import SpellDictation from '../components/SpellDictation'
+import NumberTrainer from '../components/NumberTrainer'
 import { useSpeech } from '../hooks/useSpeech'
 import { useStore } from '../store'
 import { transcribed } from '../lib/exercises'
@@ -20,6 +23,12 @@ import {
   buildUnitPractice,
   type CoursePracticeItem,
 } from '../lib/course-practice'
+import {
+  buildCourseSentenceDrills,
+  matchPairsFromCourse,
+  spellPoolFromCourse,
+  type CourseSentenceDrill,
+} from '../lib/course-pools'
 import { gradeCloze, gradeTileOrder } from '../lib/practice-games'
 import { capsuleChrome } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
@@ -53,11 +62,282 @@ export default function CoursePlayer() {
   const progress = loadCourseProgress()
   if (!unit) return <Navigate to="/study" replace />
   if (!isUnitUnlocked(progress, unit.id)) return <Navigate to="/study" replace />
-  return <CourseFlow unit={unit} />
+  if (unit.kind === 'words') return <WordsCourseFlow unit={unit} />
+  return <ActivityCourseFlow unit={unit} />
 }
 
-function CourseFlow({ unit }: { unit: CourseUnit }) {
+function finishAndSave(unitId: string) {
+  const next = completeUnit(loadCourseProgress(), unitId)
+  saveCourseProgress(next)
+  return next
+}
+
+function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
   const nav = useNavigate()
+  const [phase, setPhase] = useState<'cover' | 'activity' | 'recap'>('cover')
+  const progress = loadCourseProgress()
+
+  const markDone = () => {
+    finishAndSave(unit.id)
+    setPhase('recap')
+  }
+
+  if (phase === 'activity') {
+    if (unit.kind === 'scene' && unit.sceneId) {
+      return <Navigate to={`/scene/${unit.sceneId}?courseUnit=${encodeURIComponent(unit.id)}`} replace />
+    }
+    if (unit.kind === 'skill-spell') {
+      const pool = spellPoolFromCourse(progress.completedUnitIds)
+      return (
+        <SpellDictation
+          externalPool={pool}
+          maxItems={8}
+          onCourseComplete={markDone}
+          onExit={() => nav('/study')}
+        />
+      )
+    }
+    if (unit.kind === 'skill-numbers') {
+      return (
+        <NumberTrainer
+          maxTasks={8}
+          onCourseComplete={markDone}
+          onExit={() => nav('/study')}
+        />
+      )
+    }
+    if (unit.kind === 'practice-match') {
+      return (
+        <MatchGame
+          fixedEntries={matchPairsFromCourse(progress.completedUnitIds)}
+          onCourseComplete={markDone}
+          onExit={() => nav('/study')}
+        />
+      )
+    }
+    if (unit.kind === 'practice-sentences') {
+      return (
+        <CourseSentenceActivity
+          unit={unit}
+          completedUnitIds={progress.completedUnitIds}
+          onDone={markDone}
+          onExit={() => nav('/study')}
+        />
+      )
+    }
+  }
+
+  const next = nextUnitId(unit.id)
+  const after = loadCourseProgress()
+  const nextUnlocked = next ? isUnitUnlocked(after, next) : false
+
+  return (
+    <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
+      <header className="flex items-center justify-between gap-3 px-4 pt-3">
+        <button type="button" onClick={() => nav('/study')} className="rounded-lg p-1.5 text-zinc-400" aria-label="返回">
+          <X size={18} />
+        </button>
+        <div className="min-w-0 text-center">
+          <div className="truncate text-sm font-semibold">{unit.title}</div>
+          <div className="text-[11px] text-zinc-400">课程 · {A1_COURSE.title}</div>
+        </div>
+        <span className="w-8" />
+      </header>
+      <main className="flex flex-1 flex-col px-4 pb-8 pt-4">
+        {phase === 'cover' && (
+          <section className="card flex flex-1 flex-col justify-center p-6 text-center">
+            <BookOpen size={28} className="mx-auto text-amber-500 dark:text-amber-300" />
+            <h1 className="mt-4 text-2xl font-bold tracking-tight">{unit.title}</h1>
+            <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.hook}</p>
+            <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {A1_COURSE.units.length} 课</p>
+            <button
+              type="button"
+              className="btn btn-gold mt-8 self-center px-8"
+              onClick={() => {
+                unlockMobileSpeech()
+                setPhase('activity')
+              }}
+            >
+              {progress.completedUnitIds.includes(unit.id) ? '继续' : '开始'}
+            </button>
+          </section>
+        )}
+        {phase === 'recap' && (
+          <section className="card flex flex-1 flex-col p-6">
+            <h2 className="text-xl font-bold">本课完成</h2>
+            <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.recap}</p>
+            <p className="mt-3 text-xs leading-relaxed text-zinc-400">{unit.tip}</p>
+            <div className="mt-auto flex flex-col gap-2 pt-8">
+              {next && nextUnlocked && (
+                <Link to={`/course/${next}`} className="btn btn-gold w-full">
+                  下一课
+                </Link>
+              )}
+              <Link to="/study" className="btn btn-ghost w-full">
+                返回学习模式
+              </Link>
+            </div>
+          </section>
+        )}
+      </main>
+    </div>
+  )
+}
+
+function CourseSentenceActivity({
+  unit,
+  completedUnitIds,
+  onDone,
+  onExit,
+}: {
+  unit: CourseUnit
+  completedUnitIds: string[]
+  onDone: () => void
+  onExit: () => void
+}) {
+  const drills = useMemo(() => buildCourseSentenceDrills(completedUnitIds, 8), [completedUnitIds])
+  const [index, setIndex] = useState(0)
+  const [typed, setTyped] = useState('')
+  const [placed, setPlaced] = useState<number[]>([])
+  const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
+  const recordStudy = useStore((s) => s.recordStudy)
+  const { speak, stop } = useSpeech()
+
+  useEffect(() => {
+    setTyped('')
+    setPlaced([])
+    setStatus('idle')
+    stop()
+  }, [index, stop])
+
+  if (drills.length === 0) {
+    return (
+      <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col items-center justify-center gap-4 bg-zinc-50 px-4 text-center dark:bg-[#0c0c0e]">
+        <p className="text-sm text-zinc-500">学过的句子还不够做补缺/组句，先完成前面的词课吧。</p>
+        <button type="button" className="btn btn-gold" onClick={onDone}>
+          完成本课
+        </button>
+        <button type="button" className="btn btn-ghost" onClick={onExit}>
+          返回
+        </button>
+      </div>
+    )
+  }
+
+  const current = drills[index] as CourseSentenceDrill
+  const advance = () => {
+    if (index + 1 >= drills.length) onDone()
+    else setIndex((i) => i + 1)
+  }
+  const markWrong = () => {
+    setStatus('wrong')
+    const next = addError(loadCourseProgress(), current.itemId)
+    saveCourseProgress(next)
+  }
+  const markCorrect = () => {
+    setStatus('correct')
+    recordStudy(1)
+  }
+
+  return (
+    <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
+      <header className="flex items-center justify-between px-4 pt-3">
+        <button type="button" onClick={onExit} className="rounded-lg p-1.5 text-zinc-400" aria-label="返回">
+          <X size={18} />
+        </button>
+        <div className="text-sm font-semibold">{unit.title} · {index + 1}/{drills.length}</div>
+        <span className="w-8" />
+      </header>
+      <main className="flex flex-1 flex-col px-4 pb-8 pt-4">
+        <div className="card flex flex-1 flex-col p-5">
+          {current.kind === 'cloze' && (
+            <>
+              <p className="text-lg" lang="de">{current.display}</p>
+              <p className="mt-2 text-sm text-zinc-500">提示：{current.hint}</p>
+              <input
+                className="mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg dark:border-white/10 dark:bg-zinc-900"
+                lang="de"
+                autoCapitalize="off"
+                value={typed}
+                disabled={status !== 'idle'}
+                onChange={(e) => setTyped(e.target.value)}
+              />
+              {status === 'idle' && (
+                <button
+                  type="button"
+                  className="btn btn-gold mt-3 self-start"
+                  onClick={() => (gradeCloze(typed, current.answer) ? markCorrect() : markWrong())}
+                >
+                  提交
+                </button>
+              )}
+            </>
+          )}
+          {current.kind === 'tiles' && (
+            <>
+              <button type="button" className="btn btn-ghost mb-3 h-9 self-start" onClick={() => void speak(current.sentence.de)}>
+                <Volume2 size={14} /> 听原句
+              </button>
+              <div className="min-h-12 rounded-xl border border-dashed border-zinc-200 p-3 dark:border-white/10">
+                <div className="flex flex-wrap gap-2">
+                  {placed.map((ti, pi) => (
+                    <button key={pi} type="button" className="card px-3 py-2 text-sm" disabled={status !== 'idle'} onClick={() => setPlaced((prev) => prev.filter((_, j) => j !== pi))}>
+                      {current.tiles[ti]}
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {current.tiles.map((tile, ti) => (
+                  <button
+                    key={ti}
+                    type="button"
+                    disabled={placed.includes(ti) || status !== 'idle'}
+                    className="card px-3 py-2 text-sm disabled:opacity-30"
+                    onClick={() => {
+                      const next = [...placed, ti]
+                      setPlaced(next)
+                      if (next.length === current.answer.length) {
+                        const picked = next.map((i) => current.tiles[i])
+                        if (gradeTileOrder(picked, current.answer)) markCorrect()
+                        else markWrong()
+                      }
+                    }}
+                  >
+                    {tile}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+          {status === 'correct' && (
+            <div className="mt-auto pt-6">
+              <p className="font-medium text-emerald-600 dark:text-emerald-400">对了</p>
+              <button type="button" className="btn btn-gold mt-3" onClick={advance}>
+                下一题
+              </button>
+            </div>
+          )}
+          {status === 'wrong' && (
+            <div className="mt-auto pt-6">
+              <p className="font-medium text-red-500">
+                不对，正确答案是 {current.kind === 'cloze' ? current.answer : current.answer.join(' ')}
+              </p>
+              <p className="mt-1 text-sm text-zinc-500">已记入错题本，稍后会再练</p>
+              <button type="button" className="btn btn-gold mt-3" onClick={advance}>
+                下一题
+              </button>
+            </div>
+          )}
+        </div>
+      </main>
+    </div>
+  )
+}
+
+function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
+  const nav = useNavigate()
+  const items = unit.items ?? []
   const [step, setStep] = useState<CourseStep>('cover')
   const [teachIdx, setTeachIdx] = useState(0)
   const [practiceIdx, setPracticeIdx] = useState(0)
@@ -109,7 +389,7 @@ function CourseFlow({ unit }: { unit: CourseUnit }) {
     gestureSpeakDone.current = true
     setTeachIdx(0)
     go('teach')
-    const first = unit.items[0]
+    const first = items[0]
     if (first) void playText(first.sentenceDe, 'normal')
   }
 
@@ -206,15 +486,16 @@ function TeachPane({
   clearPlay: () => void
   onDone: () => void
 }) {
-  const item = unit.items[index]
+  const teachItems = unit.items ?? []
+  const item = teachItems[index]
   if (!item) return null
   const normal = chrome('normal')
   const slow = chrome('slow')
-  const last = index >= unit.items.length - 1
+  const last = index >= teachItems.length - 1
 
   return (
     <section className="flex flex-1 flex-col">
-      <p className="text-sm text-zinc-500 dark:text-zinc-400">认识这些词 · {index + 1} / {unit.items.length}</p>
+      <p className="text-sm text-zinc-500 dark:text-zinc-400">认识这些词 · {index + 1} / {teachItems.length}</p>
       <div className="card mt-4 flex flex-1 flex-col items-center justify-center p-6 text-center">
         <div className="text-3xl font-bold tracking-tight" lang="de">
           {item.german}
@@ -632,7 +913,7 @@ function RecapPane({
   const progress = loadCourseProgress()
   const nextUnlocked = next ? isUnitUnlocked(progress, next) : false
   const missItems = missed
-    .map((id) => unit.items.find((it) => it.id === id))
+    .map((id) => (unit.items ?? []).find((it) => it.id === id))
     .filter((x): x is CourseItem => Boolean(x))
 
   return (
@@ -642,7 +923,7 @@ function RecapPane({
         <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.recap}</p>
         <p className="mt-3 text-xs leading-relaxed text-zinc-400">{unit.tip}</p>
         <ul className="mt-5 space-y-1.5 text-sm">
-          {unit.items.map((it) => (
+          {(unit.items ?? []).map((it) => (
             <li key={it.id} className="flex justify-between gap-3">
               <span lang="de" className="font-medium">
                 {it.german}

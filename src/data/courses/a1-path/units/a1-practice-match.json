@@ -1,0 +1,9 @@
+{
+  "id": "a1-practice-match",
+  "order": 11,
+  "title": "连线",
+  "hook": "把刚学过的德语词和中文意思连起来。",
+  "tip": "左词右义，点选配对。",
+  "recap": "你复习了这些词的意思。",
+  "kind": "practice-match"
+}

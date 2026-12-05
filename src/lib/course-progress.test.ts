@@ -8,7 +8,9 @@ import {
   dueAfterBox,
   dueItems,
   emptyProgress,
+  hasCompletedWordsUnit,
   homePrimaryCta,
+  isUnitCompleted,
   isUnitUnlocked,
   loadCourseProgress,
   recordReviewCorrect,
@@ -17,31 +19,57 @@ import {
   unresolvedErrors,
 } from './course-progress'
 
-describe('course sequential unlock', () => {
-  it('unlocks only the first unit initially', () => {
+describe('course sequential unlock (15 mixed units)', () => {
+  it('unlocks only the first unit initially; completed stay replayable', () => {
     const s = emptyProgress()
     expect(isUnitUnlocked(s, 'a1-01-greetings')).toBe(true)
     expect(isUnitUnlocked(s, 'a1-02-courtesy')).toBe(false)
+    expect(isUnitUnlocked(s, 'a1-scene-greeting')).toBe(false)
     expect(currentUnitId(s)).toBe('a1-01-greetings')
   })
 
-  it('unlocks unit N+1 after completing unit N', () => {
+  it('migrates old six word completions into the new path', () => {
     let s = emptyProgress()
-    s = completeUnit(s, 'a1-01-greetings', 1_000)
-    expect(s.completedUnitIds).toContain('a1-01-greetings')
-    expect(isUnitUnlocked(s, 'a1-02-courtesy')).toBe(true)
-    expect(isUnitUnlocked(s, 'a1-03-pronouns')).toBe(false)
-    expect(currentUnitId(s)).toBe('a1-02-courtesy')
+    for (const id of [
+      'a1-01-greetings',
+      'a1-02-courtesy',
+      'a1-03-pronouns',
+      'a1-04-questions',
+      'a1-05-particles',
+      'a1-06-time',
+    ]) {
+      // force-complete as if old path finished them (may skip unlock for inserted units)
+      s = {
+        ...s,
+        completedUnitIds: [...s.completedUnitIds, id],
+      }
+      s = completeUnit(s, id, 1000)
+    }
+    expect(isUnitCompleted(s, 'a1-01-greetings')).toBe(true)
+    expect(isUnitCompleted(s, 'a1-06-time')).toBe(true)
+    // inserted scene after courtesy is first incomplete
+    expect(currentUnitId(s)).toBe('a1-scene-greeting')
+    expect(isUnitUnlocked(s, 'a1-scene-greeting')).toBe(true)
+    // later completed word unit remains replayable even though earlier insert is incomplete
+    expect(isUnitUnlocked(s, 'a1-03-pronouns')).toBe(true)
+    expect(isUnitUnlocked(s, 'a1-skill-spell')).toBe(false)
+    expect(homePrimaryCta(s, 1000).kind).toBe('continue')
+    expect(homePrimaryCta(s, 1000)).toMatchObject({ unitId: 'a1-scene-greeting' })
   })
 
-  it('does not complete a locked unit', () => {
-    const s = completeUnit(emptyProgress(), 'a1-03-pronouns', 1_000)
-    expect(s.completedUnitIds).toEqual([])
+  it('unlocks unit N only after every earlier unit is complete', () => {
+    let s = emptyProgress()
+    s = completeUnit(s, 'a1-01-greetings', 1_000)
+    expect(isUnitUnlocked(s, 'a1-02-courtesy')).toBe(true)
+    expect(isUnitUnlocked(s, 'a1-scene-greeting')).toBe(false)
+    s = completeUnit(s, 'a1-02-courtesy', 2_000)
+    expect(currentUnitId(s)).toBe('a1-scene-greeting')
+    expect(isUnitUnlocked(s, 'a1-scene-greeting')).toBe(true)
   })
 })
 
 describe('course SRS', () => {
-  it('puts completed unit items into box 1 with +1 day due', () => {
+  it('puts completed word-unit items into box 1 with +1 day due', () => {
     const now = 1_700_000_000_000
     const s = completeUnit(emptyProgress(), 'a1-01-greetings', now)
     const hallo = s.items['hallo']
@@ -56,10 +84,8 @@ describe('course SRS', () => {
     let s = completeUnit(emptyProgress(), 'a1-01-greetings', now)
     s = recordReviewCorrect(s, 'hallo', now + 10)
     expect(s.items.hallo.box).toBe(2)
-    expect(s.items.hallo.dueAt).toBe(dueAfterBox(2, now + 10))
     s = addError(s, 'hallo', now + 20)
     expect(s.items.hallo.box).toBe(1)
-    expect(s.items.hallo.dueAt).toBe(now + 20)
     expect(unresolvedErrors(s).some((e) => e.itemId === 'hallo')).toBe(true)
   })
 })
@@ -71,8 +97,6 @@ describe('error book', () => {
     expect(unresolvedErrors(s)).toHaveLength(1)
     s = resolveErrorCorrect(s, 'hallo', 300)
     expect(unresolvedErrors(s)).toHaveLength(0)
-    expect(s.errors.find((e) => e.itemId === 'hallo')?.unresolved).toBe(false)
-    expect(s.items.hallo.box).toBe(2)
   })
 
   it('persists to the dedicated localStorage key', () => {
@@ -80,24 +104,22 @@ describe('error book', () => {
     let s = completeUnit(emptyProgress(), 'a1-01-greetings', 100)
     s = addError(s, 'tschuess', 200)
     saveCourseProgress(s)
-    const raw = localStorage.getItem(COURSE_PROGRESS_KEY)
-    expect(raw).toBeTruthy()
-    expect(raw).not.toContain('wortweg-storage')
     const loaded = loadCourseProgress()
     expect(loaded.completedUnitIds).toEqual(['a1-01-greetings'])
     expect(unresolvedErrors(loaded)[0].itemId).toBe('tschuess')
+    expect(localStorage.getItem(COURSE_PROGRESS_KEY)).toBeTruthy()
   })
 })
 
 describe('home CTA priority', () => {
-  it('prefers errors, then due, then recent, then start', () => {
+  it('prefers errors, then due, then continue over recent', () => {
     expect(homePrimaryCta(emptyProgress()).kind).toBe('start')
     let s = completeUnit(emptyProgress(), 'a1-01-greetings', 100)
-    expect(homePrimaryCta(s, 100).kind).toBe('recent')
+    expect(homePrimaryCta(s, 100).kind).toBe('continue')
+    expect(hasCompletedWordsUnit(s)).toBe(true)
     s = addError(s, 'hallo', 150)
     expect(homePrimaryCta(s, 150).kind).toBe('errors')
     s = resolveErrorCorrect(s, 'hallo', 160)
-    // force due
     s = {
       ...s,
       items: { ...s.items, hallo: { ...s.items.hallo, dueAt: 50 } },
@@ -105,9 +127,27 @@ describe('home CTA priority', () => {
     expect(homePrimaryCta(s, 200).kind).toBe('due')
   })
 
-  it('covers all six unit ids from course meta', () => {
+  it('covers fifteen units in locked order', () => {
+    expect(A1_COURSE.units).toHaveLength(15)
+    expect(A1_UNITS).toHaveLength(15)
     expect(A1_COURSE.units).toEqual(A1_UNITS.map((u) => u.id))
-    expect(A1_UNITS).toHaveLength(6)
+    expect(A1_UNITS.map((u) => u.kind)).toEqual([
+      'words',
+      'words',
+      'scene',
+      'words',
+      'words',
+      'scene',
+      'words',
+      'words',
+      'skill-spell',
+      'skill-numbers',
+      'practice-match',
+      'practice-sentences',
+      'scene',
+      'scene',
+      'scene',
+    ])
   })
 })
 

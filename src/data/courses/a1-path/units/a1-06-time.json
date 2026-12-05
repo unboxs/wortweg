@@ -1,18 +1,67 @@
 {
   "id": "a1-06-time",
-  "order": 6,
+  "order": 8,
   "title": "今天和明天",
   "hook": "约时间、说计划，先把今天、明天这些词用起来。",
   "tip": "小写 morgen 在这里表示“明天”；der Morgen 才是“早上”，这一课先学时间副词。Gestern war ich hier. 里的 war 只是句子需要的形式，这一课不单独考这个词。",
   "recap": "你现在可以说今天、明天、昨天、现在，也可以说总是、经常、有时候、从不。",
+  "kind": "words",
   "items": [
-    { "id": "heute", "german": "heute", "zh": "今天", "sentenceDe": "Heute bin ich hier.", "sentenceZh": "今天我在这里。" },
-    { "id": "morgen", "german": "morgen", "zh": "明天", "sentenceDe": "Morgen bin ich hier.", "sentenceZh": "明天我在这里。" },
-    { "id": "gestern", "german": "gestern", "zh": "昨天", "sentenceDe": "Gestern war ich hier.", "sentenceZh": "昨天我在这里。" },
-    { "id": "jetzt", "german": "jetzt", "zh": "现在", "sentenceDe": "Ich bin jetzt hier.", "sentenceZh": "我现在在这里。" },
-    { "id": "immer", "german": "immer", "zh": "总是", "sentenceDe": "Ich bin immer hier.", "sentenceZh": "我总是在这里。" },
-    { "id": "oft", "german": "oft", "zh": "经常", "sentenceDe": "Ich bin oft hier.", "sentenceZh": "我经常在这里。" },
-    { "id": "manchmal", "german": "manchmal", "zh": "有时候", "sentenceDe": "Ich bin manchmal hier.", "sentenceZh": "我有时候在这里。" },
-    { "id": "nie", "german": "nie", "zh": "从不", "sentenceDe": "Ich bin nie dort.", "sentenceZh": "我从不在那边。" }
+    {
+      "id": "heute",
+      "german": "heute",
+      "zh": "今天",
+      "sentenceDe": "Heute bin ich hier.",
+      "sentenceZh": "今天我在这里。"
+    },
+    {
+      "id": "morgen",
+      "german": "morgen",
+      "zh": "明天",
+      "sentenceDe": "Morgen bin ich hier.",
+      "sentenceZh": "明天我在这里。"
+    },
+    {
+      "id": "gestern",
+      "german": "gestern",
+      "zh": "昨天",
+      "sentenceDe": "Gestern war ich hier.",
+      "sentenceZh": "昨天我在这里。"
+    },
+    {
+      "id": "jetzt",
+      "german": "jetzt",
+      "zh": "现在",
+      "sentenceDe": "Ich bin jetzt hier.",
+      "sentenceZh": "我现在在这里。"
+    },
+    {
+      "id": "immer",
+      "german": "immer",
+      "zh": "总是",
+      "sentenceDe": "Ich bin immer hier.",
+      "sentenceZh": "我总是在这里。"
+    },
+    {
+      "id": "oft",
+      "german": "oft",
+      "zh": "经常",
+      "sentenceDe": "Ich bin oft hier.",
+      "sentenceZh": "我经常在这里。"
+    },
+    {
+      "id": "manchmal",
+      "german": "manchmal",
+      "zh": "有时候",
+      "sentenceDe": "Ich bin manchmal hier.",
+      "sentenceZh": "我有时候在这里。"
+    },
+    {
+      "id": "nie",
+      "german": "nie",
+      "zh": "从不",
+      "sentenceDe": "Ich bin nie dort.",
+      "sentenceZh": "我从不在那边。"
+    }
   ]
 }

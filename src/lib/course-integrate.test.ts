@@ -1,0 +1,70 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { describe, expect, it } from 'vitest'
+import { A1_UNITS, itemsFromCompletedWords } from '../data/courses/a1-path'
+import {
+  buildCourseSentenceDrills,
+  matchPairsFromCourse,
+  spellPoolFromCourse,
+} from './course-pools'
+import { emptyProgress, completeUnit, currentUnitId } from './course-progress'
+
+const root = join(import.meta.dirname, '../..')
+
+describe('course skill pools from completed words only', () => {
+  it('returns empty pools before any words unit is done', () => {
+    expect(spellPoolFromCourse([])).toEqual([])
+    expect(matchPairsFromCourse([])).toEqual([])
+    expect(buildCourseSentenceDrills([])).toEqual([])
+  })
+
+  it('draws only from completed words units', () => {
+    const completed = ['a1-01-greetings', 'a1-02-courtesy']
+    const items = itemsFromCompletedWords(completed)
+    expect(items.every((it) => completed.some((id) => A1_UNITS.find((u) => u.id === id)!.items!.some((x) => x.id === it.id)))).toBe(true)
+    const pairs = matchPairsFromCourse(completed)
+    expect(pairs.length).toBe(items.length)
+    expect(pairs.every((p) => items.some((it) => it.german === p.german && it.zh === p.zh))).toBe(true)
+    const drills = buildCourseSentenceDrills(completed, 8)
+    for (const d of drills) {
+      expect(items.some((it) => it.sentenceDe === d.sentence.de)).toBe(true)
+    }
+  })
+})
+
+describe('study homepage no longer lists standalone tool cards', () => {
+  it('Study.tsx home copy drops old entry titles as cards', () => {
+    const src = readFileSync(join(root, 'src/pages/Study.tsx'), 'utf8')
+    // standalone card titles removed from home JSX
+    expect(src).not.toContain('温习已掌握的词')
+    expect(src).not.toContain('生活场景')
+    expect(src).toContain('CourseHomeCard')
+    expect(src).toContain('我的牌组')
+    expect(src).toContain('已完成 {done} / 15 课')
+    // old home buttons for tools should not remain as card titles
+    expect(src.includes('<MapPin')).toBe(false)
+    expect(src.includes("setMode('match')")).toBe(false)
+    expect(src.includes('温习已掌握的词')).toBe(false)
+  })
+})
+
+describe('migration current unit', () => {
+  it('points at first incomplete after old word completions', () => {
+    let s = emptyProgress()
+    s = {
+      ...s,
+      completedUnitIds: [
+        'a1-01-greetings',
+        'a1-02-courtesy',
+        'a1-03-pronouns',
+        'a1-04-questions',
+        'a1-05-particles',
+        'a1-06-time',
+      ],
+    }
+    expect(currentUnitId(s)).toBe('a1-scene-greeting')
+    s = completeUnit(s, 'a1-scene-greeting', 1)
+    // next incomplete after scene-greeting in path is already completed (pronouns), so skip to first incomplete
+    expect(currentUnitId(s)).toBe('a1-scene-directions')
+  })
+})

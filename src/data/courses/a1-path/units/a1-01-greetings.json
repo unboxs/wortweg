@@ -5,14 +5,63 @@
   "hook": "你刚开始学德语，先学会一天里最常用的问候和道别。",
   "tip": "早上用 Guten Morgen，白天用 Guten Tag，晚上见面用 Guten Abend，睡前用 Gute Nacht。和同学、朋友之间用 Hallo 和 Tschüss 就很自然。",
   "recap": "你现在可以用德语打招呼，也可以说再见。",
+  "kind": "words",
   "items": [
-    { "id": "hallo", "german": "Hallo", "zh": "你好", "sentenceDe": "Hallo!", "sentenceZh": "你好！" },
-    { "id": "guten-morgen", "german": "Guten Morgen", "zh": "早上好", "sentenceDe": "Guten Morgen!", "sentenceZh": "早上好！" },
-    { "id": "guten-tag", "german": "Guten Tag", "zh": "你好（日间通用）", "sentenceDe": "Guten Tag!", "sentenceZh": "你好！" },
-    { "id": "guten-abend", "german": "Guten Abend", "zh": "晚上好", "sentenceDe": "Guten Abend!", "sentenceZh": "晚上好！" },
-    { "id": "gute-nacht", "german": "Gute Nacht", "zh": "晚安", "sentenceDe": "Gute Nacht!", "sentenceZh": "晚安！" },
-    { "id": "tschuess", "german": "Tschüss", "zh": "再见（口语）", "sentenceDe": "Tschüss!", "sentenceZh": "再见！" },
-    { "id": "bis-bald", "german": "Bis bald", "zh": "回头见", "sentenceDe": "Bis bald!", "sentenceZh": "回头见！" },
-    { "id": "bis-morgen", "german": "Bis morgen", "zh": "明天见", "sentenceDe": "Bis morgen!", "sentenceZh": "明天见！" }
+    {
+      "id": "hallo",
+      "german": "Hallo",
+      "zh": "你好",
+      "sentenceDe": "Hallo!",
+      "sentenceZh": "你好！"
+    },
+    {
+      "id": "guten-morgen",
+      "german": "Guten Morgen",
+      "zh": "早上好",
+      "sentenceDe": "Guten Morgen!",
+      "sentenceZh": "早上好！"
+    },
+    {
+      "id": "guten-tag",
+      "german": "Guten Tag",
+      "zh": "你好（日间通用）",
+      "sentenceDe": "Guten Tag!",
+      "sentenceZh": "你好！"
+    },
+    {
+      "id": "guten-abend",
+      "german": "Guten Abend",
+      "zh": "晚上好",
+      "sentenceDe": "Guten Abend!",
+      "sentenceZh": "晚上好！"
+    },
+    {
+      "id": "gute-nacht",
+      "german": "Gute Nacht",
+      "zh": "晚安",
+      "sentenceDe": "Gute Nacht!",
+      "sentenceZh": "晚安！"
+    },
+    {
+      "id": "tschuess",
+      "german": "Tschüss",
+      "zh": "再见（口语）",
+      "sentenceDe": "Tschüss!",
+      "sentenceZh": "再见！"
+    },
+    {
+      "id": "bis-bald",
+      "german": "Bis bald",
+      "zh": "回头见",
+      "sentenceDe": "Bis bald!",
+      "sentenceZh": "回头见！"
+    },
+    {
+      "id": "bis-morgen",
+      "german": "Bis morgen",
+      "zh": "明天见",
+      "sentenceDe": "Bis morgen!",
+      "sentenceZh": "明天见！"
+    }
   ]
 }

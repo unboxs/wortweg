@@ -113,41 +113,73 @@ const LOCKED_SNAPSHOT: Record<
 }
 
 describe('course schema locked snapshot', () => {
-  it('loads course title and six units', () => {
+  it('loads course title and fifteen units', () => {
     expect(A1_COURSE.id).toBe('a1-path')
     expect(A1_COURSE.title).toBe('A1 日常入门')
+    expect(A1_COURSE.description).toBe(
+      '从打招呼开始，按顺序完成每一课。词句、生活场景、听写和练习都在这条课程里；系统会复习你学过的内容，并记下错题让你巩固。',
+    )
     expect(A1_COURSE.units).toEqual([
       'a1-01-greetings',
       'a1-02-courtesy',
+      'a1-scene-greeting',
       'a1-03-pronouns',
       'a1-04-questions',
+      'a1-scene-directions',
       'a1-05-particles',
       'a1-06-time',
+      'a1-skill-spell',
+      'a1-skill-numbers',
+      'a1-practice-match',
+      'a1-practice-sentences',
+      'a1-scene-cafe',
+      'a1-scene-bakery',
+      'a1-scene-bus',
     ])
   })
 
-  it('matches locked German/Chinese for every unit file', () => {
-    for (const unit of A1_UNITS) {
+  it('matches locked German/Chinese for every words unit file', () => {
+    const words = A1_UNITS.filter((u) => u.kind === 'words')
+    expect(words).toHaveLength(6)
+    for (const unit of words) {
       const snap = LOCKED_SNAPSHOT[unit.id]
       expect(snap, unit.id).toBeTruthy()
+      expect(unit.kind).toBe('words')
       expect(unit.title).toBe(snap.title)
       expect(unit.hook).toBe(snap.hook)
       expect(unit.tip).toBe(snap.tip)
       expect(unit.recap).toBe(snap.recap)
-      expect(unit.items.map((i) => [i.id, i.german, i.zh, i.sentenceDe, i.sentenceZh])).toEqual(snap.items)
+      expect(unit.items!.map((i) => [i.id, i.german, i.zh, i.sentenceDe, i.sentenceZh])).toEqual(snap.items)
 
       const file = JSON.parse(
         readFileSync(join(root, `src/data/courses/a1-path/units/${unit.id}.json`), 'utf8')
       )
       expect(file.id).toBe(unit.id)
+      expect(file.kind).toBe('words')
       expect(file.items.map((i: { german: string }) => i.german)).toEqual(snap.items.map((x) => x[1]))
     }
   })
 
+  it('keeps locked Chinese for scene/skill/practice units', () => {
+    const greeting = A1_UNITS.find((u) => u.id === 'a1-scene-greeting')!
+    expect(greeting.kind).toBe('scene')
+    expect(greeting.sceneId).toBe('greeting')
+    expect(greeting.title).toBe('第一次打招呼')
+    expect(greeting.hook).toBe('你刚到德国，第一次和同学打招呼。')
+    expect(A1_UNITS.find((u) => u.id === 'a1-scene-directions')!.title).toBe('问路')
+    expect(A1_UNITS.find((u) => u.id === 'a1-skill-spell')!.title).toBe('字母听写')
+    expect(A1_UNITS.find((u) => u.id === 'a1-skill-numbers')!.title).toBe('数字训练')
+    expect(A1_UNITS.find((u) => u.id === 'a1-practice-match')!.title).toBe('连线')
+    expect(A1_UNITS.find((u) => u.id === 'a1-practice-sentences')!.title).toBe('句子补齐')
+    expect(A1_UNITS.find((u) => u.id === 'a1-scene-cafe')!.title).toBe('在咖啡馆')
+    expect(A1_UNITS.find((u) => u.id === 'a1-scene-bakery')!.title).toBe('在面包店')
+    expect(A1_UNITS.find((u) => u.id === 'a1-scene-bus')!.title).toBe('坐公交车')
+  })
+
   it('keeps sie / Sie case distinction', () => {
     const unit = A1_UNITS.find((u) => u.id === 'a1-03-pronouns')!
-    const sie = unit.items.find((i) => i.id === 'sie')!
-    const Sie = unit.items.find((i) => i.id === 'Sie')!
+    const sie = unit.items!.find((i) => i.id === 'sie')!
+    const Sie = unit.items!.find((i) => i.id === 'Sie')!
     expect(sie.german).toBe('sie')
     expect(sie.zh).toBe('她')
     expect(Sie.german).toBe('Sie')
@@ -157,7 +189,7 @@ describe('course schema locked snapshot', () => {
 
 describe('course practice from locked sentences only', () => {
   it('builds ~16 prompts using only locked German from unlocked pool', () => {
-    for (const unit of A1_UNITS) {
+    for (const unit of A1_UNITS.filter((u) => u.kind === 'words')) {
       const practice = buildUnitPractice(unit)
       expect(practice.length).toBeGreaterThanOrEqual(12)
       expect(practice.length).toBeLessThanOrEqual(16)

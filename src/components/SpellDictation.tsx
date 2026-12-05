@@ -26,10 +26,17 @@ export default function SpellDictation({
   onExit,
   initial,
   alreadyPlaying = false,
+  externalPool,
+  maxItems,
+  onCourseComplete,
 }: {
   onExit: () => void
   initial?: SpellQ | null
   alreadyPlaying?: boolean
+  /** 课程字母听写：只用课程已完成词课里的可拼写词 */
+  externalPool?: SpellQ[]
+  maxItems?: number
+  onCourseComplete?: () => void
 }) {
   const lists = useStore((s) => s.lists)
   const rate = useStore((s) => s.settings.rate)
@@ -41,12 +48,13 @@ export default function SpellDictation({
   const [length, setLength] = useState<SpellLengthFilter>('all')
   const masteredPool = useMemo(
     () =>
+      externalPool ??
       lists
         .flatMap((l) => l.entries)
         .filter((e) => e.mastered)
         .map(spellable)
         .filter((q): q is SpellQ => q !== null),
-    [lists],
+    [lists, externalPool],
   )
 
   const [q, setQ] = useState<SpellQ>(() => initial ?? pickSpellQuestion(masteredPool, 'all'))
@@ -59,6 +67,7 @@ export default function SpellDictation({
   const [revealed, setRevealed] = useState(false)
   const [score, setScore] = useState({ ok: 0, total: 0 })
   const playGen = useRef(0)
+  const finishedRef = useRef(false)
 
   const play = (word: string, slow = false) => {
     unlockMobileSpeech()
@@ -83,6 +92,13 @@ export default function SpellDictation({
   }
 
   const nextQ = (opts?: { autoPlay?: boolean }) => {
+    if (maxItems && score.total >= maxItems) {
+      if (onCourseComplete && !finishedRef.current) {
+        finishedRef.current = true
+        onCourseComplete()
+      }
+      return
+    }
     const nq = pickSpellQuestion(masteredPool, length)
     setQ(nq)
     setText('')
@@ -127,6 +143,22 @@ export default function SpellDictation({
 
   const normal = capsuleChrome(audioUi, 'normal', '重播字母拼写')
   const slow = capsuleChrome(audioUi, 'slow', '慢速重播')
+
+  if (onCourseComplete && masteredPool.length === 0) {
+    return (
+      <div ref={shellRef} className="drill-overlay">
+        <div className="mx-auto flex min-h-0 w-full max-w-2xl flex-1 flex-col items-center justify-center gap-4 text-center">
+          <p className="text-sm text-zinc-500 dark:text-zinc-400">学过的词里还没有适合字母听写的，先完成前面的词课吧。</p>
+          <button type="button" className="btn btn-gold" onClick={onCourseComplete}>
+            完成本课
+          </button>
+          <button type="button" className="btn btn-ghost" onClick={onExit}>
+            返回
+          </button>
+        </div>
+      </div>
+    )
+  }
 
   return (
     <div ref={shellRef} className="drill-overlay">
@@ -288,8 +320,22 @@ export default function SpellDictation({
                 整词发音
               </button>
               <button type="button" className="btn btn-gold h-10" onClick={() => nextQ()}>
-                下一题
+                {maxItems && score.total >= maxItems ? '完成本课' : '下一题'}
               </button>
+              {onCourseComplete && (
+                <button
+                  type="button"
+                  className="btn btn-ghost h-10"
+                  onClick={() => {
+                    if (!finishedRef.current) {
+                      finishedRef.current = true
+                      onCourseComplete()
+                    }
+                  }}
+                >
+                  完成本课
+                </button>
+              )}
             </div>
           </motion.div>
         )}

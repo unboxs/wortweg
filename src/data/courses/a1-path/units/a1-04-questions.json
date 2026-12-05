@@ -1,18 +1,67 @@
 {
   "id": "a1-04-questions",
-  "order": 4,
+  "order": 5,
   "title": "问一问",
   "hook": "想了解对方，先学会最常用的问句开头。",
   "tip": "问人用 wer，问事物用 was，问地点用 wo；问来处用 woher，问去向用 wohin。",
   "recap": "你现在可以问“谁、什么、在哪里、什么时候、为什么、怎样”。",
+  "kind": "words",
   "items": [
-    { "id": "wer", "german": "wer", "zh": "谁", "sentenceDe": "Wer bist du?", "sentenceZh": "你是谁？" },
-    { "id": "was", "german": "was", "zh": "什么", "sentenceDe": "Was ist das?", "sentenceZh": "这是什么？" },
-    { "id": "wo", "german": "wo", "zh": "在哪里", "sentenceDe": "Wo bist du?", "sentenceZh": "你在哪里？" },
-    { "id": "woher", "german": "woher", "zh": "从哪里来", "sentenceDe": "Woher kommst du?", "sentenceZh": "你从哪里来？" },
-    { "id": "wohin", "german": "wohin", "zh": "到哪里去", "sentenceDe": "Wohin gehst du?", "sentenceZh": "你去哪里？" },
-    { "id": "wann", "german": "wann", "zh": "什么时候", "sentenceDe": "Wann ist das?", "sentenceZh": "那是什么时候？" },
-    { "id": "warum", "german": "warum", "zh": "为什么", "sentenceDe": "Warum bist du hier?", "sentenceZh": "你为什么在这里？" },
-    { "id": "wie", "german": "wie", "zh": "怎样", "sentenceDe": "Wie heißt du?", "sentenceZh": "你叫什么名字？" }
+    {
+      "id": "wer",
+      "german": "wer",
+      "zh": "谁",
+      "sentenceDe": "Wer bist du?",
+      "sentenceZh": "你是谁？"
+    },
+    {
+      "id": "was",
+      "german": "was",
+      "zh": "什么",
+      "sentenceDe": "Was ist das?",
+      "sentenceZh": "这是什么？"
+    },
+    {
+      "id": "wo",
+      "german": "wo",
+      "zh": "在哪里",
+      "sentenceDe": "Wo bist du?",
+      "sentenceZh": "你在哪里？"
+    },
+    {
+      "id": "woher",
+      "german": "woher",
+      "zh": "从哪里来",
+      "sentenceDe": "Woher kommst du?",
+      "sentenceZh": "你从哪里来？"
+    },
+    {
+      "id": "wohin",
+      "german": "wohin",
+      "zh": "到哪里去",
+      "sentenceDe": "Wohin gehst du?",
+      "sentenceZh": "你去哪里？"
+    },
+    {
+      "id": "wann",
+      "german": "wann",
+      "zh": "什么时候",
+      "sentenceDe": "Wann ist das?",
+      "sentenceZh": "那是什么时候？"
+    },
+    {
+      "id": "warum",
+      "german": "warum",
+      "zh": "为什么",
+      "sentenceDe": "Warum bist du hier?",
+      "sentenceZh": "你为什么在这里？"
+    },
+    {
+      "id": "wie",
+      "german": "wie",
+      "zh": "怎样",
+      "sentenceDe": "Wie heißt du?",
+      "sentenceZh": "你叫什么名字？"
+    }
   ]
 }

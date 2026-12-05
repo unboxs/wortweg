@@ -5,6 +5,7 @@ import { A1_COURSE, findItemRef } from '../data/courses/a1-path'
 import { ShadowRead } from '../components/ShadowRead'
 import { useSpeech } from '../hooks/useSpeech'
 import { useStore } from '../store'
+import { shuffle } from '../lib/exercises'
 import { transcribed } from '../lib/exercises'
 import {
   dueItems,
@@ -26,6 +27,12 @@ type Mode = 'review' | 'errors'
 export default function CourseSession({ mode }: { mode: Mode }) {
   const nav = useNavigate()
   const progress = loadCourseProgress()
+  const lists = useStore((s) => s.lists)
+  const mastered = useMemo(
+    () => lists.flatMap((l) => l.entries).filter((e) => e.mastered),
+    [lists],
+  )
+
   const itemIds = useMemo(() => {
     if (mode === 'errors') return unresolvedErrors(progress).map((e) => e.itemId)
     const due = dueItems(progress)
@@ -33,7 +40,27 @@ export default function CourseSession({ mode }: { mode: Mode }) {
     return recentReviewItems(progress, 12)
   }, [mode])
 
-  const items = useMemo(() => buildItemsPractice(itemIds), [itemIds])
+  const items = useMemo(() => {
+    const courseItems = buildItemsPractice(itemIds)
+    if (mode === 'errors') return courseItems
+    // 温习已掌握的词：并入复习池（最多 6 个），用读选中文
+    const extra = shuffle(mastered)
+      .slice(0, 6)
+      .map((e) => {
+        const options = shuffle(
+          [e.zh, ...mastered.map((m) => m.zh).filter((z) => z !== e.zh)].slice(0, 4),
+        )
+        return {
+          kind: 'read' as const,
+          itemId: `mastered:${e.german}`,
+          promptText: e.german,
+          options: options.length >= 2 ? options : [e.zh, '（无干扰）'],
+          answerZh: e.zh,
+          sentence: { de: e.german, zh: e.zh },
+        }
+      })
+    return shuffle([...courseItems, ...extra])
+  }, [itemIds, mastered, mode])
   const [index, setIndex] = useState(0)
   const [typed, setTyped] = useState('')
   const [placed, setPlaced] = useState<number[]>([])
@@ -106,6 +133,10 @@ export default function CourseSession({ mode }: { mode: Mode }) {
 
   const applyResult = (ok: boolean) => {
     const id = current.itemId
+    if (id.startsWith('mastered:')) {
+      if (ok) recordStudy(1)
+      return
+    }
     if (mode === 'errors') {
       const next = ok ? resolveErrorCorrect(loadCourseProgress(), id) : resolveErrorWrong(loadCourseProgress(), id)
       saveCourseProgress(next)

@@ -84,15 +84,16 @@ export function isUnitCompleted(state: CourseProgressState, unitId: string): boo
 }
 
 /**
- * 顺序解锁：第一课永远可开；第 N 课需完成第 N-1 课。
- * 返回 true 表示可进入。
+ * 可进入：已完成课可重玩；未完成课仅当更早的每一课都已完成。
  */
 export function isUnitUnlocked(state: CourseProgressState, unitId: string): boolean {
   const idx = A1_COURSE.units.indexOf(unitId)
   if (idx < 0) return false
-  if (idx === 0) return true
-  const prev = A1_COURSE.units[idx - 1]
-  return isUnitCompleted(state, prev)
+  if (isUnitCompleted(state, unitId)) return true
+  for (let i = 0; i < idx; i++) {
+    if (!isUnitCompleted(state, A1_COURSE.units[i])) return false
+  }
+  return true
 }
 
 /** 当前应继续的课（第一个未完成且已解锁的单元）。 */
@@ -120,7 +121,7 @@ export function dueAfterBox(box: CourseBox, now = Date.now()): number {
   return now + BOX_INTERVAL_MS[box]
 }
 
-/** 完成一课后：词条进入 box 1，due 一天后；不覆盖已有更高 box（复习留下的）。 */
+/** 完成一课后：词课词条进入 box 1，due 一天后；不覆盖已有更高 box。 */
 export function completeUnit(
   state: CourseProgressState,
   unitId: string,
@@ -128,18 +129,21 @@ export function completeUnit(
 ): CourseProgressState {
   const unit = A1_UNITS.find((u) => u.id === unitId)
   if (!unit) return state
-  if (!isUnitUnlocked(state, unitId)) return state
+  // 允许完成当前可学课；已完成课重玩时 idempotent
+  if (!isUnitUnlocked(state, unitId) && !isUnitCompleted(state, unitId)) return state
 
   const items = { ...state.items }
-  for (const item of unit.items) {
-    const prev = items[item.id]
-    if (!prev) {
-      items[item.id] = {
-        box: 1,
-        dueAt: dueAfterBox(1, now),
-        correctCount: 0,
-        wrongCount: 0,
-        lastResult: null,
+  if (unit.kind === 'words') {
+    for (const item of unit.items ?? []) {
+      const prev = items[item.id]
+      if (!prev) {
+        items[item.id] = {
+          box: 1,
+          dueAt: dueAfterBox(1, now),
+          correctCount: 0,
+          wrongCount: 0,
+          lastResult: null,
+        }
       }
     }
   }
@@ -248,7 +252,7 @@ export function dueItems(state: CourseProgressState, now = Date.now()): string[]
   for (const unitId of state.completedUnitIds) {
     const unit = A1_UNITS.find((u) => u.id === unitId)
     if (!unit) continue
-    for (const item of unit.items) {
+    for (const item of unit.items ?? []) {
       const prog = state.items[item.id]
       if (prog && prog.dueAt <= now) ids.push(item.id)
     }
@@ -262,7 +266,7 @@ export function recentReviewItems(state: CourseProgressState, limit = 12): strin
   for (const unitId of state.completedUnitIds) {
     const unit = A1_UNITS.find((u) => u.id === unitId)
     if (!unit) continue
-    for (const item of unit.items) ids.push(item.id)
+    for (const item of unit.items ?? []) ids.push(item.id)
   }
   return ids.slice(-limit)
 }
@@ -280,12 +284,19 @@ export function homePrimaryCta(state: CourseProgressState, now = Date.now()): Co
   if (errs.length > 0) return { kind: 'errors', label: '先练错题', count: errs.length }
   const due = dueItems(state, now)
   if (due.length > 0) return { kind: 'due', label: '今日复习', count: due.length }
-  if (state.completedUnitIds.length > 0) {
+  const cur = currentUnitId(state)
+  if (cur) {
+    const anyDone = state.completedUnitIds.some((id) => A1_COURSE.units.includes(id))
+    if (!anyDone) return { kind: 'start', label: '开始第一课', unitId: cur }
+    return { kind: 'continue', label: '继续学习', unitId: cur }
+  }
+  if (state.completedUnitIds.some((id) => A1_UNITS.find((u) => u.id === id)?.kind === 'words')) {
     return { kind: 'recent', label: '回顾刚才学过的' }
   }
-  const first = A1_COURSE.units[0]
-  if (!isUnitCompleted(state, first)) return { kind: 'start', label: '开始第一课', unitId: first }
-  const cur = currentUnitId(state)
-  if (cur) return { kind: 'continue', label: '继续学习', unitId: cur }
   return { kind: 'done', label: '全部完成' }
+}
+
+/** 是否至少完成过一课词课（回顾次要入口用）。 */
+export function hasCompletedWordsUnit(state: CourseProgressState): boolean {
+  return A1_UNITS.some((u) => u.kind === 'words' && state.completedUnitIds.includes(u.id))
 }

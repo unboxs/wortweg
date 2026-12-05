@@ -20,7 +20,6 @@ import { listNotes } from '../lib/apkg/storage'
 import { noteToSeed } from '../lib/apkg/seed'
 import type { StoredNote } from '../lib/apkg/types'
 import { BANK } from '../data/bank'
-import { SCENES } from '../data/scenes'
 import { A1_COURSE, A1_UNITS } from '../data/courses/a1-path'
 import {
   completedCount,
@@ -30,6 +29,7 @@ import {
   isUnitUnlocked,
   loadCourseProgress,
   unresolvedErrors,
+  hasCompletedWordsUnit,
 } from '../lib/course-progress'
 import { DeckImage, ExampleList, GrammarLine } from '../components/ImportedBits'
 import { IpaLine } from '../components/IpaLine'
@@ -438,159 +438,14 @@ export default function Study() {
 
           <CourseHomeCard />
 
-          <button
-            onClick={startReview}
-            disabled={mastered.length === 0}
-            className="card block w-full border-amber-400/40 bg-gradient-to-br from-amber-50 to-white p-5 text-left transition hover:border-amber-400 disabled:opacity-40 dark:border-amber-400/25 dark:from-amber-400/10 dark:to-zinc-900/60"
-          >
-            <div className="flex items-center gap-2 font-semibold">
-              <Gem size={16} className="text-amber-500 dark:text-amber-300" /> 温习已掌握的词
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              随机抽 25 个已入册的词做多题型练习 —— 只巩固，不测验。已掌握 {mastered.length} 词。
-            </p>
-          </button>
+          <MyDecksCourseEntries
+            decks={importedDecks}
+            ready={decksReady && notesReady}
+            onOpen={(deckId) => startImported(deckId)}
+          />
 
-          <div className="card p-5">
-            <div className="flex items-center gap-2 font-semibold">
-              <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> 探索词库
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              精听一个主题里你还没学过的词，配合抄写、冠词、听写等题型；读完可一键建成下一份 Headlist。
-            </p>
-            <div className="mt-4">
-              <BankCategoryGroups
-                categories={BANK}
-                onSelect={(c) => startExplore(c.id)}
-                countFor={(c) => {
-                  const fresh = c.entries.filter((e) => !used.has(normalizeDe(e.german))).length
-                  return { label: fresh === 0 ? '✓' : String(fresh), disabled: fresh === 0 }
-                }}
-                searchPlaceholder="搜索主题或词条…"
-              />
-            </div>
-            {importedDecks.length > 0 && (
-              <div className="mt-4 border-t border-zinc-100 pt-4 dark:border-white/5">
-                <div className="mb-2 text-xs font-medium text-amber-600 dark:text-amber-300">已导入</div>
-                <div className="flex flex-wrap gap-1.5">
-                  {importedDecks.map((deck) => (
-                    <button
-                      key={deck.id}
-                      onClick={() => startImported(deck.id)}
-                      disabled={!notesReady}
-                      className="chip border border-zinc-200 text-zinc-600 hover:border-amber-400/60 hover:text-amber-600 disabled:opacity-40 dark:border-white/10 dark:text-zinc-300 dark:hover:text-amber-300"
-                    >
-                      {deck.name}
-                      {deck.level && <span className="opacity-70">{deck.level}</span>}
-                      <span className="tabular-nums opacity-50">{deck.noteCount}</span>
-                    </button>
-                  ))}
-                </div>
-                <p className="mt-2 text-[11px] leading-relaxed text-zinc-400">这些词来自你本机导入的牌组，和内置词库分开。有原声就播放牌组里的音频。</p>
-              </div>
-            )}
-          </div>
-
-          <section className="card w-full p-5">
-            <div className="flex items-center gap-2 font-semibold">
-              <MapPin size={16} className="text-amber-500 dark:text-amber-300" /> 生活场景
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              把词句放进正在发生的小事里听、跟读、再练。现有词库和练习入口都还在。
-            </p>
-            <div className="mt-4 grid gap-2 sm:grid-cols-2">
-              {SCENES.map((scene) => (
-                <Link
-                  key={scene.id}
-                  to={`/scene/${scene.id}`}
-                  className="card block w-full p-3 text-left transition hover:border-amber-400/60"
-                >
-                  <div className="text-sm font-semibold">{scene.title}</div>
-                  <p className="mt-1 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">{scene.hook}</p>
-                </Link>
-              ))}
-            </div>
-          </section>
-
-          <button onClick={() => setMode('match')} className="card block w-full p-5 text-left transition hover:border-amber-400/60">
-            <div className="flex items-center gap-2 font-semibold">
-              <Link2 size={16} className="text-amber-500 dark:text-amber-300" /> 连线
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              左词右义点选配对，一轮 5–8 对（词少也可以更少）。可选已掌握的词、词库主题、已导入牌组或正在抄写的 Headlist。
-            </p>
-          </button>
-
-          <div className="card w-full p-5">
-            <div className="flex items-center gap-2 font-semibold">
-              <TextCursorInput size={16} className="text-amber-500 dark:text-amber-300" /> 句子补齐
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              用当前词源里的例句练习。没有例句的词会跳过，不会凭空造句。
-            </p>
-            <div className="mt-4 grid grid-cols-2 gap-2">
-              <button
-                onClick={() => setMode('cloze')}
-                className="card block w-full p-3 text-left transition hover:border-amber-400/60"
-              >
-                <div className="flex items-center gap-1.5 text-sm font-semibold">
-                  <TextCursorInput size={14} className="text-amber-500 dark:text-amber-300" /> 补缺
-                </div>
-                <p className="mt-1 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">看例句，把空出来的词填上。</p>
-              </button>
-              <button
-                onClick={() => setMode('listen')}
-                className="card block w-full p-3 text-left transition hover:border-amber-400/60"
-              >
-                <div className="flex items-center gap-1.5 text-sm font-semibold">
-                  <ListOrdered size={14} className="text-amber-500 dark:text-amber-300" /> 组句
-                </div>
-                <p className="mt-1 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">听例句，按顺序点回散落的单词。</p>
-              </button>
-            </div>
-          </div>
-
-          <button
-            onClick={() => {
-              unlockMobileSpeech()
-              const masteredPool = mastered.map(spellable).filter((q): q is SpellQ => q !== null)
-              const q = pickSpellQuestion(masteredPool)
-              const { rate, voiceURI } = useStore.getState().settings
-              void speakSequence(toSpelling(q.word), { rate, voiceURI, gapMs: 450 })
-              setSpellBoot({ q, alreadyPlaying: true })
-              setMode('spell')
-            }}
-            className="card block w-full p-5 text-left transition hover:border-amber-400/60"
-          >
-            <div className="flex items-center gap-2 font-semibold">
-              <Keyboard size={16} className="text-amber-500 dark:text-amber-300" /> 字母听写
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              播放单词的逐字母拼写（be, ce, eff, jot…），写下听到的词 —— 练德语字母名。词源优先用你已掌握的词。
-            </p>
-          </button>
-
-          <button
-            onClick={() => {
-              unlockMobileSpeech()
-              const n = Math.floor(Math.random() * 21)
-              void speak(numberToGerman(n))
-              setNumberBoot({ n, rangeId: 'basic', alreadyPlaying: true })
-              setMode('numbers')
-            }}
-            className="card block w-full p-5 text-left transition hover:border-amber-400/60"
-          >
-            <div className="flex items-center gap-2 font-semibold">
-              <Hash size={16} className="text-amber-500 dark:text-amber-300" /> 数字训练
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              听音辨数 · 看数写词 · 数字串听力（电话号码式）· 数字表 · 0–9999 任意数字合成发音。
-            </p>
-          </button>
-
-          <p className="px-2 text-center text-[11px] leading-relaxed text-zinc-400 dark:text-zinc-600">
-            教学模式可以听，也可以跟读。列表在冷却、还不能蒸馏时，这里练过的词计入今日目标。
-            冷却中的那一份列表仍然不在这里出现，避免把刚抄的词提前复习掉。
+          <p className="px-1 text-center text-[11px] leading-relaxed text-zinc-400">
+            列表在冷却、还不能蒸馏时，这里练过的词计入今日目标。冷却中的列表不在这里出现。
           </p>
         </motion.div>
       </div>
@@ -837,6 +692,47 @@ export default function Study() {
 }
 
 
+
+function MyDecksCourseEntries({
+  decks,
+  ready,
+  onOpen,
+}: {
+  decks: { id: string; name: string; level?: string; noteCount: number }[]
+  ready: boolean
+  onOpen: (deckId: string) => void
+}) {
+  if (!decks.length) return null
+  return (
+    <section className="card w-full p-5">
+      <div className="flex items-center gap-2 font-semibold">
+        <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> 我的牌组
+      </div>
+      <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
+        已导入的 Anki 牌组也是课程的一部分：点进去用原声卡片精听，再练几题。
+      </p>
+      <ul className="mt-3 space-y-1.5">
+        {decks.map((deck) => (
+          <li key={deck.id}>
+            <button
+              type="button"
+              disabled={!ready}
+              onClick={() => onOpen(deck.id)}
+              className="flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-left text-sm transition hover:bg-amber-400/10 disabled:opacity-40"
+            >
+              <span className="font-medium">
+                {deck.name}
+                {deck.level ? <span className="ml-1 text-[11px] font-normal text-zinc-400">{deck.level}</span> : null}
+              </span>
+              <span className="text-[11px] tabular-nums text-zinc-400">{deck.noteCount}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
 function CourseHomeCard() {
   const progress = loadCourseProgress()
   const cta = homePrimaryCta(progress)
@@ -858,11 +754,11 @@ function CourseHomeCard() {
         <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> 课程
       </div>
       <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-        按顺序完成每一课，听说读写搭配练。学过的内容会拿来复习，错题会单独记下。
+        {A1_COURSE.description}
       </p>
       <div className="mt-3 flex items-baseline justify-between gap-2">
         <div className="text-base font-semibold tracking-tight">{A1_COURSE.title}</div>
-        <div className="text-xs tabular-nums text-zinc-500">已完成 {done} / 6 课</div>
+        <div className="text-xs tabular-nums text-zinc-500">已完成 {done} / 15 课</div>
       </div>
       <ul className="mt-3 space-y-1.5">
         {A1_UNITS.map((unit) => {
@@ -905,6 +801,11 @@ function CourseHomeCard() {
           <div className="rounded-xl bg-emerald-50 px-3 py-2 text-center text-sm text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300">
             全部完成 · 可以复习或练错题
           </div>
+        )}
+        {(cta.kind === 'start' || cta.kind === 'continue') && hasCompletedWordsUnit(progress) && (
+          <Link to="/course/review" className="btn btn-ghost w-full">
+            回顾刚才学过的
+          </Link>
         )}
         {errs.length > 0 && cta.kind !== 'errors' && (
           <Link to="/course/errors" className="btn btn-ghost w-full">

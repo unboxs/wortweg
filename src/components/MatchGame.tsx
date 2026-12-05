@@ -11,11 +11,21 @@ import PracticeSourcePicker from './PracticeSourcePicker'
  * 一轮 5–8 对（词少也可以更少）。词源可选已掌握、词库、已导入牌组或正在抄写的 Headlist。
  */
 
-export default function MatchGame({ onExit }: { onExit: () => void }) {
+export default function MatchGame({
+  onExit,
+  fixedEntries,
+  onCourseComplete,
+}: {
+  onExit: () => void
+  /** 课程连线：固定词对，跳过词源选择，一轮后可完成本课 */
+  fixedEntries?: { german: string; zh: string }[]
+  onCourseComplete?: () => void
+}) {
   const recordStudy = useStore((s) => s.recordStudy)
+  const courseMode = Boolean(fixedEntries)
   const [source, setSource] = useState<PracticeSource | null>(null)
-  const [picking, setPicking] = useState(true)
-  const pool = usePracticePool(source)
+  const [picking, setPicking] = useState(!courseMode)
+  const pool = usePracticePool(courseMode ? null : source)
   const [round, setRound] = useState(0)
   const [batch, setBatch] = useState<MatchRound | null>(null)
   const [usedIds, setUsedIds] = useState<string[]>([])
@@ -24,7 +34,9 @@ export default function MatchGame({ onExit }: { onExit: () => void }) {
   const [wrongZh, setWrongZh] = useState<string | null>(null)
   const [complete, setComplete] = useState(false)
 
-  const allPairs = uniqueMatchPairs(pool.entries)
+  const allPairs = uniqueMatchPairs(
+    courseMode ? (fixedEntries ?? []) : pool.entries.map((e) => ({ german: e.german, zh: e.zh })),
+  )
 
   const beginRound = (pairs = allPairs, used = usedIds) => {
     const next = makeMatchRound(pairs, used)
@@ -36,14 +48,20 @@ export default function MatchGame({ onExit }: { onExit: () => void }) {
     return next
   }
 
-  // 词源载入完成后开第一轮
+  // 词源载入完成后开第一轮（课程模式用 fixedEntries）
   useEffect(() => {
+    if (courseMode) {
+      setRound(0)
+      setUsedIds([])
+      beginRound(uniqueMatchPairs(fixedEntries ?? []), [])
+      return
+    }
     if (picking || !source || pool.loading) return
     setRound(0)
     setUsedIds([])
-    beginRound(uniqueMatchPairs(pool.entries), [])
+    beginRound(uniqueMatchPairs(pool.entries.map((e) => ({ german: e.german, zh: e.zh }))), [])
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [picking, source, pool.loading, pool.entries])
+  }, [picking, source, pool.loading, pool.entries, courseMode])
 
   const chooseSource = (next: PracticeSource) => {
     setSource(next)
@@ -156,11 +174,20 @@ export default function MatchGame({ onExit }: { onExit: () => void }) {
         {header('连线')}
         <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
           <p className="text-sm text-zinc-500 dark:text-zinc-400">
-            {pool.emptyHint || '可用词条不足 2 个，换一个词源试试。'}
+            {courseMode
+              ? '学过的词还不够做连线，先去完成前面的词课吧。'
+              : pool.emptyHint || '可用词条不足 2 个，换一个词源试试。'}
           </p>
-          <button type="button" className="btn btn-ghost" onClick={changeSource}>
-            换词源
-          </button>
+          {!courseMode && (
+            <button type="button" className="btn btn-ghost" onClick={changeSource}>
+              换词源
+            </button>
+          )}
+          {onCourseComplete && (
+            <button type="button" className="btn btn-gold" onClick={onCourseComplete}>
+              完成本课
+            </button>
+          )}
           <button type="button" className="btn btn-ghost" onClick={onExit}>
             返回
           </button>
@@ -173,26 +200,36 @@ export default function MatchGame({ onExit }: { onExit: () => void }) {
     <div className="drill-shell mx-auto flex min-h-dvh w-full max-w-lg flex-col">
       {header(
         `连线 · 第 ${round + 1} 轮 · ${locked.size}/${batch.pairs.length}`,
-        <button
-          type="button"
-          onClick={changeSource}
-          className="cursor-pointer text-[11px] text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200"
-        >
-          换词源
-        </button>,
+        courseMode ? (
+          <span className="w-8" />
+        ) : (
+          <button
+            type="button"
+            onClick={changeSource}
+            className="cursor-pointer text-[11px] text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200"
+          >
+            换词源
+          </button>
+        ),
       )}
 
       <p className="mt-3 text-center text-xs text-zinc-400 dark:text-zinc-500">
-        {pool.label} · 先点一个德语词，再点它对应的释义
+        {courseMode ? '课程词' : pool.label} · 先点一个德语词，再点它对应的释义
       </p>
 
       {complete ? (
         <div className="flex flex-1 flex-col items-center justify-center gap-4 text-center">
           <p className="text-lg font-semibold text-emerald-600 dark:text-emerald-400">本轮完成</p>
           <div className="flex gap-3">
-            <button type="button" className="btn btn-gold" onClick={nextRound}>
-              下一轮
-            </button>
+            {onCourseComplete ? (
+              <button type="button" className="btn btn-gold" onClick={onCourseComplete}>
+                完成本课
+              </button>
+            ) : (
+              <button type="button" className="btn btn-gold" onClick={nextRound}>
+                下一轮
+              </button>
+            )}
             <button type="button" className="btn btn-ghost" onClick={onExit}>
               结束
             </button>

@@ -150,13 +150,14 @@ describe('scene navigation helpers', () => {
 })
 
 describe('homepage and player wiring', () => {
-  it('shows 生活场景 and both cards on the study homepage', () => {
+  it('keeps scene player available while study home is course-first', () => {
     const study = readFileSync(join(root, 'src/pages/Study.tsx'), 'utf8')
-    expect(study).toContain('生活场景')
-    expect(study).toContain('SCENES.map')
-    expect(study).toContain('/scene/${scene.id}')
-    expect(study).toContain('scene.title')
-    expect(study).toContain('scene.hook')
+    const app = readFileSync(join(root, 'src/App.tsx'), 'utf8')
+    expect(app).toContain('scene/:id')
+    expect(study).toContain('CourseHomeCard')
+    expect(study).toContain('A1_COURSE.title')
+    expect(study).not.toContain('生活场景')
+    expect(study).not.toContain('SCENES.map')
   })
 
   it('registers the scene player route and locked step labels', () => {
@@ -225,9 +226,10 @@ describe('new COM-17 scenes integrity', () => {
 
   it('wires routes for the three new scenes', () => {
     const app = readFileSync(join(root, 'src/App.tsx'), 'utf8')
-    const study = readFileSync(join(root, 'src/pages/Study.tsx'), 'utf8')
     expect(app).toContain('scene/:id')
-    expect(study).toContain('生活场景')
-    expect(study).toContain('SCENES.map')
+    expect(app).toContain('CoursePlayer')
+    // 场景课改走课程路径 /course/:unitId → ScenePlayer?courseUnit=
+    const player = readFileSync(join(root, 'src/pages/ScenePlayer.tsx'), 'utf8')
+    expect(player).toContain('courseUnit')
   })
 })

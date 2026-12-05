@@ -1,18 +1,67 @@
 {
   "id": "a1-03-pronouns",
-  "order": 3,
+  "order": 4,
   "title": "我、你、他",
   "hook": "要介绍自己，或说起别人，先把人称代词记牢。",
   "tip": "大写的 Sie 是尊称“您”；小写的 sie 是“她”。打字时请保留正确的大小写。这一课的 ihr 先记“你们”。",
   "recap": "你现在可以说“我、你、他、我们”，并分清 du 和 Sie。",
+  "kind": "words",
   "items": [
-    { "id": "ich", "german": "ich", "zh": "我", "sentenceDe": "Ich bin Anna.", "sentenceZh": "我是安娜。" },
-    { "id": "du", "german": "du", "zh": "你", "sentenceDe": "Du bist Ben.", "sentenceZh": "你是本。" },
-    { "id": "er", "german": "er", "zh": "他", "sentenceDe": "Er ist hier.", "sentenceZh": "他在这里。" },
-    { "id": "sie", "german": "sie", "zh": "她", "sentenceDe": "Sie ist hier.", "sentenceZh": "她在这里。" },
-    { "id": "es", "german": "es", "zh": "它", "sentenceDe": "Es ist gut.", "sentenceZh": "这很好。" },
-    { "id": "wir", "german": "wir", "zh": "我们", "sentenceDe": "Wir sind hier.", "sentenceZh": "我们在这里。" },
-    { "id": "ihr", "german": "ihr", "zh": "你们", "sentenceDe": "Ihr seid hier.", "sentenceZh": "你们在这里。" },
-    { "id": "Sie", "german": "Sie", "zh": "您", "sentenceDe": "Sie sind hier.", "sentenceZh": "您在这里。" }
+    {
+      "id": "ich",
+      "german": "ich",
+      "zh": "我",
+      "sentenceDe": "Ich bin Anna.",
+      "sentenceZh": "我是安娜。"
+    },
+    {
+      "id": "du",
+      "german": "du",
+      "zh": "你",
+      "sentenceDe": "Du bist Ben.",
+      "sentenceZh": "你是本。"
+    },
+    {
+      "id": "er",
+      "german": "er",
+      "zh": "他",
+      "sentenceDe": "Er ist hier.",
+      "sentenceZh": "他在这里。"
+    },
+    {
+      "id": "sie",
+      "german": "sie",
+      "zh": "她",
+      "sentenceDe": "Sie ist hier.",
+      "sentenceZh": "她在这里。"
+    },
+    {
+      "id": "es",
+      "german": "es",
+      "zh": "它",
+      "sentenceDe": "Es ist gut.",
+      "sentenceZh": "这很好。"
+    },
+    {
+      "id": "wir",
+      "german": "wir",
+      "zh": "我们",
+      "sentenceDe": "Wir sind hier.",
+      "sentenceZh": "我们在这里。"
+    },
+    {
+      "id": "ihr",
+      "german": "ihr",
+      "zh": "你们",
+      "sentenceDe": "Ihr seid hier.",
+      "sentenceZh": "你们在这里。"
+    },
+    {
+      "id": "Sie",
+      "german": "Sie",
+      "zh": "您",
+      "sentenceDe": "Sie sind hier.",
+      "sentenceZh": "您在这里。"
+    }
   ]
 }

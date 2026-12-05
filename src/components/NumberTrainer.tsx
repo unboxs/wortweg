@@ -27,9 +27,13 @@ const rnd = (max: number) => Math.floor(Math.random() * (max + 1))
 export default function NumberTrainer({
   onExit,
   initial,
+  maxTasks,
+  onCourseComplete,
 }: {
   onExit: () => void
   initial?: { n: number; rangeId?: RangeId; drill?: Drill; alreadyPlaying?: boolean } | null
+  maxTasks?: number
+  onCourseComplete?: () => void
 }) {
   const [drill, setDrill] = useState<Drill>(initial?.drill ?? 'listen')
   const [rangeId, setRangeId] = useState<RangeId>(initial?.rangeId ?? 'basic')
@@ -104,6 +108,24 @@ export default function NumberTrainer({
                 {r.label}
               </button>
             ))}
+          </div>
+        )}
+
+        {onCourseComplete && (
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
+            <button
+              type="button"
+              className="btn btn-gold h-9"
+              onClick={() => {
+                stopSpeaking()
+                onCourseComplete()
+              }}
+            >
+              {maxTasks && score.total >= maxTasks ? '完成本课' : '完成本课'}
+            </button>
+            {maxTasks ? (
+              <span className="text-[11px] text-zinc-400">建议完成 {maxTasks} 题（已练 {score.total}）</span>
+            ) : null}
           </div>
         )}
 

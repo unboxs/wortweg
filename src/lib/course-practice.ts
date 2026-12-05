@@ -89,6 +89,7 @@ function isSingleTokenUtterance(sentenceDe: string): boolean {
 
 /** 从本课词条生成约 2 题/词（约 16 题），打乱；干扰项仅来自本课及已解锁更早课。 */
 export function buildUnitPractice(unit: CourseUnit): CoursePracticeItem[] {
+  if (unit.kind !== 'words' || !unit.items) return []
   const pool = itemsThroughUnit(unit.order)
   const out: CoursePracticeItem[] = []
 
@@ -168,8 +169,9 @@ export function buildUnitPractice(unit: CourseUnit): CoursePracticeItem[] {
   }
 
   // 若不足约 16，用剩余题型补齐（仍只来自本课）
-  while (out.length < Math.min(16, unit.items.length * 2)) {
-    const item = unit.items[out.length % unit.items.length]
+  const wordItems = unit.items ?? []
+  while (out.length < Math.min(16, wordItems.length * 2)) {
+    const item = wordItems[out.length % wordItems.length]
     const sentence: PracticeSentence = { de: item.sentenceDe, zh: item.sentenceZh }
     out.push({
       kind: 'read',
@@ -181,7 +183,7 @@ export function buildUnitPractice(unit: CourseUnit): CoursePracticeItem[] {
     })
   }
 
-  return shuffle(out).slice(0, Math.max(16, Math.min(out.length, unit.items.length * 2)))
+  return shuffle(out).slice(0, Math.max(16, Math.min(out.length, wordItems.length * 2)))
 }
 
 /** 复习 / 错题：按 itemId 列表出题，同样只使用锁定句。 */
@@ -189,7 +191,7 @@ export function buildItemsPractice(itemIds: string[]): CoursePracticeItem[] {
   const items: CourseItem[] = []
   for (const id of itemIds) {
     for (const unit of A1_UNITS) {
-      const hit = unit.items.find((it) => it.id === id)
+      const hit = (unit.items ?? []).find((it) => it.id === id)
       if (hit) {
         items.push(hit)
         break
@@ -201,7 +203,7 @@ export function buildItemsPractice(itemIds: string[]): CoursePracticeItem[] {
   // 干扰项：这些词所属单元及更早单元
   const maxOrder = Math.max(
     ...items.map((it) => {
-      const u = A1_UNITS.find((unit) => unit.items.some((x) => x.id === it.id))
+      const u = A1_UNITS.find((unit) => (unit.items ?? []).some((x) => x.id === it.id))
       return u?.order ?? 1
     })
   )
@@ -303,7 +305,7 @@ export function practiceUsesOnlyLockedGerman(
     }
     if (ex.kind === 'speak' && ex.sentenceDe !== ex.sentence.de) return false
     // 本课练习的 itemId 必须属于本课
-    if (unit && !unit.items.some((it) => it.id === ex.itemId)) {
+    if (unit && !(unit.items ?? []).some((it) => it.id === ex.itemId)) {
       // 复习池可能跨课；仅当传入 unit 且要求本课时检查 —— 这里 unit 总有
     }
   }
@@ -311,6 +313,6 @@ export function practiceUsesOnlyLockedGerman(
 }
 
 export function unitPracticeItemIdsBelongToUnit(unit: CourseUnit, items: CoursePracticeItem[]): boolean {
-  const ids = new Set(unit.items.map((i) => i.id))
+  const ids = new Set((unit.items ?? []).map((i) => i.id))
   return items.every((ex) => ids.has(ex.itemId))
 }

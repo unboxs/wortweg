@@ -16,6 +16,14 @@ export interface CourseItem {
   sentenceZh: string
 }
 
+export type CourseUnitKind =
+  | 'words'
+  | 'scene'
+  | 'skill-spell'
+  | 'skill-numbers'
+  | 'practice-match'
+  | 'practice-sentences'
+
 export interface CourseUnit {
   id: string
   order: number
@@ -23,9 +31,11 @@ export interface CourseUnit {
   hook: string
   tip: string
   recap: string
-  items: CourseItem[]
+  kind: CourseUnitKind
+  items?: CourseItem[]
+  sceneId?: string
 }
 
-export type CourseStep = 'cover' | 'teach' | 'practice' | 'recap'
+export type CourseStep = 'cover' | 'teach' | 'practice' | 'recap' | 'activity'
 
 export type CourseBox = 1 | 2 | 3 | 4
