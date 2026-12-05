@@ -10,7 +10,9 @@ import { useImportedDecks } from '../hooks/useImportedDecks'
 import { prefetchDeckAudio, primeDeckAudio } from '../lib/apkg/playback'
 import { scheduleTeachIdleWork, shouldRenderTeachCardMedia } from '../lib/teach-gesture'
 import { capsuleChrome } from '../lib/teach-playback-ui'
-import { unlockMobileSpeech } from '../lib/tts'
+import { speakSequence, unlockMobileSpeech } from '../lib/tts'
+import { pickSpellQuestion, spellable, toSpelling, type SpellQ } from '../lib/spell-dictation'
+import { numberToGerman, type RangeId } from '../lib/numbers'
 import { normalizeDe } from '../lib/goldlist'
 import { buildExercise, shuffle, type ExEntry } from '../lib/exercises'
 import { takeInDeckOrder } from '../lib/apkg/order'
@@ -33,6 +35,7 @@ import MatchGame from '../components/MatchGame'
 import ExerciseCard from '../components/ExerciseCard'
 import SpellDictation from '../components/SpellDictation'
 import SentencePractice from '../components/SentencePractice'
+import BankCategoryGroups from '../components/BankCategoryGroups'
 
 /**
  * 学习区（全屏沉浸）：冷却期里唯一该待的地方。
@@ -88,7 +91,7 @@ export default function Study() {
   const setSettings = useStore((s) => s.setSettings)
   const createList = useStore((s) => s.createList)
   const recordStudy = useStore((s) => s.recordStudy)
-  const { speakEntry, speakEntryLesson, speakEntryWithExamples, stop, speechUi } = useSpeech()
+  const { speak, speakEntry, speakEntryLesson, speakEntryWithExamples, stop, speechUi } = useSpeech()
   const { decks: importedDecks, ready: decksReady } = useImportedDecks()
   const practice = settings.studyMode === 'practice'
   // 开场/翻页的自动朗读必须发生在点击调用栈里，iOS 才允许出声。
@@ -96,6 +99,8 @@ export default function Study() {
   const skipAutoRef = useRef(false)
 
   const [mode, setMode] = useState<Mode | null>(null)
+  const [spellBoot, setSpellBoot] = useState<{ q: SpellQ; alreadyPlaying: boolean } | null>(null)
+  const [numberBoot, setNumberBoot] = useState<{ n: number; rangeId: RangeId; alreadyPlaying: boolean } | null>(null)
   const [theme, setTheme] = useState<string | null>(null)
   const [pool, setPool] = useState<StudyCard[]>([])
   const [idx, setIdx] = useState(0)
@@ -381,9 +386,28 @@ export default function Study() {
   }
 
   // ── 独立模式 ──
-  if (mode === 'numbers') return <NumberTrainer onExit={() => setMode(null)} />
+  if (mode === 'numbers')
+    return (
+      <NumberTrainer
+        onExit={() => {
+          setNumberBoot(null)
+          setMode(null)
+        }}
+        initial={numberBoot}
+      />
+    )
   if (mode === 'match') return <MatchGame onExit={() => setMode(null)} />
-  if (mode === 'spell') return <SpellDictation onExit={() => setMode(null)} />
+  if (mode === 'spell')
+    return (
+      <SpellDictation
+        onExit={() => {
+          setSpellBoot(null)
+          setMode(null)
+        }}
+        initial={spellBoot?.q}
+        alreadyPlaying={Boolean(spellBoot?.alreadyPlaying)}
+      />
+    )
   if (mode === 'cloze') return <SentencePractice kind="cloze" onExit={() => setMode(null)} />
   if (mode === 'listen') return <SentencePractice kind="listen" onExit={() => setMode(null)} />
 
@@ -422,25 +446,16 @@ export default function Study() {
             <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
               精听一个主题里你还没学过的词，配合抄写、冠词、听写等题型；读完可一键建成下一份 Headlist。
             </p>
-            <div className="mt-4 flex flex-wrap gap-1.5">
-              {BANK.map((c) => {
-                const fresh = c.entries.filter((e) => !used.has(normalizeDe(e.german))).length
-                return (
-                  <button
-                    key={c.id}
-                    onClick={() => startExplore(c.id)}
-                    disabled={fresh === 0}
-                    className={`chip border ${
-                      fresh === 0
-                        ? 'cursor-not-allowed border-zinc-200 text-zinc-300 dark:border-white/10 dark:text-zinc-600'
-                        : 'border-zinc-200 text-zinc-600 hover:border-amber-400/60 hover:text-amber-600 dark:border-white/10 dark:text-zinc-300 dark:hover:text-amber-300'
-                    }`}
-                  >
-                    {c.name}
-                    <span className="tabular-nums opacity-50">{fresh === 0 ? '✓' : fresh}</span>
-                  </button>
-                )
-              })}
+            <div className="mt-4">
+              <BankCategoryGroups
+                categories={BANK}
+                onSelect={(c) => startExplore(c.id)}
+                countFor={(c) => {
+                  const fresh = c.entries.filter((e) => !used.has(normalizeDe(e.german))).length
+                  return { label: fresh === 0 ? '✓' : String(fresh), disabled: fresh === 0 }
+                }}
+                searchPlaceholder="搜索主题或词条…"
+              />
             </div>
             {importedDecks.length > 0 && (
               <div className="mt-4 border-t border-zinc-100 pt-4 dark:border-white/5">
@@ -523,7 +538,18 @@ export default function Study() {
             </div>
           </div>
 
-          <button onClick={() => setMode('spell')} className="card block w-full p-5 text-left transition hover:border-amber-400/60">
+          <button
+            onClick={() => {
+              unlockMobileSpeech()
+              const masteredPool = mastered.map(spellable).filter((q): q is SpellQ => q !== null)
+              const q = pickSpellQuestion(masteredPool)
+              const { rate, voiceURI } = useStore.getState().settings
+              void speakSequence(toSpelling(q.word), { rate, voiceURI, gapMs: 450 })
+              setSpellBoot({ q, alreadyPlaying: true })
+              setMode('spell')
+            }}
+            className="card block w-full p-5 text-left transition hover:border-amber-400/60"
+          >
             <div className="flex items-center gap-2 font-semibold">
               <Keyboard size={16} className="text-amber-500 dark:text-amber-300" /> 字母听写
             </div>
@@ -535,6 +561,9 @@ export default function Study() {
           <button
             onClick={() => {
               unlockMobileSpeech()
+              const n = Math.floor(Math.random() * 21)
+              void speak(numberToGerman(n))
+              setNumberBoot({ n, rangeId: 'basic', alreadyPlaying: true })
               setMode('numbers')
             }}
             className="card block w-full p-5 text-left transition hover:border-amber-400/60"

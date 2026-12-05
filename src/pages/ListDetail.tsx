@@ -9,6 +9,7 @@ import {
   Pencil,
   Play,
   Plus,
+  Search,
   Square,
   Trash2,
   Trophy,
@@ -32,6 +33,7 @@ import { tagLabel } from '../lib/labels'
 import { IpaLine } from '../components/IpaLine'
 import { Bar, EmptyState, MasteredDot, Modal, SpeakButtons, StageBadge } from '../components/ui'
 import type { Difficulty, Entry } from '../types'
+import { filterListEntries, windowedSlice, type ListEntryFilter } from '../lib/list-filter'
 
 export default function ListDetail() {
   const { id } = useParams()
@@ -48,6 +50,9 @@ export default function ListDetail() {
   const [nameDraft, setNameDraft] = useState('')
   const [confirmDel, setConfirmDel] = useState(false)
   const [quickAdd, setQuickAdd] = useState('')
+  const [listQuery, setListQuery] = useState('')
+  const [entryFilter, setEntryFilter] = useState<ListEntryFilter>('all')
+  const [visibleCount, setVisibleCount] = useState(60)
   const [editing, setEditing] = useState<Entry | null>(null)
   const [playingIdx, setPlayingIdx] = useState<number | null>(null)
   const { speakEntry } = useSpeech()
@@ -69,6 +74,9 @@ export default function ListDetail() {
   const active = activeEntries(list)
   const mastered = list.entries.filter((e) => e.mastered)
   const meaning = (e: Entry) => (settings.meaningLang === 'en' && e.en ? e.en : e.zh)
+
+  const filteredEntries = filterListEntries(list.entries, listQuery, entryFilter)
+  const windowed = windowedSlice(filteredEntries, 0, visibleCount)
 
   const playAll = async () => {
     if (playingIdx !== null) {
@@ -207,75 +215,133 @@ export default function ListDetail() {
         </button>
       </div>
 
+      {/* ── 词条过滤 ── */}
+      <div className="sticky top-0 z-10 mb-3 space-y-2 rounded-xl border border-zinc-200 bg-white/95 p-3 backdrop-blur dark:border-white/10 dark:bg-zinc-950/90">
+        <div className="relative">
+          <Search size={14} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400" />
+          <input
+            className="input h-10 pl-9 text-sm"
+            placeholder="搜索本列表…"
+            value={listQuery}
+            onChange={(e) => {
+              setListQuery(e.target.value)
+              setVisibleCount(60)
+            }}
+          />
+        </div>
+        <div className="flex flex-wrap gap-1.5">
+          {([
+            ['all', '全部'],
+            ['active', '待蒸馏'],
+            ['mastered', '已掌握'],
+          ] as const).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => {
+                setEntryFilter(id)
+                setVisibleCount(60)
+              }}
+              className={`chip border text-[11px] ${
+                entryFilter === id
+                  ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                  : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+          <span className="self-center text-[11px] tabular-nums text-zinc-400">{windowed.total} 条</span>
+        </div>
+      </div>
+
       {/* ── 词条表 ── */}
       <div className="card divide-y divide-zinc-100 overflow-hidden dark:divide-white/5">
-        {list.entries.map((e, i) => (
-          <div key={e.id} className={`p-4 ${e.mastered ? 'bg-amber-400/[0.04]' : ''}`}>
-            <div className="flex items-start justify-between gap-3">
-              <div className="min-w-0 flex-1 cursor-pointer" onClick={() => setEditing(editing?.id === e.id ? null : e)}>
-                <div className="flex flex-wrap items-baseline gap-x-2">
-                  <span className={`text-[15px] font-semibold ${e.mastered ? 'text-zinc-400 dark:text-zinc-500' : ''}`}>
-                    {e.german}
-                  </span>
-                  {e.mastered && <MasteredDot mastered />}
-                  {playingIdx !== null && i === playingIdx && (
-                    <span className="chip border border-amber-400/50 bg-amber-400/10 text-[10px] text-amber-600 dark:text-amber-300">朗读中</span>
-                  )}
-                </div>
-                <IpaLine text={e.german} ipa={e.ipa} fromImport={Boolean(e.sourceDeckId)} align="start" />
-                <div className={`mt-0.5 text-base ${e.mastered ? 'text-zinc-500 dark:text-zinc-400' : 'text-zinc-800 dark:text-zinc-100'}`}>
-                  {meaning(e) || <span className="italic opacity-50">（释义待补充）</span>}
-                </div>
-                <ExampleList examples={e.examples} fallback={e.example} deckId={e.sourceDeckId} align="start" />
-                <GrammarLine grammar={e.grammar} level={e.level} />
-                {e.imageName && e.sourceDeckId && (
-                  <DeckImage deckId={e.sourceDeckId} name={e.imageName} className="mt-2 max-h-24 rounded-lg object-contain" />
-                )}
-                <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-                  {e.tags.map((t) => (
-                    <span key={t} className="rounded-full bg-zinc-100 px-2 py-0.5 text-[10px] text-zinc-500 dark:bg-white/5 dark:text-zinc-300">{tagLabel(t)}</span>
-                  ))}
-                  {e.difficulty && (
-                    <span className="text-[10px] tracking-tighter text-zinc-300 dark:text-zinc-600">
-                      {'●'.repeat(e.difficulty)}
+        {windowed.items.map((e) => {
+          const i = list.entries.findIndex((x) => x.id === e.id)
+          const expanded = editing?.id === e.id
+          return (
+            <div
+              key={e.id}
+              className={`p-3 ${e.mastered ? 'bg-amber-400/[0.04]' : ''}`}
+              style={{ contentVisibility: 'auto', containIntrinsicSize: '72px' }}
+            >
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0 flex-1 cursor-pointer" onClick={() => setEditing(expanded ? null : e)}>
+                  <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                    <span className={`text-[15px] font-semibold ${e.mastered ? 'text-zinc-400 dark:text-zinc-500' : ''}`}>
+                      {e.german}
                     </span>
+                    <span className={`text-sm ${e.mastered ? 'text-zinc-500 dark:text-zinc-400' : 'text-zinc-700 dark:text-zinc-200'}`}>
+                      {meaning(e) || '（释义待补充）'}
+                    </span>
+                    {e.mastered && <MasteredDot mastered />}
+                    {playingIdx !== null && i === playingIdx && (
+                      <span className="chip border border-amber-400/50 bg-amber-400/10 text-[10px] text-amber-600 dark:text-amber-300">朗读中</span>
+                    )}
+                  </div>
+                  {expanded && (
+                    <>
+                      <IpaLine text={e.german} ipa={e.ipa} fromImport={Boolean(e.sourceDeckId)} align="start" />
+                      <ExampleList examples={e.examples} fallback={e.example} deckId={e.sourceDeckId} align="start" />
+                      <GrammarLine grammar={e.grammar} level={e.level} />
+                      {e.imageName && e.sourceDeckId && (
+                        <DeckImage deckId={e.sourceDeckId} name={e.imageName} className="mt-2 max-h-24 rounded-lg object-contain" />
+                      )}
+                      <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
+                        {e.tags.map((t) => (
+                          <span key={t} className="rounded-full bg-zinc-100 px-2 py-0.5 text-[10px] text-zinc-500 dark:bg-white/5 dark:text-zinc-300">
+                            {tagLabel(t)}
+                          </span>
+                        ))}
+                        {e.note && <span className="text-[10px] text-amber-600/80 dark:text-amber-300/70">笔记 · {e.note}</span>}
+                      </div>
+                    </>
                   )}
-                  {e.note && <span className="text-[10px] text-amber-600/80 dark:text-amber-300/70">笔记 · {e.note}</span>}
+                </div>
+                <div className="flex shrink-0 items-center gap-1">
+                  <SpeakButtons text={e.german} sourceDeckId={e.sourceDeckId} audioName={e.audioName} />
+                  <ChevronDown size={15} className={`text-zinc-300 transition dark:text-zinc-600 ${expanded ? 'rotate-180' : ''}`} />
                 </div>
               </div>
-              <div className="flex shrink-0 items-center gap-1">
-                <SpeakButtons text={e.german} sourceDeckId={e.sourceDeckId} audioName={e.audioName} />
-                <ChevronDown size={15} className={`text-zinc-300 transition dark:text-zinc-600 ${editing?.id === e.id ? 'rotate-180' : ''}`} />
-              </div>
+              <AnimatePresence>
+                {expanded && (
+                  <motion.div
+                    initial={{ height: 0, opacity: 0 }}
+                    animate={{ height: 'auto', opacity: 1 }}
+                    exit={{ height: 0, opacity: 0 }}
+                    className="overflow-hidden"
+                  >
+                    <EntryEditor
+                      entry={e}
+                      onSave={(patch) => {
+                        updateEntry(list.id, e.id, patch)
+                        setEditing(null)
+                      }}
+                      onDelete={() => {
+                        removeEntry(list.id, e.id)
+                        setEditing(null)
+                      }}
+                    />
+                  </motion.div>
+                )}
+              </AnimatePresence>
             </div>
-
-            {/* 展开编辑 */}
-            <AnimatePresence>
-              {editing?.id === e.id && (
-                <motion.div
-                  initial={{ height: 0, opacity: 0 }}
-                  animate={{ height: 'auto', opacity: 1 }}
-                  exit={{ height: 0, opacity: 0 }}
-                  className="overflow-hidden"
-                >
-                  <EntryEditor
-                    entry={e}
-                    onSave={(patch) => {
-                      updateEntry(list.id, e.id, patch)
-                      setEditing(null)
-                    }}
-                    onDelete={() => {
-                      removeEntry(list.id, e.id)
-                      setEditing(null)
-                    }}
-                  />
-                </motion.div>
-              )}
-            </AnimatePresence>
+          )
+        })}
+        {windowed.hasMore && (
+          <button
+            type="button"
+            className="w-full cursor-pointer px-4 py-3 text-center text-sm text-amber-600 hover:bg-amber-400/5 dark:text-amber-300"
+            onClick={() => setVisibleCount((n) => n + 60)}
+          >
+            显示更多（还有 {windowed.total - windowed.items.length} 条）
+          </button>
+        )}
+        {windowed.total === 0 && (
+          <div className="p-8 text-center text-sm text-zinc-400 dark:text-zinc-500">
+            {list.entries.length === 0 ? '列表为空 —— 用上方输入框添加第一个词。' : '没有匹配的词条'}
           </div>
-        ))}
-        {list.entries.length === 0 && (
-          <div className="p-8 text-center text-sm text-zinc-400 dark:text-zinc-500">列表为空 —— 用上方输入框添加第一个词。</div>
         )}
       </div>
 

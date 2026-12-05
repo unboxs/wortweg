@@ -3,6 +3,9 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import {
   BAKERY_SCENE,
+  BUS_SCENE,
+  CAFE_SCENE,
+  DIRECTIONS_SCENE,
   GREETING_SCENE,
   SCENES,
   lineById,
@@ -23,10 +26,11 @@ import {
 const root = join(import.meta.dirname, '../..')
 
 describe('生活场景 locked content', () => {
-  it('exposes exactly the two locked scenes', () => {
-    expect(SCENES.map((s) => s.id)).toEqual(['greeting', 'bakery'])
-    expect(sceneById('greeting')).toBe(GREETING_SCENE)
-    expect(sceneById('bakery')).toBe(BAKERY_SCENE)
+  it('exposes the five locked scenes in order', () => {
+    expect(SCENES.map((s) => s.id)).toEqual(['greeting', 'bakery', 'cafe', 'directions', 'bus'])
+    expect(sceneById('cafe')).toBe(CAFE_SCENE)
+    expect(sceneById('directions')).toBe(DIRECTIONS_SCENE)
+    expect(sceneById('bus')).toBe(BUS_SCENE)
   })
 
   it('keeps greeting German lines and glosses exact', () => {
@@ -168,5 +172,62 @@ describe('homepage and player wiring', () => {
     expect(player).toContain('capsuleChrome')
     expect(player).toContain('sceneMatchPairs')
     expect(player).toContain('scenePracticeQueue')
+  })
+})
+
+describe('new COM-17 scenes integrity', () => {
+  const newcomers = [CAFE_SCENE, DIRECTIONS_SCENE, BUS_SCENE]
+
+  it('keeps cafe / directions / bus locked titles and lines', () => {
+    expect(CAFE_SCENE.title).toBe('在咖啡馆')
+    expect(CAFE_SCENE.hook).toBe('你走进一家咖啡馆，想点一杯咖啡和一块蛋糕。')
+    expect(CAFE_SCENE.lines.map((l) => `${l.speaker}|${l.de}`)).toEqual([
+      '店员|Guten Tag! Was möchten Sie?',
+      '你|Ich hätte gern einen Kaffee und ein Stück Kuchen, bitte.',
+      '店员|Mit Milch?',
+      '你|Ja, bitte. Und ein Wasser.',
+      '店员|Das macht vier Euro fünfzig. Bar oder mit Karte?',
+      '你|Mit Karte, bitte. Danke schön!',
+      '店员|Bitte schön!',
+    ])
+    expect(DIRECTIONS_SCENE.title).toBe('问路')
+    expect(DIRECTIONS_SCENE.lines.map((l) => `${l.speaker}|${l.de}`)).toEqual([
+      '你|Entschuldigung! Wo ist der Bahnhof, bitte?',
+      '路人|Gehen Sie geradeaus, dann links.',
+      '你|Ist es weit?',
+      '路人|Nein, nur fünf Minuten. An der Ampel links.',
+      '你|Vielen Dank!',
+      '路人|Gern geschehen!',
+    ])
+    expect(BUS_SCENE.title).toBe('坐公交车')
+    expect(BUS_SCENE.lines.map((l) => `${l.speaker}|${l.de}`)).toEqual([
+      '司机|Guten Tag! Wohin möchten Sie?',
+      '你|Eine Fahrkarte zum Bahnhof, bitte.',
+      '司机|Einmal oder hin und zurück?',
+      '你|Einmal, bitte. Was kostet das?',
+      '司机|Das macht zwei Euro achtzig.',
+      '你|Hier, bitte. Danke schön!',
+      '司机|Bitte schön! Gute Fahrt!',
+    ])
+  })
+
+  it('has valid phrase lineIds and highlight substrings', () => {
+    for (const scene of newcomers) {
+      for (const phrase of scene.phrases) {
+        const line = lineById(scene, phrase.lineId)
+        expect(line, `${scene.id}:${phrase.id}`).toBeTruthy()
+        expect(line!.de.includes(phrase.highlight) || line!.de.toLocaleLowerCase('de').includes(phrase.highlight.toLocaleLowerCase('de'))).toBe(true)
+      }
+      const sentences = scenePracticeQueue(scene).map((item) => item.sentence.de)
+      expect(practiceSentencesFromSceneOnly(scene, sentences)).toBe(true)
+    }
+  })
+
+  it('wires routes for the three new scenes', () => {
+    const app = readFileSync(join(root, 'src/App.tsx'), 'utf8')
+    const study = readFileSync(join(root, 'src/pages/Study.tsx'), 'utf8')
+    expect(app).toContain('scene/:id')
+    expect(study).toContain('生活场景')
+    expect(study).toContain('SCENES.map')
   })
 })

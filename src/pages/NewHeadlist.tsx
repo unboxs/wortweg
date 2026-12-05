@@ -32,6 +32,7 @@ import {
 import { useStore, type NewEntrySeed } from '../store'
 import { normalizeDe } from '../lib/goldlist'
 import { BANK } from '../data/bank'
+import BankCategoryGroups from '../components/BankCategoryGroups'
 import { SpeakButtons } from '../components/ui'
 import type { BankEntry } from '../types'
 import {
@@ -242,30 +243,26 @@ function BankPicker({ from }: { from: string | null }) {
               显示全部主题
             </button>
           )}
-          <div className="flex flex-col gap-2">
-          {themes.map((c) => {
-            const Icon = CAT_ICONS[c.id] ?? Type
-            return (
-              <button
-                key={c.id}
-                type="button"
-                onClick={() => {
-                  setCat(c.id)
-                  setMobileStep(enterCategory())
-                }}
-                className={`flex w-full cursor-pointer items-center gap-3 rounded-xl border px-4 py-3 text-left transition ${
-                  cat === c.id
+          <BankCategoryGroups
+            categories={themes}
+            selectedId={cat}
+            showSearch={false}
+            layout="stack"
+            onSelect={(c) => {
+              setCat(c.id)
+              setMobileStep(enterCategory())
+            }}
+            countFor={(c) => ({ label: String(c.entries.length) })}
+            chipClassName={({ selected, disabled }) =>
+              `flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl border px-4 py-3 text-left text-sm transition ${
+                disabled
+                  ? 'cursor-not-allowed border-zinc-200 text-zinc-300 dark:border-white/10 dark:text-zinc-600'
+                  : selected
                     ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
                     : 'border-zinc-200 text-zinc-600 hover:border-zinc-300 dark:border-white/10 dark:text-zinc-300'
-                }`}
-              >
-                <Icon size={16} />
-                <span className="min-w-0 flex-1 font-medium">{c.name}</span>
-                <span className="tabular-nums text-xs opacity-50">{c.entries.length}</span>
-              </button>
-            )
-          })}
-          </div>
+              }`
+            }
+          />
         </div>
       )}
 
