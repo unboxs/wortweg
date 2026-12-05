@@ -1,0 +1,10 @@
+{
+  "id": "a1-scene-greeting",
+  "order": 3,
+  "title": "第一次打招呼",
+  "hook": "你刚到德国，第一次和同学打招呼。",
+  "tip": "和同学之间用 du。",
+  "recap": "你现在可以用德语打招呼、说出自己的名字，并问对方近况。",
+  "kind": "scene",
+  "sceneId": "greeting"
+}

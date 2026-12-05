@@ -1,0 +1,23 @@
+{
+  "id": "a1-path",
+  "level": "A1",
+  "title": "A1 日常入门",
+  "description": "从打招呼开始，按顺序完成每一课。词句、生活场景、听写和练习都在这条课程里；系统会复习你学过的内容，并记下错题让你巩固。",
+  "units": [
+    "a1-01-greetings",
+    "a1-02-courtesy",
+    "a1-scene-greeting",
+    "a1-03-pronouns",
+    "a1-04-questions",
+    "a1-scene-directions",
+    "a1-05-particles",
+    "a1-06-time",
+    "a1-skill-spell",
+    "a1-skill-numbers",
+    "a1-practice-match",
+    "a1-practice-sentences",
+    "a1-scene-cafe",
+    "a1-scene-bakery",
+    "a1-scene-bus"
+  ]
+}

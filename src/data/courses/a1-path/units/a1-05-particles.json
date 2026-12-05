@@ -1,0 +1,67 @@
+{
+  "id": "a1-05-particles",
+  "order": 7,
+  "title": "是与不是",
+  "hook": "会问以后，还要会回答是或不是，并加上简单的语气词。",
+  "tip": "nicht 用来否定。hier 是“这里”，dort 是“那边”。",
+  "recap": "你现在可以说是或不是，也可以说“也、只、很、这里、那边”。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "ja",
+      "german": "ja",
+      "zh": "是的",
+      "sentenceDe": "Ja.",
+      "sentenceZh": "是的。"
+    },
+    {
+      "id": "nein",
+      "german": "nein",
+      "zh": "不是",
+      "sentenceDe": "Nein.",
+      "sentenceZh": "不是。"
+    },
+    {
+      "id": "nicht",
+      "german": "nicht",
+      "zh": "不（否定）",
+      "sentenceDe": "Das ist nicht gut.",
+      "sentenceZh": "这不好。"
+    },
+    {
+      "id": "auch",
+      "german": "auch",
+      "zh": "也",
+      "sentenceDe": "Ich bin auch hier.",
+      "sentenceZh": "我也在这里。"
+    },
+    {
+      "id": "nur",
+      "german": "nur",
+      "zh": "只",
+      "sentenceDe": "Nur du bist hier.",
+      "sentenceZh": "只有你在这里。"
+    },
+    {
+      "id": "sehr",
+      "german": "sehr",
+      "zh": "很",
+      "sentenceDe": "Das ist sehr gut.",
+      "sentenceZh": "这很好。"
+    },
+    {
+      "id": "hier",
+      "german": "hier",
+      "zh": "这里",
+      "sentenceDe": "Ich bin hier.",
+      "sentenceZh": "我在这里。"
+    },
+    {
+      "id": "dort",
+      "german": "dort",
+      "zh": "那边",
+      "sentenceDe": "Er ist dort.",
+      "sentenceZh": "他在那边。"
+    }
+  ]
+}

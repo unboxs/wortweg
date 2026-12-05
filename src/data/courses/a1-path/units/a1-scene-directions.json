@@ -1,0 +1,10 @@
+{
+  "id": "a1-scene-directions",
+  "order": 6,
+  "title": "问路",
+  "hook": "你在街上，想去火车站，向路人问路。",
+  "tip": "问路时先说 Entschuldigung，对陌生人用 Sie。",
+  "recap": "你现在可以问路去火车站，听懂“直行”和“左转”。",
+  "kind": "scene",
+  "sceneId": "directions"
+}

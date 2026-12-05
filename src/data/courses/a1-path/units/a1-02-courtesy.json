@@ -1,0 +1,67 @@
+{
+  "id": "a1-02-courtesy",
+  "order": 2,
+  "title": "谢谢和对不起",
+  "hook": "会打招呼以后，再学会谢谢、请，以及道歉。",
+  "tip": "对朋友用 Wie geht es dir? 和 Und dir?；dir 是“你”的形式。Es tut mir leid 比 Entschuldigung 更郑重一些。",
+  "recap": "你现在可以说谢谢、不客气，也可以问候对方近况，或表示抱歉。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "danke",
+      "german": "Danke",
+      "zh": "谢谢",
+      "sentenceDe": "Danke!",
+      "sentenceZh": "谢谢！"
+    },
+    {
+      "id": "danke-schoen",
+      "german": "Danke schön",
+      "zh": "多谢",
+      "sentenceDe": "Danke schön!",
+      "sentenceZh": "非常感谢！"
+    },
+    {
+      "id": "bitte",
+      "german": "Bitte",
+      "zh": "请；不客气",
+      "sentenceDe": "Bitte!",
+      "sentenceZh": "请！／不客气！"
+    },
+    {
+      "id": "entschuldigung",
+      "german": "Entschuldigung",
+      "zh": "打扰一下；对不起",
+      "sentenceDe": "Entschuldigung!",
+      "sentenceZh": "打扰一下！"
+    },
+    {
+      "id": "es-tut-mir-leid",
+      "german": "Es tut mir leid",
+      "zh": "很抱歉",
+      "sentenceDe": "Es tut mir leid.",
+      "sentenceZh": "很抱歉。"
+    },
+    {
+      "id": "wie-geht-es-dir",
+      "german": "Wie geht es dir?",
+      "zh": "你好吗？",
+      "sentenceDe": "Wie geht es dir?",
+      "sentenceZh": "你好吗？"
+    },
+    {
+      "id": "mir-geht-es-gut",
+      "german": "Mir geht es gut",
+      "zh": "我很好",
+      "sentenceDe": "Mir geht es gut.",
+      "sentenceZh": "我很好。"
+    },
+    {
+      "id": "und-dir",
+      "german": "Und dir?",
+      "zh": "你呢？",
+      "sentenceDe": "Und dir?",
+      "sentenceZh": "你呢？"
+    }
+  ]
+}
