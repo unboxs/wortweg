@@ -132,6 +132,53 @@
   padding-left: max(1rem, env(safe-area-inset-left, 0px));
 }
 
+/* 字母听写 / 数字训练：全屏盖住底栏与桌面侧栏（同 teach-shell 层级）。 */
+.drill-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: auto;
+  background-color: #fafafa;
+  padding-top: calc(1rem + env(safe-area-inset-top, 0px));
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
+  padding-bottom: max(1.25rem, env(safe-area-inset-bottom, 0px));
+  padding-left: max(1rem, env(safe-area-inset-left, 0px));
+}
+
+html.dark .drill-overlay {
+  background-color: #0c0c0e;
+}
+
+.drill-overlay.is-keyboard {
+  /* visualViewport lock 会改 top/height；底部多留一点给输入框 */
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom, 0px));
+}
+
+.drill-desktop-hint {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .drill-desktop-hint {
+    display: inline;
+  }
+}
+
+.drill-mobile-hint {
+  display: inline;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .drill-mobile-hint {
+    display: none;
+  }
+}
+
+
 .toast-safe {
   top: calc(1rem + env(safe-area-inset-top, 0px));
   right: calc(1rem + env(safe-area-inset-right, 0px));

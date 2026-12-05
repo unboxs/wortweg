@@ -5,6 +5,7 @@ import {
   useWritingLists,
   type PracticeSource,
 } from '../hooks/usePracticePool'
+import BankCategoryGroups from './BankCategoryGroups'
 
 interface Props {
   value: PracticeSource | null
@@ -14,10 +15,10 @@ interface Props {
 
 function chipClass(selected: boolean, disabled = false) {
   if (disabled)
-    return 'chip cursor-not-allowed border border-zinc-200 text-zinc-300 dark:border-white/10 dark:text-zinc-600'
+    return 'chip cursor-not-allowed border border-zinc-200 text-[12px] text-zinc-300 dark:border-white/10 dark:text-zinc-600'
   if (selected)
-    return 'chip border border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
-  return 'chip border border-zinc-200 text-zinc-600 hover:border-amber-400/60 hover:text-amber-600 dark:border-white/10 dark:text-zinc-300 dark:hover:text-amber-300'
+    return 'chip border border-amber-400/60 bg-amber-400/10 text-[12px] text-amber-600 dark:text-amber-300'
+  return 'chip border border-zinc-200 text-[12px] text-zinc-600 hover:border-amber-400/60 hover:text-amber-600 dark:border-white/10 dark:text-zinc-300 dark:hover:text-amber-300'
 }
 
 export default function PracticeSourcePicker({ value, onChange }: Props) {
@@ -49,24 +50,13 @@ export default function PracticeSourcePicker({ value, onChange }: Props) {
 
       <div>
         <div className="mb-2 text-xs text-zinc-500 dark:text-zinc-400">词库主题</div>
-        <div className="flex flex-wrap gap-1.5">
-          {BANK.map((b) => {
-            const src: PracticeSource = { kind: 'bank', id: b.id }
-            const empty = b.entries.length === 0
-            return (
-              <button
-                key={b.id}
-                type="button"
-                className={chipClass(isSelected(src), empty)}
-                disabled={empty}
-                onClick={() => onChange(src)}
-              >
-                {b.name}
-                <span className="tabular-nums opacity-50">{b.entries.length}</span>
-              </button>
-            )
-          })}
-        </div>
+        <BankCategoryGroups
+          categories={BANK}
+          selectedId={value?.kind === 'bank' ? value.id : null}
+          onSelect={(cat) => onChange({ kind: 'bank', id: cat.id })}
+          countFor={(cat) => ({ label: String(cat.entries.length), disabled: cat.entries.length === 0 })}
+          searchPlaceholder="搜索词库主题或词条…"
+        />
       </div>
 
       {decks.length > 0 && (
