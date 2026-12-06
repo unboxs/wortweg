@@ -63,5 +63,281 @@
       "sentenceDe": "Und dir?",
       "sentenceZh": "你呢？"
     }
+  ],
+  "listen": [
+    {
+      "id": "a1-02-courtesy-story",
+      "kind": "story",
+      "titleDe": "Entschuldigung!",
+      "titleZh": "对不起！",
+      "hookZh": "听 Ben 向 Anna 道歉，两人也互相问候、道谢。",
+      "lines": [
+        {
+          "id": "a1-02-courtesy-story-l1",
+          "speaker": "旁白",
+          "de": "Anna und Ben sind hier.",
+          "zh": "安娜和本在这里。"
+        },
+        {
+          "id": "a1-02-courtesy-story-l2",
+          "speaker": "Ben",
+          "de": "Entschuldigung, Anna!",
+          "zh": "对不起，安娜！"
+        },
+        {
+          "id": "a1-02-courtesy-story-l3",
+          "speaker": "Anna",
+          "de": "Hallo, Ben! Wie geht es dir?",
+          "zh": "你好，本！你好吗？"
+        },
+        {
+          "id": "a1-02-courtesy-story-l4",
+          "speaker": "Ben",
+          "de": "Es tut mir leid! Mir geht es gut. Und dir?",
+          "zh": "很抱歉！我很好。你呢？"
+        },
+        {
+          "id": "a1-02-courtesy-story-l5",
+          "speaker": "Anna",
+          "de": "Mir geht es gut. Danke!",
+          "zh": "我很好。谢谢！"
+        },
+        {
+          "id": "a1-02-courtesy-story-l6",
+          "speaker": "Ben",
+          "de": "Bitte!",
+          "zh": "不客气！"
+        },
+        {
+          "id": "a1-02-courtesy-story-l7",
+          "speaker": "Anna",
+          "de": "Danke schön!",
+          "zh": "非常感谢！"
+        },
+        {
+          "id": "a1-02-courtesy-story-l8",
+          "speaker": "Ben",
+          "de": "Bitte, Anna! Tschüss!",
+          "zh": "不客气，安娜！再见！"
+        },
+        {
+          "id": "a1-02-courtesy-story-l9",
+          "speaker": "Anna",
+          "de": "Tschüss! Bis bald!",
+          "zh": "再见！回头见！"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-02-courtesy-story-q1",
+          "promptZh": "Ben 一开始对 Anna 说了什么？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Entschuldigung, Anna!"
+            },
+            {
+              "id": "b",
+              "text": "Danke schön!"
+            },
+            {
+              "id": "c",
+              "text": "Bis bald!"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-02-courtesy-story-q2",
+          "promptZh": "Anna 问 Ben 近况时说的是？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Wie geht es dir?"
+            },
+            {
+              "id": "b",
+              "text": "Es tut mir leid!"
+            },
+            {
+              "id": "c",
+              "text": "Danke schön!"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-02-courtesy-story-q3",
+          "promptZh": "Anna 后来还说了哪一句表示感谢？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Danke schön!"
+            },
+            {
+              "id": "b",
+              "text": "Entschuldigung!"
+            },
+            {
+              "id": "c",
+              "text": "Es tut mir leid!"
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Anna",
+          "zh": "安娜（人名）"
+        },
+        {
+          "de": "Ben",
+          "zh": "本（人名）"
+        },
+        {
+          "de": "sind hier",
+          "zh": "在这里"
+        }
+      ]
+    },
+    {
+      "id": "a1-02-courtesy-podcast",
+      "kind": "podcast",
+      "titleDe": "Danke und Bitte",
+      "titleZh": "谢谢和请",
+      "hookZh": "听 Lina 和 Max 在小节目里练习谢谢、请，以及道歉。",
+      "lines": [
+        {
+          "id": "a1-02-courtesy-podcast-l1",
+          "speaker": "Lina",
+          "de": "Hallo, Max! Wie geht es dir?",
+          "zh": "你好，马克斯！你好吗？"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-l2",
+          "speaker": "Max",
+          "de": "Mir geht es gut. Und dir?",
+          "zh": "我很好。你呢？"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-l3",
+          "speaker": "Lina",
+          "de": "Mir geht es gut, danke!",
+          "zh": "我很好，谢谢！"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-l4",
+          "speaker": "Max",
+          "de": "Entschuldigung, Lina!",
+          "zh": "对不起，莉娜！"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-l5",
+          "speaker": "Lina",
+          "de": "Bitte!",
+          "zh": "不客气！"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-l6",
+          "speaker": "Max",
+          "de": "Es tut mir leid!",
+          "zh": "很抱歉！"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-l7",
+          "speaker": "Lina",
+          "de": "Bitte, Max!",
+          "zh": "不客气，马克斯！"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-l8",
+          "speaker": "Max",
+          "de": "Danke schön!",
+          "zh": "非常感谢！"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-l9",
+          "speaker": "Lina",
+          "de": "Bitte! Tschüss, Max!",
+          "zh": "不客气！再见，马克斯！"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-l10",
+          "speaker": "Max",
+          "de": "Tschüss! Bis bald!",
+          "zh": "再见！回头见！"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-02-courtesy-podcast-q1",
+          "promptZh": "Lina 问 Max 近况，Max 怎么回答？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mir geht es gut. Und dir?"
+            },
+            {
+              "id": "b",
+              "text": "Es tut mir leid!"
+            },
+            {
+              "id": "c",
+              "text": "Danke schön!"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-q2",
+          "promptZh": "Max 道歉时还说了哪一句？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Es tut mir leid!"
+            },
+            {
+              "id": "b",
+              "text": "Wie geht es dir?"
+            },
+            {
+              "id": "c",
+              "text": "Bis bald!"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-02-courtesy-podcast-q3",
+          "promptZh": "Max 怎么表示感谢？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Danke schön!"
+            },
+            {
+              "id": "b",
+              "text": "Entschuldigung, Lina!"
+            },
+            {
+              "id": "c",
+              "text": "Wie geht es dir?"
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Lina",
+          "zh": "莉娜（人名）"
+        },
+        {
+          "de": "Max",
+          "zh": "马克斯（人名）"
+        }
+      ]
+    }
   ]
 }

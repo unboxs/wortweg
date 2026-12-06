@@ -1,4 +1,12 @@
-import type { Course, CourseItem, CourseUnit, CourseUnitKind } from '../types'
+import type {
+  Course,
+  CourseItem,
+  CourseUnit,
+  CourseUnitKind,
+  ListenLine,
+  ListenPiece,
+  ListenQuestion,
+} from '../types'
 import courseMeta from './course.json'
 import unit01 from './units/a1-01-greetings.json'
 import unit02 from './units/a1-02-courtesy.json'
@@ -126,4 +134,40 @@ export function findItemRef(itemId: string): { unit: CourseUnit; item: CourseIte
 
 export function wordsUnitsCompleted(completedUnitIds: string[]): boolean {
   return A1_UNITS.some((u) => u.kind === 'words' && completedUnitIds.includes(u.id))
+}
+
+export type ListenRef =
+  | {
+      kind: 'piece'
+      unit: CourseUnit
+      piece: ListenPiece
+      question: ListenQuestion
+      lines: ListenLine[]
+    }
+  | {
+      kind: 'scene'
+      unit: CourseUnit
+      question: ListenQuestion
+      sceneId: string
+    }
+
+/** 听力题 id → 单元 / 片段或场景对话 / 题目。 */
+export function findListenRef(questionId: string): ListenRef | undefined {
+  for (const unit of A1_UNITS) {
+    if (unit.listen) {
+      for (const piece of unit.listen) {
+        const question = piece.questions.find((q) => q.id === questionId)
+        if (question) {
+          return { kind: 'piece', unit, piece, question, lines: piece.lines }
+        }
+      }
+    }
+    if (unit.listenQuestions && unit.sceneId) {
+      const question = unit.listenQuestions.find((q) => q.id === questionId)
+      if (question) {
+        return { kind: 'scene', unit, question, sceneId: unit.sceneId }
+      }
+    }
+  }
+  return undefined
 }

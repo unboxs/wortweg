@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { BookOpen, ListOrdered, Volume2, X } from 'lucide-react'
-import { A1_COURSE, findItemRef } from '../data/courses/a1-path'
+import { A1_COURSE, findItemRef, findListenRef, type ListenRef } from '../data/courses/a1-path'
+import { sceneById } from '../data/scenes'
+import type { ListenLine, ListenQuestion } from '../data/courses/types'
 import { ShadowRead } from '../components/ShadowRead'
 import { useSpeech } from '../hooks/useSpeech'
 import { useStore } from '../store'
@@ -33,17 +35,39 @@ export default function CourseSession({ mode }: { mode: Mode }) {
     [lists],
   )
 
-  const itemIds = useMemo(() => {
-    if (mode === 'errors') return unresolvedErrors(progress).map((e) => e.itemId)
-    const due = dueItems(progress)
-    if (due.length > 0) return due
-    return recentReviewItems(progress, 12)
-  }, [mode])
+  type SessionCard =
+    | { kind: 'practice'; item: CoursePracticeItem }
+    | { kind: 'listen-error'; ref: ListenRef; lines: ListenLine[] }
 
-  const items = useMemo(() => {
+  const cards = useMemo((): SessionCard[] => {
+    if (mode === 'errors') {
+      const out: SessionCard[] = []
+      for (const e of unresolvedErrors(progress)) {
+        const listen = findListenRef(e.itemId)
+        if (listen) {
+          let lines: ListenLine[] = []
+          if (listen.kind === 'piece') {
+            lines = listen.lines
+          } else {
+            const scene = sceneById(listen.sceneId)
+            lines = (scene?.lines ?? []).map((l) => ({
+              id: l.id,
+              speaker: l.speaker,
+              de: l.de,
+              zh: '',
+            }))
+          }
+          out.push({ kind: 'listen-error', ref: listen, lines })
+          continue
+        }
+        const practice = buildItemsPractice([e.itemId])
+        if (practice[0]) out.push({ kind: 'practice', item: practice[0] })
+      }
+      return out
+    }
+    const due = dueItems(progress)
+    const itemIds = due.length > 0 ? due : recentReviewItems(progress, 12)
     const courseItems = buildItemsPractice(itemIds)
-    if (mode === 'errors') return courseItems
-    // 温习已掌握的词：并入复习池（最多 6 个），用读选中文
     const extra = shuffle(mastered)
       .slice(0, 6)
       .map((e) => {
@@ -59,8 +83,8 @@ export default function CourseSession({ mode }: { mode: Mode }) {
           sentence: { de: e.german, zh: e.zh },
         }
       })
-    return shuffle([...courseItems, ...extra])
-  }, [itemIds, mastered, mode])
+    return shuffle([...courseItems, ...extra]).map((item) => ({ kind: 'practice' as const, item }))
+  }, [mode, mastered])
   const [index, setIndex] = useState(0)
   const [typed, setTyped] = useState('')
   const [placed, setPlaced] = useState<number[]>([])
@@ -105,7 +129,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
   const emptyLine =
     mode === 'errors' ? '暂时没有未解决的错题。' : '现在没有需要复习的词，继续往下学吧。'
 
-  if (items.length === 0) {
+  if (cards.length === 0) {
     return (
       <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
         <header className="flex items-center justify-between gap-3 px-4 pt-3">
@@ -126,15 +150,21 @@ export default function CourseSession({ mode }: { mode: Mode }) {
     )
   }
 
-  const current = items[index]
+  const card = cards[index]
   const normal = capsuleChrome(
     activePass === 'normal' ? speechUi : { mode: 'idle', phase: 'none' },
     'normal',
     '常速'
   )
 
+  const currentId = () => {
+    if (!card) return ''
+    if (card.kind === 'listen-error') return card.ref.question.id
+    return card.item.itemId
+  }
+
   const applyResult = (ok: boolean) => {
-    const id = current.itemId
+    const id = currentId()
     if (id.startsWith('mastered:')) {
       if (ok) recordStudy(1)
       return
@@ -167,18 +197,29 @@ export default function CourseSession({ mode }: { mode: Mode }) {
       advanceTimer.current = null
     }
     clearPlay()
-    if (index + 1 >= items.length) nav('/study')
+    if (index + 1 >= cards.length) nav('/study')
     else setIndex((i) => i + 1)
   }
 
   const correctLabel = () => {
+    if (!card) return ''
+    if (card.kind === 'listen-error') {
+      const q = card.ref.question
+      return q.options.find((o) => o.id === q.answerId)?.text ?? q.answerId
+    }
+    const current = card.item
     if (current.kind === 'listen' || current.kind === 'read') return current.answerZh
     if (current.kind === 'write' || current.kind === 'cloze') return current.answer
     if (current.kind === 'tiles') return current.answer.join(' ')
     return current.sentenceDe
   }
 
-  const ref = findItemRef(current.itemId)
+  const ref =
+    card?.kind === 'listen-error'
+      ? { unit: card.ref.unit }
+      : card
+        ? findItemRef(card.item.itemId)
+        : undefined
 
   return (
     <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
@@ -194,12 +235,29 @@ export default function CourseSession({ mode }: { mode: Mode }) {
           </div>
         </div>
         <span className="text-xs tabular-nums text-zinc-400">
-          {index + 1}/{items.length}
+          {index + 1}/{cards.length}
         </span>
       </header>
 
       <main className="flex flex-1 flex-col px-4 pb-8 pt-4">
         <div className="card flex flex-1 flex-col p-5">
+          {card?.kind === 'listen-error' && (
+            <ListenErrorCard
+              question={card.ref.question}
+              lines={card.lines}
+              status={status}
+              playText={playText}
+              onPick={(optId) => {
+                if (status !== 'idle') return
+                if (optId === card.ref.question.answerId) markCorrect()
+                else markWrong()
+              }}
+            />
+          )}
+          {card?.kind === 'practice' && (() => {
+            const current = card.item
+            return (
+            <>
           {current.kind === 'listen' && (
             <>
               <button type="button" className={`btn btn-gold h-10 self-start ${normal.glow ? 'transport-playing' : ''}`} onClick={() => void playText(current.promptAudio)}>
@@ -319,6 +377,9 @@ export default function CourseSession({ mode }: { mode: Mode }) {
             </>
           )}
 
+            </>
+            )
+          })()}
           {status === 'correct' && (
             <div className="mt-auto pt-6">
               <p className="font-medium text-emerald-600 dark:text-emerald-400">对了</p>
@@ -339,5 +400,58 @@ export default function CourseSession({ mode }: { mode: Mode }) {
         </div>
       </main>
     </div>
+  )
+}
+
+function ListenErrorCard({
+  question,
+  lines,
+  status,
+  playText,
+  onPick,
+}: {
+  question: ListenQuestion
+  lines: ListenLine[]
+  status: 'idle' | 'correct' | 'wrong'
+  playText: (text: string) => Promise<void>
+  onPick: (optId: string) => void
+}) {
+  const playAll = async () => {
+    for (const line of lines) {
+      await playText(line.de)
+    }
+  }
+  return (
+    <>
+      <p className="text-sm text-zinc-500">听力错题 · 再听一遍相关音频后作答</p>
+      <button type="button" className="btn btn-gold mt-3 h-10 self-start" onClick={() => void playAll()}>
+        <Volume2 size={15} /> 播放全部
+      </button>
+      <ul className="mt-3 max-h-40 space-y-1 overflow-y-auto text-sm">
+        {lines.map((l) => (
+          <li key={l.id} className="flex items-center justify-between gap-2">
+            <span className="text-[11px] text-amber-600">{l.speaker || '旁白'}</span>
+            <button type="button" className="btn btn-ghost h-8 px-2" onClick={() => void playText(l.de)}>
+              <Volume2 size={12} /> 常速
+            </button>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-4 text-base font-medium leading-relaxed">{question.promptZh}</p>
+      <div className="mt-4 grid gap-2">
+        {question.options.map((opt) => (
+          <button
+            key={opt.id}
+            type="button"
+            disabled={status !== 'idle'}
+            className="card w-full p-3 text-left text-sm"
+            onClick={() => onPick(opt.id)}
+          >
+            <span className="mr-2 text-xs text-zinc-400">{opt.id.toUpperCase()}.</span>
+            {opt.text}
+          </button>
+        ))}
+      </div>
+    </>
   )
 }

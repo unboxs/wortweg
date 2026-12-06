@@ -63,5 +63,283 @@
       "sentenceDe": "Er ist dort.",
       "sentenceZh": "他在那边。"
     }
+  ],
+  "listen": [
+    {
+      "id": "a1-05-particles-story",
+      "kind": "story",
+      "titleDe": "Ja oder nein?",
+      "titleZh": "是还是不是？",
+      "hookZh": "听 Anna 和 Ben 回答是或不是，并说说“也、只、很、这里、那边”。",
+      "lines": [
+        {
+          "id": "a1-05-particles-story-l1",
+          "speaker": "Anna",
+          "de": "Bist du hier?",
+          "zh": "你在这里吗？"
+        },
+        {
+          "id": "a1-05-particles-story-l2",
+          "speaker": "Ben",
+          "de": "Ja, ich bin hier.",
+          "zh": "是的，我在这里。"
+        },
+        {
+          "id": "a1-05-particles-story-l3",
+          "speaker": "Anna",
+          "de": "Bist du dort?",
+          "zh": "你在那边吗？"
+        },
+        {
+          "id": "a1-05-particles-story-l4",
+          "speaker": "Ben",
+          "de": "Nein, ich bin nicht dort.",
+          "zh": "不是，我不在那边。"
+        },
+        {
+          "id": "a1-05-particles-story-l5",
+          "speaker": "Anna",
+          "de": "Ist es gut?",
+          "zh": "这好吗？"
+        },
+        {
+          "id": "a1-05-particles-story-l6",
+          "speaker": "Ben",
+          "de": "Ja, es ist sehr gut.",
+          "zh": "是的，这很好。"
+        },
+        {
+          "id": "a1-05-particles-story-l7",
+          "speaker": "Anna",
+          "de": "Ich bin auch hier.",
+          "zh": "我也在这里。"
+        },
+        {
+          "id": "a1-05-particles-story-l8",
+          "speaker": "Ben",
+          "de": "Nur du bist hier?",
+          "zh": "只有你在这里吗？"
+        },
+        {
+          "id": "a1-05-particles-story-l9",
+          "speaker": "Anna",
+          "de": "Nein, wir sind hier.",
+          "zh": "不是，我们在这里。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-05-particles-story-q1",
+          "promptZh": "Ben 在不在那边？",
+          "options": [
+            {
+              "id": "a",
+              "text": "不在，他说 ich bin nicht dort"
+            },
+            {
+              "id": "b",
+              "text": "在，他说 Ja, ich bin dort"
+            },
+            {
+              "id": "c",
+              "text": "他没有回答"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-05-particles-story-q2",
+          "promptZh": "Ben 觉得“这”怎么样？",
+          "options": [
+            {
+              "id": "a",
+              "text": "很好（sehr gut）"
+            },
+            {
+              "id": "b",
+              "text": "不好"
+            },
+            {
+              "id": "c",
+              "text": "只是一般"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-05-particles-story-q3",
+          "promptZh": "“只有你在这里吗？” Anna 怎么回答？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nein, wir sind hier."
+            },
+            {
+              "id": "b",
+              "text": "Ja, nur du bist hier."
+            },
+            {
+              "id": "c",
+              "text": "Ja, ich bin dort."
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Anna",
+          "zh": "安娜（人名）"
+        },
+        {
+          "de": "Ben",
+          "zh": "本（人名）"
+        },
+        {
+          "de": "Bist du …?",
+          "zh": "你……吗？"
+        },
+        {
+          "de": "Ist es gut?",
+          "zh": "这好吗？"
+        }
+      ]
+    },
+    {
+      "id": "a1-05-particles-podcast",
+      "kind": "podcast",
+      "titleDe": "Hier und dort",
+      "titleZh": "这里和那边",
+      "hookZh": "听 Lina 和 Max 用是、不是和几个语气词做一段小对话节目。",
+      "lines": [
+        {
+          "id": "a1-05-particles-podcast-l1",
+          "speaker": "Lina",
+          "de": "Hallo, Max! Bist du hier?",
+          "zh": "你好，马克斯！你在这里吗？"
+        },
+        {
+          "id": "a1-05-particles-podcast-l2",
+          "speaker": "Max",
+          "de": "Ja, ich bin hier.",
+          "zh": "是的，我在这里。"
+        },
+        {
+          "id": "a1-05-particles-podcast-l3",
+          "speaker": "Lina",
+          "de": "Ist Otto dort?",
+          "zh": "奥托在那边吗？"
+        },
+        {
+          "id": "a1-05-particles-podcast-l4",
+          "speaker": "Max",
+          "de": "Nein, er ist nicht dort. Er ist hier.",
+          "zh": "不是，他不在那边。他在这里。"
+        },
+        {
+          "id": "a1-05-particles-podcast-l5",
+          "speaker": "Lina",
+          "de": "Ist es gut?",
+          "zh": "这好吗？"
+        },
+        {
+          "id": "a1-05-particles-podcast-l6",
+          "speaker": "Max",
+          "de": "Ja, es ist sehr gut.",
+          "zh": "是的，这很好。"
+        },
+        {
+          "id": "a1-05-particles-podcast-l7",
+          "speaker": "Lina",
+          "de": "Ich bin auch hier.",
+          "zh": "我也在这里。"
+        },
+        {
+          "id": "a1-05-particles-podcast-l8",
+          "speaker": "Max",
+          "de": "Nur wir sind hier?",
+          "zh": "只有我们在这里吗？"
+        },
+        {
+          "id": "a1-05-particles-podcast-l9",
+          "speaker": "Lina",
+          "de": "Ja. Anna ist nicht hier. Sie ist dort.",
+          "zh": "对。安娜不在这里。她在那边。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-05-particles-podcast-q1",
+          "promptZh": "Otto 在哪里？",
+          "options": [
+            {
+              "id": "a",
+              "text": "在这里，不在那边"
+            },
+            {
+              "id": "b",
+              "text": "在那边"
+            },
+            {
+              "id": "c",
+              "text": "节目没提到他"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-05-particles-podcast-q2",
+          "promptZh": "Lina 也在这里吗？",
+          "options": [
+            {
+              "id": "a",
+              "text": "在，她说 Ich bin auch hier."
+            },
+            {
+              "id": "b",
+              "text": "不在"
+            },
+            {
+              "id": "c",
+              "text": "只有 Max 在"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-05-particles-podcast-q3",
+          "promptZh": "Anna 在哪里？",
+          "options": [
+            {
+              "id": "a",
+              "text": "在那边（dort）"
+            },
+            {
+              "id": "b",
+              "text": "在这里"
+            },
+            {
+              "id": "c",
+              "text": "和 Otto 一起在这里"
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Lina",
+          "zh": "莉娜（人名）"
+        },
+        {
+          "de": "Max",
+          "zh": "马克斯（人名）"
+        },
+        {
+          "de": "Otto",
+          "zh": "奥托（人名）"
+        }
+      ]
+    }
   ]
 }

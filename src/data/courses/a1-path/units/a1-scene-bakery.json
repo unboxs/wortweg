@@ -6,5 +6,64 @@
   "tip": "在商店里对店员用 Sie（您），不要用 du。",
   "recap": "你现在可以在面包店用德语点一条面包和两个小面包卷。",
   "kind": "scene",
-  "sceneId": "bakery"
+  "sceneId": "bakery",
+  "listenQuestions": [
+    {
+      "id": "a1-scene-bakery-q1",
+      "promptZh": "你想买什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "一条面包和两个小面包卷"
+        },
+        {
+          "id": "b",
+          "text": "咖啡和蛋糕"
+        },
+        {
+          "id": "c",
+          "text": "一张车票"
+        }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-bakery-q2",
+      "promptZh": "一共多少钱？",
+      "options": [
+        {
+          "id": "a",
+          "text": "三欧元二十分"
+        },
+        {
+          "id": "b",
+          "text": "四欧元五十分"
+        },
+        {
+          "id": "c",
+          "text": "两欧元八十分"
+        }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-bakery-q3",
+      "promptZh": "店员最后还说了什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "Einen schönen Tag!"
+        },
+        {
+          "id": "b",
+          "text": "Gute Fahrt!"
+        },
+        {
+          "id": "c",
+          "text": "Mit Milch?"
+        }
+      ],
+      "answerId": "a"
+    }
+  ]
 }

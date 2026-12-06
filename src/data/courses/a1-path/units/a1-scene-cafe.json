@@ -6,5 +6,64 @@
   "tip": "在咖啡馆对店员用 Sie（您）。",
   "recap": "你现在可以在咖啡馆用德语点咖啡和蛋糕，并选择刷卡支付。",
   "kind": "scene",
-  "sceneId": "cafe"
+  "sceneId": "cafe",
+  "listenQuestions": [
+    {
+      "id": "a1-scene-cafe-q1",
+      "promptZh": "你点了什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "一杯咖啡和一块蛋糕"
+        },
+        {
+          "id": "b",
+          "text": "一条面包和两个小面包"
+        },
+        {
+          "id": "c",
+          "text": "只要一杯水"
+        }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-cafe-q2",
+      "promptZh": "要不要加牛奶？",
+      "options": [
+        {
+          "id": "a",
+          "text": "要，还加了一杯水"
+        },
+        {
+          "id": "b",
+          "text": "不要牛奶"
+        },
+        {
+          "id": "c",
+          "text": "只要牛奶，不要水"
+        }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-cafe-q3",
+      "promptZh": "怎么付钱？",
+      "options": [
+        {
+          "id": "a",
+          "text": "刷卡（mit Karte）"
+        },
+        {
+          "id": "b",
+          "text": "现金（Bar）"
+        },
+        {
+          "id": "c",
+          "text": "还没付钱"
+        }
+      ],
+      "answerId": "a"
+    }
+  ]
 }

@@ -22,9 +22,10 @@ import {
 } from '../lib/scenes'
 import { capsuleChrome } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
-import { completeUnit, loadCourseProgress, nextUnitId, saveCourseProgress, isUnitUnlocked } from '../lib/course-progress'
+import { addError, completeUnit, loadCourseProgress, nextUnitId, saveCourseProgress, isUnitUnlocked } from '../lib/course-progress'
 import { unitById } from '../data/courses/a1-path'
 import { isShadowDialogOpen } from '../lib/shadow-session'
+import CourseListen from '../components/CourseListen'
 
 /**
  * 生活场景播放器：封面 → 对话 → 看看这些词 → 练一练 → 收束。
@@ -230,10 +231,43 @@ function SceneFlow({ scene }: { scene: Scene }) {
             </ul>
 
             <p className="mt-4 text-center text-xs text-zinc-400">{scene.tip}</p>
-            <button type="button" className="btn btn-gold mt-6 w-full" onClick={() => go('phrases')}>
-              看看这些词
+            <button
+              type="button"
+              className="btn btn-gold mt-6 w-full"
+              onClick={() =>
+                go(
+                  courseUnit?.listenQuestions && courseUnit.listenQuestions.length > 0
+                    ? 'listen'
+                    : 'phrases',
+                )
+              }
+            >
+              {courseUnit?.listenQuestions && courseUnit.listenQuestions.length > 0
+                ? '听一听'
+                : '看看这些词'}
             </button>
           </section>
+        )}
+
+        {step === 'listen' && courseUnit?.listenQuestions && courseUnit.listenQuestions.length > 0 && (
+          <CourseListen
+            mode="scene"
+            questions={courseUnit.listenQuestions}
+            lines={scene.lines.map((l) => ({
+              id: l.id,
+              speaker: l.speaker,
+              de: l.de,
+              zh: '',
+            }))}
+            speak={speak}
+            stop={stop}
+            speechUi={speechUi}
+            slowRate={slowRate}
+            onWrong={(qid) => {
+              saveCourseProgress(addError(loadCourseProgress(), qid))
+            }}
+            onComplete={() => go('phrases')}
+          />
         )}
 
         {step === 'phrases' && (

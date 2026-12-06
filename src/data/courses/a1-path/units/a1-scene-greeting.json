@@ -6,5 +6,64 @@
   "tip": "和同学之间用 du。",
   "recap": "你现在可以用德语打招呼、说出自己的名字，并问对方近况。",
   "kind": "scene",
-  "sceneId": "greeting"
+  "sceneId": "greeting",
+  "listenQuestions": [
+    {
+      "id": "a1-scene-greeting-q1",
+      "promptZh": "先打招呼并说出自己名字的是谁？",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anna"
+        },
+        {
+          "id": "b",
+          "text": "Ben"
+        },
+        {
+          "id": "c",
+          "text": "店员"
+        }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-greeting-q2",
+      "promptZh": "Ben 说自己叫什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ben"
+        },
+        {
+          "id": "b",
+          "text": "Anna"
+        },
+        {
+          "id": "c",
+          "text": "Otto"
+        }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-greeting-q3",
+      "promptZh": "Anna 问 “Wie geht's?” 时，Ben 怎么回答？",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gut, danke. Und dir?"
+        },
+        {
+          "id": "b",
+          "text": "Freut mich."
+        },
+        {
+          "id": "c",
+          "text": "Guten Tag!"
+        }
+      ],
+      "answerId": "a"
+    }
+  ]
 }

@@ -3,7 +3,7 @@
  * 使用独立 localStorage 键，不改 wortweg-storage。
  */
 import type { CourseBox } from '../data/courses/types'
-import { A1_COURSE, A1_UNITS, findItemRef } from '../data/courses/a1-path'
+import { A1_COURSE, A1_UNITS, findItemRef, findListenRef } from '../data/courses/a1-path'
 
 export const COURSE_PROGRESS_KEY = 'wortweg-course-progress'
 
@@ -25,11 +25,15 @@ export interface CourseErrorEntry {
 
 export interface CourseWordsInProgress {
   unitId: string
-  step: 'teach' | 'practice'
+  step: 'teach' | 'listen' | 'practice'
   teachIdx: number
   practiceIdx: number
   /** 已生成的练习题快照（JSON 可序列化） */
   practiceItems: unknown[]
+  /** 听力中途：0 = 小故事，1 = 小播客 */
+  listenPieceIdx?: number
+  listenPhase?: 'audio' | 'quiz'
+  listenQuestionIdx?: number
 }
 
 export interface CourseProgressState {
@@ -80,12 +84,17 @@ export function loadCourseProgress(): CourseProgressState {
       if (
         !ip ||
         typeof ip.unitId !== 'string' ||
-        (ip.step !== 'teach' && ip.step !== 'practice') ||
+        (ip.step !== 'teach' && ip.step !== 'practice' && ip.step !== 'listen') ||
         typeof ip.teachIdx !== 'number' ||
         typeof ip.practiceIdx !== 'number' ||
         !Array.isArray(ip.practiceItems)
       ) {
         parsed.inProgress = null
+      } else if (ip.step === 'listen') {
+        const phaseOk = ip.listenPhase === 'audio' || ip.listenPhase === 'quiz' || ip.listenPhase == null
+        const pieceOk = ip.listenPieceIdx == null || typeof ip.listenPieceIdx === 'number'
+        const qOk = ip.listenQuestionIdx == null || typeof ip.listenQuestionIdx === 'number'
+        if (!phaseOk || !pieceOk || !qOk) parsed.inProgress = null
       }
     }
     return parsed
@@ -193,8 +202,10 @@ export function addError(
   itemId: string,
   now = Date.now()
 ): CourseProgressState {
-  const ref = findItemRef(itemId)
-  if (!ref) return state
+  const itemRef = findItemRef(itemId)
+  const listenRef = findListenRef(itemId)
+  if (!itemRef && !listenRef) return state
+  const unitId = itemRef?.unit.id ?? listenRef!.unit.id
   const errors = state.errors.slice()
   const idx = errors.findIndex((e) => e.itemId === itemId)
   if (idx >= 0) {
@@ -204,16 +215,21 @@ export function addError(
       unresolved: true,
       updatedAt: now,
       wrongCount: prev.wrongCount + 1,
-      unitId: ref.unit.id,
+      unitId,
     }
   } else {
     errors.push({
       itemId,
-      unitId: ref.unit.id,
+      unitId,
       unresolved: true,
       updatedAt: now,
       wrongCount: 1,
     })
+  }
+
+  // 词条错题才写 SRS；听力题只进错题本
+  if (!itemRef) {
+    return { ...state, errors, updatedAt: now }
   }
 
   const items = { ...state.items }
@@ -238,7 +254,10 @@ export function resolveErrorCorrect(
   const errors = state.errors.map((e) =>
     e.itemId === itemId ? { ...e, unresolved: false, updatedAt: now } : e
   )
-  return recordReviewCorrect({ ...state, errors }, itemId, now)
+  const next = { ...state, errors, updatedAt: now }
+  // 听力错题：只标记已解决，不造词条 SRS
+  if (!findItemRef(itemId)) return next
+  return recordReviewCorrect(next, itemId, now)
 }
 
 /** 错题再错：保持 unresolved，降回 box 1。 */

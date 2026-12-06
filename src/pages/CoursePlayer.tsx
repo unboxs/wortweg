@@ -38,6 +38,7 @@ import { gradeCloze, gradeTileOrder } from '../lib/practice-games'
 import { capsuleChrome } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
 import { isShadowDialogOpen } from '../lib/shadow-session'
+import CourseListen from '../components/CourseListen'
 
 /** color-only 高亮目标词；找不到则原样返回。 */
 function highlightGerman(sentence: string, target: string) {
@@ -351,7 +352,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
     : null
 
   const [step, setStep] = useState<CourseStep>(() => {
-    if (saved?.step === 'teach' || saved?.step === 'practice') return saved.step
+    if (saved?.step === 'teach' || saved?.step === 'practice' || saved?.step === 'listen') return saved.step
     return 'cover'
   })
   const [teachIdx, setTeachIdx] = useState(() => saved?.teachIdx ?? 0)
@@ -367,7 +368,13 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   const [activePass, setActivePass] = useState<'normal' | 'slow' | null>(null)
   const gestureSpeakDone = useRef(false)
 
-  const persistMid = (next: Partial<CourseWordsInProgress> & { step: 'teach' | 'practice' }) => {
+  const [listenPieceIdx, setListenPieceIdx] = useState(() => saved?.listenPieceIdx ?? 0)
+  const [listenPhase, setListenPhase] = useState<'audio' | 'quiz'>(
+    () => saved?.listenPhase === 'quiz' ? 'quiz' : 'audio',
+  )
+  const [listenQuestionIdx, setListenQuestionIdx] = useState(() => saved?.listenQuestionIdx ?? 0)
+
+  const persistMid = (next: Partial<CourseWordsInProgress> & { step: 'teach' | 'listen' | 'practice' }) => {
     if (completedAlready) return
     const snap: CourseWordsInProgress = {
       unitId: unit.id,
@@ -375,6 +382,9 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
       teachIdx: next.teachIdx ?? teachIdx,
       practiceIdx: next.practiceIdx ?? practiceIdx,
       practiceItems: (next.practiceItems as unknown[]) ?? (practice as unknown[]),
+      listenPieceIdx: next.listenPieceIdx ?? listenPieceIdx,
+      listenPhase: next.listenPhase ?? listenPhase,
+      listenQuestionIdx: next.listenQuestionIdx ?? listenQuestionIdx,
     }
     saveCourseProgress(saveWordsInProgress(loadCourseProgress(), snap))
   }
@@ -421,6 +431,9 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
       setPractice(fresh)
       setTeachIdx(0)
       setPracticeIdx(0)
+      setListenPieceIdx(0)
+      setListenPhase('audio')
+      setListenQuestionIdx(0)
       setMissed([])
       saveCourseProgress(clearWordsInProgress(loadCourseProgress()))
       go('teach')
@@ -449,12 +462,15 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
 
   const exitToStudy = () => {
     clearPlay()
-    if (step === 'teach' || step === 'practice') {
+    if (step === 'teach' || step === 'practice' || step === 'listen') {
       persistMid({
         step,
         teachIdx,
         practiceIdx,
         practiceItems: practice as unknown[],
+        listenPieceIdx,
+        listenPhase,
+        listenQuestionIdx,
       })
     }
     nav('/study')
@@ -512,11 +528,61 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
             playText={playText}
             clearPlay={clearPlay}
             onDone={() => {
-              setPracticeIdx(0)
-              persistMid({ step: 'practice', teachIdx, practiceIdx: 0, practiceItems: practice as unknown[] })
-              go('practice')
+              setListenPieceIdx(0)
+              setListenPhase('audio')
+              setListenQuestionIdx(0)
+              persistMid({
+                step: 'listen',
+                teachIdx,
+                listenPieceIdx: 0,
+                listenPhase: 'audio',
+                listenQuestionIdx: 0,
+                practiceItems: practice as unknown[],
+              })
+              go('listen')
             }}
             onAdvanceTeach={(idx) => persistMid({ step: 'teach', teachIdx: idx, practiceItems: practice as unknown[] })}
+          />
+        )}
+
+        {step === 'listen' && unit.listen && unit.listen.length > 0 && (
+          <CourseListen
+            mode="pieces"
+            pieces={unit.listen}
+            speak={speak}
+            stop={stop}
+            speechUi={speechUi}
+            slowRate={slowRate}
+            initialPieceIdx={listenPieceIdx}
+            initialPhase={listenPhase}
+            initialQuestionIdx={listenQuestionIdx}
+            onWrong={(qid) => {
+              saveCourseProgress(addError(loadCourseProgress(), qid))
+            }}
+            onProgress={(snap) => {
+              setListenPieceIdx(snap.listenPieceIdx)
+              setListenPhase(snap.listenPhase)
+              setListenQuestionIdx(snap.listenQuestionIdx)
+              persistMid({
+                step: 'listen',
+                teachIdx,
+                practiceItems: practice as unknown[],
+                ...snap,
+              })
+            }}
+            onComplete={() => {
+              setPracticeIdx(0)
+              persistMid({
+                step: 'practice',
+                teachIdx,
+                practiceIdx: 0,
+                practiceItems: practice as unknown[],
+                listenPieceIdx,
+                listenPhase: 'quiz',
+                listenQuestionIdx,
+              })
+              go('practice')
+            }}
           />
         )}
 
