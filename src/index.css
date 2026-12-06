@@ -1002,22 +1002,43 @@ html.dark .course-path {
     radial-gradient(120% 80% at 50% 0%, rgb(120 53 15 / 0.35), transparent 55%),
     linear-gradient(180deg, rgb(24 24 27 / 0.9), rgb(12 12 14 / 0.4));
 }
+.course-path-sticky-sentinel {
+  height: 1px;
+  width: 100%;
+  pointer-events: none;
+}
 .course-path-sticky {
   position: sticky;
-  top: calc(5.75rem + env(safe-area-inset-top, 0px));
+  top: var(--study-home-topbar-h, calc(5.75rem + env(safe-area-inset-top, 0px)));
   z-index: 20;
   margin: 0 0 0.75rem;
   padding: 0.85rem 1rem 0.95rem;
   border-radius: 1rem;
   border: 1px solid rgb(251 191 36 / 0.35);
-  background: rgb(255 255 255 / 0.92);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 8px 24px rgb(0 0 0 / 0.06);
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.04);
 }
 html.dark .course-path-sticky {
   border-color: rgb(245 158 11 / 0.28);
-  background: rgb(24 24 27 / 0.92);
-  box-shadow: 0 8px 24px rgb(0 0 0 / 0.35);
+  background: #09090b;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
+}
+.course-path-sticky--docked {
+  margin-bottom: 0.5rem;
+  border-radius: 0 0 1rem 1rem;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 1px solid rgb(228 228 231);
+  box-shadow: none;
+  padding-top: 0.65rem;
+  padding-bottom: 0.7rem;
+  background: #ffffff;
+}
+html.dark .course-path-sticky--docked {
+  border-bottom-color: rgb(39 39 42);
+  box-shadow: none;
+  background: #09090b;
 }
 .course-path-progress-track {
   height: 6px;
@@ -1058,7 +1079,7 @@ html.dark .course-path-reinforce-chip {
 }
 .course-path-trail {
   position: relative;
-  padding: 0.5rem 0.35rem 1.25rem;
+  padding: 0.5rem max(0.75rem, env(safe-area-inset-right, 0px)) 1.25rem max(0.75rem, env(safe-area-inset-left, 0px));
   min-height: 12rem;
 }
 .course-path-snake {
@@ -1113,13 +1134,22 @@ html.dark .course-path-section-banner {
 .course-path-station {
   --path-offset: 0%;
   position: relative;
-  left: 50%;
-  transform: translateX(calc(-50% + var(--path-offset)));
+  left: calc(50% + var(--path-offset));
+  transform: translateX(-50%);
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 0.75rem;
-  width: min(100%, 18.5rem);
-  scroll-margin-top: calc(11.5rem + env(safe-area-inset-top, 0px));
+  gap: 0.4rem;
+  width: min(9.75rem, 100%);
+  text-align: center;
+  scroll-margin-top: calc(var(--study-home-topbar-h, 5.75rem) + 6.5rem);
+}
+.course-path-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  width: 100%;
 }
 .course-path-node {
   position: relative;
@@ -1189,15 +1219,12 @@ html.dark .course-path-node--current {
   70% { box-shadow: 0 0 0 12px rgb(245 158 11 / 0); }
   100% { box-shadow: 0 0 0 0 rgb(245 158 11 / 0); }
 }
-.course-path-meta {
-  min-width: 0;
-  flex: 1;
-}
 .course-path-title {
   font-size: 0.92rem;
   font-weight: 700;
   color: rgb(39 39 42);
   line-height: 1.25;
+  text-align: center;
 }
 html.dark .course-path-title {
   color: rgb(244 244 245);
@@ -1219,6 +1246,8 @@ html.dark .course-path-title--muted {
   margin-top: 0.2rem;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 0.35rem;
   font-size: 12px;
   color: rgb(113 113 122);
@@ -1255,4 +1284,100 @@ html.dark .course-path-node-cta {
 @media (prefers-reduced-motion: reduce) {
   .course-path-node--pulse { animation: none; }
   .course-path-progress-fill { transition: none; }
+}
+
+/* Anki bookshelf on study home */
+.anki-bookshelf {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 0.85rem;
+}
+@media (min-width: 420px) {
+  .anki-bookshelf {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.anki-book {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+}
+.anki-book-cover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border: 0;
+  border-radius: 0.35rem 0.55rem 0.55rem 0.35rem;
+  color: #fff7ed;
+  cursor: pointer;
+  box-shadow:
+    inset -6px 0 10px rgb(0 0 0 / 0.18),
+    4px 6px 14px rgb(0 0 0 / 0.18);
+  padding: 0.85rem 0.7rem 0.7rem 0.85rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  transform: perspective(600px) rotateY(-4deg);
+  transform-origin: left center;
+}
+.anki-book-cover:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.anki-book-spine {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0.45rem;
+  border-radius: 0.35rem 0 0 0.35rem;
+  background: rgb(0 0 0 / 0.22);
+}
+.anki-book-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-shadow: 0 1px 2px rgb(0 0 0 / 0.35);
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.anki-book-level {
+  margin-top: 0.35rem;
+  font-size: 10px;
+  opacity: 0.9;
+}
+.anki-book-caption {
+  font-size: 11px;
+  color: rgb(113 113 122);
+  font-variant-numeric: tabular-nums;
+}
+html.dark .anki-book-caption {
+  color: rgb(161 161 170);
+}
+.anki-book-delete {
+  min-height: 44px;
+  width: 100%;
+}
+.anki-book-add {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: 0.55rem;
+  border: 1.5px dashed rgb(212 212 216);
+  background: transparent;
+  color: rgb(113 113 122);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+html.dark .anki-book-add {
+  border-color: rgb(63 63 70);
+  color: rgb(161 161 170);
 }

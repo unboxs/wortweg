@@ -29,7 +29,7 @@ import TeachCardSwiper from '../components/TeachCardSwiper'
 import { CourseHomeCard } from '../components/CoursePath'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import { decideTeachAutoplay } from '../lib/teach-autoplay'
-import { Bar } from '../components/ui'
+import { Bar, Modal } from '../components/ui'
 import NumberTrainer from '../components/NumberTrainer'
 import MatchGame from '../components/MatchGame'
 import ExerciseCard from '../components/ExerciseCard'
@@ -41,9 +41,17 @@ import {
   ANKI_STUDY_EMPTY,
   ANKI_STUDY_LOADING,
   ANKI_STUDY_TITLE,
-  ANKI_STUDY_WITH_DECKS,
   ankiStudyView,
 } from '../lib/anki-study-entry'
+import {
+  forgetImportedDeck,
+  getImportedDecks,
+  reloadImportedDecks,
+  restoreImportedDecks,
+} from '../hooks/useImportedDecks'
+import { revokeDeckObjectUrls } from '../lib/apkg/playback'
+import { commitDeckRemoval } from '../lib/apkg/remove-deck'
+import { deleteDeck } from '../lib/apkg/storage'
 
 /**
  * 学习区（全屏沉浸）：冷却期里唯一该待的地方。
@@ -738,6 +746,13 @@ export default function Study() {
 
 
 
+function bookCoverColor(deckId: string): string {
+  const palette = ['#b45309', '#0f766e', '#1d4ed8', '#7c3aed', '#be123c', '#a16207', '#0369a1', '#9f1239']
+  let h = 0
+  for (let i = 0; i < deckId.length; i++) h = (h * 31 + deckId.charCodeAt(i)) >>> 0
+  return palette[h % palette.length]
+}
+
 function MyDecksCourseEntries({
   decks,
   catalogReady,
@@ -750,6 +765,35 @@ function MyDecksCourseEntries({
   onOpen: (deckId: string) => void
 }) {
   const view = ankiStudyView(catalogReady, decks.length)
+  const fileInputRef = useRef<HTMLInputElement | null>(null)
+  const [pendingDelete, setPendingDelete] = useState<{ id: string; name: string } | null>(null)
+  const [removing, setRemoving] = useState(false)
+  const [removeError, setRemoveError] = useState<string | null>(null)
+  const [notice, setNotice] = useState<string | null>(null)
+
+  const confirmRemove = async () => {
+    const deck = pendingDelete
+    if (!deck || removing) return
+    setRemoving(true)
+    setRemoveError(null)
+    setNotice(null)
+    const result = await commitDeckRemoval(deck, {
+      deleteDeck,
+      forget: forgetImportedDeck,
+      restore: restoreImportedDecks,
+      current: getImportedDecks,
+      reload: reloadImportedDecks,
+    })
+    setRemoving(false)
+    if (result.ok) {
+      revokeDeckObjectUrls(deck.id)
+      setNotice(result.message)
+      setPendingDelete(null)
+      return
+    }
+    setRemoveError(result.message)
+  }
+
   return (
     <section className="card w-full p-5">
       <div className="flex items-center gap-2 font-semibold">
@@ -768,30 +812,84 @@ function MyDecksCourseEntries({
       )}
       {view === 'list' && (
         <>
-          <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">{ANKI_STUDY_WITH_DECKS}</p>
-          <ul className="mt-3 space-y-1.5">
+          <div className="anki-bookshelf mt-4">
             {decks.map((deck) => (
-              <li key={deck.id}>
+              <div key={deck.id} className="anki-book">
                 <button
                   type="button"
+                  className="anki-book-cover"
+                  style={{ background: bookCoverColor(deck.id) }}
                   disabled={!ready}
+                  aria-label={deck.name}
                   onClick={() => onOpen(deck.id)}
-                  className="flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-left text-sm transition hover:bg-amber-400/10 disabled:opacity-40"
                 >
-                  <span className="font-medium">
-                    {deck.name}
-                    {deck.level ? <span className="ml-1 text-[11px] font-normal text-zinc-400">{deck.level}</span> : null}
-                  </span>
-                  <span className="text-[11px] tabular-nums text-zinc-400">{deck.noteCount}</span>
+                  <span className="anki-book-spine" aria-hidden />
+                  <span className="anki-book-title">{deck.name}</span>
+                  {deck.level ? <span className="anki-book-level">{deck.level}</span> : null}
                 </button>
-              </li>
+                <div className="anki-book-caption">{deck.noteCount} 张</div>
+                <button
+                  type="button"
+                  className="btn btn-ghost anki-book-delete h-11 text-sm text-red-600 dark:text-red-300"
+                  aria-label={`删除「${deck.name}」`}
+                  onClick={() => {
+                    setRemoveError(null)
+                    setPendingDelete({ id: deck.id, name: deck.name })
+                  }}
+                >
+                  删除
+                </button>
+              </div>
             ))}
-          </ul>
+            <div className="anki-book">
+              <button
+                type="button"
+                className="anki-book-add"
+                aria-label="导入 Anki 牌组"
+                onClick={() => fileInputRef.current?.click()}
+              >
+                <PlusCircle size={22} />
+                <span className="text-xs font-semibold">导入</span>
+              </button>
+            </div>
+          </div>
+          {notice && (
+            <p role="status" className="mt-3 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 text-xs leading-relaxed text-emerald-800 dark:text-emerald-100">
+              {notice}
+            </p>
+          )}
+          {removeError && !pendingDelete && (
+            <p role="alert" className="mt-3 rounded-xl border border-red-300 bg-red-50 px-3 py-2 text-xs leading-relaxed text-red-700 dark:border-red-500/40 dark:bg-red-500/10 dark:text-red-200">
+              {removeError}
+            </p>
+          )}
           <div className="mt-4">
-            <ApkgImporter />
+            <ApkgImporter fileInputRef={fileInputRef} />
           </div>
         </>
       )}
+
+      <Modal
+        open={!!pendingDelete}
+        title="删除这套牌组？"
+        onClose={() => {
+          if (removing) return
+          setPendingDelete(null)
+        }}
+        footer={
+          <>
+            <button type="button" className="btn btn-ghost h-9" disabled={removing} onClick={() => setPendingDelete(null)}>
+              取消
+            </button>
+            <button type="button" className="btn btn-danger h-9" disabled={removing} onClick={() => void confirmRemove()}>
+              {removing ? '正在删除…' : '删除'}
+            </button>
+          </>
+        }
+      >
+        「{pendingDelete?.name}」的词条、音频和图片会从这台浏览器删掉。已经放进 Headlist 的文字会留下，但原声和图片会失效。
+        {removeError && <p className="mt-3 text-xs leading-relaxed text-red-600 dark:text-red-300">{removeError}</p>}
+      </Modal>
     </section>
   )
 }

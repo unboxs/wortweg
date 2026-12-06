@@ -38,7 +38,6 @@ describe('study home Anki 卡牌 entry', () => {
     expect(copy).toContain(ANKI_STUDY_LOADING)
     expect(study).toContain('ANKI_STUDY_TITLE')
     expect(study).toContain('ANKI_STUDY_EMPTY')
-    expect(study).toContain('ANKI_STUDY_WITH_DECKS')
     expect(study).toContain('ANKI_STUDY_LOADING')
     expect(study).toContain('<ApkgImporter')
     expect(study).not.toContain('if (!decks.length) return null')
@@ -46,11 +45,17 @@ describe('study home Anki 卡牌 entry', () => {
     expect(study).not.toContain('再练几题')
   })
 
-  it('lists decks and still wires startImported, with import available when decks exist', () => {
+  it('presents a bookshelf with cover open, delete confirm, and import when decks exist', () => {
+    expect(study).toContain('anki-bookshelf')
+    expect(study).toContain('anki-book-cover')
     expect(study).toContain('decks.map((deck)')
     expect(study).toContain('onOpen={(deckId) => startImported(deckId)}')
     expect(study).toContain('onClick={() => onOpen(deck.id)}')
     expect(study).toContain('catalogReady={decksReady}')
+    expect(study).toContain('删除这套牌组？')
+    expect(study).toContain('commitDeckRemoval')
+    expect(study).toContain('正在删除…')
+    expect(study).toContain('「{pendingDelete?.name}」的词条、音频和图片会从这台浏览器删掉。已经放进 Headlist 的文字会留下，但原声和图片会失效。')
     expect(study.split('<ApkgImporter').length - 1).toBeGreaterThanOrEqual(2)
   })
 })

@@ -67,6 +67,8 @@ export default function CoursePath() {
   const nodeRefs = useRef<Map<string, HTMLDivElement>>(new Map())
   const [snakeD, setSnakeD] = useState('')
   const [snakeSize, setSnakeSize] = useState({ w: 0, h: 0 })
+  const [stickyDocked, setStickyDocked] = useState(false)
+  const stickySentinelRef = useRef<HTMLDivElement | null>(null)
 
   const nodes = useMemo(
     () =>
@@ -126,9 +128,43 @@ export default function CoursePath() {
     else nodeRefs.current.delete(id)
   }
 
+  useLayoutEffect(() => {
+    const bar = document.querySelector('.study-home-topbar') as HTMLElement | null
+    if (!bar) return
+    const apply = () => {
+      const h = bar.getBoundingClientRect().height
+      document.documentElement.style.setProperty('--study-home-topbar-h', `${h}px`)
+    }
+    apply()
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(apply) : null
+    ro?.observe(bar)
+    window.addEventListener('resize', apply)
+    return () => {
+      window.removeEventListener('resize', apply)
+      ro?.disconnect()
+    }
+  }, [])
+
+  useEffect(() => {
+    const sentinel = stickySentinelRef.current
+    if (!sentinel) return
+    const topbarH = () => {
+      const raw = getComputedStyle(document.documentElement).getPropertyValue('--study-home-topbar-h').trim()
+      const n = parseFloat(raw)
+      return Number.isFinite(n) ? n : 92
+    }
+    const io = new IntersectionObserver(
+      ([entry]) => setStickyDocked(!entry.isIntersecting),
+      { root: null, threshold: 0, rootMargin: `-${topbarH()}px 0px 0px 0px` },
+    )
+    io.observe(sentinel)
+    return () => io.disconnect()
+  }, [])
+
   return (
     <section className="course-path w-full">
-      <div className="course-path-sticky">
+      <div ref={stickySentinelRef} className="course-path-sticky-sentinel" aria-hidden />
+      <div className={`course-path-sticky${stickyDocked ? ' course-path-sticky--docked' : ''}`}>
         <div className="flex items-center gap-2">
           <BookOpen size={16} className="text-amber-500 dark:text-amber-300" />
           <div className="min-w-0">
