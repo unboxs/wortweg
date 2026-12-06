@@ -552,6 +552,8 @@ html.dark .teach-action-title {
 
 /* 中 80%：牌桌。扑克牌 inset，不拉满屏幕边缘。 */
 .teach-stage {
+  position: relative;
+  z-index: 1;
   flex: 0 0 80%;
   height: 80%;
   min-height: 0;
@@ -758,9 +760,11 @@ html.dark .teach-example-skeleton-line {
    hidden 会沿底栏上沿裁掉光环。多留 padding-top，胶囊略偏下，光环落在
    底栏顶部与牌桌底部 gutter 里，不盖住扑克牌。三钮宽度仍靠 width:auto，不靠裁剪。 */
 .teach-action-bar {
+  position: relative;
+  z-index: 30;
   flex: 0 0 10%;
   height: 10%;
-  min-height: 0;
+  min-height: 44px;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -801,6 +805,7 @@ html.dark .teach-example-skeleton-line {
   align-items: center;
   justify-content: center;
   gap: 0.375rem;
+  min-height: 44px;
   width: auto;
   min-width: min(5.5rem, 26%);
   max-width: 8.5rem;

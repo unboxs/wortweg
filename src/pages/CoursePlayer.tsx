@@ -36,7 +36,7 @@ import {
 } from '../lib/course-pools'
 import { gradeCloze, gradeTileOrder } from '../lib/practice-games'
 import { capsuleChrome } from '../lib/teach-playback-ui'
-import { unlockMobileSpeech } from '../lib/tts'
+import { primeMobileTtsAudio, unlockMobileSpeech } from '../lib/tts'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import CourseListen from '../components/CourseListen'
 import TeachCardSwiper from '../components/TeachCardSwiper'
@@ -416,6 +416,8 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   const playToken = useRef(0)
   const [activePass, setActivePass] = useState<'normal' | 'slow' | null>(null)
   const gestureSpeakDone = useRef(false)
+  /** Index whose headword autoplay was started inside the cover/resume click. */
+  const gestureKickIdx = useRef<number | null>(null)
 
   const [listenPieceIdx, setListenPieceIdx] = useState(() => saved?.listenPieceIdx ?? 0)
   const [listenPhase, setListenPhase] = useState<'audio' | 'quiz'>(
@@ -457,19 +459,23 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
 
   const go = (next: CourseStep) => {
     if (isShadowDialogOpen()) return
-    clearPlay()
+    // Entering teach must not clearPlay: startLesson kicks headword in the same click.
+    if (next !== 'teach') clearPlay()
     setStep(next)
   }
 
-  const playText = async (text: string, pass: 'normal' | 'slow') => {
+  /** Start headword/sentence TTS from a user gesture. Prime TTS audio; never stop first. */
+  const playText = (text: string, pass: 'normal' | 'slow') => {
     unlockMobileSpeech()
+    primeMobileTtsAudio()
     const token = ++playToken.current
+    // Start speak() in this turn before any state that could re-render into a stop.
+    const pending = speak(text, pass === 'slow' ? slowRate : undefined)
     setActivePass(pass)
-    try {
-      await speak(text, pass === 'slow' ? slowRate : undefined)
-    } finally {
+    void pending.finally(() => {
       if (playToken.current === token) setActivePass(null)
-    }
+    })
+    return pending
   }
 
   const chrome = (pass: 'normal' | 'slow') => {
@@ -482,11 +488,13 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
     if (!autoSpeak) return
     const target = courseTeachAutoplayText(items[idx])
     if (!target) return
+    gestureKickIdx.current = idx
     void playText(target, 'normal')
   }
 
   const startLesson = (opts?: { resume?: boolean; replay?: boolean }) => {
     unlockMobileSpeech()
+    primeMobileTtsAudio()
     gestureSpeakDone.current = true
     if (opts?.replay || completedAlready) {
       const fresh = buildUnitPractice(unit)
@@ -554,6 +562,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
         chrome={chrome}
         playText={playText}
         clearPlay={clearPlay}
+        gestureKickIdx={gestureKickIdx}
         onExit={exitToStudy}
         onDone={() => {
           setListenPieceIdx(0)
@@ -714,6 +723,7 @@ function TeachPane({
   chrome,
   playText,
   clearPlay,
+  gestureKickIdx,
   onDone,
   onAdvanceTeach,
   onExit,
@@ -724,6 +734,7 @@ function TeachPane({
   chrome: (pass: 'normal' | 'slow') => ReturnType<typeof capsuleChrome>
   playText: (text: string, pass: 'normal' | 'slow') => Promise<void>
   clearPlay: () => void
+  gestureKickIdx: { current: number | null }
   onDone: () => void
   onAdvanceTeach?: (idx: number) => void
   onExit: () => void
@@ -737,7 +748,7 @@ function TeachPane({
   indexRef.current = index
 
   const speakHeadword = useCallback(
-    (idx: number, force = false) => {
+    (idx: number, opts?: { force?: boolean; fromGesture?: boolean }) => {
       const target = courseTeachAutoplayText(teachItems[idx])
       if (!target) return
       const decision = decideTeachAutoplay({
@@ -747,20 +758,25 @@ function TeachPane({
         nextIndex: idx,
         poolLength: teachItems.length,
       })
-      if (decision.stopPrevious) clearPlay()
-      if (decision.speakIndex == null) {
-        lastSpokenIdx.current = null
-        return
-      }
-      if (!force && lastSpokenIdx.current === decision.speakIndex) return
+      // Never clearPlay/stopSpeaking here — cancel()-then-speak is silent on Safari,
+      // and onSettled must not kill a 常速/慢速 tap for the same card.
+      if (decision.speakIndex == null) return
+      if (!opts?.force && lastSpokenIdx.current === decision.speakIndex) return
       lastSpokenIdx.current = decision.speakIndex
       void playText(target, 'normal')
     },
-    [autoSpeak, clearPlay, playText, teachItems],
+    [autoSpeak, playText, teachItems],
   )
 
   useEffect(() => {
-    speakHeadword(index, true)
+    // Cover/resume already started this index inside the click — do not stop+replay.
+    if (gestureKickIdx.current === index) {
+      lastSpokenIdx.current = index
+      gestureKickIdx.current = null
+      return
+    }
+    // Desktop fallback only when this index was not already kicked; never force-clear.
+    speakHeadword(index)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index, autoSpeak])
 
@@ -779,6 +795,7 @@ function TeachPane({
           const next = cur + 1
           setIndex(next)
           onAdvanceTeach?.(next)
+          speakHeadword(next, { fromGesture: true })
         }
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault()
@@ -787,17 +804,24 @@ function TeachPane({
         const next = cur - 1
         setIndex(next)
         onAdvanceTeach?.(next)
+        speakHeadword(next, { fromGesture: true })
       } else if (e.key === 's' || e.key === 'S') {
         const it = teachItems[indexRef.current]
-        if (it) void playText(it.german, 'normal')
+        if (it) {
+          lastSpokenIdx.current = indexRef.current
+          void playText(it.german, 'normal')
+        }
       } else if (e.key === 'd' || e.key === 'D') {
         const it = teachItems[indexRef.current]
-        if (it) void playText(it.german, 'slow')
+        if (it) {
+          lastSpokenIdx.current = indexRef.current
+          void playText(it.german, 'slow')
+        }
       }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [clearPlay, onAdvanceTeach, onDone, playText, setIndex, teachItems])
+  }, [clearPlay, onAdvanceTeach, onDone, playText, setIndex, speakHeadword, teachItems])
 
   if (!item) return null
 
@@ -830,12 +854,16 @@ function TeachPane({
           onIndexChange={(next) => {
             setIndex(next)
             onAdvanceTeach?.(next)
+            // Swipe/arrow is a user gesture — start autoplay here, not only in useEffect.
+            speakHeadword(next, { fromGesture: true })
           }}
           onFinish={() => {
             clearPlay()
             onDone()
           }}
           onSettled={(settled) => {
+            // Do not clearPlay; skip if this index already started (kick / swipe / 常速).
+            if (lastSpokenIdx.current === settled) return
             speakHeadword(settled)
           }}
           getKey={(it) => it.id}
@@ -856,7 +884,10 @@ function TeachPane({
                   <button
                     type="button"
                     className="w-full text-left"
-                    onPointerDown={() => unlockMobileSpeech()}
+                    onPointerDown={() => {
+                      unlockMobileSpeech()
+                      primeMobileTtsAudio()
+                    }}
                     onClick={() => void playText(it.sentenceDe, 'normal')}
                     aria-label="播放例句"
                   >
@@ -879,8 +910,14 @@ function TeachPane({
             className={`teach-capsule ${normal.glow ? 'transport-playing' : ''}`}
             aria-label={normal.ariaLabel}
             title={normal.ariaLabel}
-            onPointerDown={() => unlockMobileSpeech()}
-            onClick={() => void playText(item.german, 'normal')}
+            onPointerDown={() => {
+              unlockMobileSpeech()
+              primeMobileTtsAudio()
+            }}
+            onClick={() => {
+              lastSpokenIdx.current = index
+              void playText(item.german, 'normal')
+            }}
           >
             <Volume2 size={16} />
             <span>常速</span>
@@ -891,8 +928,14 @@ function TeachPane({
             className={`teach-capsule ${slow.glow ? 'transport-playing' : ''}`}
             aria-label={slow.ariaLabel}
             title={slow.ariaLabel}
-            onPointerDown={() => unlockMobileSpeech()}
-            onClick={() => void playText(item.german, 'slow')}
+            onPointerDown={() => {
+              unlockMobileSpeech()
+              primeMobileTtsAudio()
+            }}
+            onClick={() => {
+              lastSpokenIdx.current = index
+              void playText(item.german, 'slow')
+            }}
           >
             <Turtle size={16} />
             <span>慢速</span>
