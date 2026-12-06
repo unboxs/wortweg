@@ -47,6 +47,8 @@ export interface CourseProgressState {
   errors: CourseErrorEntry[]
   /** 词课中途进度；缺省兼容旧数据 */
   inProgress?: CourseWordsInProgress | null
+  /** Best star score per unit (1–5). Optional for old saves. */
+  unitStars?: Record<string, 1 | 2 | 3 | 4 | 5>
   updatedAt: number
 }
 
@@ -81,6 +83,7 @@ export function loadCourseProgress(): CourseProgressState {
     }
     if (!Array.isArray(parsed.errors)) parsed.errors = []
     if (!('inProgress' in parsed)) parsed.inProgress = null
+    if (!parsed.unitStars || typeof parsed.unitStars !== 'object') parsed.unitStars = {}
     else if (parsed.inProgress != null) {
       const ip = parsed.inProgress as CourseWordsInProgress
       if (
@@ -194,6 +197,29 @@ export function completeUnit(
     state.inProgress?.unitId === unitId ? null : state.inProgress ?? null
 
   return { ...state, items, completedUnitIds, inProgress, updatedAt: now }
+}
+
+/** Persist best-of stars for a completed unit (1–5). */
+export function recordUnitStars(
+  state: CourseProgressState,
+  unitId: string,
+  stars: number,
+  now = Date.now(),
+): CourseProgressState {
+  const nextStars = Math.max(1, Math.min(5, Math.round(stars))) as 1 | 2 | 3 | 4 | 5
+  const prev = state.unitStars?.[unitId]
+  const best = prev != null ? (Math.max(prev, nextStars) as 1 | 2 | 3 | 4 | 5) : nextStars
+  return {
+    ...state,
+    unitStars: { ...(state.unitStars ?? {}), [unitId]: best },
+    updatedAt: now,
+  }
+}
+
+export function unitStarsFor(state: CourseProgressState, unitId: string): 1 | 2 | 3 | 4 | 5 | null {
+  const v = state.unitStars?.[unitId]
+  if (v === 1 || v === 2 || v === 3 || v === 4 || v === 5) return v
+  return null
 }
 
 export function unresolvedErrors(state: CourseProgressState): CourseErrorEntry[] {

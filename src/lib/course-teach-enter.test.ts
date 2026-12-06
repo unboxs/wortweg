@@ -14,23 +14,36 @@ describe('course teach enter autoplay', () => {
     expect(player).toContain("go('teach')")
   })
 
-  it('go(teach) does not clearPlay, and startLesson kicks headword after prime', () => {
-    expect(player).toContain("if (next !== 'teach') clearPlay()")
+  it('go(teach/practice) does not clearPlay, and autoplay uses thenSlow/speakLesson', () => {
+    expect(player).toContain("if (next !== 'teach' && next !== 'practice') clearPlay()")
     expect(player).toContain('kickTeachHeadword')
-    expect(player).toContain('gestureKickIdx')
+    expect(player).toContain('playLessonHeadword')
+    expect(player).toContain('speakLesson')
     expect(player).toContain('primeMobileTtsAudio()')
   })
 
-  it('常速/慢速 play the headword without clearPlay before speak in the handler', () => {
-    // Capsule clicks call playText(item.german, ...) and do not call clearPlay in onClick
-    expect(player).toContain('void playText(item.german, \'normal\')')
-    expect(player).toContain('void playText(item.german, \'slow\')')
-    const normalClick = player.slice(player.indexOf('void playText(item.german, \'normal\')') - 120, player.indexOf('void playText(item.german, \'normal\')') + 40)
-    expect(normalClick).not.toContain('clearPlay(')
-    // speakHeadword must not clearPlay before playText
+  it('常速/慢速 play the headword without thenSlow; autoplay uses lesson path', () => {
+    expect(player).toContain("void playText(item.german, 'normal')")
+    expect(player).toContain("void playText(item.german, 'slow')")
+    expect(player).toContain('void playLessonHeadword(target)')
     const sh = player.slice(player.indexOf('const speakHeadword'), player.indexOf('useEffect(() => {', player.indexOf('const speakHeadword')))
     expect(sh).not.toContain('clearPlay(')
-    expect(sh).toContain('void playText(target, \'normal\')')
+    expect(sh).toContain('playLessonHeadword')
     expect(player).not.toContain('下一张')
+  })
+
+  it('listen practice autoplays promptAudio when autoSpeak is on', () => {
+    expect(player).toContain("item.kind !== 'listen'")
+    expect(player).toContain('item.promptAudio')
+    expect(player).toContain("playText(item.promptAudio, 'normal')")
+  })
+})
+
+describe('course path stars', () => {
+  it('renders stored stars only on completed nodes', () => {
+    const path = readFileSync(join(root, 'src/components/CoursePath.tsx'), 'utf8')
+    expect(path).toContain('unitStarsFor')
+    expect(path).toContain('最好成绩')
+    expect(path).toContain('course-path-stars')
   })
 })

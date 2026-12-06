@@ -22,6 +22,7 @@ import {
   saveCourseProgress,
   saveWordsInProgress,
   wordsInProgressFor,
+  recordUnitStars,
   type CourseWordsInProgress,
 } from '../lib/course-progress'
 import {
@@ -44,12 +45,16 @@ import { decideTeachAutoplay } from '../lib/teach-autoplay'
 import { courseTeachAutoplayText } from '../lib/course-listen-ui'
 import { courseRunStars } from '../lib/course-stars'
 import {
-  CORRECT_FEEDBACK,
   WRONG_ERROR_BOOK,
+  courseWrongHaptic,
   mcWrongHint,
   tilesWrongHint,
   writeWrongHint,
 } from '../lib/course-feedback'
+import {
+  charactersFromSpeakers,
+  coverCastLine,
+} from '../data/characters'
 
 /** color-only 高亮目标词；找不到则原样返回。 */
 function highlightGerman(sentence: string, target: string) {
@@ -97,7 +102,9 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
 
   const markDone = (stars = 5) => {
     setRunStars(stars)
-    finishAndSave(unit.id)
+    let next = completeUnit(loadCourseProgress(), unit.id)
+    next = recordUnitStars(next, unit.id, stars)
+    saveCourseProgress(next)
     setPhase('recap')
   }
 
@@ -281,6 +288,7 @@ function CourseSentenceActivity({
   }
   const markWrong = () => {
     setStatus('wrong')
+    courseWrongHaptic()
     setMissCount((n) => n + 1)
     const next = addError(loadCourseProgress(), current.itemId)
     saveCourseProgress(next)
@@ -317,7 +325,7 @@ function CourseSentenceActivity({
               {status === 'idle' && (
                 <button
                   type="button"
-                  className="btn btn-gold mt-3 self-start"
+                  className="btn btn-gold mt-3 self-end"
                   onClick={() => (gradeCloze(typed, current.answer) ? markCorrect() : markWrong())}
                 >
                   提交
@@ -363,10 +371,8 @@ function CourseSentenceActivity({
             </>
           )}
           {status !== 'idle' && (
-            <div className="course-feedback-slot">
-              {status === 'correct' ? (
-                <p className="font-medium text-emerald-600 dark:text-emerald-400">{CORRECT_FEEDBACK}</p>
-              ) : (
+            <div className={`course-feedback-slot ${status === 'correct' ? 'course-answer-correct' : 'course-answer-wrong'}`}>
+              {status === 'wrong' && (
                 <>
                   <p className="font-medium text-red-500 dark:text-red-300">
                     {current.kind === 'cloze'
@@ -409,7 +415,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   const [practice, setPractice] = useState<CoursePracticeItem[]>(
     () => restoredPractice && restoredPractice.length > 0 ? restoredPractice : buildUnitPractice(unit),
   )
-  const { speak, stop, speechUi } = useSpeech()
+  const { speak, speakLesson, stop, speechUi } = useSpeech()
   const slowRate = useStore((s) => s.settings.slowRate)
   const autoSpeak = useStore((s) => s.settings.autoSpeak)
   const recordStudy = useStore((s) => s.recordStudy)
@@ -460,7 +466,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   const go = (next: CourseStep) => {
     if (isShadowDialogOpen()) return
     // Entering teach must not clearPlay: startLesson kicks headword in the same click.
-    if (next !== 'teach') clearPlay()
+    if (next !== 'teach' && next !== 'practice') clearPlay()
     setStep(next)
   }
 
@@ -478,8 +484,26 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
     return pending
   }
 
+  /** Anki-style teach autoplay: normal then slow for the same headword. */
+  const playLessonHeadword = (text: string) => {
+    unlockMobileSpeech()
+    primeMobileTtsAudio()
+    const token = ++playToken.current
+    setActivePass('normal')
+    const pending = speakLesson(text)
+    void pending.finally(() => {
+      if (playToken.current === token) setActivePass(null)
+    })
+    return pending
+  }
+
   const chrome = (pass: 'normal' | 'slow') => {
-    const owns = activePass === pass
+    // During lesson autoplay, speechUi phase drives which capsule glows.
+    const phase = speechUi.phase
+    const owns =
+      activePass === pass ||
+      (activePass === 'normal' && pass === 'normal' && (phase === 'normal' || phase === 'none')) ||
+      (pass === 'slow' && phase === 'slow')
     const state = owns ? speechUi : { mode: 'idle' as const, phase: 'none' as const }
     return capsuleChrome(state, pass, pass === 'normal' ? '常速' : '慢速')
   }
@@ -489,7 +513,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
     const target = courseTeachAutoplayText(items[idx])
     if (!target) return
     gestureKickIdx.current = idx
-    void playText(target, 'normal')
+    void playLessonHeadword(target)
   }
 
   const startLesson = (opts?: { resume?: boolean; replay?: boolean }) => {
@@ -524,15 +548,17 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   }
 
   const onPracticeFinished = (missIds: string[]) => {
-    let next = completeUnit(loadCourseProgress(), unit.id)
-    next = clearWordsInProgress(next)
-    saveCourseProgress(next)
-    setMissed(missIds)
     const scoredPractice = practice.filter((p) => p.kind !== 'speak').length
     const listenQ = (unit.listen ?? []).reduce((n, p) => n + (p.questions?.length ?? 0), 0)
     const scored = scoredPractice + listenQ
     const missCount = new Set([...missIds, ...listenMissIds]).size
-    setRunStars(courseRunStars({ scored, missed: missCount }))
+    const stars = courseRunStars({ scored, missed: missCount })
+    let next = completeUnit(loadCourseProgress(), unit.id)
+    next = clearWordsInProgress(next)
+    next = recordUnitStars(next, unit.id, stars)
+    saveCourseProgress(next)
+    setMissed(missIds)
+    setRunStars(stars)
     go('recap')
   }
 
@@ -561,6 +587,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
         setIndex={setTeachIdx}
         chrome={chrome}
         playText={playText}
+        playLessonHeadword={playLessonHeadword}
         clearPlay={clearPlay}
         gestureKickIdx={gestureKickIdx}
         onExit={exitToStudy}
@@ -621,6 +648,11 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
             <BookOpen size={28} className="mx-auto text-amber-500 dark:text-amber-300" />
             <h1 className="mt-4 text-2xl font-bold tracking-tight">{unit.title}</h1>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.hook}</p>
+            {(() => {
+              const speakers = (unit.listen ?? []).flatMap((p) => (p.lines ?? []).map((l) => l.speaker))
+              const cast = coverCastLine(charactersFromSpeakers(speakers))
+              return cast ? <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">{cast}</p> : null
+            })()}
             <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {A1_COURSE.units.length} 课 · 8 个词</p>
             <button
               type="button"
@@ -722,6 +754,7 @@ function TeachPane({
   setIndex,
   chrome,
   playText,
+  playLessonHeadword,
   clearPlay,
   gestureKickIdx,
   onDone,
@@ -733,6 +766,7 @@ function TeachPane({
   setIndex: (n: number | ((i: number) => number)) => void
   chrome: (pass: 'normal' | 'slow') => ReturnType<typeof capsuleChrome>
   playText: (text: string, pass: 'normal' | 'slow') => Promise<void>
+  playLessonHeadword: (text: string) => Promise<void>
   clearPlay: () => void
   gestureKickIdx: { current: number | null }
   onDone: () => void
@@ -763,9 +797,9 @@ function TeachPane({
       if (decision.speakIndex == null) return
       if (!opts?.force && lastSpokenIdx.current === decision.speakIndex) return
       lastSpokenIdx.current = decision.speakIndex
-      void playText(target, 'normal')
+      void playLessonHeadword(target)
     },
-    [autoSpeak, playText, teachItems],
+    [autoSpeak, playLessonHeadword, teachItems],
   )
 
   useEffect(() => {
@@ -982,7 +1016,9 @@ function PracticePane({
   const [placed, setPlaced] = useState<number[]>([])
   const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
   const [chosen, setChosen] = useState<string | null>(null)
+  const [shake, setShake] = useState(false)
   const [spokenOnce, setSpokenOnce] = useState(false)
+  const autoSpeak = useStore((s) => s.settings.autoSpeak)
   const [missSet, setMissSet] = useState<Set<string>>(() => new Set())
   const missRef = useRef<Set<string>>(new Set())
   const advanceTimer = useRef<number | null>(null)
@@ -993,12 +1029,22 @@ function PracticePane({
     setPlaced([])
     setStatus('idle')
     setChosen(null)
+    setShake(false)
     setSpokenOnce(false)
-    clearPlay()
+    // Do not clearPlay here before listen autoplay kick.
     return () => {
       if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
     }
-  }, [index, clearPlay])
+  }, [index])
+
+  useEffect(() => {
+    const item = items[index]
+    if (!item || item.kind !== 'listen' || !autoSpeak) return
+    unlockMobileSpeech()
+    primeMobileTtsAudio()
+    void playText(item.promptAudio, 'normal')
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [index, autoSpeak])
 
   if (!current) {
     if (!finishedRef.current) {
@@ -1010,6 +1056,9 @@ function PracticePane({
 
   const markWrong = () => {
     setStatus('wrong')
+    setShake(true)
+    courseWrongHaptic()
+    window.setTimeout(() => setShake(false), 420)
     missRef.current = new Set(missRef.current).add(current.itemId)
     setMissSet(new Set(missRef.current))
     const next = addError(loadCourseProgress(), current.itemId)
@@ -1071,9 +1120,13 @@ function PracticePane({
           {index + 1} / {items.length}
         </span>
       </div>
-      <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">只练本课锁定的词句。打字区分大小写。</p>
+      <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">只练本课锁定的词句。打字区分大小写。如果只是大小写错了，会特别标出来。</p>
 
-      <div className="card mt-4 flex flex-1 flex-col p-5">
+      <div
+        className={`card mt-4 flex flex-1 flex-col p-5 ${shake ? 'course-answer-shake' : ''} ${
+          status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
+        }`}
+      >
         {current.kind === 'listen' && (
           <>
             <button
@@ -1162,7 +1215,7 @@ function PracticePane({
             {status === 'idle' && (
               <button
                 type="button"
-                className="btn btn-gold mt-3 self-start"
+                className="btn btn-gold mt-3 self-end"
                 onClick={() => {
                   if (transcribed(typed, current.answer)) markCorrect()
                   else markWrong()
@@ -1200,7 +1253,7 @@ function PracticePane({
             {status === 'idle' && (
               <button
                 type="button"
-                className="btn btn-gold mt-3 self-start"
+                className="btn btn-gold mt-3 self-end"
                 onClick={() => {
                   if (gradeCloze(typed, current.answer)) markCorrect()
                   else markWrong()
@@ -1308,9 +1361,7 @@ function PracticePane({
 
         {status !== 'idle' && (
           <div className="course-feedback-slot">
-            {status === 'correct' ? (
-              <p className="font-medium text-emerald-600 dark:text-emerald-400">{CORRECT_FEEDBACK}</p>
-            ) : (
+            {status === 'wrong' && (
               <>
                 <p className="font-medium text-red-500 dark:text-red-300">
                   {current.kind === 'listen' || current.kind === 'read'

@@ -22,6 +22,8 @@ import {
   saveWordsInProgress,
   unresolvedErrors,
   wordsInProgressFor,
+  recordUnitStars,
+  unitStarsFor,
 } from './course-progress'
 
 describe('course sequential unlock (15 mixed units)', () => {
@@ -188,4 +190,20 @@ describe('home CTA priority', () => {
 
 beforeEach(() => {
   localStorage.clear()
+})
+
+describe('unitStars best-of', () => {
+  it('keeps the higher score on replay', () => {
+    let s = emptyProgress()
+    s = recordUnitStars(s, 'a1-u1', 3)
+    expect(unitStarsFor(s, 'a1-u1')).toBe(3)
+    s = recordUnitStars(s, 'a1-u1', 5)
+    expect(unitStarsFor(s, 'a1-u1')).toBe(5)
+    s = recordUnitStars(s, 'a1-u1', 2)
+    expect(unitStarsFor(s, 'a1-u1')).toBe(5)
+  })
+
+  it('returns null when unset', () => {
+    expect(unitStarsFor(emptyProgress(), 'a1-u1')).toBeNull()
+  })
 })

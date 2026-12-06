@@ -4,6 +4,7 @@ import {
   AlignLeft,
   BookOpen,
   Check,
+  Star,
   Hash,
   Link2,
   Lock,
@@ -15,6 +16,7 @@ import { A1_COURSE, A1_UNITS } from '../data/courses/a1-path'
 import type { CourseUnitKind } from '../data/courses/types'
 import {
   completedCount,
+  unitStarsFor,
   currentUnitId,
   isUnitCompleted,
   isUnitUnlocked,
@@ -245,6 +247,7 @@ export default function CoursePath() {
                 setNodeRef={setNodeRef}
                 currentRef={currentRef}
                 pathCtaUnitId={path.kind !== 'done' ? path.unitId : null}
+                stars={node.state === 'completed' ? unitStarsFor(progress, node.unit.id) : null}
               />
             ))}
           </div>
@@ -260,12 +263,14 @@ function PathStation({
   setNodeRef,
   currentRef,
   pathCtaUnitId,
+  stars,
 }: {
   node: CoursePathNode
   isFocus: boolean
   setNodeRef: (id: string, el: HTMLDivElement | null) => void
   currentRef: { current: HTMLDivElement | null }
   pathCtaUnitId: string | null
+  stars: 1 | 2 | 3 | 4 | 5 | null
 }) {
   const chip = kindChip(node.unit.kind)
   const locked = node.state === 'locked'
@@ -292,6 +297,18 @@ function PathStation({
         <div className={`course-path-title ${locked ? 'course-path-title--muted' : ''}`}>
           {node.title}
         </div>
+        {stars != null ? (
+          <div className="course-path-stars" aria-label={`最好成绩 ${stars} 星`}>
+            {Array.from({ length: 5 }, (_, i) => (
+              <Star
+                key={i}
+                size={11}
+                className={i < stars ? 'course-path-star course-path-star--filled' : 'course-path-star'}
+                aria-hidden
+              />
+            ))}
+          </div>
+        ) : null}
         <div className="course-path-kindline">
           <KindIcon kind={node.unit.kind} />
           <span>{chip}</span>

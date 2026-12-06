@@ -11,11 +11,13 @@ import {
 import { capsuleChrome, type AudioUiState } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
 import {
-  CORRECT_FEEDBACK,
   WRONG_ERROR_BOOK_SHORT,
+  courseWrongHaptic,
   listenQuizWrongExtra,
   mcWrongHint,
 } from '../lib/course-feedback'
+import CharacterAvatar from './CharacterAvatar'
+import { characterForSpeaker, displayNameForResolve } from '../data/characters'
 
 export type ListenMidSnap = {
   listenPieceIdx: number
@@ -238,6 +240,7 @@ function ListenAudioSequential({
   const [lastPlayAttempted, setLastPlayAttempted] = useState(false)
   const [playFailed, setPlayFailed] = useState(false)
   const playToken = useRef(0)
+  const seenBios = useRef(new Set<string>())
   const scriptRef = useRef<HTMLDivElement | null>(null)
   const latestRef = useRef<HTMLDivElement | null>(null)
 
@@ -249,6 +252,10 @@ function ListenAudioSequential({
   }, [stop])
 
   useEffect(() => () => clearPlay(), [clearPlay])
+
+  useEffect(() => {
+    seenBios.current = new Set()
+  }, [piece.id])
 
   useEffect(() => {
     latestRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
@@ -342,8 +349,15 @@ function ListenAudioSequential({
           const layout = layoutForPiece(piece.kind, line.speaker, speakers)
           const isCurrent = i === visible.length - 1
           const speaker = line.speaker || '旁白'
+          const resolve = characterForSpeaker(speaker)
+          const display = displayNameForResolve(resolve)
           const normal = lineChrome(line.id, 'normal')
           const slow = lineChrome(line.id, 'slow')
+          const showBio =
+            resolve.kind === 'roster' &&
+            resolve.character.shortZh &&
+            !seenBios.current.has(resolve.character.id) &&
+            (seenBios.current.add(resolve.character.id), true)
           return (
             <div
               key={line.id}
@@ -351,9 +365,17 @@ function ListenAudioSequential({
               className={`listen-line-enter ${isCurrent ? 'listen-line-current' : 'listen-line-muted'} ${layoutClass(layout)}`}
             >
               {layout === 'narrator' ? (
-                <p className="text-center text-[11px] font-medium text-zinc-400">{speaker}</p>
+                <p className="text-center text-[11px] font-medium text-zinc-400">{display}</p>
               ) : (
-                <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{speaker}</div>
+                <div className="listen-speaker-row">
+                  <CharacterAvatar resolve={resolve} size={32} />
+                  <div className="min-w-0">
+                    <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{display}</div>
+                    {showBio ? (
+                      <p className="text-[10px] leading-snug text-zinc-400">{resolve.kind === 'roster' ? resolve.character.shortZh : null}</p>
+                    ) : null}
+                  </div>
+                </div>
               )}
               <p
                 lang="de"
@@ -589,7 +611,10 @@ function ListenQuizBlock({
     setPicked(optId)
     const ok = optId === current.answerId
     setStatus(ok ? 'correct' : 'wrong')
-    if (!ok) onWrong(current.id)
+    if (!ok) {
+      courseWrongHaptic()
+      onWrong(current.id)
+    }
   }
 
   const next = () => {
@@ -711,10 +736,12 @@ function ListenQuizBlock({
           </div>
 
           {status !== 'idle' && (
-            <div className="course-feedback-slot">
-              {status === 'correct' ? (
-                <p className="font-medium text-emerald-600 dark:text-emerald-400">{CORRECT_FEEDBACK}</p>
-              ) : (
+            <div
+              className={`course-feedback-slot ${
+                status === 'correct' ? 'course-answer-correct' : 'course-answer-wrong course-answer-shake'
+              }`}
+            >
+              {status === 'wrong' && (
                 <>
                   <p className="font-medium text-red-500 dark:text-red-300">
                     {mcWrongHint(

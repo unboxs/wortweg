@@ -22,6 +22,8 @@ import {
 } from '../lib/scenes'
 import { capsuleChrome } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
+import CharacterAvatar from '../components/CharacterAvatar'
+import { characterForSpeaker, coverCastLine, charactersFromSpeakers, displayNameForResolve } from '../data/characters'
 import { addError, completeUnit, loadCourseProgress, nextUnitId, saveCourseProgress, isUnitUnlocked } from '../lib/course-progress'
 import { unitById } from '../data/courses/a1-path'
 import { isShadowDialogOpen } from '../lib/shadow-session'
@@ -191,7 +193,16 @@ function SceneFlow({ scene }: { scene: Scene }) {
                 const slow = lineChrome(line.id, 'slow')
                 return (
                   <li key={line.id} className="card p-4">
-                    <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{line.speaker}</div>
+                    {(() => {
+                      const resolve = characterForSpeaker(line.speaker, { sceneId: scene.id })
+                      const display = displayNameForResolve(resolve)
+                      return (
+                        <div className="listen-speaker-row mb-1">
+                          <CharacterAvatar resolve={resolve} size={32} />
+                          <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{display}</div>
+                        </div>
+                      )
+                    })()}
                     <p
                       lang="de"
                       className={`mt-1 text-base font-medium leading-relaxed ${

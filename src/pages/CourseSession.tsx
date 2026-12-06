@@ -291,7 +291,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
               <p>{current.promptZh}</p>
               <input className="mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg dark:border-white/10 dark:bg-zinc-900" lang="de" autoCapitalize="off" value={typed} disabled={status !== 'idle'} onChange={(e) => setTyped(e.target.value)} placeholder="写下德语…" />
               {status === 'idle' && (
-                <button type="button" className="btn btn-gold mt-3 self-start" onClick={() => (transcribed(typed, current.answer) ? markCorrect() : markWrong())}>
+                <button type="button" className="btn btn-gold mt-3 self-end" onClick={() => (transcribed(typed, current.answer) ? markCorrect() : markWrong())}>
                   提交
                 </button>
               )}
@@ -303,7 +303,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
               <p className="mt-2 text-sm text-zinc-500">提示：{current.hint}</p>
               <input className="mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg dark:border-white/10 dark:bg-zinc-900" lang="de" autoCapitalize="off" value={typed} disabled={status !== 'idle'} onChange={(e) => setTyped(e.target.value)} />
               {status === 'idle' && (
-                <button type="button" className="btn btn-gold mt-3 self-start" onClick={() => (gradeCloze(typed, current.answer) ? markCorrect() : markWrong())}>
+                <button type="button" className="btn btn-gold mt-3 self-end" onClick={() => (gradeCloze(typed, current.answer) ? markCorrect() : markWrong())}>
                   提交
                 </button>
               )}
@@ -382,7 +382,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
           })()}
           {status === 'correct' && (
             <div className="mt-auto pt-6">
-              <p className="font-medium text-emerald-600 dark:text-emerald-400">对了</p>
+              <p className="sr-only">正确</p>
               <button type="button" className="btn btn-gold mt-3" onClick={advance}>
                 下一题
               </button>
