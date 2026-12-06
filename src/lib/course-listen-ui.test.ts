@@ -21,11 +21,11 @@ describe('course listen UI helpers', () => {
     expect(revealedLines(lines, 9)).toEqual(lines)
   })
 
-  it('nextAudioCta progresses 开始听 → 下一句 → 听完后回答', () => {
+  it('nextAudioCta progresses 开始听 → 继续 → 完成，继续', () => {
     expect(nextAudioCta(-1, 3)).toBe('开始听')
-    expect(nextAudioCta(0, 3)).toBe('下一句')
-    expect(nextAudioCta(1, 3)).toBe('下一句')
-    expect(nextAudioCta(2, 3)).toBe('听完后回答')
+    expect(nextAudioCta(0, 3)).toBe('继续')
+    expect(nextAudioCta(1, 3)).toBe('继续')
+    expect(nextAudioCta(2, 3)).toBe('完成，继续')
   })
 
   it('canGoToQuiz requires last line revealed and a play attempt', () => {
@@ -42,10 +42,11 @@ describe('course listen UI helpers', () => {
     expect(podcastSide(order, 'Otto')).toBe('left')
   })
 
-  it('layoutForPiece picks chapter vs bubble', () => {
-    expect(layoutForPiece('story', '旁白')).toBe('chapter-narrator')
-    expect(layoutForPiece('story', 'Anna')).toBe('chapter-speech')
-    expect(layoutForPiece('podcast', '旁白')).toBe('caption')
+  it('layoutForPiece uses chat bubbles for story and podcast', () => {
+    expect(layoutForPiece('story', '旁白')).toBe('narrator')
+    expect(layoutForPiece('story', 'Anna', ['Anna', 'Ben'])).toBe('bubble-left')
+    expect(layoutForPiece('story', 'Ben', ['Anna', 'Ben'])).toBe('bubble-right')
+    expect(layoutForPiece('podcast', '旁白')).toBe('narrator')
     expect(layoutForPiece('podcast', 'Lina', ['Lina', 'Max'])).toBe('bubble-left')
     expect(layoutForPiece('podcast', 'Max', ['Lina', 'Max'])).toBe('bubble-right')
   })

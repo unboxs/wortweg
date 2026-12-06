@@ -473,16 +473,19 @@ export default function Study() {
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          className="mx-auto w-full max-w-lg flex-1 space-y-4 px-4 pb-8 pt-3"
+          className={`mx-auto w-full flex-1 pb-8 pt-3 ${
+            homeTab === 'anki' ? 'max-w-lg space-y-4 px-4' : ''
+          }`}
         >
           {homeTab === 'course' ? (
             <div
               role="tabpanel"
               id="study-panel-course"
               aria-labelledby="study-tab-course"
+              className="w-full"
             >
               <CourseHomeCard />
-              <p className="mt-4 px-1 text-center text-[11px] leading-relaxed text-zinc-400">
+              <p className="mx-auto mt-4 max-w-lg px-4 text-center text-[11px] leading-relaxed text-zinc-400">
                 在课程里练过的词会计入今日目标。
               </p>
             </div>

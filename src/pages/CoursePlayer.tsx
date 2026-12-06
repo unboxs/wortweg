@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
-import { BookOpen, Check, ListOrdered, Turtle, Volume2, X } from 'lucide-react'
+import { BookOpen, Check, ListOrdered, Star, Turtle, Volume2, X } from 'lucide-react'
 import { A1_COURSE, unitById } from '../data/courses/a1-path'
 import type { CourseItem, CourseStep, CourseUnit } from '../data/courses/types'
 import { IpaLine } from '../components/IpaLine'
@@ -42,6 +42,14 @@ import CourseListen from '../components/CourseListen'
 import TeachCardSwiper from '../components/TeachCardSwiper'
 import { decideTeachAutoplay } from '../lib/teach-autoplay'
 import { courseTeachAutoplayText } from '../lib/course-listen-ui'
+import { courseRunStars } from '../lib/course-stars'
+import {
+  CORRECT_FEEDBACK,
+  WRONG_ERROR_BOOK,
+  mcWrongHint,
+  tilesWrongHint,
+  writeWrongHint,
+} from '../lib/course-feedback'
 
 /** color-only 高亮目标词；找不到则原样返回。 */
 function highlightGerman(sentence: string, target: string) {
@@ -84,9 +92,11 @@ function finishAndSave(unitId: string) {
 function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
   const nav = useNavigate()
   const [phase, setPhase] = useState<'cover' | 'activity' | 'recap'>('cover')
+  const [runStars, setRunStars] = useState(5)
   const progress = loadCourseProgress()
 
-  const markDone = () => {
+  const markDone = (stars = 5) => {
+    setRunStars(stars)
     finishAndSave(unit.id)
     setPhase('recap')
   }
@@ -174,6 +184,19 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
         {phase === 'recap' && (
           <section className="card flex flex-1 flex-col p-6">
             <h2 className="text-xl font-bold">本课完成</h2>
+            <div className="course-stars mt-3" aria-label={`本课 ${runStars} / 5 星`}>
+              <div className="flex items-center gap-1">
+                {Array.from({ length: 5 }, (_, i) => (
+                  <Star
+                    key={i}
+                    size={22}
+                    className={i < runStars ? 'fill-amber-400 text-amber-400' : 'text-zinc-300 dark:text-zinc-600'}
+                    aria-hidden
+                  />
+                ))}
+              </div>
+              <p className="mt-1 text-sm font-medium text-amber-700 dark:text-amber-300">本课 {runStars} / 5 星</p>
+            </div>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.recap}</p>
             <p className="mt-3 text-xs leading-relaxed text-zinc-400">{unit.tip}</p>
             <div className="mt-auto flex flex-col gap-2 pt-8">
@@ -201,7 +224,7 @@ function CourseSentenceActivity({
 }: {
   unit: CourseUnit
   completedUnitIds: string[]
-  onDone: () => void
+  onDone: (stars?: number) => void
   onExit: () => void
 }) {
   const drills = useMemo(() => buildCourseSentenceDrills(completedUnitIds, 8), [completedUnitIds])
@@ -209,6 +232,8 @@ function CourseSentenceActivity({
   const [typed, setTyped] = useState('')
   const [placed, setPlaced] = useState<number[]>([])
   const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
+  const [missCount, setMissCount] = useState(0)
+  const advanceTimer = useRef<number | null>(null)
   const recordStudy = useStore((s) => s.recordStudy)
   const { speak, stop } = useSpeech()
 
@@ -217,13 +242,21 @@ function CourseSentenceActivity({
     setPlaced([])
     setStatus('idle')
     stop()
+    return () => {
+      if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
+    }
   }, [index, stop])
+
+  const correctDelayMs = () =>
+    typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      ? 200
+      : 800
 
   if (drills.length === 0) {
     return (
       <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col items-center justify-center gap-4 bg-zinc-50 px-4 text-center dark:bg-[#0c0c0e]">
         <p className="text-sm text-zinc-500">学过的句子还不够做补缺/组句，先完成前面的词课吧。</p>
-        <button type="button" className="btn btn-gold" onClick={onDone}>
+        <button type="button" className="btn btn-gold" onClick={() => onDone()}>
           完成本课
         </button>
         <button type="button" className="btn btn-ghost" onClick={onExit}>
@@ -234,18 +267,28 @@ function CourseSentenceActivity({
   }
 
   const current = drills[index] as CourseSentenceDrill
+  const finish = () => {
+    const stars = courseRunStars({ scored: drills.length, missed: missCount })
+    onDone(stars)
+  }
   const advance = () => {
-    if (index + 1 >= drills.length) onDone()
+    if (advanceTimer.current) {
+      window.clearTimeout(advanceTimer.current)
+      advanceTimer.current = null
+    }
+    if (index + 1 >= drills.length) finish()
     else setIndex((i) => i + 1)
   }
   const markWrong = () => {
     setStatus('wrong')
+    setMissCount((n) => n + 1)
     const next = addError(loadCourseProgress(), current.itemId)
     saveCourseProgress(next)
   }
   const markCorrect = () => {
     setStatus('correct')
     recordStudy(1)
+    advanceTimer.current = window.setTimeout(() => advance(), correctDelayMs())
   }
 
   return (
@@ -319,22 +362,22 @@ function CourseSentenceActivity({
               </div>
             </>
           )}
-          {status === 'correct' && (
-            <div className="mt-auto pt-6">
-              <p className="font-medium text-emerald-600 dark:text-emerald-400">对了</p>
+          {status !== 'idle' && (
+            <div className="course-feedback-slot">
+              {status === 'correct' ? (
+                <p className="font-medium text-emerald-600 dark:text-emerald-400">{CORRECT_FEEDBACK}</p>
+              ) : (
+                <>
+                  <p className="font-medium text-red-500 dark:text-red-300">
+                    {current.kind === 'cloze'
+                      ? writeWrongHint(current.answer, typed)
+                      : tilesWrongHint(current.answer.join(' '))}
+                  </p>
+                  <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
+                </>
+              )}
               <button type="button" className="btn btn-gold mt-3" onClick={advance}>
-                下一题
-              </button>
-            </div>
-          )}
-          {status === 'wrong' && (
-            <div className="mt-auto pt-6">
-              <p className="font-medium text-red-500">
-                不对，正确答案是 {current.kind === 'cloze' ? current.answer : current.answer.join(' ')}
-              </p>
-              <p className="mt-1 text-sm text-zinc-500">已记入错题本，稍后会再练</p>
-              <button type="button" className="btn btn-gold mt-3" onClick={advance}>
-                下一题
+                继续
               </button>
             </div>
           )}
@@ -361,11 +404,14 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   const [teachIdx, setTeachIdx] = useState(() => saved?.teachIdx ?? 0)
   const [practiceIdx, setPracticeIdx] = useState(() => saved?.practiceIdx ?? 0)
   const [missed, setMissed] = useState<string[]>([])
+  const [listenMissIds, setListenMissIds] = useState<string[]>([])
+  const [runStars, setRunStars] = useState(5)
   const [practice, setPractice] = useState<CoursePracticeItem[]>(
     () => restoredPractice && restoredPractice.length > 0 ? restoredPractice : buildUnitPractice(unit),
   )
   const { speak, stop, speechUi } = useSpeech()
   const slowRate = useStore((s) => s.settings.slowRate)
+  const autoSpeak = useStore((s) => s.settings.autoSpeak)
   const recordStudy = useStore((s) => s.recordStudy)
   const playToken = useRef(0)
   const [activePass, setActivePass] = useState<'normal' | 'slow' | null>(null)
@@ -403,9 +449,11 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   }, [stop])
 
   useEffect(() => () => clearPlay(), [clearPlay])
+  // Do not clearPlay on every step change: TeachPane autoplay runs in a child
+  // effect and would be cancelled when arriving at teach. go()/exit still stop audio.
   useEffect(() => {
     clearPlay()
-  }, [step, unit.id, clearPlay])
+  }, [unit.id, clearPlay])
 
   const go = (next: CourseStep) => {
     if (isShadowDialogOpen()) return
@@ -430,6 +478,13 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
     return capsuleChrome(state, pass, pass === 'normal' ? '常速' : '慢速')
   }
 
+  const kickTeachHeadword = (idx: number) => {
+    if (!autoSpeak) return
+    const target = courseTeachAutoplayText(items[idx])
+    if (!target) return
+    void playText(target, 'normal')
+  }
+
   const startLesson = (opts?: { resume?: boolean; replay?: boolean }) => {
     unlockMobileSpeech()
     gestureSpeakDone.current = true
@@ -443,17 +498,21 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
       setListenQuestionIdx(0)
       setListenLineIdx(-1)
       setMissed([])
+      setListenMissIds([])
       saveCourseProgress(clearWordsInProgress(loadCourseProgress()))
       go('teach')
+      kickTeachHeadword(0)
       return
     }
     if (opts?.resume && saved) {
       go(saved.step)
+      if (saved.step === 'teach') kickTeachHeadword(saved.teachIdx ?? 0)
       return
     }
     setTeachIdx(0)
     persistMid({ step: 'teach', teachIdx: 0, practiceIdx: 0, practiceItems: practice as unknown[] })
     go('teach')
+    kickTeachHeadword(0)
   }
 
   const onPracticeFinished = (missIds: string[]) => {
@@ -461,6 +520,11 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
     next = clearWordsInProgress(next)
     saveCourseProgress(next)
     setMissed(missIds)
+    const scoredPractice = practice.filter((p) => p.kind !== 'speak').length
+    const listenQ = (unit.listen ?? []).reduce((n, p) => n + (p.questions?.length ?? 0), 0)
+    const scored = scoredPractice + listenQ
+    const missCount = new Set([...missIds, ...listenMissIds]).size
+    setRunStars(courseRunStars({ scored, missed: missCount }))
     go('recap')
   }
 
@@ -581,6 +645,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
             initialQuestionIdx={listenQuestionIdx}
             initialLineIdx={listenLineIdx}
             onWrong={(qid) => {
+              setListenMissIds((prev) => (prev.includes(qid) ? prev : [...prev, qid]))
               saveCourseProgress(addError(loadCourseProgress(), qid))
             }}
             onProgress={(snap) => {
@@ -636,7 +701,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
           />
         )}
 
-        {step === 'recap' && <RecapPane unit={unit} missed={missed} clearPlay={clearPlay} />}
+        {step === 'recap' && <RecapPane unit={unit} missed={missed} stars={runStars} clearPlay={clearPlay} />}
       </main>
     </div>
   )
@@ -873,6 +938,7 @@ function PracticePane({
   const [typed, setTyped] = useState('')
   const [placed, setPlaced] = useState<number[]>([])
   const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
+  const [chosen, setChosen] = useState<string | null>(null)
   const [spokenOnce, setSpokenOnce] = useState(false)
   const [missSet, setMissSet] = useState<Set<string>>(() => new Set())
   const missRef = useRef<Set<string>>(new Set())
@@ -883,6 +949,7 @@ function PracticePane({
     setTyped('')
     setPlaced([])
     setStatus('idle')
+    setChosen(null)
     setSpokenOnce(false)
     clearPlay()
     return () => {
@@ -906,10 +973,15 @@ function PracticePane({
     saveCourseProgress(next)
   }
 
+  const correctDelayMs = () =>
+    typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      ? 200
+      : 800
+
   const markCorrect = () => {
     setStatus('correct')
     recordStudy(1)
-    advanceTimer.current = window.setTimeout(() => advance(), 800)
+    advanceTimer.current = window.setTimeout(() => advance(), correctDelayMs())
   }
 
   const advance = () => {
@@ -979,6 +1051,7 @@ function PracticePane({
                   disabled={status !== 'idle'}
                   className="card w-full p-3 text-left text-sm transition hover:border-amber-400/60 disabled:opacity-60"
                   onClick={() => {
+                    setChosen(zh)
                     if (zh === current.answerZh) markCorrect()
                     else markWrong()
                   }}
@@ -1004,6 +1077,7 @@ function PracticePane({
                   disabled={status !== 'idle'}
                   className="card w-full p-3 text-left text-sm transition hover:border-amber-400/60 disabled:opacity-60"
                   onClick={() => {
+                    setChosen(zh)
                     if (zh === current.answerZh) markCorrect()
                     else markWrong()
                   }}
@@ -1115,22 +1189,15 @@ function PracticePane({
                 label="跟读"
                 compact
                 sessionKey={`course-practice:${unit.id}:${current.itemId}:${index}`}
-                onAttemptComplete={() => setSpokenOnce(true)}
+                onAttemptComplete={() => {
+                  if (spokenOnce || status !== 'idle') return
+                  setSpokenOnce(true)
+                  // 口语练习不记分、不记错题；跟读一次后自动进入下一题
+                  setStatus('correct')
+                  advanceTimer.current = window.setTimeout(() => advance(), correctDelayMs())
+                }}
               />
             </div>
-            {spokenOnce && status === 'idle' && (
-              <button
-                type="button"
-                className="btn btn-gold mt-6 self-start"
-                onClick={() => {
-                  // 口语练习不记分、不记错题
-                  setStatus('correct')
-                  advanceTimer.current = window.setTimeout(() => advance(), 400)
-                }}
-              >
-                下一题
-              </button>
-            )}
           </>
         )}
 
@@ -1196,20 +1263,26 @@ function PracticePane({
           </>
         )}
 
-        {status === 'correct' && (
-          <div className="mt-auto pt-6">
-            <p className="font-medium text-emerald-600 dark:text-emerald-400">对了</p>
+        {status !== 'idle' && (
+          <div className="course-feedback-slot">
+            {status === 'correct' ? (
+              <p className="font-medium text-emerald-600 dark:text-emerald-400">{CORRECT_FEEDBACK}</p>
+            ) : (
+              <>
+                <p className="font-medium text-red-500 dark:text-red-300">
+                  {current.kind === 'listen' || current.kind === 'read'
+                    ? mcWrongHint(correctAnswerLabel(), chosen)
+                    : current.kind === 'write' || current.kind === 'cloze'
+                      ? writeWrongHint(correctAnswerLabel(), typed)
+                      : current.kind === 'tiles'
+                        ? tilesWrongHint(correctAnswerLabel())
+                        : mcWrongHint(correctAnswerLabel(), chosen)}
+                </p>
+                <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
+              </>
+            )}
             <button type="button" className="btn btn-gold mt-3" onClick={advance}>
-              下一题
-            </button>
-          </div>
-        )}
-        {status === 'wrong' && (
-          <div className="mt-auto pt-6">
-            <p className="font-medium text-red-500">不对，正确答案是 {correctAnswerLabel()}</p>
-            <p className="mt-1 text-sm text-zinc-500">已记入错题本，稍后会再练</p>
-            <button type="button" className="btn btn-gold mt-3" onClick={advance}>
-              下一题
+              继续
             </button>
           </div>
         )}
@@ -1221,10 +1294,12 @@ function PracticePane({
 function RecapPane({
   unit,
   missed,
+  stars,
   clearPlay,
 }: {
   unit: CourseUnit
   missed: string[]
+  stars: number
   clearPlay: () => void
 }) {
   const next = nextUnitId(unit.id)
@@ -1233,11 +1308,25 @@ function RecapPane({
   const missItems = missed
     .map((id) => (unit.items ?? []).find((it) => it.id === id))
     .filter((x): x is CourseItem => Boolean(x))
+  const filled = Math.max(1, Math.min(5, stars))
 
   return (
     <section className="flex flex-1 flex-col">
       <div className="card flex flex-1 flex-col p-6">
         <h2 className="text-xl font-bold">本课完成</h2>
+        <div className="course-stars mt-3" aria-label={`本课 ${filled} / 5 星`}>
+          <div className="flex items-center gap-1">
+            {Array.from({ length: 5 }, (_, i) => (
+              <Star
+                key={i}
+                size={22}
+                className={i < filled ? 'fill-amber-400 text-amber-400' : 'text-zinc-300 dark:text-zinc-600'}
+                aria-hidden
+              />
+            ))}
+          </div>
+          <p className="mt-1 text-sm font-medium text-amber-700 dark:text-amber-300">本课 {filled} / 5 星</p>
+        </div>
         <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.recap}</p>
         <p className="mt-3 text-xs leading-relaxed text-zinc-400">{unit.tip}</p>
         <ul className="mt-5 space-y-1.5 text-sm">

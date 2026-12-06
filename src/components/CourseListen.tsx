@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Turtle, Volume2 } from 'lucide-react'
+import { Square, Turtle, Volume2 } from 'lucide-react'
 import type { ListenLine, ListenPiece, ListenQuestion } from '../data/courses/types'
 import {
   canGoToQuiz,
@@ -10,6 +10,12 @@ import {
 } from '../lib/course-listen-ui'
 import { capsuleChrome, type AudioUiState } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
+import {
+  CORRECT_FEEDBACK,
+  WRONG_ERROR_BOOK_SHORT,
+  listenQuizWrongExtra,
+  mcWrongHint,
+} from '../lib/course-feedback'
 
 export type ListenMidSnap = {
   listenPieceIdx: number
@@ -330,9 +336,7 @@ function ListenAudioSequential({
 
       <div
         ref={scriptRef}
-        className={`mt-4 max-h-[48vh] flex-1 space-y-3 overflow-y-auto pr-1 ${
-          piece.kind === 'podcast' ? 'listen-chat' : 'listen-chapter'
-        }`}
+        className="listen-chat mt-4 max-h-[48vh] flex-1 space-y-3 overflow-y-auto pr-1"
       >
         {visible.map((line, i) => {
           const layout = layoutForPiece(piece.kind, line.speaker, speakers)
@@ -346,7 +350,7 @@ function ListenAudioSequential({
               ref={isCurrent ? latestRef : undefined}
               className={`listen-line-enter ${isCurrent ? 'listen-line-current' : 'listen-line-muted'} ${layoutClass(layout)}`}
             >
-              {layout === 'chapter-narrator' || layout === 'caption' ? (
+              {layout === 'narrator' ? (
                 <p className="text-center text-[11px] font-medium text-zinc-400">{speaker}</p>
               ) : (
                 <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{speaker}</div>
@@ -364,26 +368,34 @@ function ListenAudioSequential({
                 <div className="mt-2 flex flex-wrap items-center gap-2">
                   <button
                     type="button"
-                    className={`teach-capsule !min-w-0 px-3 ${normal.glow ? 'transport-playing' : ''}`}
-                    aria-label={normal.ariaLabel}
+                    className={`listen-icon-btn ${normal.glow ? 'transport-playing' : ''}`}
+                    aria-label="常速"
+                    title="常速"
                     onPointerDown={() => unlockMobileSpeech()}
                     onClick={() => void playLine(line, 'normal')}
                   >
-                    <Volume2 size={14} /> 常速
+                    <Volume2 size={15} />
                     {normal.badge && <span className="teach-audio-badge" aria-hidden />}
                   </button>
                   <button
                     type="button"
-                    className={`teach-capsule !min-w-0 px-3 ${slow.glow ? 'transport-playing' : ''}`}
-                    aria-label={slow.ariaLabel}
+                    className={`listen-icon-btn ${slow.glow ? 'transport-playing' : ''}`}
+                    aria-label="慢速"
+                    title="慢速"
                     onPointerDown={() => unlockMobileSpeech()}
                     onClick={() => void playLine(line, 'slow')}
                   >
-                    <Turtle size={14} /> 慢速
+                    <Turtle size={15} />
                     {slow.badge && <span className="teach-audio-badge" aria-hidden />}
                   </button>
-                  <button type="button" className="btn btn-ghost h-9 px-3" onClick={clearPlay}>
-                    停止
+                  <button
+                    type="button"
+                    className="listen-icon-btn"
+                    aria-label="停止"
+                    title="停止"
+                    onClick={clearPlay}
+                  >
+                    <Square size={14} />
                   </button>
                 </div>
               )}
@@ -403,17 +415,17 @@ function ListenAudioSequential({
             开始听
           </button>
         )}
-        {cta === '下一句' && (
+        {cta === '继续' && (
           <button
             type="button"
             className="btn btn-gold w-full"
             onPointerDown={() => unlockMobileSpeech()}
             onClick={() => void revealAndPlay(lineIdx + 1)}
           >
-            下一句
+            继续
           </button>
         )}
-        {cta === '听完后回答' && (
+        {cta === '完成，继续' && (
           <>
             {quizReady ? (
               <button
@@ -424,7 +436,7 @@ function ListenAudioSequential({
                   onHeard()
                 }}
               >
-                听完后回答
+                完成，继续
               </button>
             ) : playFailed ? (
               <button
@@ -435,11 +447,11 @@ function ListenAudioSequential({
                   onHeard()
                 }}
               >
-                先做题
+                完成，继续
               </button>
             ) : (
               <button type="button" className="btn btn-ghost w-full cursor-not-allowed opacity-60" disabled>
-                听完后回答
+                完成，继续
               </button>
             )}
           </>
@@ -451,16 +463,12 @@ function ListenAudioSequential({
 
 function layoutClass(layout: ReturnType<typeof layoutForPiece>): string {
   switch (layout) {
-    case 'chapter-narrator':
-      return 'listen-chapter-narrator'
-    case 'chapter-speech':
-      return 'listen-chapter-speech'
     case 'bubble-left':
       return 'listen-bubble listen-bubble-left'
     case 'bubble-right':
       return 'listen-bubble listen-bubble-right'
-    case 'caption':
-      return 'listen-caption'
+    case 'narrator':
+      return 'listen-caption listen-narrator-pop'
     default:
       return ''
   }
@@ -502,6 +510,7 @@ function ListenQuizBlock({
   const [index, setIndex] = useState(Math.min(startIndex, Math.max(0, questions.length - 1)))
   const [picked, setPicked] = useState<string | null>(null)
   const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
+  const advanceTimer = useRef<number | null>(null)
   const [showText, setShowText] = useState(showTranscriptDefault)
   const [heardOnce, setHeardOnce] = useState(!requirePlayAllFirst)
   const [playAttempted, setPlayAttempted] = useState(!requirePlayAllFirst)
@@ -524,7 +533,24 @@ function ListenQuizBlock({
     setPicked(null)
     setStatus('idle')
     clearPlay()
+    return () => {
+      if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
+    }
   }, [index, clearPlay])
+
+  const correctDelayMs = () =>
+    typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      ? 200
+      : 800
+
+  useEffect(() => {
+    if (status !== 'correct') return
+    advanceTimer.current = window.setTimeout(() => next(), correctDelayMs())
+    return () => {
+      if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [status, index])
 
   const replaySentenceBySentence = async () => {
     unlockMobileSpeech()
@@ -567,6 +593,10 @@ function ListenQuizBlock({
   }
 
   const next = () => {
+    if (advanceTimer.current) {
+      window.clearTimeout(advanceTimer.current)
+      advanceTimer.current = null
+    }
     clearPlay()
     if (index + 1 >= questions.length) {
       onAllDone()
@@ -601,8 +631,14 @@ function ListenQuizBlock({
           <Volume2 size={15} /> 再听一遍
           {replayChrome.badge && <span className="teach-audio-badge" aria-hidden />}
         </button>
-        <button type="button" className="btn btn-ghost h-10" onClick={clearPlay}>
-          停止
+        <button
+          type="button"
+          className="listen-icon-btn"
+          aria-label="停止"
+          title="停止"
+          onClick={clearPlay}
+        >
+          <Square size={14} />
         </button>
         <button type="button" className="btn btn-ghost h-10" onClick={() => setShowText((v) => !v)}>
           {showText ? '隐藏文本' : '显示文本'}
@@ -674,20 +710,24 @@ function ListenQuizBlock({
             })}
           </div>
 
-          {status === 'correct' && (
-            <div className="mt-4 text-center">
-              <p className="text-sm font-medium text-emerald-600 dark:text-emerald-300">正确</p>
+          {status !== 'idle' && (
+            <div className="course-feedback-slot">
+              {status === 'correct' ? (
+                <p className="font-medium text-emerald-600 dark:text-emerald-400">{CORRECT_FEEDBACK}</p>
+              ) : (
+                <>
+                  <p className="font-medium text-red-500 dark:text-red-300">
+                    {mcWrongHint(
+                      current.options.find((o) => o.id === current.answerId)?.text ?? '',
+                      current.options.find((o) => o.id === picked)?.text,
+                    )}
+                  </p>
+                  <p className="mt-1 text-sm text-zinc-500">{listenQuizWrongExtra()}</p>
+                  <p className="mt-1 text-xs text-zinc-500">{WRONG_ERROR_BOOK_SHORT}</p>
+                </>
+              )}
               <button type="button" className="btn btn-gold mt-3" onClick={next}>
-                {index + 1 >= questions.length ? doneLabel : '下一题'}
-              </button>
-            </div>
-          )}
-          {status === 'wrong' && (
-            <div className="mt-4 text-center">
-              <p className="text-sm font-medium text-rose-600 dark:text-rose-300">不对，再听一听也可以</p>
-              <p className="mt-1 text-xs text-zinc-500">已记入错题本</p>
-              <button type="button" className="btn btn-gold mt-3" onClick={next}>
-                {index + 1 >= questions.length ? doneLabel : '下一题'}
+                {index + 1 >= questions.length ? doneLabel : '继续'}
               </button>
             </div>
           )}

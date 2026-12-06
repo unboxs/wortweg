@@ -16,14 +16,14 @@ export function canGoToQuiz(input: {
   return input.lastPlayAttempted
 }
 
-export type ListenAudioCta = '开始听' | '下一句' | '听完后回答'
+export type ListenAudioCta = '开始听' | '继续' | '完成，继续'
 
 /** Primary gold CTA for the sequential audio phase. */
 export function nextAudioCta(revealedIdx: number, lineCount: number): ListenAudioCta {
-  if (lineCount <= 0) return '听完后回答'
+  if (lineCount <= 0) return '完成，继续'
   if (revealedIdx < 0) return '开始听'
-  if (revealedIdx >= lineCount - 1) return '听完后回答'
-  return '下一句'
+  if (revealedIdx >= lineCount - 1) return '完成，继续'
+  return '继续'
 }
 
 export type PodcastSide = 'left' | 'right' | 'narrator'
@@ -39,24 +39,17 @@ export function podcastSide(speakersInOrder: string[], speaker: string | undefin
   return 'left'
 }
 
-export type ListenLayout =
-  | 'chapter-narrator'
-  | 'chapter-speech'
-  | 'bubble-left'
-  | 'bubble-right'
-  | 'caption'
+export type ListenLayout = 'bubble-left' | 'bubble-right' | 'narrator'
 
 export function layoutForPiece(
   kind: 'story' | 'podcast',
   speaker: string | undefined,
   speakersInOrder: string[] = [],
 ): ListenLayout {
+  void kind
   const name = (speaker ?? '').trim()
   const isNarrator = !name || name === '旁白'
-  if (kind === 'story') {
-    return isNarrator ? 'chapter-narrator' : 'chapter-speech'
-  }
-  if (isNarrator) return 'caption'
+  if (isNarrator) return 'narrator'
   const side = podcastSide(speakersInOrder, name)
   if (side === 'right') return 'bubble-right'
   return 'bubble-left'

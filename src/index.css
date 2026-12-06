@@ -991,7 +991,11 @@ html.dark .study-home-tab--active {
 /* Study-home course path map */
 .course-path {
   position: relative;
-  border-radius: 1.25rem;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  box-sizing: border-box;
+  border-radius: 0;
   padding: 0.25rem 0 0.5rem;
   background:
     radial-gradient(120% 80% at 50% 0%, rgb(254 243 199 / 0.55), transparent 55%),
@@ -1011,12 +1015,15 @@ html.dark .course-path {
   position: sticky;
   top: var(--study-home-topbar-h, calc(5.75rem + env(safe-area-inset-top, 0px)));
   z-index: 20;
-  margin: 0 0 0.75rem;
+  width: min(32rem, calc(100% - 2rem));
+  max-width: 32rem;
+  margin: 0 auto 0.75rem;
   padding: 0.85rem 1rem 0.95rem;
   border-radius: 1rem;
   border: 1px solid rgb(251 191 36 / 0.35);
   background: #ffffff;
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.04);
+  box-sizing: border-box;
 }
 html.dark .course-path-sticky {
   border-color: rgb(245 158 11 / 0.28);
@@ -1024,6 +1031,10 @@ html.dark .course-path-sticky {
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
 }
 .course-path-sticky--docked {
+  width: 100vw;
+  max-width: none;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
   margin-bottom: 0.5rem;
   border-radius: 0 0 1rem 1rem;
   border-top: 0;
@@ -1033,6 +1044,8 @@ html.dark .course-path-sticky {
   box-shadow: none;
   padding-top: 0.65rem;
   padding-bottom: 0.7rem;
+  padding-left: max(1rem, env(safe-area-inset-left, 0px));
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
   background: #ffffff;
 }
 html.dark .course-path-sticky--docked {
@@ -1380,4 +1393,49 @@ html.dark .anki-book-caption {
 html.dark .anki-book-add {
   border-color: rgb(63 63 70);
   color: rgb(161 161 170);
+}
+
+.course-feedback-slot {
+  margin-top: 1rem;
+  text-align: left;
+}
+.listen-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgb(228 228 231);
+  background: rgb(255 255 255 / 0.9);
+  color: rgb(82 82 91);
+  cursor: pointer;
+  position: relative;
+}
+html.dark .listen-icon-btn {
+  border-color: rgb(63 63 70);
+  background: rgb(24 24 27 / 0.9);
+  color: rgb(212 212 216);
+}
+.listen-narrator-pop {
+  align-self: center;
+  max-width: 92%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0.55rem 0.85rem;
+  border-radius: 0.85rem;
+  background: rgb(244 244 245 / 0.9);
+  border: 1px solid rgb(228 228 231 / 0.8);
+  text-align: center;
+}
+html.dark .listen-narrator-pop {
+  background: rgb(39 39 42 / 0.85);
+  border-color: rgb(63 63 70);
+}
+.course-stars {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
