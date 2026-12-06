@@ -9,6 +9,7 @@ import {
   buildCoursePathNodes,
   buildCoursePathSections,
   kindChip,
+  nodeCenterInTrail,
   snakePathThroughCenters,
   teachAdvanceIsSwipeOnly,
 } from './course-path'
@@ -128,10 +129,48 @@ describe('course teach rewrite contracts', () => {
     const helpers = readFileSync(resolve(__dirname, './course-path.ts'), 'utf8')
     expect(home).not.toContain('items-center justify-center')
     expect(home).toContain('flex-col')
+    expect(home).not.toMatch(/className="[^"]*p-safe/)
+    expect(home).toContain('study-home-topbar')
+    expect(home.indexOf('study-home-topbar')).toBeLessThan(home.indexOf('max-w-lg'))
+    expect(home).toContain('课程')
+    expect(home).toContain('ANKI_STUDY_TITLE')
+    expect(home).toContain("homeTab === 'course'")
     expect(helpers).toContain('第 1 站 · 见面打招呼')
     expect(helpers).toContain('第 4 站 · 出门办事')
     expect(pathComp).toContain('section.title')
+    expect(pathComp).toContain('nodeCenterInTrail')
+    expect(pathComp).toContain('viewBox')
+    expect(pathComp).toContain('ResizeObserver')
     expect(pathComp).not.toContain('A1_COURSE.description')
     expect(pathComp).not.toMatch(/className=\"course-path-kind\"/)
+  })
+
+  it('nodeCenterInTrail uses the circle box, not a wider station', () => {
+    const trail = {
+      getBoundingClientRect: () =>
+        ({ left: 100, top: 200, width: 300, height: 800, right: 400, bottom: 1000 }) as DOMRect,
+    }
+    const circle = {
+      getBoundingClientRect: () =>
+        ({ left: 150, top: 260, width: 52, height: 52, right: 202, bottom: 312 }) as DOMRect,
+    }
+    const station = {
+      getBoundingClientRect: () =>
+        ({ left: 120, top: 250, width: 280, height: 72, right: 400, bottom: 322 }) as DOMRect,
+    }
+    const fromCircle = nodeCenterInTrail(circle, trail)
+    const fromStation = nodeCenterInTrail(station, trail)
+    expect(fromCircle).toEqual({ x: 76, y: 86 })
+    expect(fromStation.x).not.toBe(fromCircle.x)
+  })
+})
+
+describe('study home top bar colors', () => {
+  it('uses opaque theme-color hexes for the top bar', () => {
+    const css = readFileSync(resolve(__dirname, '../index.css'), 'utf8')
+    expect(css).toContain('.study-home-topbar')
+    expect(css).toMatch(/\.study-home-topbar\s*\{[\s\S]*?background:\s*#ffffff/)
+    expect(css).toMatch(/html\.dark \.study-home-topbar\s*\{[\s\S]*?background:\s*#09090b/)
+    expect(css).toContain('padding-top: env(safe-area-inset-top')
   })
 })

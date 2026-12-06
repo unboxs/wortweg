@@ -932,6 +932,62 @@ html.dark .listen-bubble-right {
 }
 
 
+/* Study-home full-bleed top bar (matches theme-color / status bar) */
+.study-home {
+  background: #f4f4f5;
+}
+html.dark .study-home {
+  background: #09090b;
+}
+.study-home-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid rgb(228 228 231);
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+html.dark .study-home-topbar {
+  background: #09090b;
+  border-bottom-color: rgb(39 39 42);
+}
+.study-home-topbar-inner {
+  padding: 0.65rem max(1rem, env(safe-area-inset-left, 0px)) 0 max(1rem, env(safe-area-inset-right, 0px));
+  padding-left: max(1rem, env(safe-area-inset-left, 0px));
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
+}
+.study-home-tabs {
+  display: flex;
+  gap: 0.25rem;
+  margin-top: 0.55rem;
+}
+.study-home-tab {
+  flex: 1;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: rgb(113 113 122);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  padding: 0.55rem 0.5rem 0.65rem;
+}
+html.dark .study-home-tab {
+  color: rgb(161 161 170);
+}
+.study-home-tab--active {
+  color: rgb(180 83 9);
+  border-bottom-color: rgb(245 158 11);
+}
+html.dark .study-home-tab--active {
+  color: rgb(252 211 77);
+  border-bottom-color: rgb(251 191 36);
+}
+
 /* Study-home course path map */
 .course-path {
   position: relative;
@@ -948,7 +1004,7 @@ html.dark .course-path {
 }
 .course-path-sticky {
   position: sticky;
-  top: 3.25rem;
+  top: calc(5.75rem + env(safe-area-inset-top, 0px));
   z-index: 20;
   margin: 0 0 0.75rem;
   padding: 0.85rem 1rem 0.95rem;
@@ -1007,9 +1063,8 @@ html.dark .course-path-reinforce-chip {
 }
 .course-path-snake {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  left: 0;
+  top: 0;
   pointer-events: none;
   overflow: visible;
   z-index: 0;
@@ -1064,10 +1119,11 @@ html.dark .course-path-section-banner {
   align-items: center;
   gap: 0.75rem;
   width: min(100%, 18.5rem);
-  scroll-margin-top: 9.5rem;
+  scroll-margin-top: calc(11.5rem + env(safe-area-inset-top, 0px));
 }
 .course-path-node {
   position: relative;
+  z-index: 1;
   width: 3.25rem;
   height: 3.25rem;
   min-width: 44px;

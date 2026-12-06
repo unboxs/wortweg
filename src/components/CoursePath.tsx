@@ -26,6 +26,7 @@ import {
   buildCoursePathNodes,
   buildCoursePathSections,
   kindChip,
+  nodeCenterInTrail,
   snakePathThroughCenters,
   type CoursePathNode,
 } from '../lib/course-path'
@@ -86,26 +87,30 @@ export default function CoursePath() {
   const measureSnake = () => {
     const trail = trailRef.current
     if (!trail) return
-    const trailBox = trail.getBoundingClientRect()
     const points: Array<{ x: number; y: number }> = []
     for (const node of nodes) {
       const el = nodeRefs.current.get(node.unit.id)
       if (!el) continue
-      const box = el.getBoundingClientRect()
-      points.push({
-        x: box.left + box.width / 2 - trailBox.left,
-        y: box.top + box.height / 2 - trailBox.top,
-      })
+      // Measure the circle (.course-path-node), not the station+title chip.
+      points.push(nodeCenterInTrail(el, trail))
     }
-    setSnakeSize({ w: trail.scrollWidth, h: trail.scrollHeight })
+    const w = trail.clientWidth
+    const h = trail.clientHeight
+    setSnakeSize({ w, h })
     setSnakeD(snakePathThroughCenters(points))
   }
 
   useLayoutEffect(() => {
     measureSnake()
+    const trail = trailRef.current
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => measureSnake()) : null
+    if (trail && ro) ro.observe(trail)
     const onResize = () => measureSnake()
     window.addEventListener('resize', onResize)
-    return () => window.removeEventListener('resize', onResize)
+    return () => {
+      window.removeEventListener('resize', onResize)
+      ro?.disconnect()
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [nodes])
 
@@ -177,8 +182,10 @@ export default function CoursePath() {
       <div ref={trailRef} className="course-path-trail">
         <svg
           className="course-path-snake"
-          width={snakeSize.w || '100%'}
-          height={snakeSize.h || '100%'}
+          width={snakeSize.w || 0}
+          height={snakeSize.h || 0}
+          viewBox={snakeSize.w && snakeSize.h ? `0 0 ${snakeSize.w} ${snakeSize.h}` : undefined}
+          preserveAspectRatio="none"
           aria-hidden
         >
           {snakeD ? (
@@ -231,7 +238,6 @@ function PathStation({
       className={`course-path-station course-path-station--${node.state}`}
       style={{ ['--path-offset' as string]: `${node.offsetPercent}%` }}
       ref={(el) => {
-        setNodeRef(node.unit.id, el)
         if (isFocus) currentRef.current = el
       }}
     >
@@ -239,6 +245,7 @@ function PathStation({
         className={`course-path-node course-path-node--${node.state} ${
           isFocus ? 'course-path-node--pulse' : ''
         }`}
+        ref={(el) => setNodeRef(node.unit.id, el)}
       >
         <span className="course-path-order tabular-nums">{node.unit.order}</span>
         {node.state === 'locked' && <Lock size={15} className="course-path-node-glyph" />}

@@ -107,6 +107,7 @@ export default function Study() {
   const skipAutoRef = useRef(false)
 
   const [mode, setMode] = useState<Mode | null>(null)
+  const [homeTab, setHomeTab] = useState<'course' | 'anki'>('course')
   const [spellBoot, setSpellBoot] = useState<{ q: SpellQ; alreadyPlaying: boolean } | null>(null)
   const [numberBoot, setNumberBoot] = useState<{ n: number; rangeId: RangeId; alreadyPlaying: boolean } | null>(null)
   const [theme, setTheme] = useState<string | null>(null)
@@ -422,36 +423,75 @@ export default function Study() {
   // ── 模式选择 ──
   if (!mode)
     return (
-      <div className="p-safe flex min-h-dvh flex-col">
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="mx-auto w-full max-w-lg space-y-4 px-4 pb-8 pt-3"
-        >
-          <div className="course-home-topbar sticky top-0 z-30 -mx-4 border-b border-zinc-200/70 bg-zinc-50/95 px-4 py-2.5 backdrop-blur dark:border-white/10 dark:bg-[#0c0c0e]/95">
-            <div className="flex items-center justify-between">
+      <div className="study-home flex min-h-dvh flex-col">
+        <header className="study-home-topbar">
+          <div className="study-home-topbar-inner">
+            <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-2 text-lg font-bold tracking-tight">
                 <Headphones size={20} className="text-amber-500 dark:text-amber-300" />
                 学习模式
               </div>
-              <button onClick={() => nav('/')} className="btn btn-ghost h-9">
+              <button type="button" onClick={() => nav('/')} className="btn btn-ghost h-9">
                 <X size={15} /> 退出
               </button>
             </div>
+            <div className="study-home-tabs" role="tablist" aria-label="学习模式分区">
+              <button
+                type="button"
+                role="tab"
+                id="study-tab-course"
+                aria-controls="study-panel-course"
+                aria-selected={homeTab === 'course'}
+                className={`study-home-tab ${homeTab === 'course' ? 'study-home-tab--active' : ''}`}
+                onClick={() => setHomeTab('course')}
+              >
+                课程
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="study-tab-anki"
+                aria-controls="study-panel-anki"
+                aria-selected={homeTab === 'anki'}
+                className={`study-home-tab ${homeTab === 'anki' ? 'study-home-tab--active' : ''}`}
+                onClick={() => setHomeTab('anki')}
+              >
+                {ANKI_STUDY_TITLE}
+              </button>
+            </div>
           </div>
+        </header>
 
-          <CourseHomeCard />
-
-          <MyDecksCourseEntries
-            decks={importedDecks}
-            catalogReady={decksReady}
-            ready={decksReady && notesReady}
-            onOpen={(deckId) => startImported(deckId)}
-          />
-
-          <p className="px-1 text-center text-[11px] leading-relaxed text-zinc-400">
-            在课程里练过的词会计入今日目标。
-          </p>
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="mx-auto w-full max-w-lg flex-1 space-y-4 px-4 pb-8 pt-3"
+        >
+          {homeTab === 'course' ? (
+            <div
+              role="tabpanel"
+              id="study-panel-course"
+              aria-labelledby="study-tab-course"
+            >
+              <CourseHomeCard />
+              <p className="mt-4 px-1 text-center text-[11px] leading-relaxed text-zinc-400">
+                在课程里练过的词会计入今日目标。
+              </p>
+            </div>
+          ) : (
+            <div
+              role="tabpanel"
+              id="study-panel-anki"
+              aria-labelledby="study-tab-anki"
+            >
+              <MyDecksCourseEntries
+                decks={importedDecks}
+                catalogReady={decksReady}
+                ready={decksReady && notesReady}
+                onOpen={(deckId) => startImported(deckId)}
+              />
+            </div>
+          )}
         </motion.div>
       </div>
     )

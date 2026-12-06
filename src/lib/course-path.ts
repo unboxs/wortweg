@@ -152,3 +152,17 @@ export function snakePathThroughCenters(points: Array<{ x: number; y: number }>)
   }
   return d
 }
+
+
+/** Circle-center of a `.course-path-node` in the trail's local coordinates. */
+export function nodeCenterInTrail(
+  nodeEl: { getBoundingClientRect: () => DOMRect },
+  trailEl: { getBoundingClientRect: () => DOMRect },
+): { x: number; y: number } {
+  const node = nodeEl.getBoundingClientRect()
+  const trail = trailEl.getBoundingClientRect()
+  return {
+    x: node.left + node.width / 2 - trail.left,
+    y: node.top + node.height / 2 - trail.top,
+  }
+}
