@@ -16,6 +16,7 @@ import {
   listenQuizWrongExtra,
   mcWrongHint,
 } from '../lib/course-feedback'
+import { courseCorrectDelayMs, courseVerdictCta } from '../lib/course-verdict'
 import CharacterAvatar from './CharacterAvatar'
 import { characterForSpeaker, displayNameForResolve } from '../data/characters'
 
@@ -560,20 +561,6 @@ function ListenQuizBlock({
     }
   }, [index, clearPlay])
 
-  const correctDelayMs = () =>
-    typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      ? 200
-      : 800
-
-  useEffect(() => {
-    if (status !== 'correct') return
-    advanceTimer.current = window.setTimeout(() => next(), correctDelayMs())
-    return () => {
-      if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [status, index])
-
   const replaySentenceBySentence = async () => {
     unlockMobileSpeech()
     const token = ++playToken.current
@@ -605,24 +592,32 @@ function ListenQuizBlock({
   }
 
   const canAnswer = !requirePlayAllFirst || heardOnce || (playFailed && playAttempted)
+  void doneLabel // feedback CTA is always 继续; piece advance uses onAllDone
 
   const pick = (optId: string) => {
     if (!canAnswer || status !== 'idle' || !current) return
     setPicked(optId)
     const ok = optId === current.answerId
-    setStatus(ok ? 'correct' : 'wrong')
-    if (!ok) {
+    if (ok) {
+      setStatus('correct')
+      if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
+      advanceTimer.current = window.setTimeout(() => advanceIdle(), courseCorrectDelayMs())
+    } else {
+      setStatus('wrong')
       courseWrongHaptic()
       onWrong(current.id)
     }
   }
 
-  const next = () => {
+  /** Idle + next index (or done) in one update — no CTA flash. */
+  const advanceIdle = () => {
     if (advanceTimer.current) {
       window.clearTimeout(advanceTimer.current)
       advanceTimer.current = null
     }
     clearPlay()
+    setPicked(null)
+    setStatus('idle')
     if (index + 1 >= questions.length) {
       onAllDone()
       return
@@ -705,7 +700,7 @@ function ListenQuizBlock({
             第 {index + 1} / {questions.length} 题
           </p>
           <p className="mt-2 text-base font-medium leading-relaxed">{current.promptZh}</p>
-          <div className="mt-4 flex flex-col gap-2">
+          <div className={`mt-4 flex flex-col gap-2 ${status === 'wrong' ? 'course-answer-shake' : ''}`}>
             {current.options.map((opt) => {
               const selected = picked === opt.id
               let cls =
@@ -735,28 +730,24 @@ function ListenQuizBlock({
             })}
           </div>
 
-          {status !== 'idle' && (
-            <div
-              className={`course-feedback-slot ${
-                status === 'correct' ? 'course-answer-correct' : 'course-answer-wrong course-answer-shake'
-              }`}
-            >
-              {status === 'wrong' && (
-                <>
-                  <p className="font-medium text-red-500 dark:text-red-300">
-                    {mcWrongHint(
-                      current.options.find((o) => o.id === current.answerId)?.text ?? '',
-                      current.options.find((o) => o.id === picked)?.text,
-                    )}
-                  </p>
-                  <p className="mt-1 text-sm text-zinc-500">{listenQuizWrongExtra()}</p>
-                  <p className="mt-1 text-xs text-zinc-500">{WRONG_ERROR_BOOK_SHORT}</p>
-                </>
-              )}
-              <button type="button" className="btn btn-gold mt-3" onClick={next}>
-                {index + 1 >= questions.length ? doneLabel : '继续'}
-              </button>
-            </div>
+          {status === 'wrong' && (
+            <>
+              <div className="course-feedback-slot">
+                <p className="font-medium text-red-500 dark:text-red-300">
+                  {mcWrongHint(
+                    current.options.find((o) => o.id === current.answerId)?.text ?? '',
+                    current.options.find((o) => o.id === picked)?.text,
+                  )}
+                </p>
+                <p className="mt-1 text-sm text-zinc-500">{listenQuizWrongExtra()}</p>
+                <p className="mt-1 text-xs text-zinc-500">{WRONG_ERROR_BOOK_SHORT}</p>
+              </div>
+              {courseVerdictCta(status) === '继续' ? (
+                <button type="button" className="btn btn-gold mt-3" onClick={advanceIdle}>
+                  继续
+                </button>
+              ) : null}
+            </>
           )}
         </div>
       )}

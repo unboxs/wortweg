@@ -44,6 +44,7 @@ import TeachCardSwiper from '../components/TeachCardSwiper'
 import { decideTeachAutoplay } from '../lib/teach-autoplay'
 import { courseTeachAutoplayText } from '../lib/course-listen-ui'
 import { courseRunStars } from '../lib/course-stars'
+import { courseCorrectDelayMs, courseVerdictCta } from '../lib/course-verdict'
 import {
   WRONG_ERROR_BOOK,
   courseWrongHaptic,
@@ -254,11 +255,6 @@ function CourseSentenceActivity({
     }
   }, [index, stop])
 
-  const correctDelayMs = () =>
-    typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      ? 200
-      : 800
-
   if (drills.length === 0) {
     return (
       <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col items-center justify-center gap-4 bg-zinc-50 px-4 text-center dark:bg-[#0c0c0e]">
@@ -278,11 +274,14 @@ function CourseSentenceActivity({
     const stars = courseRunStars({ scored: drills.length, missed: missCount })
     onDone(stars)
   }
-  const advance = () => {
+  const advanceIdle = () => {
     if (advanceTimer.current) {
       window.clearTimeout(advanceTimer.current)
       advanceTimer.current = null
     }
+    setTyped('')
+    setPlaced([])
+    setStatus('idle')
     if (index + 1 >= drills.length) finish()
     else setIndex((i) => i + 1)
   }
@@ -296,7 +295,8 @@ function CourseSentenceActivity({
   const markCorrect = () => {
     setStatus('correct')
     recordStudy(1)
-    advanceTimer.current = window.setTimeout(() => advance(), correctDelayMs())
+    if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
+    advanceTimer.current = window.setTimeout(() => advanceIdle(), courseCorrectDelayMs())
   }
 
   return (
@@ -315,7 +315,9 @@ function CourseSentenceActivity({
               <p className="text-lg" lang="de">{current.display}</p>
               <p className="mt-2 text-sm text-zinc-500">提示：{current.hint}</p>
               <input
-                className="mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg dark:border-white/10 dark:bg-zinc-900"
+                className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg dark:border-white/10 dark:bg-zinc-900 ${
+                  status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong course-answer-shake' : ''
+                }`}
                 lang="de"
                 autoCapitalize="off"
                 value={typed}
@@ -338,7 +340,11 @@ function CourseSentenceActivity({
               <button type="button" className="btn btn-ghost mb-3 h-9 self-start" onClick={() => void speak(current.sentence.de)}>
                 <Volume2 size={14} /> 听原句
               </button>
-              <div className="min-h-12 rounded-xl border border-dashed border-zinc-200 p-3 dark:border-white/10">
+              <div
+                className={`min-h-12 rounded-xl border border-dashed border-zinc-200 p-3 dark:border-white/10 ${
+                  status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong course-answer-shake' : ''
+                }`}
+              >
                 <div className="flex flex-wrap gap-2">
                   {placed.map((ti, pi) => (
                     <button key={pi} type="button" className="card px-3 py-2 text-sm" disabled={status !== 'idle'} onClick={() => setPlaced((prev) => prev.filter((_, j) => j !== pi))}>
@@ -370,22 +376,22 @@ function CourseSentenceActivity({
               </div>
             </>
           )}
-          {status !== 'idle' && (
-            <div className={`course-feedback-slot ${status === 'correct' ? 'course-answer-correct' : 'course-answer-wrong'}`}>
-              {status === 'wrong' && (
-                <>
-                  <p className="font-medium text-red-500 dark:text-red-300">
-                    {current.kind === 'cloze'
-                      ? writeWrongHint(current.answer, typed)
-                      : tilesWrongHint(current.answer.join(' '))}
-                  </p>
-                  <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
-                </>
-              )}
-              <button type="button" className="btn btn-gold mt-3" onClick={advance}>
-                继续
-              </button>
-            </div>
+          {status === 'wrong' && (
+            <>
+              <div className="course-feedback-slot">
+                <p className="font-medium text-red-500 dark:text-red-300">
+                  {current.kind === 'cloze'
+                    ? writeWrongHint(current.answer, typed)
+                    : tilesWrongHint(current.answer.join(' '))}
+                </p>
+                <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
+              </div>
+              {courseVerdictCta(status) === '继续' ? (
+                <button type="button" className="btn btn-gold mt-3" onClick={advanceIdle}>
+                  继续
+                </button>
+              ) : null}
+            </>
           )}
         </div>
       </main>
@@ -1065,29 +1071,34 @@ function PracticePane({
     saveCourseProgress(next)
   }
 
-  const correctDelayMs = () =>
-    typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      ? 200
-      : 800
-
   const markCorrect = () => {
     setStatus('correct')
     recordStudy(1)
-    advanceTimer.current = window.setTimeout(() => advance(), correctDelayMs())
+    if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
+    advanceTimer.current = window.setTimeout(() => advanceIdle(), courseCorrectDelayMs())
   }
 
-  const advance = () => {
+  /** Reset verdict to idle in the same update as the next item (or finish). */
+  const advanceIdle = () => {
     if (advanceTimer.current) {
       window.clearTimeout(advanceTimer.current)
       advanceTimer.current = null
     }
     clearPlay()
+    setTyped('')
+    setPlaced([])
+    setChosen(null)
+    setShake(false)
+    setSpokenOnce(false)
+    setStatus('idle')
     if (index + 1 >= items.length) {
       if (!finishedRef.current) {
         finishedRef.current = true
         onFinished([...missRef.current])
       }
-    } else setIndex((i) => i + 1)
+    } else {
+      setIndex((i) => i + 1)
+    }
   }
 
   const correctAnswerLabel = (): string => {
@@ -1122,11 +1133,7 @@ function PracticePane({
       </div>
       <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">只练本课锁定的词句。打字区分大小写。如果只是大小写错了，会特别标出来。</p>
 
-      <div
-        className={`card mt-4 flex flex-1 flex-col p-5 ${shake ? 'course-answer-shake' : ''} ${
-          status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
-        }`}
-      >
+      <div className="card mt-4 flex flex-1 flex-col p-5">
         {current.kind === 'listen' && (
           <>
             <button
@@ -1139,22 +1146,28 @@ function PracticePane({
             </button>
             <p className="mt-4 text-sm text-zinc-500">听句子，选出句中这个词的意思。</p>
             <p className="mt-1 text-[11px] text-zinc-400">选项是单词释义，不是整句翻译。</p>
-            <div className="mt-3 grid gap-2">
-              {current.options.map((zh) => (
-                <button
-                  key={zh}
-                  type="button"
-                  disabled={status !== 'idle'}
-                  className="card w-full p-3 text-left text-sm transition hover:border-amber-400/60 disabled:opacity-60"
-                  onClick={() => {
-                    setChosen(zh)
-                    if (zh === current.answerZh) markCorrect()
-                    else markWrong()
-                  }}
-                >
-                  {zh}
-                </button>
-              ))}
+            <div className={`mt-3 grid gap-2 ${shake ? 'course-answer-shake' : ''}`}>
+              {current.options.map((zh) => {
+                let optCls = 'card w-full p-3 text-left text-sm transition hover:border-amber-400/60 disabled:opacity-60'
+                if (status === 'correct' && zh === current.answerZh) optCls += ' course-answer-correct'
+                if (status === 'wrong' && chosen === zh) optCls += ' course-answer-wrong'
+                if (status === 'wrong' && zh === current.answerZh) optCls += ' course-answer-correct'
+                return (
+                  <button
+                    key={zh}
+                    type="button"
+                    disabled={status !== 'idle'}
+                    className={optCls}
+                    onClick={() => {
+                      setChosen(zh)
+                      if (zh === current.answerZh) markCorrect()
+                      else markWrong()
+                    }}
+                  >
+                    {zh}
+                  </button>
+                )
+              })}
             </div>
           </>
         )}
@@ -1165,22 +1178,28 @@ function PracticePane({
               {current.promptText}
             </p>
             <p className="mt-4 text-sm text-zinc-500">选出正确的中文：</p>
-            <div className="mt-3 grid gap-2">
-              {current.options.map((zh) => (
-                <button
-                  key={zh}
-                  type="button"
-                  disabled={status !== 'idle'}
-                  className="card w-full p-3 text-left text-sm transition hover:border-amber-400/60 disabled:opacity-60"
-                  onClick={() => {
-                    setChosen(zh)
-                    if (zh === current.answerZh) markCorrect()
-                    else markWrong()
-                  }}
-                >
-                  {zh}
-                </button>
-              ))}
+            <div className={`mt-3 grid gap-2 ${shake ? 'course-answer-shake' : ''}`}>
+              {current.options.map((zh) => {
+                let optCls = 'card w-full p-3 text-left text-sm transition hover:border-amber-400/60 disabled:opacity-60'
+                if (status === 'correct' && zh === current.answerZh) optCls += ' course-answer-correct'
+                if (status === 'wrong' && chosen === zh) optCls += ' course-answer-wrong'
+                if (status === 'wrong' && zh === current.answerZh) optCls += ' course-answer-correct'
+                return (
+                  <button
+                    key={zh}
+                    type="button"
+                    disabled={status !== 'idle'}
+                    className={optCls}
+                    onClick={() => {
+                      setChosen(zh)
+                      if (zh === current.answerZh) markCorrect()
+                      else markWrong()
+                    }}
+                  >
+                    {zh}
+                  </button>
+                )
+              })}
             </div>
           </>
         )}
@@ -1196,7 +1215,9 @@ function PracticePane({
               <Volume2 size={14} /> 听原句
             </button>
             <input
-              className="mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-amber-400 dark:border-white/10 dark:bg-zinc-900"
+              className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-amber-400 dark:border-white/10 dark:bg-zinc-900 ${
+                status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
+              } ${shake ? 'course-answer-shake' : ''}`}
               lang="de"
               autoCapitalize="off"
               autoCorrect="off"
@@ -1234,7 +1255,9 @@ function PracticePane({
             </p>
             <p className="mt-2 text-sm text-zinc-500">提示：{current.hint}</p>
             <input
-              className="mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-amber-400 dark:border-white/10 dark:bg-zinc-900"
+              className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-amber-400 dark:border-white/10 dark:bg-zinc-900 ${
+                status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
+              } ${shake ? 'course-answer-shake' : ''}`}
               lang="de"
               autoCapitalize="off"
               autoCorrect="off"
@@ -1290,7 +1313,7 @@ function PracticePane({
                   setSpokenOnce(true)
                   // 口语练习不记分、不记错题；跟读一次后自动进入下一题
                   setStatus('correct')
-                  advanceTimer.current = window.setTimeout(() => advance(), correctDelayMs())
+                  advanceTimer.current = window.setTimeout(() => advanceIdle(), courseCorrectDelayMs())
                 }}
               />
             </div>
@@ -1309,7 +1332,11 @@ function PracticePane({
             >
               <Volume2 size={14} /> 听原句
             </button>
-            <div className="min-h-12 rounded-xl border border-dashed border-zinc-200 p-3 dark:border-white/10">
+            <div
+              className={`min-h-12 rounded-xl border border-dashed border-zinc-200 p-3 dark:border-white/10 ${
+                status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
+              } ${shake ? 'course-answer-shake' : ''}`}
+            >
               <div className="flex flex-wrap gap-2">
                 {placed.map((ti, pi) => (
                   <button
@@ -1359,26 +1386,26 @@ function PracticePane({
           </>
         )}
 
-        {status !== 'idle' && (
-          <div className="course-feedback-slot">
-            {status === 'wrong' && (
-              <>
-                <p className="font-medium text-red-500 dark:text-red-300">
-                  {current.kind === 'listen' || current.kind === 'read'
-                    ? mcWrongHint(correctAnswerLabel(), chosen)
-                    : current.kind === 'write' || current.kind === 'cloze'
-                      ? writeWrongHint(correctAnswerLabel(), typed)
-                      : current.kind === 'tiles'
-                        ? tilesWrongHint(correctAnswerLabel())
-                        : mcWrongHint(correctAnswerLabel(), chosen)}
-                </p>
-                <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
-              </>
-            )}
-            <button type="button" className="btn btn-gold mt-3" onClick={advance}>
-              继续
-            </button>
-          </div>
+        {status === 'wrong' && (
+          <>
+            <div className="course-feedback-slot">
+              <p className="font-medium text-red-500 dark:text-red-300">
+                {current.kind === 'listen' || current.kind === 'read'
+                  ? mcWrongHint(correctAnswerLabel(), chosen)
+                  : current.kind === 'write' || current.kind === 'cloze'
+                    ? writeWrongHint(correctAnswerLabel(), typed)
+                    : current.kind === 'tiles'
+                      ? tilesWrongHint(correctAnswerLabel())
+                      : mcWrongHint(correctAnswerLabel(), chosen)}
+              </p>
+              <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
+            </div>
+            {courseVerdictCta(status) === '继续' ? (
+              <button type="button" className="btn btn-gold mt-3" onClick={advanceIdle}>
+                继续
+              </button>
+            ) : null}
+          </>
         )}
       </div>
     </section>
