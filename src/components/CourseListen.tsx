@@ -1,14 +1,21 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Turtle, Volume2 } from 'lucide-react'
 import type { ListenLine, ListenPiece, ListenQuestion } from '../data/courses/types'
-import { capsuleChrome } from '../lib/teach-playback-ui'
+import {
+  canGoToQuiz,
+  layoutForPiece,
+  nextAudioCta,
+  revealedLines,
+  speakersInOrderFromLines,
+} from '../lib/course-listen-ui'
+import { capsuleChrome, type AudioUiState } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
-import type { AudioUiState } from '../lib/teach-playback-ui'
 
 export type ListenMidSnap = {
   listenPieceIdx: number
   listenPhase: 'audio' | 'quiz'
   listenQuestionIdx: number
+  listenLineIdx?: number
 }
 
 type SpeakFn = (text: string, rate?: number) => Promise<void> | void
@@ -29,7 +36,7 @@ type PiecesProps = Shared & {
   initialPieceIdx?: number
   initialPhase?: 'audio' | 'quiz'
   initialQuestionIdx?: number
-  /** CTA after last podcast quiz */
+  initialLineIdx?: number
   completeLabel?: string
 }
 
@@ -43,14 +50,8 @@ type SceneProps = Shared & {
 
 export type CourseListenProps = PiecesProps | SceneProps
 
-/**
- * 听一听：词课小故事/小播客，或场景对话听力选择题。
- * 复用 useSpeech / capsuleChrome；无跟读。
- */
 export default function CourseListen(props: CourseListenProps) {
-  if (props.mode === 'scene') {
-    return <SceneListenQuiz {...props} />
-  }
+  if (props.mode === 'scene') return <SceneListenQuiz {...props} />
   return <PiecesListen {...props} />
 }
 
@@ -67,6 +68,7 @@ function PiecesListen(props: PiecesProps) {
     initialPieceIdx = 0,
     initialPhase = 'audio',
     initialQuestionIdx = 0,
+    initialLineIdx = -1,
     completeLabel = '去练习',
   } = props
 
@@ -75,19 +77,25 @@ function PiecesListen(props: PiecesProps) {
   )
   const [phase, setPhase] = useState<'audio' | 'quiz'>(initialPhase)
   const [questionIdx, setQuestionIdx] = useState(initialQuestionIdx)
+  const [lineIdx, setLineIdx] = useState(
+    typeof initialLineIdx === 'number' ? initialLineIdx : -1,
+  )
   const piece = pieces[pieceIdx]
 
   const emit = useCallback(
-    (next: ListenMidSnap) => {
-      onProgress?.(next)
-    },
+    (next: ListenMidSnap) => onProgress?.(next),
     [onProgress],
   )
 
   const goQuiz = () => {
     setPhase('quiz')
     setQuestionIdx(0)
-    emit({ listenPieceIdx: pieceIdx, listenPhase: 'quiz', listenQuestionIdx: 0 })
+    emit({
+      listenPieceIdx: pieceIdx,
+      listenPhase: 'quiz',
+      listenQuestionIdx: 0,
+      listenLineIdx: lineIdx,
+    })
   }
 
   const afterQuizDone = () => {
@@ -96,7 +104,13 @@ function PiecesListen(props: PiecesProps) {
       setPieceIdx(nextIdx)
       setPhase('audio')
       setQuestionIdx(0)
-      emit({ listenPieceIdx: nextIdx, listenPhase: 'audio', listenQuestionIdx: 0 })
+      setLineIdx(-1)
+      emit({
+        listenPieceIdx: nextIdx,
+        listenPhase: 'audio',
+        listenQuestionIdx: 0,
+        listenLineIdx: -1,
+      })
       return
     }
     onComplete()
@@ -109,9 +123,7 @@ function PiecesListen(props: PiecesProps) {
       <ListenQuizBlock
         title="听一听"
         subtitle={
-          piece.kind === 'story'
-            ? `小故事 · ${piece.titleZh}`
-            : `小播客 · ${piece.titleZh}`
+          piece.kind === 'story' ? `小故事 · ${piece.titleZh}` : `小播客 · ${piece.titleZh}`
         }
         questions={piece.questions}
         lines={piece.lines}
@@ -123,7 +135,12 @@ function PiecesListen(props: PiecesProps) {
         onWrong={onWrong}
         onQuestionChange={(qi) => {
           setQuestionIdx(qi)
-          emit({ listenPieceIdx: pieceIdx, listenPhase: 'quiz', listenQuestionIdx: qi })
+          emit({
+            listenPieceIdx: pieceIdx,
+            listenPhase: 'quiz',
+            listenQuestionIdx: qi,
+            listenLineIdx: lineIdx,
+          })
         }}
         onAllDone={afterQuizDone}
         doneLabel={pieceIdx + 1 >= pieces.length ? completeLabel : '下一则'}
@@ -134,19 +151,23 @@ function PiecesListen(props: PiecesProps) {
   }
 
   return (
-    <ListenAudioBlock
-      badge={piece.kind === 'story' ? '小故事' : '小播客'}
-      titleDe={piece.titleDe}
-      titleZh={piece.titleZh}
-      hookZh={piece.hookZh}
-      extraWords={piece.extraWords}
-      lines={piece.lines}
+    <ListenAudioSequential
+      piece={piece}
+      lineIdx={lineIdx}
+      setLineIdx={(idx) => {
+        setLineIdx(idx)
+        emit({
+          listenPieceIdx: pieceIdx,
+          listenPhase: 'audio',
+          listenQuestionIdx: questionIdx,
+          listenLineIdx: idx,
+        })
+      }}
       speak={speak}
       stop={stop}
       speechUi={speechUi}
       slowRate={slowRate}
       onHeard={goQuiz}
-      onSkipAfterFail={goQuiz}
     />
   )
 }
@@ -180,45 +201,39 @@ function SceneListenQuiz(props: SceneProps) {
       doneLabel="看看这些词"
       requirePlayAllFirst
       showTranscriptDefault={false}
-      allowReplayAlways
     />
   )
 }
 
-function ListenAudioBlock({
-  badge,
-  titleDe,
-  titleZh,
-  hookZh,
-  extraWords,
-  lines,
+function ListenAudioSequential({
+  piece,
+  lineIdx,
+  setLineIdx,
   speak,
   stop,
   speechUi,
   slowRate,
   onHeard,
-  onSkipAfterFail,
 }: {
-  badge: string
-  titleDe: string
-  titleZh: string
-  hookZh: string
-  extraWords?: { de: string; zh: string }[]
-  lines: ListenLine[]
+  piece: ListenPiece
+  lineIdx: number
+  setLineIdx: (idx: number) => void
   speak: SpeakFn
   stop: () => void
   speechUi: AudioUiState
   slowRate: number
   onHeard: () => void
-  onSkipAfterFail: () => void
 }) {
-  const [showText, setShowText] = useState(false)
+  const lines = piece.lines
+  const speakers = useMemo(() => speakersInOrderFromLines(lines), [lines])
+  const visible = revealedLines(lines, lineIdx)
   const [activeLineId, setActiveLineId] = useState<string | null>(null)
-  const [activePass, setActivePass] = useState<'normal' | 'slow' | 'all' | null>(null)
-  const [heardOnce, setHeardOnce] = useState(false)
-  const [playAttempted, setPlayAttempted] = useState(false)
+  const [activePass, setActivePass] = useState<'normal' | 'slow' | null>(null)
+  const [lastPlayAttempted, setLastPlayAttempted] = useState(false)
   const [playFailed, setPlayFailed] = useState(false)
   const playToken = useRef(0)
+  const scriptRef = useRef<HTMLDivElement | null>(null)
+  const latestRef = useRef<HTMLDivElement | null>(null)
 
   const clearPlay = useCallback(() => {
     playToken.current += 1
@@ -229,53 +244,50 @@ function ListenAudioBlock({
 
   useEffect(() => () => clearPlay(), [clearPlay])
 
+  useEffect(() => {
+    latestRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
+  }, [lineIdx])
+
   const playLine = async (line: ListenLine, pass: 'normal' | 'slow') => {
     unlockMobileSpeech()
     const token = ++playToken.current
     setActiveLineId(line.id)
     setActivePass(pass)
-    setPlayAttempted(true)
+    let failed = false
     try {
       await Promise.resolve(speak(line.de, pass === 'slow' ? slowRate : undefined))
     } catch {
+      failed = true
       setPlayFailed(true)
     } finally {
       if (playToken.current === token) {
         setActiveLineId(null)
         setActivePass(null)
+        const isLast = lines[lines.length - 1]?.id === line.id
+        if (isLast) {
+          setLastPlayAttempted(true)
+          if (!failed) setPlayFailed(false)
+        }
       }
     }
   }
 
-  const playAll = async () => {
-    unlockMobileSpeech()
-    const token = ++playToken.current
-    setActivePass('all')
-    setPlayAttempted(true)
-    let failed = false
-    try {
-      for (const line of lines) {
-        if (playToken.current !== token) return
-        setActiveLineId(line.id)
-        try {
-          await Promise.resolve(speak(line.de))
-        } catch {
-          failed = true
-          break
-        }
-      }
-    } finally {
-      if (playToken.current === token) {
-        setActiveLineId(null)
-        setActivePass(null)
-        if (failed) setPlayFailed(true)
-        else {
-          setHeardOnce(true)
-          setPlayFailed(false)
-        }
-      }
-    }
+  const revealAndPlay = async (nextIdx: number) => {
+    clearPlay()
+    setLineIdx(nextIdx)
+    const line = lines[nextIdx]
+    if (!line) return
+    // allow DOM to paint the new line before speaking
+    await new Promise((r) => requestAnimationFrame(() => r(null)))
+    await playLine(line, 'normal')
   }
+
+  const cta = nextAudioCta(lineIdx, lines.length)
+  const quizReady = canGoToQuiz({
+    revealedIdx: lineIdx,
+    lineCount: lines.length,
+    lastPlayAttempted: lastPlayAttempted || playFailed,
+  })
 
   const lineChrome = (lineId: string, pass: 'normal' | 'slow') => {
     const owns = activeLineId === lineId && activePass === pass
@@ -283,31 +295,25 @@ function ListenAudioBlock({
     return capsuleChrome(state, pass, pass === 'normal' ? '常速' : '慢速')
   }
 
-  const allChrome = capsuleChrome(
-    activePass === 'all' ? speechUi : { mode: 'idle', phase: 'none' },
-    'normal',
-    '播放全部',
-  )
-
   return (
     <section className="flex flex-1 flex-col">
       <div className="flex flex-wrap items-center gap-2">
         <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-semibold text-amber-800 dark:bg-amber-500/15 dark:text-amber-200">
-          {badge}
+          {piece.kind === 'story' ? '小故事' : '小播客'}
         </span>
         <h2 className="text-lg font-semibold">听一听</h2>
       </div>
       <p className="mt-1 text-base font-medium" lang="de">
-        {titleDe}
-        <span className="ml-2 text-sm font-normal text-zinc-500">· {titleZh}</span>
+        {piece.titleDe}
+        <span className="ml-2 text-sm font-normal text-zinc-500">· {piece.titleZh}</span>
       </p>
-      <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{hookZh}</p>
+      <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{piece.hookZh}</p>
 
-      {extraWords && extraWords.length > 0 && (
+      {piece.extraWords && piece.extraWords.length > 0 && (
         <div className="mt-3">
           <div className="text-[11px] font-medium text-zinc-400">本段新词</div>
           <div className="mt-1.5 flex flex-wrap gap-1.5">
-            {extraWords.map((w) => (
+            {piece.extraWords.map((w) => (
               <span
                 key={`${w.de}|${w.zh}`}
                 className="rounded-full border border-zinc-200 bg-white px-2.5 py-1 text-[11px] dark:border-zinc-700 dark:bg-zinc-900"
@@ -322,104 +328,142 @@ function ListenAudioBlock({
         </div>
       )}
 
-      <div className="mt-4 flex flex-wrap items-center gap-2">
-        <button
-          type="button"
-          className={`btn btn-gold h-10 ${allChrome.glow ? 'transport-playing' : ''}`}
-          aria-label={allChrome.ariaLabel}
-          title={allChrome.ariaLabel}
-          onPointerDown={() => unlockMobileSpeech()}
-          onClick={() => void playAll()}
-        >
-          <Volume2 size={15} /> 播放全部
-          {allChrome.badge && <span className="teach-audio-badge" aria-hidden />}
-        </button>
-        <button type="button" className="btn btn-ghost h-10" onClick={clearPlay}>
-          停止
-        </button>
-        <button
-          type="button"
-          className="btn btn-ghost h-10"
-          onClick={() => setShowText((v) => !v)}
-        >
-          {showText ? '隐藏文本' : '显示文本'}
-        </button>
-      </div>
-
-      <ul className="mt-5 space-y-3">
-        {lines.map((line) => {
+      <div
+        ref={scriptRef}
+        className={`mt-4 max-h-[48vh] flex-1 space-y-3 overflow-y-auto pr-1 ${
+          piece.kind === 'podcast' ? 'listen-chat' : 'listen-chapter'
+        }`}
+      >
+        {visible.map((line, i) => {
+          const layout = layoutForPiece(piece.kind, line.speaker, speakers)
+          const isCurrent = i === visible.length - 1
+          const speaker = line.speaker || '旁白'
           const normal = lineChrome(line.id, 'normal')
           const slow = lineChrome(line.id, 'slow')
-          const speaker = line.speaker || '旁白'
           return (
-            <li
+            <div
               key={line.id}
-              className={`card p-4 ${activeLineId === line.id ? 'ring-1 ring-amber-400/60' : ''}`}
+              ref={isCurrent ? latestRef : undefined}
+              className={`listen-line-enter ${isCurrent ? 'listen-line-current' : 'listen-line-muted'} ${layoutClass(layout)}`}
             >
-              <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{speaker}</div>
-              {showText ? (
-                <>
-                  <p
-                    lang="de"
-                    className={`mt-1 text-base font-medium leading-relaxed ${
-                      activeLineId === line.id ? 'example-playing' : 'text-zinc-800 dark:text-zinc-100'
-                    }`}
-                  >
-                    {line.de}
-                  </p>
-                  {line.zh ? (
-                    <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">{line.zh}</p>
-                  ) : null}
-                </>
+              {layout === 'chapter-narrator' || layout === 'caption' ? (
+                <p className="text-center text-[11px] font-medium text-zinc-400">{speaker}</p>
               ) : (
-                <p className="mt-2 text-sm text-zinc-400">（文本已隐藏 · 先听）</p>
+                <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{speaker}</div>
               )}
-              <div className="mt-3 flex flex-wrap items-center gap-2">
-                <button
-                  type="button"
-                  className={`teach-capsule !min-w-0 px-3 ${normal.glow ? 'transport-playing' : ''}`}
-                  aria-label={normal.ariaLabel}
-                  title={normal.ariaLabel}
-                  onPointerDown={() => unlockMobileSpeech()}
-                  onClick={() => void playLine(line, 'normal')}
-                >
-                  <Volume2 size={14} /> 常速
-                  {normal.badge && <span className="teach-audio-badge" aria-hidden />}
-                </button>
-                <button
-                  type="button"
-                  className={`teach-capsule !min-w-0 px-3 ${slow.glow ? 'transport-playing' : ''}`}
-                  aria-label={slow.ariaLabel}
-                  title={slow.ariaLabel}
-                  onPointerDown={() => unlockMobileSpeech()}
-                  onClick={() => void playLine(line, 'slow')}
-                >
-                  <Turtle size={14} /> 慢速
-                  {slow.badge && <span className="teach-audio-badge" aria-hidden />}
-                </button>
-              </div>
-            </li>
+              <p
+                lang="de"
+                className={`mt-1 text-base font-medium leading-relaxed ${
+                  activeLineId === line.id ? 'example-playing' : ''
+                }`}
+              >
+                {line.de}
+              </p>
+              {line.zh ? <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">{line.zh}</p> : null}
+              {isCurrent && (
+                <div className="mt-2 flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    className={`teach-capsule !min-w-0 px-3 ${normal.glow ? 'transport-playing' : ''}`}
+                    aria-label={normal.ariaLabel}
+                    onPointerDown={() => unlockMobileSpeech()}
+                    onClick={() => void playLine(line, 'normal')}
+                  >
+                    <Volume2 size={14} /> 常速
+                    {normal.badge && <span className="teach-audio-badge" aria-hidden />}
+                  </button>
+                  <button
+                    type="button"
+                    className={`teach-capsule !min-w-0 px-3 ${slow.glow ? 'transport-playing' : ''}`}
+                    aria-label={slow.ariaLabel}
+                    onPointerDown={() => unlockMobileSpeech()}
+                    onClick={() => void playLine(line, 'slow')}
+                  >
+                    <Turtle size={14} /> 慢速
+                    {slow.badge && <span className="teach-audio-badge" aria-hidden />}
+                  </button>
+                  <button type="button" className="btn btn-ghost h-9 px-3" onClick={clearPlay}>
+                    停止
+                  </button>
+                </div>
+              )}
+            </div>
           )
         })}
-      </ul>
+      </div>
 
-      <div className="mt-6">
-        {heardOnce ? (
-          <button type="button" className="btn btn-gold w-full" onClick={() => { clearPlay(); onHeard() }}>
-            听完后回答
+      <div className="mt-6 flex flex-col gap-2">
+        {cta === '开始听' && (
+          <button
+            type="button"
+            className="btn btn-gold w-full"
+            onPointerDown={() => unlockMobileSpeech()}
+            onClick={() => void revealAndPlay(0)}
+          >
+            开始听
           </button>
-        ) : playFailed && playAttempted ? (
-          <button type="button" className="btn btn-gold w-full" onClick={() => { clearPlay(); onSkipAfterFail() }}>
-            先做题
+        )}
+        {cta === '下一句' && (
+          <button
+            type="button"
+            className="btn btn-gold w-full"
+            onPointerDown={() => unlockMobileSpeech()}
+            onClick={() => void revealAndPlay(lineIdx + 1)}
+          >
+            下一句
           </button>
-        ) : (
-          <button type="button" className="btn btn-ghost w-full cursor-not-allowed opacity-60" disabled>
-            先听一遍
-          </button>
+        )}
+        {cta === '听完后回答' && (
+          <>
+            {quizReady ? (
+              <button
+                type="button"
+                className="btn btn-gold w-full"
+                onClick={() => {
+                  clearPlay()
+                  onHeard()
+                }}
+              >
+                听完后回答
+              </button>
+            ) : playFailed ? (
+              <button
+                type="button"
+                className="btn btn-gold w-full"
+                onClick={() => {
+                  clearPlay()
+                  onHeard()
+                }}
+              >
+                先做题
+              </button>
+            ) : (
+              <button type="button" className="btn btn-ghost w-full cursor-not-allowed opacity-60" disabled>
+                听完后回答
+              </button>
+            )}
+          </>
         )}
       </div>
     </section>
   )
+}
+
+function layoutClass(layout: ReturnType<typeof layoutForPiece>): string {
+  switch (layout) {
+    case 'chapter-narrator':
+      return 'listen-chapter-narrator'
+    case 'chapter-speech':
+      return 'listen-chapter-speech'
+    case 'bubble-left':
+      return 'listen-bubble listen-bubble-left'
+    case 'bubble-right':
+      return 'listen-bubble listen-bubble-right'
+    case 'caption':
+      return 'listen-caption'
+    default:
+      return ''
+  }
 }
 
 function ListenQuizBlock({
@@ -438,7 +482,6 @@ function ListenQuizBlock({
   doneLabel,
   requirePlayAllFirst,
   showTranscriptDefault,
-  allowReplayAlways,
 }: {
   title: string
   subtitle: string
@@ -455,7 +498,6 @@ function ListenQuizBlock({
   doneLabel: string
   requirePlayAllFirst: boolean
   showTranscriptDefault: boolean
-  allowReplayAlways?: boolean
 }) {
   const [index, setIndex] = useState(Math.min(startIndex, Math.max(0, questions.length - 1)))
   const [picked, setPicked] = useState<string | null>(null)
@@ -465,14 +507,14 @@ function ListenQuizBlock({
   const [playAttempted, setPlayAttempted] = useState(!requirePlayAllFirst)
   const [playFailed, setPlayFailed] = useState(false)
   const [activeLineId, setActiveLineId] = useState<string | null>(null)
-  const [activePass, setActivePass] = useState<'normal' | 'slow' | 'all' | null>(null)
+  const [replaying, setReplaying] = useState(false)
   const playToken = useRef(0)
   const current = questions[index]
 
   const clearPlay = useCallback(() => {
     playToken.current += 1
     setActiveLineId(null)
-    setActivePass(null)
+    setReplaying(false)
     stop()
   }, [stop])
 
@@ -484,28 +526,10 @@ function ListenQuizBlock({
     clearPlay()
   }, [index, clearPlay])
 
-  const playLine = async (line: ListenLine, pass: 'normal' | 'slow') => {
+  const replaySentenceBySentence = async () => {
     unlockMobileSpeech()
     const token = ++playToken.current
-    setActiveLineId(line.id)
-    setActivePass(pass)
-    setPlayAttempted(true)
-    try {
-      await Promise.resolve(speak(line.de, pass === 'slow' ? slowRate : undefined))
-    } catch {
-      setPlayFailed(true)
-    } finally {
-      if (playToken.current === token) {
-        setActiveLineId(null)
-        setActivePass(null)
-      }
-    }
-  }
-
-  const playAll = async () => {
-    unlockMobileSpeech()
-    const token = ++playToken.current
-    setActivePass('all')
+    setReplaying(true)
     setPlayAttempted(true)
     let failed = false
     try {
@@ -522,7 +546,7 @@ function ListenQuizBlock({
     } finally {
       if (playToken.current === token) {
         setActiveLineId(null)
-        setActivePass(null)
+        setReplaying(false)
         if (failed) setPlayFailed(true)
         else {
           setHeardOnce(true)
@@ -532,21 +556,7 @@ function ListenQuizBlock({
     }
   }
 
-  const lineChrome = (lineId: string, pass: 'normal' | 'slow') => {
-    const owns = activeLineId === lineId && activePass === pass
-    const state = owns ? speechUi : { mode: 'idle' as const, phase: 'none' as const }
-    return capsuleChrome(state, pass, pass === 'normal' ? '常速' : '慢速')
-  }
-
-  const allChrome = capsuleChrome(
-    activePass === 'all' ? speechUi : { mode: 'idle', phase: 'none' },
-    'normal',
-    '播放全部',
-  )
-
-  void allowReplayAlways
-  const canAnswer =
-    !requirePlayAllFirst || heardOnce || (playFailed && playAttempted)
+  const canAnswer = !requirePlayAllFirst || heardOnce || (playFailed && playAttempted)
 
   const pick = (optId: string) => {
     if (!canAnswer || status !== 'idle' || !current) return
@@ -567,6 +577,12 @@ function ListenQuizBlock({
     onQuestionChange?.(ni)
   }
 
+  const replayChrome = capsuleChrome(
+    replaying ? speechUi : { mode: 'idle', phase: 'none' },
+    'normal',
+    '再听一遍',
+  )
+
   if (!current) return null
 
   return (
@@ -577,13 +593,13 @@ function ListenQuizBlock({
       <div className="mt-3 flex flex-wrap items-center gap-2">
         <button
           type="button"
-          className={`btn btn-gold h-10 ${allChrome.glow ? 'transport-playing' : ''}`}
-          aria-label={allChrome.ariaLabel}
+          className={`btn btn-gold h-10 ${replayChrome.glow ? 'transport-playing' : ''}`}
+          aria-label={replayChrome.ariaLabel}
           onPointerDown={() => unlockMobileSpeech()}
-          onClick={() => void playAll()}
+          onClick={() => void replaySentenceBySentence()}
         >
-          <Volume2 size={15} /> 播放全部
-          {allChrome.badge && <span className="teach-audio-badge" aria-hidden />}
+          <Volume2 size={15} /> 再听一遍
+          {replayChrome.badge && <span className="teach-audio-badge" aria-hidden />}
         </button>
         <button type="button" className="btn btn-ghost h-10" onClick={clearPlay}>
           停止
@@ -596,7 +612,12 @@ function ListenQuizBlock({
       {showText && (
         <ul className="mt-4 max-h-48 space-y-2 overflow-y-auto">
           {lines.map((line) => (
-            <li key={line.id} className="rounded-xl border border-zinc-200 px-3 py-2 text-sm dark:border-zinc-700">
+            <li
+              key={line.id}
+              className={`rounded-xl border border-zinc-200 px-3 py-2 text-sm dark:border-zinc-700 ${
+                activeLineId === line.id ? 'ring-1 ring-amber-400/60' : ''
+              }`}
+            >
               <div className="text-[11px] text-amber-600 dark:text-amber-300">{line.speaker || '旁白'}</div>
               <p lang="de" className={activeLineId === line.id ? 'example-playing font-medium' : 'font-medium'}>
                 {line.de}
@@ -604,28 +625,6 @@ function ListenQuizBlock({
               {line.zh ? <p className="text-zinc-500">{line.zh}</p> : null}
             </li>
           ))}
-        </ul>
-      )}
-
-      {!showText && (
-        <ul className="mt-3 space-y-1.5">
-          {lines.map((line) => {
-            const normal = lineChrome(line.id, 'normal')
-            return (
-              <li key={line.id} className="flex items-center justify-between gap-2 text-sm">
-                <span className="text-[11px] text-amber-600 dark:text-amber-300">{line.speaker || '旁白'}</span>
-                <button
-                  type="button"
-                  className={`teach-capsule !min-w-0 px-2.5 py-1 ${normal.glow ? 'transport-playing' : ''}`}
-                  onPointerDown={() => unlockMobileSpeech()}
-                  onClick={() => void playLine(line, 'normal')}
-                >
-                  <Volume2 size={12} /> 常速
-                  {normal.badge && <span className="teach-audio-badge" aria-hidden />}
-                </button>
-              </li>
-            )
-          })}
         </ul>
       )}
 

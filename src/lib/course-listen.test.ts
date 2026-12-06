@@ -122,6 +122,39 @@ describe('A1 listen courseware', () => {
     s = emptyProgress()
     s = saveWordsInProgress(s, {
       unitId: 'a1-01-greetings',
+      step: 'listen',
+      teachIdx: 7,
+      practiceIdx: 0,
+      practiceItems: [],
+      listenPieceIdx: 0,
+      listenPhase: 'audio',
+      listenQuestionIdx: 0,
+      listenLineIdx: 3,
+    })
+    saveCourseProgress(s)
+    const audio = wordsInProgressFor(loadCourseProgress(), 'a1-01-greetings')
+    expect(audio?.listenLineIdx).toBe(3)
+    // old snapshot without listenLineIdx still loads
+    localStorage.clear()
+    s = emptyProgress()
+    s = saveWordsInProgress(s, {
+      unitId: 'a1-01-greetings',
+      step: 'listen',
+      teachIdx: 0,
+      practiceIdx: 0,
+      practiceItems: [],
+      listenPieceIdx: 0,
+      listenPhase: 'audio',
+      listenQuestionIdx: 0,
+    })
+    saveCourseProgress(s)
+    expect(wordsInProgressFor(loadCourseProgress(), 'a1-01-greetings')?.step).toBe('listen')
+    expect(wordsInProgressFor(loadCourseProgress(), 'a1-01-greetings')?.listenLineIdx).toBeUndefined()
+
+    localStorage.clear()
+    s = emptyProgress()
+    s = saveWordsInProgress(s, {
+      unitId: 'a1-01-greetings',
       step: 'teach',
       teachIdx: 2,
       practiceIdx: 0,

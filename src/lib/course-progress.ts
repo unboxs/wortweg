@@ -34,6 +34,8 @@ export interface CourseWordsInProgress {
   listenPieceIdx?: number
   listenPhase?: 'audio' | 'quiz'
   listenQuestionIdx?: number
+  /** 当前片段已揭示到的行下标；未揭示用 -1 / omit */
+  listenLineIdx?: number
 }
 
 export interface CourseProgressState {
@@ -94,7 +96,8 @@ export function loadCourseProgress(): CourseProgressState {
         const phaseOk = ip.listenPhase === 'audio' || ip.listenPhase === 'quiz' || ip.listenPhase == null
         const pieceOk = ip.listenPieceIdx == null || typeof ip.listenPieceIdx === 'number'
         const qOk = ip.listenQuestionIdx == null || typeof ip.listenQuestionIdx === 'number'
-        if (!phaseOk || !pieceOk || !qOk) parsed.inProgress = null
+        const lineOk = ip.listenLineIdx == null || typeof ip.listenLineIdx === 'number'
+        if (!phaseOk || !pieceOk || !qOk || !lineOk) parsed.inProgress = null
       }
     }
     return parsed

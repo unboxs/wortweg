@@ -39,6 +39,9 @@ import { capsuleChrome } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import CourseListen from '../components/CourseListen'
+import TeachCardSwiper from '../components/TeachCardSwiper'
+import { decideTeachAutoplay } from '../lib/teach-autoplay'
+import { courseTeachAutoplayText } from '../lib/course-listen-ui'
 
 /** color-only 高亮目标词；找不到则原样返回。 */
 function highlightGerman(sentence: string, target: string) {
@@ -373,6 +376,9 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
     () => saved?.listenPhase === 'quiz' ? 'quiz' : 'audio',
   )
   const [listenQuestionIdx, setListenQuestionIdx] = useState(() => saved?.listenQuestionIdx ?? 0)
+  const [listenLineIdx, setListenLineIdx] = useState(() =>
+    typeof saved?.listenLineIdx === 'number' ? saved.listenLineIdx : -1,
+  )
 
   const persistMid = (next: Partial<CourseWordsInProgress> & { step: 'teach' | 'listen' | 'practice' }) => {
     if (completedAlready) return
@@ -385,6 +391,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
       listenPieceIdx: next.listenPieceIdx ?? listenPieceIdx,
       listenPhase: next.listenPhase ?? listenPhase,
       listenQuestionIdx: next.listenQuestionIdx ?? listenQuestionIdx,
+      listenLineIdx: next.listenLineIdx ?? listenLineIdx,
     }
     saveCourseProgress(saveWordsInProgress(loadCourseProgress(), snap))
   }
@@ -434,6 +441,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
       setListenPieceIdx(0)
       setListenPhase('audio')
       setListenQuestionIdx(0)
+      setListenLineIdx(-1)
       setMissed([])
       saveCourseProgress(clearWordsInProgress(loadCourseProgress()))
       go('teach')
@@ -471,6 +479,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
         listenPieceIdx,
         listenPhase,
         listenQuestionIdx,
+        listenLineIdx,
       })
     }
     nav('/study')
@@ -531,12 +540,14 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
               setListenPieceIdx(0)
               setListenPhase('audio')
               setListenQuestionIdx(0)
+              setListenLineIdx(-1)
               persistMid({
                 step: 'listen',
                 teachIdx,
                 listenPieceIdx: 0,
                 listenPhase: 'audio',
                 listenQuestionIdx: 0,
+                listenLineIdx: -1,
                 practiceItems: practice as unknown[],
               })
               go('listen')
@@ -556,6 +567,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
             initialPieceIdx={listenPieceIdx}
             initialPhase={listenPhase}
             initialQuestionIdx={listenQuestionIdx}
+            initialLineIdx={listenLineIdx}
             onWrong={(qid) => {
               saveCourseProgress(addError(loadCourseProgress(), qid))
             }}
@@ -563,6 +575,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
               setListenPieceIdx(snap.listenPieceIdx)
               setListenPhase(snap.listenPhase)
               setListenQuestionIdx(snap.listenQuestionIdx)
+              if (typeof snap.listenLineIdx === 'number') setListenLineIdx(snap.listenLineIdx)
               persistMid({
                 step: 'listen',
                 teachIdx,
@@ -638,61 +651,167 @@ function TeachPane({
 }) {
   const teachItems = unit.items ?? []
   const item = teachItems[index]
+  const autoSpeak = useStore((s) => s.settings.autoSpeak)
+  const hasListen = Array.isArray(unit.listen) && unit.listen.length > 0
+  const lastCta = hasListen ? '去听一听' : '去练习'
+  const lastSpokenIdx = useRef<number | null>(null)
+
+  const speakHeadword = useCallback(
+    (idx: number, force = false) => {
+      const target = courseTeachAutoplayText(teachItems[idx])
+      if (!target) return
+      const decision = decideTeachAutoplay({
+        autoSpeak,
+        practice: false,
+        finished: false,
+        nextIndex: idx,
+        poolLength: teachItems.length,
+      })
+      if (decision.stopPrevious) clearPlay()
+      if (decision.speakIndex == null) {
+        lastSpokenIdx.current = null
+        return
+      }
+      if (!force && lastSpokenIdx.current === decision.speakIndex) return
+      lastSpokenIdx.current = decision.speakIndex
+      void playText(target, 'normal')
+    },
+    [autoSpeak, clearPlay, playText, teachItems],
+  )
+
+  // Auto-play headword when the visible card index changes (incl. resume / enter).
+  useEffect(() => {
+    speakHeadword(index, true)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [index, autoSpeak])
+
   if (!item) return null
+
   const normal = chrome('normal')
   const slow = chrome('slow')
   const last = index >= teachItems.length - 1
 
+  const goNext = () => {
+    clearPlay()
+    if (last) onDone()
+    else {
+      const next = index + 1
+      setIndex(next)
+      onAdvanceTeach?.(next)
+    }
+  }
+
   return (
     <section className="flex flex-1 flex-col">
-      <p className="text-sm text-zinc-500 dark:text-zinc-400">认识这些词 · {index + 1} / {teachItems.length}</p>
-      <div className="card mt-4 flex flex-1 flex-col items-center justify-center p-6 text-center">
-        <div className="text-3xl font-bold tracking-tight" lang="de">
-          {item.german}
-        </div>
-        <IpaLine text={item.german} />
-        <p className="mt-2 text-base text-zinc-600 dark:text-zinc-300">{item.zh}</p>
-        <p className="mt-6 text-lg font-medium" lang="de">
-          {highlightGerman(item.sentenceDe, item.german)}
-        </p>
-        <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">{item.sentenceZh}</p>
-        <div className="mt-6 flex flex-wrap items-center justify-center gap-2">
-          <button
-            type="button"
-            className={`btn btn-gold h-10 ${normal.glow ? 'transport-playing' : ''}`}
-            aria-label={normal.ariaLabel}
-            onClick={() => void playText(item.sentenceDe, 'normal')}
-          >
-            <Volume2 size={15} /> 常速
-            {normal.badge && <span className="teach-audio-badge" aria-hidden />}
-          </button>
-          <button
-            type="button"
-            className={`btn btn-ghost h-10 ${slow.glow ? 'transport-playing' : ''}`}
-            aria-label={slow.ariaLabel}
-            onClick={() => void playText(item.sentenceDe, 'slow')}
-          >
-            <Turtle size={15} /> 慢速
-            {slow.badge && <span className="teach-audio-badge" aria-hidden />}
-          </button>
-          <ShadowRead text={item.sentenceDe} label="跟读" compact sessionKey={`course:${unit.id}:${item.id}`} />
-        </div>
-      </div>
-      <button
-        type="button"
-        className="btn btn-gold mt-4 w-full"
-        onClick={() => {
-          clearPlay()
-          if (last) onDone()
-          else {
-            const next = index + 1
+      <p className="text-sm text-zinc-500 dark:text-zinc-400">认识这些词</p>
+      <div className="teach-stage mt-2 flex-1">
+        <TeachCardSwiper
+          items={teachItems}
+          index={index}
+          onIndexChange={(next) => {
             setIndex(next)
             onAdvanceTeach?.(next)
-          }
-        }}
-      >
-        {last ? '去练习' : '下一词'}
-      </button>
+          }}
+          onFinish={() => {
+            clearPlay()
+            onDone()
+          }}
+          onSettled={(settled) => {
+            // Rapid swipes: re-assert the finally visible card (decideTeachAutoplay stops prior).
+            speakHeadword(settled)
+          }}
+          getKey={(it) => it.id}
+          renderItem={(it, i) => (
+            <div className="teach-poker">
+              <span className="teach-card-frac tabular-nums">
+                {i + 1} / {teachItems.length}
+              </span>
+              <div className="teach-poker-body">
+                <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl" lang="de">
+                  {it.german}
+                </h2>
+                <IpaLine text={it.german} />
+                <div className="teach-poker-reveal mt-4">
+                  <p className="text-base text-zinc-600 dark:text-zinc-300">{it.zh}</p>
+                </div>
+                <div className="teach-example-slot">
+                  <button
+                    type="button"
+                    className="w-full text-left"
+                    onPointerDown={() => unlockMobileSpeech()}
+                    onClick={() => void playText(it.sentenceDe, 'normal')}
+                    aria-label="播放例句"
+                  >
+                    <p className="text-lg font-medium leading-relaxed" lang="de">
+                      {highlightGerman(it.sentenceDe, it.german)}
+                    </p>
+                    <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">{it.sentenceZh}</p>
+                  </button>
+                  <div className="mt-2 flex flex-wrap gap-1.5">
+                    <button
+                      type="button"
+                      className="teach-capsule !min-w-0 px-2.5 py-1 text-[11px]"
+                      onPointerDown={() => unlockMobileSpeech()}
+                      onClick={() => void playText(it.sentenceDe, 'normal')}
+                      aria-label="常速播放例句"
+                    >
+                      <Volume2 size={12} /> 例句
+                    </button>
+                    <button
+                      type="button"
+                      className="teach-capsule !min-w-0 px-2.5 py-1 text-[11px]"
+                      onPointerDown={() => unlockMobileSpeech()}
+                      onClick={() => void playText(it.sentenceDe, 'slow')}
+                      aria-label="慢速播放例句"
+                    >
+                      <Turtle size={12} /> 慢速例句
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+        />
+      </div>
+
+      <div className="teach-action-bar mt-3">
+        <div className="teach-capsules">
+          <button
+            type="button"
+            className={`teach-capsule ${normal.glow ? 'transport-playing' : ''}`}
+            aria-label={normal.ariaLabel}
+            title={normal.ariaLabel}
+            onPointerDown={() => unlockMobileSpeech()}
+            onClick={() => void playText(item.german, 'normal')}
+          >
+            <Volume2 size={16} />
+            <span>常速</span>
+            {normal.badge ? <span className="teach-audio-badge" aria-hidden /> : null}
+          </button>
+          <button
+            type="button"
+            className={`teach-capsule ${slow.glow ? 'transport-playing' : ''}`}
+            aria-label={slow.ariaLabel}
+            title={slow.ariaLabel}
+            onPointerDown={() => unlockMobileSpeech()}
+            onClick={() => void playText(item.german, 'slow')}
+          >
+            <Turtle size={16} />
+            <span>慢速</span>
+            {slow.badge ? <span className="teach-audio-badge" aria-hidden /> : null}
+          </button>
+          <ShadowRead
+            text={item.sentenceDe}
+            label="跟读"
+            capsule
+            sessionKey={`course:${unit.id}:${item.id}`}
+          />
+        </div>
+        <button type="button" className="btn btn-gold mt-3 w-full" onClick={goNext}>
+          {last ? lastCta : '下一张'}
+        </button>
+        <p className="mt-1 text-center text-[11px] text-zinc-400">左右滑动翻卡</p>
+      </div>
     </section>
   )
 }
