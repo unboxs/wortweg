@@ -47,6 +47,14 @@ import ExerciseCard from '../components/ExerciseCard'
 import SpellDictation from '../components/SpellDictation'
 import SentencePractice from '../components/SentencePractice'
 import BankCategoryGroups from '../components/BankCategoryGroups'
+import ApkgImporter from '../components/ApkgImporter'
+import {
+  ANKI_STUDY_EMPTY,
+  ANKI_STUDY_LOADING,
+  ANKI_STUDY_TITLE,
+  ANKI_STUDY_WITH_DECKS,
+  ankiStudyView,
+} from '../lib/anki-study-entry'
 
 /**
  * 学习区（全屏沉浸）：冷却期里唯一该待的地方。
@@ -441,6 +449,7 @@ export default function Study() {
 
           <MyDecksCourseEntries
             decks={importedDecks}
+            catalogReady={decksReady}
             ready={decksReady && notesReady}
             onOpen={(deckId) => startImported(deckId)}
           />
@@ -696,40 +705,58 @@ export default function Study() {
 
 function MyDecksCourseEntries({
   decks,
+  catalogReady,
   ready,
   onOpen,
 }: {
   decks: { id: string; name: string; level?: string; noteCount: number }[]
+  catalogReady: boolean
   ready: boolean
   onOpen: (deckId: string) => void
 }) {
-  if (!decks.length) return null
+  const view = ankiStudyView(catalogReady, decks.length)
   return (
     <section className="card w-full p-5">
       <div className="flex items-center gap-2 font-semibold">
-        <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> 我的牌组
+        <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> {ANKI_STUDY_TITLE}
       </div>
-      <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-        已导入的 Anki 牌组可以在这里用原声卡片学习。
-      </p>
-      <ul className="mt-3 space-y-1.5">
-        {decks.map((deck) => (
-          <li key={deck.id}>
-            <button
-              type="button"
-              disabled={!ready}
-              onClick={() => onOpen(deck.id)}
-              className="flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-left text-sm transition hover:bg-amber-400/10 disabled:opacity-40"
-            >
-              <span className="font-medium">
-                {deck.name}
-                {deck.level ? <span className="ml-1 text-[11px] font-normal text-zinc-400">{deck.level}</span> : null}
-              </span>
-              <span className="text-[11px] tabular-nums text-zinc-400">{deck.noteCount}</span>
-            </button>
-          </li>
-        ))}
-      </ul>
+      {view === 'loading' && (
+        <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">{ANKI_STUDY_LOADING}</p>
+      )}
+      {view === 'empty' && (
+        <>
+          <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">{ANKI_STUDY_EMPTY}</p>
+          <div className="mt-4">
+            <ApkgImporter />
+          </div>
+        </>
+      )}
+      {view === 'list' && (
+        <>
+          <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">{ANKI_STUDY_WITH_DECKS}</p>
+          <ul className="mt-3 space-y-1.5">
+            {decks.map((deck) => (
+              <li key={deck.id}>
+                <button
+                  type="button"
+                  disabled={!ready}
+                  onClick={() => onOpen(deck.id)}
+                  className="flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-left text-sm transition hover:bg-amber-400/10 disabled:opacity-40"
+                >
+                  <span className="font-medium">
+                    {deck.name}
+                    {deck.level ? <span className="ml-1 text-[11px] font-normal text-zinc-400">{deck.level}</span> : null}
+                  </span>
+                  <span className="text-[11px] tabular-nums text-zinc-400">{deck.noteCount}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-4">
+            <ApkgImporter />
+          </div>
+        </>
+      )}
     </section>
   )
 }
