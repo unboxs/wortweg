@@ -3,10 +3,60 @@ import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { A1_UNITS } from '../data/courses/a1-path'
 import { courseTeachAutoplayText } from './course-listen-ui'
-import { buildCoursePathNodes, kindChip, teachAdvanceIsSwipeOnly } from './course-path'
+import {
+  COURSE_PATH_OFFSETS,
+  COURSE_PATH_SECTIONS,
+  buildCoursePathNodes,
+  buildCoursePathSections,
+  kindChip,
+  snakePathThroughCenters,
+  teachAdvanceIsSwipeOnly,
+} from './course-path'
+
+describe('course path offsets and sections', () => {
+  it('locks the designed 15-length offset sequence', () => {
+    expect([...COURSE_PATH_OFFSETS]).toEqual([
+      -8, -32, 20, -22, 34, -4, 28, -30, 12, -26, 30, -14, 24, -28, 0,
+    ])
+    expect(COURSE_PATH_OFFSETS).toHaveLength(15)
+  })
+
+  it('groups four sections with exact titles and unit ranges', () => {
+    expect(COURSE_PATH_SECTIONS).toHaveLength(4)
+    expect(COURSE_PATH_SECTIONS.map((s) => s.title)).toEqual([
+      '第 1 站 · 见面打招呼',
+      '第 2 站 · 把话说清楚',
+      '第 3 站 · 基本功',
+      '第 4 站 · 出门办事',
+    ])
+    expect([...COURSE_PATH_SECTIONS[0].unitIds]).toEqual([
+      'a1-01-greetings',
+      'a1-02-courtesy',
+      'a1-scene-greeting',
+    ])
+    expect([...COURSE_PATH_SECTIONS[1].unitIds]).toEqual([
+      'a1-03-pronouns',
+      'a1-04-questions',
+      'a1-scene-directions',
+      'a1-05-particles',
+      'a1-06-time',
+    ])
+    expect([...COURSE_PATH_SECTIONS[2].unitIds]).toEqual([
+      'a1-skill-spell',
+      'a1-skill-numbers',
+      'a1-practice-match',
+      'a1-practice-sentences',
+    ])
+    expect([...COURSE_PATH_SECTIONS[3].unitIds]).toEqual([
+      'a1-scene-cafe',
+      'a1-scene-bakery',
+      'a1-scene-bus',
+    ])
+  })
+})
 
 describe('course path nodes', () => {
-  it('marks locked / current / completed and mid-progress', () => {
+  it('marks locked / current / completed and mid-progress; every node has a title', () => {
     const completed = ['a1-01-greetings']
     const current = 'a1-02-courtesy'
     const nodes = buildCoursePathNodes({
@@ -20,8 +70,14 @@ describe('course path nodes', () => {
     expect(nodes[1].state).toBe('current')
     expect(nodes[1].midProgress).toBe(true)
     expect(nodes[2].state).toBe('locked')
-    expect(nodes[0].side).toBe('left')
-    expect(nodes[1].side).toBe('right')
+    expect(nodes.every((n) => n.title.length > 0)).toBe(true)
+    expect(nodes[2].title).toBe(A1_UNITS[2].title)
+    expect(nodes.map((n) => n.offsetPercent)).toEqual([...COURSE_PATH_OFFSETS])
+
+    const sections = buildCoursePathSections(nodes)
+    expect(sections).toHaveLength(4)
+    expect(sections[0].completedInSection).toBe(1)
+    expect(sections[0].totalInSection).toBe(3)
   })
 
   it('kindChip labels stay short', () => {
@@ -29,10 +85,22 @@ describe('course path nodes', () => {
     expect(kindChip('scene')).toBe('场景')
     expect(kindChip('skill-spell')).toBe('听写')
   })
+
+  it('builds a snake path through centers', () => {
+    const d = snakePathThroughCenters([
+      { x: 10, y: 10 },
+      { x: 40, y: 50 },
+      { x: 20, y: 90 },
+    ])
+    expect(d.startsWith('M 10 10')).toBe(true)
+    expect(d).toContain('C ')
+  })
 })
 
 describe('course teach rewrite contracts', () => {
   const player = readFileSync(resolve(__dirname, '../pages/CoursePlayer.tsx'), 'utf8')
+  const study = readFileSync(resolve(__dirname, '../pages/Study.tsx'), 'utf8')
+  const pathComp = readFileSync(resolve(__dirname, '../components/CoursePath.tsx'), 'utf8')
 
   it('does not keep hybrid 下一张 teach CTA', () => {
     expect(player.includes("'下一张'")).toBe(false)
@@ -53,5 +121,17 @@ describe('course teach rewrite contracts', () => {
     expect(player).toContain('teach-shell')
     expect(player).toContain('认识这些词')
     expect(player).toContain('左右滑动或')
+  })
+
+  it('study home is top-aligned and path shows section banners', () => {
+    const home = study.slice(study.indexOf('if (!mode)'), study.indexOf('// ── 读完'))
+    const helpers = readFileSync(resolve(__dirname, './course-path.ts'), 'utf8')
+    expect(home).not.toContain('items-center justify-center')
+    expect(home).toContain('flex-col')
+    expect(helpers).toContain('第 1 站 · 见面打招呼')
+    expect(helpers).toContain('第 4 站 · 出门办事')
+    expect(pathComp).toContain('section.title')
+    expect(pathComp).not.toContain('A1_COURSE.description')
+    expect(pathComp).not.toMatch(/className=\"course-path-kind\"/)
   })
 })

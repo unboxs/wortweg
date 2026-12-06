@@ -422,16 +422,22 @@ export default function Study() {
   // ── 模式选择 ──
   if (!mode)
     return (
-      <div className="p-safe flex min-h-dvh items-center justify-center">
-        <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="w-full max-w-lg space-y-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2 text-lg font-bold tracking-tight">
-              <Headphones size={20} className="text-amber-500 dark:text-amber-300" />
-              学习模式
+      <div className="p-safe flex min-h-dvh flex-col">
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="mx-auto w-full max-w-lg space-y-4 px-4 pb-8 pt-3"
+        >
+          <div className="course-home-topbar sticky top-0 z-30 -mx-4 border-b border-zinc-200/70 bg-zinc-50/95 px-4 py-2.5 backdrop-blur dark:border-white/10 dark:bg-[#0c0c0e]/95">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2 text-lg font-bold tracking-tight">
+                <Headphones size={20} className="text-amber-500 dark:text-amber-300" />
+                学习模式
+              </div>
+              <button onClick={() => nav('/')} className="btn btn-ghost h-9">
+                <X size={15} /> 退出
+              </button>
             </div>
-            <button onClick={() => nav('/')} className="btn btn-ghost h-9">
-              <X size={15} /> 退出
-            </button>
           </div>
 
           <CourseHomeCard />
