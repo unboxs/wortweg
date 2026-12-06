@@ -41,7 +41,10 @@ describe('study homepage no longer lists standalone tool cards', () => {
     expect(src).toContain('CourseHomeCard')
     expect(src).toContain('ANKI_STUDY_TITLE')
     expect(readFileSync(join(root, 'src/lib/anki-study-entry.ts'), 'utf8')).toContain('Anki 卡牌')
-    expect(src).toContain('已完成 {done} / 15 课')
+    const path = readFileSync(join(root, 'src/components/CoursePath.tsx'), 'utf8')
+    expect(path).toContain('已完成 {done} / 15 课')
+    expect(path).toContain('course-path')
+    expect(path).not.toContain('<ul className="mt-3 space-y-1.5">')
     // old home buttons for tools should not remain as card titles
     expect(src.includes('<MapPin')).toBe(false)
     expect(src.includes("setMode('match')")).toBe(false)

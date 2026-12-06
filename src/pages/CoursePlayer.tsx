@@ -445,8 +445,6 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
       setMissed([])
       saveCourseProgress(clearWordsInProgress(loadCourseProgress()))
       go('teach')
-      const first = items[0]
-      if (first) void playText(first.sentenceDe, 'normal')
       return
     }
     if (opts?.resume && saved) {
@@ -456,8 +454,6 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
     setTeachIdx(0)
     persistMid({ step: 'teach', teachIdx: 0, practiceIdx: 0, practiceItems: practice as unknown[] })
     go('teach')
-    const first = items[0]
-    if (first) void playText(first.sentenceDe, 'normal')
   }
 
   const onPracticeFinished = (missIds: string[]) => {
@@ -483,6 +479,49 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
       })
     }
     nav('/study')
+  }
+
+  if (step === 'teach') {
+    return (
+      <TeachPane
+        unit={unit}
+        index={teachIdx}
+        setIndex={setTeachIdx}
+        chrome={chrome}
+        playText={playText}
+        clearPlay={clearPlay}
+        onExit={exitToStudy}
+        onDone={() => {
+          setListenPieceIdx(0)
+          setListenPhase('audio')
+          setListenQuestionIdx(0)
+          setListenLineIdx(-1)
+          const hasListen = Array.isArray(unit.listen) && unit.listen.length > 0
+          if (hasListen) {
+            persistMid({
+              step: 'listen',
+              teachIdx,
+              listenPieceIdx: 0,
+              listenPhase: 'audio',
+              listenQuestionIdx: 0,
+              listenLineIdx: -1,
+              practiceItems: practice as unknown[],
+            })
+            go('listen')
+          } else {
+            setPracticeIdx(0)
+            persistMid({
+              step: 'practice',
+              teachIdx,
+              practiceIdx: 0,
+              practiceItems: practice as unknown[],
+            })
+            go('practice')
+          }
+        }}
+        onAdvanceTeach={(idx) => persistMid({ step: 'teach', teachIdx: idx, practiceItems: practice as unknown[] })}
+      />
+    )
   }
 
   return (
@@ -528,33 +567,6 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
           </section>
         )}
 
-        {step === 'teach' && (
-          <TeachPane
-            unit={unit}
-            index={teachIdx}
-            setIndex={setTeachIdx}
-            chrome={chrome}
-            playText={playText}
-            clearPlay={clearPlay}
-            onDone={() => {
-              setListenPieceIdx(0)
-              setListenPhase('audio')
-              setListenQuestionIdx(0)
-              setListenLineIdx(-1)
-              persistMid({
-                step: 'listen',
-                teachIdx,
-                listenPieceIdx: 0,
-                listenPhase: 'audio',
-                listenQuestionIdx: 0,
-                listenLineIdx: -1,
-                practiceItems: practice as unknown[],
-              })
-              go('listen')
-            }}
-            onAdvanceTeach={(idx) => persistMid({ step: 'teach', teachIdx: idx, practiceItems: practice as unknown[] })}
-          />
-        )}
 
         {step === 'listen' && unit.listen && unit.listen.length > 0 && (
           <CourseListen
@@ -639,6 +651,7 @@ function TeachPane({
   clearPlay,
   onDone,
   onAdvanceTeach,
+  onExit,
 }: {
   unit: CourseUnit
   index: number
@@ -648,13 +661,15 @@ function TeachPane({
   clearPlay: () => void
   onDone: () => void
   onAdvanceTeach?: (idx: number) => void
+  onExit: () => void
 }) {
   const teachItems = unit.items ?? []
   const item = teachItems[index]
   const autoSpeak = useStore((s) => s.settings.autoSpeak)
   const hasListen = Array.isArray(unit.listen) && unit.listen.length > 0
-  const lastCta = hasListen ? '去听一听' : '去练习'
   const lastSpokenIdx = useRef<number | null>(null)
+  const indexRef = useRef(index)
+  indexRef.current = index
 
   const speakHeadword = useCallback(
     (idx: number, force = false) => {
@@ -679,32 +694,71 @@ function TeachPane({
     [autoSpeak, clearPlay, playText, teachItems],
   )
 
-  // Auto-play headword when the visible card index changes (incl. resume / enter).
   useEffect(() => {
     speakHeadword(index, true)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index, autoSpeak])
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (isShadowDialogOpen()) return
+      const tag = (e.target as HTMLElement | null)?.tagName
+      if (tag === 'INPUT' || tag === 'TEXTAREA') return
+      if (e.key === 'ArrowRight') {
+        e.preventDefault()
+        const cur = indexRef.current
+        if (cur >= teachItems.length - 1) {
+          clearPlay()
+          onDone()
+        } else {
+          const next = cur + 1
+          setIndex(next)
+          onAdvanceTeach?.(next)
+        }
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault()
+        const cur = indexRef.current
+        if (cur <= 0) return
+        const next = cur - 1
+        setIndex(next)
+        onAdvanceTeach?.(next)
+      } else if (e.key === 's' || e.key === 'S') {
+        const it = teachItems[indexRef.current]
+        if (it) void playText(it.german, 'normal')
+      } else if (e.key === 'd' || e.key === 'D') {
+        const it = teachItems[indexRef.current]
+        if (it) void playText(it.german, 'slow')
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [clearPlay, onAdvanceTeach, onDone, playText, setIndex, teachItems])
+
   if (!item) return null
 
   const normal = chrome('normal')
   const slow = chrome('slow')
-  const last = index >= teachItems.length - 1
-
-  const goNext = () => {
-    clearPlay()
-    if (last) onDone()
-    else {
-      const next = index + 1
-      setIndex(next)
-      onAdvanceTeach?.(next)
-    }
-  }
+  const hint = hasListen
+    ? '左右滑动或 ← / → 翻卡。最后一张再向前滑，进入听一听。'
+    : '左右滑动或 ← / → 翻卡。最后一张再向前滑，进入练习。'
 
   return (
-    <section className="flex flex-1 flex-col">
-      <p className="text-sm text-zinc-500 dark:text-zinc-400">认识这些词</p>
-      <div className="teach-stage mt-2 flex-1">
+    <div className="teach-shell">
+      <div className="teach-top-bar">
+        <button
+          type="button"
+          onClick={onExit}
+          aria-label="关闭"
+          title="关闭"
+          className="teach-action-close"
+        >
+          <X size={15} />
+        </button>
+        <span className="teach-action-title">认识这些词 · {unit.title}</span>
+        <span className="w-8" />
+      </div>
+
+      <div className="teach-stage">
         <TeachCardSwiper
           items={teachItems}
           index={index}
@@ -717,7 +771,6 @@ function TeachPane({
             onDone()
           }}
           onSettled={(settled) => {
-            // Rapid swipes: re-assert the finally visible card (decideTeachAutoplay stops prior).
             speakHeadword(settled)
           }}
           getKey={(it) => it.id}
@@ -747,26 +800,6 @@ function TeachPane({
                     </p>
                     <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">{it.sentenceZh}</p>
                   </button>
-                  <div className="mt-2 flex flex-wrap gap-1.5">
-                    <button
-                      type="button"
-                      className="teach-capsule !min-w-0 px-2.5 py-1 text-[11px]"
-                      onPointerDown={() => unlockMobileSpeech()}
-                      onClick={() => void playText(it.sentenceDe, 'normal')}
-                      aria-label="常速播放例句"
-                    >
-                      <Volume2 size={12} /> 例句
-                    </button>
-                    <button
-                      type="button"
-                      className="teach-capsule !min-w-0 px-2.5 py-1 text-[11px]"
-                      onPointerDown={() => unlockMobileSpeech()}
-                      onClick={() => void playText(it.sentenceDe, 'slow')}
-                      aria-label="慢速播放例句"
-                    >
-                      <Turtle size={12} /> 慢速例句
-                    </button>
-                  </div>
                 </div>
               </div>
             </div>
@@ -774,7 +807,7 @@ function TeachPane({
         />
       </div>
 
-      <div className="teach-action-bar mt-3">
+      <div className="teach-action-bar">
         <div className="teach-capsules">
           <button
             type="button"
@@ -807,12 +840,11 @@ function TeachPane({
             sessionKey={`course:${unit.id}:${item.id}`}
           />
         </div>
-        <button type="button" className="btn btn-gold mt-3 w-full" onClick={goNext}>
-          {last ? lastCta : '下一张'}
-        </button>
-        <p className="mt-1 text-center text-[11px] text-zinc-400">左右滑动翻卡</p>
+        <p className="shortcut-hint mt-0.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
+          {hint}
+        </p>
       </div>
-    </section>
+    </div>
   )
 }
 

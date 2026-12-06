@@ -152,10 +152,12 @@ describe('scene navigation helpers', () => {
 describe('homepage and player wiring', () => {
   it('keeps scene player available while study home is course-first', () => {
     const study = readFileSync(join(root, 'src/pages/Study.tsx'), 'utf8')
+    const path = readFileSync(join(root, 'src/components/CoursePath.tsx'), 'utf8')
     const app = readFileSync(join(root, 'src/App.tsx'), 'utf8')
     expect(app).toContain('scene/:id')
     expect(study).toContain('CourseHomeCard')
-    expect(study).toContain('A1_COURSE.title')
+    expect(path).toContain('A1_COURSE.title')
+    expect(path).toContain('course-path')
     expect(study).not.toContain('生活场景')
     expect(study).not.toContain('SCENES.map')
   })

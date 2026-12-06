@@ -20,24 +20,13 @@ import { listNotes } from '../lib/apkg/storage'
 import { noteToSeed } from '../lib/apkg/seed'
 import type { StoredNote } from '../lib/apkg/types'
 import { BANK } from '../data/bank'
-import { A1_COURSE, A1_UNITS } from '../data/courses/a1-path'
-import {
-  completedCount,
-  currentUnitId,
-  isUnitCompleted,
-  isUnitUnlocked,
-  loadCourseProgress,
-  unresolvedErrors,
-  pathCta,
-  reinforceCtas,
-  wordsInProgressFor,
-} from '../lib/course-progress'
 import { DeckImage, ExampleList, GrammarLine } from '../components/ImportedBits'
 import { IpaLine } from '../components/IpaLine'
 import { Gloss } from '../components/Gloss'
 import { TtsNotice } from '../components/TtsNotice'
 import { ShadowRead } from '../components/ShadowRead'
 import TeachCardSwiper from '../components/TeachCardSwiper'
+import { CourseHomeCard } from '../components/CoursePath'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import { decideTeachAutoplay } from '../lib/teach-autoplay'
 import { Bar } from '../components/ui'
@@ -757,119 +746,6 @@ function MyDecksCourseEntries({
           </div>
         </>
       )}
-    </section>
-  )
-}
-
-function kindLabel(kind: string): string {
-  switch (kind) {
-    case 'words':
-      return '词句'
-    case 'scene':
-      return '场景'
-    case 'skill-spell':
-      return '听写'
-    case 'skill-numbers':
-      return '数字'
-    case 'practice-match':
-      return '连线'
-    case 'practice-sentences':
-      return '句子'
-    default:
-      return '课程'
-  }
-}
-
-function CourseHomeCard() {
-  const progress = loadCourseProgress()
-  const path = pathCta(progress)
-  const reinforce = reinforceCtas(progress)
-  const done = completedCount(progress)
-  const errs = unresolvedErrors(progress)
-  const cur = currentUnitId(progress)
-
-  return (
-    <section className="card w-full border-amber-400/50 bg-gradient-to-br from-amber-50 via-white to-white p-5 dark:border-amber-400/30 dark:from-amber-400/15 dark:via-zinc-900/80 dark:to-zinc-900/60">
-      <div className="flex items-center gap-2 font-semibold">
-        <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> 课程
-      </div>
-      <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-        {A1_COURSE.description}
-      </p>
-      <div className="mt-3 flex items-baseline justify-between gap-2">
-        <div className="text-base font-semibold tracking-tight">{A1_COURSE.title}</div>
-        <div className="text-xs tabular-nums text-zinc-500">已完成 {done} / 15 课</div>
-      </div>
-      <ul className="mt-3 space-y-1.5">
-        {A1_UNITS.map((unit) => {
-          const completed = isUnitCompleted(progress, unit.id)
-          const unlocked = isUnitUnlocked(progress, unit.id)
-          const isCurrent = cur === unit.id
-          const mid = wordsInProgressFor(progress, unit.id)
-          return (
-            <li key={unit.id}>
-              {unlocked ? (
-                <Link
-                  to={`/course/${unit.id}`}
-                  className={`flex items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-sm transition hover:bg-amber-400/10 ${
-                    isCurrent ? 'bg-amber-400/10 font-semibold text-amber-700 dark:text-amber-300' : ''
-                  }`}
-                >
-                  <span className="min-w-0">
-                    {completed ? '✓ ' : isCurrent ? '● ' : ''}
-                    {unit.order}. {unit.title}
-                    <span className="ml-1.5 text-[10px] font-normal text-zinc-400">{kindLabel(unit.kind)}</span>
-                    {mid && !completed ? <span className="ml-1 text-[10px] text-amber-600">学习中</span> : null}
-                  </span>
-                  <span className="shrink-0 text-[11px] text-zinc-400">
-                    {completed ? '已完成' : isCurrent ? '当前' : '可学'}
-                  </span>
-                </Link>
-              ) : (
-                <div className="flex items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-sm text-zinc-400">
-                  <span>
-                    {unit.order}. {unit.title}
-                    <span className="ml-1.5 text-[10px]">{kindLabel(unit.kind)}</span>
-                  </span>
-                  <span className="text-[11px]">完成上一课后解锁</span>
-                </div>
-              )}
-            </li>
-          )
-        })}
-      </ul>
-      <div className="mt-4 flex flex-col gap-2">
-        {path.kind !== 'done' ? (
-          <Link to={`/course/${path.unitId}`} className="btn btn-gold w-full">
-            {path.label}
-          </Link>
-        ) : (
-          <div className="rounded-xl bg-emerald-50 px-3 py-2 text-center text-sm text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300">
-            全部完成 · 可以复习或练错题
-          </div>
-        )}
-        {reinforce.map((r) => {
-          if (r.kind === 'errors') {
-            return (
-              <Link key={r.kind} to="/course/errors" className="btn btn-ghost w-full border border-amber-400/40">
-                {r.label}（{r.count}）
-              </Link>
-            )
-          }
-          if (r.kind === 'due') {
-            return (
-              <Link key={r.kind} to="/course/review" className="btn btn-ghost w-full border border-amber-400/40">
-                {r.label}（{r.count}）
-              </Link>
-            )
-          }
-          return (
-            <Link key={r.kind} to="/course/review" className="btn btn-ghost w-full">
-              {r.label}
-            </Link>
-          )
-        })}
-      </div>
     </section>
   )
 }
