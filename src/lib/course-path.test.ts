@@ -121,7 +121,7 @@ describe('course teach rewrite contracts', () => {
   it('uses teach-shell for the teach step', () => {
     expect(player).toContain('teach-shell')
     expect(player).toContain('认识这些词')
-    expect(player).toContain('左右滑动或')
+    expect(player).toContain('courseTeachSwipeHint')
   })
 
   it('study home is top-aligned and path shows section banners', () => {

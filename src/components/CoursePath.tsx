@@ -167,54 +167,56 @@ export default function CoursePath() {
     <section className="course-path w-full">
       <div ref={stickySentinelRef} className="course-path-sticky-sentinel" aria-hidden />
       <div className={`course-path-sticky${stickyDocked ? ' course-path-sticky--docked' : ''}`}>
-        <div className="flex items-center gap-2">
-          <BookOpen size={16} className="text-amber-500 dark:text-amber-300" />
-          <div className="min-w-0">
-            <div className="text-base font-semibold tracking-tight">{A1_COURSE.title}</div>
+        <div className="course-path-sticky-inner">
+          <div className="flex items-center gap-2">
+            <BookOpen size={16} className="text-amber-500 dark:text-amber-300" />
+            <div className="min-w-0">
+              <div className="text-base font-semibold tracking-tight">{A1_COURSE.title}</div>
+            </div>
           </div>
-        </div>
-        <div className="course-path-progress mt-2">
-          <div className="course-path-progress-track" aria-hidden>
-            <div className="course-path-progress-fill" style={{ width: `${progressPct}%` }} />
+          <div className="course-path-progress mt-2">
+            <div className="course-path-progress-track" aria-hidden>
+              <div className="course-path-progress-fill" style={{ width: `${progressPct}%` }} />
+            </div>
+            <div className="mt-1 text-[11px] tabular-nums text-zinc-500">已完成 {done} / 15 课</div>
           </div>
-          <div className="mt-1 text-[11px] tabular-nums text-zinc-500">已完成 {done} / 15 课</div>
-        </div>
 
-        {path.kind !== 'done' ? (
-          <Link to={`/course/${path.unitId}`} className="btn btn-gold mt-3 w-full">
-            {path.label}
-          </Link>
-        ) : (
-          <div className="mt-3 rounded-xl bg-emerald-50 px-3 py-2 text-center text-sm text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300">
-            全部完成 · 可以复习或练错题
-          </div>
-        )}
+          {path.kind !== 'done' ? (
+            <Link to={`/course/${path.unitId}`} className="btn btn-gold mt-3 w-full">
+              {path.label}
+            </Link>
+          ) : (
+            <div className="mt-3 rounded-xl bg-emerald-50 px-3 py-2 text-center text-sm text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300">
+              全部完成 · 可以复习或练错题
+            </div>
+          )}
 
-        {reinforce.length > 0 && (
-          <div className="course-path-reinforce mt-2">
-            {reinforce.map((r) => {
-              if (r.kind === 'errors') {
-                return (
-                  <Link key={r.kind} to="/course/errors" className="course-path-reinforce-chip">
-                    {r.label}（{r.count}）
-                  </Link>
-                )
-              }
-              if (r.kind === 'due') {
+          {reinforce.length > 0 && (
+            <div className="course-path-reinforce mt-2">
+              {reinforce.map((r) => {
+                if (r.kind === 'errors') {
+                  return (
+                    <Link key={r.kind} to="/course/errors" className="course-path-reinforce-chip">
+                      {r.label}（{r.count}）
+                    </Link>
+                  )
+                }
+                if (r.kind === 'due') {
+                  return (
+                    <Link key={r.kind} to="/course/review" className="course-path-reinforce-chip">
+                      {r.label}（{r.count}）
+                    </Link>
+                  )
+                }
                 return (
                   <Link key={r.kind} to="/course/review" className="course-path-reinforce-chip">
-                    {r.label}（{r.count}）
+                    {r.label}
                   </Link>
                 )
-              }
-              return (
-                <Link key={r.kind} to="/course/review" className="course-path-reinforce-chip">
-                  {r.label}
-                </Link>
-              )
-            })}
-          </div>
-        )}
+              })}
+            </div>
+          )}
+        </div>
       </div>
 
       <div ref={trailRef} className="course-path-trail">

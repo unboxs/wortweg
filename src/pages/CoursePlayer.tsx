@@ -45,6 +45,7 @@ import { decideTeachAutoplay } from '../lib/teach-autoplay'
 import { courseTeachAutoplayText } from '../lib/course-listen-ui'
 import { courseRunStars } from '../lib/course-stars'
 import { courseCorrectDelayMs, courseVerdictCta } from '../lib/course-verdict'
+import { courseTeachSwipeHint } from '../lib/teach-swipe-hint'
 import {
   WRONG_ERROR_BOOK,
   courseWrongHaptic,
@@ -867,9 +868,7 @@ function TeachPane({
 
   const normal = chrome('normal')
   const slow = chrome('slow')
-  const hint = hasListen
-    ? '左右滑动或 ← / → 翻卡。最后一张再向前滑，进入听一听。'
-    : '左右滑动或 ← / → 翻卡。最后一张再向前滑，进入练习。'
+  const hint = courseTeachSwipeHint(hasListen)
 
   return (
     <div className="teach-shell">
@@ -1226,7 +1225,7 @@ function PracticePane({
               disabled={status !== 'idle'}
               onChange={(e) => setTyped(e.target.value)}
               onKeyDown={(e) => {
-                if (e.key === 'Enter' && status === 'idle') {
+                if (e.key === 'Enter' && status === 'idle' && !e.nativeEvent.isComposing) {
                   if (transcribed(typed, current.answer)) markCorrect()
                   else markWrong()
                 }
@@ -1266,7 +1265,7 @@ function PracticePane({
               disabled={status !== 'idle'}
               onChange={(e) => setTyped(e.target.value)}
               onKeyDown={(e) => {
-                if (e.key === 'Enter' && status === 'idle') {
+                if (e.key === 'Enter' && status === 'idle' && !e.nativeEvent.isComposing) {
                   if (gradeCloze(typed, current.answer)) markCorrect()
                   else markWrong()
                 }

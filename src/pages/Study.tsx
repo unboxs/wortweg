@@ -10,6 +10,7 @@ import { useImportedDecks } from '../hooks/useImportedDecks'
 import { prefetchDeckAudio, primeDeckAudio } from '../lib/apkg/playback'
 import { scheduleTeachIdleWork, shouldRenderTeachCardMedia } from '../lib/teach-gesture'
 import { capsuleChrome } from '../lib/teach-playback-ui'
+import { prefersFinePointer } from '../lib/teach-swipe-hint'
 import { speakSequence, unlockMobileSpeech } from '../lib/tts'
 import { pickSpellQuestion, spellable, toSpelling, type SpellQ } from '../lib/spell-dictation'
 import { numberToGerman, type RangeId } from '../lib/numbers'
@@ -739,7 +740,10 @@ export default function Study() {
           />
         </div>
         <p className="shortcut-hint mt-0.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-          左右滑动或 ← / → 翻卡；<span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速。觉得记住了再切到「练习」。
+          {prefersFinePointer()
+            ? '拖动卡片或按 ← / → 翻卡；'
+            : '左右滑动或 ← / → 翻卡；'}
+          <span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速。觉得记住了再切到「练习」。
         </p>
       </div>
     </div>

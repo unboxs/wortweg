@@ -960,6 +960,10 @@ html.dark .study-home-topbar {
   border-bottom-color: rgb(39 39 42);
 }
 .study-home-topbar-inner {
+  width: 100%;
+  max-width: 32rem;
+  margin-inline: auto;
+  box-sizing: border-box;
   padding: 0.65rem max(1rem, env(safe-area-inset-left, 0px)) 0 max(1rem, env(safe-area-inset-right, 0px));
   padding-left: max(1rem, env(safe-area-inset-left, 0px));
   padding-right: max(1rem, env(safe-area-inset-right, 0px));
@@ -996,9 +1000,7 @@ html.dark .study-home-tab--active {
 /* Study-home course path map */
 .course-path {
   position: relative;
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
+  width: 100%;
   box-sizing: border-box;
   border-radius: 0;
   padding: 0.25rem 0 0.5rem;
@@ -1036,10 +1038,10 @@ html.dark .course-path-sticky {
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
 }
 .course-path-sticky--docked {
-  width: 100vw;
+  width: 100%;
   max-width: none;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
+  margin-left: 0;
+  margin-right: 0;
   margin-bottom: 0.5rem;
   border-radius: 0 0 1rem 1rem;
   border-top: 0;
@@ -1052,6 +1054,14 @@ html.dark .course-path-sticky {
   padding-left: max(1rem, env(safe-area-inset-left, 0px));
   padding-right: max(1rem, env(safe-area-inset-right, 0px));
   background: #ffffff;
+}
+.course-path-sticky-inner {
+  width: 100%;
+  box-sizing: border-box;
+}
+.course-path-sticky--docked .course-path-sticky-inner {
+  max-width: 32rem;
+  margin-inline: auto;
 }
 html.dark .course-path-sticky--docked {
   border-bottom-color: rgb(39 39 42);
@@ -1097,6 +1107,10 @@ html.dark .course-path-reinforce-chip {
 }
 .course-path-trail {
   position: relative;
+  width: 100%;
+  max-width: 32rem;
+  margin-inline: auto;
+  box-sizing: border-box;
   padding: 0.5rem max(0.75rem, env(safe-area-inset-right, 0px)) 1.25rem max(0.75rem, env(safe-area-inset-left, 0px));
   min-height: 12rem;
 }
@@ -1299,6 +1313,43 @@ html.dark .course-path-node-cta {
 .course-path-station--locked {
   opacity: 0.72;
 }
+
+/* Desktop study/course chrome (t143u): keep phone-width path math; avoid viewport-width breakouts. */
+@media (min-width: 768px) {
+  .teach-top-bar {
+    width: 100%;
+    max-width: 36rem;
+    margin-inline: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .teach-capsules {
+    width: 100%;
+    max-width: 36rem;
+    margin-inline: auto;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .course-path-link {
+    cursor: pointer;
+  }
+  .course-path-station:not(.course-path-station--locked) .course-path-node {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .course-path-link:hover .course-path-node,
+  .course-path-station--current:hover .course-path-node,
+  .course-path-station--completed:hover .course-path-node {
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgb(0 0 0 / 0.1);
+  }
+  .course-path-station--locked {
+    cursor: default;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .course-path-node--pulse { animation: none; }
   .course-path-progress-fill { transition: none; }
