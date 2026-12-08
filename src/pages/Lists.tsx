@@ -56,7 +56,7 @@ export default function Lists() {
             onClick={() => setTab(t.key)}
             className={`chip border ${
               tab === t.key
-                ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                 : 'border-zinc-200 text-zinc-500 hover:border-zinc-300 dark:border-white/10 dark:text-zinc-400'
             }`}
           >
@@ -96,7 +96,7 @@ export default function Lists() {
                     <span className="text-zinc-500 dark:text-zinc-400">
                       待蒸馏 <span className="font-semibold tabular-nums text-zinc-700 dark:text-zinc-200">{active}</span>
                       <span className="mx-1.5 text-zinc-300 dark:text-zinc-600">·</span>
-                      已掌握 <span className="font-semibold tabular-nums text-amber-600 dark:text-amber-300">{done}</span>
+                      已掌握 <span className="font-semibold tabular-nums text-duo">{done}</span>
                     </span>
                     {stage === 'cooling' ? (
                       <span className="flex w-32 items-center gap-2">

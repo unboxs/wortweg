@@ -76,7 +76,7 @@ function highlightGerman(sentence: string, target: string) {
   return (
     <>
       {sentence.slice(0, i)}
-      <span className="font-semibold text-amber-600 dark:text-amber-300">
+      <span className="font-semibold text-duo">
         {sentence.slice(i, i + needle.length)}
       </span>
       {sentence.slice(i + needle.length)}
@@ -165,8 +165,8 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
   const nextUnlocked = next ? isUnitUnlocked(after, next) : false
 
   return (
-    <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
-      <header className="flex items-center justify-between gap-3 px-4 pt-3">
+    <div className="duo-lesson-shell p-safe bg-[var(--duo-bg)]">
+      <header className="duo-lesson-top flex items-center justify-between gap-3 px-4">
         <button type="button" onClick={() => nav('/study')} className="rounded-lg p-1.5 text-zinc-400" aria-label="返回">
           <X size={18} />
         </button>
@@ -176,17 +176,17 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
         </div>
         <span className="w-8" />
       </header>
-      <main className="flex flex-1 flex-col px-4 pb-8 pt-4">
+      <main className="duo-lesson-main flex flex-1 flex-col px-4">
         {phase === 'cover' && (
           <section className="card flex flex-1 flex-col justify-center p-6 text-center">
-            <BookOpen size={28} className="mx-auto text-amber-500 dark:text-amber-300" />
+            <BookOpen size={28} className="mx-auto text-duo" />
             <h1 className="mt-4 text-2xl font-bold tracking-tight">{unit.title}</h1>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.hook}</p>
             {unitGoalFor(unit) !== unit.hook ? (
               <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unitGoalFor(unit)}</p>
             ) : null}
             {unitGrammarFocusFor(unit) !== unit.tip ? (
-              <p className="mt-2 text-xs leading-relaxed text-amber-700/80 dark:text-amber-300/80">{unitGrammarFocusFor(unit)}</p>
+              <p className="mt-2 text-xs leading-relaxed text-duo-dark/80">{unitGrammarFocusFor(unit)}</p>
             ) : null}
             <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {A1_COURSE.units.length} 课</p>
             <button
@@ -215,14 +215,14 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
                   />
                 ))}
               </div>
-              <p className="mt-1 text-sm font-medium text-amber-700 dark:text-amber-300">本课 {runStars} / 5 星</p>
+              <p className="mt-1 text-sm font-medium text-duo-dark">本课 {runStars} / 5 星</p>
             </div>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.recap}
             {shouldOfferVerbQuest(unit) ? (
               <div className="mt-4 w-full max-w-md"><QuestBridgeBanner compact={false} /></div>
             ) : null}</p>
             <p className="mt-3 text-xs leading-relaxed text-zinc-400">{unit.tip}</p>
-            <div className="mt-auto flex flex-col gap-2 pt-8">
+            <div className="duo-lesson-footer mt-auto flex flex-col gap-2">
               {next && nextUnlocked && (
                 <Link to={`/course/${next}`} className="btn btn-gold w-full">
                   下一课
@@ -272,7 +272,7 @@ function CourseSentenceActivity({
 
   if (drills.length === 0) {
     return (
-      <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col items-center justify-center gap-4 bg-zinc-50 px-4 text-center dark:bg-[#0c0c0e]">
+      <div className="duo-lesson-shell p-safe items-center justify-center gap-4 bg-[var(--duo-bg)] px-4 text-center">
         <p className="text-sm text-zinc-500">学过的句子还不够做补缺/组句，先完成前面的词课吧。</p>
         <button type="button" className="btn btn-gold" onClick={() => onDone()}>
           完成本课
@@ -315,15 +315,15 @@ function CourseSentenceActivity({
   }
 
   return (
-    <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
-      <header className="flex items-center justify-between px-4 pt-3">
+    <div className="duo-lesson-shell p-safe bg-[var(--duo-bg)]">
+      <header className="duo-lesson-top flex items-center justify-between px-4">
         <button type="button" onClick={onExit} className="rounded-lg p-1.5 text-zinc-400" aria-label="返回">
           <X size={18} />
         </button>
         <div className="text-sm font-semibold">{unit.title} · {index + 1}/{drills.length}</div>
         <span className="w-8" />
       </header>
-      <main className="flex flex-1 flex-col px-4 pb-8 pt-4">
+      <main className="duo-lesson-main flex flex-1 flex-col px-4">
         <div className="card flex flex-1 flex-col p-5">
           {current.kind === 'cloze' && (
             <>
@@ -342,7 +342,7 @@ function CourseSentenceActivity({
               {status === 'idle' && (
                 <button
                   type="button"
-                  className="btn btn-gold mt-3 self-end"
+                  className="btn btn-gold mt-3 w-full"
                   onClick={() => (gradeCloze(typed, current.answer) ? markCorrect() : markWrong())}
                 >
                   提交
@@ -402,7 +402,7 @@ function CourseSentenceActivity({
                 <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
               </div>
               {courseVerdictCta(status) === '继续' ? (
-                <button type="button" className="btn btn-gold mt-3" onClick={advanceIdle}>
+                <button type="button" className="btn btn-gold mt-3 w-full" onClick={advanceIdle}>
                   继续
                 </button>
               ) : null}
@@ -646,8 +646,8 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   }
 
   return (
-    <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
-      <header className="flex items-center justify-between gap-3 px-4 pt-3">
+    <div className="duo-lesson-shell p-safe bg-[var(--duo-bg)]">
+      <header className="duo-lesson-top flex items-center justify-between gap-3 px-4">
         <button
           type="button"
           onClick={exitToStudy}
@@ -663,17 +663,17 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
         <span className="w-8" />
       </header>
 
-      <main className="flex flex-1 flex-col px-4 pb-8 pt-4">
+      <main className="duo-lesson-main flex flex-1 flex-col px-4">
         {step === 'cover' && (
           <section className="card flex flex-1 flex-col justify-center p-6 text-center">
-            <BookOpen size={28} className="mx-auto text-amber-500 dark:text-amber-300" />
+            <BookOpen size={28} className="mx-auto text-duo" />
             <h1 className="mt-4 text-2xl font-bold tracking-tight">{unit.title}</h1>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.hook}</p>
             {unitGoalFor(unit) !== unit.hook ? (
               <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unitGoalFor(unit)}</p>
             ) : null}
             {unitGrammarFocusFor(unit) !== unit.tip ? (
-              <p className="mt-2 text-xs leading-relaxed text-amber-700/80 dark:text-amber-300/80">{unitGrammarFocusFor(unit)}</p>
+              <p className="mt-2 text-xs leading-relaxed text-duo-dark/80">{unitGrammarFocusFor(unit)}</p>
             ) : null}
             {(() => {
               const speakers = (unit.listen ?? []).flatMap((p) => (p.lines ?? []).map((l) => l.speaker))
@@ -1147,7 +1147,8 @@ function PracticePane({
   const normal = chrome('normal')
 
   return (
-    <section className="flex flex-1 flex-col">
+    <section className="flex min-h-0 flex-1 flex-col">
+      <div className="duo-lesson-main flex min-h-0 flex-1 flex-col px-0">
       <div className="flex items-center justify-between gap-2">
         <h2 className="text-lg font-semibold">练一练 · {kindLabel}</h2>
         <span className="text-xs tabular-nums text-zinc-400">
@@ -1171,7 +1172,7 @@ function PracticePane({
             <p className="mt-1 text-[11px] text-zinc-400">选项是单词释义，不是整句翻译。</p>
             <div className={`mt-3 grid gap-2 ${shake ? 'course-answer-shake' : ''}`}>
               {current.options.map((zh) => {
-                let optCls = 'card w-full p-3 text-left text-sm transition hover:border-amber-400/60 disabled:opacity-60'
+                let optCls = 'card w-full p-3 text-left text-sm transition hover:border-[#58cc02]/60 disabled:opacity-60'
                 if (status === 'correct' && zh === current.answerZh) optCls += ' course-answer-correct'
                 if (status === 'wrong' && chosen === zh) optCls += ' course-answer-wrong'
                 if (status === 'wrong' && zh === current.answerZh) optCls += ' course-answer-correct'
@@ -1203,7 +1204,7 @@ function PracticePane({
             <p className="mt-4 text-sm text-zinc-500">选出正确的中文：</p>
             <div className={`mt-3 grid gap-2 ${shake ? 'course-answer-shake' : ''}`}>
               {current.options.map((zh) => {
-                let optCls = 'card w-full p-3 text-left text-sm transition hover:border-amber-400/60 disabled:opacity-60'
+                let optCls = 'card w-full p-3 text-left text-sm transition hover:border-[#58cc02]/60 disabled:opacity-60'
                 if (status === 'correct' && zh === current.answerZh) optCls += ' course-answer-correct'
                 if (status === 'wrong' && chosen === zh) optCls += ' course-answer-wrong'
                 if (status === 'wrong' && zh === current.answerZh) optCls += ' course-answer-correct'
@@ -1237,7 +1238,7 @@ function PracticePane({
             <p className="mt-4 text-sm text-zinc-500">选出正确的冠词：</p>
             <div className={`mt-3 grid grid-cols-3 gap-2 ${shake ? 'course-answer-shake' : ''}`}>
               {current.options.map((art) => {
-                let optCls = 'card w-full p-3 text-center text-sm font-medium transition hover:border-amber-400/60 disabled:opacity-60'
+                let optCls = 'card w-full p-3 text-center text-sm font-medium transition hover:border-[#58cc02]/60 disabled:opacity-60'
                 if (status === 'correct' && art === current.answerArticle) optCls += ' course-answer-correct'
                 if (status === 'wrong' && chosen === art) optCls += ' course-answer-wrong'
                 if (status === 'wrong' && art === current.answerArticle) optCls += ' course-answer-correct'
@@ -1273,7 +1274,7 @@ function PracticePane({
               <Volume2 size={14} /> 听原句
             </button>
             <input
-              className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-amber-400 dark:border-white/10 dark:bg-zinc-900 ${
+              className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:border-white/10 dark:bg-zinc-900 ${
                 status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
               } ${shake ? 'course-answer-shake' : ''}`}
               lang="de"
@@ -1294,7 +1295,7 @@ function PracticePane({
             {status === 'idle' && (
               <button
                 type="button"
-                className="btn btn-gold mt-3 self-end"
+                className="btn btn-gold mt-3 w-full"
                 onClick={() => {
                   if (transcribed(typed, current.answer)) markCorrect()
                   else markWrong()
@@ -1313,7 +1314,7 @@ function PracticePane({
             </p>
             <p className="mt-2 text-sm text-zinc-500">提示：{current.hint}</p>
             <input
-              className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-amber-400 dark:border-white/10 dark:bg-zinc-900 ${
+              className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:border-white/10 dark:bg-zinc-900 ${
                 status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
               } ${shake ? 'course-answer-shake' : ''}`}
               lang="de"
@@ -1334,7 +1335,7 @@ function PracticePane({
             {status === 'idle' && (
               <button
                 type="button"
-                className="btn btn-gold mt-3 self-end"
+                className="btn btn-gold mt-3 w-full"
                 onClick={() => {
                   if (gradeCloze(typed, current.answer)) markCorrect()
                   else markWrong()
@@ -1461,12 +1462,15 @@ function PracticePane({
               <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
             </div>
             {courseVerdictCta(status) === '继续' ? (
-              <button type="button" className="btn btn-gold mt-3" onClick={advanceIdle}>
-                继续
-              </button>
+              <div className="duo-lesson-footer px-0">
+                <button type="button" className="btn btn-gold w-full" onClick={advanceIdle}>
+                  继续
+                </button>
+              </div>
             ) : null}
           </>
         )}
+      </div>
       </div>
     </section>
   )
@@ -1506,7 +1510,7 @@ function RecapPane({
               />
             ))}
           </div>
-          <p className="mt-1 text-sm font-medium text-amber-700 dark:text-amber-300">本课 {filled} / 5 星</p>
+          <p className="mt-1 text-sm font-medium text-duo-dark">本课 {filled} / 5 星</p>
         </div>
         <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.recap}
             {shouldOfferVerbQuest(unit) ? (
@@ -1524,14 +1528,14 @@ function RecapPane({
           ))}
         </ul>
         {missItems.length > 0 && (
-          <div className="mt-5 rounded-xl border border-[#58cc02]/40 bg-amber-50/80 p-3 dark:bg-amber-400/10">
-            <p className="text-sm font-medium text-amber-700 dark:text-amber-300">本课错过：</p>
+          <div className="mt-5 rounded-xl border border-[#58cc02]/40 bg-duo-soft p-3">
+            <p className="text-sm font-medium text-duo-dark">本课错过：</p>
             <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-300">
               {missItems.map((m) => m.german).join(' · ')}
             </p>
           </div>
         )}
-        <div className="mt-auto flex flex-col gap-2 pt-8">
+        <div className="duo-lesson-footer mt-auto flex flex-col gap-2">
           {next && nextUnlocked ? (
             <Link to={`/course/${next}`} className="btn btn-gold w-full" onClick={clearPlay}>
               下一课

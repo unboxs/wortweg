@@ -17,8 +17,8 @@ function chipClass(selected: boolean, disabled = false) {
   if (disabled)
     return 'chip cursor-not-allowed border border-zinc-200 text-[12px] text-zinc-300 dark:border-white/10 dark:text-zinc-600'
   if (selected)
-    return 'chip border border-amber-400/60 bg-amber-400/10 text-[12px] text-amber-600 dark:text-amber-300'
-  return 'chip border border-zinc-200 text-[12px] text-zinc-600 hover:border-amber-400/60 hover:text-amber-600 dark:border-white/10 dark:text-zinc-300 dark:hover:text-amber-300'
+    return 'chip border border-[#58cc02]/60 bg-duo-soft text-[12px] text-duo'
+  return 'chip border border-zinc-200 text-[12px] text-zinc-600 hover:border-[#58cc02]/60 hover:text-duo dark:border-white/10 dark:text-zinc-300 dark:hover:text-[#89e219]'
 }
 
 export default function PracticeSourcePicker({ value, onChange }: Props) {

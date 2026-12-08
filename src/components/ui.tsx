@@ -16,7 +16,7 @@ export function Bar({ pct, className = '', gold }: { pct: number; className?: st
     <div className={`h-1.5 w-full overflow-hidden rounded-full bg-zinc-200 dark:bg-white/10 ${className}`}>
       <div
         className={`h-full rounded-full transition-all duration-500 ${
-          gold ? 'bg-gradient-to-r from-amber-300 to-amber-500' : 'bg-zinc-400 dark:bg-zinc-500'
+          gold ? 'bg-gradient-to-r from-[#8ee000] to-[#58cc02]' : 'bg-zinc-400 dark:bg-zinc-500'
         }`}
         style={{ width: `${Math.min(100, Math.max(0, pct * 100))}%` }}
       />
@@ -48,7 +48,7 @@ export function Ring({
           strokeWidth={stroke}
           strokeLinecap="round"
           fill="none"
-          className="stroke-amber-400 transition-all duration-700"
+          className="stroke-[#58cc02] transition-all duration-700"
           strokeDasharray={c}
           strokeDashoffset={c * (1 - Math.min(1, Math.max(0, pct)))}
         />
@@ -105,7 +105,7 @@ export function SpeakButtons({
         }}
         disabled={!deck && !supported}
         title={deck ? '播放牌组原声' : supported ? '朗读' : '当前浏览器不支持语音'}
-        className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:bg-amber-400/15 hover:text-amber-500 disabled:opacity-30 dark:text-zinc-500 dark:hover:text-amber-300"
+        className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:bg-duo-soft hover:text-duo disabled:opacity-30 dark:text-zinc-500 dark:hover:text-[#89e219]"
       >
         <Volume2 size={size} />
       </button>
@@ -116,7 +116,7 @@ export function SpeakButtons({
         }}
         disabled={!deck && !supported}
         title={deck ? '牌组原声慢放' : '慢速朗读'}
-        className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:bg-amber-400/15 hover:text-amber-500 disabled:opacity-30 dark:text-zinc-500 dark:hover:text-amber-300"
+        className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:bg-duo-soft hover:text-duo disabled:opacity-30 dark:text-zinc-500 dark:hover:text-[#89e219]"
       >
         <Turtle size={size} />
       </button>

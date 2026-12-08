@@ -131,7 +131,7 @@ export default function MatchGame({
   const cellCls = (state: 'idle' | 'sel' | 'locked' | 'wrong') =>
     `card cursor-pointer p-3 text-center text-sm transition ${
       state === 'sel'
-        ? 'border-amber-400/70 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+        ? 'border-[#58cc02]/70 bg-duo-soft text-duo'
         : state === 'locked'
           ? 'border-emerald-400/50 bg-emerald-400/10 text-emerald-600 opacity-60 dark:border-emerald-400/30 dark:text-emerald-300'
           : state === 'wrong'
@@ -150,7 +150,7 @@ export default function MatchGame({
         <X size={18} />
       </button>
       <div className="flex items-center gap-2 text-sm font-semibold text-zinc-500 dark:text-zinc-400">
-        <Link2 size={16} className="text-amber-500 dark:text-amber-300" />
+        <Link2 size={16} className="text-duo" />
         {title}
       </div>
       {right ?? <span className="w-8" />}

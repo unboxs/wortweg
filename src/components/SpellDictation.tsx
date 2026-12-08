@@ -177,7 +177,7 @@ export default function SpellDictation({
             <X size={18} />
           </button>
           <div className="flex items-center gap-2 text-sm font-semibold text-zinc-500 dark:text-zinc-400">
-            <Keyboard size={16} className="text-amber-500 dark:text-amber-300" />
+            <Keyboard size={16} className="text-duo" />
             字母听写 · {score.ok}/{score.total}
           </div>
           <span className="text-[10px] text-zinc-400 dark:text-zinc-600">
@@ -198,7 +198,7 @@ export default function SpellDictation({
               onClick={() => setLength(id)}
               className={`chip border ${
                 length === id
-                  ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                  ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                   : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
               }`}
             >
@@ -220,7 +220,7 @@ export default function SpellDictation({
               transition={{ type: 'spring', stiffness: 400, damping: 25 }}
               className={`flex h-9 w-9 items-center justify-center rounded-xl border text-lg font-bold ${
                 speakingIdx === i
-                  ? 'border-amber-400/70 bg-amber-400/10 text-amber-500 dark:text-amber-300'
+                  ? 'border-[#58cc02]/70 bg-duo-soft text-duo'
                   : 'border-zinc-200 text-zinc-400 dark:border-white/10 dark:text-zinc-600'
               }`}
             >
@@ -283,7 +283,7 @@ export default function SpellDictation({
 
         {result === null ? (
           revealed ? (
-            <div className="mt-3 text-center font-mono text-sm text-amber-600 dark:text-amber-300">
+            <div className="mt-3 text-center font-mono text-sm text-duo">
               提示：{q.word[0]}…（{q.word.length} 个字母）
             </div>
           ) : (

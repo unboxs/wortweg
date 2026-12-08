@@ -35,7 +35,7 @@ export default function Progress() {
     <div className="space-y-8">
       {/* 等级卡 */}
       <div className="card relative overflow-hidden p-6">
-        <div className="pointer-events-none absolute -left-10 -top-14 h-40 w-40 rounded-full bg-amber-400/10 blur-3xl" />
+        <div className="pointer-events-none absolute -left-10 -top-14 h-40 w-40 rounded-full bg-duo-soft blur-3xl" />
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="text-xs text-zinc-400 dark:text-zinc-500">你的 Wortweg 等级</div>
@@ -75,7 +75,7 @@ export default function Progress() {
         <div className="card p-5">
           {lists.length === 0 ? (
             <p className="py-6 text-center text-sm text-zinc-400 dark:text-zinc-500">
-              森林还是一片空地 —— <Link to="/new" className="text-amber-600 hover:underline dark:text-amber-300">种下第一份 Headlist</Link>
+              森林还是一片空地 —— <Link to="/new" className="text-duo hover:underline dark:text-[#89e219]">种下第一份 Headlist</Link>
             </p>
           ) : (
             <div className="flex flex-wrap gap-2">
@@ -92,7 +92,7 @@ export default function Progress() {
                   >
                     <TreeIcon growth={growth} done={done} size={44} />
                     <span className="mt-1 w-full truncate text-[10px] text-zinc-500 dark:text-zinc-400">{l.name}</span>
-                    <span className={`text-[9px] tabular-nums ${done ? 'text-amber-500 dark:text-amber-300' : 'text-zinc-400 dark:text-zinc-600'}`}>
+                    <span className={`text-[9px] tabular-nums ${done ? 'text-duo' : 'text-zinc-400 dark:text-zinc-600'}`}>
                       {roundName(l.round)} · {masteredEntries(l).length}/{l.entries.length}
                     </span>
                   </motion.div>
@@ -137,10 +137,10 @@ export default function Progress() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.02 }}
                 className={`card flex flex-col items-center gap-2 p-4 text-center ${
-                  has ? 'border-amber-400/50 shadow-[0_0_24px_-10px_var(--color-amber-500)]' : 'opacity-45'
+                  has ? 'border-[#58cc02]/50 shadow-[0_0_24px_-10px_var(--duo-green, #58cc02)]' : 'opacity-45'
                 }`}
               >
-                <div className={`flex h-10 w-10 items-center justify-center rounded-full ${has ? 'bg-amber-400/15 text-amber-500 dark:text-amber-300' : 'bg-zinc-100 text-zinc-400 dark:bg-white/5 dark:text-zinc-600'}`}>
+                <div className={`flex h-10 w-10 items-center justify-center rounded-full ${has ? 'bg-duo-soft text-duo' : 'bg-zinc-100 text-zinc-400 dark:bg-white/5 dark:text-zinc-600'}`}>
                   {has ? <Icon size={19} /> : <Lock size={15} />}
                 </div>
                 <div className="text-xs font-semibold">{a.name}</div>
@@ -153,7 +153,7 @@ export default function Progress() {
 
       {/* 意义感结语 */}
       <div className="card flex items-center gap-4 p-5">
-        <Gem className="shrink-0 text-amber-500 dark:text-amber-300" />
+        <Gem className="shrink-0 text-duo" />
         <p className="text-sm text-zinc-600 dark:text-zinc-300">
           你已经把 <span className="font-bold text-gold-gradient text-base">{mastered}</span> 个德语词送入了长期记忆。
           它们不是"背过"，而是被时间亲手验证过 —— 这正是 Goldlist 的意义。

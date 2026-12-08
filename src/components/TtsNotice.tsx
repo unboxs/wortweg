@@ -25,7 +25,7 @@ export function TtsNotice({ text, className = '' }: { text?: string; className?:
   return (
     <div
       role="alert"
-      className={`mx-auto mt-4 max-w-md rounded-xl border border-amber-400/50 bg-amber-400/10 px-3 py-3 text-left text-sm leading-relaxed text-amber-950 dark:text-amber-50 ${className}`}
+      className={`mx-auto mt-4 max-w-md rounded-xl border border-[#58cc02]/50 bg-duo-soft px-3 py-3 text-left text-sm leading-relaxed text-duo-dark dark:text-[#e5f8d6] ${className}`}
     >
       <p className="font-medium">{COPY[ttsStatus.reason] ?? '这次没有读出来。'}</p>
       <p className="mt-1 text-xs opacity-80">不会静默跳过。可以改用在线发音，密钥在 Cloudflare，不在这个网页里。</p>

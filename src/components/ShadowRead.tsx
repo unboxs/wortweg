@@ -345,11 +345,11 @@ export function ShadowRead({
             ? `teach-capsule ${open ? 'teach-capsule-active' : ''}`
             : compact
               ? `mt-0.5 shrink-0 cursor-pointer rounded-md p-1 ${
-                  open ? 'bg-amber-400/15 text-amber-800 dark:text-amber-100' : 'text-zinc-400 hover:bg-amber-400/15 hover:text-amber-500 dark:hover:text-amber-300'
+                  open ? 'bg-duo-soft text-duo-dark dark:text-[#b8f06e]' : 'text-zinc-400 hover:bg-duo-soft hover:text-duo dark:hover:text-[#89e219]'
                 }`
               : `btn h-11 w-11 shrink-0 rounded-full px-0 ${
                   open
-                    ? 'border border-amber-400/70 bg-amber-400/15 text-amber-800 dark:text-amber-100'
+                    ? 'border border-[#58cc02]/70 bg-duo-soft text-duo-dark dark:text-[#b8f06e]'
                     : 'btn-ghost'
                 }`
         }
@@ -393,7 +393,7 @@ export function ShadowRead({
               >
                 <div className="shadow-grab sm:hidden" aria-hidden />
                 <div className="flex shrink-0 items-start justify-between gap-3">
-                  <p className="text-xs font-semibold tracking-wide text-amber-700 dark:text-amber-300">{label}</p>
+                  <p className="text-xs font-semibold tracking-wide text-duo-dark">{label}</p>
                   <button
                     type="button"
                     onClick={close}
@@ -416,7 +416,7 @@ export function ShadowRead({
                       <ul className="mt-4 space-y-2 text-left text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
                         {view.hints.map((hint) => (
                           <li key={hint} className="flex gap-2">
-                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" />
+                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#58cc02]" />
                             <span>{hint}</span>
                           </li>
                         ))}
@@ -427,9 +427,9 @@ export function ShadowRead({
                     )}
                     {notice && <p className="mt-3 text-left text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">{notice}</p>}
                     {view.heardLine && (
-                      <div className="mt-4 rounded-2xl bg-amber-400/15 px-4 py-3 text-left">
+                      <div className="mt-4 rounded-2xl bg-duo-soft px-4 py-3 text-left">
                         {view.heardNote && (
-                          <p className="text-[11px] font-medium text-amber-800 dark:text-amber-200">{view.heardNote}</p>
+                          <p className="text-[11px] font-medium text-duo-dark dark:text-[#89e219]">{view.heardNote}</p>
                         )}
                         <p className="mt-1 text-base font-semibold text-zinc-900 dark:text-zinc-50">{view.heardLine}</p>
                       </div>
@@ -465,7 +465,7 @@ function ListeningMark() {
     <div className="relative mx-auto mt-5 flex h-24 w-24 items-center justify-center" aria-hidden>
       <span className="shadow-ring" />
       <span className="shadow-ring shadow-ring-late" />
-      <span className="relative flex h-14 w-14 items-center justify-center rounded-full bg-amber-400 text-zinc-950 shadow-[0_0_24px_-6px_var(--color-amber-500)]">
+      <span className="relative flex h-14 w-14 items-center justify-center rounded-full bg-[#58cc02] text-white shadow-[0_0_24px_-6px_var(--duo-green, #58cc02)]">
         <Mic size={26} />
       </span>
     </div>

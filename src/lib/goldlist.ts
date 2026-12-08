@@ -76,8 +76,8 @@ export const roundName = (r: number) => (r === 0 ? 'Headlist' : `D${r}`)
 export const ageDays = (l: GList) => Math.floor((Date.now() - l.lastActivityAt) / DAY)
 
 export const STAGE_META: Record<ListStage, { label: string; cls: string }> = {
-  writing: { label: '待抄写', cls: 'text-amber-700 dark:text-amber-200 bg-amber-400/15 border-amber-400/50' },
-  ready: { label: '可蒸馏', cls: 'text-amber-500 dark:text-amber-300 bg-amber-400/10 border-amber-400/40' },
+  writing: { label: '待抄写', cls: 'text-duo-dark bg-duo-soft border-[#58cc02]/50' },
+  ready: { label: '可蒸馏', cls: 'text-duo bg-duo-soft border-[#58cc02]/40' },
   cooling: { label: '冷却中', cls: 'text-sky-600 dark:text-sky-300 bg-sky-400/10 border-sky-400/30' },
   done: { label: '已完成', cls: 'text-emerald-600 dark:text-emerald-300 bg-emerald-400/10 border-emerald-400/30' },
   empty: { label: '空列表', cls: 'text-zinc-400 border-zinc-300 dark:border-white/10' },

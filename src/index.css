@@ -274,13 +274,13 @@ html.dark .word-nav {
 .transport-playing {
   box-shadow:
     0 0 0 3px rgb(251 191 36 / 0.45),
-    0 0 28px -4px var(--color-amber-500);
+    0 0 28px -4px var(--duo-green, #58cc02);
 }
 
 html.dark .transport-playing {
   box-shadow:
     0 0 0 3px rgb(251 191 36 / 0.35),
-    0 0 28px -4px var(--color-amber-500);
+    0 0 28px -4px var(--duo-green, #58cc02);
 }
 
 /* 卡片区留出传输条 + 底栏 + 安全区的高度，内容不被挡住。

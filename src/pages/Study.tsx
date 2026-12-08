@@ -530,7 +530,7 @@ export default function Study() {
         <motion.div initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} className="card w-full max-w-md p-7 text-center">
           {mode === 'review' ? (
             <>
-              <Gem size={26} className="mx-auto mb-3 text-amber-500 dark:text-amber-300" />
+              <Gem size={26} className="mx-auto mb-3 text-duo" />
               <h1 className="text-xl font-bold tracking-tight">温习完成</h1>
               <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
                 练完了 {pool.length} 个已入册的词 —— 长期记忆需要偶尔浇浇水。
@@ -546,7 +546,7 @@ export default function Study() {
             </>
           ) : (
             <>
-              <BookOpen size={26} className="mx-auto mb-3 text-amber-500 dark:text-amber-300" />
+              <BookOpen size={26} className="mx-auto mb-3 text-duo" />
               <h1 className="text-xl font-bold tracking-tight">这批生词练完了</h1>
               <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
                 {pool.length} 个「{catName}」新词多过了一遍。喜欢的话，把它们变成下一份 Headlist。
@@ -606,7 +606,7 @@ export default function Study() {
               {mode === 'review' ? '温习' : `探索 · ${catName}`} · {idx + 1} / {pool.length}
             </span>
             <Bar pct={(idx + 1) / pool.length} gold />
-            <span className="shrink-0 text-xs tabular-nums text-amber-500 dark:text-amber-300">{solved.size} 已练习</span>
+            <span className="shrink-0 text-xs tabular-nums text-duo">{solved.size} 已练习</span>
             <span className="flex-1" />
             <div className="flex shrink-0 gap-1">
               <button
@@ -617,7 +617,7 @@ export default function Study() {
               </button>
               <button
                 onClick={() => setSettings({ studyMode: 'practice' })}
-                className="chip border border-amber-400/60 bg-amber-400/10 px-2.5 py-1 text-[11px] text-amber-600 dark:text-amber-300"
+                className="chip border border-[#58cc02]/60 bg-duo-soft px-2.5 py-1 text-[11px] text-duo"
               >
                 练习
               </button>
@@ -665,7 +665,7 @@ export default function Study() {
         <div className="teach-mode-switch">
           <button
             onClick={() => setSettings({ studyMode: 'teach' })}
-            className="chip border border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300"
+            className="chip border border-[#58cc02]/60 bg-duo-soft text-duo"
           >
             教学
           </button>
@@ -819,7 +819,7 @@ function MyDecksCourseEntries({
   return (
     <section className="card w-full p-5">
       <div className="flex items-center gap-2 font-semibold">
-        <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> {ANKI_STUDY_TITLE}
+        <BookOpen size={16} className="text-duo" /> {ANKI_STUDY_TITLE}
       </div>
       {view === 'loading' && (
         <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">{ANKI_STUDY_LOADING}</p>

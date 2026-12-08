@@ -173,7 +173,7 @@ export default function CoursePath() {
       <div className={`course-path-sticky${stickyDocked ? ' course-path-sticky--docked' : ''}`}>
         <div className="course-path-sticky-inner">
           <div className="flex items-center gap-2">
-            <BookOpen size={16} className="text-amber-500 dark:text-amber-300" />
+            <BookOpen size={16} className="text-duo" />
             <div className="min-w-0">
               <div className="text-base font-semibold tracking-tight">{course.title}</div>
             </div>

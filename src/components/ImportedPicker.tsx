@@ -106,7 +106,7 @@ export default function ImportedPicker() {
                 onClick={() => setDeckId(item.id)}
                 className={`chip border ${
                   item.id === deckId
-                    ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                    ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                     : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
                 }`}
               >
@@ -120,7 +120,7 @@ export default function ImportedPicker() {
             <div className="flex flex-wrap gap-2">
               <button
                 onClick={() => setLevel(null)}
-                className={`chip border ${level === null ? 'border-amber-400/60 text-amber-600 dark:text-amber-300' : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'}`}
+                className={`chip border ${level === null ? 'border-[#58cc02]/60 text-duo' : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'}`}
               >
                 全部等级
               </button>
@@ -128,7 +128,7 @@ export default function ImportedPicker() {
                 <button
                   key={item}
                   onClick={() => setLevel(item)}
-                  className={`chip border ${level === item ? 'border-amber-400/60 text-amber-600 dark:text-amber-300' : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'}`}
+                  className={`chip border ${level === item ? 'border-[#58cc02]/60 text-duo' : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'}`}
                 >
                   {item}
                 </button>
@@ -168,7 +168,7 @@ export default function ImportedPicker() {
                       ) : (
                         <span
                           className={`flex h-5 w-5 items-center justify-center rounded-md border transition ${
-                            isPicked ? 'border-amber-400 bg-amber-400 text-zinc-950' : 'border-zinc-300 dark:border-white/20'
+                            isPicked ? 'border-[#58cc02] bg-[#58cc02] text-white' : 'border-zinc-300 dark:border-white/20'
                           }`}
                         >
                           {isPicked && <Check size={13} strokeWidth={3} />}

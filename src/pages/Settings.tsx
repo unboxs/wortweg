@@ -107,11 +107,11 @@ export default function Settings() {
           <div>
             <div className="mb-2 flex items-baseline justify-between">
               <label className="text-sm font-medium">冷却期（蒸馏间隔）</label>
-              <span className="text-sm font-semibold tabular-nums text-amber-600 dark:text-amber-300">{settings.cooldownDays} 天</span>
+              <span className="text-sm font-semibold tabular-nums text-duo">{settings.cooldownDays} 天</span>
             </div>
             <input
               type="range" min={5} max={30} step={1}
-              className="w-full accent-amber-400"
+              className="w-full accent-duo"
               value={settings.cooldownDays}
               onChange={(e) => setSettings({ cooldownDays: Number(e.target.value) })}
             />
@@ -122,11 +122,11 @@ export default function Settings() {
           <div>
             <div className="mb-2 flex items-baseline justify-between">
               <label className="text-sm font-medium">每日目标</label>
-              <span className="text-sm font-semibold tabular-nums text-amber-600 dark:text-amber-300">{settings.dailyGoal} 词</span>
+              <span className="text-sm font-semibold tabular-nums text-duo">{settings.dailyGoal} 词</span>
             </div>
             <input
               type="range" min={0} max={100} step={5}
-              className="w-full accent-amber-400"
+              className="w-full accent-duo"
               value={settings.dailyGoal}
               onChange={(e) => setSettings({ dailyGoal: Number(e.target.value) })}
             />
@@ -143,7 +143,7 @@ export default function Settings() {
                   onClick={() => setSettings({ meaningLang: k })}
                   className={`chip border ${
                     settings.meaningLang === k
-                      ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                      ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                       : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
                   }`}
                 >
@@ -177,7 +177,7 @@ export default function Settings() {
                   onClick={() => setSettings({ ttsSource: k })}
                   className={`chip border ${
                     settings.ttsSource === k
-                      ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                      ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                       : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
                   }`}
                 >
@@ -193,7 +193,7 @@ export default function Settings() {
                     onClick={() => setSettings({ onlineVoice: v })}
                     className={`chip border ${
                       voiceForSource(settings.ttsSource, settings.onlineVoice) === v
-                        ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                        ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                         : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
                     }`}
                   >
@@ -210,7 +210,7 @@ export default function Settings() {
               {settings.ttsSource !== 'system' && ' 试听短语是「Guten Tag! Ich lerne gern Deutsch.」。'}
             </p>
             {proxyStatus?.state === 'unconfigured' && (settings.ttsSource === 'voicerss' || settings.ttsSource === 'elevenlabs') && (
-              <p className="mt-2 rounded-lg border border-amber-400/40 bg-amber-400/10 px-3 py-2 text-[11px] leading-relaxed text-amber-800 dark:text-amber-100">
+              <p className="mt-2 rounded-lg border border-[#58cc02]/40 bg-duo-soft px-3 py-2 text-[11px] leading-relaxed text-duo-dark dark:text-[#b8f06e]">
                 在线发音还没配好。Cloudflare 里还没有 {proxyStatus.secret}，试听和学习朗读暂时用系统语音。写好这个密钥并重新部署后，再点试听才会是在线合成。
               </p>
             )}
@@ -244,7 +244,7 @@ export default function Settings() {
                 : '在线发音失败时用这里的系统嗓音接着读。上面的试听针对当前在线发音源。'}
             </p>
             {settings.ttsSource === 'system' && voices.length === 0 && (
-              <div className="mt-2 rounded-lg border border-amber-400/50 bg-amber-400/10 px-3 py-3 text-[12px] leading-relaxed text-amber-950 dark:text-amber-50">
+              <div className="mt-2 rounded-lg border border-[#58cc02]/50 bg-duo-soft px-3 py-3 text-[12px] leading-relaxed text-duo-dark dark:text-[#e5f8d6]">
                 <p className="font-medium">这台设备没有德语系统语音。点朗读不会静默跳过，页面上会说明没读出来。</p>
                 <p className="mt-1">可以直接改用在线发音。密钥在 Cloudflare，不在这个网页里。</p>
                 <div className="mt-2 flex flex-wrap gap-2">
@@ -269,7 +269,7 @@ export default function Settings() {
                 <label className="text-sm font-medium">常速</label>
                 <span className="text-xs tabular-nums text-zinc-400">{settings.rate.toFixed(2)}×</span>
               </div>
-              <input type="range" min={0.5} max={1.3} step={0.05} className="w-full accent-amber-400"
+              <input type="range" min={0.5} max={1.3} step={0.05} className="w-full accent-duo"
                 value={settings.rate} onChange={(e) => setSettings({ rate: Number(e.target.value) })} />
             </div>
             <div>
@@ -277,7 +277,7 @@ export default function Settings() {
                 <label className="text-sm font-medium">慢速</label>
                 <span className="text-xs tabular-nums text-zinc-400">{settings.slowRate.toFixed(2)}×</span>
               </div>
-              <input type="range" min={0.4} max={0.9} step={0.05} className="w-full accent-amber-400"
+              <input type="range" min={0.4} max={0.9} step={0.05} className="w-full accent-duo"
                 value={settings.slowRate} onChange={(e) => setSettings({ slowRate: Number(e.target.value) })} />
             </div>
           </div>
@@ -288,7 +288,7 @@ export default function Settings() {
                 抄写页：词一出现读常速一遍。抄对后自动再读慢速一遍，读完自己进入下一个，不用点「下一个」。教学和蒸馏也会自动读。有牌组原声时播放原声，慢速是同一段音频的倍速；没有原声才用当前发音源。例句若带了原声，词读完后接着播放，没有就不读。关掉后这些不会自己开始，手动按钮仍然可用。
               </span>
             </span>
-            <input type="checkbox" className="mt-1 h-4 w-4 shrink-0 accent-amber-400"
+            <input type="checkbox" className="mt-1 h-4 w-4 shrink-0 accent-duo"
               checked={settings.autoSpeak} onChange={(e) => setSettings({ autoSpeak: e.target.checked })} />
           </label>
         </div>
@@ -302,13 +302,13 @@ export default function Settings() {
           <div className="flex rounded-xl border border-zinc-200 p-1 dark:border-white/10">
             <button
               onClick={() => setSettings({ theme: 'dark' })}
-              className={`flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm transition ${settings.theme === 'dark' ? 'bg-amber-400/15 text-amber-600 dark:text-amber-300' : 'text-zinc-400'}`}
+              className={`flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm transition ${settings.theme === 'dark' ? 'bg-duo-soft text-duo' : 'text-zinc-400'}`}
             >
               <Moon size={14} /> 深色
             </button>
             <button
               onClick={() => setSettings({ theme: 'light' })}
-              className={`flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm transition ${settings.theme === 'light' ? 'bg-amber-400/15 text-amber-600 dark:text-amber-300' : 'text-zinc-400'}`}
+              className={`flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm transition ${settings.theme === 'light' ? 'bg-duo-soft text-duo' : 'text-zinc-400'}`}
             >
               <Sun size={14} /> 亮色
             </button>
@@ -356,7 +356,7 @@ export default function Settings() {
               }}
             />
           </div>
-          {importMsg && <p className="text-xs text-amber-600 dark:text-amber-300">{importMsg}</p>}
+          {importMsg && <p className="text-xs text-duo">{importMsg}</p>}
           {resetError && (
             <p role="alert" className="text-xs leading-relaxed text-red-600 dark:text-red-300">
               {resetError}

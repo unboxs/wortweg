@@ -99,7 +99,7 @@ export default function NewHeadlist() {
               key={k}
               onClick={() => setTab(k)}
               className={`cursor-pointer rounded-lg px-3.5 py-1.5 text-sm font-medium transition ${
-                tab === k ? 'bg-amber-400/15 text-amber-600 dark:text-amber-300' : 'text-zinc-400 hover:text-zinc-600 dark:hover:text-zinc-200'
+                tab === k ? 'bg-duo-soft text-duo' : 'text-zinc-400 hover:text-zinc-600 dark:hover:text-zinc-200'
               }`}
             >
               {label}
@@ -258,7 +258,7 @@ function BankPicker({ from }: { from: string | null }) {
                 disabled
                   ? 'cursor-not-allowed border-zinc-200 text-zinc-300 dark:border-white/10 dark:text-zinc-600'
                   : selected
-                    ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                    ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                     : 'border-zinc-200 text-zinc-600 hover:border-zinc-300 dark:border-white/10 dark:text-zinc-300'
               }`
             }
@@ -311,7 +311,7 @@ function BankPicker({ from }: { from: string | null }) {
                 ) : (
                   <span
                     className={`flex h-5 w-5 items-center justify-center rounded-md border transition ${
-                      isPicked ? 'border-amber-400 bg-amber-400 text-zinc-950' : 'border-zinc-300 dark:border-white/20'
+                      isPicked ? 'border-[#58cc02] bg-[#58cc02] text-white' : 'border-zinc-300 dark:border-white/20'
                     }`}
                   >
                     {isPicked && <Check size={13} strokeWidth={3} />}
@@ -334,7 +334,7 @@ function BankPicker({ from }: { from: string | null }) {
             key={picked.length}
             initial={{ scale: 1.25 }}
             animate={{ scale: 1 }}
-            className={`text-lg font-bold tabular-nums ${picked.length >= 20 && picked.length <= 25 ? 'text-amber-500 dark:text-amber-300' : 'text-zinc-700 dark:text-zinc-200'}`}
+            className={`text-lg font-bold tabular-nums ${picked.length >= 20 && picked.length <= 25 ? 'text-duo' : 'text-zinc-700 dark:text-zinc-200'}`}
           >
             {picked.length}
           </motion.span>
@@ -400,7 +400,7 @@ function ManualInput() {
       </label>
       <div className="card flex flex-wrap items-center justify-between gap-3 p-3">
         <span className="text-sm text-zinc-500 dark:text-zinc-400">
-          解析出 <span className="font-semibold text-amber-600 dark:text-amber-300 tabular-nums">{seeds.length}</span> 个词条
+          解析出 <span className="font-semibold text-duo tabular-nums">{seeds.length}</span> 个词条
         </span>
         <button onClick={create} className="btn btn-gold" disabled={seeds.length === 0}>
           <PlusCircle size={15} /> 去抄写

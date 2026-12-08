@@ -135,8 +135,8 @@ function SceneFlow({ scene }: { scene: Scene }) {
   })()
 
   return (
-    <div className="p-safe mx-auto flex min-h-dvh w-full max-w-lg flex-col bg-zinc-50 dark:bg-[#0c0c0e]">
-      <header className="flex items-center justify-between gap-3 px-4 pt-3">
+    <div className="duo-lesson-shell p-safe bg-[var(--duo-bg)]">
+      <header className="duo-lesson-top flex items-center justify-between gap-3 px-4">
         <button
           type="button"
           onClick={() => {
@@ -156,10 +156,10 @@ function SceneFlow({ scene }: { scene: Scene }) {
         <span className="w-8" />
       </header>
 
-      <main className="flex flex-1 flex-col px-4 pb-8 pt-4">
+      <main className="duo-lesson-main flex flex-1 flex-col px-4">
         {step === 'cover' && (
           <section className="card flex flex-1 flex-col justify-center p-6 text-center">
-            <MapPin size={28} className="mx-auto text-amber-500 dark:text-amber-300" />
+            <MapPin size={28} className="mx-auto text-duo" />
             <h1 className="mt-4 text-2xl font-bold tracking-tight">{scene.title}</h1>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{scene.hook}</p>
             <button type="button" className="btn btn-gold mt-8 self-center px-8" onClick={() => go('dialogue')}>
@@ -199,7 +199,7 @@ function SceneFlow({ scene }: { scene: Scene }) {
                       return (
                         <div className="listen-speaker-row mb-1">
                           <CharacterAvatar resolve={resolve} size={32} />
-                          <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{display}</div>
+                          <div className="text-[11px] font-medium text-duo">{display}</div>
                         </div>
                       )
                     })()}
@@ -299,7 +299,7 @@ function SceneFlow({ scene }: { scene: Scene }) {
                     <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-300">{phrase.zh}</p>
                     {line && (
                       <p className="mt-2 text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">
-                        <span className="mr-2 text-[11px] text-amber-600 dark:text-amber-300">{line.speaker}</span>
+                        <span className="mr-2 text-[11px] text-duo">{line.speaker}</span>
                         <SceneHighlight line={line.de} highlight={phrase.highlight} />
                       </p>
                     )}
@@ -355,9 +355,9 @@ function SceneFlow({ scene }: { scene: Scene }) {
                 )
               })}
             </ul>
-            <button type="button" className="btn btn-gold mt-6 w-full" onClick={() => go('practice')}>
+            <div className="duo-lesson-footer"><button type="button" className="btn btn-gold mt-6 w-full" onClick={() => go('practice')}>
               练一练
-            </button>
+            </button></div>
           </section>
         )}
 
@@ -382,7 +382,7 @@ function SceneFlow({ scene }: { scene: Scene }) {
             <div className="mt-8 flex flex-col gap-2">
               {courseUnitId ? (
                 <>
-                  <button
+                  <div className="duo-lesson-footer mt-auto"><button
                     type="button"
                     className="btn btn-gold w-full"
                     onClick={() => {
@@ -398,16 +398,16 @@ function SceneFlow({ scene }: { scene: Scene }) {
                     }}
                   >
                     完成本课
-                  </button>
+                  </button></div>
                   <Link to="/study" className="btn btn-ghost w-full" onClick={() => { clearPlay(); markCourseComplete() }}>
                     返回学习模式
                   </Link>
                 </>
               ) : (
                 <>
-                  <Link to="/study" className="btn btn-gold w-full" onClick={clearPlay}>
+                  <div className="duo-lesson-footer mt-auto"><Link to="/study" className="btn btn-gold w-full" onClick={clearPlay}>
                     回到学习模式
-                  </Link>
+                  </Link></div>
                   {other && (
                     <Link to={`/scene/${other.id}`} className="btn btn-ghost w-full" onClick={clearPlay}>
                       去「{other.title}」
@@ -552,7 +552,7 @@ function ScenePractice({
   const cellCls = (state: 'idle' | 'sel' | 'locked' | 'wrong') =>
     `card cursor-pointer p-3 text-center text-sm transition ${
       state === 'sel'
-        ? 'border-amber-400/70 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+        ? 'border-[#58cc02]/70 bg-duo-soft text-duo'
         : state === 'locked'
           ? 'border-emerald-400/50 bg-emerald-400/10 text-emerald-600 opacity-60 dark:border-emerald-400/30 dark:text-emerald-300'
           : state === 'wrong'
@@ -566,7 +566,7 @@ function ScenePractice({
       <section className="flex flex-1 flex-col">
         <div className="flex items-center justify-between gap-2">
           <h2 className="flex items-center gap-2 text-lg font-semibold">
-            <Link2 size={16} className="text-amber-500 dark:text-amber-300" /> 练一练 · 连线
+            <Link2 size={16} className="text-duo" /> 练一练 · 连线
           </h2>
           <button type="button" className="btn btn-ghost h-9" onClick={onExit}>
             返回
@@ -620,11 +620,11 @@ function ScenePractice({
     const title =
       current.kind === 'cloze' ? (
         <span className="inline-flex items-center gap-2">
-          <TextCursorInput size={16} className="text-amber-500 dark:text-amber-300" /> 练一练 · 补缺
+          <TextCursorInput size={16} className="text-duo" /> 练一练 · 补缺
         </span>
       ) : (
         <span className="inline-flex items-center gap-2">
-          <ListOrdered size={16} className="text-amber-500 dark:text-amber-300" /> 练一练 · 组句
+          <ListOrdered size={16} className="text-duo" /> 练一练 · 组句
         </span>
       )
 
@@ -710,7 +710,7 @@ function ScenePractice({
                   type="button"
                   key={`p-${i}`}
                   onClick={() => setPlacedIdx((prev) => prev.filter((x) => x !== i))}
-                  className="chip border border-amber-400/50 bg-amber-400/10 font-mono text-amber-600 dark:text-amber-300"
+                  className="chip border-duo bg-duo-soft font-mono text-duo"
                 >
                   {current.tiles[i]}
                 </button>
@@ -729,7 +729,7 @@ function ScenePractice({
                       className={`chip border font-mono ${
                         used
                           ? 'cursor-default border-zinc-200 text-zinc-300 dark:border-white/10 dark:text-zinc-600'
-                          : 'border-zinc-200 text-zinc-600 hover:border-amber-400/60 dark:border-white/10 dark:text-zinc-300'
+                          : 'border-zinc-200 text-zinc-600 hover:border-[#58cc02]/60 dark:border-white/10 dark:text-zinc-300'
                       }`}
                     >
                       {tile}

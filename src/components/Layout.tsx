@@ -22,7 +22,7 @@ function ThemeToggle() {
   return (
     <button
       onClick={() => setSettings({ theme: theme === 'dark' ? 'light' : 'dark' })}
-      className="cursor-pointer rounded-xl border border-zinc-200 p-2 text-zinc-500 transition hover:text-zinc-800 dark:border-white/10 dark:text-zinc-400 dark:hover:text-zinc-100"
+      className="cursor-pointer rounded-xl border-2 border-duo p-2 text-zinc-500 transition hover:text-zinc-800 dark:text-zinc-400 dark:hover:text-zinc-100"
       title="切换亮/暗色"
     >
       {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
@@ -34,16 +34,16 @@ function LevelChip() {
   const xp = useStore((s) => s.xp)
   const p = levelProgress(xp)
   return (
-    <div className="rounded-xl border border-zinc-200 bg-zinc-50 p-3 dark:border-white/10 dark:bg-white/5">
+    <div className="rounded-xl border-2 border-duo bg-duo-soft/40 p-3">
       <div className="mb-2 flex items-baseline justify-between">
-        <span className="text-sm font-semibold text-green-600 dark:text-green-300">
+        <span className="text-sm font-semibold text-duo-dark dark:text-duo">
           Lv.{p.level} · {p.name}
         </span>
-        <span className="text-[10px] tabular-nums text-zinc-400 dark:text-zinc-500">{p.into}/{p.need} XP</span>
+        <span className="text-[10px] tabular-nums text-duo-muted">{p.into}/{p.need} XP</span>
       </div>
       <div className="h-1.5 overflow-hidden rounded-full bg-zinc-200 dark:bg-white/10">
         <div
-          className="h-full rounded-full bg-gradient-to-r from-green-400 to-green-600 transition-all duration-500"
+          className="h-full rounded-full bg-gradient-to-r from-[#58cc02] to-[#4caf00] transition-all duration-500"
           style={{ width: `${p.pct * 100}%` }}
         />
       </div>
@@ -55,12 +55,12 @@ function StreakChip() {
   const streak = useStore((s) => s.streakDays)
   const active = streak > 0
   return (
-    <div className="flex items-center justify-between rounded-xl border border-zinc-200 bg-zinc-50 p-3 dark:border-white/10 dark:bg-white/5">
+    <div className="flex items-center justify-between rounded-xl border-2 border-duo bg-duo-soft/40 p-3">
       <span className="flex items-center gap-1.5 text-sm text-zinc-500 dark:text-zinc-400">
         <Flame size={15} className={active ? 'text-orange-500 dark:text-orange-300' : 'text-zinc-300 dark:text-zinc-600'} />
         连续学习
       </span>
-      <span className={`text-sm font-semibold tabular-nums ${active ? 'text-green-600 dark:text-green-300' : 'text-zinc-400'}`}>
+      <span className={`text-sm font-semibold tabular-nums ${active ? 'text-duo-dark dark:text-duo' : 'text-zinc-400'}`}>
         {streak} 天
       </span>
     </div>
@@ -72,14 +72,14 @@ export default function Layout() {
   return (
     <div className="app-shell-duo min-h-dvh overflow-x-hidden">
       {/* ── 桌面侧栏 ── */}
-      <aside className="fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r border-zinc-200 bg-white/80 backdrop-blur md:flex dark:border-white/10 dark:bg-zinc-950/70">
+      <aside className="duo-aside fixed inset-y-0 left-0 z-40 hidden w-60 flex-col md:flex">
         <div className="flex items-center gap-2.5 px-5 py-5">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#58cc02] font-bold text-white shadow-[0_0_20px_-4px_var(--color-green-500)]">
+          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#58cc02] font-bold text-white shadow-[0_0_20px_-4px_var(--duo-green)]">
             W
           </div>
           <div>
             <div className="text-[15px] font-bold leading-none tracking-tight">Wortweg</div>
-            <div className="mt-1 text-[10px] text-zinc-400 dark:text-zinc-500">Goldlist 蒸馏 · 德语 B1–B2</div>
+            <div className="mt-1 text-[10px] text-duo-muted">Goldlist 蒸馏 · 德语 B1–B2</div>
           </div>
         </div>
         <nav className="flex-1 space-y-1 px-3">
@@ -91,7 +91,7 @@ export default function Layout() {
               className={({ isActive }) =>
                 `flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition ${
                   isActive
-                    ? 'bg-green-500/10 text-green-700 dark:text-green-300'
+                    ? 'duo-nav-active'
                     : 'text-zinc-500 hover:bg-zinc-100 hover:text-zinc-800 dark:text-zinc-400 dark:hover:bg-white/5 dark:hover:text-zinc-100'
                 }`
               }
@@ -105,19 +105,19 @@ export default function Layout() {
           <LevelChip />
           <StreakChip />
           <div className="flex items-center justify-between pl-1">
-            <span className="text-[10px] text-zinc-400 dark:text-zinc-600">v1.0 · 数据仅存本机</span>
+            <span className="text-[10px] text-duo-muted">v1.0 · 数据仅存本机</span>
             <ThemeToggle />
           </div>
         </div>
       </aside>
 
       {/* ── 移动端顶栏 ── */}
-      <header className="app-header sticky top-0 z-40 flex items-center justify-between border-b border-zinc-200 bg-white pb-3 md:hidden dark:border-white/10 dark:bg-zinc-950">
+      <header className="duo-header app-header sticky top-0 z-40 flex items-center justify-between pb-3 md:hidden">
         <div className="flex items-center gap-2">
           <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#58cc02] text-sm font-bold text-white">W</div>
           <span className="leading-tight">
             <span className="block font-bold tracking-tight">Wortweg</span>
-            <span className="block text-[10px] text-zinc-400">Goldlist · B1–B2</span>
+            <span className="block text-[10px] text-duo-muted">Goldlist · B1–B2</span>
           </span>
         </div>
         <ThemeToggle />
@@ -139,7 +139,7 @@ export default function Layout() {
       </div>
 
       {/* ── 移动端底部导航 ── */}
-      <nav className="tab-bar fixed inset-x-0 bottom-0 z-40 flex justify-around border-t border-zinc-200 bg-white md:hidden dark:border-white/10 dark:bg-zinc-950">
+      <nav className="duo-tab-bar tab-bar fixed inset-x-0 bottom-0 z-40 flex justify-around md:hidden">
         {NAV.map(({ to, label, icon: Icon, end }) => (
           <NavLink
             key={to}
@@ -147,7 +147,7 @@ export default function Layout() {
             end={end}
             className={({ isActive }) =>
               `tab-link flex flex-1 flex-col items-center justify-center gap-1 px-0.5 text-center text-[11px] leading-tight transition ${
-                isActive ? 'text-green-600 dark:text-green-300' : 'text-zinc-400 dark:text-zinc-500'
+                isActive ? 'duo-tab-active text-duo' : 'text-zinc-400 dark:text-zinc-500'
               }`
             }
           >

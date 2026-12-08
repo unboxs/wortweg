@@ -312,7 +312,7 @@ function ListenAudioSequential({
   return (
     <section className="flex flex-1 flex-col">
       <div className="flex flex-wrap items-center gap-2">
-        <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-semibold text-amber-800 dark:bg-amber-500/15 dark:text-amber-200">
+        <span className="rounded-full bg-duo-soft px-2.5 py-0.5 text-[11px] font-semibold text-duo-dark dark:bg-duo-soft dark:text-[#89e219]">
           {piece.kind === 'story' ? '小故事' : '小播客'}
         </span>
         <h2 className="text-lg font-semibold">听一听</h2>
@@ -371,7 +371,7 @@ function ListenAudioSequential({
                 <div className="listen-speaker-row">
                   <CharacterAvatar resolve={resolve} size={32} />
                   <div className="min-w-0">
-                    <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{display}</div>
+                    <div className="text-[11px] font-medium text-duo">{display}</div>
                     {showBio ? (
                       <p className="text-[10px] leading-snug text-zinc-400">{resolve.kind === 'roster' ? resolve.character.shortZh : null}</p>
                     ) : null}
@@ -671,10 +671,10 @@ function ListenQuizBlock({
             <li
               key={line.id}
               className={`rounded-xl border border-zinc-200 px-3 py-2 text-sm dark:border-zinc-700 ${
-                activeLineId === line.id ? 'ring-1 ring-amber-400/60' : ''
+                activeLineId === line.id ? 'ring-1 ring-[#58cc02]/60' : ''
               }`}
             >
-              <div className="text-[11px] text-amber-600 dark:text-amber-300">{line.speaker || '旁白'}</div>
+              <div className="text-[11px] text-duo">{line.speaker || '旁白'}</div>
               <p lang="de" className={activeLineId === line.id ? 'example-playing font-medium' : 'font-medium'}>
                 {line.de}
               </p>

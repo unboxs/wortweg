@@ -152,14 +152,14 @@ export default function ListDetail() {
                 <FlaskConical size={15} /> 开始蒸馏
               </button>
             ) : stage === 'done' ? (
-              <span className="chip border border-amber-400/50 bg-amber-400/10 text-amber-600 dark:text-amber-300">
+              <span className="chip border border-[#58cc02]/50 bg-duo-soft text-duo">
                 <Trophy size={13} /> 全部入册
               </span>
             ) : null}
           </div>
         </div>
         {stage === 'writing' && (
-          <div className="mt-4 rounded-xl border border-amber-400/40 bg-amber-400/10 px-4 py-3 text-sm text-amber-900 dark:text-amber-100">
+          <div className="mt-4 rounded-xl border border-[#58cc02]/40 bg-duo-soft px-4 py-3 text-sm text-duo-dark dark:text-[#b8f06e]">
             还没抄写完，冷却尚未开始。抄完之前不能蒸馏。
           </div>
         )}
@@ -175,8 +175,8 @@ export default function ListDetail() {
 
       {/* ── 已完成庆祝 ── */}
       {stage === 'done' && (
-        <motion.div initial={{ opacity: 0, scale: 0.98 }} animate={{ opacity: 1, scale: 1 }} className="card mb-6 border-amber-400/40 bg-gradient-to-br from-amber-50 to-white p-6 text-center dark:border-amber-400/25 dark:from-amber-400/10 dark:to-zinc-900/60">
-          <Trophy className="mx-auto mb-2 text-amber-500 dark:text-amber-300" />
+        <motion.div initial={{ opacity: 0, scale: 0.98 }} animate={{ opacity: 1, scale: 1 }} className="card mb-6 border-[#58cc02]/40 bg-gradient-to-br from-[#e5f8d6] to-white p-6 text-center dark:border-[#58cc02]/25 dark:from-[#58cc02]/10 dark:to-zinc-900/60">
+          <Trophy className="mx-auto mb-2 text-duo" />
           <div className="text-lg font-bold">这份列表已全部蒸馏完毕</div>
           <div className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
             {mastered.length} 个词经受住了每一轮筛选，进入长期记忆。
@@ -244,7 +244,7 @@ export default function ListDetail() {
               }}
               className={`chip border text-[11px] ${
                 entryFilter === id
-                  ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                  ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                   : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
               }`}
             >
@@ -263,7 +263,7 @@ export default function ListDetail() {
           return (
             <div
               key={e.id}
-              className={`p-3 ${e.mastered ? 'bg-amber-400/[0.04]' : ''}`}
+              className={`p-3 ${e.mastered ? 'bg-[#58cc02]/[0.04]' : ''}`}
               style={{ contentVisibility: 'auto', containIntrinsicSize: '72px' }}
             >
               <div className="flex items-start justify-between gap-3">
@@ -277,7 +277,7 @@ export default function ListDetail() {
                     </span>
                     {e.mastered && <MasteredDot mastered />}
                     {playingIdx !== null && i === playingIdx && (
-                      <span className="chip border border-amber-400/50 bg-amber-400/10 text-[10px] text-amber-600 dark:text-amber-300">朗读中</span>
+                      <span className="chip border border-[#58cc02]/50 bg-duo-soft text-[10px] text-duo">朗读中</span>
                     )}
                   </div>
                   {expanded && (
@@ -294,7 +294,7 @@ export default function ListDetail() {
                             {tagLabel(t)}
                           </span>
                         ))}
-                        {e.note && <span className="text-[10px] text-amber-600/80 dark:text-amber-300/70">笔记 · {e.note}</span>}
+                        {e.note && <span className="text-[10px] text-duo/80 dark:text-[#89e219]/70">笔记 · {e.note}</span>}
                       </div>
                     </>
                   )}
@@ -332,7 +332,7 @@ export default function ListDetail() {
         {windowed.hasMore && (
           <button
             type="button"
-            className="w-full cursor-pointer px-4 py-3 text-center text-sm text-amber-600 hover:bg-amber-400/5 dark:text-amber-300"
+            className="w-full cursor-pointer px-4 py-3 text-center text-sm text-duo hover:bg-[#58cc02]/5 dark:text-[#89e219]"
             onClick={() => setVisibleCount((n) => n + 60)}
           >
             显示更多（还有 {windowed.total - windowed.items.length} 条）
@@ -420,7 +420,7 @@ function EntryEditor({
                 onClick={() => setDifficulty(difficulty === d ? undefined : d)}
                 className={`chip border ${
                   difficulty === d
-                    ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                    ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                     : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
                 }`}
               >
