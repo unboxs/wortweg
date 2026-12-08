@@ -119,3 +119,30 @@ describe('teach swipe hint pointer wording', () => {
     ).toBe(false)
   })
 })
+
+describe('teach card swiper cards-effect retune (t152)', () => {
+  const swiper = readFileSync(join(root, 'src/components/TeachCardSwiper.tsx'), 'utf8')
+  const block = (sel: string) => {
+    const i = css.indexOf(sel + ' {')
+    return i < 0 ? '' : css.slice(i, css.indexOf('}', i))
+  }
+
+  it('keeps the outer teach area capped at 36rem but insets the card itself (3:4, max 22rem)', () => {
+    const outer = block('.teach-swiper')
+    expect(outer).toMatch(/max-width:\s*36rem/)
+    expect(outer).toMatch(/container-type:\s*size/)
+    const card = block('.teach-swiper .swiper')
+    expect(card).toMatch(/width:\s*min\(66cqw,\s*calc\(100cqh \* 3 \/ 4\),\s*22rem\)/)
+    expect(card).toMatch(/aspect-ratio:\s*3 \/ 4/)
+  })
+
+  it('lets the rear stack paint outside the swiper box (overflow visible)', () => {
+    expect(block('.teach-swiper .swiper')).toMatch(/overflow:\s*visible/)
+  })
+
+  it('uses a stronger Cards stack than Swiper defaults, still Effect Cards only', () => {
+    expect(swiper).toMatch(/cardsEffect=\{\{\s*perSlideRotate:\s*4,\s*perSlideOffset:\s*12,\s*rotate:\s*true,\s*slideShadows:\s*true/)
+    expect(swiper).toContain('effect="cards"')
+    expect(swiper).not.toMatch(/EffectCoverflow|EffectCreative/)
+  })
+})
