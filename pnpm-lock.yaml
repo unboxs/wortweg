@@ -32,9 +32,6 @@ importers:
       sql.js:
         specifier: ^1.17.0
         version: 1.17.0
-      swiper:
-        specifier: ^14.5.0
-        version: 14.5.0
       zustand:
         specifier: ^5.0.2
         version: 5.1.0(@types/react@19.3.3)(react@19.3.1)
@@ -1008,10 +1005,6 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
-  swiper@14.5.0:
-    resolution: {integrity: sha512-d4fR/Dj27KfLksSpz9/Ji2PdZJZZPTLBP83vZGHfJEDuWBt8EPXMpy9aM7KEEE+oSWR7T2i7lfrgJMdaox8WSg==}
-    engines: {node: '>= 4.7.0'}
-
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
 
@@ -1893,8 +1886,6 @@ snapshots:
   sql.js@1.17.0: {}
 
   std-env@4.3.0: {}
-
-  swiper@14.5.0: {}
 
   tailwindcss@4.3.5: {}
 
