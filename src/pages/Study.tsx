@@ -1,7 +1,7 @@
 import { startTransition, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { ArrowRight, BookA, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, Swords, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
+import { ArrowRight, BookA, BookOpen, Gem, Headphones, Hash, Keyboard, Layers, Link2, ListOrdered, Map as MapIcon, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, Swords, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
 import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
@@ -453,12 +453,14 @@ export default function Study() {
                 id="study-tab-quest"
                 aria-controls="study-panel-quest"
                 aria-selected={homeTab === 'quest'}
+                aria-label="变位大冒险"
+                title="变位大冒险"
                 className={`study-home-tab ${homeTab === 'quest' ? 'study-home-tab--active' : ''}`}
                 onClick={() => setHomeTab('quest')}
               >
-                <span className="inline-flex items-center gap-1.5">
-                  <Swords size={16} className="inline-block shrink-0" aria-hidden />
-                  变位大冒险
+                <span className="study-home-tab-inner">
+                  <Swords size={18} className="study-home-tab-icon" aria-hidden />
+                  <span className="study-home-tab-label">变位大冒险</span>
                 </span>
               </button>
               <button
@@ -467,10 +469,15 @@ export default function Study() {
                 id="study-tab-course"
                 aria-controls="study-panel-course"
                 aria-selected={homeTab === 'course'}
+                aria-label="课程"
+                title="课程"
                 className={`study-home-tab ${homeTab === 'course' ? 'study-home-tab--active' : ''}`}
                 onClick={() => setHomeTab('course')}
               >
-                课程
+                <span className="study-home-tab-inner">
+                  <MapIcon size={18} className="study-home-tab-icon" aria-hidden />
+                  <span className="study-home-tab-label">课程</span>
+                </span>
               </button>
               <button
                 type="button"
@@ -478,12 +485,14 @@ export default function Study() {
                 id="study-tab-bank"
                 aria-controls="study-panel-bank"
                 aria-selected={homeTab === 'bank'}
+                aria-label="背单词"
+                title="背单词"
                 className={`study-home-tab ${homeTab === 'bank' ? 'study-home-tab--active' : ''}`}
                 onClick={() => setHomeTab('bank')}
               >
-                <span className="inline-flex items-center gap-1.5">
-                  <BookA size={16} className="inline-block shrink-0" aria-hidden />
-                  背单词
+                <span className="study-home-tab-inner">
+                  <BookA size={18} className="study-home-tab-icon" aria-hidden />
+                  <span className="study-home-tab-label">背单词</span>
                 </span>
               </button>
               <button
@@ -492,10 +501,15 @@ export default function Study() {
                 id="study-tab-anki"
                 aria-controls="study-panel-anki"
                 aria-selected={homeTab === 'anki'}
+                aria-label={ANKI_STUDY_TITLE}
+                title={ANKI_STUDY_TITLE}
                 className={`study-home-tab ${homeTab === 'anki' ? 'study-home-tab--active' : ''}`}
                 onClick={() => setHomeTab('anki')}
               >
-                {ANKI_STUDY_TITLE}
+                <span className="study-home-tab-inner">
+                  <Layers size={18} className="study-home-tab-icon" aria-hidden />
+                  <span className="study-home-tab-label">{ANKI_STUDY_TITLE}</span>
+                </span>
               </button>
             </div>
           </div>

@@ -1,0 +1,117 @@
+import { describe, expect, it } from 'vitest'
+import type { BankCategory } from '../types'
+import { bankLearnedKey } from './bank-learned'
+import {
+  mergeLearnMarks,
+  nextPhaseAfterLearnMarks,
+  orderedLearnQueue,
+  partitionAfterFilters,
+  pickLearnBatch,
+  shuffledLearnQueue,
+  startLearnSession,
+  testsUnlocked,
+  weakQueueFromMarks,
+  buildTestStepsForWords,
+} from './bank-vocab-learn'
+
+const cat: BankCategory = {
+  id: 'demo',
+  name: '演示',
+  nameDe: 'Demo',
+  entries: Array.from({ length: 12 }, (_, i) => ({
+    german: `Wort${i}`,
+    zh: `词${i}`,
+    example: i % 2 === 0 ? `Ich sehe Wort${i}.` : undefined,
+  })),
+}
+
+const rng = () => 0.42
+
+describe('bank-vocab-learn COM-29', () => {
+  it('round1 preserves category order (unseen first slice)', () => {
+    const { words } = pickLearnBatch(cat, new Set(), 10)
+    expect(words.map((w) => w.german)).toEqual(
+      Array.from({ length: 10 }, (_, i) => `Wort${i}`),
+    )
+    expect(orderedLearnQueue(words).map((w) => w.german)).toEqual(words.map((w) => w.german))
+  })
+
+  it('round2 is a permutation of the same batch', () => {
+    const session = startLearnSession(cat, new Set(), 10, rng)
+    expect(session).not.toBeNull()
+    const a = session!.learn1Queue.map((w) => w.key).sort()
+    const b = session!.learn2Queue.map((w) => w.key).sort()
+    expect(b).toEqual(a)
+    // With fixed rng, likely shuffled relative to ordered — allow equal only if size≤1
+    expect(session!.learn2Queue).toHaveLength(session!.learn1Queue.length)
+  })
+
+  it('weak queue comes from 不认识 marks', () => {
+    const { words } = pickLearnBatch(cat, new Set(), 5)
+    const marks = new Map([
+      [words[0].key, true],
+      [words[1].key, false],
+      [words[2].key, true],
+      // words[3] missing → unknown
+      [words[4].key, false],
+    ])
+    const weak = weakQueueFromMarks(words, marks)
+    expect(weak.map((w) => w.german)).toEqual(['Wort1', 'Wort3', 'Wort4'])
+  })
+
+  it('mergeLearnMarks: 不认识 on either pass keeps weak', () => {
+    const keys = [bankLearnedKey('demo', 'Wort0'), bankLearnedKey('demo', 'Wort1')]
+    const a = new Map([[keys[0], true], [keys[1], true]])
+    const b = new Map([[keys[0], true], [keys[1], false]])
+    const merged = mergeLearnMarks(a, b, keys)
+    expect(merged.get(keys[0])).toBe(true)
+    expect(merged.get(keys[1])).toBe(false)
+  })
+
+  it('tests not available until learn+filter done', () => {
+    expect(testsUnlocked('learn1')).toBe(false)
+    expect(testsUnlocked('learn2')).toBe(false)
+    expect(testsUnlocked('filter1')).toBe(false)
+    expect(testsUnlocked('filter2')).toBe(false)
+    expect(testsUnlocked('summary')).toBe(true)
+    expect(testsUnlocked('test')).toBe(true)
+  })
+
+  it('skips filter when no weak words after learn2', () => {
+    expect(nextPhaseAfterLearnMarks('learn2', [])).toBe('summary')
+    expect(nextPhaseAfterLearnMarks('learn2', [{ key: 'x', categoryId: 'd', german: 'a', zh: 'b' }])).toBe(
+      'filter1',
+    )
+    expect(nextPhaseAfterLearnMarks('filter1', [])).toBe('summary')
+    expect(nextPhaseAfterLearnMarks('filter2', [])).toBe('summary')
+  })
+
+  it('partitionAfterFilters separates 学会 vs 不会', () => {
+    const { words } = pickLearnBatch(cat, new Set(), 4)
+    const learnMarks = new Map([
+      [words[0].key, true],
+      [words[1].key, false],
+      [words[2].key, false],
+      [words[3].key, false],
+    ])
+    const filter1 = new Map([
+      [words[1].key, true],
+      [words[2].key, false],
+      [words[3].key, false],
+    ])
+    const filter2 = new Map([
+      [words[2].key, true],
+      [words[3].key, false],
+    ])
+    const { known, unknown } = partitionAfterFilters(words, learnMarks, filter1, filter2)
+    expect(known.map((w) => w.german).sort()).toEqual(['Wort0', 'Wort1', 'Wort2'].sort())
+    expect(unknown.map((w) => w.german)).toEqual(['Wort3'])
+  })
+
+  it('buildTestStepsForWords creates mixed drills', () => {
+    const { words } = pickLearnBatch(cat, new Set(), 6)
+    const steps = buildTestStepsForWords(words, rng)
+    expect(steps.some((s) => s.kind === 'match')).toBe(true)
+    expect(steps.some((s) => s.kind === 'translate-mc' || s.kind === 'dictation')).toBe(true)
+  })
+})

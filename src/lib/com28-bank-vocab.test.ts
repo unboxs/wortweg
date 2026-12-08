@@ -31,7 +31,10 @@ describe('COM-28 背单词 tab + bank round', () => {
     expect(panel).toContain('markBankLearned')
     expect(panel).toContain('加入 Headlist')
     expect(panel).toContain('再来 10 个')
-    expect(panel).toContain('buildBankRound')
+    expect(panel).toContain('startLearnSession')
+    expect(panel).toContain('认识')
+    expect(panel).toContain('不认识')
+    expect(panel).toContain('过滤结果')
   })
 
   it('builds a 10-word mixed round from real BANK a1', () => {

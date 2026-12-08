@@ -16,18 +16,27 @@ import {
   type BankLearnedKey,
 } from '../lib/bank-learned'
 import {
-  buildBankRound,
   keysLearnedFromStep,
-  type BankRoundPlan,
   type BankRoundStep,
   type BankWordRef,
 } from '../lib/bank-vocab-round'
+import {
+  buildTestStepsForWords,
+  mergeLearnMarks,
+  nextPhaseAfterLearnMarks,
+  partitionAfterFilters,
+  phaseChip,
+  startLearnSession,
+  weakQueueFromMarks,
+  type LearnPhase,
+} from '../lib/bank-vocab-learn'
 import { primeMobileTtsAudio, unlockMobileSpeech } from '../lib/tts'
 
-type View = 'home' | 'round' | 'learned'
+type View = 'home' | 'learn' | 'summary' | 'test' | 'learned'
 
 /**
- * 学习模式 · 背单词：分类浏览大词库，每轮 10 词轮转题型，学过可加入 Headlist。
+ * 学习模式 · 背单词：先学 2 轮（有序→无序）→ 错词再过 2 遍 → 过滤学会/不会 → 再进连线等测试。
+ * 学过标记仅在学会词通过过滤后写入（测试答对可再巩固）。
  */
 export default function BankVocabPanel() {
   const nav = useNavigate()
@@ -37,7 +46,24 @@ export default function BankVocabPanel() {
   const [learned, setLearned] = useState<Set<BankLearnedKey>>(() => loadBankLearned())
   const [view, setView] = useState<View>('home')
   const [selectedCat, setSelectedCat] = useState<BankCategory | null>(null)
-  const [plan, setPlan] = useState<BankRoundPlan | null>(null)
+
+  // Session batch
+  const [sessionWords, setSessionWords] = useState<BankWordRef[]>([])
+  const [reviewMode, setReviewMode] = useState(false)
+  const [categoryName, setCategoryName] = useState('')
+  const [phase, setPhase] = useState<LearnPhase>('learn1')
+  const [queue, setQueue] = useState<BankWordRef[]>([])
+  const [cardIdx, setCardIdx] = useState(0)
+  const [learn1Marks, setLearn1Marks] = useState<Map<BankLearnedKey, boolean>>(() => new Map())
+  const [learn2Marks, setLearn2Marks] = useState<Map<BankLearnedKey, boolean>>(() => new Map())
+  const [filter1Marks, setFilter1Marks] = useState<Map<BankLearnedKey, boolean>>(() => new Map())
+  const [filter2Marks, setFilter2Marks] = useState<Map<BankLearnedKey, boolean>>(() => new Map())
+  const [knownWords, setKnownWords] = useState<BankWordRef[]>([])
+  const [unknownWords, setUnknownWords] = useState<BankWordRef[]>([])
+  const [learn2QueueCache, setLearn2QueueCache] = useState<BankWordRef[]>([])
+
+  // Test phase
+  const [testSteps, setTestSteps] = useState<BankRoundStep[]>([])
   const [stepIdx, setStepIdx] = useState(0)
   const [roundCorrect, setRoundCorrect] = useState(0)
   const [roundNewLearned, setRoundNewLearned] = useState<BankLearnedKey[]>([])
@@ -46,16 +72,150 @@ export default function BankVocabPanel() {
 
   const refreshLearned = () => setLearned(loadBankLearned())
 
-  const startRound = (cat: BankCategory) => {
-    const next = buildBankRound(cat, loadBankLearned())
-    if (!next) return
-    setSelectedCat(cat)
-    setPlan(next)
+  const resetSessionFlags = () => {
+    setCardIdx(0)
+    setLearn1Marks(new Map())
+    setLearn2Marks(new Map())
+    setFilter1Marks(new Map())
+    setFilter2Marks(new Map())
+    setKnownWords([])
+    setUnknownWords([])
+    setTestSteps([])
     setStepIdx(0)
     setRoundCorrect(0)
     setRoundNewLearned([])
     setFinished(false)
-    setView('round')
+  }
+
+  const startSession = (cat: BankCategory) => {
+    const next = startLearnSession(cat, loadBankLearned())
+    if (!next) return
+    setSelectedCat(cat)
+    setSessionWords(next.words)
+    setReviewMode(next.reviewMode)
+    setCategoryName(next.categoryName)
+    setLearn2QueueCache(next.learn2Queue)
+    resetSessionFlags()
+    setPhase('learn1')
+    setQueue(next.learn1Queue)
+    setView('learn')
+  }
+
+  const play = (text: string, rate?: number) => {
+    unlockMobileSpeech()
+    primeMobileTtsAudio()
+    void speak(text, rate)
+  }
+
+  const markAndAdvance = (known: boolean) => {
+    const word = queue[cardIdx]
+    if (!word) return
+
+    const bump = (
+      setter: typeof setLearn1Marks,
+      current: Map<BankLearnedKey, boolean>,
+    ): Map<BankLearnedKey, boolean> => {
+      const n = new Map(current)
+      n.set(word.key, known)
+      setter(n)
+      return n
+    }
+
+    let nextLearn1 = learn1Marks
+    let nextLearn2 = learn2Marks
+    let nextF1 = filter1Marks
+    let nextF2 = filter2Marks
+
+    if (phase === 'learn1') nextLearn1 = bump(setLearn1Marks, learn1Marks)
+    else if (phase === 'learn2') nextLearn2 = bump(setLearn2Marks, learn2Marks)
+    else if (phase === 'filter1') nextF1 = bump(setFilter1Marks, filter1Marks)
+    else if (phase === 'filter2') nextF2 = bump(setFilter2Marks, filter2Marks)
+
+    if (cardIdx + 1 < queue.length) {
+      setCardIdx((i) => i + 1)
+      return
+    }
+
+    if (phase === 'learn1') {
+      setPhase('learn2')
+      setQueue(learn2QueueCache)
+      setCardIdx(0)
+      return
+    }
+
+    if (phase === 'learn2') {
+      const merged = mergeLearnMarks(nextLearn1, nextLearn2, sessionWords.map((w) => w.key))
+      const weak = weakQueueFromMarks(sessionWords, merged)
+      const next = nextPhaseAfterLearnMarks('learn2', weak)
+      if (next === 'summary') {
+        finalizePartition(merged, new Map(), new Map())
+        return
+      }
+      setPhase('filter1')
+      setQueue(weak)
+      setCardIdx(0)
+      return
+    }
+
+    if (phase === 'filter1') {
+      const merged = mergeLearnMarks(nextLearn1, nextLearn2, sessionWords.map((w) => w.key))
+      const originallyWeak = sessionWords.filter((w) => merged.get(w.key) !== true)
+      const stillWeak = weakQueueFromMarks(originallyWeak, nextF1)
+      const next = nextPhaseAfterLearnMarks('filter1', stillWeak)
+      if (next === 'summary') {
+        finalizePartition(merged, nextF1, new Map())
+        return
+      }
+      setPhase('filter2')
+      setQueue(stillWeak)
+      setCardIdx(0)
+      return
+    }
+
+    if (phase === 'filter2') {
+      const merged = mergeLearnMarks(nextLearn1, nextLearn2, sessionWords.map((w) => w.key))
+      finalizePartition(merged, nextF1, nextF2)
+    }
+  }
+
+  const finalizePartition = (
+    learnMarks: Map<BankLearnedKey, boolean>,
+    f1: Map<BankLearnedKey, boolean>,
+    f2: Map<BankLearnedKey, boolean>,
+  ) => {
+    const { known, unknown } = partitionAfterFilters(sessionWords, learnMarks, f1, f2)
+    setKnownWords(known)
+    setUnknownWords(unknown)
+    setPhase('summary')
+    setView('summary')
+    // Persist 学过 only for words that cleared as known
+    if (known.length) {
+      const before = loadBankLearned()
+      const keys = known.map((w) => w.key)
+      const fresh = keys.filter((k) => !before.has(k))
+      const next = markBankLearned(keys)
+      setLearned(next)
+      if (fresh.length) setRoundNewLearned(fresh)
+    }
+  }
+
+  const beginTests = (preferKnown: boolean) => {
+    const pool = preferKnown
+      ? knownWords.length > 0
+        ? knownWords
+        : unknownWords
+      : unknownWords.length > 0
+        ? unknownWords
+        : knownWords
+    if (pool.length === 0) return
+    const steps = buildTestStepsForWords(pool)
+    if (steps.length === 0) return
+    setTestSteps(steps)
+    setStepIdx(0)
+    setRoundCorrect(0)
+    setFinished(false)
+    setPhase('test')
+    setView('test')
   }
 
   const onStepCorrect = (step: BankRoundStep) => {
@@ -71,9 +231,8 @@ export default function BankVocabPanel() {
     }
   }
 
-  const advance = () => {
-    if (!plan) return
-    if (stepIdx + 1 >= plan.steps.length) {
+  const advanceTest = () => {
+    if (stepIdx + 1 >= testSteps.length) {
       setFinished(true)
       refreshLearned()
       return
@@ -116,8 +275,8 @@ export default function BankVocabPanel() {
   }
 
   const addRoundLearnedToHeadlist = () => {
-    if (!plan || roundNewLearned.length === 0) return
-    const byKey = new Map(plan.words.map((w) => [w.key, w]))
+    if (roundNewLearned.length === 0) return
+    const byKey = new Map(sessionWords.map((w) => [w.key, w]))
     const seeds: NewEntrySeed[] = roundNewLearned
       .map((k) => byKey.get(k))
       .filter((w): w is BankWordRef => Boolean(w))
@@ -128,14 +287,8 @@ export default function BankVocabPanel() {
         tags: [w.categoryId, 'bank-learned'],
       }))
     if (!seeds.length) return
-    const id = createList(`Headlist · ${plan.categoryName}`, seeds, plan.categoryId)
+    const id = createList(`Headlist · ${categoryName}`, seeds, selectedCat?.id)
     nav(`/write/${id}`)
-  }
-
-  const play = (text: string, rate?: number) => {
-    unlockMobileSpeech()
-    primeMobileTtsAudio()
-    void speak(text, rate)
   }
 
   if (view === 'learned') {
@@ -149,7 +302,7 @@ export default function BankVocabPanel() {
         </div>
         <p className="text-sm text-zinc-500">勾选后可建成 Headlist 开始抄写冷却。</p>
         {learnedEntries.length === 0 ? (
-          <div className="card p-5 text-center text-sm text-zinc-500">还没有学过的词。先挑一个分类练一轮吧。</div>
+          <div className="card p-5 text-center text-sm text-zinc-500">还没有学过的词。先挑一个分类学一轮吧。</div>
         ) : (
           <>
             <div className="flex gap-2">
@@ -214,20 +367,118 @@ export default function BankVocabPanel() {
     )
   }
 
-  if (view === 'round' && plan) {
+  if (view === 'learn' && queue[cardIdx]) {
+    const word = queue[cardIdx]
+    return (
+      <div className="mx-auto w-full max-w-lg px-4 pb-8">
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <button
+            type="button"
+            className="btn btn-ghost h-9"
+            onClick={() => {
+              setView('home')
+              setSessionWords([])
+            }}
+          >
+            <X size={15} /> 退出
+          </button>
+          <span className="text-sm font-semibold text-zinc-500">
+            {phaseChip(phase)} · {cardIdx + 1}/{queue.length}
+          </span>
+        </div>
+        <LearnCard
+          word={word}
+          phaseLabel={phaseChip(phase)}
+          progressLabel={`${cardIdx + 1} / ${queue.length} · ${categoryName}`}
+          play={play}
+          onKnown={() => markAndAdvance(true)}
+          onUnknown={() => markAndAdvance(false)}
+        />
+      </div>
+    )
+  }
+
+  if (view === 'summary') {
+    return (
+      <div className="mx-auto flex w-full max-w-lg flex-col items-center px-4 pb-10 pt-6 text-center">
+        <div className="card w-full space-y-4 p-6">
+          <Library className="mx-auto text-duo" size={28} />
+          <h2 className="text-xl font-extrabold">过滤结果</h2>
+          <p className="text-sm text-zinc-500">
+            学会了 {knownWords.length} 个 · 还不会 {unknownWords.length} 个
+            {reviewMode ? '（本轮含复习）' : ''}
+          </p>
+          {knownWords.length > 0 ? (
+            <p className="text-left text-sm text-zinc-600 dark:text-zinc-300">
+              <span className="font-semibold text-[#58cc02]">学会：</span>
+              {knownWords.map((w) => w.german).join('、')}
+            </p>
+          ) : null}
+          {unknownWords.length > 0 ? (
+            <p className="text-left text-sm text-zinc-600 dark:text-zinc-300">
+              <span className="font-semibold text-amber-600">还不会：</span>
+              {unknownWords.map((w) => w.german).join('、')}
+            </p>
+          ) : null}
+          <div className="space-y-2 pt-2">
+            {knownWords.length > 0 ? (
+              <button type="button" className="btn btn-gold w-full min-h-12" onClick={() => beginTests(true)}>
+                用学会的词开始测试
+              </button>
+            ) : null}
+            {unknownWords.length > 0 ? (
+              <button type="button" className="btn btn-ghost w-full min-h-12" onClick={() => beginTests(false)}>
+                先测还不会的
+              </button>
+            ) : null}
+            {selectedCat ? (
+              <button
+                type="button"
+                className="btn btn-ghost w-full min-h-12"
+                onClick={() => startSession(selectedCat)}
+              >
+                对不会的再学一轮
+              </button>
+            ) : null}
+            <button
+              type="button"
+              className="btn btn-ghost w-full min-h-12"
+              onClick={() => {
+                setView('learned')
+                refreshLearned()
+              }}
+            >
+              查看已学
+            </button>
+            <button
+              type="button"
+              className="btn btn-ghost w-full"
+              onClick={() => {
+                setView('home')
+                setSessionWords([])
+              }}
+            >
+              换分类
+            </button>
+          </div>
+        </div>
+      </div>
+    )
+  }
+
+  if (view === 'test' && testSteps.length > 0) {
     if (finished) {
       return (
         <div className="mx-auto flex w-full max-w-lg flex-col items-center px-4 pb-10 pt-6 text-center">
           <div className="card w-full p-6">
             <Library className="mx-auto mb-3 text-duo" size={28} />
-            <h2 className="text-xl font-extrabold">本轮练完了</h2>
+            <h2 className="text-xl font-extrabold">测试练完了</h2>
             <p className="mt-2 text-sm text-zinc-500">
-              做对 {roundCorrect} 题 · 新学过 {roundNewLearned.length} 个词
-              {plan.reviewMode ? '（本轮含复习）' : ''}
+              做对 {roundCorrect} 题 · 本轮新学过 {roundNewLearned.length} 个词
             </p>
             <div className="mt-6 space-y-2">
               {selectedCat ? (
-                <button type="button" className="btn btn-gold w-full min-h-12" onClick={() => startRound(selectedCat)}>
+                <button type="button" className="btn btn-gold w-full min-h-12" onClick={() => startSession(selectedCat)}>
                   再来 10 个
                 </button>
               ) : null}
@@ -251,7 +502,7 @@ export default function BankVocabPanel() {
                 className="btn btn-ghost w-full"
                 onClick={() => {
                   setView('home')
-                  setPlan(null)
+                  setSessionWords([])
                 }}
               >
                 换分类
@@ -262,7 +513,7 @@ export default function BankVocabPanel() {
       )
     }
 
-    const step = plan.steps[stepIdx]
+    const step = testSteps[stepIdx]
     return (
       <div className="mx-auto w-full max-w-lg px-4 pb-8">
         <div className="mb-3 flex items-center justify-between gap-2">
@@ -270,14 +521,14 @@ export default function BankVocabPanel() {
             type="button"
             className="btn btn-ghost h-9"
             onClick={() => {
-              setView('home')
-              setPlan(null)
+              setView('summary')
+              setPhase('summary')
             }}
           >
-            <X size={15} /> 退出本轮
+            <X size={15} /> 退出测试
           </button>
           <span className="text-sm font-semibold text-zinc-500">
-            {stepIdx + 1} / {plan.steps.length} · {plan.categoryName}
+            {phaseChip('test')} · {stepIdx + 1}/{testSteps.length} · {categoryName}
           </span>
         </div>
         <BankRoundStepView
@@ -285,12 +536,12 @@ export default function BankVocabPanel() {
           play={play}
           onCorrect={() => {
             onStepCorrect(step)
-            window.setTimeout(advance, 650)
+            window.setTimeout(advanceTest, 650)
           }}
-          onWrongContinue={advance}
+          onWrongContinue={advanceTest}
           onMatchComplete={(ok) => {
             if (ok) onStepCorrect(step)
-            advance()
+            advanceTest()
           }}
         />
       </div>
@@ -307,7 +558,7 @@ export default function BankVocabPanel() {
           <div>
             <h2 className="text-lg font-extrabold tracking-tight">背单词</h2>
             <p className="mt-1 text-sm leading-relaxed text-zinc-500">
-              从大词库挑分类，每次 10 个词，翻译、连线、补词、默写轮着练。做对就标成学过，也能挑进 Headlist。
+              先学两轮（有序再无序），错词再过两遍，过滤学会与不会后，才解锁连线、翻译、补词、默写。学会的会标成学过，也能挑进 Headlist。
             </p>
           </div>
         </div>
@@ -329,7 +580,7 @@ export default function BankVocabPanel() {
         }}
         onSelect={(cat) => {
           setSelectedCat(cat)
-          startRound(cat)
+          startSession(cat)
         }}
         countFor={(cat) => {
           const learnedN = countLearnedInCategory(cat.id, cat.entries, learned)
@@ -343,6 +594,55 @@ export default function BankVocabPanel() {
     </div>
   )
 }
+
+function LearnCard({
+  word,
+  phaseLabel,
+  progressLabel,
+  play,
+  onKnown,
+  onUnknown,
+}: {
+  word: BankWordRef
+  phaseLabel: string
+  progressLabel: string
+  play: (text: string, rate?: number) => void
+  onKnown: () => void
+  onUnknown: () => void
+}) {
+  useEffect(() => {
+    play(word.german)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [word.german])
+
+  return (
+    <div className="card flex flex-col p-5">
+      <p className="text-xs font-bold uppercase tracking-wide text-duo">{phaseLabel}</p>
+      <p className="mt-1 text-sm text-zinc-500">{progressLabel}</p>
+      <p className="mt-4 text-3xl font-extrabold tracking-tight" lang="de">
+        {word.german}
+      </p>
+      <p className="mt-2 text-lg text-zinc-700 dark:text-zinc-200">{word.zh}</p>
+      {word.example ? (
+        <p className="mt-3 rounded-xl bg-zinc-50 p-3 text-sm text-zinc-600 dark:bg-white/5 dark:text-zinc-300" lang="de">
+          {word.example}
+        </p>
+      ) : null}
+      <button type="button" className="btn btn-gold mt-5 min-h-12 w-full" onClick={() => play(word.german)}>
+        <Volume2 size={16} /> 听单词
+      </button>
+      <div className="mt-4 grid grid-cols-2 gap-2">
+        <button type="button" className="btn btn-gold min-h-12 w-full" onClick={onKnown}>
+          认识
+        </button>
+        <button type="button" className="btn btn-ghost min-h-12 w-full" onClick={onUnknown}>
+          不认识
+        </button>
+      </div>
+    </div>
+  )
+}
+
 
 function BankRoundStepView({
   step,
