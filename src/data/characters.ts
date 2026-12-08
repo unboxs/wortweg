@@ -120,6 +120,10 @@ export function characterForSpeaker(
     if (scene.includes('cafe')) return { kind: 'roster', character: BY_ID.jonas }
     return { kind: 'roster', character: BY_ID.lea }
   }
+  if (name === '收银员' || name === '服务员') return { kind: 'roster', character: BY_ID.jonas }
+  if (name === '医生') return { kind: 'roster', character: BY_ID.tom }
+  if (name === '前台' || name === '接线员') return { kind: 'roster', character: BY_ID['frau-lang'] }
+  if (name === '同事') return { kind: 'roster', character: BY_ID.max }
   const initial = Array.from(name)[0] ?? '?'
   return { kind: 'fallback', label: name, initial }
 }

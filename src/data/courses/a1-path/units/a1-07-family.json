@@ -1,0 +1,266 @@
+{
+  "id": "a1-07-family",
+  "order": 16,
+  "title": "家人与称呼",
+  "hook": "聊聊身边的家人和朋友，开始记住德语名词的阳性、阴性和中性。",
+  "goal": "学完本课，你能用德语介绍父母、兄弟姐妹和朋友，并分清名词的 der / die / das。",
+  "grammarFocus": "德语名词首字母必须大写，且自带词性：阳性 der、阴性 die、中性 das；das Kind（孩子）是中性，复数常用 die。",
+  "tip": "记住“一个名词带一个冠词”：der Vater（阳）、die Mutter（阴）、das Kind（中）。die Eltern 是复数概念。",
+  "recap": "你现在可以用德语介绍家庭成员和朋友，并开始建立名词三性意识。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "der-vater",
+      "german": "der Vater",
+      "zh": "父亲",
+      "sentenceDe": "Mein Vater ist hier.",
+      "sentenceZh": "我的父亲在这里。",
+      "pos": "noun",
+      "gender": "der",
+      "plural": "die Väter",
+      "grammarNote": "阳性名词；我的父亲用 mein Vater（不加 -e）"
+    },
+    {
+      "id": "die-mutter",
+      "german": "die Mutter",
+      "zh": "母亲",
+      "sentenceDe": "Meine Mutter wohnt in Berlin.",
+      "sentenceZh": "我的母亲住在柏林。",
+      "pos": "noun",
+      "gender": "die",
+      "plural": "die Mütter",
+      "grammarNote": "阴性名词；我的母亲用 meine Mutter（加 -e）"
+    },
+    {
+      "id": "der-bruder",
+      "german": "der Bruder",
+      "zh": "兄弟（哥哥/弟弟）",
+      "sentenceDe": "Der Bruder heißt Tom.",
+      "sentenceZh": "哥哥/弟弟叫汤姆。",
+      "pos": "noun",
+      "gender": "der",
+      "plural": "die Brüder",
+      "grammarNote": "阳性名词；复数元音变音 ü"
+    },
+    {
+      "id": "die-schwester",
+      "german": "die Schwester",
+      "zh": "姐妹（姐姐/妹妹）",
+      "sentenceDe": "Die Schwester lernt Deutsch.",
+      "sentenceZh": "姐姐/妹妹在学德语。",
+      "pos": "noun",
+      "gender": "die",
+      "plural": "die Schwestern",
+      "grammarNote": "阴性名词；复数加 -n"
+    },
+    {
+      "id": "das-kind",
+      "german": "das Kind",
+      "zh": "孩子",
+      "sentenceDe": "Das Kind ist klein.",
+      "sentenceZh": "这个孩子很小。",
+      "pos": "noun",
+      "gender": "das",
+      "plural": "die Kinder",
+      "grammarNote": "中性名词！不能按自然性别猜，务必记 das Kind"
+    },
+    {
+      "id": "die-familie",
+      "german": "die Familie",
+      "zh": "家庭",
+      "sentenceDe": "Die Familie ist groß.",
+      "sentenceZh": "这个家庭很大。",
+      "pos": "noun",
+      "gender": "die",
+      "plural": "die Familien",
+      "grammarNote": "以 -ie 结尾的名词通常是阴性 die"
+    },
+    {
+      "id": "der-freund",
+      "german": "der Freund",
+      "zh": "朋友；男朋友",
+      "sentenceDe": "Der Freund kommt aus China.",
+      "sentenceZh": "这位朋友来自中国。",
+      "pos": "noun",
+      "gender": "der",
+      "plural": "die Freunde",
+      "grammarNote": "阳性；前面加 mein 表示“我的朋友/男友”"
+    },
+    {
+      "id": "die-freundin",
+      "german": "die Freundin",
+      "zh": "女性朋友；女朋友",
+      "sentenceDe": "Die Freundin ist sehr nett.",
+      "sentenceZh": "这位女性朋友非常友善。",
+      "pos": "noun",
+      "gender": "die",
+      "plural": "die Freundinnen",
+      "grammarNote": "表示女性身份常在词尾加 -in，均为阴性 die"
+    }
+  ],
+  "listen": [
+    {
+      "id": "a1-07-family-story",
+      "kind": "story",
+      "titleDe": "Meine Familie",
+      "titleZh": "我的家庭",
+      "hookZh": "听 Anna 给 Ben 看照片，介绍自己的家人和朋友。",
+      "lines": [
+        {
+          "id": "a1-07-family-story-l1",
+          "speaker": "Anna",
+          "de": "Schau mal, das ist die Familie.",
+          "zh": "看呀，这是全家人。"
+        },
+        {
+          "id": "a1-07-family-story-l2",
+          "speaker": "Ben",
+          "de": "Ist das der Vater?",
+          "zh": "这是爸爸吗？"
+        },
+        {
+          "id": "a1-07-family-story-l3",
+          "speaker": "Anna",
+          "de": "Ja, und hier ist die Mutter. Sie wohnt in Berlin.",
+          "zh": "对，这里是妈妈。她住在柏林。"
+        },
+        {
+          "id": "a1-07-family-story-l4",
+          "speaker": "Ben",
+          "de": "Und wer ist das Kind dort?",
+          "zh": "那边的那个孩子是谁？"
+        },
+        {
+          "id": "a1-07-family-story-l5",
+          "speaker": "Anna",
+          "de": "Das ist der Bruder von Lina. Und das ist die Schwester von Max.",
+          "zh": "那是莉娜的弟弟。这是马克斯的妹妹。"
+        },
+        {
+          "id": "a1-07-family-story-l6",
+          "speaker": "Ben",
+          "de": "Hast du auch Freunde hier?",
+          "zh": "你在这里也有朋友吗？"
+        },
+        {
+          "id": "a1-07-family-story-l7",
+          "speaker": "Anna",
+          "de": "Ja! Das ist der Freund aus China und meine Freundin Lea.",
+          "zh": "有啊！这是来自中国的朋友，还有我的好朋友莱娅。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-07-family-story-q1",
+          "promptZh": "Anna 的妈妈住在哪里？",
+          "options": [
+            { "id": "a", "text": "柏林（Berlin）" },
+            { "id": "b", "text": "慕尼黑" },
+            { "id": "c", "text": "汉堡" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-07-family-story-q2",
+          "promptZh": "照片里的小男孩是谁的弟弟？",
+          "options": [
+            { "id": "a", "text": "Lina 的弟弟" },
+            { "id": "b", "text": "Ben 的弟弟" },
+            { "id": "c", "text": "Max 的弟弟" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-07-family-story-q3",
+          "promptZh": "Anna 的女性朋友叫什么名字？",
+          "options": [
+            { "id": "a", "text": "Lea" },
+            { "id": "b", "text": "Frau Lang" },
+            { "id": "c", "text": "Nora" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "Schau mal", "zh": "快看" },
+        { "de": "von", "zh": "……的" },
+        { "de": "aus China", "zh": "来自中国" }
+      ]
+    },
+    {
+      "id": "a1-07-family-podcast",
+      "kind": "podcast",
+      "titleDe": "Familie und Freunde",
+      "titleZh": "家人与朋友",
+      "hookZh": "听 Lina 和 Max 聊各自家里的成员。",
+      "lines": [
+        {
+          "id": "a1-07-family-podcast-l1",
+          "speaker": "Lina",
+          "de": "Max, ist die Familie groß?",
+          "zh": "马克斯，你们家是大房子/大家庭吗？"
+        },
+        {
+          "id": "a1-07-family-podcast-l2",
+          "speaker": "Max",
+          "de": "Ja! Der Vater, die Mutter, eine Schwester und ein Bruder.",
+          "zh": "是的！爸爸、妈妈、一个姐妹和一个兄弟。"
+        },
+        {
+          "id": "a1-07-family-podcast-l3",
+          "speaker": "Lina",
+          "de": "Und hast du ein Kind?",
+          "zh": "那你有孩子吗？"
+        },
+        {
+          "id": "a1-07-family-podcast-l4",
+          "speaker": "Max",
+          "de": "Nein, aber die Schwester hat ein Kind. Es ist sehr nett.",
+          "zh": "没有，但我姐姐有一个孩子。他非常可爱。"
+        },
+        {
+          "id": "a1-07-family-podcast-l5",
+          "speaker": "Lina",
+          "de": "Mein Freund arbeitet hier, und die Freundin von Ben lernt auch Deutsch.",
+          "zh": "我男朋友在这里工作，本的女朋友也在学德语。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-07-family-podcast-q1",
+          "promptZh": "Max 家里谁有一个孩子？",
+          "options": [
+            { "id": "a", "text": "他的姐妹（die Schwester）" },
+            { "id": "b", "text": "Max 自己" },
+            { "id": "c", "text": "他的兄弟" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-07-family-podcast-q2",
+          "promptZh": "Lina 的朋友在这里做什么？",
+          "options": [
+            { "id": "a", "text": "在这里工作" },
+            { "id": "b", "text": "在休假" },
+            { "id": "c", "text": "回中国了" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-07-family-podcast-q3",
+          "promptZh": "谁的女朋友也在学德语？",
+          "options": [
+            { "id": "a", "text": "Ben" },
+            { "id": "b", "text": "Max" },
+            { "id": "c", "text": "Otto" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "die Freundin", "zh": "女性朋友；女朋友" },
+        { "de": "arbeitet", "zh": "工作（第三人称单数）" }
+      ]
+    }
+  ]
+}

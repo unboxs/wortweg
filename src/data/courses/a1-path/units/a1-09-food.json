@@ -1,0 +1,246 @@
+{
+  "id": "a1-09-food",
+  "order": 19,
+  "title": "饮食与饮品",
+  "hook": "学会最常用的食物、饮品以及“吃”和“喝”，点餐买菜都不愁。",
+  "goal": "学完本课，你能说出 6 种常见饮食名词并记住它们的词性，同时学会 essen 和 trinken。",
+  "grammarFocus": "essen（吃）是换音不规则动词：ich esse, du isst, er isst；trinken（喝）则是规则动词。",
+  "tip": "面包 das Brot、水 das Wasser 都是中性；咖啡 der Kaffee、苹果 der Apfel 是阳性；牛奶 die Milch 是阴性。",
+  "recap": "你现在可以谈论每天吃什么、喝什么，并在餐桌和咖啡馆里看懂基础菜单。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "das-brot",
+      "german": "das Brot",
+      "zh": "面包",
+      "sentenceDe": "Das Brot ist frisch.",
+      "sentenceZh": "这面包很新鲜。",
+      "pos": "noun",
+      "gender": "das",
+      "plural": "die Brote",
+      "grammarNote": "中性名词；点一整块面包说 ein Brot"
+    },
+    {
+      "id": "das-wasser",
+      "german": "das Wasser",
+      "zh": "水",
+      "sentenceDe": "Ich trinke gern Wasser.",
+      "sentenceZh": "我喜欢喝水。",
+      "pos": "noun",
+      "gender": "das",
+      "grammarNote": "中性不可数名词；在德国矿泉水常分带气和不带气"
+    },
+    {
+      "id": "der-kaffee",
+      "german": "der Kaffee",
+      "zh": "咖啡",
+      "sentenceDe": "Der Kaffee ist heiß.",
+      "sentenceZh": "这杯咖啡很烫。",
+      "pos": "noun",
+      "gender": "der",
+      "grammarNote": "阳性名词；做宾语（喝咖啡）时变为 einen Kaffee"
+    },
+    {
+      "id": "der-apfel",
+      "german": "der Apfel",
+      "zh": "苹果",
+      "sentenceDe": "Der Apfel ist rot und süß.",
+      "sentenceZh": "这个苹果又红又甜。",
+      "pos": "noun",
+      "gender": "der",
+      "plural": "die Äpfel",
+      "grammarNote": "阳性名词；复数变音为 die Äpfel"
+    },
+    {
+      "id": "die-milch",
+      "german": "die Milch",
+      "zh": "牛奶",
+      "sentenceDe": "Die Milch ist im Kühlschrank.",
+      "sentenceZh": "牛奶在冰箱里。",
+      "pos": "noun",
+      "gender": "die",
+      "grammarNote": "阴性不可数名词；mit Milch 表示加牛奶"
+    },
+    {
+      "id": "das-fleisch",
+      "german": "das Fleisch",
+      "zh": "肉",
+      "sentenceDe": "Das Fleisch schmeckt gut.",
+      "sentenceZh": "这肉味道很好。",
+      "pos": "noun",
+      "gender": "das",
+      "grammarNote": "中性名词；注意 ei 读作 /aɪ/"
+    },
+    {
+      "id": "verb-essen",
+      "german": "essen",
+      "zh": "吃",
+      "sentenceDe": "Wir essen gern zusammen.",
+      "sentenceZh": "我们喜欢一起吃饭。",
+      "pos": "verb",
+      "grammarNote": "不规则变位：du isst, er/sie isst（e 变 i）"
+    },
+    {
+      "id": "verb-trinken",
+      "german": "trinken",
+      "zh": "喝",
+      "sentenceDe": "Sie trinken Tee oder Kaffee.",
+      "sentenceZh": "他们喝茶或咖啡。",
+      "pos": "verb",
+      "grammarNote": "规则变位：ich trinke, du trinkst, er trinkt"
+    }
+  ],
+  "listen": [
+    {
+      "id": "a1-09-food-story",
+      "kind": "story",
+      "titleDe": "Frühstück bei Anna",
+      "titleZh": "安娜家的早餐",
+      "hookZh": "听 Anna 和 Ben 周末早上一起吃早餐时的对话。",
+      "lines": [
+        {
+          "id": "a1-09-food-story-l1",
+          "speaker": "Anna",
+          "de": "Guten Morgen, Ben! Was möchtest du essen?",
+          "zh": "早上好，本！你想吃点什么？"
+        },
+        {
+          "id": "a1-09-food-story-l2",
+          "speaker": "Ben",
+          "de": "Das Brot sieht gut aus! Und ich esse gern einen Apfel.",
+          "zh": "面包看起来真不错！我还想吃个苹果。"
+        },
+        {
+          "id": "a1-09-food-story-l3",
+          "speaker": "Anna",
+          "de": "Hier ist der Apfel. Isst du am Morgen auch das Fleisch?",
+          "zh": "苹果给你。你早上也吃肉吗？"
+        },
+        {
+          "id": "a1-09-food-story-l4",
+          "speaker": "Ben",
+          "de": "Nein, morgens nicht. Aber was können wir trinken?",
+          "zh": "不，早上不吃。那我们喝点什么？"
+        },
+        {
+          "id": "a1-09-food-story-l5",
+          "speaker": "Anna",
+          "de": "Der Kaffee ist fertig! Trinkst du ihn mit die Milch? Nein, mit Milch!",
+          "zh": "咖啡好了！你喝咖啡加牛奶吗？"
+        },
+        {
+          "id": "a1-09-food-story-l6",
+          "speaker": "Ben",
+          "de": "Ja, gern. Und das Wasser nehme ich auch mit.",
+          "zh": "好的，谢谢。那瓶水我也带上。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-09-food-story-q1",
+          "promptZh": "Ben 早上想吃什么？",
+          "options": [
+            { "id": "a", "text": "面包和苹果" },
+            { "id": "b", "text": "只吃肉" },
+            { "id": "c", "text": "蛋糕和汤" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-09-food-story-q2",
+          "promptZh": "Ben 喝咖啡加牛奶吗？",
+          "options": [
+            { "id": "a", "text": "加牛奶（Ja, gern.）" },
+            { "id": "b", "text": "不加牛奶" },
+            { "id": "c", "text": "他不喝咖啡" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-09-food-story-q3",
+          "promptZh": "除了咖啡，Ben 还带上了什么？",
+          "options": [
+            { "id": "a", "text": "水（das Wasser）" },
+            { "id": "b", "text": "肉" },
+            { "id": "c", "text": "果汁" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "das Frühstück", "zh": "早餐" },
+        { "de": "sieht gut aus", "zh": "看起来不错" },
+        { "de": "fertig", "zh": "准备好了" }
+      ]
+    },
+    {
+      "id": "a1-09-food-podcast",
+      "kind": "podcast",
+      "titleDe": "Essen und Trinken",
+      "titleZh": "饮食习惯",
+      "hookZh": "听 Lina 和 Max 在播客里聊各自喜欢的食物和饮品。",
+      "lines": [
+        {
+          "id": "a1-09-food-podcast-l1",
+          "speaker": "Lina",
+          "de": "Max, trinken die Deutschen viel Kaffee?",
+          "zh": "马克斯，德国人咖啡喝得多吗？"
+        },
+        {
+          "id": "a1-09-food-podcast-l2",
+          "speaker": "Max",
+          "de": "Ja! Der Kaffee und das Wasser sind am wichtigsten. Manche trinken die Milch gern.",
+          "zh": "是的！咖啡和水最重要。也有人喜欢喝牛奶。"
+        },
+        {
+          "id": "a1-09-food-podcast-l3",
+          "speaker": "Lina",
+          "de": "Und was essen wir heute Mittag?",
+          "zh": "那我们今天中午吃什么？"
+        },
+        {
+          "id": "a1-09-food-podcast-l4",
+          "speaker": "Max",
+          "de": "Wir haben das Brot, das Fleisch und einen frischen Apfel!",
+          "zh": "我们有面包、肉和一个新鲜苹果！"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-09-food-podcast-q1",
+          "promptZh": "Max 认为哪两样饮品最重要？",
+          "options": [
+            { "id": "a", "text": "咖啡和水" },
+            { "id": "b", "text": "牛奶和茶" },
+            { "id": "c", "text": "苹果汁和可乐" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-09-food-podcast-q2",
+          "promptZh": "他们今天中午有什么吃的？",
+          "options": [
+            { "id": "a", "text": "面包、肉和苹果" },
+            { "id": "b", "text": "只有披萨" },
+            { "id": "c", "text": "蔬菜汤" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-09-food-podcast-q3",
+          "promptZh": "这里提到的 der Apfel 是什么意思？",
+          "options": [
+            { "id": "a", "text": "苹果" },
+            { "id": "b", "text": "面包" },
+            { "id": "c", "text": "牛奶" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "am wichtigsten", "zh": "最重要的" },
+        { "de": "heute Mittag", "zh": "今天中午" }
+      ]
+    }
+  ]
+}

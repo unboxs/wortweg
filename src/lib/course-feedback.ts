@@ -4,6 +4,23 @@ export function mcWrongHint(correct: string, chosen?: string | null): string {
   return msg
 }
 
+const ARTICLE_ZH: Record<string, string> = {
+  der: '阳性 der',
+  die: '阴性 die',
+  das: '中性 das',
+}
+
+export function articleWrongHint(
+  correct: string,
+  bareWord: string,
+  chosen?: string | null,
+): string {
+  const label = ARTICLE_ZH[correct] ?? correct
+  let msg = `不对。「${bareWord}」是${label}名词，应选「${correct}」。`
+  if (chosen && chosen !== correct) msg += `你选的是「${chosen}」。`
+  return msg
+}
+
 function levenshtein(a: string, b: string): number {
   const m = a.length
   const n = b.length

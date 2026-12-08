@@ -1,12 +1,27 @@
-/** A1 课程路径：JSON 课程结构。字段名与课程 JSON 对齐。 */
+/** 课程体系：JSON 课程结构与多课程目录类型。 */
+
+export type CourseId = 'a1-path' | 'phonetics-grammar' | 'a2-daily' | 'b1-bridge'
+
+export type CourseLevel = 'A1' | '基础专项' | 'A2' | 'B1'
+
+export interface CourseSectionDef {
+  id: string
+  title: string
+  subtitle?: string
+  unitIds: string[]
+}
 
 export interface Course {
-  id: 'a1-path'
-  level: 'A1'
-  title: 'A1 日常入门'
+  id: CourseId
+  level: CourseLevel
+  title: string
+  shortTitle?: string
   description: string
   units: string[]
+  sections?: CourseSectionDef[]
 }
+
+export type CourseItemPos = 'noun' | 'verb' | 'adj' | 'adv' | 'pron' | 'phrase' | 'prep' | 'conj'
 
 export interface CourseItem {
   id: string
@@ -14,6 +29,11 @@ export interface CourseItem {
   zh: string
   sentenceDe: string
   sentenceZh: string
+  /** 可选词性与语法元数据，用于词性色标与用法提示 */
+  pos?: CourseItemPos
+  gender?: 'der' | 'die' | 'das'
+  plural?: string
+  grammarNote?: string
 }
 
 export type CourseUnitKind =
@@ -67,6 +87,10 @@ export interface CourseUnit {
   hook: string
   tip: string
   recap: string
+  /** 学习目标（封面导学卡片展示） */
+  goal?: string
+  /** 核心语法/规律锚点（封面及复盘高亮） */
+  grammarFocus?: string
   kind: CourseUnitKind
   items?: CourseItem[]
   sceneId?: string

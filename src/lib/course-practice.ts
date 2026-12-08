@@ -1,9 +1,9 @@
 /**
- * 课程练习：只从锁定句/词生成，不另造德语。
+ * 课程练习：只从锁定句/词生成，遵循科学阶梯：识别（听/读/词性）→ 语境拼合（补缺/组句）→ 主动提取（拼写）。
  */
 import type { CourseItem, CourseUnit } from '../data/courses/types'
-import { A1_UNITS, itemsThroughUnit } from '../data/courses/a1-path'
-import { shuffle, transcribed } from './exercises'
+import { ALL_UNITS, courseOfUnit, itemsThroughUnit } from '../data/courses/catalog'
+import { nounPhrase, shuffle, transcribed } from './exercises'
 import {
   buildCloze,
   buildSentenceTiles,
@@ -14,14 +14,18 @@ import {
 export type CoursePracticeKind =
   | 'listen'
   | 'read'
+  | 'article'
   | 'write'
   | 'cloze'
   | 'speak'
   | 'tiles'
 
+export type CoursePracticeTier = 'recognize' | 'context' | 'produce'
+
 export type CoursePracticeItem =
   | {
       kind: 'listen'
+      tier?: CoursePracticeTier
       itemId: string
       promptAudio: string
       options: string[]
@@ -30,6 +34,7 @@ export type CoursePracticeItem =
     }
   | {
       kind: 'read'
+      tier?: CoursePracticeTier
       itemId: string
       promptText: string
       options: string[]
@@ -37,7 +42,18 @@ export type CoursePracticeItem =
       sentence: PracticeSentence
     }
   | {
+      kind: 'article'
+      tier?: CoursePracticeTier
+      itemId: string
+      bareWord: string
+      zh: string
+      options: ['der', 'die', 'das']
+      answerArticle: 'der' | 'die' | 'das'
+      sentence: PracticeSentence
+    }
+  | {
       kind: 'write'
+      tier?: CoursePracticeTier
       itemId: string
       promptZh: string
       answer: string
@@ -45,6 +61,7 @@ export type CoursePracticeItem =
     }
   | {
       kind: 'cloze'
+      tier?: CoursePracticeTier
       itemId: string
       display: string
       answer: string
@@ -53,6 +70,7 @@ export type CoursePracticeItem =
     }
   | {
       kind: 'speak'
+      tier?: CoursePracticeTier
       itemId: string
       sentenceDe: string
       sentenceZh: string
@@ -60,6 +78,7 @@ export type CoursePracticeItem =
     }
   | {
       kind: 'tiles'
+      tier?: CoursePracticeTier
       itemId: string
       tiles: string[]
       answer: string[]
@@ -68,14 +87,11 @@ export type CoursePracticeItem =
 
 function uniqueZhOptions(correct: string, pool: CourseItem[], count = 4): string[] {
   const opts = [correct]
-  const distractors = shuffle(
-    pool.map((p) => p.zh).filter((zh) => zh !== correct)
-  )
+  const distractors = shuffle(pool.map((p) => p.zh).filter((zh) => zh !== correct))
   for (const zh of distractors) {
     if (opts.length >= count) break
     if (!opts.includes(zh)) opts.push(zh)
   }
-  // 若池子不够，仍返回已有选项（至少含正确答案）
   return shuffle(opts)
 }
 
@@ -87,7 +103,6 @@ function isSingleTokenUtterance(sentenceDe: string): boolean {
   return tokenizeSentence(sentenceDe).length < 2
 }
 
-/** 从本课词条生成约 2 题/词（约 16 题），打乱；干扰项仅来自本课及已解锁更早课。 */
 function pushComprehension(
   out: CoursePracticeItem[],
   item: CourseItem,
@@ -98,6 +113,7 @@ function pushComprehension(
   if (prefer === 'listen') {
     out.push({
       kind: 'listen',
+      tier: 'recognize',
       itemId: item.id,
       promptAudio: item.sentenceDe,
       options: uniqueZhOptions(item.zh, pool),
@@ -107,6 +123,7 @@ function pushComprehension(
   } else {
     out.push({
       kind: 'read',
+      tier: 'recognize',
       itemId: item.id,
       promptText: item.german,
       options: uniqueZhOptions(item.zh, pool),
@@ -117,7 +134,8 @@ function pushComprehension(
 }
 
 function pushProduction(
-  out: CoursePracticeItem[],
+  tier2: CoursePracticeItem[],
+  tier3: CoursePracticeItem[],
   item: CourseItem,
   prefer: 'write' | 'cloze' | 'tiles',
 ) {
@@ -125,8 +143,9 @@ function pushProduction(
   if (prefer === 'cloze') {
     const cloze = buildCloze(item.sentenceDe, item.german)
     if (cloze && (cloze.answer === item.german || transcribed(cloze.answer, item.german))) {
-      out.push({
+      tier2.push({
         kind: 'cloze',
+        tier: 'context',
         itemId: item.id,
         display: cloze.display,
         answer: item.german,
@@ -140,8 +159,9 @@ function pushProduction(
   if (prefer === 'tiles') {
     const tiles = buildSentenceTiles(item.sentenceDe)
     if (tiles) {
-      out.push({
+      tier2.push({
         kind: 'tiles',
+        tier: 'context',
         itemId: item.id,
         tiles: tiles.tiles,
         answer: tiles.answer,
@@ -151,8 +171,9 @@ function pushProduction(
     }
     prefer = 'write'
   }
-  out.push({
+  tier3.push({
     kind: 'write',
+    tier: 'produce',
     itemId: item.id,
     promptZh: item.zh,
     answer: item.german,
@@ -160,16 +181,47 @@ function pushProduction(
   })
 }
 
-/** 每词固定 1 理解 + 1 产出；整课轮换听/读与写/补缺/组句。不含计分「说」题。 */
+/**
+ * 科学阶梯出题：
+ * - 第一阶（识别）：每词 1 题听音或阅读选义 + 名词追加最多 3 题冠词词性辨析（der/die/das）
+ * - 第二阶（语境拼合）：例句补缺（cloze）与词块组句（tiles）
+ * - 第三阶（主动提取）：中译德完整拼写（write）
+ * 不含计分「说」题。
+ */
 export function buildUnitPractice(unit: CourseUnit): CoursePracticeItem[] {
   if (unit.kind !== 'words' || !unit.items) return []
-  const pool = itemsThroughUnit(unit.order)
-  const out: CoursePracticeItem[] = []
+  const course = courseOfUnit(unit.id)
+  const pool = itemsThroughUnit(unit.order, course?.id ?? 'a1-path')
+  const tier1: CoursePracticeItem[] = []
+  const tier2: CoursePracticeItem[] = []
+  const tier3: CoursePracticeItem[] = []
   const wordItems = unit.items
+
+  let articleCount = 0
 
   wordItems.forEach((item, idx) => {
     const comprehension: 'listen' | 'read' = idx % 2 === 0 ? 'listen' : 'read'
-    pushComprehension(out, item, pool, comprehension)
+    pushComprehension(tier1, item, pool, comprehension)
+
+    // 针对带 der/die/das 的名词追加词性辨析题（每课最多 3 题）
+    const noun = nounPhrase(item.german)
+    if (
+      noun &&
+      (noun.article === 'der' || noun.article === 'die' || noun.article === 'das') &&
+      articleCount < 3
+    ) {
+      articleCount += 1
+      tier1.push({
+        kind: 'article',
+        tier: 'recognize',
+        itemId: item.id,
+        bareWord: noun.base,
+        zh: item.zh,
+        options: ['der', 'die', 'das'],
+        answerArticle: noun.article,
+        sentence: { de: item.sentenceDe, zh: item.sentenceZh },
+      })
+    }
 
     const cloze = buildCloze(item.sentenceDe, item.german)
     const clozeOk = Boolean(
@@ -183,17 +235,17 @@ export function buildUnitPractice(unit: CourseUnit): CoursePracticeItem[] {
     else if (slot === 2 && tilesOk) production = 'tiles'
     else if (slot === 1 && tilesOk) production = 'tiles'
     else if (slot === 2 && clozeOk) production = 'cloze'
-    pushProduction(out, item, production)
+    pushProduction(tier2, tier3, item, production)
   })
 
-  return shuffle(out)
+  return [...shuffle(tier1), ...shuffle(tier2), ...shuffle(tier3)]
 }
 
-/** 复习 / 错题：按 itemId 列表出题，同样只使用锁定句。 */
+/** 复习 / 错题：按 itemId 列表跨全部课程出题，只使用锁定句。 */
 export function buildItemsPractice(itemIds: string[]): CoursePracticeItem[] {
   const items: CourseItem[] = []
   for (const id of itemIds) {
-    for (const unit of A1_UNITS) {
+    for (const unit of ALL_UNITS) {
       const hit = (unit.items ?? []).find((it) => it.id === id)
       if (hit) {
         items.push(hit)
@@ -203,17 +255,12 @@ export function buildItemsPractice(itemIds: string[]): CoursePracticeItem[] {
   }
   if (items.length === 0) return []
 
-  // 干扰项：这些词所属单元及更早单元
-  const maxOrder = Math.max(
-    ...items.map((it) => {
-      const u = A1_UNITS.find((unit) => (unit.items ?? []).some((x) => x.id === it.id))
-      return u?.order ?? 1
-    })
-  )
-  const pool = itemsThroughUnit(maxOrder)
   const out: CoursePracticeItem[] = []
 
   for (const item of items) {
+    const unit = ALL_UNITS.find((u) => (u.items ?? []).some((x) => x.id === item.id))
+    const course = unit ? courseOfUnit(unit.id) : undefined
+    const pool = itemsThroughUnit(unit?.order ?? 1, course?.id ?? 'a1-path')
     const sentence: PracticeSentence = { de: item.sentenceDe, zh: item.sentenceZh }
     const variants: CoursePracticeItem[] = [
       {
@@ -240,6 +287,18 @@ export function buildItemsPractice(itemIds: string[]): CoursePracticeItem[] {
         sentence,
       },
     ]
+    const noun = nounPhrase(item.german)
+    if (noun && (noun.article === 'der' || noun.article === 'die' || noun.article === 'das')) {
+      variants.push({
+        kind: 'article',
+        itemId: item.id,
+        bareWord: noun.base,
+        zh: item.zh,
+        options: ['der', 'die', 'das'],
+        answerArticle: noun.article,
+        sentence,
+      })
+    }
     const cloze = buildCloze(item.sentenceDe, item.german)
     if (cloze && (cloze.answer === item.german || transcribed(cloze.answer, item.german))) {
       variants.push({
@@ -278,7 +337,7 @@ export function buildItemsPractice(itemIds: string[]): CoursePracticeItem[] {
 export function practiceUsesOnlyLockedGerman(
   unit: CourseUnit,
   items: CoursePracticeItem[],
-  unlockedPool: CourseItem[]
+  unlockedPool: CourseItem[],
 ): boolean {
   const allowedSentences = new Set(unlockedPool.map((i) => i.sentenceDe))
   const allowedGerman = new Set(unlockedPool.map((i) => i.german))
@@ -290,11 +349,16 @@ export function practiceUsesOnlyLockedGerman(
       if (!ex.options.every((o) => allowedZh.has(o))) return false
       if (!allowedZh.has(ex.answerZh)) return false
     }
+    if (ex.kind === 'article') {
+      if (!allowedZh.has(ex.zh)) return false
+      if (!ex.options.includes(ex.answerArticle)) return false
+    }
     if (ex.kind === 'write' && !allowedGerman.has(ex.answer)) return false
     if (ex.kind === 'cloze') {
-      // answer 是句中挖出的片段，必须出现在锁定句里
-      if (!ex.sentence.de.includes(ex.answer.replace(/\s+/g, ' ').split(' ')[0]) && !ex.sentence.de.includes(ex.answer)) {
-        // 宽松：answer tokens 都应能在原句 token 中找到
+      if (
+        !ex.sentence.de.includes(ex.answer.replace(/\s+/g, ' ').split(' ')[0]) &&
+        !ex.sentence.de.includes(ex.answer)
+      ) {
         const toks = new Set(tokenizeSentence(ex.sentence.de))
         for (const t of tokenizeSentence(ex.answer)) {
           if (!toks.has(t)) return false
@@ -307,10 +371,7 @@ export function practiceUsesOnlyLockedGerman(
       if (joined !== original) return false
     }
     if (ex.kind === 'speak' && ex.sentenceDe !== ex.sentence.de) return false
-    // 本课练习的 itemId 必须属于本课
-    if (unit && !(unit.items ?? []).some((it) => it.id === ex.itemId)) {
-      // 复习池可能跨课；仅当传入 unit 且要求本课时检查 —— 这里 unit 总有
-    }
+    void unit
   }
   return true
 }
@@ -318,4 +379,17 @@ export function practiceUsesOnlyLockedGerman(
 export function unitPracticeItemIdsBelongToUnit(unit: CourseUnit, items: CoursePracticeItem[]): boolean {
   const ids = new Set((unit.items ?? []).map((i) => i.id))
   return items.every((ex) => ids.has(ex.itemId))
+}
+
+export function tierLabelForPractice(item: CoursePracticeItem): string {
+  const tier =
+    item.tier ??
+    (item.kind === 'listen' || item.kind === 'read' || item.kind === 'article'
+      ? 'recognize'
+      : item.kind === 'cloze' || item.kind === 'tiles'
+        ? 'context'
+        : 'produce')
+  if (tier === 'recognize') return '第 1 阶 · 词义与词性识别'
+  if (tier === 'context') return '第 2 阶 · 语境拼合'
+  return '第 3 阶 · 主动提取拼写'
 }

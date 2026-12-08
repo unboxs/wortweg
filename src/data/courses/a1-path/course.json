@@ -2,7 +2,8 @@
   "id": "a1-path",
   "level": "A1",
   "title": "A1 日常入门",
-  "description": "从打招呼开始，按顺序完成每一课。词句、生活场景、听写和练习都在这条课程里；系统会复习你学过的内容，并记下错题让你巩固。",
+  "shortTitle": "A1 入门",
+  "description": "从零基础打招呼到独立点餐购物与安排一周日程：24 课循序渐进，涵盖词句、语法规律、听力故事、情景对话与提取训练。",
   "units": [
     "a1-01-greetings",
     "a1-02-courtesy",
@@ -18,6 +19,65 @@
     "a1-practice-sentences",
     "a1-scene-cafe",
     "a1-scene-bakery",
-    "a1-scene-bus"
+    "a1-scene-bus",
+    "a1-07-family",
+    "a1-08-verbs",
+    "a1-scene-supermarket",
+    "a1-09-food",
+    "a1-10-modals",
+    "a1-11-home",
+    "a1-scene-restaurant",
+    "a1-12-weekdays",
+    "a1-practice-review"
+  ],
+  "sections": [
+    {
+      "id": "stop-1",
+      "title": "第 1 站 · 见面打招呼",
+      "unitIds": ["a1-01-greetings", "a1-02-courtesy", "a1-scene-greeting"]
+    },
+    {
+      "id": "stop-2",
+      "title": "第 2 站 · 把话说清楚",
+      "unitIds": [
+        "a1-03-pronouns",
+        "a1-04-questions",
+        "a1-scene-directions",
+        "a1-05-particles",
+        "a1-06-time"
+      ]
+    },
+    {
+      "id": "stop-3",
+      "title": "第 3 站 · 基本功",
+      "unitIds": [
+        "a1-skill-spell",
+        "a1-skill-numbers",
+        "a1-practice-match",
+        "a1-practice-sentences"
+      ]
+    },
+    {
+      "id": "stop-4",
+      "title": "第 4 站 · 出门办事",
+      "unitIds": ["a1-scene-cafe", "a1-scene-bakery", "a1-scene-bus"]
+    },
+    {
+      "id": "stop-5",
+      "title": "第 5 站 · 家人与核心动词",
+      "unitIds": ["a1-07-family", "a1-08-verbs", "a1-scene-supermarket"]
+    },
+    {
+      "id": "stop-6",
+      "title": "第 6 站 · 饮食、居家与情态表达",
+      "unitIds": [
+        "a1-09-food",
+        "a1-10-modals",
+        "a1-11-home",
+        "a1-scene-restaurant",
+        "a1-12-weekdays",
+        "a1-practice-review"
+      ]
+    }
   ]
 }

@@ -1,0 +1,239 @@
+{
+  "id": "a1-12-weekdays",
+  "order": 23,
+  "title": "星期、周末与去向",
+  "hook": "学会一周的时间和最常用的居家/外出地点短语，约见面、排日程一听就懂。",
+  "goal": "学完本课，你能说出核心星期几、周末、小时以及“在家/回家”的正确介词搭配。",
+  "grammarFocus": "星期与一天时段全部是阳性 der（der Montag, der Morgen），搭配时间介词用 am（am Montag）；注意静态“在家”用 zu Hause，动态“回家”用 nach Hause！",
+  "tip": "所有星期名词均以 -tag 结尾（除了 Mittwoch），且全部是阳性 der！",
+  "recap": "你现在可以约定星期几见面、说明几小时后到，并分清 zu Hause 与 nach Hause。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "der-montag",
+      "german": "der Montag",
+      "zh": "星期一",
+      "sentenceDe": "Am Montag beginnt der Kurs.",
+      "sentenceZh": "课程在星期一开始。",
+      "pos": "noun",
+      "gender": "der",
+      "grammarNote": "星期都是阳性 der；表示“在周一”用 am Montag"
+    },
+    {
+      "id": "der-mittwoch",
+      "german": "der Mittwoch",
+      "zh": "星期三",
+      "sentenceDe": "Am Mittwoch habe ich Zeit.",
+      "sentenceZh": "我星期三有空。",
+      "pos": "noun",
+      "gender": "der",
+      "grammarNote": "意为“一周的正中间”（Mitte + Woche）"
+    },
+    {
+      "id": "der-freitag",
+      "german": "der Freitag",
+      "zh": "星期五",
+      "sentenceDe": "Am Freitag arbeiten wir kurz.",
+      "sentenceZh": "星期五我们工作时间较短。",
+      "pos": "noun",
+      "gender": "der",
+      "grammarNote": "阳性；am Freitagabend 表示在周五晚上"
+    },
+    {
+      "id": "das-wochenende",
+      "german": "das Wochenende",
+      "zh": "周末",
+      "sentenceDe": "Das Wochenende ist ruhig.",
+      "sentenceZh": "这个周末很安静。",
+      "pos": "noun",
+      "gender": "das",
+      "grammarNote": "中性名词；“在周末”说 am Wochenende"
+    },
+    {
+      "id": "die-woche",
+      "german": "die Woche",
+      "zh": "周；星期",
+      "sentenceDe": "Die Woche hat sieben Tage.",
+      "sentenceZh": "一周有七天。",
+      "pos": "noun",
+      "gender": "die",
+      "plural": "die Wochen",
+      "grammarNote": "阴性名词；nächste Woche 表示下周"
+    },
+    {
+      "id": "die-uhr",
+      "german": "die Uhr",
+      "zh": "钟表；点钟",
+      "sentenceDe": "Es ist acht Uhr.",
+      "sentenceZh": "现在是八点钟。",
+      "pos": "noun",
+      "gender": "die",
+      "plural": "die Uhren",
+      "grammarNote": "阴性名词；报整点时单数 Uhr 不加 -en"
+    },
+    {
+      "id": "zu-hause",
+      "german": "zu Hause",
+      "zh": "在家（静态位置）",
+      "sentenceDe": "Ich bleibe heute zu Hause.",
+      "sentenceZh": "我今天待在家里。",
+      "pos": "phrase",
+      "grammarNote": "表示“在家里（静止）”用 zu Hause"
+    },
+    {
+      "id": "nach-hause",
+      "german": "nach Hause",
+      "zh": "回家（方向去向）",
+      "sentenceDe": "Wir gehen jetzt nach Hause.",
+      "sentenceZh": "我们现在回家。",
+      "pos": "phrase",
+      "grammarNote": "表示“往家里走/回去（移动）”用 nach Hause"
+    }
+  ],
+  "listen": [
+    {
+      "id": "a1-12-weekdays-story",
+      "kind": "story",
+      "titleDe": "Die neue Woche",
+      "titleZh": "新的一周",
+      "hookZh": "听 Anna 和 Ben 安排从周一到周末的日程。",
+      "lines": [
+        {
+          "id": "a1-12-weekdays-story-l1",
+          "speaker": "Anna",
+          "de": "Die Woche beginnt! Was machst du, Ben?",
+          "zh": "新的一周开始了！本，你这周打算做什么？"
+        },
+        {
+          "id": "a1-12-weekdays-story-l2",
+          "speaker": "Ben",
+          "de": "Der Montag ist voll. Ich arbeite bis sechs Uhr.",
+          "zh": "星期一排得很满。我要工作到六点。"
+        },
+        {
+          "id": "a1-12-weekdays-story-l3",
+          "speaker": "Anna",
+          "de": "Und der Mittwoch?",
+          "zh": "那星期三呢？"
+        },
+        {
+          "id": "a1-12-weekdays-story-l4",
+          "speaker": "Ben",
+          "de": "Am Mittwoch gehe ich früh nach Hause und bleibe zu Hause.",
+          "zh": "星期三我早点回家，待在家里。"
+        },
+        {
+          "id": "a1-12-weekdays-story-l5",
+          "speaker": "Anna",
+          "de": "Der Freitag passt mir gut! Wollen wir für das Wochenende etwas planen? Wie spät ist es auf die Uhr? Schon neun Uhr!",
+          "zh": "星期五我很合适！我们为周末计划点什么吧？现在几点了？已经九点了！"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-12-weekdays-story-q1",
+          "promptZh": "Ben 星期一要工作到几点？",
+          "options": [
+            { "id": "a", "text": "六点（sechs Uhr）" },
+            { "id": "b", "text": "八点" },
+            { "id": "c", "text": "五点" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-12-weekdays-story-q2",
+          "promptZh": "Ben 星期三打算做什么？",
+          "options": [
+            { "id": "a", "text": "早点回家并待在家里" },
+            { "id": "b", "text": "去咖啡馆加班" },
+            { "id": "c", "text": "去坐火车" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-12-weekdays-story-q3",
+          "promptZh": "他们打算哪天见面并聊周末计划？",
+          "options": [
+            { "id": "a", "text": "星期五（der Freitag）" },
+            { "id": "b", "text": "星期一" },
+            { "id": "c", "text": "星期三" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "beginnt", "zh": "开始" },
+        { "de": "Wie spät ist es?", "zh": "现在几点了？" }
+      ]
+    },
+    {
+      "id": "a1-12-weekdays-podcast",
+      "kind": "podcast",
+      "titleDe": "Endlich Wochenende",
+      "titleZh": "终于到周末了",
+      "hookZh": "听 Lina 和 Max 在播客里对比工作日和周末。",
+      "lines": [
+        {
+          "id": "a1-12-weekdays-podcast-l1",
+          "speaker": "Lina",
+          "de": "Max, die Woche hat sieben Tage. Welcher Tag ist dein Lieblingstag?",
+          "zh": "马克斯，一周有七天。你最喜欢哪一天？"
+        },
+        {
+          "id": "a1-12-weekdays-podcast-l2",
+          "speaker": "Max",
+          "de": "Natürlich der Freitag! Um fünf Uhr schaue ich auf die Uhr und fahre nach Hause.",
+          "zh": "当然是星期五！五点钟我看一眼表就回家。"
+        },
+        {
+          "id": "a1-12-weekdays-podcast-l3",
+          "speaker": "Lina",
+          "de": "Und der Montag und der Mittwoch?",
+          "zh": "那星期一和星期三呢？"
+        },
+        {
+          "id": "a1-12-weekdays-podcast-l4",
+          "speaker": "Max",
+          "de": "Da arbeite ich viel. Aber das Wochenende bin ich gern zu Hause.",
+          "zh": "那两天工作很多。但周末我喜欢待在家里。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-12-weekdays-podcast-q1",
+          "promptZh": "Max 最喜欢一周里的哪一天？",
+          "options": [
+            { "id": "a", "text": "星期五（der Freitag）" },
+            { "id": "b", "text": "星期一" },
+            { "id": "c", "text": "星期三" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-12-weekdays-podcast-q2",
+          "promptZh": "Max 星期五几点看表回家？",
+          "options": [
+            { "id": "a", "text": "五点（um fünf Uhr）" },
+            { "id": "b", "text": "八点" },
+            { "id": "c", "text": "六点" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-12-weekdays-podcast-q3",
+          "promptZh": "周末 Max 喜欢待在哪里？",
+          "options": [
+            { "id": "a", "text": "待在家里（zu Hause）" },
+            { "id": "b", "text": "待在办公室" },
+            { "id": "c", "text": "待在餐厅" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "der Lieblingstag", "zh": "最喜欢的一天" },
+        { "de": "schaue auf", "zh": "看向" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": "a1-08-verbs",
+  "order": 17,
+  "title": "日常核心动词",
+  "hook": "光有代词和名词还不够，掌握 8 个最高频动词就能说出完整句子。",
+  "goal": "学完本课，你能用最常用的 8 个动词造出“我住在哪里、我在学什么、我从哪里来”等完整表达。",
+  "grammarFocus": "德语动词原形常以 -en 结尾；现在时根据主语变位：ich 词尾 -e，du -st，er/sie/es -t，wir/Sie -en；陈述句动词永远在第二位（V2）。",
+  "tip": "sein（是）和 haben（有）是不规则高频动词：ich bin / du bist / er ist；ich habe / du hast / er hat。",
+  "recap": "你已经掌握了日常表达最核心的动词骨架，可以自由组合完整陈述句。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "verb-sein",
+      "german": "sein",
+      "zh": "是",
+      "sentenceDe": "Wir sind Studenten.",
+      "sentenceZh": "我们是大学生。",
+      "pos": "verb",
+      "grammarNote": "不规则变位：ich bin, du bist, er ist, wir sind"
+    },
+    {
+      "id": "verb-haben",
+      "german": "haben",
+      "zh": "有",
+      "sentenceDe": "Ich habe heute Zeit.",
+      "sentenceZh": "我今天有时间。",
+      "pos": "verb",
+      "grammarNote": "核心变位：ich habe, du hast, er hat"
+    },
+    {
+      "id": "verb-heissen",
+      "german": "heißen",
+      "zh": "名叫",
+      "sentenceDe": "Wie heißen Sie?",
+      "sentenceZh": "您叫什么名字？",
+      "pos": "verb",
+      "grammarNote": "ß 后加 t：du heißt（不额外加 s）"
+    },
+    {
+      "id": "verb-wohnen",
+      "german": "wohnen",
+      "zh": "居住",
+      "sentenceDe": "Ich wohne in München.",
+      "sentenceZh": "我住在慕尼黑。",
+      "pos": "verb",
+      "grammarNote": "规则动词：ich wohne, du wohnst, er wohnt"
+    },
+    {
+      "id": "verb-kommen",
+      "german": "kommen",
+      "zh": "来",
+      "sentenceDe": "Er kommt aus Deutschland.",
+      "sentenceZh": "他来自德国。",
+      "pos": "verb",
+      "grammarNote": "常与 aus 连用表示籍贯：kommen aus"
+    },
+    {
+      "id": "verb-gehen",
+      "german": "gehen",
+      "zh": "走；去",
+      "sentenceDe": "Wir gehen nach Hause.",
+      "sentenceZh": "我们回家。",
+      "pos": "verb",
+      "grammarNote": "规则变位：ich gehe, du gehst, er geht"
+    },
+    {
+      "id": "verb-lernen",
+      "german": "lernen",
+      "zh": "学习",
+      "sentenceDe": "Anna lernt jeden Tag Deutsch.",
+      "sentenceZh": "安娜每天学德语。",
+      "pos": "verb",
+      "grammarNote": "动词必须放在陈述句第 2 位置"
+    },
+    {
+      "id": "verb-arbeiten",
+      "german": "arbeiten",
+      "zh": "工作",
+      "sentenceDe": "Mein Bruder arbeitet viel.",
+      "sentenceZh": "我兄弟工作很多。",
+      "pos": "verb",
+      "grammarNote": "词干以 -t 结尾，du arbeitest / er arbeitet 中间加 -e-"
+    }
+  ],
+  "listen": [
+    {
+      "id": "a1-08-verbs-story",
+      "kind": "story",
+      "titleDe": "Wo wohnst du?",
+      "titleZh": "你住在哪里？",
+      "hookZh": "听 Anna 和新同学聊各自从哪里来、住在哪里、工作和学习什么。",
+      "lines": [
+        {
+          "id": "a1-08-verbs-story-l1",
+          "speaker": "Anna",
+          "de": "Hallo! Wie ist dein Name?",
+          "zh": "你好！你叫什么名字？"
+        },
+        {
+          "id": "a1-08-verbs-story-l2",
+          "speaker": "Ben",
+          "de": "Ich will heißen? Nein, wir müssen heißen sagen: Ich heiße Ben!",
+          "zh": "（口误练习）对，用 heißen：我叫本！"
+        },
+        {
+          "id": "a1-08-verbs-story-l3",
+          "speaker": "Anna",
+          "de": "Super! Woher willst du kommen? Oh, ich meine: Woher kommst du?",
+          "zh": "棒！你从哪里来？"
+        },
+        {
+          "id": "a1-08-verbs-story-l4",
+          "speaker": "Ben",
+          "de": "Ich komme aus Wien, aber jetzt wohne ich hier. Und wir sind Nachbarn!",
+          "zh": "我来自维也纳，但现在住在这里。而且我们是邻居！"
+        },
+        {
+          "id": "a1-08-verbs-story-l5",
+          "speaker": "Anna",
+          "de": "Toll! Ich muss jetzt arbeiten, aber morgen lernen wir zusammen.",
+          "zh": "太好了！我现在得去工作了，明天我们一起学习。"
+        },
+        {
+          "id": "a1-08-verbs-story-l6",
+          "speaker": "Ben",
+          "de": "Gut! Wir gehen zusammen in den Kurs. Ich habe ein Buch.",
+          "zh": "好！我们一起去上课。我有一本书。"
+        },
+        {
+          "id": "a1-08-verbs-story-l7",
+          "speaker": "旁白",
+          "de": "Beide wollen sein und haben, wohnen und arbeiten gut verstehen.",
+          "zh": "两人都想把 sein、haben、wohnen 和 arbeiten 掌握扎实。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-08-verbs-story-q1",
+          "promptZh": "Ben 来自哪里？",
+          "options": [
+            { "id": "a", "text": "维也纳（Wien）" },
+            { "id": "b", "text": "慕尼黑" },
+            { "id": "c", "text": "柏林" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-08-verbs-story-q2",
+          "promptZh": "Anna 现在要做什么？",
+          "options": [
+            { "id": "a", "text": "去工作（arbeiten）" },
+            { "id": "b", "text": "回家睡觉" },
+            { "id": "c", "text": "去面包店" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-08-verbs-story-q3",
+          "promptZh": "他们明天计划做什么？",
+          "options": [
+            { "id": "a", "text": "一起学习、一起去上课" },
+            { "id": "b", "text": "去医院" },
+            { "id": "c", "text": "去超市" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "aus Wien", "zh": "来自维也纳" },
+        { "de": "Nachbarn", "zh": "邻居（复数）" },
+        { "de": "zusammen", "zh": "一起" }
+      ]
+    },
+    {
+      "id": "a1-08-verbs-podcast",
+      "kind": "podcast",
+      "titleDe": "Ein Tag in Berlin",
+      "titleZh": "柏林的一天",
+      "hookZh": "听 Lina 和 Max 用核心动词讲述自己的日常。",
+      "lines": [
+        {
+          "id": "a1-08-verbs-podcast-l1",
+          "speaker": "Lina",
+          "de": "Hallo! Wir sind heute im Studio. Max, wo wohnen Sie oder wohnst du?",
+          "zh": "你好！今天我们在播音室。马克斯，你住在哪里？"
+        },
+        {
+          "id": "a1-08-verbs-podcast-l2",
+          "speaker": "Max",
+          "de": "Ich wohne in Berlin. Und ich muss am Morgen arbeiten und am Abend lernen.",
+          "zh": "我住在柏林。我早上工作，晚上学习。"
+        },
+        {
+          "id": "a1-08-verbs-podcast-l3",
+          "speaker": "Lina",
+          "de": "Und wir haben viele Freunde. Wann gehen wir zum Café?",
+          "zh": "我们有很多朋友。我们什么时候去咖啡馆？"
+        },
+        {
+          "id": "a1-08-verbs-podcast-l4",
+          "speaker": "Max",
+          "de": "Um vier Uhr! Anna und Ben kommen auch.",
+          "zh": "四点钟！安娜和本也来。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-08-verbs-podcast-q1",
+          "promptZh": "Max 晚上做什么？",
+          "options": [
+            { "id": "a", "text": "学习（lernen）" },
+            { "id": "b", "text": "工作" },
+            { "id": "c", "text": "坐公交车" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-08-verbs-podcast-q2",
+          "promptZh": "他们几点去咖啡馆？",
+          "options": [
+            { "id": "a", "text": "四点钟（um vier Uhr）" },
+            { "id": "b", "text": "五点钟" },
+            { "id": "c", "text": "早上八点" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-08-verbs-podcast-q3",
+          "promptZh": "除了 Lina 和 Max，还有谁会来？",
+          "options": [
+            { "id": "a", "text": "Anna 和 Ben" },
+            { "id": "b", "text": "只有 Frau Lang" },
+            { "id": "c", "text": "没有人" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "im Studio", "zh": "在播音室" },
+        { "de": "um vier Uhr", "zh": "在四点钟" }
+      ]
+    }
+  ]
+}

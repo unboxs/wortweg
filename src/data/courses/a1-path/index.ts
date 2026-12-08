@@ -23,6 +23,15 @@ import unitPracticeSentences from './units/a1-practice-sentences.json'
 import unitSceneCafe from './units/a1-scene-cafe.json'
 import unitSceneBakery from './units/a1-scene-bakery.json'
 import unitSceneBus from './units/a1-scene-bus.json'
+import unit07 from './units/a1-07-family.json'
+import unit08 from './units/a1-08-verbs.json'
+import unitSceneSupermarket from './units/a1-scene-supermarket.json'
+import unit09 from './units/a1-09-food.json'
+import unit10 from './units/a1-10-modals.json'
+import unit11 from './units/a1-11-home.json'
+import unitSceneRestaurant from './units/a1-scene-restaurant.json'
+import unit12 from './units/a1-12-weekdays.json'
+import unitPracticeReview from './units/a1-practice-review.json'
 
 const UNIT_FILES: CourseUnit[] = [
   unit01 as CourseUnit,
@@ -40,9 +49,26 @@ const UNIT_FILES: CourseUnit[] = [
   unitSceneCafe as CourseUnit,
   unitSceneBakery as CourseUnit,
   unitSceneBus as CourseUnit,
+  unit07 as CourseUnit,
+  unit08 as CourseUnit,
+  unitSceneSupermarket as CourseUnit,
+  unit09 as CourseUnit,
+  unit10 as CourseUnit,
+  unit11 as CourseUnit,
+  unitSceneRestaurant as CourseUnit,
+  unit12 as CourseUnit,
+  unitPracticeReview as CourseUnit,
 ]
 
-const SCENE_IDS = new Set(['greeting', 'directions', 'cafe', 'bakery', 'bus'])
+const SCENE_IDS = new Set([
+  'greeting',
+  'directions',
+  'cafe',
+  'bakery',
+  'bus',
+  'supermarket',
+  'restaurant',
+])
 const KINDS = new Set<CourseUnitKind>([
   'words',
   'scene',
@@ -82,8 +108,8 @@ export const A1_COURSE: Course = courseMeta as Course
 if (A1_COURSE.id !== 'a1-path' || A1_COURSE.title !== 'A1 日常入门') {
   throw new Error('课程元数据被改动')
 }
-if (A1_COURSE.units.length !== 15) {
-  throw new Error('课程单元数量必须为 15')
+if (A1_COURSE.units.length !== 24) {
+  throw new Error('A1 课程单元数量必须为 24')
 }
 
 const byId = new Map<string, CourseUnit>()

@@ -1,47 +1,15 @@
-import type { CourseUnit } from '../data/courses/types'
+import type { CourseId, CourseUnit } from '../data/courses/types'
+import { courseById } from '../data/courses/catalog'
 
-/** Percent of trail width; negative = left of center. Locked sequence (15 nodes). */
+/** Percent of trail width; negative = left of center. Repeating 24-node winding wave. */
 export const COURSE_PATH_OFFSETS = [
   -8, -32, 20, -22, 34, -4, 28, -30, 12, -26, 30, -14, 24, -28, 0,
+  26, -24, 18, -32, 14, -18, 30, -22, 0,
 ] as const
 
-export const COURSE_PATH_SECTIONS: ReadonlyArray<{
-  id: string
-  title: string
-  unitIds: readonly string[]
-}> = [
-  {
-    id: 'stop-1',
-    title: '第 1 站 · 见面打招呼',
-    unitIds: ['a1-01-greetings', 'a1-02-courtesy', 'a1-scene-greeting'],
-  },
-  {
-    id: 'stop-2',
-    title: '第 2 站 · 把话说清楚',
-    unitIds: [
-      'a1-03-pronouns',
-      'a1-04-questions',
-      'a1-scene-directions',
-      'a1-05-particles',
-      'a1-06-time',
-    ],
-  },
-  {
-    id: 'stop-3',
-    title: '第 3 站 · 基本功',
-    unitIds: [
-      'a1-skill-spell',
-      'a1-skill-numbers',
-      'a1-practice-match',
-      'a1-practice-sentences',
-    ],
-  },
-  {
-    id: 'stop-4',
-    title: '第 4 站 · 出门办事',
-    unitIds: ['a1-scene-cafe', 'a1-scene-bakery', 'a1-scene-bus'],
-  },
-]
+export function offsetForIndex(index: number): number {
+  return COURSE_PATH_OFFSETS[index % COURSE_PATH_OFFSETS.length] ?? 0
+}
 
 export type CoursePathNodeState = 'locked' | 'current' | 'completed'
 
@@ -51,7 +19,7 @@ export interface CoursePathNode {
   title: string
   state: CoursePathNodeState
   midProgress: boolean
-  /** Locked horizontal offset (% of trail width from center). */
+  /** Horizontal offset (% of trail width from center). */
   offsetPercent: number
   orderIndex: number
 }
@@ -78,10 +46,16 @@ export function buildCoursePathNodes(input: {
     const unlocked = input.isUnlocked(unit.id)
     let state: CoursePathNodeState
     if (completed) state = 'completed'
-    else if (unlocked && input.currentUnitId === unit.id) state = 'current'
-    else state = 'locked'
+    else if (unlocked && (input.currentUnitId === unit.id || input.currentUnitId === null)) {
+      state = 'current'
+    } else if (unlocked) {
+      // Unlocked via 自由选课 mode — clickable without lock!
+      state = 'current'
+    } else {
+      state = 'locked'
+    }
 
-    const offsetPercent = COURSE_PATH_OFFSETS[i] ?? 0
+    const offsetPercent = offsetForIndex(i)
 
     return {
       unit,
@@ -97,9 +71,20 @@ export function buildCoursePathNodes(input: {
   })
 }
 
-export function buildCoursePathSections(nodes: CoursePathNode[]): CoursePathSectionView[] {
+export function buildCoursePathSections(
+  nodes: CoursePathNode[],
+  courseId: CourseId = 'a1-path',
+): CoursePathSectionView[] {
+  const course = courseById(courseId)
+  const sections = course.sections ?? [
+    {
+      id: `${course.id}-all`,
+      title: course.title,
+      unitIds: course.units,
+    },
+  ]
   const byId = new Map(nodes.map((n) => [n.unit.id, n]))
-  return COURSE_PATH_SECTIONS.map((section) => {
+  return sections.map((section) => {
     const sectionNodes = section.unitIds
       .map((id) => byId.get(id))
       .filter((n): n is CoursePathNode => !!n)
@@ -152,7 +137,6 @@ export function snakePathThroughCenters(points: Array<{ x: number; y: number }>)
   }
   return d
 }
-
 
 /** Circle-center of a `.course-path-node` in the trail's local coordinates. */
 export function nodeCenterInTrail(

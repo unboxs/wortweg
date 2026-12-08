@@ -1,9 +1,16 @@
 /**
- * 课程进度：顺序解锁、SRS 盒子、错题本。
+ * 课程进度：多课程支持、顺序/自由解锁、Leitner SRS 盒子、错题本。
  * 使用独立 localStorage 键，不改 wortweg-storage。
  */
-import type { CourseBox } from '../data/courses/types'
-import { A1_COURSE, A1_UNITS, findItemRef, findListenRef } from '../data/courses/a1-path'
+import type { CourseBox, CourseId } from '../data/courses/types'
+import {
+  ALL_UNITS,
+  COURSES,
+  courseById,
+  courseOfUnit,
+  findItemRef,
+  findListenRef,
+} from '../data/courses/catalog'
 
 export const COURSE_PROGRESS_KEY = 'wortweg-course-progress'
 
@@ -41,7 +48,11 @@ export interface CourseWordsInProgress {
 export interface CourseProgressState {
   version: 1
   courseId: 'a1-path'
-  /** 已完成练习的单元 id（按完成顺序） */
+  /** 当前选中的课程标签 */
+  activeCourseId?: CourseId
+  /** 是否允许自由选课（有基础者跳过前置顺序限制） */
+  unlockAll?: boolean
+  /** 已完成练习的单元 id（跨课程共享，按完成顺序） */
   completedUnitIds: string[]
   items: Record<string, CourseItemProgress>
   errors: CourseErrorEntry[]
@@ -59,16 +70,43 @@ const BOX_INTERVAL_MS: Record<CourseBox, number> = {
   4: 14 * 24 * 60 * 60 * 1000,
 }
 
+const VALID_COURSE_IDS = new Set<CourseId>(COURSES.map((c) => c.id))
+
 export function emptyProgress(now = Date.now()): CourseProgressState {
   return {
     version: 1,
     courseId: 'a1-path',
+    activeCourseId: 'a1-path',
+    unlockAll: false,
     completedUnitIds: [],
     items: {},
     errors: [],
     inProgress: null,
     updatedAt: now,
   }
+}
+
+export function activeCourseIdOf(state: CourseProgressState): CourseId {
+  if (state.activeCourseId && VALID_COURSE_IDS.has(state.activeCourseId)) {
+    return state.activeCourseId
+  }
+  return 'a1-path'
+}
+
+export function setActiveCourse(
+  state: CourseProgressState,
+  courseId: CourseId,
+  now = Date.now(),
+): CourseProgressState {
+  return { ...state, activeCourseId: courseId, updatedAt: now }
+}
+
+export function setUnlockAll(
+  state: CourseProgressState,
+  unlockAll: boolean,
+  now = Date.now(),
+): CourseProgressState {
+  return { ...state, unlockAll, updatedAt: now }
 }
 
 export function loadCourseProgress(): CourseProgressState {
@@ -84,7 +122,11 @@ export function loadCourseProgress(): CourseProgressState {
     if (!Array.isArray(parsed.errors)) parsed.errors = []
     if (!('inProgress' in parsed)) parsed.inProgress = null
     if (!parsed.unitStars || typeof parsed.unitStars !== 'object') parsed.unitStars = {}
-    else if (parsed.inProgress != null) {
+    if (!parsed.activeCourseId || !VALID_COURSE_IDS.has(parsed.activeCourseId)) {
+      parsed.activeCourseId = 'a1-path'
+    }
+    if (typeof parsed.unlockAll !== 'boolean') parsed.unlockAll = false
+    if (parsed.inProgress != null) {
       const ip = parsed.inProgress as CourseWordsInProgress
       if (
         !ip ||
@@ -115,8 +157,17 @@ export function saveCourseProgress(state: CourseProgressState): void {
   localStorage.setItem(COURSE_PROGRESS_KEY, JSON.stringify(next))
 }
 
-export function completedCount(state: CourseProgressState): number {
-  return state.completedUnitIds.filter((id) => A1_COURSE.units.includes(id)).length
+export function completedCount(
+  state: CourseProgressState,
+  courseId: CourseId = 'a1-path',
+): number {
+  const course = courseById(courseId)
+  return state.completedUnitIds.filter((id) => course.units.includes(id)).length
+}
+
+export function totalCompletedUnits(state: CourseProgressState): number {
+  const valid = new Set(ALL_UNITS.map((u) => u.id))
+  return new Set(state.completedUnitIds.filter((id) => valid.has(id))).size
 }
 
 /** 单元是否已完成。 */
@@ -125,30 +176,41 @@ export function isUnitCompleted(state: CourseProgressState, unitId: string): boo
 }
 
 /**
- * 可进入：已完成课可重玩；未完成课仅当更早的每一课都已完成。
+ * 可进入：自由模式下全部解锁；否则已完成课可重玩，未完成课须同课程更早的每一课均已完成。
+ * 每门课程第 1 课默认解锁。
  */
 export function isUnitUnlocked(state: CourseProgressState, unitId: string): boolean {
-  const idx = A1_COURSE.units.indexOf(unitId)
-  if (idx < 0) return false
+  const course = courseOfUnit(unitId)
+  if (!course) return false
+  if (state.unlockAll) return true
   if (isUnitCompleted(state, unitId)) return true
+  const idx = course.units.indexOf(unitId)
+  if (idx < 0) return false
   for (let i = 0; i < idx; i++) {
-    if (!isUnitCompleted(state, A1_COURSE.units[i])) return false
+    if (!isUnitCompleted(state, course.units[i])) return false
   }
   return true
 }
 
-/** 当前应继续的课（第一个未完成且已解锁的单元）。 */
-export function currentUnitId(state: CourseProgressState): string | null {
-  for (const id of A1_COURSE.units) {
+/** 指定课程中当前应继续的课（第一个未完成且已解锁的单元）。 */
+export function currentUnitId(
+  state: CourseProgressState,
+  courseId: CourseId = 'a1-path',
+): string | null {
+  const course = courseById(courseId)
+  for (const id of course.units) {
     if (!isUnitCompleted(state, id) && isUnitUnlocked(state, id)) return id
   }
   return null
 }
 
+/** 同课程中的下一课 id。 */
 export function nextUnitId(unitId: string): string | null {
-  const idx = A1_COURSE.units.indexOf(unitId)
-  if (idx < 0 || idx >= A1_COURSE.units.length - 1) return null
-  return A1_COURSE.units[idx + 1]
+  const course = courseOfUnit(unitId)
+  if (!course) return null
+  const idx = course.units.indexOf(unitId)
+  if (idx < 0 || idx >= course.units.length - 1) return null
+  return course.units[idx + 1]
 }
 
 function clampBox(n: number): CourseBox {
@@ -166,11 +228,10 @@ export function dueAfterBox(box: CourseBox, now = Date.now()): number {
 export function completeUnit(
   state: CourseProgressState,
   unitId: string,
-  now = Date.now()
+  now = Date.now(),
 ): CourseProgressState {
-  const unit = A1_UNITS.find((u) => u.id === unitId)
+  const unit = ALL_UNITS.find((u) => u.id === unitId)
   if (!unit) return state
-  // 允许完成当前可学课；已完成课重玩时 idempotent
   if (!isUnitUnlocked(state, unitId) && !isUnitCompleted(state, unitId)) return state
 
   const items = { ...state.items }
@@ -229,7 +290,7 @@ export function unresolvedErrors(state: CourseProgressState): CourseErrorEntry[]
 export function addError(
   state: CourseProgressState,
   itemId: string,
-  now = Date.now()
+  now = Date.now(),
 ): CourseProgressState {
   const itemRef = findItemRef(itemId)
   const listenRef = findListenRef(itemId)
@@ -278,10 +339,10 @@ export function addError(
 export function resolveErrorCorrect(
   state: CourseProgressState,
   itemId: string,
-  now = Date.now()
+  now = Date.now(),
 ): CourseProgressState {
   const errors = state.errors.map((e) =>
-    e.itemId === itemId ? { ...e, unresolved: false, updatedAt: now } : e
+    e.itemId === itemId ? { ...e, unresolved: false, updatedAt: now } : e,
   )
   const next = { ...state, errors, updatedAt: now }
   // 听力错题：只标记已解决，不造词条 SRS
@@ -293,7 +354,7 @@ export function resolveErrorCorrect(
 export function resolveErrorWrong(
   state: CourseProgressState,
   itemId: string,
-  now = Date.now()
+  now = Date.now(),
 ): CourseProgressState {
   return addError(state, itemId, now)
 }
@@ -301,7 +362,7 @@ export function resolveErrorWrong(
 export function recordReviewCorrect(
   state: CourseProgressState,
   itemId: string,
-  now = Date.now()
+  now = Date.now(),
 ): CourseProgressState {
   const items = { ...state.items }
   const prev = items[itemId]
@@ -319,7 +380,7 @@ export function recordReviewCorrect(
 export function recordReviewWrong(
   state: CourseProgressState,
   itemId: string,
-  now = Date.now()
+  now = Date.now(),
 ): CourseProgressState {
   return addError(state, itemId, now)
 }
@@ -327,7 +388,7 @@ export function recordReviewWrong(
 export function dueItems(state: CourseProgressState, now = Date.now()): string[] {
   const ids: string[] = []
   for (const unitId of state.completedUnitIds) {
-    const unit = A1_UNITS.find((u) => u.id === unitId)
+    const unit = ALL_UNITS.find((u) => u.id === unitId)
     if (!unit) continue
     for (const item of unit.items ?? []) {
       const prog = state.items[item.id]
@@ -341,13 +402,12 @@ export function dueItems(state: CourseProgressState, now = Date.now()): string[]
 export function recentReviewItems(state: CourseProgressState, limit = 12): string[] {
   const ids: string[] = []
   for (const unitId of state.completedUnitIds) {
-    const unit = A1_UNITS.find((u) => u.id === unitId)
+    const unit = ALL_UNITS.find((u) => u.id === unitId)
     if (!unit) continue
     for (const item of unit.items ?? []) ids.push(item.id)
   }
   return ids.slice(-limit)
 }
-
 
 export function saveWordsInProgress(
   state: CourseProgressState,
@@ -383,10 +443,14 @@ export type CourseReinforceCta =
 /** @deprecated 兼容旧测试：优先路径 CTA，否则巩固 */
 export type CourseHomeCta = CoursePathCta | CourseReinforceCta
 
-export function pathCta(state: CourseProgressState): CoursePathCta {
-  const cur = currentUnitId(state)
+export function pathCta(
+  state: CourseProgressState,
+  courseId: CourseId = 'a1-path',
+): CoursePathCta {
+  const course = courseById(courseId)
+  const cur = currentUnitId(state, courseId)
   if (cur) {
-    const anyDone = state.completedUnitIds.some((id) => A1_COURSE.units.includes(id))
+    const anyDone = state.completedUnitIds.some((id) => course.units.includes(id))
     if (!anyDone) return { kind: 'start', label: '开始第一课', unitId: cur }
     return { kind: 'continue', label: '继续学习', unitId: cur }
   }
@@ -406,8 +470,12 @@ export function reinforceCtas(state: CourseProgressState, now = Date.now()): Cou
 }
 
 /** 兼容：有未完成课时返回路径 CTA；全部完成后返回巩固或 done */
-export function homePrimaryCta(state: CourseProgressState, now = Date.now()): CourseHomeCta {
-  const path = pathCta(state)
+export function homePrimaryCta(
+  state: CourseProgressState,
+  now = Date.now(),
+  courseId: CourseId = 'a1-path',
+): CourseHomeCta {
+  const path = pathCta(state, courseId)
   if (path.kind !== 'done') return path
   const reinforce = reinforceCtas(state, now)
   if (reinforce[0]) return reinforce[0]
@@ -416,5 +484,5 @@ export function homePrimaryCta(state: CourseProgressState, now = Date.now()): Co
 
 /** 是否至少完成过一课词课（回顾次要入口用）。 */
 export function hasCompletedWordsUnit(state: CourseProgressState): boolean {
-  return A1_UNITS.some((u) => u.kind === 'words' && state.completedUnitIds.includes(u.id))
+  return ALL_UNITS.some((u) => u.kind === 'words' && state.completedUnitIds.includes(u.id))
 }
