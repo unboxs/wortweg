@@ -33,9 +33,12 @@ describe('course teach enter autoplay', () => {
   })
 
   it('listen practice autoplays promptAudio when autoSpeak is on', () => {
-    expect(player).toContain("item.kind !== 'listen'")
+    expect(player).toContain("item.kind === 'listen'")
     expect(player).toContain('item.promptAudio')
     expect(player).toContain("playText(item.promptAudio, 'normal')")
+    // COM-28: speak cards also autoplay the model sentence
+    expect(player).toContain("item.kind === 'speak'")
+    expect(player).toContain("playText(item.sentenceDe, 'normal')")
   })
 })
 

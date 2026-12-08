@@ -626,7 +626,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   const autoSpeak = useStore((s) => s.settings.autoSpeak)
   const recordStudy = useStore((s) => s.recordStudy)
   const playToken = useRef(0)
-  const [activePass, setActivePass] = useState<'normal' | 'slow' | null>(null)
+  const [activePass, setActivePass] = useState<'normal' | 'slow' | 'fast' | null>(null)
   const gestureSpeakDone = useRef(false)
   /** Index whose headword autoplay was started inside the cover/resume click. */
   const gestureKickIdx = useRef<number | null>(null)
@@ -677,13 +677,15 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   }
 
   /** Start headword/sentence TTS from a user gesture. Prime TTS audio; never stop first. */
-  const playText = (text: string, pass: 'normal' | 'slow') => {
+  const playText = (text: string, pass: 'normal' | 'slow' | 'fast') => {
     unlockMobileSpeech()
     primeMobileTtsAudio()
     const token = ++playToken.current
     // Start speak() in this turn before any state that could re-render into a stop.
-    const pending = speak(text, pass === 'slow' ? slowRate : undefined)
-    setActivePass(pass)
+    const rate =
+      pass === 'slow' ? slowRate : pass === 'fast' ? Math.min(1.75, (useStore.getState().settings.rate || 1) * 1.35) : undefined
+    const pending = speak(text, rate)
+    setActivePass(pass === 'fast' ? 'normal' : pass)
     void pending.finally(() => {
       if (playToken.current === token) setActivePass(null)
     })
@@ -977,7 +979,7 @@ function TeachPane({
   index: number
   setIndex: (n: number | ((i: number) => number)) => void
   chrome: (pass: 'normal' | 'slow') => ReturnType<typeof capsuleChrome>
-  playText: (text: string, pass: 'normal' | 'slow') => Promise<void>
+  playText: (text: string, pass: 'normal' | 'slow' | 'fast') => Promise<void>
   playLessonHeadword: (text: string) => Promise<void>
   clearPlay: () => void
   gestureKickIdx: { current: number | null }
@@ -1215,7 +1217,7 @@ function PracticePane({
   items: CoursePracticeItem[]
   index: number
   setIndex: (n: number | ((i: number) => number)) => void
-  playText: (text: string, pass: 'normal' | 'slow') => Promise<void>
+  playText: (text: string, pass: 'normal' | 'slow' | 'fast') => Promise<void>
   chrome: (pass: 'normal' | 'slow') => ReturnType<typeof capsuleChrome>
   clearPlay: () => void
   recordStudy: (n?: number) => void
@@ -1249,10 +1251,18 @@ function PracticePane({
 
   useEffect(() => {
     const item = items[index]
-    if (!item || item.kind !== 'listen' || !autoSpeak) return
-    unlockMobileSpeech()
-    primeMobileTtsAudio()
-    void playText(item.promptAudio, 'normal')
+    if (!item || !autoSpeak) return
+    if (item.kind === 'listen') {
+      unlockMobileSpeech()
+      primeMobileTtsAudio()
+      void playText(item.promptAudio, 'normal')
+      return
+    }
+    if (item.kind === 'speak') {
+      unlockMobileSpeech()
+      primeMobileTtsAudio()
+      void playText(item.sentenceDe, 'normal')
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index, autoSpeak])
 
@@ -1273,6 +1283,14 @@ function PracticePane({
     setMissSet(new Set(missRef.current))
     const next = addError(loadCourseProgress(), current.itemId)
     saveCourseProgress(next)
+    // 听力答错：高速重播原句，方便立刻对照
+    if (current.kind === 'listen' && current.promptAudio) {
+      void playText(current.promptAudio, 'fast')
+    } else if (current.kind === 'tiles' && current.sentence?.de) {
+      void playText(current.sentence.de, 'fast')
+    } else if (current.kind === 'write' && current.sentence?.de) {
+      void playText(current.sentence.de, 'fast')
+    }
   }
 
   const markCorrect = () => {
@@ -1329,9 +1347,11 @@ function PracticePane({
                 ? '组句'
                 : '说'
 
-  const normal = chrome('normal')
+    const normal = chrome('normal')
+    const slow = chrome('slow')
 
   return (
+
     <section className="flex min-h-0 flex-1 flex-col">
       <div className="duo-lesson-main flex min-h-0 flex-1 flex-col px-0">
       <div className="flex items-center justify-between gap-2">
@@ -1347,14 +1367,14 @@ function PracticePane({
           <>
             <button
               type="button"
-              className={`btn btn-gold h-10 self-start ${normal.glow ? 'transport-playing' : ''}`}
+              className={`btn btn-gold min-h-12 w-full text-base ${normal.glow ? 'transport-playing' : ''}`}
               onClick={() => void playText(current.promptAudio, 'normal')}
             >
-              <Volume2 size={15} /> 听句子
+              <Volume2 size={18} /> 听句子
               {normal.badge && <span className="teach-audio-badge" aria-hidden />}
             </button>
             <p className="mt-4 text-sm text-zinc-500">听句子，选出句中这个词的意思。</p>
-            <p className="mt-1 text-[11px] text-zinc-400">选项是单词释义，不是整句翻译。</p>
+            <p className="mt-1 text-[11px] text-zinc-400">选项是单词释义，不是整句翻译。若浏览器没自动出声，点上方大按钮。</p>
             <div className={`mt-3 grid gap-2 ${shake ? 'course-answer-shake' : ''}`}>
               {current.options.map((zh) => {
                 let optCls = 'card w-full p-3 text-left text-sm transition hover:border-[#58cc02]/60 disabled:opacity-60'
@@ -1453,10 +1473,10 @@ function PracticePane({
             <p className="text-base text-zinc-600 dark:text-zinc-300">{current.promptZh}</p>
             <button
               type="button"
-              className={`btn btn-ghost mt-3 h-9 self-start ${normal.glow ? 'transport-playing' : ''}`}
+              className={`btn btn-gold mt-3 min-h-12 w-full ${normal.glow ? 'transport-playing' : ''}`}
               onClick={() => void playText(current.sentence.de, 'normal')}
             >
-              <Volume2 size={14} /> 听原句
+              <Volume2 size={16} /> 听原句
             </button>
             <input
               className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:border-white/10 dark:bg-zinc-900 ${
@@ -1539,18 +1559,24 @@ function PracticePane({
             </p>
             <p className="mt-2 text-sm text-zinc-500">{current.sentenceZh}</p>
             <p className="mt-3 text-sm text-zinc-500">先跟读一次，再进入下一题。跟读结果只供参考，不记对错。</p>
-            <div className="mt-4 flex flex-wrap gap-2">
+            <div className="mt-4 space-y-2">
               <button
                 type="button"
-                className={`btn btn-gold h-10 ${normal.glow ? 'transport-playing' : ''}`}
+                className={`btn btn-gold min-h-12 w-full text-base ${normal.glow ? 'transport-playing' : ''}`}
                 onClick={() => void playText(current.sentenceDe, 'normal')}
               >
-                <Volume2 size={15} /> 常速
+                <Volume2 size={18} /> 常速播放示范
+              </button>
+              <button
+                type="button"
+                className={`btn btn-ghost min-h-12 w-full ${slow.glow ? 'transport-playing' : ''}`}
+                onClick={() => void playText(current.sentenceDe, 'slow')}
+              >
+                <Turtle size={16} /> 慢速再听
               </button>
               <ShadowRead
                 text={current.sentenceDe}
                 label="跟读"
-                compact
                 sessionKey={`course-practice:${unit.id}:${current.itemId}:${index}`}
                 onAttemptComplete={() => {
                   if (spokenOnce || status !== 'idle') return
@@ -1571,10 +1597,10 @@ function PracticePane({
             </p>
             <button
               type="button"
-              className={`btn btn-ghost mb-3 h-9 self-start ${normal.glow ? 'transport-playing' : ''}`}
+              className={`btn btn-gold mb-3 min-h-12 w-full ${normal.glow ? 'transport-playing' : ''}`}
               onClick={() => void playText(current.sentence.de, 'normal')}
             >
-              <Volume2 size={14} /> 听原句
+              <Volume2 size={16} /> 听原句
             </button>
             <div
               className={`min-h-12 rounded-xl border border-dashed border-zinc-200 p-3 dark:border-white/10 ${
@@ -1644,11 +1670,26 @@ function PracticePane({
                         ? tilesWrongHint(correctAnswerLabel())
                         : mcWrongHint(correctAnswerLabel(), chosen)}
               </p>
+              {current.kind === 'listen' && (
+                <div className="mt-3 space-y-2">
+                  <p className="text-base font-semibold text-zinc-800 dark:text-zinc-100" lang="de">
+                    {current.promptAudio}
+                  </p>
+                  <p className="text-xs text-zinc-500">已用较快语速重播原句，可再听慢速对照。</p>
+                  <button
+                    type="button"
+                    className="btn btn-ghost min-h-12 w-full"
+                    onClick={() => void playText(current.promptAudio, 'slow')}
+                  >
+                    <Turtle size={16} /> 再听慢速
+                  </button>
+                </div>
+              )}
               <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
             </div>
             {courseVerdictCta(status) === '继续' ? (
               <div className="duo-lesson-footer px-0">
-                <button type="button" className="btn btn-gold w-full" onClick={advanceIdle}>
+                <button type="button" className="btn btn-gold min-h-12 w-full" onClick={advanceIdle}>
                   继续
                 </button>
               </div>

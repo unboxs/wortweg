@@ -1,7 +1,7 @@
 import { startTransition, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, Swords, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
+import { ArrowRight, BookA, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, Swords, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
 import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
@@ -38,6 +38,7 @@ import ExerciseCard from '../components/ExerciseCard'
 import SpellDictation from '../components/SpellDictation'
 import SentencePractice from '../components/SentencePractice'
 import BankCategoryGroups from '../components/BankCategoryGroups'
+import BankVocabPanel from '../components/BankVocabPanel'
 import ApkgImporter from '../components/ApkgImporter'
 import {
   ANKI_STUDY_EMPTY,
@@ -117,7 +118,7 @@ export default function Study() {
   const skipAutoRef = useRef(false)
 
   const [mode, setMode] = useState<Mode | null>(null)
-  const [homeTab, setHomeTab] = useState<'quest' | 'course' | 'anki'>('course')
+  const [homeTab, setHomeTab] = useState<'quest' | 'course' | 'bank' | 'anki'>('course')
   const [spellBoot, setSpellBoot] = useState<{ q: SpellQ; alreadyPlaying: boolean } | null>(null)
   const [numberBoot, setNumberBoot] = useState<{ n: number; rangeId: RangeId; alreadyPlaying: boolean } | null>(null)
   const [theme, setTheme] = useState<string | null>(null)
@@ -474,6 +475,20 @@ export default function Study() {
               <button
                 type="button"
                 role="tab"
+                id="study-tab-bank"
+                aria-controls="study-panel-bank"
+                aria-selected={homeTab === 'bank'}
+                className={`study-home-tab ${homeTab === 'bank' ? 'study-home-tab--active' : ''}`}
+                onClick={() => setHomeTab('bank')}
+              >
+                <span className="inline-flex items-center gap-1.5">
+                  <BookA size={16} className="inline-block shrink-0" aria-hidden />
+                  背单词
+                </span>
+              </button>
+              <button
+                type="button"
+                role="tab"
                 id="study-tab-anki"
                 aria-controls="study-panel-anki"
                 aria-selected={homeTab === 'anki'}
@@ -513,6 +528,15 @@ export default function Study() {
               <p className="mx-auto mt-4 max-w-lg px-4 text-center text-[11px] leading-relaxed text-zinc-400">
                 课程脊梁为《走遍德国》A1 Lektion 1–3（GermanGarden 笔记）。练过的词会计入今日目标。
               </p>
+            </div>
+          ) : homeTab === 'bank' ? (
+            <div
+              role="tabpanel"
+              id="study-panel-bank"
+              aria-labelledby="study-tab-bank"
+              className="w-full"
+            >
+              <BankVocabPanel />
             </div>
           ) : (
             <div

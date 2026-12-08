@@ -23,7 +23,7 @@ import {
 import { buildItemsPractice, type CoursePracticeItem } from '../lib/course-practice'
 import { gradeCloze, gradeTileOrder } from '../lib/practice-games'
 import { capsuleChrome } from '../lib/teach-playback-ui'
-import { unlockMobileSpeech } from '../lib/tts'
+import { primeMobileTtsAudio, unlockMobileSpeech } from '../lib/tts'
 import { courseCorrectDelayMs, courseVerdictCta } from '../lib/course-verdict'
 import { articleWrongHint, courseWrongHaptic, mcWrongHint, writeWrongHint, tilesWrongHint, WRONG_ERROR_BOOK } from '../lib/course-feedback'
 
@@ -97,7 +97,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
   const { speak, stop, speechUi } = useSpeech()
   const recordStudy = useStore((s) => s.recordStudy)
   const playToken = useRef(0)
-  const [activePass, setActivePass] = useState<'normal' | null>(null)
+  const [activePass, setActivePass] = useState<'normal' | 'slow' | null>(null)
   const advanceTimer = useRef<number | null>(null)
 
   const clearPlay = () => {
@@ -119,12 +119,20 @@ export default function CourseSession({ mode }: { mode: Mode }) {
     }
   }, [index])
 
-  const playText = async (text: string) => {
+  const playText = async (text: string, pass: 'normal' | 'slow' | 'fast' = 'normal') => {
     unlockMobileSpeech()
+    primeMobileTtsAudio()
     const token = ++playToken.current
-    setActivePass('normal')
+    const settings = useStore.getState().settings
+    const rate =
+      pass === 'slow'
+        ? settings.slowRate
+        : pass === 'fast'
+          ? Math.min(1.75, (settings.rate || 1) * 1.35)
+          : undefined
+    setActivePass(pass === 'fast' ? 'normal' : pass === 'slow' ? 'slow' : 'normal')
     try {
-      await speak(text)
+      await speak(text, rate)
     } finally {
       if (playToken.current === token) setActivePass(null)
     }
@@ -198,6 +206,9 @@ export default function CourseSession({ mode }: { mode: Mode }) {
     setStatus('wrong')
     courseWrongHaptic()
     applyResult(false)
+    const item = card?.kind === 'practice' ? card.item : null
+    if (item?.kind === 'listen' && item.promptAudio) void playText(item.promptAudio, 'fast')
+    if (card?.kind === 'listen-error' && card.lines?.[0]?.de) void playText(card.lines[0].de, 'fast')
   }
 
   /** Idle + next card in one update — correct has no CTA; wrong uses 继续. */
@@ -290,7 +301,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
             <>
           {current.kind === 'listen' && (
             <>
-              <button type="button" className={`btn btn-gold h-10 self-start ${normal.glow ? 'transport-playing' : ''}`} onClick={() => void playText(current.promptAudio)}>
+              <button type="button" className={`btn btn-gold min-h-12 w-full text-base ${normal.glow ? 'transport-playing' : ''}`} onClick={() => void playText(current.promptAudio)}>
                 <Volume2 size={15} /> 听句子
               </button>
               <p className="mt-4 text-sm text-zinc-500">听句子，选出句中这个词的意思。</p>
@@ -377,9 +388,9 @@ export default function CourseSession({ mode }: { mode: Mode }) {
               <p className="text-xl font-semibold" lang="de">{current.sentenceDe}</p>
               <p className="mt-2 text-sm text-zinc-500">{current.sentenceZh}</p>
               <p className="mt-3 text-sm text-zinc-500">先跟读一次，再进入下一题。跟读结果只供参考，不记对错。</p>
-              <div className="mt-4 flex gap-2">
-                <button type="button" className="btn btn-gold h-10" onClick={() => void playText(current.sentenceDe)}>
-                  <Volume2 size={15} /> 常速
+              <div className="mt-4 space-y-2">
+                <button type="button" className="btn btn-gold min-h-12 w-full text-base" onClick={() => void playText(current.sentenceDe)}>
+                  <Volume2 size={18} /> 常速播放示范
                 </button>
                 <ShadowRead
                   text={current.sentenceDe}
@@ -483,7 +494,7 @@ function ListenErrorCard({
   question: ListenQuestion
   lines: ListenLine[]
   status: 'idle' | 'correct' | 'wrong'
-  playText: (text: string) => Promise<void>
+  playText: (text: string, pass?: 'normal' | 'slow' | 'fast') => Promise<void>
   onPick: (optId: string) => void
 }) {
   const playAll = async () => {
@@ -494,7 +505,7 @@ function ListenErrorCard({
   return (
     <>
       <p className="text-sm text-zinc-500">听力错题 · 再听一遍相关音频后作答</p>
-      <button type="button" className="btn btn-gold mt-3 h-10 self-start" onClick={() => void playAll()}>
+      <button type="button" className="btn btn-gold mt-3 min-h-12 w-full" onClick={() => void playAll()}>
         <Volume2 size={15} /> 播放全部
       </button>
       <ul className="mt-3 max-h-40 space-y-1 overflow-y-auto text-sm">
