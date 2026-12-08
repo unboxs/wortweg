@@ -161,14 +161,14 @@ describe('home CTA priority', () => {
     expect(s.inProgress).toBeNull()
   })
 
-  it('covers thirty-four units in locked Passwort order', () => {
-    expect(A1_COURSE.units).toHaveLength(34)
-    expect(A1_UNITS).toHaveLength(34)
+  it('covers forty-seven units with Passwort spine plus thematic words', () => {
+    expect(A1_COURSE.units).toHaveLength(47)
+    expect(A1_UNITS).toHaveLength(47)
     expect(A1_COURSE.units).toEqual(A1_UNITS.map((u) => u.id))
-    expect(A1_UNITS.map((u) => u.kind).filter((k) => k === 'words')).toHaveLength(22)
+    expect(A1_UNITS.map((u) => u.kind).filter((k) => k === 'words')).toHaveLength(34)
     expect(A1_UNITS[0].id).toBe('pd-a1-l1-1')
     expect(A1_COURSE.units).toContain('pd-a1-l1-3')
-    expect(A1_COURSE.units).not.toContain('a1-01-greetings')
+    expect(A1_COURSE.units).toContain('a1-01-greetings')
   })
 })
 

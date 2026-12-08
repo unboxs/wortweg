@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { A1_UNITS, itemsFromCompletedWords } from '../data/courses/a1-path'
 import {
   buildCourseSentenceDrills,
+  buildCourseTranslateDrills,
   matchPairsFromCourse,
   spellPoolFromCourse,
 } from './course-pools'
@@ -18,6 +19,17 @@ describe('course skill pools from completed words only', () => {
     expect(buildCourseSentenceDrills([])).toEqual([])
   })
 
+
+  it('thematic + Passwort completions feed spell/match/translate pools', () => {
+    const completed = ['pd-a1-l1-1', 'a1-01-greetings']
+    const items = itemsFromCompletedWords(completed)
+    expect(items.length).toBeGreaterThan(0)
+    expect(spellPoolFromCourse(completed).length).toBeGreaterThan(0)
+    expect(matchPairsFromCourse(completed).length).toBe(items.length)
+    const tr = buildCourseTranslateDrills(completed, 8)
+    expect(tr.length).toBeGreaterThan(0)
+    expect(tr.every((d) => d.kind === 'write' || d.kind === 'read')).toBe(true)
+  })
   it('draws only from completed words units', () => {
     const completed = ['pd-a1-l1-1', 'pd-a1-l1-2']
     const items = itemsFromCompletedWords(completed)

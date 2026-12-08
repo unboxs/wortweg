@@ -6,6 +6,7 @@ import {
   Check,
   Star,
   Hash,
+  Languages,
   Link2,
   Lock,
   MapPin,
@@ -48,6 +49,8 @@ function KindIcon({ kind }: { kind: CourseUnitKind }) {
       return <Hash {...props} />
     case 'practice-match':
       return <Link2 {...props} />
+    case 'practice-translate':
+      return <Languages {...props} />
     case 'practice-sentences':
       return <AlignLeft {...props} />
     default:

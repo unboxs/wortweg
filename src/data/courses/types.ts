@@ -42,6 +42,7 @@ export type CourseUnitKind =
   | 'skill-spell'
   | 'skill-numbers'
   | 'practice-match'
+  | 'practice-translate'
   | 'practice-sentences'
 
 export interface ListenExtraWord {

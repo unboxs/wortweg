@@ -97,6 +97,69 @@ export function buildCourseSentenceDrills(
   return shuffle(drills).slice(0, limit)
 }
 
+
+export type CourseTranslateDrill =
+  | {
+      kind: 'write'
+      itemId: string
+      promptZh: string
+      answer: string
+      sentence: PracticeSentence
+    }
+  | {
+      kind: 'read'
+      itemId: string
+      promptText: string
+      options: string[]
+      answerZh: string
+      sentence: PracticeSentence
+    }
+
+function uniqueZhOptions(correct: string, pool: CourseItem[], count = 4): string[] {
+  const opts = [correct]
+  const distractors = shuffle(pool.map((p) => p.zh).filter((zh) => zh !== correct))
+  for (const zh of distractors) {
+    if (opts.length >= count) break
+    if (!opts.includes(zh)) opts.push(zh)
+  }
+  return shuffle(opts)
+}
+
+/** 中译德 write + 德译中 read，供课程路径「翻译」节点。 */
+export function buildCourseTranslateDrills(
+  completedUnitIds: string[],
+  limit = 8,
+  courseId?: CourseId,
+): CourseTranslateDrill[] {
+  const items = completedWordsItems(completedUnitIds, courseId)
+  if (items.length === 0) return []
+  const drills: CourseTranslateDrill[] = []
+  const shuffled = shuffle([...items])
+  for (let i = 0; i < shuffled.length && drills.length < limit; i++) {
+    const it = shuffled[i]
+    const sentence: PracticeSentence = { de: it.sentenceDe, zh: it.sentenceZh }
+    if (i % 2 === 0) {
+      drills.push({
+        kind: 'write',
+        itemId: it.id,
+        promptZh: it.zh,
+        answer: it.german,
+        sentence,
+      })
+    } else {
+      drills.push({
+        kind: 'read',
+        itemId: it.id,
+        promptText: it.german,
+        options: uniqueZhOptions(it.zh, items),
+        answerZh: it.zh,
+        sentence,
+      })
+    }
+  }
+  return drills
+}
+
 export function unitTitlesInOrder(courseId: CourseId = 'a1-path'): string[] {
   return unitsOfCourse(courseId).map((u) => u.title)
 }

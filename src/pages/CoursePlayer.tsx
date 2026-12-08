@@ -33,9 +33,11 @@ import {
 } from '../lib/course-practice'
 import {
   buildCourseSentenceDrills,
+  buildCourseTranslateDrills,
   matchPairsFromCourse,
   spellPoolFromCourse,
   type CourseSentenceDrill,
+  type CourseTranslateDrill,
 } from '../lib/course-pools'
 import { gradeCloze, gradeTileOrder } from '../lib/practice-games'
 import { capsuleChrome } from '../lib/teach-playback-ui'
@@ -148,6 +150,16 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
         />
       )
     }
+    if (unit.kind === 'practice-translate') {
+      return (
+        <CourseTranslateActivity
+          unit={unit}
+          completedUnitIds={progress.completedUnitIds}
+          onDone={markDone}
+          onExit={() => nav('/study')}
+        />
+      )
+    }
     if (unit.kind === 'practice-sentences') {
       return (
         <CourseSentenceActivity
@@ -234,6 +246,179 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
             </div>
           </section>
         )}
+      </main>
+    </div>
+  )
+}
+
+function CourseTranslateActivity({
+  unit,
+  completedUnitIds,
+  onDone,
+  onExit,
+}: {
+  unit: CourseUnit
+  completedUnitIds: string[]
+  onDone: (stars?: number) => void
+  onExit: () => void
+}) {
+  const drills = useMemo(() => buildCourseTranslateDrills(completedUnitIds, 8), [completedUnitIds])
+  const [index, setIndex] = useState(0)
+  const [typed, setTyped] = useState('')
+  const [picked, setPicked] = useState<string | null>(null)
+  const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
+  const [missCount, setMissCount] = useState(0)
+  const advanceTimer = useRef<number | null>(null)
+  const recordStudy = useStore((s) => s.recordStudy)
+  const { speak, stop } = useSpeech()
+
+  useEffect(() => {
+    setTyped('')
+    setPicked(null)
+    setStatus('idle')
+    stop()
+    return () => {
+      if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
+    }
+  }, [index, stop])
+
+  if (drills.length === 0) {
+    return (
+      <div className="duo-lesson-shell p-safe items-center justify-center gap-4 bg-[var(--duo-bg)] px-4 text-center">
+        <p className="text-sm text-zinc-500">学过的词还不够做翻译，先完成前面的词课吧。</p>
+        <button type="button" className="btn btn-gold" onClick={() => onDone()}>
+          完成本课
+        </button>
+        <button type="button" className="btn btn-ghost" onClick={onExit}>
+          返回
+        </button>
+      </div>
+    )
+  }
+
+  const current = drills[index] as CourseTranslateDrill
+  const finish = () => {
+    const stars = courseRunStars({ scored: drills.length, missed: missCount })
+    onDone(stars)
+  }
+  const advanceIdle = () => {
+    if (advanceTimer.current) {
+      window.clearTimeout(advanceTimer.current)
+      advanceTimer.current = null
+    }
+    setTyped('')
+    setPicked(null)
+    setStatus('idle')
+    if (index + 1 >= drills.length) finish()
+    else setIndex((i) => i + 1)
+  }
+  const markWrong = () => {
+    setStatus('wrong')
+    courseWrongHaptic()
+    setMissCount((n) => n + 1)
+    const next = addError(loadCourseProgress(), current.itemId)
+    saveCourseProgress(next)
+  }
+  const markCorrect = () => {
+    setStatus('correct')
+    recordStudy(1)
+    if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
+    advanceTimer.current = window.setTimeout(() => advanceIdle(), courseCorrectDelayMs())
+  }
+
+  return (
+    <div className="duo-lesson-shell p-safe bg-[var(--duo-bg)]">
+      <header className="duo-lesson-top flex items-center justify-between px-4">
+        <button type="button" onClick={onExit} className="rounded-lg p-1.5 text-zinc-400" aria-label="返回">
+          <X size={18} />
+        </button>
+        <div className="text-sm font-semibold">{unit.title} · {index + 1}/{drills.length}</div>
+        <span className="w-8" />
+      </header>
+      <main className="duo-lesson-main flex flex-1 flex-col px-4">
+        <div className="card flex flex-1 flex-col p-5">
+          {current.kind === 'write' && (
+            <>
+              <p className="text-sm text-zinc-500">中译德</p>
+              <p className="mt-1 text-lg font-medium">{current.promptZh}</p>
+              <input
+                className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg dark:border-white/10 dark:bg-zinc-900 ${
+                  status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong course-answer-shake' : ''
+                }`}
+                lang="de"
+                autoCapitalize="off"
+                value={typed}
+                disabled={status !== 'idle'}
+                onChange={(e) => setTyped(e.target.value)}
+              />
+              {status === 'idle' && (
+                <button
+                  type="button"
+                  className="btn btn-gold mt-3 w-full"
+                  onClick={() => (transcribed(typed, current.answer) ? markCorrect() : markWrong())}
+                >
+                  提交
+                </button>
+              )}
+            </>
+          )}
+          {current.kind === 'read' && (
+            <>
+              <p className="text-sm text-zinc-500">德译中</p>
+              <div className="mt-1 flex items-center gap-2">
+                <p className="text-lg font-medium" lang="de">{current.promptText}</p>
+                <button type="button" className="btn btn-ghost h-8" onClick={() => void speak(current.promptText)} aria-label="朗读">
+                  <Volume2 size={14} />
+                </button>
+              </div>
+              <div className="mt-4 flex flex-col gap-2">
+                {current.options.map((opt) => {
+                  const isPicked = picked === opt
+                  const cls =
+                    status === 'idle'
+                      ? 'card'
+                      : opt === current.answerZh
+                        ? 'card course-answer-correct'
+                        : isPicked
+                          ? 'card course-answer-wrong'
+                          : 'card opacity-60'
+                  return (
+                    <button
+                      key={opt}
+                      type="button"
+                      className={`${cls} px-3 py-3 text-left text-base`}
+                      disabled={status !== 'idle'}
+                      onClick={() => {
+                        setPicked(opt)
+                        if (opt === current.answerZh) markCorrect()
+                        else markWrong()
+                      }}
+                    >
+                      {opt}
+                    </button>
+                  )
+                })}
+              </div>
+            </>
+          )}
+          {status === 'wrong' && (
+            <>
+              <div className="course-feedback-slot">
+                <p className="font-medium text-red-500 dark:text-red-300">
+                  {current.kind === 'write'
+                    ? writeWrongHint(current.answer, typed)
+                    : mcWrongHint(current.answerZh, picked)}
+                </p>
+                <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
+              </div>
+              {courseVerdictCta(status) === '继续' ? (
+                <button type="button" className="btn btn-gold mt-3 w-full" onClick={advanceIdle}>
+                  继续
+                </button>
+              ) : null}
+            </>
+          )}
+        </div>
       </main>
     </div>
   )

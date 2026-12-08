@@ -67,7 +67,7 @@ describe('A1 listen courseware', () => {
   it('findListenRef resolves scene question ids on the path', () => {
     const scene = findListenRef('a1-scene-greeting-q1')
     expect(scene?.kind).toBe('scene')
-    expect(findListenRef('a1-01-greetings-story-q1')).toBeUndefined()
+    expect(findListenRef('a1-01-greetings-story-q1')?.kind).toBe('piece')
   })
 
   it('persists listen mid-progress and still loads old teach/practice snapshots', () => {

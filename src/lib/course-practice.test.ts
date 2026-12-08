@@ -155,20 +155,22 @@ const LOCKED_SNAPSHOT: Record<
 }
 
 describe('course schema locked snapshot', () => {
-  it('loads Passwort spine course title and thirty-four units', () => {
+  it('loads Passwort spine course title and forty-seven units', () => {
     expect(A1_COURSE.id).toBe('a1-path')
     expect(A1_COURSE.title).toBe('A1 走遍德国')
     expect(A1_COURSE.description).toContain('走遍德国')
-    expect(A1_COURSE.units).toHaveLength(34)
+    expect(A1_COURSE.units).toHaveLength(47)
     expect(A1_COURSE.units[0]).toBe('pd-a1-l1-1')
     expect(A1_COURSE.units).toContain('pd-a1-l1-3')
-    expect(A1_COURSE.units).not.toContain('a1-01-greetings')
-    expect(A1_COURSE.sections).toHaveLength(6)
+    expect(A1_COURSE.units).toContain('a1-01-greetings')
+    expect(A1_COURSE.sections).toHaveLength(7)
   })
 
   it('Passwort words units are schema-valid garden exports', () => {
     const words = A1_UNITS.filter((u) => u.kind === 'words' && u.id.startsWith('pd-a1-'))
     expect(words).toHaveLength(22)
+    const thematic = A1_UNITS.filter((u) => u.kind === 'words' && /^a1-\d{2}-/.test(u.id))
+    expect(thematic).toHaveLength(12)
     for (const unit of words) {
       expect(unit.items!.length).toBeGreaterThanOrEqual(6)
       expect(unit.items!.length).toBeLessThanOrEqual(20)
@@ -198,6 +200,7 @@ describe('course schema locked snapshot', () => {
     expect(A1_UNITS.find((u) => u.id === 'a1-skill-numbers')!.title).toBe('数字训练')
     expect(A1_UNITS.find((u) => u.id === 'a1-practice-match')!.title).toBe('连线')
     expect(A1_UNITS.find((u) => u.id === 'a1-practice-sentences')!.title).toBe('句子补齐')
+    expect(A1_UNITS.find((u) => u.id === 'a1-practice-translate')!.title).toBe('翻译')
     expect(A1_UNITS.find((u) => u.id === 'a1-scene-cafe')!.title).toBe('在咖啡馆')
     expect(A1_UNITS.find((u) => u.id === 'a1-scene-bakery')!.title).toBe('在面包店')
     expect(A1_UNITS.find((u) => u.id === 'a1-scene-bus')!.title).toBe('坐公交车')

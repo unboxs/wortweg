@@ -10,7 +10,8 @@ describe('COM-23 Duo + Passwort spine', () => {
   it('a1-path spine is Passwort Lektion 1–3', () => {
     expect(A1_COURSE.title).toBe('A1 走遍德国')
     expect(A1_COURSE.units).toContain('pd-a1-l1-3')
-    expect(A1_COURSE.units).not.toContain('a1-01-greetings')
+    expect(A1_COURSE.units).toContain('a1-01-greetings')
+    expect(A1_COURSE.units).toContain('a1-practice-translate')
     expect(A1_UNITS.find((u) => u.id === 'pd-a1-l1-3')?.title).toMatch(/Welt/)
   })
 

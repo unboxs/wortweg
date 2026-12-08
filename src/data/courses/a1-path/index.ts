@@ -30,9 +30,22 @@ import unitPdA1L35 from './units/pd-a1-l3-5.json'
 import unitPdA1L36 from './units/pd-a1-l3-6.json'
 import unitPdA1L37 from './units/pd-a1-l3-7.json'
 import unitPdA1L38 from './units/pd-a1-l3-8.json'
+import unitA101 from './units/a1-01-greetings.json'
+import unitA102 from './units/a1-02-courtesy.json'
+import unitA103 from './units/a1-03-pronouns.json'
+import unitA104 from './units/a1-04-questions.json'
+import unitA105 from './units/a1-05-particles.json'
+import unitA106 from './units/a1-06-time.json'
+import unitA107 from './units/a1-07-family.json'
+import unitA108 from './units/a1-08-verbs.json'
+import unitA109 from './units/a1-09-food.json'
+import unitA110 from './units/a1-10-modals.json'
+import unitA111 from './units/a1-11-home.json'
+import unitA112 from './units/a1-12-weekdays.json'
 import unitSkillSpell from './units/a1-skill-spell.json'
 import unitSkillNumbers from './units/a1-skill-numbers.json'
 import unitPracticeMatch from './units/a1-practice-match.json'
+import unitPracticeTranslate from './units/a1-practice-translate.json'
 import unitPracticeSentences from './units/a1-practice-sentences.json'
 import unitSceneGreeting from './units/a1-scene-greeting.json'
 import unitSceneDirections from './units/a1-scene-directions.json'
@@ -66,9 +79,22 @@ const UNIT_FILES: CourseUnit[] = [
   unitPdA1L36 as CourseUnit,
   unitPdA1L37 as CourseUnit,
   unitPdA1L38 as CourseUnit,
+  unitA101 as CourseUnit,
+  unitA102 as CourseUnit,
+  unitA103 as CourseUnit,
+  unitA104 as CourseUnit,
+  unitA105 as CourseUnit,
+  unitA106 as CourseUnit,
+  unitA107 as CourseUnit,
+  unitA108 as CourseUnit,
+  unitA109 as CourseUnit,
+  unitA110 as CourseUnit,
+  unitA111 as CourseUnit,
+  unitA112 as CourseUnit,
   unitSkillSpell as CourseUnit,
   unitSkillNumbers as CourseUnit,
   unitPracticeMatch as CourseUnit,
+  unitPracticeTranslate as CourseUnit,
   unitPracticeSentences as CourseUnit,
   unitSceneGreeting as CourseUnit,
   unitSceneDirections as CourseUnit,
@@ -95,6 +121,7 @@ const KINDS = new Set<CourseUnitKind>([
   'skill-spell',
   'skill-numbers',
   'practice-match',
+  'practice-translate',
   'practice-sentences',
 ])
 
@@ -129,11 +156,14 @@ export const A1_COURSE: Course = courseMeta as Course
 if (A1_COURSE.id !== 'a1-path' || A1_COURSE.title !== 'A1 走遍德国') {
   throw new Error('课程元数据被改动')
 }
-if (A1_COURSE.units.length !== 34) {
-  throw new Error('A1 课程单元数量必须为 34')
+if (A1_COURSE.units.length !== 47) {
+  throw new Error('A1 课程单元数量必须为 47')
 }
-if (!A1_COURSE.units.includes('pd-a1-l1-3') || A1_COURSE.units.includes('a1-01-greetings')) {
-  throw new Error('A1 路径脊梁须为走遍德国 pd-a1-*，且不含旧 a1-01-greetings')
+if (!A1_COURSE.units.includes('pd-a1-l1-3') || !A1_COURSE.units.includes('a1-01-greetings')) {
+  throw new Error('A1 路径须含走遍德国 pd-a1-* 脊梁，并挂回生活主题词 a1-01-greetings…a1-12')
+}
+if (!A1_COURSE.units.includes('a1-practice-translate')) {
+  throw new Error('A1 基本功须含翻译节点 a1-practice-translate')
 }
 
 const byId = new Map<string, CourseUnit>()
