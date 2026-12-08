@@ -23,10 +23,10 @@ const SCENE_FILES = [
 
 function coversGerman(corpus: string, german: string): boolean {
   if (corpus.includes(german)) return true
-  // Sentence-initial capitalization in locked scripts (Ich / Wer / Ja …)
-  if (german.length > 0 && german === german.toLocaleLowerCase('de')) {
+  // Sentence-initial capitalization (Ich / Wer / Ja … and phrases like der Kaffee → Der Kaffee)
+  if (german.length > 0) {
     const capped = german[0].toLocaleUpperCase('de') + german.slice(1)
-    if (corpus.includes(capped)) return true
+    if (capped !== german && corpus.includes(capped)) return true
   }
   return false
 }
@@ -34,7 +34,7 @@ function coversGerman(corpus: string, german: string): boolean {
 describe('A1 listen courseware', () => {
   it('gives every word unit a story + podcast with 3 questions each', () => {
     const words = A1_UNITS.filter((u) => u.kind === 'words')
-    expect(words).toHaveLength(6)
+    expect(words).toHaveLength(12)
     for (const unit of words) {
       expect(unit.listen, unit.id).toBeTruthy()
       expect(unit.listen).toHaveLength(2)
@@ -72,9 +72,9 @@ describe('A1 listen courseware', () => {
     }
   })
 
-  it('adds listenQuestions to the five scene units', () => {
+  it('adds listenQuestions to the seven scene units', () => {
     const scenes = A1_UNITS.filter((u) => u.kind === 'scene')
-    expect(scenes).toHaveLength(5)
+    expect(scenes).toHaveLength(7)
     for (const unit of scenes) {
       expect(unit.listenQuestions, unit.id).toHaveLength(3)
       for (const q of unit.listenQuestions!) {

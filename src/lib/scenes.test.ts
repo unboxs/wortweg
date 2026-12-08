@@ -156,7 +156,7 @@ describe('homepage and player wiring', () => {
     const app = readFileSync(join(root, 'src/App.tsx'), 'utf8')
     expect(app).toContain('scene/:id')
     expect(study).toContain('CourseHomeCard')
-    expect(path).toContain('A1_COURSE.title')
+    expect(path).toContain('course.title')
     expect(path).toContain('course-path')
     expect(study).not.toContain('生活场景')
     expect(study).not.toContain('SCENES.map')

@@ -164,9 +164,9 @@ describe('home CTA priority', () => {
     expect(s.inProgress).toBeNull()
   })
 
-  it('covers fifteen units in locked order', () => {
-    expect(A1_COURSE.units).toHaveLength(15)
-    expect(A1_UNITS).toHaveLength(15)
+  it('covers twenty-four units in locked order', () => {
+    expect(A1_COURSE.units).toHaveLength(24)
+    expect(A1_UNITS).toHaveLength(24)
     expect(A1_COURSE.units).toEqual(A1_UNITS.map((u) => u.id))
     expect(A1_UNITS.map((u) => u.kind)).toEqual([
       'words',
@@ -184,6 +184,15 @@ describe('home CTA priority', () => {
       'scene',
       'scene',
       'scene',
+      'words',
+      'words',
+      'scene',
+      'words',
+      'words',
+      'words',
+      'scene',
+      'words',
+      'practice-sentences',
     ])
   })
 })

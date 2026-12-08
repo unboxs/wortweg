@@ -1,11 +1,10 @@
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { A1_UNITS } from '../data/courses/a1-path'
+import { A1_COURSE, A1_UNITS } from '../data/courses/a1-path'
 import { courseTeachAutoplayText } from './course-listen-ui'
 import {
   COURSE_PATH_OFFSETS,
-  COURSE_PATH_SECTIONS,
   buildCoursePathNodes,
   buildCoursePathSections,
   kindChip,
@@ -15,43 +14,60 @@ import {
 } from './course-path'
 
 describe('course path offsets and sections', () => {
-  it('locks the designed 15-length offset sequence', () => {
+  it('locks the designed 24-length offset sequence', () => {
     expect([...COURSE_PATH_OFFSETS]).toEqual([
       -8, -32, 20, -22, 34, -4, 28, -30, 12, -26, 30, -14, 24, -28, 0,
+      26, -24, 18, -32, 14, -18, 30, -22, 0,
     ])
-    expect(COURSE_PATH_OFFSETS).toHaveLength(15)
+    expect(COURSE_PATH_OFFSETS).toHaveLength(24)
   })
 
-  it('groups four sections with exact titles and unit ranges', () => {
-    expect(COURSE_PATH_SECTIONS).toHaveLength(4)
-    expect(COURSE_PATH_SECTIONS.map((s) => s.title)).toEqual([
+  it('groups six sections with exact titles and unit ranges', () => {
+    const sections = A1_COURSE.sections!
+    expect(sections).toHaveLength(6)
+    expect(sections.map((s) => s.title)).toEqual([
       '第 1 站 · 见面打招呼',
       '第 2 站 · 把话说清楚',
       '第 3 站 · 基本功',
       '第 4 站 · 出门办事',
+      '第 5 站 · 家人与核心动词',
+      '第 6 站 · 饮食、居家与情态表达',
     ])
-    expect([...COURSE_PATH_SECTIONS[0].unitIds]).toEqual([
+    expect([...sections[0].unitIds]).toEqual([
       'a1-01-greetings',
       'a1-02-courtesy',
       'a1-scene-greeting',
     ])
-    expect([...COURSE_PATH_SECTIONS[1].unitIds]).toEqual([
+    expect([...sections[1].unitIds]).toEqual([
       'a1-03-pronouns',
       'a1-04-questions',
       'a1-scene-directions',
       'a1-05-particles',
       'a1-06-time',
     ])
-    expect([...COURSE_PATH_SECTIONS[2].unitIds]).toEqual([
+    expect([...sections[2].unitIds]).toEqual([
       'a1-skill-spell',
       'a1-skill-numbers',
       'a1-practice-match',
       'a1-practice-sentences',
     ])
-    expect([...COURSE_PATH_SECTIONS[3].unitIds]).toEqual([
+    expect([...sections[3].unitIds]).toEqual([
       'a1-scene-cafe',
       'a1-scene-bakery',
       'a1-scene-bus',
+    ])
+    expect([...sections[4].unitIds]).toEqual([
+      'a1-07-family',
+      'a1-08-verbs',
+      'a1-scene-supermarket',
+    ])
+    expect([...sections[5].unitIds]).toEqual([
+      'a1-09-food',
+      'a1-10-modals',
+      'a1-11-home',
+      'a1-scene-restaurant',
+      'a1-12-weekdays',
+      'a1-practice-review',
     ])
   })
 })
@@ -74,9 +90,10 @@ describe('course path nodes', () => {
     expect(nodes.every((n) => n.title.length > 0)).toBe(true)
     expect(nodes[2].title).toBe(A1_UNITS[2].title)
     expect(nodes.map((n) => n.offsetPercent)).toEqual([...COURSE_PATH_OFFSETS])
+    expect(nodes).toHaveLength(24)
 
     const sections = buildCoursePathSections(nodes)
-    expect(sections).toHaveLength(4)
+    expect(sections).toHaveLength(6)
     expect(sections[0].completedInSection).toBe(1)
     expect(sections[0].totalInSection).toBe(3)
   })
@@ -135,8 +152,10 @@ describe('course teach rewrite contracts', () => {
     expect(home).toContain('课程')
     expect(home).toContain('ANKI_STUDY_TITLE')
     expect(home).toContain("homeTab === 'course'")
-    expect(helpers).toContain('第 1 站 · 见面打招呼')
-    expect(helpers).toContain('第 4 站 · 出门办事')
+    expect(A1_COURSE.sections?.map((s) => s.title) ?? []).toEqual(
+      expect.arrayContaining(['第 1 站 · 见面打招呼', '第 4 站 · 出门办事']),
+    )
+    expect(helpers).toContain('course.sections')
     expect(pathComp).toContain('section.title')
     expect(pathComp).toContain('nodeCenterInTrail')
     expect(pathComp).toContain('viewBox')

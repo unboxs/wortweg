@@ -48,11 +48,13 @@ import { courseCorrectDelayMs, courseVerdictCta } from '../lib/course-verdict'
 import { courseTeachSwipeHint } from '../lib/teach-swipe-hint'
 import {
   WRONG_ERROR_BOOK,
+  articleWrongHint,
   courseWrongHaptic,
   mcWrongHint,
   tilesWrongHint,
   writeWrongHint,
 } from '../lib/course-feedback'
+import { unitGoalFor, unitGrammarFocusFor } from '../data/courses/catalog'
 import {
   charactersFromSpeakers,
   coverCastLine,
@@ -177,6 +179,12 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
             <BookOpen size={28} className="mx-auto text-amber-500 dark:text-amber-300" />
             <h1 className="mt-4 text-2xl font-bold tracking-tight">{unit.title}</h1>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.hook}</p>
+            {unitGoalFor(unit) !== unit.hook ? (
+              <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unitGoalFor(unit)}</p>
+            ) : null}
+            {unitGrammarFocusFor(unit) !== unit.tip ? (
+              <p className="mt-2 text-xs leading-relaxed text-amber-700/80 dark:text-amber-300/80">{unitGrammarFocusFor(unit)}</p>
+            ) : null}
             <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {A1_COURSE.units.length} 课</p>
             <button
               type="button"
@@ -655,12 +663,18 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
             <BookOpen size={28} className="mx-auto text-amber-500 dark:text-amber-300" />
             <h1 className="mt-4 text-2xl font-bold tracking-tight">{unit.title}</h1>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.hook}</p>
+            {unitGoalFor(unit) !== unit.hook ? (
+              <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unitGoalFor(unit)}</p>
+            ) : null}
+            {unitGrammarFocusFor(unit) !== unit.tip ? (
+              <p className="mt-2 text-xs leading-relaxed text-amber-700/80 dark:text-amber-300/80">{unitGrammarFocusFor(unit)}</p>
+            ) : null}
             {(() => {
               const speakers = (unit.listen ?? []).flatMap((p) => (p.lines ?? []).map((l) => l.speaker))
               const cast = coverCastLine(charactersFromSpeakers(speakers))
               return cast ? <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">{cast}</p> : null
             })()}
-            <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {A1_COURSE.units.length} 课 · 8 个词</p>
+            <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {A1_COURSE.units.length} 课 · {(unit.items ?? []).length} 个词</p>
             <button
               type="button"
               className="btn btn-gold mt-8 self-center px-8"
@@ -1104,7 +1118,9 @@ function PracticePane({
     if (current.kind === 'listen' || current.kind === 'read') return current.answerZh
     if (current.kind === 'write' || current.kind === 'cloze') return current.answer
     if (current.kind === 'tiles') return current.answer.join(' ')
-    return current.sentenceDe
+    if (current.kind === 'article') return current.answerArticle
+    if (current.kind === 'speak') return current.sentenceDe
+    return ''
   }
 
   const kindLabel =
@@ -1112,13 +1128,15 @@ function PracticePane({
       ? '听'
       : current.kind === 'read'
         ? '读'
-        : current.kind === 'write'
-          ? '写'
-          : current.kind === 'cloze'
-            ? '补缺'
-            : current.kind === 'tiles'
-              ? '组句'
-              : '说'
+        : current.kind === 'article'
+          ? '词性'
+          : current.kind === 'write'
+            ? '写'
+            : current.kind === 'cloze'
+              ? '补缺'
+              : current.kind === 'tiles'
+                ? '组句'
+                : '说'
 
   const normal = chrome('normal')
 
@@ -1196,6 +1214,41 @@ function PracticePane({
                     }}
                   >
                     {zh}
+                  </button>
+                )
+              })}
+            </div>
+          </>
+        )}
+
+
+        {current.kind === 'article' && (
+          <>
+            <p className="text-2xl font-bold" lang="de">
+              {current.bareWord}
+            </p>
+            <p className="mt-1 text-sm text-zinc-500">{current.zh}</p>
+            <p className="mt-4 text-sm text-zinc-500">选出正确的冠词：</p>
+            <div className={`mt-3 grid grid-cols-3 gap-2 ${shake ? 'course-answer-shake' : ''}`}>
+              {current.options.map((art) => {
+                let optCls = 'card w-full p-3 text-center text-sm font-medium transition hover:border-amber-400/60 disabled:opacity-60'
+                if (status === 'correct' && art === current.answerArticle) optCls += ' course-answer-correct'
+                if (status === 'wrong' && chosen === art) optCls += ' course-answer-wrong'
+                if (status === 'wrong' && art === current.answerArticle) optCls += ' course-answer-correct'
+                return (
+                  <button
+                    key={art}
+                    type="button"
+                    disabled={status !== 'idle'}
+                    className={optCls}
+                    lang="de"
+                    onClick={() => {
+                      setChosen(art)
+                      if (art === current.answerArticle) markCorrect()
+                      else markWrong()
+                    }}
+                  >
+                    {art}
                   </button>
                 )
               })}
@@ -1391,11 +1444,13 @@ function PracticePane({
               <p className="font-medium text-red-500 dark:text-red-300">
                 {current.kind === 'listen' || current.kind === 'read'
                   ? mcWrongHint(correctAnswerLabel(), chosen)
-                  : current.kind === 'write' || current.kind === 'cloze'
-                    ? writeWrongHint(correctAnswerLabel(), typed)
-                    : current.kind === 'tiles'
-                      ? tilesWrongHint(correctAnswerLabel())
-                      : mcWrongHint(correctAnswerLabel(), chosen)}
+                  : current.kind === 'article'
+                    ? articleWrongHint(current.answerArticle, current.bareWord, chosen)
+                    : current.kind === 'write' || current.kind === 'cloze'
+                      ? writeWrongHint(correctAnswerLabel(), typed)
+                      : current.kind === 'tiles'
+                        ? tilesWrongHint(correctAnswerLabel())
+                        : mcWrongHint(correctAnswerLabel(), chosen)}
               </p>
               <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
             </div>

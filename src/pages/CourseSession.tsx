@@ -24,7 +24,7 @@ import { gradeCloze, gradeTileOrder } from '../lib/practice-games'
 import { capsuleChrome } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
 import { courseCorrectDelayMs, courseVerdictCta } from '../lib/course-verdict'
-import { courseWrongHaptic, mcWrongHint, writeWrongHint, tilesWrongHint, WRONG_ERROR_BOOK } from '../lib/course-feedback'
+import { articleWrongHint, courseWrongHaptic, mcWrongHint, writeWrongHint, tilesWrongHint, WRONG_ERROR_BOOK } from '../lib/course-feedback'
 
 type Mode = 'review' | 'errors'
 
@@ -91,6 +91,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
   const [typed, setTyped] = useState('')
   const [placed, setPlaced] = useState<number[]>([])
   const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
+  const [chosen, setChosen] = useState<string | null>(null)
   const [spokenOnce, setSpokenOnce] = useState(false)
   const { speak, stop, speechUi } = useSpeech()
   const recordStudy = useStore((s) => s.recordStudy)
@@ -109,6 +110,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
     setTyped('')
     setPlaced([])
     setStatus('idle')
+    setChosen(null)
     setSpokenOnce(false)
     clearPlay()
     return () => {
@@ -204,6 +206,7 @@ export default function CourseSession({ mode }: { mode: Mode }) {
     clearPlay()
     setTyped('')
     setPlaced([])
+    setChosen(null)
     setSpokenOnce(false)
     setStatus('idle')
     if (index + 1 >= cards.length) nav('/study')
@@ -220,7 +223,9 @@ export default function CourseSession({ mode }: { mode: Mode }) {
     if (current.kind === 'listen' || current.kind === 'read') return current.answerZh
     if (current.kind === 'write' || current.kind === 'cloze') return current.answer
     if (current.kind === 'tiles') return current.answer.join(' ')
-    return current.sentenceDe
+    if (current.kind === 'article') return current.answerArticle
+    if (current.kind === 'speak') return current.sentenceDe
+    return ''
   }
 
   const ref =
@@ -305,6 +310,39 @@ export default function CourseSession({ mode }: { mode: Mode }) {
               </div>
             </>
           )}
+
+          {current.kind === 'article' && (
+            <>
+              <p className="text-2xl font-bold" lang="de">{current.bareWord}</p>
+              <p className="mt-1 text-sm text-zinc-500">{current.zh}</p>
+              <p className="mt-4 text-sm text-zinc-500">选出正确的冠词：</p>
+              <div className={`mt-3 grid grid-cols-3 gap-2 ${status === 'wrong' ? 'course-answer-shake' : ''}`}>
+                {current.options.map((art) => {
+                  let optCls = 'card w-full p-3 text-center text-sm font-medium'
+                  if (status === 'correct' && art === current.answerArticle) optCls += ' course-answer-correct'
+                  if (status === 'wrong' && chosen === art) optCls += ' course-answer-wrong'
+                  if (status === 'wrong' && art === current.answerArticle) optCls += ' course-answer-correct'
+                  return (
+                    <button
+                      key={art}
+                      type="button"
+                      disabled={status !== 'idle'}
+                      className={optCls}
+                      lang="de"
+                      onClick={() => {
+                        setChosen(art)
+                        if (art === current.answerArticle) markCorrect()
+                        else markWrong()
+                      }}
+                    >
+                      {art}
+                    </button>
+                  )
+                })}
+              </div>
+            </>
+          )}
+
           {current.kind === 'write' && (
             <>
               <p>{current.promptZh}</p>
@@ -400,11 +438,13 @@ export default function CourseSession({ mode }: { mode: Mode }) {
             <>
               <div className="course-feedback-slot mt-auto pt-6">
                 <p className="font-medium text-red-500 dark:text-red-300">
-                  {card?.kind === 'practice' && (card.item.kind === 'write' || card.item.kind === 'cloze')
-                    ? writeWrongHint(correctLabel(), typed)
-                    : card?.kind === 'practice' && card.item.kind === 'tiles'
-                      ? tilesWrongHint(correctLabel())
-                      : mcWrongHint(correctLabel())}
+                  {card?.kind === 'practice' && card.item.kind === 'article'
+                    ? articleWrongHint(card.item.answerArticle, card.item.bareWord, chosen)
+                    : card?.kind === 'practice' && (card.item.kind === 'write' || card.item.kind === 'cloze')
+                      ? writeWrongHint(correctLabel(), typed)
+                      : card?.kind === 'practice' && card.item.kind === 'tiles'
+                        ? tilesWrongHint(correctLabel())
+                        : mcWrongHint(correctLabel(), chosen)}
                 </p>
                 <p className="mt-1 text-sm text-zinc-500">{WRONG_ERROR_BOOK}</p>
               </div>

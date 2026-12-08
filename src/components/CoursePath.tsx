@@ -12,9 +12,10 @@ import {
   PenLine,
   Play,
 } from 'lucide-react'
-import { A1_COURSE, A1_UNITS } from '../data/courses/a1-path'
 import type { CourseUnitKind } from '../data/courses/types'
+import { courseById, unitsOfCourse } from '../data/courses/catalog'
 import {
+  activeCourseIdOf,
   completedCount,
   unitStarsFor,
   currentUnitId,
@@ -59,10 +60,13 @@ function KindIcon({ kind }: { kind: CourseUnitKind }) {
  */
 export default function CoursePath() {
   const progress = loadCourseProgress()
-  const path = pathCta(progress)
+  const activeCourseId = activeCourseIdOf(progress)
+  const course = courseById(activeCourseId)
+  const units = unitsOfCourse(activeCourseId)
+  const path = pathCta(progress, activeCourseId)
   const reinforce = reinforceCtas(progress)
-  const done = completedCount(progress)
-  const cur = currentUnitId(progress)
+  const done = completedCount(progress, activeCourseId)
+  const cur = currentUnitId(progress, activeCourseId)
   const midUnit = progress.inProgress?.unitId ?? null
   const trailRef = useRef<HTMLDivElement | null>(null)
   const currentRef = useRef<HTMLDivElement | null>(null)
@@ -75,18 +79,18 @@ export default function CoursePath() {
   const nodes = useMemo(
     () =>
       buildCoursePathNodes({
-        units: A1_UNITS,
+        units,
         completedUnitIds: progress.completedUnitIds,
         currentUnitId: cur,
         isUnlocked: (id) => isUnitUnlocked(progress, id),
         midProgressUnitId: midUnit && !isUnitCompleted(progress, midUnit) ? midUnit : null,
       }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [progress.completedUnitIds.join(','), cur, midUnit, progress.updatedAt],
+    [units, progress.completedUnitIds.join(','), cur, midUnit, progress.updatedAt],
   )
 
-  const sections = useMemo(() => buildCoursePathSections(nodes), [nodes])
-  const progressPct = Math.round((done / 15) * 100)
+  const sections = useMemo(() => buildCoursePathSections(nodes, activeCourseId), [nodes, activeCourseId])
+  const progressPct = units.length > 0 ? Math.round((done / units.length) * 100) : 0
 
   const measureSnake = () => {
     const trail = trailRef.current
@@ -171,14 +175,14 @@ export default function CoursePath() {
           <div className="flex items-center gap-2">
             <BookOpen size={16} className="text-amber-500 dark:text-amber-300" />
             <div className="min-w-0">
-              <div className="text-base font-semibold tracking-tight">{A1_COURSE.title}</div>
+              <div className="text-base font-semibold tracking-tight">{course.title}</div>
             </div>
           </div>
           <div className="course-path-progress mt-2">
             <div className="course-path-progress-track" aria-hidden>
               <div className="course-path-progress-fill" style={{ width: `${progressPct}%` }} />
             </div>
-            <div className="mt-1 text-[11px] tabular-nums text-zinc-500">已完成 {done} / 15 课</div>
+            <div className="mt-1 text-[11px] tabular-nums text-zinc-500">已完成 {done} / {units.length} 课</div>
           </div>
 
           {path.kind !== 'done' ? (
