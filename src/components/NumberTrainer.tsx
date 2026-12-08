@@ -4,7 +4,12 @@ import { Hash, Turtle, Volume2, X } from 'lucide-react'
 import { useSpeech } from '../hooks/useSpeech'
 import { speakSequence, stopSpeaking, unlockMobileSpeech } from '../lib/tts'
 import { NUMBER_ANCHORS, NUMBER_RANGES, numberToGerman, type RangeId } from '../lib/numbers'
-import { numberSpaceReplaysWhileTyping, numberWordMatch } from '../lib/number-drill'
+import {
+  numberCoursePlan,
+  numberCoursePosition,
+  numberSpaceReplaysWhileTyping,
+  numberWordMatch,
+} from '../lib/number-drill'
 import { useStore } from '../store'
 import { useVisualViewportLock } from '../hooks/useVisualViewportLock'
 import { capsuleChrome, type AudioUiState } from '../lib/teach-playback-ui'
@@ -29,25 +34,55 @@ export default function NumberTrainer({
   initial,
   maxTasks,
   onCourseComplete,
+  courseListenFirst = false,
 }: {
   onExit: () => void
   initial?: { n: number; rangeId?: RangeId; drill?: Drill; alreadyPlaying?: boolean } | null
   maxTasks?: number
   onCourseComplete?: () => void
+  /** 课程「数字训练」听力优先：固定 听音辨数 5 → 数字串 2 → 看数写词 1，隐藏自由切换 */
+  courseListenFirst?: boolean
 }) {
   const courseMode = Boolean(onCourseComplete)
-  const [drill, setDrill] = useState<Drill>(
+  const planMode = courseMode && courseListenFirst
+  const [freeDrill, setDrill] = useState<Drill>(
     initial?.drill && initial.drill !== 'table' ? initial.drill : 'listen',
   )
   const [rangeId, setRangeId] = useState<RangeId>(courseMode ? 'basic' : (initial?.rangeId ?? 'basic'))
   const [score, setScore] = useState({ ok: 0, total: 0 })
+  const scoreRef = useRef(score)
+  scoreRef.current = score
+  /** 计划模式：当前屏幕上这题之前已完成的题数（只在进入下一题时推进，保留本题反馈） */
+  const [presented, setPresented] = useState(0)
+  const planPos = numberCoursePosition(presented)
+  const drill: Drill = planMode ? planPos.drill : freeDrill
+  const presentedRef = useRef(presented)
+  presentedRef.current = presented
   const range = NUMBER_RANGES.find((r) => r.id === (courseMode ? 'basic' : rangeId))!
   const shellRef = useRef<HTMLDivElement>(null)
   useVisualViewportLock(shellRef, true)
 
   const onScore = (ok: boolean) => setScore((s) => ({ ok: s.ok + (ok ? 1 : 0), total: s.total + 1 }))
+  /** 子练习进入下一题：按已计分题数决定所处阶段（重复调用不会多跳）。返回 true 表示下一题换了阶段。 */
+  const onAdvance = (): boolean => {
+    const completed = scoreRef.current.total
+    const changesPhase =
+      planMode && numberCoursePosition(completed).drill !== numberCoursePosition(presentedRef.current).drill
+    presentedRef.current = completed
+    setPresented(completed)
+    return changesPhase
+  }
 
   useEffect(() => () => stopSpeaking(), [])
+
+  /** 计划模式换阶段时停掉上一阶段刚开播的下一题音频（避免听音辨数的音频串到数字串阶段） */
+  const prevDrillRef = useRef(drill)
+  useEffect(() => {
+    if (prevDrillRef.current !== drill) {
+      prevDrillRef.current = drill
+      if (planMode) stopSpeaking()
+    }
+  }, [drill, planMode])
 
   const switchDrill = (next: Drill) => {
     stopSpeaking()
@@ -78,6 +113,9 @@ export default function NumberTrainer({
           </span>
         </div>
 
+        {planMode ? (
+          <NumberCoursePhaseBar presented={presented} />
+        ) : (
         <div className="mt-3 grid grid-cols-2 gap-1.5 sm:grid-cols-4">
           {(courseMode ? DRILLS.filter((d) => d.id !== 'table') : DRILLS).map((d) => (
             <button
@@ -94,6 +132,7 @@ export default function NumberTrainer({
             </button>
           ))}
         </div>
+        )}
 
         {drill !== 'table' && !courseMode && (
           <div className="mt-2 flex flex-wrap justify-center gap-1.5">
@@ -114,7 +153,11 @@ export default function NumberTrainer({
           </div>
         )}
         {courseMode && (
-          <p className="mt-2 text-center text-[11px] text-zinc-400">本课锁定：基础 0–20</p>
+          <p className="mt-2 text-center text-[11px] text-zinc-400">
+            {planMode
+              ? '本课以听力为主：听音辨数 5 题 · 数字串听力 2 题 · 看数写词 1 题 · 锁定基础 0–20'
+              : '本课锁定：基础 0–20'}
+          </p>
         )}
 
         {onCourseComplete && (
@@ -146,22 +189,62 @@ export default function NumberTrainer({
               key={`l-${rangeId}`}
               max={range.max}
               onScore={onScore}
+              onAdvance={onAdvance}
               seed={initial?.drill === 'listen' || !initial?.drill ? initial?.n : undefined}
               alreadyPlaying={Boolean(initial?.alreadyPlaying && (initial?.drill ?? 'listen') === 'listen')}
             />
           )}
-          {drill === 'spell' && <SpellDrill key={`s-${rangeId}`} max={range.max} onScore={onScore} />}
+          {drill === 'spell' && (
+            <SpellDrill key={`s-${rangeId}`} max={range.max} onScore={onScore} onAdvance={onAdvance} />
+          )}
           {drill === 'sequence' && (
             <SequenceDrill
               key={`q-${rangeId}`}
               max={range.max}
               onScore={onScore}
+              onAdvance={onAdvance}
               autoStart={Boolean(initial?.alreadyPlaying && initial?.drill === 'sequence')}
             />
           )}
           {drill === 'table' && <TableDrill />}
         </div>
       </div>
+    </div>
+  )
+}
+
+/** 课程计划只读阶段指示：听力 3/5 → 数字串 1/2 → 写词 1/1（不可点击切换） */
+function NumberCoursePhaseBar({ presented }: { presented: number }) {
+  const plan = numberCoursePlan()
+  const pos = numberCoursePosition(presented)
+  return (
+    <div
+      className="mt-3 grid grid-cols-3 gap-1.5"
+      role="list"
+      aria-label={`本课阶段：${pos.text}`}
+      data-testid="number-course-phases"
+    >
+      {plan.phases.map((p, i) => {
+        const state = i < pos.phaseIndex ? 'done' : i === pos.phaseIndex ? 'current' : 'todo'
+        const shown = state === 'done' ? p.count : state === 'current' ? pos.indexInPhase : 0
+        return (
+          <div
+            key={p.drill}
+            role="listitem"
+            aria-current={state === 'current' ? 'step' : undefined}
+            className={`chip justify-center border text-[12px] ${
+              state === 'current'
+                ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                : state === 'done'
+                  ? 'border-emerald-400/40 text-emerald-600 dark:text-emerald-300'
+                  : 'border-zinc-200 text-zinc-400 dark:border-white/10'
+            }`}
+          >
+            {state === 'done' ? '✓ ' : ''}
+            {p.label} {shown}/{p.count}
+          </div>
+        )
+      })}
     </div>
   )
 }
@@ -193,11 +276,13 @@ function usePlayUi() {
 function ListenDrill({
   max,
   onScore,
+  onAdvance,
   seed,
   alreadyPlaying,
 }: {
   max: number
   onScore: (ok: boolean) => void
+  onAdvance?: () => boolean
   seed?: number
   alreadyPlaying?: boolean
 }) {
@@ -213,7 +298,8 @@ function ListenDrill({
     setN(v)
     setText('')
     setResult(null)
-    void playTracked(numberToGerman(v))
+    const changesPhase = onAdvance?.() ?? false
+    if (!changesPhase) void playTracked(numberToGerman(v))
   }
 
   const submit = () => {
@@ -319,7 +405,15 @@ function ListenDrill({
   )
 }
 
-function SpellDrill({ max, onScore }: { max: number; onScore: (ok: boolean) => void }) {
+function SpellDrill({
+  max,
+  onScore,
+  onAdvance,
+}: {
+  max: number
+  onScore: (ok: boolean) => void
+  onAdvance?: () => void
+}) {
   const { speak } = useSpeech()
   const [n, setN] = useState(() => rnd(max))
   const [text, setText] = useState('')
@@ -330,6 +424,7 @@ function SpellDrill({ max, onScore }: { max: number; onScore: (ok: boolean) => v
     setN(rnd(max))
     setText('')
     setResult(null)
+    onAdvance?.()
   }
 
   const submit = () => {
@@ -395,10 +490,12 @@ type SeqPhase = 'idle' | 'playing' | 'answering' | 'checked'
 function SequenceDrill({
   max,
   onScore,
+  onAdvance,
   autoStart,
 }: {
   max: number
   onScore: (ok: boolean) => void
+  onAdvance?: () => boolean
   autoStart?: boolean
 }) {
   const settings = useStoreSettings()
@@ -473,7 +570,8 @@ function SequenceDrill({
 
   const next = () => {
     const list = rebuild(len)
-    void playSeq(list)
+    const changesPhase = onAdvance?.() ?? false
+    if (!changesPhase) void playSeq(list)
   }
 
   const normal = capsuleChrome(audioUi, 'normal', '重播数字串')

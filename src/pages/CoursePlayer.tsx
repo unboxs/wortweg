@@ -131,6 +131,7 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
       return (
         <NumberTrainer
           maxTasks={8}
+          courseListenFirst={unit.id === 'a1-skill-numbers'}
           onCourseComplete={markDone}
           onExit={() => nav('/study')}
         />
