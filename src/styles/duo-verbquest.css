@@ -21,6 +21,7 @@
   --duo-radius: 16px;
   --duo-shadow-sm: 0 1px 2px rgb(15 23 42 / 0.06), 0 1px 3px rgb(15 23 42 / 0.06);
   --duo-shadow-md: 0 4px 14px rgb(15 23 42 / 0.08);
+  --duo-3d-edge: 0 3px 0 var(--duo-border);
 }
 
 html.dark {
@@ -42,13 +43,15 @@ html.dark {
   --duo-shadow-md: 0 4px 14px rgb(0 0 0 / 0.45);
 }
 
-/* === VerbQuest Duo surfaces === */
+/* === Shell === */
 
 .vq-shell {
-  min-height: 100%;
+  min-height: 100dvh;
   background: var(--duo-bg);
   color: var(--duo-text);
   padding: 1rem 1rem calc(2rem + env(safe-area-inset-bottom, 0px));
+  padding-left: max(1rem, env(safe-area-inset-left, 0px));
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
   max-width: 28rem;
   width: 100%;
   margin: 0 auto;
@@ -114,6 +117,8 @@ html.dark .vq-hud-xp {
   color: var(--duo-green);
 }
 
+/* === Tabs === */
+
 .vq-tabs {
   display: flex;
   flex-wrap: nowrap;
@@ -139,12 +144,11 @@ html.dark .vq-hud-xp {
 }
 
 .vq-tab {
-  flex: 0 0 auto;
-  white-space: nowrap;
+  flex: 1 1 0;
   min-height: 44px;
-  min-width: 5.5rem;
+  white-space: nowrap;
   text-align: center;
-  padding: 0.5rem 0.9rem;
+  padding: 0.5rem 0.6rem;
   border-radius: 999px;
   font-size: 0.85rem;
   font-weight: 700;
@@ -180,6 +184,8 @@ html.dark .vq-tab--active {
   color: #ffffff;
 }
 
+/* === Cards === */
+
 .vq-card {
   background: var(--duo-card);
   border: 2px solid var(--duo-border);
@@ -187,6 +193,58 @@ html.dark .vq-tab--active {
   box-shadow: var(--duo-shadow-md);
   padding: 1.25rem;
 }
+
+/* === Compact chips (shared by Lab / Adventure / Studio) === */
+
+.vq-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-height: 40px;
+  padding: 0.4rem 0.75rem;
+  border-radius: 12px;
+  border: 2px solid var(--duo-border);
+  background: var(--duo-card);
+  color: var(--duo-text);
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: var(--duo-3d-edge);
+  transition: background 0.12s, border-color 0.12s, transform 0.05s;
+}
+
+.vq-chip:hover {
+  border-color: var(--duo-green);
+  background: var(--duo-green-light);
+}
+
+html.dark .vq-chip:hover {
+  background: color-mix(in srgb, var(--duo-green-light) 50%, var(--duo-card));
+}
+
+.vq-chip:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--duo-border);
+}
+
+.vq-chip.is-selected {
+  background: var(--duo-green);
+  border-color: var(--duo-green-dark);
+  color: #ffffff;
+  box-shadow: 0 3px 0 var(--duo-green-dark);
+}
+
+.vq-chip-sub {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+/* === Lab === */
 
 .vq-lab {
   background: var(--duo-blue-light);
@@ -199,6 +257,164 @@ html.dark .vq-lab {
   background: color-mix(in srgb, var(--duo-blue-light) 60%, var(--duo-card));
 }
 
+.vq-lab__section {
+  margin-bottom: 1rem;
+}
+
+.vq-lab__section-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem;
+}
+
+.vq-lab__verb-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.vq-lab__verb {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.45rem 0.6rem;
+}
+
+.vq-lab__verb-inf {
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+.vq-lab__verb-meaning {
+  font-size: 0.72rem;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.vq-lab__pronoun-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.vq-lab__pronoun {
+  padding: 0.35rem 0.7rem;
+  min-height: 38px;
+}
+
+.vq-lab__pronoun-label {
+  font-weight: 700;
+}
+
+.vq-lab__pronoun-sub {
+  margin: 0.5rem 0 0;
+  font-size: 0.78rem;
+  color: var(--duo-muted);
+  font-weight: 600;
+}
+
+.vq-lab__result,
+.vq-lab__example {
+  margin-bottom: 0.75rem;
+}
+
+.vq-lab__result-title {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.vq-lab__stem-ending {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  margin-bottom: 0.5rem;
+}
+
+.vq-lab__stem {
+  color: var(--duo-blue-dark);
+  font-weight: 800;
+}
+
+html.dark .vq-lab__stem {
+  color: var(--duo-blue);
+}
+
+.vq-lab__plus,
+.vq-lab__equals {
+  color: var(--duo-muted);
+  font-weight: 800;
+}
+
+.vq-lab__ending {
+  color: var(--duo-purple);
+  font-weight: 800;
+}
+
+.vq-lab__form {
+  color: var(--duo-green-dark);
+  font-weight: 800;
+}
+
+html.dark .vq-lab__form {
+  color: var(--duo-green);
+}
+
+@media (max-width: 420px) {
+  .vq-lab__stem-ending {
+    font-size: 1.05rem;
+    gap: 0.3rem;
+  }
+}
+
+.vq-lab__explain {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--duo-text);
+  overflow-wrap: anywhere;
+}
+
+.vq-lab__example-de {
+  font-weight: 700;
+  color: var(--duo-blue-dark);
+  margin: 0 0 0.2rem;
+  overflow-wrap: anywhere;
+}
+
+html.dark .vq-lab__example-de {
+  color: var(--duo-blue);
+}
+
+.vq-lab__example-zh {
+  color: var(--duo-muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.vq-lab__cheats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.vq-lab__cheat {
+  background: var(--duo-card);
+  border: 2px solid var(--duo-border);
+  border-radius: 14px;
+  padding: 0.7rem;
+  font-size: 0.82rem;
+}
+
+/* === Equation (adventure) === */
+
 .vq-equation {
   display: flex;
   flex-wrap: wrap;
@@ -208,6 +424,7 @@ html.dark .vq-lab {
   font-size: 1.4rem;
   font-weight: 800;
   margin: 0.75rem 0;
+  overflow-wrap: anywhere;
 }
 
 .vq-equation-pronoun {
@@ -257,12 +474,50 @@ html.dark .vq-morph-stem {
   color: #ffffff;
 }
 
+/* === Map / Adventure === */
+
 .vq-map {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
   gap: 0.6rem;
   padding: 1rem 0;
+  width: 100%;
+}
+
+.vq-map__levels {
+  display: grid;
+  gap: 0.6rem;
+  width: 100%;
+}
+
+.vq-map__level {
+  text-align: left;
+  width: 100%;
+  min-height: 48px;
+}
+
+.vq-map__level--locked {
+  opacity: 0.55;
+}
+
+.vq-map__hearts {
+  font-weight: 800;
+}
+
+.vq-map__options,
+.vq-studio__options {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.vq-map__sticky-cta {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  padding: 0.75rem 0 calc(0.5rem + env(safe-area-inset-bottom, 0px));
+  background: linear-gradient(to top, var(--duo-bg) 65%, transparent);
 }
 
 .vq-map-node {
@@ -304,6 +559,8 @@ html.dark .vq-morph-stem {
 html.dark .vq-map-node--current {
   color: var(--duo-green);
 }
+
+/* === Quiz options === */
 
 .vq-option {
   display: flex;
@@ -351,12 +608,34 @@ html.dark .vq-option--correct {
   color: var(--duo-red);
 }
 
+/* === Studio === */
+
 .vq-studio {
-  background: var(--duo-purple);
-  border: 2px solid color-mix(in srgb, var(--duo-purple) 70%, #000);
+  background: var(--duo-card);
+  border: 2px solid color-mix(in srgb, var(--duo-purple) 60%, var(--duo-border));
   border-radius: 20px;
   padding: 1.25rem;
-  color: #ffffff;
+  color: var(--duo-text);
+}
+
+.vq-studio__scenario-card,
+.vq-scenario-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  text-align: left;
+  width: 100%;
+}
+
+.vq-studio__scenario-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.vq-studio__avatar {
+  font-size: 1.6rem;
 }
 
 .vq-chat {
@@ -367,11 +646,12 @@ html.dark .vq-option--correct {
 }
 
 .vq-chat-bubble {
-  max-width: 80%;
+  max-width: 85%;
   padding: 0.6rem 0.9rem;
   border-radius: 16px;
   font-size: 0.92rem;
   line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 
 .vq-chat-bubble--them {
@@ -396,13 +676,42 @@ html.dark .vq-option--correct {
   margin-top: 0.15rem;
 }
 
-.vq-footer-attr {
-  margin-top: 1.25rem;
-  text-align: center;
-  font-size: 0.72rem;
-  color: var(--duo-muted);
-  line-height: 1.4;
+.vq-studio__npc-bubble,
+.vq-chat-bubble--them {
+  background: var(--duo-blue-light);
+  border: 2px solid var(--duo-border);
+  border-radius: 14px;
+  padding: 0.7rem 0.85rem;
+  margin: 0.4rem 0;
 }
+
+html.dark .vq-studio__npc-bubble {
+  background: color-mix(in srgb, var(--duo-blue-light) 55%, var(--duo-card));
+}
+
+.vq-studio__user-bubble {
+  background: var(--duo-green-light);
+  border: 2px solid var(--duo-border);
+  border-radius: 14px;
+  padding: 0.7rem 0.85rem;
+  margin: 0.4rem 0;
+  color: var(--duo-green-dark);
+}
+
+html.dark .vq-studio__user-bubble {
+  color: var(--duo-green);
+}
+
+.vq-studio__user-bubble--no {
+  background: #ffe2e2;
+  color: var(--duo-red);
+}
+
+html.dark .vq-studio__user-bubble--no {
+  background: color-mix(in srgb, var(--duo-red) 20%, var(--duo-card));
+}
+
+/* === Progress / badge / footer === */
 
 .vq-progress {
   height: 0.7rem;
@@ -435,64 +744,13 @@ html.dark .vq-badge {
   color: var(--duo-green);
 }
 
-/* === Extra layout helpers used by VerbQuest React port === */
-.vq-lab__section { margin-bottom: 1rem; }
-.vq-lab__section-title { font-size: 0.95rem; font-weight: 800; margin: 0 0 0.5rem; }
-.vq-lab__verbs, .vq-lab__pronouns, .vq-chip-row {
-  display: flex; flex-wrap: wrap; gap: 0.45rem;
+.vq-footer-attr {
+  margin-top: 1.25rem;
+  text-align: center;
+  font-size: 0.72rem;
+  color: var(--duo-muted);
+  line-height: 1.4;
 }
-.vq-lab__verb.is-selected,
-.vq-lab__pronoun.is-selected,
-.vq-chip.is-selected {
-  background: var(--duo-green);
-  border-color: var(--duo-green-dark);
-  color: #fff;
-  --btn-3d-edge: var(--duo-green-dark);
-}
-.vq-lab__result, .vq-lab__example, .vq-card { margin-bottom: 0.75rem; }
-.vq-lab__stem { color: var(--duo-blue-dark); font-weight: 800; }
-.vq-lab__ending { color: var(--duo-purple); font-weight: 800; }
-.vq-lab__example-de { font-weight: 700; color: var(--duo-blue-dark); }
-.vq-lab__example-zh { color: var(--duo-muted); font-size: 0.9rem; }
-.vq-lab__cheats {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-  gap: 0.5rem;
-  margin-top: 0.75rem;
-}
-.vq-lab__cheat {
-  background: var(--duo-card);
-  border: 2px solid var(--duo-border);
-  border-radius: 14px;
-  padding: 0.7rem;
-  font-size: 0.82rem;
-}
-.vq-map__levels { display: grid; gap: 0.6rem; }
-.vq-map__level { text-align: left; width: 100%; }
-.vq-map__level--locked { opacity: 0.55; }
-.vq-map__hearts { font-weight: 800; }
-.vq-map__options, .vq-studio__options { display: grid; gap: 0.5rem; margin-top: 0.75rem; }
-.vq-studio__avatar { font-size: 1.6rem; }
-.vq-studio__scenario-card, .vq-scenario-card {
-  display: flex; flex-direction: column; gap: 0.25rem;
-  text-align: left; width: 100%;
-}
-.vq-studio__npc-bubble, .vq-chat-bubble--them {
-  background: var(--duo-blue-light);
-  border: 2px solid var(--duo-border);
-  border-radius: 14px;
-  padding: 0.7rem 0.85rem;
-  margin: 0.4rem 0;
-}
-.vq-studio__user-bubble {
-  background: var(--duo-green-light);
-  border: 2px solid var(--duo-border);
-  border-radius: 14px;
-  padding: 0.7rem 0.85rem;
-  margin: 0.4rem 0;
-}
-.vq-studio__user-bubble--no { background: #ffe2e2; }
-.vq-chip-sub { display: block; font-size: 0.7rem; font-weight: 500; opacity: 0.85; }
 
 /* ── VerbQuest 入口卡片（Study 课程 tab） ─────────────────────────── */
 
@@ -532,4 +790,190 @@ html.dark .vq-badge {
 .dark .vq-entry-icon {
   background: rgba(255, 255, 255, 0.1);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* === COM-24 mobile layout helpers (map header/stats + studio feedback) === */
+.vq-map__stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem 0.85rem;
+  width: 100%;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--duo-muted);
+}
+
+.vq-map__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.5rem;
+  width: 100%;
+}
+
+.vq-map__back { flex: 0 0 auto; }
+.vq-map__level-label {
+  flex: 1 1 auto;
+  font-weight: 800;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+.vq-map__progress {
+  flex: 0 0 auto;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--duo-muted);
+}
+.vq-map__header > .vq-map__hearts {
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+.vq-map--playing > .vq-progress {
+  width: 100%;
+}
+
+.vq-map__level {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas:
+    "id name"
+    "id tag"
+    "desc desc";
+  gap: 0.15rem 0.65rem;
+  padding: 0.85rem 1rem;
+  box-sizing: border-box;
+}
+.vq-map__level-id { grid-area: id; font-weight: 800; }
+.vq-map__level-name { grid-area: name; font-weight: 800; overflow-wrap: anywhere; }
+.vq-map__level-tag { grid-area: tag; font-size: 0.75rem; color: var(--duo-muted); font-weight: 600; }
+.vq-map__level-desc { grid-area: desc; font-size: 0.8rem; color: var(--duo-muted); overflow-wrap: anywhere; }
+
+.vq-map__question-card { width: 100%; box-sizing: border-box; }
+.vq-map__question-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--duo-muted);
+  margin-bottom: 0.35rem;
+}
+.vq-map__question-prompt {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem;
+  overflow-wrap: anywhere;
+}
+.vq-map__question-hint {
+  font-size: 0.85rem;
+  color: var(--duo-muted);
+  margin: 0 0 0.5rem;
+}
+.vq-map__feedback {
+  margin-top: 0.85rem;
+  padding: 0.75rem;
+  border-radius: 14px;
+  border: 2px solid var(--duo-border);
+}
+.vq-map__feedback--ok {
+  background: var(--duo-green-light);
+  border-color: var(--duo-green);
+}
+.vq-map__feedback--no {
+  background: color-mix(in srgb, var(--duo-red) 12%, var(--duo-card));
+  border-color: var(--duo-red);
+}
+.vq-map__feedback-result { font-weight: 800; margin: 0 0 0.25rem; }
+.vq-map__feedback-explain { margin: 0; font-size: 0.88rem; overflow-wrap: anywhere; }
+
+.vq-map__sticky-cta .btn,
+.vq-map__sticky-cta .vq-map__next {
+  width: 100%;
+  min-height: 48px;
+  justify-content: center;
+}
+
+.vq-map__fail-card,
+.vq-map__complete-card {
+  width: 100%;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.vq-studio__list-title {
+  margin: 0 0 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+.vq-studio__chat-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+  margin-bottom: 0.75rem;
+  width: 100%;
+}
+.vq-studio__npc-name { font-weight: 800; min-width: 0; }
+.vq-studio__step-counter {
+  margin-left: auto;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--duo-muted);
+}
+.vq-studio__prompt {
+  font-weight: 700;
+  margin: 0.5rem 0;
+  overflow-wrap: anywhere;
+}
+.vq-studio__result {
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 14px;
+  border: 2px solid var(--duo-border);
+}
+.vq-studio__result--ok {
+  background: var(--duo-green-light);
+  border-color: var(--duo-green);
+}
+.vq-studio__result--no {
+  background: color-mix(in srgb, var(--duo-red) 12%, var(--duo-card));
+  border-color: var(--duo-red);
+}
+.vq-studio__result-msg { font-weight: 800; margin: 0 0 0.25rem; }
+.vq-studio__result-explain { margin: 0 0 0.5rem; font-size: 0.88rem; overflow-wrap: anywhere; }
+
+.vq-chat-bubble--ok {
+  background: var(--duo-green);
+  color: #fff;
+}
+.vq-chat-bubble--no {
+  background: color-mix(in srgb, var(--duo-red) 85%, #000);
+  color: #fff;
+}
+.vq-studio__user-feedback {
+  margin: 0.25rem 0 0;
+  font-size: 0.78rem;
+  opacity: 0.95;
+}
+.vq-studio__npc-de { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+.vq-studio__npc-cn { margin: 0.2rem 0 0; font-size: 0.8rem; opacity: 0.85; }
+.vq-studio__user-text { margin: 0; overflow-wrap: anywhere; }
+.vq-studio__scenario-title { font-weight: 800; }
+.vq-studio__scenario-desc,
+.vq-studio__scenario-npc { font-size: 0.8rem; color: var(--duo-muted); }
+
+@media (max-width: 420px) {
+  .vq-map__header {
+    row-gap: 0.25rem;
+  }
+  .vq-map__level-label {
+    flex: 1 1 100%;
+    order: 3;
+  }
+  .vq-lab__pronoun {
+    padding: 0.3rem 0.55rem;
+    font-size: 0.85rem;
+  }
 }

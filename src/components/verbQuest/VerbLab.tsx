@@ -45,7 +45,9 @@ export default function VerbLab({
           {verbs.map((v, i) => (
             <button
               key={v.infinitive}
-              className={`vq-card btn btn-3d ${i === selectedVerbIdx ? 'btn-duo-green' : ''}`}
+              type="button"
+              className={`vq-chip vq-lab__verb ${i === selectedVerbIdx ? 'is-selected' : ''}`}
+              aria-pressed={i === selectedVerbIdx}
               onClick={() => onSelectVerb(i)}
             >
               <span className="vq-lab__verb-inf">{v.infinitive}</span>
@@ -62,14 +64,16 @@ export default function VerbLab({
           {pronouns.map((p) => (
             <button
               key={p.id}
-              className={`vq-card btn btn-3d ${p.id === selectedPronounId ? 'btn-duo-green' : ''}`}
+              type="button"
+              className={`vq-chip vq-lab__pronoun ${p.id === selectedPronounId ? 'is-selected' : ''}`}
+              aria-pressed={p.id === selectedPronounId}
               onClick={() => onSelectPronoun(p.id)}
             >
-              <span className="vq-lab__pronoun-label">{p.label}</span>
-              <span className="vq-lab__pronoun-sub">{p.sub}</span>
+              <span className="vq-lab__pronoun-label">{p.label.split(/[\s/]+/)[0]}</span>
             </button>
           ))}
         </div>
+        <p className="vq-lab__pronoun-sub">{pronoun.sub}</p>
       </section>
 
       {/* 变位结果 */}

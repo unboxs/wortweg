@@ -100,9 +100,9 @@ export default function VerbAdventure({ state, onChangeState }: VerbAdventurePro
     return (
       <div className="vq-map">
         <div className="vq-map__stats">
-          <span className="vq-map__xp">⭐ XP: {state.xp}</span>
-          <span className="vq-map__hearts">❤️ × {state.hearts}</span>
-          <span className="vq-map__badges">🏅 徽章: {state.badges.length}</span>
+          <span className="vq-map__xp">⭐ {state.xp}</span>
+          <span className="vq-map__hearts">❤️ ×{state.hearts}</span>
+          <span className="vq-map__badges">🏅 {state.badges.length}</span>
         </div>
 
         <div className="vq-map__levels">
@@ -111,6 +111,7 @@ export default function VerbAdventure({ state, onChangeState }: VerbAdventurePro
             return (
               <button
                 key={level.id}
+                type="button"
                 className={`vq-card vq-map__level ${unlocked ? '' : 'vq-map__level--locked'}`}
                 style={{ borderColor: level.color, background: level.bg }}
                 onClick={() => startLevel(level)}
@@ -137,9 +138,11 @@ export default function VerbAdventure({ state, onChangeState }: VerbAdventurePro
         <div className="vq-card vq-map__fail-card">
           <p className="vq-map__fail-title">💔 生命值耗尽！</p>
           <p className="vq-map__fail-msg">别灰心，再试一次吧！</p>
-          <button className="btn btn-3d btn-duo-green" onClick={backToMap}>
-            返回地图
-          </button>
+          <div className="vq-map__sticky-cta">
+            <button type="button" className="btn btn-3d btn-duo-green" onClick={backToMap}>
+              返回地图
+            </button>
+          </div>
         </div>
       </div>
     )
@@ -154,9 +157,11 @@ export default function VerbAdventure({ state, onChangeState }: VerbAdventurePro
           <p className="vq-map__complete-msg">
             「{currentLevel.name}」已完成，获得 +{currentLevel.questions.length * 10} XP
           </p>
-          <button className="btn btn-3d btn-duo-green" onClick={backToMap}>
-            返回地图
-          </button>
+          <div className="vq-map__sticky-cta">
+            <button type="button" className="btn btn-3d btn-duo-green" onClick={backToMap}>
+              返回地图
+            </button>
+          </div>
         </div>
       </div>
     )
@@ -165,18 +170,26 @@ export default function VerbAdventure({ state, onChangeState }: VerbAdventurePro
   /* ---------- 答题视图 ---------- */
   const question = currentLevel.questions[questionIdx]
   const isCorrect = selectedOption !== null && selectedOption === question.answer
+  const isLastQuestion = questionIdx + 1 >= currentLevel.questions.length
+  const progressPct = ((questionIdx + 1) / currentLevel.questions.length) * 100
+
+  const ctaLabel = isLastQuestion ? '完成' : isCorrect ? '下一题 →' : '继续'
 
   return (
     <div className="vq-map vq-map--playing">
       <div className="vq-map__header">
-        <button className="btn btn-3d vq-map__back" onClick={backToMap}>
+        <button type="button" className="btn btn-3d vq-map__back" onClick={backToMap}>
           ← 返回
         </button>
         <span className="vq-map__level-label">{currentLevel.name}</span>
         <span className="vq-map__progress">
           {questionIdx + 1} / {currentLevel.questions.length}
         </span>
-        <span className="vq-map__hearts">❤️ × {state.hearts}</span>
+        <span className="vq-map__hearts">❤️ ×{state.hearts}</span>
+      </div>
+
+      <div className="vq-progress" role="progressbar" aria-valuenow={Math.round(progressPct)} aria-valuemin={0} aria-valuemax={100}>
+        <div className="vq-progress-fill" style={{ width: `${progressPct}%` }} />
       </div>
 
       <div className="vq-card vq-map__question-card">
@@ -186,7 +199,7 @@ export default function VerbAdventure({ state, onChangeState }: VerbAdventurePro
 
         <div className="vq-map__options">
           {question.options.map((option) => {
-            let cls = 'vq-option btn btn-3d'
+            let cls = 'vq-option'
             if (selectedOption !== null) {
               if (option === question.answer) cls += ' vq-option--correct'
               else if (option === selectedOption) cls += ' vq-option--wrong'
@@ -194,6 +207,7 @@ export default function VerbAdventure({ state, onChangeState }: VerbAdventurePro
             return (
               <button
                 key={option}
+                type="button"
                 className={cls}
                 onClick={() => handleAnswer(option)}
                 disabled={selectedOption !== null}
@@ -212,15 +226,21 @@ export default function VerbAdventure({ state, onChangeState }: VerbAdventurePro
             {question.explain && (
               <p className="vq-map__feedback-explain">{question.explain}</p>
             )}
-            <button
-              className="btn btn-3d btn-duo-green vq-map__next"
-              onClick={nextQuestion}
-            >
-              {questionIdx + 1 >= currentLevel.questions.length ? '完成' : '下一题 →'}
-            </button>
           </div>
         )}
       </div>
+
+      {selectedOption !== null && (
+        <div className="vq-map__sticky-cta">
+          <button
+            type="button"
+            className="btn btn-3d btn-duo-green vq-map__next"
+            onClick={nextQuestion}
+          >
+            {ctaLabel}
+          </button>
+        </div>
+      )}
     </div>
   )
 }

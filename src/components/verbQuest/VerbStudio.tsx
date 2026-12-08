@@ -69,11 +69,12 @@ export default function VerbStudio({ onComplete }: VerbStudioProps) {
     return (
       <div className="vq-studio">
         <h3 className="vq-studio__list-title">选择一个情景开始对话</h3>
-        <div className="vq-studio__scenario-grid">
+        <div className="vq-studio__scenario-list">
           {scenarios.map((s) => (
             <button
               key={s.id}
-              className="vq-card vq-studio__scenario-card btn btn-3d"
+              type="button"
+              className="vq-card vq-studio__scenario-card"
               onClick={() => startScenario(s)}
             >
               <span className="vq-studio__avatar" aria-hidden>{s.npcAvatar}</span>
@@ -91,11 +92,12 @@ export default function VerbStudio({ onComplete }: VerbStudioProps) {
   const step = selectedScenario.steps[stepIdx]
   const lastEntry = chatLog[chatLog.length - 1]
   const isCorrect = lastEntry?.correct ?? false
+  const isLastStep = stepIdx + 1 >= selectedScenario.steps.length
 
   return (
     <div className="vq-studio vq-studio--chat">
       <div className="vq-studio__chat-header">
-        <button className="btn btn-3d vq-studio__back" onClick={backToList}>
+        <button type="button" className="btn btn-3d vq-studio__back" onClick={backToList}>
           ← 离开
         </button>
         <span className="vq-studio__avatar" aria-hidden>{selectedScenario.npcAvatar}</span>
@@ -106,26 +108,28 @@ export default function VerbStudio({ onComplete }: VerbStudioProps) {
       </div>
 
       {/* 聊天记录 */}
-      <div className="vq-studio__chat-log">
-        {chatLog.map((entry, i) => (
-          <div key={i} className="vq-studio__chat-exchange">
-            <div className="vq-studio__npc-bubble">
-              <p className="vq-studio__npc-de" lang="de">{entry.npcDe}</p>
-              <p className="vq-studio__npc-cn">{entry.npcCn}</p>
+      {chatLog.length > 0 && (
+        <div className="vq-chat">
+          {chatLog.map((entry, i) => (
+            <div key={i} className="vq-studio__chat-exchange">
+              <div className="vq-chat-bubble vq-chat-bubble--them">
+                <p className="vq-studio__npc-de" lang="de">{entry.npcDe}</p>
+                <p className="vq-studio__npc-cn">{entry.npcCn}</p>
+              </div>
+              <div className={`vq-chat-bubble vq-chat-bubble--me ${entry.correct ? 'vq-chat-bubble--ok' : 'vq-chat-bubble--no'}`}>
+                <p className="vq-studio__user-text">{entry.userText}</p>
+                <p className="vq-studio__user-feedback">
+                  {entry.correct ? '✅' : '❌'} {entry.explain}
+                </p>
+              </div>
             </div>
-            <div className={`vq-studio__user-bubble ${entry.correct ? 'vq-studio__user-bubble--ok' : 'vq-studio__user-bubble--no'}`}>
-              <p className="vq-studio__user-text">{entry.userText}</p>
-              <p className="vq-studio__user-feedback">
-                {entry.correct ? '✅' : '❌'} {entry.explain}
-              </p>
-            </div>
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
+      )}
 
       {/* 当前步骤 */}
       <div className="vq-studio__current-step">
-        <div className="vq-studio__npc-bubble">
+        <div className="vq-chat-bubble vq-chat-bubble--them">
           <p className="vq-studio__npc-de" lang="de">{step.npcDe}</p>
           <p className="vq-studio__npc-cn">{step.npcCn}</p>
         </div>
@@ -136,7 +140,8 @@ export default function VerbStudio({ onComplete }: VerbStudioProps) {
             {step.options.map((opt) => (
               <button
                 key={opt.text}
-                className="vq-option btn btn-3d"
+                type="button"
+                className="vq-option"
                 onClick={() => handleOption(opt.text, opt.correct, opt.explain)}
               >
                 {opt.text}
@@ -149,15 +154,17 @@ export default function VerbStudio({ onComplete }: VerbStudioProps) {
               {isCorrect ? '✅ 回答正确！' : '❌ 再想想看'}
             </p>
             <p className="vq-studio__result-explain">{lastEntry?.explain}</p>
-            {isCorrect ? (
-              <button className="btn btn-3d btn-duo-green" onClick={nextStep}>
-                {stepIdx + 1 >= selectedScenario.steps.length ? '完成对话' : '继续 →'}
-              </button>
-            ) : (
-              <button className="btn btn-3d btn-duo-green" onClick={retry}>
-                重试
-              </button>
-            )}
+            <div className="vq-map__sticky-cta">
+              {isCorrect ? (
+                <button type="button" className="btn btn-3d btn-duo-green" onClick={nextStep}>
+                  {isLastStep ? '完成对话' : '继续 →'}
+                </button>
+              ) : (
+                <button type="button" className="btn btn-3d btn-duo-green" onClick={retry}>
+                  重试
+                </button>
+              )}
+            </div>
           </div>
         )}
       </div>
