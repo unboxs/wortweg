@@ -1,0 +1,509 @@
+/* === Duo tokens + VerbQuest surfaces ===
+   Imported after the tailwind import in src/index.css.
+   All colors are local design tokens in a friendly language-app style.
+   No proprietary assets or obfuscated class names are used. */
+
+:root {
+  --duo-bg: #f4f7f9;
+  --duo-card: #ffffff;
+  --duo-text: #2b3440;
+  --duo-muted: #64748b;
+  --duo-border: #e2e8f0;
+  --duo-green: #58cc02;
+  --duo-green-dark: #46a302;
+  --duo-green-light: #e5f8d6;
+  --duo-blue: #1cb0f6;
+  --duo-blue-dark: #148bc2;
+  --duo-blue-light: #ddf4ff;
+  --duo-orange: #ff9600;
+  --duo-red: #ff4b4b;
+  --duo-purple: #ce82ff;
+  --duo-radius: 16px;
+  --duo-shadow-sm: 0 1px 2px rgb(15 23 42 / 0.06), 0 1px 3px rgb(15 23 42 / 0.06);
+  --duo-shadow-md: 0 4px 14px rgb(15 23 42 / 0.08);
+}
+
+html.dark {
+  --duo-bg: #13161a;
+  --duo-card: #1e2329;
+  --duo-text: #e6edf3;
+  --duo-muted: #94a3b8;
+  --duo-border: #2f3640;
+  --duo-green: #58cc02;
+  --duo-green-dark: #3d8f01;
+  --duo-green-light: #1d3311;
+  --duo-blue: #1cb0f6;
+  --duo-blue-dark: #0f6f96;
+  --duo-blue-light: #0d2a38;
+  --duo-orange: #ff9600;
+  --duo-red: #ff4b4b;
+  --duo-purple: #ce82ff;
+  --duo-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --duo-shadow-md: 0 4px 14px rgb(0 0 0 / 0.45);
+}
+
+/* === VerbQuest Duo surfaces === */
+
+.vq-shell {
+  min-height: 100%;
+  background: var(--duo-bg);
+  color: var(--duo-text);
+  padding: 1rem 1rem 2rem;
+  max-width: 46rem;
+  margin: 0 auto;
+}
+
+.vq-hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: var(--duo-radius);
+  background: var(--duo-card);
+  border: 2px solid var(--duo-border);
+  box-shadow: var(--duo-shadow-sm);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.vq-hud-hearts {
+  color: var(--duo-red);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.vq-hud-xp {
+  color: var(--duo-green-dark);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+html.dark .vq-hud-xp {
+  color: var(--duo-green);
+}
+
+.vq-tabs {
+  display: flex;
+  gap: 0.4rem;
+  padding: 0.3rem;
+  border-radius: 999px;
+  background: var(--duo-card);
+  border: 2px solid var(--duo-border);
+  margin: 0.9rem 0;
+}
+
+.vq-tab {
+  flex: 1;
+  text-align: center;
+  padding: 0.5rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--duo-muted);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  user-select: none;
+}
+
+.vq-tab:hover {
+  background: var(--duo-green-light);
+  color: var(--duo-green-dark);
+}
+
+html.dark .vq-tab:hover {
+  color: var(--duo-green);
+}
+
+.vq-tab--active {
+  background: var(--duo-green);
+  color: #ffffff;
+}
+
+.vq-tab--active:hover {
+  background: var(--duo-green);
+  color: #ffffff;
+}
+
+.vq-card {
+  background: var(--duo-card);
+  border: 2px solid var(--duo-border);
+  border-radius: 20px;
+  box-shadow: var(--duo-shadow-md);
+  padding: 1.25rem;
+}
+
+.vq-lab {
+  background: var(--duo-blue-light);
+  border: 2px solid var(--duo-blue);
+  border-radius: 20px;
+  padding: 1.25rem;
+}
+
+html.dark .vq-lab {
+  background: color-mix(in srgb, var(--duo-blue-light) 60%, var(--duo-card));
+}
+
+.vq-equation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin: 0.75rem 0;
+}
+
+.vq-equation-pronoun {
+  color: var(--duo-blue-dark);
+}
+
+html.dark .vq-equation-pronoun {
+  color: var(--duo-blue);
+}
+
+.vq-equation-op {
+  color: var(--duo-muted);
+}
+
+.vq-equation-result {
+  color: var(--duo-green-dark);
+}
+
+html.dark .vq-equation-result {
+  color: var(--duo-green);
+}
+
+.vq-morph {
+  display: inline-flex;
+  align-items: baseline;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--duo-border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.vq-morph-stem {
+  padding: 0.35rem 0.6rem;
+  background: var(--duo-green-light);
+  color: var(--duo-green-dark);
+}
+
+html.dark .vq-morph-stem {
+  color: var(--duo-green);
+}
+
+.vq-morph-ending {
+  padding: 0.35rem 0.6rem;
+  background: var(--duo-orange);
+  color: #ffffff;
+}
+
+.vq-map {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1rem 0;
+}
+
+.vq-map-node {
+  width: 4rem;
+  height: 4rem;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  border: 2px solid var(--duo-border);
+  background: var(--duo-card);
+  color: var(--duo-muted);
+  box-shadow: var(--duo-shadow-sm);
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.vq-map-node:hover {
+  transform: translateY(-2px);
+}
+
+.vq-map-node--completed {
+  border-color: var(--duo-green-dark);
+  background: var(--duo-green);
+  color: #ffffff;
+}
+
+.vq-map-node--current {
+  width: 4.4rem;
+  height: 4.4rem;
+  border-color: var(--duo-green-dark);
+  background: var(--duo-green-light);
+  color: var(--duo-green-dark);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--duo-green) 35%, transparent);
+}
+
+html.dark .vq-map-node--current {
+  color: var(--duo-green);
+}
+
+.vq-option {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  border: 2px solid var(--duo-border);
+  background: var(--duo-card);
+  color: var(--duo-text);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.12s, border-color 0.12s, transform 0.05s;
+  user-select: none;
+}
+
+.vq-option:hover {
+  border-color: var(--duo-green);
+  background: var(--duo-green-light);
+}
+
+html.dark .vq-option:hover {
+  background: color-mix(in srgb, var(--duo-green-light) 50%, var(--duo-card));
+}
+
+.vq-option:active {
+  transform: translateY(1px);
+}
+
+.vq-option--correct {
+  border-color: var(--duo-green-dark);
+  background: var(--duo-green-light);
+  color: var(--duo-green-dark);
+}
+
+html.dark .vq-option--correct {
+  color: var(--duo-green);
+}
+
+.vq-option--wrong {
+  border-color: var(--duo-red);
+  background: color-mix(in srgb, var(--duo-red) 12%, var(--duo-card));
+  color: var(--duo-red);
+}
+
+.vq-studio {
+  background: var(--duo-purple);
+  border: 2px solid color-mix(in srgb, var(--duo-purple) 70%, #000);
+  border-radius: 20px;
+  padding: 1.25rem;
+  color: #ffffff;
+}
+
+.vq-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+
+.vq-chat-bubble {
+  max-width: 80%;
+  padding: 0.6rem 0.9rem;
+  border-radius: 16px;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.vq-chat-bubble--them {
+  align-self: flex-start;
+  background: var(--duo-card);
+  color: var(--duo-text);
+  border: 2px solid var(--duo-border);
+  border-bottom-left-radius: 4px;
+}
+
+.vq-chat-bubble--me {
+  align-self: flex-end;
+  background: var(--duo-green);
+  color: #ffffff;
+  border-bottom-right-radius: 4px;
+}
+
+.vq-chat-zh {
+  display: block;
+  font-size: 0.78rem;
+  opacity: 0.8;
+  margin-top: 0.15rem;
+}
+
+.vq-footer-attr {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.72rem;
+  color: var(--duo-muted);
+}
+
+.vq-progress {
+  height: 0.7rem;
+  border-radius: 999px;
+  background: var(--duo-border);
+  overflow: hidden;
+}
+
+.vq-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--duo-green);
+  transition: width 0.3s ease;
+}
+
+.vq-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: var(--duo-green-light);
+  color: var(--duo-green-dark);
+  border: 2px solid var(--duo-green);
+}
+
+html.dark .vq-badge {
+  color: var(--duo-green);
+}
+
+/* === Extra layout helpers used by VerbQuest React port === */
+.vq-tabs {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin: 0.75rem 0 1rem;
+}
+.vq-tab {
+  border: 2px solid var(--duo-border);
+  background: var(--duo-card);
+  color: var(--duo-muted);
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.vq-tab--active {
+  background: var(--duo-green-light);
+  border-color: var(--duo-green-dark);
+  color: var(--duo-green-dark);
+}
+.vq-lab__section { margin-bottom: 1rem; }
+.vq-lab__section-title { font-size: 0.95rem; font-weight: 800; margin: 0 0 0.5rem; }
+.vq-lab__verbs, .vq-lab__pronouns, .vq-chip-row {
+  display: flex; flex-wrap: wrap; gap: 0.45rem;
+}
+.vq-lab__verb.is-selected,
+.vq-lab__pronoun.is-selected,
+.vq-chip.is-selected {
+  background: var(--duo-green);
+  border-color: var(--duo-green-dark);
+  color: #fff;
+  --btn-3d-edge: var(--duo-green-dark);
+}
+.vq-lab__result, .vq-lab__example, .vq-card { margin-bottom: 0.75rem; }
+.vq-lab__stem { color: var(--duo-blue-dark); font-weight: 800; }
+.vq-lab__ending { color: var(--duo-purple); font-weight: 800; }
+.vq-lab__example-de { font-weight: 700; color: var(--duo-blue-dark); }
+.vq-lab__example-zh { color: var(--duo-muted); font-size: 0.9rem; }
+.vq-lab__cheats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+.vq-lab__cheat {
+  background: var(--duo-card);
+  border: 2px solid var(--duo-border);
+  border-radius: 14px;
+  padding: 0.7rem;
+  font-size: 0.82rem;
+}
+.vq-map__levels { display: grid; gap: 0.6rem; }
+.vq-map__level { text-align: left; width: 100%; }
+.vq-map__level--locked { opacity: 0.55; }
+.vq-map__hearts { font-weight: 800; }
+.vq-map__options, .vq-studio__options { display: grid; gap: 0.5rem; margin-top: 0.75rem; }
+.vq-studio__avatar { font-size: 1.6rem; }
+.vq-studio__scenario-card, .vq-scenario-card {
+  display: flex; flex-direction: column; gap: 0.25rem;
+  text-align: left; width: 100%;
+}
+.vq-studio__npc-bubble, .vq-chat-bubble--them {
+  background: var(--duo-blue-light);
+  border: 2px solid var(--duo-border);
+  border-radius: 14px;
+  padding: 0.7rem 0.85rem;
+  margin: 0.4rem 0;
+}
+.vq-studio__user-bubble {
+  background: var(--duo-green-light);
+  border: 2px solid var(--duo-border);
+  border-radius: 14px;
+  padding: 0.7rem 0.85rem;
+  margin: 0.4rem 0;
+}
+.vq-studio__user-bubble--no { background: #ffe2e2; }
+.vq-footer-attr {
+  margin-top: 1.25rem;
+  text-align: center;
+  font-size: 0.72rem;
+  color: var(--duo-muted);
+  line-height: 1.4;
+}
+.vq-chip-sub { display: block; font-size: 0.7rem; font-weight: 500; opacity: 0.85; }
+
+/* ── VerbQuest 入口卡片（Study 课程 tab） ─────────────────────────── */
+
+.vq-entry-card {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  border: 2px solid #6ee7b7;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+.dark .vq-entry-card {
+  background: linear-gradient(135deg, #064e3b 0%, #065f46 100%);
+  border-color: #10b981;
+}
+
+.vq-entry-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.25);
+}
+
+.vq-entry-card:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.2);
+}
+
+.vq-entry-icon {
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.dark .vq-entry-icon {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}

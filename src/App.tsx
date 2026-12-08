@@ -15,6 +15,7 @@ import Settings from './pages/Settings'
 import ScenePlayer from './pages/ScenePlayer'
 import CoursePlayer from './pages/CoursePlayer'
 import CourseSession from './pages/CourseSession'
+import VerbQuest from './pages/VerbQuest'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -60,6 +61,8 @@ export default function App() {
         <Route path="distill/:id" element={<Distill />} />
         {/* 学习模式：冷却期的沉浸温习/探索，无导航 */}
         <Route path="study" element={<Study />} />
+        {/* 变位大冒险：沉浸全屏闯关 */}
+        <Route path="quest" element={<VerbQuest />} />
         {/* 生活场景：对话课，沉浸全屏 */}
         <Route path="scene/:id" element={<ScenePlayer />} />
         {/* A1 课程路径：单元 / 复习 / 错题 */}

@@ -485,6 +485,21 @@ export default function Study() {
               aria-labelledby="study-tab-course"
               className="w-full"
             >
+              <Link
+                to="/quest"
+                className="vq-entry-card mx-auto mb-4 flex max-w-lg items-center gap-4 px-4 no-underline text-inherit"
+              >
+                <span className="vq-entry-icon text-3xl shrink-0" aria-hidden>
+                  ⚔️
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-base font-bold leading-tight">变位大冒险</span>
+                  <span className="mt-0.5 block truncate text-sm text-zinc-500 dark:text-zinc-400">
+                    图解实验室 · 闯关大冒险 · 情景对话工坊（含花园 A1 短语/词汇）
+                  </span>
+                </span>
+                <span className="btn btn-3d btn-duo-green h-9 shrink-0 px-3 text-sm">开始</span>
+              </Link>
               <CourseHomeCard />
               <p className="mx-auto mt-4 max-w-lg px-4 text-center text-[11px] leading-relaxed text-zinc-400">
                 在课程里练过的词会计入今日目标。
