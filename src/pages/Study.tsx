@@ -1,7 +1,7 @@
 import { startTransition, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
+import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, Swords, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
 import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
@@ -27,6 +27,7 @@ import { Gloss } from '../components/Gloss'
 import { TtsNotice } from '../components/TtsNotice'
 import { ShadowRead } from '../components/ShadowRead'
 import TeachCardSwiper from '../components/TeachCardSwiper'
+import VerbQuest from './VerbQuest'
 import { CourseHomeCard } from '../components/CoursePath'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import { decideTeachAutoplay } from '../lib/teach-autoplay'
@@ -116,7 +117,7 @@ export default function Study() {
   const skipAutoRef = useRef(false)
 
   const [mode, setMode] = useState<Mode | null>(null)
-  const [homeTab, setHomeTab] = useState<'course' | 'anki'>('course')
+  const [homeTab, setHomeTab] = useState<'quest' | 'course' | 'anki'>('course')
   const [spellBoot, setSpellBoot] = useState<{ q: SpellQ; alreadyPlaying: boolean } | null>(null)
   const [numberBoot, setNumberBoot] = useState<{ n: number; rangeId: RangeId; alreadyPlaying: boolean } | null>(null)
   const [theme, setTheme] = useState<string | null>(null)
@@ -448,6 +449,20 @@ export default function Study() {
               <button
                 type="button"
                 role="tab"
+                id="study-tab-quest"
+                aria-controls="study-panel-quest"
+                aria-selected={homeTab === 'quest'}
+                className={`study-home-tab ${homeTab === 'quest' ? 'study-home-tab--active' : ''}`}
+                onClick={() => setHomeTab('quest')}
+              >
+                <span className="inline-flex items-center gap-1.5">
+                  <Swords size={16} className="inline-block shrink-0" aria-hidden />
+                  变位大冒险
+                </span>
+              </button>
+              <button
+                type="button"
+                role="tab"
                 id="study-tab-course"
                 aria-controls="study-panel-course"
                 aria-selected={homeTab === 'course'}
@@ -478,28 +493,22 @@ export default function Study() {
             homeTab === 'anki' ? 'max-w-lg space-y-4 px-4' : ''
           }`}
         >
-          {homeTab === 'course' ? (
+          {homeTab === 'quest' ? (
+            <div
+              role="tabpanel"
+              id="study-panel-quest"
+              aria-labelledby="study-tab-quest"
+              className="w-full"
+            >
+              <VerbQuest embedded />
+            </div>
+          ) : homeTab === 'course' ? (
             <div
               role="tabpanel"
               id="study-panel-course"
               aria-labelledby="study-tab-course"
               className="w-full"
             >
-              <Link
-                to="/quest"
-                className="vq-entry-card mx-auto mb-4 flex max-w-lg items-center gap-4 px-4 no-underline text-inherit"
-              >
-                <span className="vq-entry-icon text-3xl shrink-0" aria-hidden>
-                  ⚔️
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block text-base font-bold leading-tight">变位大冒险</span>
-                  <span className="mt-0.5 block truncate text-sm text-zinc-500 dark:text-zinc-400">
-                    图解实验室 · 闯关 · 对话（走遍德国动词课可从课程进入）
-                  </span>
-                </span>
-                <span className="btn btn-3d btn-duo-green h-9 shrink-0 px-3 text-sm">开始</span>
-              </Link>
               <CourseHomeCard />
               <p className="mx-auto mt-4 max-w-lg px-4 text-center text-[11px] leading-relaxed text-zinc-400">
                 课程脊梁为《走遍德国》A1 Lektion 1–3（GermanGarden 笔记）。练过的词会计入今日目标。

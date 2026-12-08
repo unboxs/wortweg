@@ -129,7 +129,7 @@
 
 /* 金色渐变文字（用于成就数字等强调处） */
 .text-gold-gradient {
-  background: linear-gradient(135deg, #fde68a, #fbbf24 40%, #d97706);
+  background: linear-gradient(135deg, #b8f02c, #58cc02 40%, #3d9a00);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -273,13 +273,13 @@ html.dark .word-nav {
 /* 正在朗读：按钮加一圈琥珀光环，表示按下/发声中（不改变点击行为，也不改宽高）。 */
 .transport-playing {
   box-shadow:
-    0 0 0 3px rgb(251 191 36 / 0.45),
+    0 0 0 3px rgb(88 204 2 / 0.45),
     0 0 28px -4px var(--duo-green, #58cc02);
 }
 
 html.dark .transport-playing {
   box-shadow:
-    0 0 0 3px rgb(251 191 36 / 0.35),
+    0 0 0 3px rgb(88 204 2 / 0.35),
     0 0 28px -4px var(--duo-green, #58cc02);
 }
 
@@ -455,7 +455,7 @@ html.dark .shadow-grab {
   position: absolute;
   inset: 0.35rem;
   border-radius: 9999px;
-  border: 2px solid rgb(251 191 36 / 0.75);
+  border: 2px solid rgb(88 204 2 / 0.75);
   animation: shadow-ping 1.6s cubic-bezier(0, 0, 0.2, 1) infinite;
 }
 
@@ -509,16 +509,16 @@ html.dark .shadow-grab {
 /* 正在播放的例句：只变色，不加背景/内边距，避免换行和高度跳动。
    类挂在德语句子 span 上，不影响整行、按钮和中文释义。 */
 .example-playing {
-  color: #92400e;
+  color: #3d9a00;
 }
 
 html.dark .example-playing {
-  color: #fde68a;
+  color: #b8f02c;
 }
 
 /* ── 10/80/10 教学会话外壳 ──────────────────────────────────────────
    可视视口竖切三块：顶栏 10%（标题、退出、教学/练习），中间 80% 牌桌
-   （扑克牌 + Swiper cards 3D 翻卡），底栏 10%（较窄胶囊）。几分之几在扑克牌角落。
+   （扑克牌 + 普通横向翻卡），底栏 10%（较窄胶囊）。几分之几在扑克牌角落。
    position:fixed 盖住应用底栏（z-40）与桌面侧栏。
    安全区只算两次：顶栏吃 safe-area-inset-top，底栏吃 safe-area-inset-bottom。 */
 
@@ -629,7 +629,6 @@ html.dark .teach-action-title {
   min-height: 0;
   max-width: 36rem;
   margin-inline: auto;
-  /* t152：牌桌四周留白，让 Cards 效果后面的叠牌露出来（官方 demo 是小牌放在大舞台里）。 */
   box-sizing: border-box;
   align-items: center;
   justify-content: center;
@@ -637,10 +636,8 @@ html.dark .teach-action-title {
   container-type: size;
 }
 
-/* 牌面本体：不铺满牌桌，比例接近官方 Cards demo 的 240×320（3:4）。
-   两侧各留约 17% 给左右的叠牌；舞台偏矮（横屏）时按高度收窄，仍保持 3:4。
-   桌面端最宽 22rem。 */
-.teach-swiper .swiper {
+/* 牌面本体（可见卡框）：不铺满牌桌，比例 3:4。桌面端最宽 22rem。 */
+.teach-swiper-viewport {
   position: relative;
   width: min(66cqw, calc(100cqh * 3 / 4), 22rem);
   aspect-ratio: 3 / 4;
@@ -649,13 +646,19 @@ html.dark .teach-action-title {
   margin: auto;
   flex: 0 1 auto;
   min-height: 0;
-  /* 覆盖 swiper 自带的 overflow:hidden，否则偏移/旋转出去的后排牌被裁掉。
-     外层 .teach-shell 仍然 overflow:hidden，不会出现页面横向滚动。 */
-  overflow: visible;
+  overflow: hidden;
+  touch-action: pan-y;
+  border-radius: 1.375rem;
+  cursor: grab;
 }
 
-.teach-swiper .swiper-slide,
+.teach-swiper-viewport--dragging {
+  cursor: grabbing;
+}
+
 .teach-swiper-slide {
+  position: absolute;
+  inset: 0;
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -663,13 +666,11 @@ html.dark .teach-action-title {
   background: transparent;
   overflow: hidden;
   border-radius: 1.375rem;
+  will-change: transform;
 }
 
-.teach-swiper .swiper-slide-shadow,
-.teach-swiper .swiper-slide-shadow-left,
-.teach-swiper .swiper-slide-shadow-right,
-.teach-swiper .swiper-slide-shadow-cards {
-  border-radius: 1.375rem;
+.teach-swiper-slide--active {
+  z-index: 2;
 }
 
 /* 扑克牌：白/深卡面与页面底色区分，圆角 + 细描边 + 柔和投影。
@@ -734,7 +735,7 @@ html.dark .teach-card-frac {
   opacity: 0;
 }
 
-.swiper-slide-active .teach-poker-reveal {
+.teach-swiper-slide--active .teach-poker-reveal {
   animation: teach-poker-reveal 0.4s ease 0.4s both;
 }
 
@@ -745,7 +746,7 @@ html.dark .teach-card-frac {
 
 @media (prefers-reduced-motion: reduce) {
   .teach-poker-reveal,
-  .swiper-slide-active .teach-poker-reveal {
+  .teach-swiper-slide--active .teach-poker-reveal {
     animation: none;
     opacity: 1;
   }
@@ -757,7 +758,7 @@ html.dark .teach-card-frac {
   min-height: 2.5rem;
 }
 
-.swiper-slide:not(.swiper-slide-active) .teach-example-slot {
+.teach-swiper-slide:not(.teach-swiper-slide--active) .teach-example-slot {
   opacity: 0;
 }
 
@@ -771,7 +772,7 @@ html.dark .teach-card-frac {
   box-sizing: border-box;
   border-radius: 9999px;
   border: 2px solid rgb(228 228 231);
-  border-top-color: rgb(217 119 6);
+  border-top-color: rgb(61 154 0);
   background: transparent;
   pointer-events: none;
   animation: teach-audio-spin 0.7s linear infinite;
@@ -779,7 +780,7 @@ html.dark .teach-card-frac {
 
 html.dark .teach-audio-badge {
   border-color: rgb(63 63 70);
-  border-top-color: rgb(251 191 36);
+  border-top-color: rgb(88 204 2);
 }
 
 @keyframes teach-audio-spin {
@@ -789,7 +790,7 @@ html.dark .teach-audio-badge {
 @media (prefers-reduced-motion: reduce) {
   .teach-audio-badge {
     animation: none;
-    border-top-color: rgb(217 119 6);
+    border-top-color: rgb(61 154 0);
     opacity: 0.85;
   }
 }
@@ -898,8 +899,8 @@ html.dark .teach-example-skeleton-line {
 }
 
 .teach-capsule:hover {
-  border-color: rgb(251 191 36 / 0.6);
-  color: rgb(217 119 6);
+  border-color: rgb(88 204 2 / 0.6);
+  color: rgb(61 154 0);
 }
 
 html.dark .teach-capsule {
@@ -909,20 +910,20 @@ html.dark .teach-capsule {
 }
 
 html.dark .teach-capsule:hover {
-  border-color: rgb(251 191 36 / 0.45);
-  color: rgb(252 211 77);
+  border-color: rgb(88 204 2 / 0.45);
+  color: rgb(137 226 25);
 }
 
 .teach-capsule.teach-capsule-active {
-  border-color: rgb(251 191 36 / 0.7);
-  background-color: rgb(251 191 36 / 0.12);
-  color: rgb(185 129 8);
+  border-color: rgb(88 204 2 / 0.7);
+  background-color: rgb(88 204 2 / 0.12);
+  color: rgb(61 154 0);
 }
 
 html.dark .teach-capsule.teach-capsule-active {
-  border-color: rgb(251 191 36 / 0.5);
-  background-color: rgb(251 191 36 / 0.14);
-  color: rgb(252 211 77);
+  border-color: rgb(88 204 2 / 0.5);
+  background-color: rgb(88 204 2 / 0.14);
+  color: rgb(137 226 25);
 }
 
 /* 桌面上若 10% 条高度吃紧，快捷键提示让位给胶囊。 */
@@ -948,7 +949,7 @@ html.dark .teach-capsule.teach-capsule-active {
   opacity: 1;
 }
 .listen-chapter-narrator {
-  border-left: 3px solid rgb(251 191 36 / 0.55);
+  border-left: 3px solid rgb(88 204 2 / 0.55);
   padding: 0.75rem 0.9rem;
   border-radius: 0.75rem;
   background: rgb(250 250 250 / 0.7);
@@ -989,10 +990,10 @@ html.dark .listen-bubble {
 .listen-bubble-right {
   align-self: flex-end;
   border-bottom-right-radius: 0.35rem;
-  background: rgb(254 243 199 / 0.65);
+  background: rgb(220 245 180 / 0.65);
 }
 html.dark .listen-bubble-right {
-  background: rgb(120 53 15 / 0.35);
+  background: rgb(30 80 10 / 0.35);
 }
 .listen-caption {
   align-self: center;
@@ -1051,22 +1052,22 @@ html.dark .study-home-topbar {
   border: 0;
   background: transparent;
   color: rgb(113 113 122);
-  font-size: 0.92rem;
+  font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
   border-bottom: 2px solid transparent;
-  padding: 0.55rem 0.5rem 0.65rem;
+  padding: 0.55rem 0.3rem 0.65rem;
 }
 html.dark .study-home-tab {
   color: rgb(161 161 170);
 }
 .study-home-tab--active {
-  color: rgb(180 83 9);
-  border-bottom-color: rgb(245 158 11);
+  color: #58cc02;
+  border-bottom-color: #58cc02;
 }
 html.dark .study-home-tab--active {
-  color: rgb(252 211 77);
-  border-bottom-color: rgb(251 191 36);
+  color: #89e219;
+  border-bottom-color: #58cc02;
 }
 
 /* Study-home course path map */
@@ -1077,12 +1078,12 @@ html.dark .study-home-tab--active {
   border-radius: 0;
   padding: 0.25rem 0 0.5rem;
   background:
-    radial-gradient(120% 80% at 50% 0%, rgb(254 243 199 / 0.55), transparent 55%),
+    radial-gradient(120% 80% at 50% 0%, rgb(220 245 180 / 0.55), transparent 55%),
     linear-gradient(180deg, rgb(255 251 235 / 0.65), rgb(250 250 250 / 0.2));
 }
 html.dark .course-path {
   background:
-    radial-gradient(120% 80% at 50% 0%, rgb(120 53 15 / 0.35), transparent 55%),
+    radial-gradient(120% 80% at 50% 0%, rgb(30 80 10 / 0.35), transparent 55%),
     linear-gradient(180deg, rgb(24 24 27 / 0.9), rgb(12 12 14 / 0.4));
 }
 .course-path-sticky-sentinel {
@@ -1099,13 +1100,13 @@ html.dark .course-path {
   margin: 0 auto 0.75rem;
   padding: 0.85rem 1rem 0.95rem;
   border-radius: 1rem;
-  border: 1px solid rgb(251 191 36 / 0.35);
+  border: 1px solid rgb(88 204 2 / 0.35);
   background: #ffffff;
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.04);
   box-sizing: border-box;
 }
 html.dark .course-path-sticky {
-  border-color: rgb(245 158 11 / 0.28);
+  border-color: rgb(88 204 2 / 0.28);
   background: #09090b;
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
 }
@@ -1152,7 +1153,7 @@ html.dark .course-path-progress-track {
 .course-path-progress-fill {
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, rgb(251 191 36), rgb(245 158 11));
+  background: linear-gradient(90deg, rgb(88 204 2), rgb(88 204 2));
   transition: width 0.35s ease;
 }
 .course-path-reinforce {
@@ -1164,18 +1165,18 @@ html.dark .course-path-progress-track {
   display: inline-flex;
   align-items: center;
   border-radius: 999px;
-  border: 1px solid rgb(251 191 36 / 0.4);
-  background: rgb(254 243 199 / 0.45);
+  border: 1px solid rgb(88 204 2 / 0.4);
+  background: rgb(220 245 180 / 0.45);
   padding: 0.35rem 0.7rem;
   font-size: 12px;
   font-weight: 600;
-  color: rgb(146 64 14);
+  color: rgb(61 154 0);
   text-decoration: none;
 }
 html.dark .course-path-reinforce-chip {
-  background: rgb(120 53 15 / 0.35);
-  color: rgb(253 224 71);
-  border-color: rgb(245 158 11 / 0.35);
+  background: rgb(30 80 10 / 0.35);
+  color: rgb(184 240 44);
+  border-color: rgb(88 204 2 / 0.35);
 }
 .course-path-trail {
   position: relative;
@@ -1195,13 +1196,13 @@ html.dark .course-path-reinforce-chip {
   z-index: 0;
 }
 .course-path-snake-stroke {
-  stroke: rgb(251 191 36 / 0.55);
+  stroke: rgb(88 204 2 / 0.55);
   stroke-width: 3.5;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 html.dark .course-path-snake-stroke {
-  stroke: rgb(245 158 11 / 0.45);
+  stroke: rgb(88 204 2 / 0.45);
 }
 .course-path-section {
   position: relative;
@@ -1335,10 +1336,10 @@ html.dark .course-path-title {
   color: rgb(244 244 245);
 }
 .course-path-station--current .course-path-title {
-  color: rgb(180 83 9);
+  color: rgb(61 154 0);
 }
 html.dark .course-path-station--current .course-path-title {
-  color: rgb(252 211 77);
+  color: rgb(137 226 25);
 }
 .course-path-title--muted {
   color: rgb(113 113 122);
@@ -1364,24 +1365,24 @@ html.dark .course-path-kindline {
   display: inline-block;
   font-size: 10px;
   font-weight: 600;
-  color: rgb(217 119 6);
-  background: rgb(254 243 199 / 0.8);
+  color: rgb(61 154 0);
+  background: rgb(220 245 180 / 0.8);
   border-radius: 999px;
   padding: 0.1rem 0.45rem;
 }
 html.dark .course-path-badge {
-  color: rgb(252 211 77);
-  background: rgb(120 53 15 / 0.45);
+  color: rgb(137 226 25);
+  background: rgb(30 80 10 / 0.45);
 }
 .course-path-node-cta {
   display: inline-block;
   margin-top: 0.3rem;
   font-size: 11px;
   font-weight: 700;
-  color: rgb(180 83 9);
+  color: rgb(61 154 0);
 }
 html.dark .course-path-node-cta {
-  color: rgb(253 224 71);
+  color: rgb(184 240 44);
 }
 .course-path-station--locked {
   opacity: 0.72;

@@ -15,7 +15,7 @@ const TABS: { id: TabId; label: string; full: string }[] = [
   { id: 'studio', label: '对话', full: '情景对话工坊' },
 ]
 
-export default function VerbQuest() {
+export default function VerbQuest({ embedded = false }: { embedded?: boolean } = {}) {
   const [state, setState] = useState<VerbQuestState>(() => loadState())
   const [activeTab, setActiveTab] = useState<TabId>('lab')
 
@@ -35,9 +35,11 @@ export default function VerbQuest() {
   return (
     <div className="vq-shell duo-lesson-shell">
       <header className="vq-hud" style={{ marginBottom: '0.75rem' }}>
-        <Link to="/study" className="btn btn-ghost h-9">
-          ← 返回
-        </Link>
+        {embedded ? null : (
+          <Link to="/study" className="btn btn-ghost h-9">
+            ← 返回
+          </Link>
+        )}
         <h1 style={{ fontSize: '1.1rem', fontWeight: 800, margin: 0 }}>变位大冒险</h1>
         <div className="vq-hud-stats" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', fontWeight: 700 }}>
           <span className="vq-hud-hearts">❤️ {state.hearts}</span>

@@ -295,3 +295,61 @@ html.dark .duo-lesson-footer {
   min-height: 0;
 }
 
+/* COM-26: reinforce study tabs + leftover amber chrome (stars untouched) */
+.study-home-tab--active {
+  color: #58cc02;
+  border-bottom-color: #58cc02;
+}
+html.dark .study-home-tab--active {
+  color: #89e219;
+  border-bottom-color: #58cc02;
+}
+.teach-capsule:hover {
+  border-color: color-mix(in srgb, var(--duo-green) 60%, transparent);
+  color: var(--duo-green-dark);
+}
+html.dark .teach-capsule:hover {
+  border-color: color-mix(in srgb, var(--duo-green) 45%, transparent);
+  color: var(--duo-green);
+}
+.shadow-ring {
+  border-color: color-mix(in srgb, var(--duo-green) 75%, transparent);
+}
+.course-path-progress-fill {
+  background: linear-gradient(90deg, #89e219, #58cc02) !important;
+}
+.course-path-reinforce-chip {
+  border-color: color-mix(in srgb, var(--duo-green) 40%, transparent) !important;
+  background: var(--duo-green-light) !important;
+  color: var(--duo-green-dark) !important;
+}
+html.dark .course-path-reinforce-chip {
+  background: color-mix(in srgb, var(--duo-green) 18%, transparent) !important;
+  color: var(--duo-green) !important;
+  border-color: color-mix(in srgb, var(--duo-green) 35%, transparent) !important;
+}
+.course-path-station--current .course-path-title,
+.course-path-node-cta {
+  color: var(--duo-green-dark) !important;
+}
+html.dark .course-path-station--current .course-path-title,
+html.dark .course-path-node-cta {
+  color: var(--duo-green) !important;
+}
+.course-path-badge {
+  color: var(--duo-green-dark) !important;
+  background: var(--duo-green-light) !important;
+}
+html.dark .course-path-badge {
+  color: var(--duo-green) !important;
+  background: color-mix(in srgb, var(--duo-green) 20%, transparent) !important;
+}
+.course-path-sticky {
+  border-color: color-mix(in srgb, var(--duo-green) 35%, transparent) !important;
+}
+html.dark .course-path-sticky {
+  border-color: color-mix(in srgb, var(--duo-green) 28%, transparent) !important;
+}
+.listen-chapter-narrator {
+  border-left-color: color-mix(in srgb, var(--duo-green) 55%, transparent) !important;
+}
