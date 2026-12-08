@@ -64,6 +64,7 @@ export function ShadowRead({
   label = '跟读',
   compact = false,
   capsule = false,
+  onAttemptComplete,
 }: {
   text: string
   sourceDeckId?: string
@@ -73,6 +74,8 @@ export function ShadowRead({
   label?: string
   compact?: boolean
   capsule?: boolean
+  /** 一次跟读流程结束（已出识别结果或录音结束 / 不可用）。不把识别对错当硬条件。 */
+  onAttemptComplete?: () => void
 }) {
   const { speakEntry, stop } = useSpeech()
   const titleId = useId()
@@ -91,6 +94,12 @@ export function ShadowRead({
   const urlRef = useRef<string | null>(null)
   const dialogRef = useRef<HTMLDivElement>(null)
   const captureRunningRef = useRef(false)
+  const attemptDoneRef = useRef(false)
+  const notifyAttempt = () => {
+    if (attemptDoneRef.current) return
+    attemptDoneRef.current = true
+    onAttemptComplete?.()
+  }
 
   const releaseUrl = () => {
     if (urlRef.current) URL.revokeObjectURL(urlRef.current)
@@ -124,6 +133,7 @@ export function ShadowRead({
     setHeard('')
     setNotice('')
     setOpen(false)
+    attemptDoneRef.current = false
     const support = deviceSupport()
     setPhase(initialShadowPhase(support.canRecognize, support.canRecord))
     beginSession()
@@ -173,13 +183,17 @@ export function ShadowRead({
 
   const openPopup = () => {
     beginSession()
+    attemptDoneRef.current = false
     const next = deviceSupport()
     releaseUrl()
     setAudioUrl(null)
     setHeard('')
     setNotice('')
-    setPhase(initialShadowPhase(next.canRecognize, next.canRecord))
+    const phase0 = initialShadowPhase(next.canRecognize, next.canRecord)
+    setPhase(phase0)
     setOpen(true)
+    // 设备不支持时也算一次尝试结束，方便课程说题放行「下一题」
+    if (phase0 === 'unsupported' || phase0 === 'unavailable') notifyAttempt()
     // 只查询当前授权，不申请、不开麦。结果留给下一次点「开始聆听」。
     rememberQuery()
   }
@@ -211,6 +225,7 @@ export function ShadowRead({
         captureRunningRef.current = false
         setHeard(heardText)
         setPhase(next)
+        notifyAttempt()
       },
       onDenied: () => rememberMicPermission('denied'),
     })
@@ -267,6 +282,7 @@ export function ShadowRead({
         setAudioUrl(url)
         setNotice('')
         setPhase('recorded')
+        notifyAttempt()
       }
       setPhase('recording')
       captureRunningRef.current = true
@@ -280,6 +296,7 @@ export function ShadowRead({
       const next = phaseForMediaError(name)
       if (next === 'denied') rememberMicPermission('denied')
       setPhase(next)
+      notifyAttempt()
     }
   }
 

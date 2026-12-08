@@ -1,0 +1,44 @@
+{
+  "id": "a1-scene-supermarket",
+  "order": 18,
+  "title": "在超市买东西",
+  "hook": "下班走进德国超市，找牛奶、挑水果，再自己用德语结账。",
+  "goal": "学完本课，你能在德国超市询问货架方位，并听懂收银员关于购物袋和小票的提问。",
+  "grammarFocus": "找东西最实用的万能句型：Entschuldigung, wo finde ich + 第四格？表示方向常用 links（左）/ rechts（右）/ hinten（后面）。",
+  "tip": "在德国超市，收银员常会问 Brauchen Sie eine Tüte?（需要袋子吗？）和 Möchten Sie den Kassenzettel?（要小票吗？）。",
+  "recap": "你现在可以在德国超市独立找商品、拒绝多余塑料袋并顺利刷卡结账。",
+  "kind": "scene",
+  "sceneId": "supermarket",
+  "listenQuestions": [
+    {
+      "id": "a1-scene-supermarket-q1",
+      "promptZh": "牛奶在超市里的什么位置？",
+      "options": [
+        { "id": "a", "text": "在后面左边，面包旁边" },
+        { "id": "b", "text": "在门口右边" },
+        { "id": "c", "text": "在收银台旁边" }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-supermarket-q2",
+      "promptZh": "为什么“你”不需要买塑料袋？",
+      "options": [
+        { "id": "a", "text": "因为自己带了一个包（eine Tasche）" },
+        { "id": "b", "text": "因为袋子太贵了" },
+        { "id": "c", "text": "因为只买了一个苹果" }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-supermarket-q3",
+      "promptZh": "这次超市购物一共花了多少钱？",
+      "options": [
+        { "id": "a", "text": "6.40 欧元" },
+        { "id": "b", "text": "4.50 欧元" },
+        { "id": "c", "text": "3.20 欧元" }
+      ],
+      "answerId": "a"
+    }
+  ]
+}

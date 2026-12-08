@@ -1,0 +1,249 @@
+{
+  "id": "a1-10-modals",
+  "order": 20,
+  "title": "表达能与想（情态动词）",
+  "hook": "学会德语的 6 个情态动词，你就能立刻说出“我会、我必须、我想、我可以吗”。",
+  "goal": "学完本课，你能用情态动词 + 动词原形（句尾框架结构）表达能力、意愿、义务和礼貌请求。",
+  "grammarFocus": "情态动词变位后放句中第 2 位，实义动词原形丢到句末！例如：Ich kann heute Deutsch lernen.（ich 与 er/sie/es 的情态动词变位相同，都不加词尾）。",
+  "tip": "点餐或提要求时，用 möchten（想要）比 wollen（要）更客气得多；问“这里可以拍照吗”用 dürfen。",
+  "recap": "你现在掌握了德语最实用的句框结构，能表达能力、必要、许可和礼貌意愿。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "koennen",
+      "german": "können",
+      "zh": "能；会",
+      "sentenceDe": "Ich kann ein bisschen Deutsch sprechen.",
+      "sentenceZh": "我会说一点德语。",
+      "pos": "verb",
+      "grammarNote": "ich/er kann, du kannst；另一个动词放句末"
+    },
+    {
+      "id": "muessen",
+      "german": "müssen",
+      "zh": "必须；不得不",
+      "sentenceDe": "Wir müssen morgen früh arbeiten.",
+      "sentenceZh": "我们明天一早必须工作。",
+      "pos": "verb",
+      "grammarNote": "ich/er muss, du musst"
+    },
+    {
+      "id": "wollen",
+      "german": "wollen",
+      "zh": "想要（意愿强）",
+      "sentenceDe": "Er will nach Berlin fahren.",
+      "sentenceZh": "他想去柏林。",
+      "pos": "verb",
+      "grammarNote": "ich/er will, du willst；语气较直接"
+    },
+    {
+      "id": "moechten",
+      "german": "möchten",
+      "zh": "想要（礼貌）",
+      "sentenceDe": "Ich möchte einen Tee trinken.",
+      "sentenceZh": "我想喝一杯茶。",
+      "pos": "verb",
+      "grammarNote": "点餐购物最常用：ich/er möchte, du möchtest"
+    },
+    {
+      "id": "duerfen",
+      "german": "dürfen",
+      "zh": "被允许；可以",
+      "sentenceDe": "Darf man hier fotografieren?",
+      "sentenceZh": "这里允许拍照吗？",
+      "pos": "verb",
+      "grammarNote": "ich/er darf, du darfst；否定表示“禁止”"
+    },
+    {
+      "id": "sollen",
+      "german": "sollen",
+      "zh": "应该（别人要求/建议）",
+      "sentenceDe": "Du sollst viel Wasser trinken.",
+      "sentenceZh": "你应该多喝水。",
+      "pos": "verb",
+      "grammarNote": "ich/er soll, du sollst；常用于转述医生或他人建议"
+    },
+    {
+      "id": "moegen",
+      "german": "mögen",
+      "zh": "喜欢",
+      "sentenceDe": "Ich mag Musik und Kaffee.",
+      "sentenceZh": "我喜欢音乐和咖啡。",
+      "pos": "verb",
+      "grammarNote": "ich/er mag, du magst；常直接接名词"
+    },
+    {
+      "id": "brauchen",
+      "german": "brauchen",
+      "zh": "需要",
+      "sentenceDe": "Ich brauche heute eine Pause.",
+      "sentenceZh": "我今天需要休息一下。",
+      "pos": "verb",
+      "grammarNote": "规则动词：ich brauche；接名词直接用第四格"
+    }
+  ],
+  "listen": [
+    {
+      "id": "a1-10-modals-story",
+      "kind": "story",
+      "titleDe": "Was wollen wir machen?",
+      "titleZh": "我们想做什么？",
+      "hookZh": "听 Anna 和 Ben 商量周末安排，留意动词放在句末的规律。",
+      "lines": [
+        {
+          "id": "a1-10-modals-story-l1",
+          "speaker": "Anna",
+          "de": "Ben, wir können am Samstag zusammen ins Café gehen.",
+          "zh": "本，我们周六可以一起去咖啡馆。"
+        },
+        {
+          "id": "a1-10-modals-story-l2",
+          "speaker": "Ben",
+          "de": "Ich möchte gern kommen, aber ich muss am Morgen lernen.",
+          "zh": "我很想来，但我早上必须学习。"
+        },
+        {
+          "id": "a1-10-modals-story-l3",
+          "speaker": "Anna",
+          "de": "Kein Problem! Wann wollen wir uns treffen?",
+          "zh": "没问题！我们想什么时候见面？"
+        },
+        {
+          "id": "a1-10-modals-story-l4",
+          "speaker": "Ben",
+          "de": "Um drei Uhr. Ich mag Kuchen sehr, und ich brauche einen starken Kaffee!",
+          "zh": "三点钟。我很喜欢蛋糕，而且我需要一杯浓咖啡！"
+        },
+        {
+          "id": "a1-10-modals-story-l5",
+          "speaker": "Anna",
+          "de": "Gut! Dürfen wir unseren Hund mitbringen? Nein, dort dürfen Tiere nicht rein. Aber wir sollen draußen sitzen!",
+          "zh": "好！我们可以带狗吗？不行，宠物不能进店。不过我们可以坐外面！"
+        },
+        {
+          "id": "a1-10-modals-story-l6",
+          "speaker": "旁白",
+          "de": "So müssen beide warten, können aber dann schön möchten und mögen üben.",
+          "zh": "就这样两人都安排好了时间。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-10-modals-story-q1",
+          "promptZh": "为什么 Ben 周六早上不能去？",
+          "options": [
+            { "id": "a", "text": "他必须学习（er muss lernen）" },
+            { "id": "b", "text": "他要去工作" },
+            { "id": "c", "text": "他不想去" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-10-modals-story-q2",
+          "promptZh": "Ben 喜欢并需要什么？",
+          "options": [
+            { "id": "a", "text": "喜欢蛋糕，需要一杯浓咖啡" },
+            { "id": "b", "text": "喜欢面包，需要茶" },
+            { "id": "c", "text": "喜欢苹果，需要水" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-10-modals-story-q3",
+          "promptZh": "宠物狗能不能进咖啡馆里面？",
+          "options": [
+            { "id": "a", "text": "不能（dürfen nicht），可以坐外面" },
+            { "id": "b", "text": "可以随便进" },
+            { "id": "c", "text": "故事里没有狗" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "am Samstag", "zh": "在周六" },
+        { "de": "draußen sitzen", "zh": "坐在室外" }
+      ]
+    },
+    {
+      "id": "a1-10-modals-podcast",
+      "kind": "podcast",
+      "titleDe": "Können und müssen",
+      "titleZh": "能与必须",
+      "hookZh": "听 Lina 和 Max 用 6 个情态动词讨论日常生活规则。",
+      "lines": [
+        {
+          "id": "a1-10-modals-podcast-l1",
+          "speaker": "Lina",
+          "de": "Max, was müssen wir jeden Tag machen?",
+          "zh": "马克斯，我们每天必须做什么？"
+        },
+        {
+          "id": "a1-10-modals-podcast-l2",
+          "speaker": "Max",
+          "de": "Wir müssen arbeiten und essen. Und wir sollen viel schlafen.",
+          "zh": "我们必须工作和吃饭。我们还应该多睡觉。"
+        },
+        {
+          "id": "a1-10-modals-podcast-l3",
+          "speaker": "Lina",
+          "de": "Stimmt! Aber wollen und möchten klingen unterschiedlich.",
+          "zh": "没错！不过 wollen 和 möchten 听起来语气不同。"
+        },
+        {
+          "id": "a1-10-modals-podcast-l4",
+          "speaker": "Max",
+          "de": "Genau! Im Café sage ich: Ich möchten? Nein, ich möchte bitte einen Kaffee. Man braucht Höflichkeit!",
+          "zh": "没错！在咖啡馆我说 Ich möchte，大家需要礼貌表达！"
+        },
+        {
+          "id": "a1-10-modals-podcast-l5",
+          "speaker": "Lina",
+          "de": "Und wir können jetzt Deutsch lernen, dürfen Fragen stellen und mögen diese Sprache!",
+          "zh": "我们现在可以学德语，可以提问，也很喜欢这门语言！"
+        },
+        {
+          "id": "a1-10-modals-podcast-l6",
+          "speaker": "Max",
+          "de": "Und wir brauchen nur zehn Minuten am Tag.",
+          "zh": "每天只需要十分钟。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-10-modals-podcast-q1",
+          "promptZh": "Max 说大家“应该”（sollen）多做什么？",
+          "options": [
+            { "id": "a", "text": "多睡觉（viel schlafen）" },
+            { "id": "b", "text": "多喝咖啡" },
+            { "id": "c", "text": "多加班" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-10-modals-podcast-q2",
+          "promptZh": "在咖啡馆点单礼貌的说法是？",
+          "options": [
+            { "id": "a", "text": "Ich möchte bitte einen Kaffee." },
+            { "id": "b", "text": "Ich muss Kaffee." },
+            { "id": "c", "text": "Ich darf Kaffee." }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-10-modals-podcast-q3",
+          "promptZh": "Max 说每天只需要多少时间练习？",
+          "options": [
+            { "id": "a", "text": "十分钟（zehn Minuten）" },
+            { "id": "b", "text": "两小时" },
+            { "id": "c", "text": "一整天" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "klingen", "zh": "听起来" },
+        { "de": "Höflichkeit", "zh": "礼貌" }
+      ]
+    }
+  ]
+}

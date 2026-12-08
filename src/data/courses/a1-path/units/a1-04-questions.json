@@ -1,0 +1,411 @@
+{
+  "id": "a1-04-questions",
+  "order": 5,
+  "title": "问一问",
+  "hook": "想了解对方，先学会最常用的问句开头。",
+  "tip": "问人用 wer，问事物用 was，问地点用 wo；问来处用 woher，问去向用 wohin。",
+  "recap": "你现在可以问“谁、什么、在哪里、什么时候、为什么、怎样”。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "wer",
+      "german": "wer",
+      "zh": "谁",
+      "sentenceDe": "Wer bist du?",
+      "sentenceZh": "你是谁？"
+    },
+    {
+      "id": "was",
+      "german": "was",
+      "zh": "什么",
+      "sentenceDe": "Was ist das?",
+      "sentenceZh": "这是什么？"
+    },
+    {
+      "id": "wo",
+      "german": "wo",
+      "zh": "在哪里",
+      "sentenceDe": "Wo bist du?",
+      "sentenceZh": "你在哪里？"
+    },
+    {
+      "id": "woher",
+      "german": "woher",
+      "zh": "从哪里来",
+      "sentenceDe": "Woher kommst du?",
+      "sentenceZh": "你从哪里来？"
+    },
+    {
+      "id": "wohin",
+      "german": "wohin",
+      "zh": "到哪里去",
+      "sentenceDe": "Wohin gehst du?",
+      "sentenceZh": "你去哪里？"
+    },
+    {
+      "id": "wann",
+      "german": "wann",
+      "zh": "什么时候",
+      "sentenceDe": "Wann ist das?",
+      "sentenceZh": "那是什么时候？"
+    },
+    {
+      "id": "warum",
+      "german": "warum",
+      "zh": "为什么",
+      "sentenceDe": "Warum bist du hier?",
+      "sentenceZh": "你为什么在这里？"
+    },
+    {
+      "id": "wie",
+      "german": "wie",
+      "zh": "怎样",
+      "sentenceDe": "Wie heißt du?",
+      "sentenceZh": "你叫什么名字？"
+    }
+  ],
+  "listen": [
+    {
+      "id": "a1-04-questions-story",
+      "kind": "story",
+      "titleDe": "Anna fragt Ben",
+      "titleZh": "安娜问本",
+      "hookZh": "听 Anna 向 Ben 提问，Ben 一一回答。",
+      "lines": [
+        {
+          "id": "a1-04-questions-story-l1",
+          "speaker": "Anna",
+          "de": "Wer bist du?",
+          "zh": "你是谁？"
+        },
+        {
+          "id": "a1-04-questions-story-l2",
+          "speaker": "Ben",
+          "de": "Ich bin Ben. Was ist das?",
+          "zh": "我是本。这是什么？"
+        },
+        {
+          "id": "a1-04-questions-story-l3",
+          "speaker": "Anna",
+          "de": "Das ist Brot. Wo bist du?",
+          "zh": "这是面包。你在哪里？"
+        },
+        {
+          "id": "a1-04-questions-story-l4",
+          "speaker": "Ben",
+          "de": "Ich bin hier. Woher kommst du?",
+          "zh": "我在这里。你从哪里来？"
+        },
+        {
+          "id": "a1-04-questions-story-l5",
+          "speaker": "Anna",
+          "de": "Ich komme aus China. Wohin gehst du?",
+          "zh": "我从中国来。你去哪里？"
+        },
+        {
+          "id": "a1-04-questions-story-l6",
+          "speaker": "Ben",
+          "de": "Ich gehe zum Bahnhof. Wann ist das?",
+          "zh": "我去火车站。那是什么时候？"
+        },
+        {
+          "id": "a1-04-questions-story-l7",
+          "speaker": "Anna",
+          "de": "Das ist jetzt. Warum bist du hier?",
+          "zh": "就是现在。你为什么在这里？"
+        },
+        {
+          "id": "a1-04-questions-story-l8",
+          "speaker": "Ben",
+          "de": "Ich lerne Deutsch. Wie heißt du?",
+          "zh": "我学德语。你叫什么名字？"
+        },
+        {
+          "id": "a1-04-questions-story-l9",
+          "speaker": "Anna",
+          "de": "Ich heiße Anna.",
+          "zh": "我叫安娜。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-04-questions-story-q1",
+          "promptZh": "Ben 问 “Was ist das?”, Anna 怎么回答？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Das ist Brot."
+            },
+            {
+              "id": "b",
+              "text": "Ich bin Ben."
+            },
+            {
+              "id": "c",
+              "text": "Ich heiße Anna."
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-04-questions-story-q2",
+          "promptZh": "Anna 从哪里来？",
+          "options": [
+            {
+              "id": "a",
+              "text": "从中国来"
+            },
+            {
+              "id": "b",
+              "text": "去火车站"
+            },
+            {
+              "id": "c",
+              "text": "在家里"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-04-questions-story-q3",
+          "promptZh": "Ben 为什么在这里？",
+          "options": [
+            {
+              "id": "a",
+              "text": "他学德语"
+            },
+            {
+              "id": "b",
+              "text": "他去面包店"
+            },
+            {
+              "id": "c",
+              "text": "他要回家"
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Das ist Brot.",
+          "zh": "这是面包。"
+        },
+        {
+          "de": "hier",
+          "zh": "这里"
+        },
+        {
+          "de": "Ich komme aus China.",
+          "zh": "我从中国来。"
+        },
+        {
+          "de": "Ich gehe zum Bahnhof.",
+          "zh": "我去火车站。"
+        },
+        {
+          "de": "jetzt",
+          "zh": "现在"
+        },
+        {
+          "de": "Ich lerne Deutsch.",
+          "zh": "我学德语。"
+        }
+      ]
+    },
+    {
+      "id": "a1-04-questions-podcast",
+      "kind": "podcast",
+      "titleDe": "Fragen und Antworten",
+      "titleZh": "提问和回答",
+      "hookZh": "听 Lina 采访 Max，把常用问句连成一段小节目。",
+      "lines": [
+        {
+          "id": "a1-04-questions-podcast-l1",
+          "speaker": "Lina",
+          "de": "Hallo! Wer bist du?",
+          "zh": "你好！你是谁？"
+        },
+        {
+          "id": "a1-04-questions-podcast-l2",
+          "speaker": "Max",
+          "de": "Ich bin Max.",
+          "zh": "我是马克斯。"
+        },
+        {
+          "id": "a1-04-questions-podcast-l3",
+          "speaker": "Lina",
+          "de": "Was ist das?",
+          "zh": "这是什么？"
+        },
+        {
+          "id": "a1-04-questions-podcast-l4",
+          "speaker": "Max",
+          "de": "Das ist Brot.",
+          "zh": "这是面包。"
+        },
+        {
+          "id": "a1-04-questions-podcast-l5",
+          "speaker": "Lina",
+          "de": "Wo bist du?",
+          "zh": "你在哪里？"
+        },
+        {
+          "id": "a1-04-questions-podcast-l6",
+          "speaker": "Max",
+          "de": "Ich bin hier.",
+          "zh": "我在这里。"
+        },
+        {
+          "id": "a1-04-questions-podcast-l7",
+          "speaker": "Lina",
+          "de": "Woher kommst du?",
+          "zh": "你从哪里来？"
+        },
+        {
+          "id": "a1-04-questions-podcast-l8",
+          "speaker": "Max",
+          "de": "Ich komme aus Berlin.",
+          "zh": "我从柏林来。"
+        },
+        {
+          "id": "a1-04-questions-podcast-l9",
+          "speaker": "Lina",
+          "de": "Wohin gehst du?",
+          "zh": "你去哪里？"
+        },
+        {
+          "id": "a1-04-questions-podcast-l10",
+          "speaker": "Max",
+          "de": "Ich gehe zum Bahnhof.",
+          "zh": "我去火车站。"
+        },
+        {
+          "id": "a1-04-questions-podcast-l11",
+          "speaker": "Lina",
+          "de": "Wann ist das?",
+          "zh": "那是什么时候？"
+        },
+        {
+          "id": "a1-04-questions-podcast-l12",
+          "speaker": "Max",
+          "de": "Jetzt.",
+          "zh": "现在。"
+        },
+        {
+          "id": "a1-04-questions-podcast-l13",
+          "speaker": "Lina",
+          "de": "Warum bist du hier?",
+          "zh": "你为什么在这里？"
+        },
+        {
+          "id": "a1-04-questions-podcast-l14",
+          "speaker": "Max",
+          "de": "Ich lerne Deutsch.",
+          "zh": "我学德语。"
+        },
+        {
+          "id": "a1-04-questions-podcast-l15",
+          "speaker": "Lina",
+          "de": "Wie heißt du?",
+          "zh": "你叫什么名字？"
+        },
+        {
+          "id": "a1-04-questions-podcast-l16",
+          "speaker": "Max",
+          "de": "Ich heiße Max.",
+          "zh": "我叫马克斯。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-04-questions-podcast-q1",
+          "promptZh": "Max 从哪里来？",
+          "options": [
+            {
+              "id": "a",
+              "text": "柏林"
+            },
+            {
+              "id": "b",
+              "text": "中国"
+            },
+            {
+              "id": "c",
+              "text": "火车站"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-04-questions-podcast-q2",
+          "promptZh": "Max 要去哪里？",
+          "options": [
+            {
+              "id": "a",
+              "text": "火车站"
+            },
+            {
+              "id": "b",
+              "text": "面包店"
+            },
+            {
+              "id": "c",
+              "text": "咖啡馆"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-04-questions-podcast-q3",
+          "promptZh": "“Wann ist das?” 的回答是什么？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Jetzt."
+            },
+            {
+              "id": "b",
+              "text": "Hier."
+            },
+            {
+              "id": "c",
+              "text": "Deutsch."
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Lina",
+          "zh": "莉娜（人名）"
+        },
+        {
+          "de": "Max",
+          "zh": "马克斯（人名）"
+        },
+        {
+          "de": "Das ist Brot.",
+          "zh": "这是面包。"
+        },
+        {
+          "de": "Ich komme aus Berlin.",
+          "zh": "我从柏林来。"
+        },
+        {
+          "de": "Ich gehe zum Bahnhof.",
+          "zh": "我去火车站。"
+        },
+        {
+          "de": "Jetzt.",
+          "zh": "现在。"
+        },
+        {
+          "de": "Ich lerne Deutsch.",
+          "zh": "我学德语。"
+        }
+      ]
+    }
+  ]
+}

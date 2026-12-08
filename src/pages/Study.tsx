@@ -10,6 +10,7 @@ import { useImportedDecks } from '../hooks/useImportedDecks'
 import { prefetchDeckAudio, primeDeckAudio } from '../lib/apkg/playback'
 import { scheduleTeachIdleWork, shouldRenderTeachCardMedia } from '../lib/teach-gesture'
 import { capsuleChrome } from '../lib/teach-playback-ui'
+import { prefersFinePointer } from '../lib/teach-swipe-hint'
 import { speakSequence, unlockMobileSpeech } from '../lib/tts'
 import { pickSpellQuestion, spellable, toSpelling, type SpellQ } from '../lib/spell-dictation'
 import { numberToGerman, type RangeId } from '../lib/numbers'
@@ -20,22 +21,38 @@ import { listNotes } from '../lib/apkg/storage'
 import { noteToSeed } from '../lib/apkg/seed'
 import type { StoredNote } from '../lib/apkg/types'
 import { BANK } from '../data/bank'
-import { SCENES } from '../data/scenes'
 import { DeckImage, ExampleList, GrammarLine } from '../components/ImportedBits'
 import { IpaLine } from '../components/IpaLine'
 import { Gloss } from '../components/Gloss'
 import { TtsNotice } from '../components/TtsNotice'
 import { ShadowRead } from '../components/ShadowRead'
 import TeachCardSwiper from '../components/TeachCardSwiper'
+import { CourseHomeCard } from '../components/CoursePath'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import { decideTeachAutoplay } from '../lib/teach-autoplay'
-import { Bar } from '../components/ui'
+import { Bar, Modal } from '../components/ui'
 import NumberTrainer from '../components/NumberTrainer'
 import MatchGame from '../components/MatchGame'
 import ExerciseCard from '../components/ExerciseCard'
 import SpellDictation from '../components/SpellDictation'
 import SentencePractice from '../components/SentencePractice'
 import BankCategoryGroups from '../components/BankCategoryGroups'
+import ApkgImporter from '../components/ApkgImporter'
+import {
+  ANKI_STUDY_EMPTY,
+  ANKI_STUDY_LOADING,
+  ANKI_STUDY_TITLE,
+  ankiStudyView,
+} from '../lib/anki-study-entry'
+import {
+  forgetImportedDeck,
+  getImportedDecks,
+  reloadImportedDecks,
+  restoreImportedDecks,
+} from '../hooks/useImportedDecks'
+import { revokeDeckObjectUrls } from '../lib/apkg/playback'
+import { commitDeckRemoval } from '../lib/apkg/remove-deck'
+import { deleteDeck } from '../lib/apkg/storage'
 
 /**
  * 学习区（全屏沉浸）：冷却期里唯一该待的地方。
@@ -99,6 +116,7 @@ export default function Study() {
   const skipAutoRef = useRef(false)
 
   const [mode, setMode] = useState<Mode | null>(null)
+  const [homeTab, setHomeTab] = useState<'course' | 'anki'>('course')
   const [spellBoot, setSpellBoot] = useState<{ q: SpellQ; alreadyPlaying: boolean } | null>(null)
   const [numberBoot, setNumberBoot] = useState<{ n: number; rangeId: RangeId; alreadyPlaying: boolean } | null>(null)
   const [theme, setTheme] = useState<string | null>(null)
@@ -414,172 +432,78 @@ export default function Study() {
   // ── 模式选择 ──
   if (!mode)
     return (
-      <div className="p-safe flex min-h-dvh items-center justify-center">
-        <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="w-full max-w-lg space-y-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2 text-lg font-bold tracking-tight">
-              <Headphones size={20} className="text-amber-500 dark:text-amber-300" />
-              学习模式
+      <div className="study-home flex min-h-dvh flex-col">
+        <header className="study-home-topbar">
+          <div className="study-home-topbar-inner">
+            <div className="flex items-center justify-between gap-3">
+              <div className="flex items-center gap-2 text-lg font-bold tracking-tight">
+                <Headphones size={20} className="text-amber-500 dark:text-amber-300" />
+                学习模式
+              </div>
+              <button type="button" onClick={() => nav('/')} className="btn btn-ghost h-9">
+                <X size={15} /> 退出
+              </button>
             </div>
-            <button onClick={() => nav('/')} className="btn btn-ghost h-9">
-              <X size={15} /> 退出
-            </button>
+            <div className="study-home-tabs" role="tablist" aria-label="学习模式分区">
+              <button
+                type="button"
+                role="tab"
+                id="study-tab-course"
+                aria-controls="study-panel-course"
+                aria-selected={homeTab === 'course'}
+                className={`study-home-tab ${homeTab === 'course' ? 'study-home-tab--active' : ''}`}
+                onClick={() => setHomeTab('course')}
+              >
+                课程
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="study-tab-anki"
+                aria-controls="study-panel-anki"
+                aria-selected={homeTab === 'anki'}
+                className={`study-home-tab ${homeTab === 'anki' ? 'study-home-tab--active' : ''}`}
+                onClick={() => setHomeTab('anki')}
+              >
+                {ANKI_STUDY_TITLE}
+              </button>
+            </div>
           </div>
+        </header>
 
-          <button
-            onClick={startReview}
-            disabled={mastered.length === 0}
-            className="card block w-full border-amber-400/40 bg-gradient-to-br from-amber-50 to-white p-5 text-left transition hover:border-amber-400 disabled:opacity-40 dark:border-amber-400/25 dark:from-amber-400/10 dark:to-zinc-900/60"
-          >
-            <div className="flex items-center gap-2 font-semibold">
-              <Gem size={16} className="text-amber-500 dark:text-amber-300" /> 温习已掌握的词
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          className={`mx-auto w-full flex-1 pb-8 pt-3 ${
+            homeTab === 'anki' ? 'max-w-lg space-y-4 px-4' : ''
+          }`}
+        >
+          {homeTab === 'course' ? (
+            <div
+              role="tabpanel"
+              id="study-panel-course"
+              aria-labelledby="study-tab-course"
+              className="w-full"
+            >
+              <CourseHomeCard />
+              <p className="mx-auto mt-4 max-w-lg px-4 text-center text-[11px] leading-relaxed text-zinc-400">
+                在课程里练过的词会计入今日目标。
+              </p>
             </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              随机抽 25 个已入册的词做多题型练习 —— 只巩固，不测验。已掌握 {mastered.length} 词。
-            </p>
-          </button>
-
-          <div className="card p-5">
-            <div className="flex items-center gap-2 font-semibold">
-              <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> 探索词库
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              精听一个主题里你还没学过的词，配合抄写、冠词、听写等题型；读完可一键建成下一份 Headlist。
-            </p>
-            <div className="mt-4">
-              <BankCategoryGroups
-                categories={BANK}
-                onSelect={(c) => startExplore(c.id)}
-                countFor={(c) => {
-                  const fresh = c.entries.filter((e) => !used.has(normalizeDe(e.german))).length
-                  return { label: fresh === 0 ? '✓' : String(fresh), disabled: fresh === 0 }
-                }}
-                searchPlaceholder="搜索主题或词条…"
+          ) : (
+            <div
+              role="tabpanel"
+              id="study-panel-anki"
+              aria-labelledby="study-tab-anki"
+            >
+              <MyDecksCourseEntries
+                decks={importedDecks}
+                catalogReady={decksReady}
+                ready={decksReady && notesReady}
+                onOpen={(deckId) => startImported(deckId)}
               />
             </div>
-            {importedDecks.length > 0 && (
-              <div className="mt-4 border-t border-zinc-100 pt-4 dark:border-white/5">
-                <div className="mb-2 text-xs font-medium text-amber-600 dark:text-amber-300">已导入</div>
-                <div className="flex flex-wrap gap-1.5">
-                  {importedDecks.map((deck) => (
-                    <button
-                      key={deck.id}
-                      onClick={() => startImported(deck.id)}
-                      disabled={!notesReady}
-                      className="chip border border-zinc-200 text-zinc-600 hover:border-amber-400/60 hover:text-amber-600 disabled:opacity-40 dark:border-white/10 dark:text-zinc-300 dark:hover:text-amber-300"
-                    >
-                      {deck.name}
-                      {deck.level && <span className="opacity-70">{deck.level}</span>}
-                      <span className="tabular-nums opacity-50">{deck.noteCount}</span>
-                    </button>
-                  ))}
-                </div>
-                <p className="mt-2 text-[11px] leading-relaxed text-zinc-400">这些词来自你本机导入的牌组，和内置词库分开。有原声就播放牌组里的音频。</p>
-              </div>
-            )}
-          </div>
-
-          <section className="card w-full p-5">
-            <div className="flex items-center gap-2 font-semibold">
-              <MapPin size={16} className="text-amber-500 dark:text-amber-300" /> 生活场景
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              把词句放进正在发生的小事里听、跟读、再练。现有词库和练习入口都还在。
-            </p>
-            <div className="mt-4 grid gap-2 sm:grid-cols-2">
-              {SCENES.map((scene) => (
-                <Link
-                  key={scene.id}
-                  to={`/scene/${scene.id}`}
-                  className="card block w-full p-3 text-left transition hover:border-amber-400/60"
-                >
-                  <div className="text-sm font-semibold">{scene.title}</div>
-                  <p className="mt-1 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">{scene.hook}</p>
-                </Link>
-              ))}
-            </div>
-          </section>
-
-          <button onClick={() => setMode('match')} className="card block w-full p-5 text-left transition hover:border-amber-400/60">
-            <div className="flex items-center gap-2 font-semibold">
-              <Link2 size={16} className="text-amber-500 dark:text-amber-300" /> 连线
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              左词右义点选配对，一轮 5–8 对（词少也可以更少）。可选已掌握的词、词库主题、已导入牌组或正在抄写的 Headlist。
-            </p>
-          </button>
-
-          <div className="card w-full p-5">
-            <div className="flex items-center gap-2 font-semibold">
-              <TextCursorInput size={16} className="text-amber-500 dark:text-amber-300" /> 句子补齐
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              用当前词源里的例句练习。没有例句的词会跳过，不会凭空造句。
-            </p>
-            <div className="mt-4 grid grid-cols-2 gap-2">
-              <button
-                onClick={() => setMode('cloze')}
-                className="card block w-full p-3 text-left transition hover:border-amber-400/60"
-              >
-                <div className="flex items-center gap-1.5 text-sm font-semibold">
-                  <TextCursorInput size={14} className="text-amber-500 dark:text-amber-300" /> 补缺
-                </div>
-                <p className="mt-1 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">看例句，把空出来的词填上。</p>
-              </button>
-              <button
-                onClick={() => setMode('listen')}
-                className="card block w-full p-3 text-left transition hover:border-amber-400/60"
-              >
-                <div className="flex items-center gap-1.5 text-sm font-semibold">
-                  <ListOrdered size={14} className="text-amber-500 dark:text-amber-300" /> 组句
-                </div>
-                <p className="mt-1 text-[11px] leading-relaxed text-zinc-500 dark:text-zinc-400">听例句，按顺序点回散落的单词。</p>
-              </button>
-            </div>
-          </div>
-
-          <button
-            onClick={() => {
-              unlockMobileSpeech()
-              const masteredPool = mastered.map(spellable).filter((q): q is SpellQ => q !== null)
-              const q = pickSpellQuestion(masteredPool)
-              const { rate, voiceURI } = useStore.getState().settings
-              void speakSequence(toSpelling(q.word), { rate, voiceURI, gapMs: 450 })
-              setSpellBoot({ q, alreadyPlaying: true })
-              setMode('spell')
-            }}
-            className="card block w-full p-5 text-left transition hover:border-amber-400/60"
-          >
-            <div className="flex items-center gap-2 font-semibold">
-              <Keyboard size={16} className="text-amber-500 dark:text-amber-300" /> 字母听写
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              播放单词的逐字母拼写（be, ce, eff, jot…），写下听到的词 —— 练德语字母名。词源优先用你已掌握的词。
-            </p>
-          </button>
-
-          <button
-            onClick={() => {
-              unlockMobileSpeech()
-              const n = Math.floor(Math.random() * 21)
-              void speak(numberToGerman(n))
-              setNumberBoot({ n, rangeId: 'basic', alreadyPlaying: true })
-              setMode('numbers')
-            }}
-            className="card block w-full p-5 text-left transition hover:border-amber-400/60"
-          >
-            <div className="flex items-center gap-2 font-semibold">
-              <Hash size={16} className="text-amber-500 dark:text-amber-300" /> 数字训练
-            </div>
-            <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">
-              听音辨数 · 看数写词 · 数字串听力（电话号码式）· 数字表 · 0–9999 任意数字合成发音。
-            </p>
-          </button>
-
-          <p className="px-2 text-center text-[11px] leading-relaxed text-zinc-400 dark:text-zinc-600">
-            教学模式可以听，也可以跟读。列表在冷却、还不能蒸馏时，这里练过的词计入今日目标。
-            冷却中的那一份列表仍然不在这里出现，避免把刚抄的词提前复习掉。
-          </p>
+          )}
         </motion.div>
       </div>
     )
@@ -816,10 +740,163 @@ export default function Study() {
           />
         </div>
         <p className="shortcut-hint mt-0.5 text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-          左右滑动或 ← / → 翻卡；<span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速。觉得记住了再切到「练习」。
+          {prefersFinePointer()
+            ? '拖动卡片或按 ← / → 翻卡；'
+            : '左右滑动或 ← / → 翻卡；'}
+          <span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速。觉得记住了再切到「练习」。
         </p>
       </div>
     </div>
   )
 
+}
+
+
+
+function bookCoverColor(deckId: string): string {
+  const palette = ['#b45309', '#0f766e', '#1d4ed8', '#7c3aed', '#be123c', '#a16207', '#0369a1', '#9f1239']
+  let h = 0
+  for (let i = 0; i < deckId.length; i++) h = (h * 31 + deckId.charCodeAt(i)) >>> 0
+  return palette[h % palette.length]
+}
+
+function MyDecksCourseEntries({
+  decks,
+  catalogReady,
+  ready,
+  onOpen,
+}: {
+  decks: { id: string; name: string; level?: string; noteCount: number }[]
+  catalogReady: boolean
+  ready: boolean
+  onOpen: (deckId: string) => void
+}) {
+  const view = ankiStudyView(catalogReady, decks.length)
+  const fileInputRef = useRef<HTMLInputElement | null>(null)
+  const [pendingDelete, setPendingDelete] = useState<{ id: string; name: string } | null>(null)
+  const [removing, setRemoving] = useState(false)
+  const [removeError, setRemoveError] = useState<string | null>(null)
+  const [notice, setNotice] = useState<string | null>(null)
+
+  const confirmRemove = async () => {
+    const deck = pendingDelete
+    if (!deck || removing) return
+    setRemoving(true)
+    setRemoveError(null)
+    setNotice(null)
+    const result = await commitDeckRemoval(deck, {
+      deleteDeck,
+      forget: forgetImportedDeck,
+      restore: restoreImportedDecks,
+      current: getImportedDecks,
+      reload: reloadImportedDecks,
+    })
+    setRemoving(false)
+    if (result.ok) {
+      revokeDeckObjectUrls(deck.id)
+      setNotice(result.message)
+      setPendingDelete(null)
+      return
+    }
+    setRemoveError(result.message)
+  }
+
+  return (
+    <section className="card w-full p-5">
+      <div className="flex items-center gap-2 font-semibold">
+        <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> {ANKI_STUDY_TITLE}
+      </div>
+      {view === 'loading' && (
+        <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">{ANKI_STUDY_LOADING}</p>
+      )}
+      {view === 'empty' && (
+        <>
+          <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">{ANKI_STUDY_EMPTY}</p>
+          <div className="mt-4">
+            <ApkgImporter />
+          </div>
+        </>
+      )}
+      {view === 'list' && (
+        <>
+          <div className="anki-bookshelf mt-4">
+            {decks.map((deck) => (
+              <div key={deck.id} className="anki-book">
+                <button
+                  type="button"
+                  className="anki-book-cover"
+                  style={{ background: bookCoverColor(deck.id) }}
+                  disabled={!ready}
+                  aria-label={deck.name}
+                  onClick={() => onOpen(deck.id)}
+                >
+                  <span className="anki-book-spine" aria-hidden />
+                  <span className="anki-book-title">{deck.name}</span>
+                  {deck.level ? <span className="anki-book-level">{deck.level}</span> : null}
+                </button>
+                <div className="anki-book-caption">{deck.noteCount} 张</div>
+                <button
+                  type="button"
+                  className="btn btn-ghost anki-book-delete h-11 text-sm text-red-600 dark:text-red-300"
+                  aria-label={`删除「${deck.name}」`}
+                  onClick={() => {
+                    setRemoveError(null)
+                    setPendingDelete({ id: deck.id, name: deck.name })
+                  }}
+                >
+                  删除
+                </button>
+              </div>
+            ))}
+            <div className="anki-book">
+              <button
+                type="button"
+                className="anki-book-add"
+                aria-label="导入 Anki 牌组"
+                onClick={() => fileInputRef.current?.click()}
+              >
+                <PlusCircle size={22} />
+                <span className="text-xs font-semibold">导入</span>
+              </button>
+            </div>
+          </div>
+          {notice && (
+            <p role="status" className="mt-3 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 text-xs leading-relaxed text-emerald-800 dark:text-emerald-100">
+              {notice}
+            </p>
+          )}
+          {removeError && !pendingDelete && (
+            <p role="alert" className="mt-3 rounded-xl border border-red-300 bg-red-50 px-3 py-2 text-xs leading-relaxed text-red-700 dark:border-red-500/40 dark:bg-red-500/10 dark:text-red-200">
+              {removeError}
+            </p>
+          )}
+          <div className="mt-4">
+            <ApkgImporter fileInputRef={fileInputRef} />
+          </div>
+        </>
+      )}
+
+      <Modal
+        open={!!pendingDelete}
+        title="删除这套牌组？"
+        onClose={() => {
+          if (removing) return
+          setPendingDelete(null)
+        }}
+        footer={
+          <>
+            <button type="button" className="btn btn-ghost h-9" disabled={removing} onClick={() => setPendingDelete(null)}>
+              取消
+            </button>
+            <button type="button" className="btn btn-danger h-9" disabled={removing} onClick={() => void confirmRemove()}>
+              {removing ? '正在删除…' : '删除'}
+            </button>
+          </>
+        }
+      >
+        「{pendingDelete?.name}」的词条、音频和图片会从这台浏览器删掉。已经放进 Headlist 的文字会留下，但原声和图片会失效。
+        {removeError && <p className="mt-3 text-xs leading-relaxed text-red-600 dark:text-red-300">{removeError}</p>}
+      </Modal>
+    </section>
+  )
 }

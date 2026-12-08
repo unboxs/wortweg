@@ -1,11 +1,16 @@
-import { useRef } from 'react'
+import { useRef, type RefObject } from 'react'
 import { FileUp, X } from 'lucide-react'
 import { useApkgImport } from '../hooks/useApkgImport'
 import { Bar } from './ui'
 
 /** 选择本机 .apkg。解析和保存都在浏览器里完成。 */
-export default function ApkgImporter() {
-  const fileRef = useRef<HTMLInputElement>(null)
+export default function ApkgImporter({
+  fileInputRef,
+}: {
+  fileInputRef?: RefObject<HTMLInputElement | null>
+} = {}) {
+  const localRef = useRef<HTMLInputElement>(null)
+  const fileRef = fileInputRef ?? localRef
   const { busy, progress, result, run, cancel } = useApkgImport()
   const pct = progress && progress.total > 0 ? progress.current / progress.total : busy ? 0.05 : 0
 

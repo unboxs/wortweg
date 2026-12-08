@@ -1,0 +1,373 @@
+{
+  "id": "a1-06-time",
+  "order": 8,
+  "title": "今天和明天",
+  "hook": "约时间、说计划，先把今天、明天这些词用起来。",
+  "tip": "小写 morgen 在这里表示“明天”；der Morgen 才是“早上”，这一课先学时间副词。Gestern war ich hier. 里的 war 只是句子需要的形式，这一课不单独考这个词。",
+  "recap": "你现在可以说今天、明天、昨天、现在，也可以说总是、经常、有时候、从不。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "heute",
+      "german": "heute",
+      "zh": "今天",
+      "sentenceDe": "Heute bin ich hier.",
+      "sentenceZh": "今天我在这里。"
+    },
+    {
+      "id": "morgen",
+      "german": "morgen",
+      "zh": "明天",
+      "sentenceDe": "Morgen bin ich hier.",
+      "sentenceZh": "明天我在这里。"
+    },
+    {
+      "id": "gestern",
+      "german": "gestern",
+      "zh": "昨天",
+      "sentenceDe": "Gestern war ich hier.",
+      "sentenceZh": "昨天我在这里。"
+    },
+    {
+      "id": "jetzt",
+      "german": "jetzt",
+      "zh": "现在",
+      "sentenceDe": "Ich bin jetzt hier.",
+      "sentenceZh": "我现在在这里。"
+    },
+    {
+      "id": "immer",
+      "german": "immer",
+      "zh": "总是",
+      "sentenceDe": "Ich bin immer hier.",
+      "sentenceZh": "我总是在这里。"
+    },
+    {
+      "id": "oft",
+      "german": "oft",
+      "zh": "经常",
+      "sentenceDe": "Ich bin oft hier.",
+      "sentenceZh": "我经常在这里。"
+    },
+    {
+      "id": "manchmal",
+      "german": "manchmal",
+      "zh": "有时候",
+      "sentenceDe": "Ich bin manchmal hier.",
+      "sentenceZh": "我有时候在这里。"
+    },
+    {
+      "id": "nie",
+      "german": "nie",
+      "zh": "从不",
+      "sentenceDe": "Ich bin nie dort.",
+      "sentenceZh": "我从不在那边。"
+    }
+  ],
+  "listen": [
+    {
+      "id": "a1-06-time-story",
+      "kind": "story",
+      "titleDe": "Heute und morgen",
+      "titleZh": "今天和明天",
+      "hookZh": "听 Anna 和 Ben 说今天、明天、昨天，以及他们多久会在这里。",
+      "lines": [
+        {
+          "id": "a1-06-time-story-l1",
+          "speaker": "Anna",
+          "de": "Bist du heute hier?",
+          "zh": "你今天在这里吗？"
+        },
+        {
+          "id": "a1-06-time-story-l2",
+          "speaker": "Ben",
+          "de": "Ja, heute bin ich hier.",
+          "zh": "是的，今天我在这里。"
+        },
+        {
+          "id": "a1-06-time-story-l3",
+          "speaker": "Anna",
+          "de": "Und morgen?",
+          "zh": "那明天呢？"
+        },
+        {
+          "id": "a1-06-time-story-l4",
+          "speaker": "Ben",
+          "de": "Morgen bin ich auch hier.",
+          "zh": "明天我也在这里。"
+        },
+        {
+          "id": "a1-06-time-story-l5",
+          "speaker": "Anna",
+          "de": "Und gestern?",
+          "zh": "那昨天呢？"
+        },
+        {
+          "id": "a1-06-time-story-l6",
+          "speaker": "Ben",
+          "de": "Gestern war ich hier. Jetzt bin ich hier.",
+          "zh": "昨天我在这里。现在我在这里。"
+        },
+        {
+          "id": "a1-06-time-story-l7",
+          "speaker": "Anna",
+          "de": "Bist du immer hier?",
+          "zh": "你总是在这里吗？"
+        },
+        {
+          "id": "a1-06-time-story-l8",
+          "speaker": "Ben",
+          "de": "Ich bin oft hier.",
+          "zh": "我经常在这里。"
+        },
+        {
+          "id": "a1-06-time-story-l9",
+          "speaker": "Anna",
+          "de": "Manchmal bist du dort?",
+          "zh": "你有时候在那边吗？"
+        },
+        {
+          "id": "a1-06-time-story-l10",
+          "speaker": "Ben",
+          "de": "Ja. Ich bin nie lange dort.",
+          "zh": "对。我从不在那边待很久。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-06-time-story-q1",
+          "promptZh": "Ben 今天在不在这里？",
+          "options": [
+            {
+              "id": "a",
+              "text": "在，他说 heute bin ich hier"
+            },
+            {
+              "id": "b",
+              "text": "不在"
+            },
+            {
+              "id": "c",
+              "text": "他只说明天在"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-06-time-story-q2",
+          "promptZh": "昨天 Ben 在哪里？",
+          "options": [
+            {
+              "id": "a",
+              "text": "也在这里（Gestern war ich hier.）"
+            },
+            {
+              "id": "b",
+              "text": "在那边"
+            },
+            {
+              "id": "c",
+              "text": "故事没说"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-06-time-story-q3",
+          "promptZh": "Ben 是不是总是在这里？",
+          "options": [
+            {
+              "id": "a",
+              "text": "不是；他经常在这里，有时候在那边"
+            },
+            {
+              "id": "b",
+              "text": "是，他总是在这里"
+            },
+            {
+              "id": "c",
+              "text": "他从不在这里"
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Anna",
+          "zh": "安娜（人名）"
+        },
+        {
+          "de": "Ben",
+          "zh": "本（人名）"
+        },
+        {
+          "de": "war",
+          "zh": "是（过去式，只是句子需要）"
+        },
+        {
+          "de": "lange",
+          "zh": "很久"
+        }
+      ]
+    },
+    {
+      "id": "a1-06-time-podcast",
+      "kind": "podcast",
+      "titleDe": "Heute oder morgen?",
+      "titleZh": "今天还是明天？",
+      "hookZh": "听 Lina 和 Max 用今天、明天这些词做一档很短的计划小节目。",
+      "lines": [
+        {
+          "id": "a1-06-time-podcast-l1",
+          "speaker": "Lina",
+          "de": "Hallo, Max! Bist du heute hier?",
+          "zh": "你好，马克斯！你今天在这里吗？"
+        },
+        {
+          "id": "a1-06-time-podcast-l2",
+          "speaker": "Max",
+          "de": "Ja, heute bin ich hier.",
+          "zh": "是的，今天我在这里。"
+        },
+        {
+          "id": "a1-06-time-podcast-l3",
+          "speaker": "Lina",
+          "de": "Und morgen?",
+          "zh": "那明天呢？"
+        },
+        {
+          "id": "a1-06-time-podcast-l4",
+          "speaker": "Max",
+          "de": "Morgen bin ich auch hier.",
+          "zh": "明天我也在这里。"
+        },
+        {
+          "id": "a1-06-time-podcast-l5",
+          "speaker": "Lina",
+          "de": "Und gestern?",
+          "zh": "那昨天呢？"
+        },
+        {
+          "id": "a1-06-time-podcast-l6",
+          "speaker": "Max",
+          "de": "Gestern war ich nicht hier.",
+          "zh": "昨天我不在这里。"
+        },
+        {
+          "id": "a1-06-time-podcast-l7",
+          "speaker": "Lina",
+          "de": "Bist du jetzt hier?",
+          "zh": "你现在在这里吗？"
+        },
+        {
+          "id": "a1-06-time-podcast-l8",
+          "speaker": "Max",
+          "de": "Ja, jetzt bin ich hier.",
+          "zh": "是的，我现在在这里。"
+        },
+        {
+          "id": "a1-06-time-podcast-l9",
+          "speaker": "Lina",
+          "de": "Bist du immer hier?",
+          "zh": "你总是在这里吗？"
+        },
+        {
+          "id": "a1-06-time-podcast-l10",
+          "speaker": "Max",
+          "de": "Nein. Ich bin oft hier.",
+          "zh": "不是。我经常在这里。"
+        },
+        {
+          "id": "a1-06-time-podcast-l11",
+          "speaker": "Lina",
+          "de": "Und manchmal?",
+          "zh": "那有时候呢？"
+        },
+        {
+          "id": "a1-06-time-podcast-l12",
+          "speaker": "Max",
+          "de": "Manchmal bin ich dort. Ich bin nie lange dort.",
+          "zh": "有时候我在那边。我从不在那边待很久。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-06-time-podcast-q1",
+          "promptZh": "Max 昨天在不在这里？",
+          "options": [
+            {
+              "id": "a",
+              "text": "不在（Gestern war ich nicht hier.）"
+            },
+            {
+              "id": "b",
+              "text": "在"
+            },
+            {
+              "id": "c",
+              "text": "他没说昨天"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-06-time-podcast-q2",
+          "promptZh": "Max 现在在哪里？",
+          "options": [
+            {
+              "id": "a",
+              "text": "在这里"
+            },
+            {
+              "id": "b",
+              "text": "在那边"
+            },
+            {
+              "id": "c",
+              "text": "在家"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-06-time-podcast-q3",
+          "promptZh": "Max 是不是总是在这里？",
+          "options": [
+            {
+              "id": "a",
+              "text": "不是，他经常在这里，有时候在那边"
+            },
+            {
+              "id": "b",
+              "text": "他总是在这里"
+            },
+            {
+              "id": "c",
+              "text": "他从不在这里"
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Lina",
+          "zh": "莉娜（人名）"
+        },
+        {
+          "de": "Max",
+          "zh": "马克斯（人名）"
+        },
+        {
+          "de": "war",
+          "zh": "是（过去式，只是句子需要）"
+        },
+        {
+          "de": "lange",
+          "zh": "很久"
+        }
+      ]
+    }
+  ]
+}

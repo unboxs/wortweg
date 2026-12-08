@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Check, Link2, ListOrdered, MapPin, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
 import { SCENES, sceneById, type Scene, type SceneStep } from '../data/scenes'
 import { ShadowRead } from '../components/ShadowRead'
@@ -22,7 +22,12 @@ import {
 } from '../lib/scenes'
 import { capsuleChrome } from '../lib/teach-playback-ui'
 import { unlockMobileSpeech } from '../lib/tts'
+import CharacterAvatar from '../components/CharacterAvatar'
+import { characterForSpeaker, coverCastLine, charactersFromSpeakers, displayNameForResolve } from '../data/characters'
+import { addError, completeUnit, loadCourseProgress, nextUnitId, saveCourseProgress, isUnitUnlocked } from '../lib/course-progress'
+import { unitById } from '../data/courses/a1-path'
 import { isShadowDialogOpen } from '../lib/shadow-session'
+import CourseListen from '../components/CourseListen'
 
 /**
  * 生活场景播放器：封面 → 对话 → 看看这些词 → 练一练 → 收束。
@@ -40,6 +45,9 @@ export default function ScenePlayer() {
 
 function SceneFlow({ scene }: { scene: Scene }) {
   const nav = useNavigate()
+  const [search] = useSearchParams()
+  const courseUnitId = search.get('courseUnit')
+  const courseUnit = courseUnitId ? unitById(courseUnitId) : undefined
   const [step, setStep] = useState<SceneStep>('cover')
   const { speak, stop, speechUi } = useSpeech()
   const slowRate = useStore((s) => s.settings.slowRate)
@@ -47,8 +55,16 @@ function SceneFlow({ scene }: { scene: Scene }) {
   const playToken = useRef(0)
   const [activeLineId, setActiveLineId] = useState<string | null>(null)
   const [activePass, setActivePass] = useState<'normal' | 'slow' | 'all' | null>(null)
+  const markedRef = useRef(false)
 
   const other = SCENES.find((s) => s.id !== scene.id)
+
+  const markCourseComplete = () => {
+    if (!courseUnitId || markedRef.current) return
+    markedRef.current = true
+    const next = completeUnit(loadCourseProgress(), courseUnitId)
+    saveCourseProgress(next)
+  }
 
   const clearPlay = useCallback(() => {
     playToken.current += 1
@@ -125,6 +141,7 @@ function SceneFlow({ scene }: { scene: Scene }) {
           type="button"
           onClick={() => {
             clearPlay()
+            if (courseUnitId && step === 'recap') markCourseComplete()
             nav('/study')
           }}
           className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200"
@@ -176,7 +193,16 @@ function SceneFlow({ scene }: { scene: Scene }) {
                 const slow = lineChrome(line.id, 'slow')
                 return (
                   <li key={line.id} className="card p-4">
-                    <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{line.speaker}</div>
+                    {(() => {
+                      const resolve = characterForSpeaker(line.speaker, { sceneId: scene.id })
+                      const display = displayNameForResolve(resolve)
+                      return (
+                        <div className="listen-speaker-row mb-1">
+                          <CharacterAvatar resolve={resolve} size={32} />
+                          <div className="text-[11px] font-medium text-amber-600 dark:text-amber-300">{display}</div>
+                        </div>
+                      )
+                    })()}
                     <p
                       lang="de"
                       className={`mt-1 text-base font-medium leading-relaxed ${
@@ -216,10 +242,43 @@ function SceneFlow({ scene }: { scene: Scene }) {
             </ul>
 
             <p className="mt-4 text-center text-xs text-zinc-400">{scene.tip}</p>
-            <button type="button" className="btn btn-gold mt-6 w-full" onClick={() => go('phrases')}>
-              看看这些词
+            <button
+              type="button"
+              className="btn btn-gold mt-6 w-full"
+              onClick={() =>
+                go(
+                  courseUnit?.listenQuestions && courseUnit.listenQuestions.length > 0
+                    ? 'listen'
+                    : 'phrases',
+                )
+              }
+            >
+              {courseUnit?.listenQuestions && courseUnit.listenQuestions.length > 0
+                ? '听一听'
+                : '看看这些词'}
             </button>
           </section>
+        )}
+
+        {step === 'listen' && courseUnit?.listenQuestions && courseUnit.listenQuestions.length > 0 && (
+          <CourseListen
+            mode="scene"
+            questions={courseUnit.listenQuestions}
+            lines={scene.lines.map((l) => ({
+              id: l.id,
+              speaker: l.speaker,
+              de: l.de,
+              zh: '',
+            }))}
+            speak={speak}
+            stop={stop}
+            speechUi={speechUi}
+            slowRate={slowRate}
+            onWrong={(qid) => {
+              saveCourseProgress(addError(loadCourseProgress(), qid))
+            }}
+            onComplete={() => go('phrases')}
+          />
         )}
 
         {step === 'phrases' && (
@@ -316,16 +375,45 @@ function SceneFlow({ scene }: { scene: Scene }) {
         {step === 'recap' && (
           <section className="card flex flex-1 flex-col justify-center p-6 text-center">
             <h2 className="text-xl font-bold tracking-tight">先练到这里</h2>
-            <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{scene.recap}</p>
-            <p className="mt-4 text-xs text-zinc-400">{scene.tip}</p>
+            <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+              {courseUnit?.recap ?? scene.recap}
+            </p>
+            <p className="mt-4 text-xs text-zinc-400">{courseUnit?.tip ?? scene.tip}</p>
             <div className="mt-8 flex flex-col gap-2">
-              <Link to="/study" className="btn btn-gold w-full" onClick={clearPlay}>
-                回到学习模式
-              </Link>
-              {other && (
-                <Link to={`/scene/${other.id}`} className="btn btn-ghost w-full" onClick={clearPlay}>
-                  去「{other.title}」
-                </Link>
+              {courseUnitId ? (
+                <>
+                  <button
+                    type="button"
+                    className="btn btn-gold w-full"
+                    onClick={() => {
+                      clearPlay()
+                      markCourseComplete()
+                      const progress = loadCourseProgress()
+                      const nextId = nextUnitId(courseUnitId)
+                      if (nextId && isUnitUnlocked(progress, nextId)) {
+                        nav(`/course/${nextId}`)
+                      } else {
+                        nav('/study')
+                      }
+                    }}
+                  >
+                    完成本课
+                  </button>
+                  <Link to="/study" className="btn btn-ghost w-full" onClick={() => { clearPlay(); markCourseComplete() }}>
+                    返回学习模式
+                  </Link>
+                </>
+              ) : (
+                <>
+                  <Link to="/study" className="btn btn-gold w-full" onClick={clearPlay}>
+                    回到学习模式
+                  </Link>
+                  {other && (
+                    <Link to={`/scene/${other.id}`} className="btn btn-ghost w-full" onClick={clearPlay}>
+                      去「{other.title}」
+                    </Link>
+                  )}
+                </>
               )}
             </div>
           </section>

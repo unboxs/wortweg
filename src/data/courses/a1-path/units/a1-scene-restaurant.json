@@ -1,0 +1,44 @@
+{
+  "id": "a1-scene-restaurant",
+  "order": 22,
+  "title": "在餐厅点菜",
+  "hook": "周末晚上走进一家德式餐厅，从选菜、点饮料到一起买单。",
+  "goal": "学完本课，你能在德国餐厅看懂服务员询问、用礼貌句型点餐并回应“一起付还是分开付”。",
+  "grammarFocus": "点餐最地道的三句：Ich nehme …（我要……）/ Wir möchten zahlen.（我们想买单）/ Zusammen oder getrennt?（合付还是 AA？）。",
+  "tip": "在德国餐厅付账时，如果服务员找零钱或者凑整，说 Stimmt so! 表示“不用找了（包含小费）”。",
+  "recap": "你现在可以完整走完德国餐厅的点单、用餐反馈与结账流程。",
+  "kind": "scene",
+  "sceneId": "restaurant",
+  "listenQuestions": [
+    {
+      "id": "a1-scene-restaurant-q1",
+      "promptZh": "“你”点了哪两样食物和什么饮料？",
+      "options": [
+        { "id": "a", "text": "蔬菜汤、沙拉和苹果气泡汁（Apfelschorle）" },
+        { "id": "b", "text": "披萨和咖啡" },
+        { "id": "c", "text": "面包和牛奶" }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-restaurant-q2",
+      "promptZh": "服务员问 “Zusammen oder getrennt?” 是什么意思？",
+      "options": [
+        { "id": "a", "text": "一起付还是分开付？" },
+        { "id": "b", "text": "堂食还是打包？" },
+        { "id": "c", "text": "现金还是刷卡？" }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-restaurant-q3",
+      "promptZh": "最后“你”说的 “Stimmt so!” 表示什么？",
+      "options": [
+        { "id": "a", "text": "不用找零了" },
+        { "id": "b", "text": "账单算错了" },
+        { "id": "c", "text": "味道太咸了" }
+      ],
+      "answerId": "a"
+    }
+  ]
+}

@@ -32,4 +32,4 @@ export interface Scene {
   phrases: ScenePhrase[]
 }
 
-export type SceneStep = 'cover' | 'dialogue' | 'phrases' | 'practice' | 'recap'
+export type SceneStep = 'cover' | 'dialogue' | 'listen' | 'phrases' | 'practice' | 'recap'

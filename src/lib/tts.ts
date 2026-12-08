@@ -349,6 +349,9 @@ function stopAudio(): void {
 let heldUtterances: SpeechSynthesisUtterance[] = []
 let mobileAudio: HTMLAudioElement | null = null
 let mobileAudioGen = 0
+let mobileTtsPrimed = false
+const MOBILE_TTS_SILENT_WAV =
+  'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA'
 let settleMobileAudio: (() => void) | null = null
 let warnedMobileDown = false
 
@@ -401,6 +404,57 @@ function ensureMobileAudio(): HTMLAudioElement {
   document.body.appendChild(el)
   mobileAudio = el
   return el
+}
+
+/**
+ * Prime the shared TTS <audio> in the same user-gesture stack as a tap.
+ * Course words use VoiceRSS/ElevenLabs via this element; unlockMobileSpeech only
+ * unlocks speechSynthesis. Same idea as primeDeckAudio for Anki deck files.
+ */
+export function primeMobileTtsAudio(): void {
+  if (typeof document === 'undefined' || !document.body) return
+  const el = ensureMobileAudio()
+  if (mobileTtsPrimed) return
+  try {
+    if (!el.src) el.src = MOBILE_TTS_SILENT_WAV
+    const pending = el.play()
+    mobileTtsPrimed = true
+    if (pending && typeof pending.then === 'function') {
+      pending
+        .then(() => {
+          try {
+            el.pause()
+          } catch {
+            /* ignore */
+          }
+        })
+        .catch(() => {
+          mobileTtsPrimed = false
+        })
+    }
+  } catch {
+    mobileTtsPrimed = false
+  }
+}
+
+/** Test helper: allow re-priming after jsdom teardown. */
+export function resetMobileTtsAudioPrime(): void {
+  mobileTtsPrimed = false
+  if (mobileAudio) {
+    try {
+      mobileAudio.pause()
+      mobileAudio.removeAttribute('src')
+      mobileAudio.load()
+    } catch {
+      /* ignore */
+    }
+    try {
+      mobileAudio.remove()
+    } catch {
+      /* ignore */
+    }
+    mobileAudio = null
+  }
 }
 
 function stopMobileAudio(): void {

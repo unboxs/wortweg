@@ -1,0 +1,69 @@
+{
+  "id": "a1-scene-directions",
+  "order": 6,
+  "title": "问路",
+  "hook": "你在街上，想去火车站，向路人问路。",
+  "tip": "问路时先说 Entschuldigung，对陌生人用 Sie。",
+  "recap": "你现在可以问路去火车站，听懂“直行”和“左转”。",
+  "kind": "scene",
+  "sceneId": "directions",
+  "listenQuestions": [
+    {
+      "id": "a1-scene-directions-q1",
+      "promptZh": "你要去哪里？",
+      "options": [
+        {
+          "id": "a",
+          "text": "火车站（der Bahnhof）"
+        },
+        {
+          "id": "b",
+          "text": "面包店"
+        },
+        {
+          "id": "c",
+          "text": "咖啡馆"
+        }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-directions-q2",
+      "promptZh": "路人让你怎么走？",
+      "options": [
+        {
+          "id": "a",
+          "text": "直行，然后左转"
+        },
+        {
+          "id": "b",
+          "text": "先左转，再直行"
+        },
+        {
+          "id": "c",
+          "text": "在红绿灯右转"
+        }
+      ],
+      "answerId": "a"
+    },
+    {
+      "id": "a1-scene-directions-q3",
+      "promptZh": "远不远？",
+      "options": [
+        {
+          "id": "a",
+          "text": "不远，只要五分钟"
+        },
+        {
+          "id": "b",
+          "text": "很远"
+        },
+        {
+          "id": "c",
+          "text": "路人没有说"
+        }
+      ],
+      "answerId": "a"
+    }
+  ]
+}

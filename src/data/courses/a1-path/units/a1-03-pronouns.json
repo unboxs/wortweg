@@ -1,0 +1,357 @@
+{
+  "id": "a1-03-pronouns",
+  "order": 4,
+  "title": "我、你、他",
+  "hook": "要介绍自己，或说起别人，先把人称代词记牢。",
+  "tip": "大写的 Sie 是尊称“您”；小写的 sie 是“她”。打字时请保留正确的大小写。这一课的 ihr 先记“你们”。",
+  "recap": "你现在可以说“我、你、他、我们”，并分清 du 和 Sie。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "ich",
+      "german": "ich",
+      "zh": "我",
+      "sentenceDe": "Ich bin Anna.",
+      "sentenceZh": "我是安娜。"
+    },
+    {
+      "id": "du",
+      "german": "du",
+      "zh": "你",
+      "sentenceDe": "Du bist Ben.",
+      "sentenceZh": "你是本。"
+    },
+    {
+      "id": "er",
+      "german": "er",
+      "zh": "他",
+      "sentenceDe": "Er ist hier.",
+      "sentenceZh": "他在这里。"
+    },
+    {
+      "id": "sie",
+      "german": "sie",
+      "zh": "她",
+      "sentenceDe": "Sie ist hier.",
+      "sentenceZh": "她在这里。"
+    },
+    {
+      "id": "es",
+      "german": "es",
+      "zh": "它",
+      "sentenceDe": "Es ist gut.",
+      "sentenceZh": "这很好。"
+    },
+    {
+      "id": "wir",
+      "german": "wir",
+      "zh": "我们",
+      "sentenceDe": "Wir sind hier.",
+      "sentenceZh": "我们在这里。"
+    },
+    {
+      "id": "ihr",
+      "german": "ihr",
+      "zh": "你们",
+      "sentenceDe": "Ihr seid hier.",
+      "sentenceZh": "你们在这里。"
+    },
+    {
+      "id": "Sie",
+      "german": "Sie",
+      "zh": "您",
+      "sentenceDe": "Sie sind hier.",
+      "sentenceZh": "您在这里。"
+    }
+  ],
+  "listen": [
+    {
+      "id": "a1-03-pronouns-story",
+      "kind": "story",
+      "titleDe": "Wer ist hier?",
+      "titleZh": "谁在这里？",
+      "hookZh": "听大家介绍自己，并分清“他、她、您”。",
+      "lines": [
+        {
+          "id": "a1-03-pronouns-story-l1",
+          "speaker": "Anna",
+          "de": "Ich bin Anna.",
+          "zh": "我是安娜。"
+        },
+        {
+          "id": "a1-03-pronouns-story-l2",
+          "speaker": "Ben",
+          "de": "Ich bin Ben. Und du?",
+          "zh": "我是本。你呢？"
+        },
+        {
+          "id": "a1-03-pronouns-story-l3",
+          "speaker": "Anna",
+          "de": "Du bist Ben.",
+          "zh": "你是本。"
+        },
+        {
+          "id": "a1-03-pronouns-story-l4",
+          "speaker": "旁白",
+          "de": "Das ist Otto. Er ist hier.",
+          "zh": "这是奥托。他在这里。"
+        },
+        {
+          "id": "a1-03-pronouns-story-l5",
+          "speaker": "旁白",
+          "de": "Das ist Lina. Sie ist hier.",
+          "zh": "这是莉娜。她在这里。"
+        },
+        {
+          "id": "a1-03-pronouns-story-l6",
+          "speaker": "Ben",
+          "de": "Es ist gut.",
+          "zh": "这很好。"
+        },
+        {
+          "id": "a1-03-pronouns-story-l7",
+          "speaker": "Anna",
+          "de": "Wir sind hier.",
+          "zh": "我们在这里。"
+        },
+        {
+          "id": "a1-03-pronouns-story-l8",
+          "speaker": "Lina",
+          "de": "Anna und Ben, ihr seid hier!",
+          "zh": "安娜和本，你们在这里！"
+        },
+        {
+          "id": "a1-03-pronouns-story-l9",
+          "speaker": "Frau Lang",
+          "de": "Guten Tag! Sie sind hier.",
+          "zh": "你好！您在这里。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-03-pronouns-story-q1",
+          "promptZh": "“Er ist hier.” 这里的 er 指谁？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Otto"
+            },
+            {
+              "id": "b",
+              "text": "Lina"
+            },
+            {
+              "id": "c",
+              "text": "Frau Lang"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-03-pronouns-story-q2",
+          "promptZh": "旁白说 “Sie ist hier.” 是什么意思？",
+          "options": [
+            {
+              "id": "a",
+              "text": "她在这里（指莉娜）"
+            },
+            {
+              "id": "b",
+              "text": "您在这里"
+            },
+            {
+              "id": "c",
+              "text": "他们在这里"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-03-pronouns-story-q3",
+          "promptZh": "Frau Lang 说 “Sie sind hier.” 是哪个意思？",
+          "options": [
+            {
+              "id": "a",
+              "text": "您在这里"
+            },
+            {
+              "id": "b",
+              "text": "她在这里"
+            },
+            {
+              "id": "c",
+              "text": "我在这里"
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Das ist",
+          "zh": "这是"
+        },
+        {
+          "de": "Otto",
+          "zh": "奥托（人名）"
+        },
+        {
+          "de": "Lina",
+          "zh": "莉娜（人名）"
+        },
+        {
+          "de": "Frau Lang",
+          "zh": "朗女士"
+        },
+        {
+          "de": "Und du?",
+          "zh": "你呢？"
+        }
+      ]
+    },
+    {
+      "id": "a1-03-pronouns-podcast",
+      "kind": "podcast",
+      "titleDe": "Ich und du",
+      "titleZh": "我和你",
+      "hookZh": "听 Lina 和 Max 用「我、你、他、我们」做一档小小的介绍节目。",
+      "lines": [
+        {
+          "id": "a1-03-pronouns-podcast-l1",
+          "speaker": "Lina",
+          "de": "Hallo! Ich bin Lina.",
+          "zh": "你好！我是莉娜。"
+        },
+        {
+          "id": "a1-03-pronouns-podcast-l2",
+          "speaker": "Max",
+          "de": "Hallo! Ich bin Max. Du bist Lina.",
+          "zh": "你好！我是马克斯。你是莉娜。"
+        },
+        {
+          "id": "a1-03-pronouns-podcast-l3",
+          "speaker": "Lina",
+          "de": "Ja, und du bist Max.",
+          "zh": "对，你是马克斯。"
+        },
+        {
+          "id": "a1-03-pronouns-podcast-l4",
+          "speaker": "Max",
+          "de": "Otto ist hier. Er ist hier.",
+          "zh": "奥托在这里。他在这里。"
+        },
+        {
+          "id": "a1-03-pronouns-podcast-l5",
+          "speaker": "Lina",
+          "de": "Anna ist hier. Sie ist hier.",
+          "zh": "安娜在这里。她在这里。"
+        },
+        {
+          "id": "a1-03-pronouns-podcast-l6",
+          "speaker": "Max",
+          "de": "Es ist gut.",
+          "zh": "这很好。"
+        },
+        {
+          "id": "a1-03-pronouns-podcast-l7",
+          "speaker": "Lina",
+          "de": "Wir sind hier.",
+          "zh": "我们在这里。"
+        },
+        {
+          "id": "a1-03-pronouns-podcast-l8",
+          "speaker": "Max",
+          "de": "Anna und Ben, ihr seid hier!",
+          "zh": "安娜和本，你们在这里！"
+        },
+        {
+          "id": "a1-03-pronouns-podcast-l9",
+          "speaker": "Lina",
+          "de": "Guten Tag, Frau Lang! Sie sind hier.",
+          "zh": "你好，朗女士！您在这里。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-03-pronouns-podcast-q1",
+          "promptZh": "Max 说 “Du bist Lina.” 是在对谁说话？",
+          "options": [
+            {
+              "id": "a",
+              "text": "莉娜"
+            },
+            {
+              "id": "b",
+              "text": "安娜"
+            },
+            {
+              "id": "c",
+              "text": "朗女士"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-03-pronouns-podcast-q2",
+          "promptZh": "“Sie ist hier.” 在这集节目里指谁？",
+          "options": [
+            {
+              "id": "a",
+              "text": "安娜"
+            },
+            {
+              "id": "b",
+              "text": "朗女士（您）"
+            },
+            {
+              "id": "c",
+              "text": "奥托"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-03-pronouns-podcast-q3",
+          "promptZh": "对 Frau Lang 用的是哪一句？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sie sind hier."
+            },
+            {
+              "id": "b",
+              "text": "ihr seid hier!"
+            },
+            {
+              "id": "c",
+              "text": "Er ist hier."
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Lina",
+          "zh": "莉娜（人名）"
+        },
+        {
+          "de": "Max",
+          "zh": "马克斯（人名）"
+        },
+        {
+          "de": "Otto",
+          "zh": "奥托（人名）"
+        },
+        {
+          "de": "Frau Lang",
+          "zh": "朗女士"
+        },
+        {
+          "de": "Ja",
+          "zh": "是的"
+        }
+      ]
+    }
+  ]
+}

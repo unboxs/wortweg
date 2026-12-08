@@ -1,0 +1,383 @@
+{
+  "id": "a1-01-greetings",
+  "order": 1,
+  "title": "打招呼",
+  "hook": "你刚开始学德语，先学会一天里最常用的问候和道别。",
+  "tip": "早上用 Guten Morgen，白天用 Guten Tag，晚上见面用 Guten Abend，睡前用 Gute Nacht。和同学、朋友之间用 Hallo 和 Tschüss 就很自然。",
+  "recap": "你现在可以用德语打招呼，也可以说再见。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "hallo",
+      "german": "Hallo",
+      "zh": "你好",
+      "sentenceDe": "Hallo!",
+      "sentenceZh": "你好！"
+    },
+    {
+      "id": "guten-morgen",
+      "german": "Guten Morgen",
+      "zh": "早上好",
+      "sentenceDe": "Guten Morgen!",
+      "sentenceZh": "早上好！"
+    },
+    {
+      "id": "guten-tag",
+      "german": "Guten Tag",
+      "zh": "你好（日间通用）",
+      "sentenceDe": "Guten Tag!",
+      "sentenceZh": "你好！"
+    },
+    {
+      "id": "guten-abend",
+      "german": "Guten Abend",
+      "zh": "晚上好",
+      "sentenceDe": "Guten Abend!",
+      "sentenceZh": "晚上好！"
+    },
+    {
+      "id": "gute-nacht",
+      "german": "Gute Nacht",
+      "zh": "晚安",
+      "sentenceDe": "Gute Nacht!",
+      "sentenceZh": "晚安！"
+    },
+    {
+      "id": "tschuess",
+      "german": "Tschüss",
+      "zh": "再见（口语）",
+      "sentenceDe": "Tschüss!",
+      "sentenceZh": "再见！"
+    },
+    {
+      "id": "bis-bald",
+      "german": "Bis bald",
+      "zh": "回头见",
+      "sentenceDe": "Bis bald!",
+      "sentenceZh": "回头见！"
+    },
+    {
+      "id": "bis-morgen",
+      "german": "Bis morgen",
+      "zh": "明天见",
+      "sentenceDe": "Bis morgen!",
+      "sentenceZh": "明天见！"
+    }
+  ],
+  "listen": [
+    {
+      "id": "a1-01-greetings-story",
+      "kind": "story",
+      "titleDe": "Anna und Ben",
+      "titleZh": "安娜和本",
+      "hookZh": "听 Anna 和 Ben 从早到晚怎么打招呼。",
+      "lines": [
+        {
+          "id": "a1-01-greetings-story-l1",
+          "speaker": "旁白",
+          "de": "Anna und Ben sind hier.",
+          "zh": "安娜和本在这里。"
+        },
+        {
+          "id": "a1-01-greetings-story-l2",
+          "speaker": "Anna",
+          "de": "Hallo, Ben! Guten Morgen!",
+          "zh": "你好，本！早上好！"
+        },
+        {
+          "id": "a1-01-greetings-story-l3",
+          "speaker": "Ben",
+          "de": "Hallo, Anna! Guten Morgen!",
+          "zh": "你好，安娜！早上好！"
+        },
+        {
+          "id": "a1-01-greetings-story-l4",
+          "speaker": "旁白",
+          "de": "Es ist Tag.",
+          "zh": "现在是白天。"
+        },
+        {
+          "id": "a1-01-greetings-story-l5",
+          "speaker": "Anna",
+          "de": "Guten Tag, Ben!",
+          "zh": "你好，本！"
+        },
+        {
+          "id": "a1-01-greetings-story-l6",
+          "speaker": "Ben",
+          "de": "Guten Tag, Anna!",
+          "zh": "你好，安娜！"
+        },
+        {
+          "id": "a1-01-greetings-story-l7",
+          "speaker": "旁白",
+          "de": "Es ist Abend.",
+          "zh": "现在是晚上。"
+        },
+        {
+          "id": "a1-01-greetings-story-l8",
+          "speaker": "Anna",
+          "de": "Guten Abend, Ben!",
+          "zh": "晚上好，本！"
+        },
+        {
+          "id": "a1-01-greetings-story-l9",
+          "speaker": "Ben",
+          "de": "Guten Abend, Anna!",
+          "zh": "晚上好，安娜！"
+        },
+        {
+          "id": "a1-01-greetings-story-l10",
+          "speaker": "Anna",
+          "de": "Gute Nacht, Ben! Tschüss!",
+          "zh": "晚安，本！再见！"
+        },
+        {
+          "id": "a1-01-greetings-story-l11",
+          "speaker": "Ben",
+          "de": "Tschüss, Anna! Bis bald!",
+          "zh": "再见，安娜！回头见！"
+        },
+        {
+          "id": "a1-01-greetings-story-l12",
+          "speaker": "Anna",
+          "de": "Bis morgen!",
+          "zh": "明天见！"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-01-greetings-story-q1",
+          "promptZh": "早上 Anna 先说了什么？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hallo, Ben! Guten Morgen!"
+            },
+            {
+              "id": "b",
+              "text": "Gute Nacht, Ben! Tschüss!"
+            },
+            {
+              "id": "c",
+              "text": "Bis morgen!"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-01-greetings-story-q2",
+          "promptZh": "白天他们用哪一句打招呼？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Guten Tag"
+            },
+            {
+              "id": "b",
+              "text": "Gute Nacht"
+            },
+            {
+              "id": "c",
+              "text": "Bis bald"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-01-greetings-story-q3",
+          "promptZh": "分别时 Ben 还说了哪一句？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bis bald"
+            },
+            {
+              "id": "b",
+              "text": "Guten Morgen"
+            },
+            {
+              "id": "c",
+              "text": "Es ist Abend"
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Anna",
+          "zh": "安娜（人名）"
+        },
+        {
+          "de": "Ben",
+          "zh": "本（人名）"
+        },
+        {
+          "de": "und",
+          "zh": "和"
+        },
+        {
+          "de": "sind hier",
+          "zh": "在这里"
+        },
+        {
+          "de": "Es ist Tag.",
+          "zh": "现在是白天。"
+        },
+        {
+          "de": "Es ist Abend.",
+          "zh": "现在是晚上。"
+        }
+      ]
+    },
+    {
+      "id": "a1-01-greetings-podcast",
+      "kind": "podcast",
+      "titleDe": "Hallo und Tschüss",
+      "titleZh": "你好和再见",
+      "hookZh": "听一段短短的问候小节目：早上见面，晚上说再见。",
+      "lines": [
+        {
+          "id": "a1-01-greetings-podcast-l1",
+          "speaker": "Lina",
+          "de": "Hallo! Guten Morgen!",
+          "zh": "你好！早上好！"
+        },
+        {
+          "id": "a1-01-greetings-podcast-l2",
+          "speaker": "Max",
+          "de": "Hallo! Guten Morgen! Wie geht's?",
+          "zh": "你好！早上好！你好吗？"
+        },
+        {
+          "id": "a1-01-greetings-podcast-l3",
+          "speaker": "Lina",
+          "de": "Gut, danke! Und dir?",
+          "zh": "很好，谢谢！你呢？"
+        },
+        {
+          "id": "a1-01-greetings-podcast-l4",
+          "speaker": "Max",
+          "de": "Auch gut, danke!",
+          "zh": "也很好，谢谢！"
+        },
+        {
+          "id": "a1-01-greetings-podcast-l5",
+          "speaker": "Lina",
+          "de": "Guten Tag!",
+          "zh": "你好！"
+        },
+        {
+          "id": "a1-01-greetings-podcast-l6",
+          "speaker": "Max",
+          "de": "Guten Tag!",
+          "zh": "你好！"
+        },
+        {
+          "id": "a1-01-greetings-podcast-l7",
+          "speaker": "Lina",
+          "de": "Guten Abend, Max!",
+          "zh": "晚上好，马克斯！"
+        },
+        {
+          "id": "a1-01-greetings-podcast-l8",
+          "speaker": "Max",
+          "de": "Guten Abend, Lina! Tschüss! Bis bald!",
+          "zh": "晚上好，莉娜！再见！回头见！"
+        },
+        {
+          "id": "a1-01-greetings-podcast-l9",
+          "speaker": "Lina",
+          "de": "Tschüss! Bis morgen! Gute Nacht!",
+          "zh": "再见！明天见！晚安！"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-01-greetings-podcast-q1",
+          "promptZh": "节目开头他们说的是哪一句？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Guten Morgen"
+            },
+            {
+              "id": "b",
+              "text": "Gute Nacht"
+            },
+            {
+              "id": "c",
+              "text": "Bis morgen"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-01-greetings-podcast-q2",
+          "promptZh": "晚上 Lina 怎么跟 Max 打招呼？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Guten Abend, Max!"
+            },
+            {
+              "id": "b",
+              "text": "Guten Morgen, Max!"
+            },
+            {
+              "id": "c",
+              "text": "Gute Nacht, Max!"
+            }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-01-greetings-podcast-q3",
+          "promptZh": "最后 Lina 说了什么？",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tschüss! Bis morgen! Gute Nacht!"
+            },
+            {
+              "id": "b",
+              "text": "Hallo! Guten Morgen!"
+            },
+            {
+              "id": "c",
+              "text": "Guten Tag!"
+            }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        {
+          "de": "Lina",
+          "zh": "莉娜（人名）"
+        },
+        {
+          "de": "Max",
+          "zh": "马克斯（人名）"
+        },
+        {
+          "de": "Wie geht's?",
+          "zh": "你好吗？"
+        },
+        {
+          "de": "Gut, danke!",
+          "zh": "很好，谢谢！"
+        },
+        {
+          "de": "Und dir?",
+          "zh": "你呢？"
+        },
+        {
+          "de": "Auch gut, danke!",
+          "zh": "也很好，谢谢！"
+        }
+      ]
+    }
+  ]
+}

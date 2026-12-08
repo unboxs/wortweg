@@ -1,0 +1,246 @@
+{
+  "id": "a1-11-home",
+  "order": 21,
+  "title": "居家与日常活动",
+  "hook": "聊聊家里有哪些空间和物品，以及每天在家做什么。",
+  "goal": "学完本课，你能说出房子、房间、桌子和书，并谈论阅读、写作、做饭和睡觉等日常活动。",
+  "grammarFocus": "注意强变化动词第二/三人称单数元音变化：schlafen → du schläfst / er schläft；lesen → du liest / er liest。",
+  "tip": "房子 das Haus 和房间 das Zimmer 都是中性；书 das Buch 也是中性；桌子 der Tisch 是阳性。",
+  "recap": "你现在可以描述家里的物品，并讲述日常在家的作息活动。",
+  "kind": "words",
+  "items": [
+    {
+      "id": "das-haus",
+      "german": "das Haus",
+      "zh": "房子；住宅",
+      "sentenceDe": "Das Haus ist sehr alt.",
+      "sentenceZh": "这栋房子很老了。",
+      "pos": "noun",
+      "gender": "das",
+      "plural": "die Häuser",
+      "grammarNote": "中性名词；复数变音为 die Häuser"
+    },
+    {
+      "id": "das-zimmer",
+      "german": "das Zimmer",
+      "zh": "房间",
+      "sentenceDe": "Mein Zimmer ist hell.",
+      "sentenceZh": "我的房间很明亮。",
+      "pos": "noun",
+      "gender": "das",
+      "plural": "die Zimmer",
+      "grammarNote": "中性名词；单复数同形"
+    },
+    {
+      "id": "der-tisch",
+      "german": "der Tisch",
+      "zh": "桌子",
+      "sentenceDe": "Der Tisch steht im Zimmer.",
+      "sentenceZh": "桌子在房间里。",
+      "pos": "noun",
+      "gender": "der",
+      "plural": "die Tische",
+      "grammarNote": "阳性名词；auf dem Tisch（在桌子上）"
+    },
+    {
+      "id": "das-buch",
+      "german": "das Buch",
+      "zh": "书",
+      "sentenceDe": "Das Buch liegt auf dem Tisch.",
+      "sentenceZh": "书放在桌子上。",
+      "pos": "noun",
+      "gender": "das",
+      "plural": "die Bücher",
+      "grammarNote": "中性名词；复数 die Bücher"
+    },
+    {
+      "id": "schlafen",
+      "german": "schlafen",
+      "zh": "睡觉",
+      "sentenceDe": "Ich schlafe acht Stunden.",
+      "sentenceZh": "我睡八个小时。",
+      "pos": "verb",
+      "grammarNote": "强变化动词：du schläfst, er/sie schläft"
+    },
+    {
+      "id": "kochen",
+      "german": "kochen",
+      "zh": "做饭；烹饪",
+      "sentenceDe": "Wir kochen heute Abend zusammen.",
+      "sentenceZh": "我们今晚一起做饭。",
+      "pos": "verb",
+      "grammarNote": "规则动词：ich koche, du kochst, er kocht"
+    },
+    {
+      "id": "lesen",
+      "german": "lesen",
+      "zh": "阅读",
+      "sentenceDe": "Er liest gern ein Buch.",
+      "sentenceZh": "他喜欢看一本书。",
+      "pos": "verb",
+      "grammarNote": "换音动词：du liest, er/sie liest（e 变 ie）"
+    },
+    {
+      "id": "schreiben",
+      "german": "schreiben",
+      "zh": "写",
+      "sentenceDe": "Sie schreibt eine E-Mail.",
+      "sentenceZh": "她在写一封电子邮件。",
+      "pos": "verb",
+      "grammarNote": "规则现在时变位：ich schreibe, du schreibst"
+    }
+  ],
+  "listen": [
+    {
+      "id": "a1-11-home-story",
+      "kind": "story",
+      "titleDe": "Ein ruhiger Abend",
+      "titleZh": "安静的夜晚",
+      "hookZh": "听 Anna 和 Ben 在家里做饭、看书、写笔记的傍晚。",
+      "lines": [
+        {
+          "id": "a1-11-home-story-l1",
+          "speaker": "旁白",
+          "de": "Es ist Abend. Das Haus ist ruhig.",
+          "zh": "现在是傍晚。房子里很安静。"
+        },
+        {
+          "id": "a1-11-home-story-l2",
+          "speaker": "Anna",
+          "de": "Ben, was möchtest du heute kochen?",
+          "zh": "本，你今天想做什么饭？"
+        },
+        {
+          "id": "a1-11-home-story-l3",
+          "speaker": "Ben",
+          "de": "Ich koche eine Gemüsesuppe. Wo ist das Buch mit den Rezepten?",
+          "zh": "我煮蔬菜汤。那本食谱书在哪里？"
+        },
+        {
+          "id": "a1-11-home-story-l4",
+          "speaker": "Anna",
+          "de": "Dort liegt es! Der Tisch in meinem Zimmer ist groß. Komm ins Zimmer!",
+          "zh": "在那边！我房间里的桌子很大。进房间来吧！"
+        },
+        {
+          "id": "a1-11-home-story-l5",
+          "speaker": "Ben",
+          "de": "Oh, das Zimmer ist wirklich hell. Nach dem Essen möchte ich noch lesen und ein paar Wörter schreiben.",
+          "zh": "哇，这房间真亮堂。吃完饭我还想看会儿书，再写几个单词。"
+        },
+        {
+          "id": "a1-11-home-story-l6",
+          "speaker": "Anna",
+          "de": "Und um zehn Uhr gehen wir schlafen!",
+          "zh": "十点钟我们就去睡觉！"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-11-home-story-q1",
+          "promptZh": "Ben 今天晚上准备做什么菜？",
+          "options": [
+            { "id": "a", "text": "蔬菜汤（eine Gemüsesuppe）" },
+            { "id": "b", "text": "披萨" },
+            { "id": "c", "text": "烤肉" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-11-home-story-q2",
+          "promptZh": "食谱书放在哪里？",
+          "options": [
+            { "id": "a", "text": "在 Anna 房间的桌子上" },
+            { "id": "b", "text": "在厨房冰箱里" },
+            { "id": "c", "text": "在公交车上" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-11-home-story-q3",
+          "promptZh": "晚饭后 Ben 计划做什么？",
+          "options": [
+            { "id": "a", "text": "看书和写几个单词" },
+            { "id": "b", "text": "去散步" },
+            { "id": "c", "text": "去咖啡馆" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "ruhig", "zh": "安静的" },
+        { "de": "das Rezept", "zh": "食谱；处方" },
+        { "de": "ein paar Wörter", "zh": "几个词" }
+      ]
+    },
+    {
+      "id": "a1-11-home-podcast",
+      "kind": "podcast",
+      "titleDe": "Zu Hause",
+      "titleZh": "在家里",
+      "hookZh": "听 Lina 和 Max 聊聊各自下班回家后的活动。",
+      "lines": [
+        {
+          "id": "a1-11-home-podcast-l1",
+          "speaker": "Lina",
+          "de": "Max, was machst du abends im Haus?",
+          "zh": "马克斯，你晚上在家里做什么？"
+        },
+        {
+          "id": "a1-11-home-podcast-l2",
+          "speaker": "Max",
+          "de": "Ich sitze am Tisch in meinem Zimmer. Oft muss ich lesen und schreiben.",
+          "zh": "我坐在自己房间的桌子旁。经常要读书和写作。"
+        },
+        {
+          "id": "a1-11-home-podcast-l3",
+          "speaker": "Lina",
+          "de": "Kochst du auch selbst?",
+          "zh": "你自己也做饭吗？"
+        },
+        {
+          "id": "a1-11-home-podcast-l4",
+          "speaker": "Max",
+          "de": "Ja! Wir kochen gern. Danach nehme ich das Buch und lese, bis ich schlafen gehe.",
+          "zh": "是的！我们喜欢做饭。之后我拿起书读一会儿，直到去睡觉。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a1-11-home-podcast-q1",
+          "promptZh": "Max 坐在哪里读书和写作？",
+          "options": [
+            { "id": "a", "text": "房间里的桌子旁" },
+            { "id": "b", "text": "咖啡馆里" },
+            { "id": "c", "text": "公园长椅上" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-11-home-podcast-q2",
+          "promptZh": "Max 自己做饭吗？",
+          "options": [
+            { "id": "a", "text": "做，而且喜欢做饭" },
+            { "id": "b", "text": "从不做饭" },
+            { "id": "c", "text": "只在周末做" }
+          ],
+          "answerId": "a"
+        },
+        {
+          "id": "a1-11-home-podcast-q3",
+          "promptZh": "睡觉前 Max 通常做什么？",
+          "options": [
+            { "id": "a", "text": "看书（lesen）" },
+            { "id": "b", "text": "打电话" },
+            { "id": "c", "text": "喝咖啡" }
+          ],
+          "answerId": "a"
+        }
+      ],
+      "extraWords": [
+        { "de": "selbst", "zh": "自己" },
+        { "de": "danach", "zh": "之后" }
+      ]
+    }
+  ]
+}
