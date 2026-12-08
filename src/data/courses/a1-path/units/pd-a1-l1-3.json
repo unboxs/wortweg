@@ -1,0 +1,175 @@
+{
+  "id": "pd-a1-l1-3",
+  "order": 3,
+  "title": "Die Welt",
+  "hook": "六大洲和国家名称介绍",
+  "tip": "本课整理自走遍德国笔记：Lektion 1-3 Die Welt",
+  "recap": "你完成本课《Die Welt》的词句整理。",
+  "goal": "掌握本课核心词句（Die Welt）",
+  "grammarFocus": "走遍德国 A1 Lektion 1-3",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l1-3-v00001",
+      "german": "die Schweiz",
+      "zh": "瑞士",
+      "sentenceDe": "die Schweiz",
+      "sentenceZh": "瑞士",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l1-3-p00066",
+      "german": "Afrika",
+      "zh": "非洲",
+      "sentenceDe": "Afrika",
+      "sentenceZh": "非洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00067",
+      "german": "Amerika",
+      "zh": "美洲",
+      "sentenceDe": "Amerika",
+      "sentenceZh": "美洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00068",
+      "german": "Asien",
+      "zh": "亚洲",
+      "sentenceDe": "Asien",
+      "sentenceZh": "亚洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00069",
+      "german": "Australien",
+      "zh": "大洋洲",
+      "sentenceDe": "Australien",
+      "sentenceZh": "大洋洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00070",
+      "german": "Europa",
+      "zh": "欧洲",
+      "sentenceDe": "Europa",
+      "sentenceZh": "欧洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00071",
+      "german": "Antarktis",
+      "zh": "南极洲",
+      "sentenceDe": "Antarktis",
+      "sentenceZh": "南极洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00072",
+      "german": "Argentinien",
+      "zh": "阿根廷",
+      "sentenceDe": "Argentinien",
+      "sentenceZh": "阿根廷",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00073",
+      "german": "Belgien",
+      "zh": "比利时",
+      "sentenceDe": "Belgien",
+      "sentenceZh": "比利时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00074",
+      "german": "China",
+      "zh": "中国",
+      "sentenceDe": "China",
+      "sentenceZh": "中国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00075",
+      "german": "Dänemark",
+      "zh": "丹麦",
+      "sentenceDe": "Dänemark",
+      "sentenceZh": "丹麦",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00076",
+      "german": "Deutschland",
+      "zh": "德国",
+      "sentenceDe": "Deutschland",
+      "sentenceZh": "德国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00077",
+      "german": "Ekuador",
+      "zh": "厄瓜多尔",
+      "sentenceDe": "Ekuador",
+      "sentenceZh": "厄瓜多尔",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00078",
+      "german": "Frankreich",
+      "zh": "法国",
+      "sentenceDe": "Frankreich",
+      "sentenceZh": "法国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00079",
+      "german": "Großbritannien",
+      "zh": "大不列颠",
+      "sentenceDe": "Großbritannien",
+      "sentenceZh": "大不列颠",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00080",
+      "german": "Honduras",
+      "zh": "洪都拉斯",
+      "sentenceDe": "Honduras",
+      "sentenceZh": "洪都拉斯",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00081",
+      "german": "Indien",
+      "zh": "印度",
+      "sentenceDe": "Indien",
+      "sentenceZh": "印度",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00082",
+      "german": "Japan",
+      "zh": "日本",
+      "sentenceDe": "Japan",
+      "sentenceZh": "日本",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00083",
+      "german": "Kenia",
+      "zh": "肯尼亚",
+      "sentenceDe": "Kenia",
+      "sentenceZh": "肯尼亚",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p00084",
+      "german": "Luxemburg",
+      "zh": "卢森堡",
+      "sentenceDe": "Luxemburg",
+      "sentenceZh": "卢森堡",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

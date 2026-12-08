@@ -1,0 +1,77 @@
+{
+  "id": "pd-a1-l2-2",
+  "order": 10,
+  "title": "Artikel Sg./Pl.",
+  "hook": "冠词和代词；单数和复数",
+  "tip": "本课整理自走遍德国笔记：Lektion 2-2 Artikel Sg./Pl.",
+  "recap": "你完成本课《Artikel Sg./Pl.》的词句整理。",
+  "goal": "掌握本课核心词句（Artikel Sg./Pl.）",
+  "grammarFocus": "走遍德国 A1 Lektion 2-2",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l2-2-v00018",
+      "german": "der Mann",
+      "zh": "男人",
+      "sentenceDe": "der Mann",
+      "sentenceZh": "男人",
+      "gender": "der",
+      "plural": "Männer",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-2-v00019",
+      "german": "die Frau",
+      "zh": "女人",
+      "sentenceDe": "die Frau",
+      "sentenceZh": "女人",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-2-p00223",
+      "german": "Das Rathaus ist alt.",
+      "zh": "这个市政厅很古老了。",
+      "sentenceDe": "Das Rathaus ist alt.",
+      "sentenceZh": "这个市政厅很古老了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-2-p00242",
+      "german": "heiß",
+      "zh": "(热的，烫的)",
+      "sentenceDe": "heiß",
+      "sentenceZh": "(热的，烫的)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-2-05",
+      "german": "die Morgern",
+      "zh": "变元音",
+      "sentenceDe": "die Morgern",
+      "sentenceZh": "变元音",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-2-06",
+      "german": "die Tage",
+      "zh": "变元音 + e",
+      "sentenceDe": "die Tage",
+      "sentenceZh": "变元音 + e",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-2-07",
+      "german": "die Bilder",
+      "zh": "变元音 + er",
+      "sentenceDe": "die Bilder",
+      "sentenceZh": "变元音 + er",
+      "gender": "die",
+      "pos": "noun"
+    }
+  ],
+  "listen": []
+}

@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./styles/duo-verbquest.css";
+@import "./styles/duo-site.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -12,7 +13,7 @@
   html {
     -webkit-tap-highlight-color: transparent;
     /* 与 body 同色，避免顶栏外的回弹露白边或纯黑 */
-    background-color: #f4f4f5;
+    background-color: #f4f7f9;
   }
   html:not(.dark) {
     color-scheme: light;
@@ -28,7 +29,7 @@
     @apply bg-zinc-950 text-zinc-100;
   }
   ::selection {
-    background: color-mix(in oklab, var(--color-amber-400) 45%, transparent);
+    background: color-mix(in oklab, #58cc02 40%, transparent);
   }
   ::-webkit-scrollbar {
     width: 10px;
@@ -54,8 +55,19 @@
     @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl px-4 h-10 text-sm font-medium transition select-none active:scale-[0.98] disabled:pointer-events-none disabled:opacity-40;
   }
   /* 金色保留庆祝；学习主 CTA 建议 .btn-duo-green */
+  /* COM-23: btn-gold 视觉退役为 Duo 绿 3D（类名保留兼容） */
   .btn-gold {
-    @apply bg-amber-400 text-zinc-950 hover:bg-amber-300 shadow-[0_0_24px_-6px_var(--color-amber-500)];
+    background: var(--duo-green, #58cc02);
+    border: 2px solid var(--duo-green-dark, #46a302);
+    color: #ffffff;
+    font-weight: 700;
+    box-shadow: 0 4px 0 0 var(--duo-green-dark, #46a302);
+    transition: transform 0.05s ease, box-shadow 0.05s ease, filter 0.1s ease;
+  }
+  .btn-gold:hover { filter: brightness(1.06); }
+  .btn-gold:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 0 var(--duo-green-dark, #46a302);
   }
 
   /* Duo 风格 3D 按钮：学习主 CTA 可用 .btn-duo-green */
@@ -105,7 +117,7 @@
     @apply border border-red-300 text-red-600 hover:bg-red-50 dark:border-red-500/40 dark:text-red-400 dark:hover:bg-red-500/10;
   }
   .input {
-    @apply w-full rounded-xl border border-zinc-200 bg-white px-3 h-10 text-sm outline-none transition focus:border-amber-400/70 dark:border-white/10 dark:bg-zinc-900;
+    @apply w-full rounded-xl border border-zinc-200 bg-white px-3 h-10 text-sm outline-none transition focus:border-[#58cc02]/70 dark:border-white/10 dark:bg-zinc-900;
   }
   .chip {
     @apply inline-flex cursor-pointer items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition select-none;
@@ -519,7 +531,7 @@ html.dark .example-playing {
   height: 100dvh;
   max-height: 100dvh;
   overflow: hidden;
-  background-color: #f4f4f5;
+  background-color: #f4f7f9;
 }
 
 html.dark .teach-shell {

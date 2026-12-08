@@ -26,62 +26,32 @@ describe('course path offsets and sections', () => {
     const sections = A1_COURSE.sections!
     expect(sections).toHaveLength(6)
     expect(sections.map((s) => s.title)).toEqual([
-      '第 1 站 · 见面打招呼',
-      '第 2 站 · 把话说清楚',
-      '第 3 站 · 基本功',
-      '第 4 站 · 出门办事',
-      '第 5 站 · 家人与核心动词',
-      '第 6 站 · 饮食、居家与情态表达',
+      '第 1 站 · 走遍德国 Lektion 1',
+      '第 2 站 · 走遍德国 Lektion 2',
+      '第 3 站 · 走遍德国 Lektion 3',
+      '第 4 站 · 基本功',
+      '第 5 站 · 生活场景',
+      '第 6 站 · 巩固',
     ])
-    expect([...sections[0].unitIds]).toEqual([
-      'a1-01-greetings',
-      'a1-02-courtesy',
-      'a1-scene-greeting',
-    ])
-    expect([...sections[1].unitIds]).toEqual([
-      'a1-03-pronouns',
-      'a1-04-questions',
-      'a1-scene-directions',
-      'a1-05-particles',
-      'a1-06-time',
-    ])
-    expect([...sections[2].unitIds]).toEqual([
-      'a1-skill-spell',
-      'a1-skill-numbers',
-      'a1-practice-match',
-      'a1-practice-sentences',
-    ])
-    expect([...sections[3].unitIds]).toEqual([
-      'a1-scene-cafe',
-      'a1-scene-bakery',
-      'a1-scene-bus',
-    ])
-    expect([...sections[4].unitIds]).toEqual([
-      'a1-07-family',
-      'a1-08-verbs',
-      'a1-scene-supermarket',
-    ])
-    expect([...sections[5].unitIds]).toEqual([
-      'a1-09-food',
-      'a1-10-modals',
-      'a1-11-home',
-      'a1-scene-restaurant',
-      'a1-12-weekdays',
-      'a1-practice-review',
-    ])
+    expect([...sections[0].unitIds]).toEqual(['pd-a1-l1-1','pd-a1-l1-2','pd-a1-l1-3','pd-a1-l1-4','pd-a1-l1-5','pd-a1-l1-6','pd-a1-l1-7','pd-a1-l1-8'])
+    expect([...sections[1].unitIds]).toEqual(['pd-a1-l2-1','pd-a1-l2-2','pd-a1-l2-3','pd-a1-l2-4','pd-a1-l2-5','pd-a1-l2-6'])
+    expect([...sections[2].unitIds]).toEqual(['pd-a1-l3-1','pd-a1-l3-2','pd-a1-l3-3','pd-a1-l3-4','pd-a1-l3-5','pd-a1-l3-6','pd-a1-l3-7','pd-a1-l3-8'])
+    expect([...sections[3].unitIds]).toEqual(['a1-skill-spell','a1-skill-numbers','a1-practice-match','a1-practice-sentences'])
+    expect([...sections[4].unitIds]).toEqual(['a1-scene-greeting','a1-scene-directions','a1-scene-cafe','a1-scene-bakery','a1-scene-bus','a1-scene-supermarket','a1-scene-restaurant'])
+    expect([...sections[5].unitIds]).toEqual(['a1-practice-review'])
   })
 })
 
 describe('course path nodes', () => {
   it('marks locked / current / completed and mid-progress; every node has a title', () => {
-    const completed = ['a1-01-greetings']
-    const current = 'a1-02-courtesy'
+    const completed = ['pd-a1-l1-1']
+    const current = 'pd-a1-l1-2'
     const nodes = buildCoursePathNodes({
       units: A1_UNITS,
       completedUnitIds: completed,
       currentUnitId: current,
-      isUnlocked: (id) => id === 'a1-01-greetings' || id === 'a1-02-courtesy',
-      midProgressUnitId: 'a1-02-courtesy',
+      isUnlocked: (id) => id === 'pd-a1-l1-1' || id === 'pd-a1-l1-2',
+      midProgressUnitId: 'pd-a1-l1-2',
     })
     expect(nodes[0].state).toBe('completed')
     expect(nodes[1].state).toBe('current')
@@ -89,13 +59,13 @@ describe('course path nodes', () => {
     expect(nodes[2].state).toBe('locked')
     expect(nodes.every((n) => n.title.length > 0)).toBe(true)
     expect(nodes[2].title).toBe(A1_UNITS[2].title)
-    expect(nodes.map((n) => n.offsetPercent)).toEqual([...COURSE_PATH_OFFSETS])
-    expect(nodes).toHaveLength(24)
+    expect(nodes.map((n, i) => n.offsetPercent)).toEqual(nodes.map((_, i) => COURSE_PATH_OFFSETS[i % COURSE_PATH_OFFSETS.length]))
+    expect(nodes).toHaveLength(34)
 
     const sections = buildCoursePathSections(nodes)
     expect(sections).toHaveLength(6)
     expect(sections[0].completedInSection).toBe(1)
-    expect(sections[0].totalInSection).toBe(3)
+    expect(sections[0].totalInSection).toBe(8)
   })
 
   it('kindChip labels stay short', () => {
@@ -153,7 +123,7 @@ describe('course teach rewrite contracts', () => {
     expect(home).toContain('ANKI_STUDY_TITLE')
     expect(home).toContain("homeTab === 'course'")
     expect(A1_COURSE.sections?.map((s) => s.title) ?? []).toEqual(
-      expect.arrayContaining(['第 1 站 · 见面打招呼', '第 4 站 · 出门办事']),
+      expect.arrayContaining(['第 1 站 · 走遍德国 Lektion 1', '第 4 站 · 基本功', '第 6 站 · 巩固']),
     )
     expect(helpers).toContain('course.sections')
     expect(pathComp).toContain('section.title')

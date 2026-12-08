@@ -1,0 +1,175 @@
+{
+  "id": "pd-a1-l1-8",
+  "order": 8,
+  "title": "Auf Wiedersehen",
+  "hook": "询问别人的信息；祈使句的用法",
+  "tip": "本课整理自走遍德国笔记：Lektion 1-8 Auf Wiedersehen",
+  "recap": "你完成本课《Auf Wiedersehen》的词句整理。",
+  "goal": "掌握本课核心词句（Auf Wiedersehen）",
+  "grammarFocus": "走遍德国 A1 Lektion 1-8",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l1-8-p00192",
+      "german": "Vielleicht kommt ihr einmal nach Köln.",
+      "zh": "例句",
+      "sentenceDe": "Vielleicht kommt ihr einmal nach Köln.",
+      "sentenceZh": "例句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00193",
+      "german": "Oder du kommst mal nach Bremen.",
+      "zh": "例句",
+      "sentenceDe": "Oder du kommst mal nach Bremen.",
+      "sentenceZh": "例句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00196",
+      "german": "Marlene Steinmann ist ein Fotografin.",
+      "zh": "名片",
+      "sentenceDe": "Marlene Steinmann ist ein Fotografin. / Fotografin ist ein Beruf.",
+      "sentenceZh": "名片",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00199",
+      "german": "Wie heißt du?",
+      "zh": "你叫什么名字？",
+      "sentenceDe": "Wie heißt du?",
+      "sentenceZh": "你叫什么名字？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00200",
+      "german": "Wie ist dein Name?",
+      "zh": "关系",
+      "sentenceDe": "Wie ist dein Name?",
+      "sentenceZh": "关系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00201",
+      "german": "Was machst du?",
+      "zh": "关系",
+      "sentenceDe": "Was machst du?",
+      "sentenceZh": "关系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00202",
+      "german": "Was bist du (von Beruf)?",
+      "zh": "关系",
+      "sentenceDe": "Was bist du (von Beruf)?",
+      "sentenceZh": "关系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00203",
+      "german": "Wo wohnst du?",
+      "zh": "关系",
+      "sentenceDe": "Wo wohnst du?",
+      "sentenceZh": "关系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00204",
+      "german": "Wie ist deine Adresse?",
+      "zh": "关系",
+      "sentenceDe": "Wie ist deine Adresse?",
+      "sentenceZh": "关系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00205",
+      "german": "Wie ist deine Telefonnummer?",
+      "zh": "关系",
+      "sentenceDe": "Wie ist deine Telefonnummer?",
+      "sentenceZh": "关系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00206",
+      "german": "Imperativsatz (Sie)",
+      "zh": "当对象为“您”时：祈使句",
+      "sentenceDe": "Imperativsatz (Sie)",
+      "sentenceZh": "当对象为“您”时：祈使句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00207",
+      "german": "HörenSie bitte die Dialog.",
+      "zh": "即命令句",
+      "sentenceDe": "HörenSie bitte die Dialog.",
+      "sentenceZh": "即命令句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00208",
+      "german": "BuchstabierenSie das Verb.",
+      "zh": "即命令句",
+      "sentenceDe": "BuchstabierenSie das Verb.",
+      "sentenceZh": "即命令句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00209",
+      "german": "OrdnenSie die Sätze.",
+      "zh": "即命令句",
+      "sentenceDe": "OrdnenSie die Sätze.",
+      "sentenceZh": "即命令句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00210",
+      "german": "AntwortenSie bitte.",
+      "zh": "即命令句",
+      "sentenceDe": "AntwortenSie bitte.",
+      "sentenceZh": "即命令句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00211",
+      "german": "Hören Sie bitte die Dialog.",
+      "zh": "即命令句",
+      "sentenceDe": "Hören Sie bitte die Dialog.",
+      "sentenceZh": "即命令句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00212",
+      "german": "Bitte hören Sie die Dialog.",
+      "zh": "即命令句",
+      "sentenceDe": "Bitte hören Sie die Dialog.",
+      "sentenceZh": "即命令句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00213",
+      "german": "Hören Sie die Dialog bitte.",
+      "zh": "即命令句",
+      "sentenceDe": "Hören Sie die Dialog bitte.",
+      "sentenceZh": "即命令句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p00214",
+      "german": "sein",
+      "zh": "特殊情况",
+      "sentenceDe": "sein",
+      "sentenceZh": "特殊情况",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-20",
+      "german": "die Vorwahl",
+      "zh": "区号 = vor 在",
+      "sentenceDe": "die Vorwahl",
+      "sentenceZh": "区号 = vor 在",
+      "gender": "die",
+      "pos": "noun"
+    }
+  ],
+  "listen": []
+}

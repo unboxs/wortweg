@@ -19,7 +19,7 @@ describe('course skill pools from completed words only', () => {
   })
 
   it('draws only from completed words units', () => {
-    const completed = ['a1-01-greetings', 'a1-02-courtesy']
+    const completed = ['pd-a1-l1-1', 'pd-a1-l1-2']
     const items = itemsFromCompletedWords(completed)
     expect(items.every((it) => completed.some((id) => A1_UNITS.find((u) => u.id === id)!.items!.some((x) => x.id === it.id)))).toBe(true)
     const pairs = matchPairsFromCourse(completed)
@@ -53,31 +53,22 @@ describe('study homepage no longer lists standalone tool cards', () => {
 })
 
 describe('migration current unit', () => {
-  it('points at first incomplete after old word completions', () => {
+  it('points at first incomplete after early Passwort completions', () => {
     let s = emptyProgress()
-    s = {
-      ...s,
-      completedUnitIds: [
-        'a1-01-greetings',
-        'a1-02-courtesy',
-        'a1-03-pronouns',
-        'a1-04-questions',
-        'a1-05-particles',
-        'a1-06-time',
-      ],
+    for (const id of ['pd-a1-l1-1', 'pd-a1-l1-2']) {
+      s = completeUnit(s, id, 1)
     }
-    expect(currentUnitId(s)).toBe('a1-scene-greeting')
-    s = completeUnit(s, 'a1-scene-greeting', 1)
-    // next incomplete after scene-greeting in path is already completed (pronouns), so skip to first incomplete
-    expect(currentUnitId(s)).toBe('a1-scene-directions')
+    expect(currentUnitId(s)).toBe('pd-a1-l1-3')
+    s = completeUnit(s, 'pd-a1-l1-3', 1)
+    expect(currentUnitId(s)).toBe('pd-a1-l1-4')
   })
 })
 
 describe('sentence drills skip sie/Sie case trap', () => {
   it('does not emit cloze whose display blank case disagrees with headword', () => {
     const completed = [
-      'a1-01-greetings',
-      'a1-02-courtesy',
+      'pd-a1-l1-1',
+      'pd-a1-l1-2',
       'a1-03-pronouns',
       'a1-04-questions',
       'a1-05-particles',

@@ -1,0 +1,78 @@
+{
+  "id": "pd-a1-l1-6",
+  "order": 6,
+  "title": "Ein Zug in Deutschland",
+  "hook": "动词变位 (规则变化)",
+  "tip": "本课整理自走遍德国笔记：Lektion 1-6 Ein Zug in Deutschland",
+  "recap": "你完成本课《Ein Zug in Deutschland》的词句整理。",
+  "goal": "掌握本课核心词句（Ein Zug in Deutschland）",
+  "grammarFocus": "走遍德国 A1 Lektion 1-6",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l1-6-p00167",
+      "german": "nach Italien fahren",
+      "zh": "坐车去意大利",
+      "sentenceDe": "nach Italien fahren",
+      "sentenceZh": "坐车去意大利",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p00168",
+      "german": "Aus Australien",
+      "zh": "从澳大利亚来",
+      "sentenceDe": "Aus Australien",
+      "sentenceZh": "从澳大利亚来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p00170",
+      "german": "ein bisschen Deutsch verstehen.",
+      "zh": "懂一些德语",
+      "sentenceDe": "ein bisschen Deutsch verstehen.",
+      "sentenceZh": "懂一些德语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p00176",
+      "german": "Ich arbeite in Shanghai.",
+      "zh": "我在上海工作。",
+      "sentenceDe": "Ich arbeite in Shanghai. / Er arbeitet auch in Shanghai.",
+      "sentenceZh": "我在上海工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-x5",
+      "german": "Karten spielen",
+      "zh": "打牌",
+      "sentenceDe": "Karten spielen",
+      "sentenceZh": "打牌",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-x6",
+      "german": "Urlaub machen",
+      "zh": "度假",
+      "sentenceDe": "Urlaub machen",
+      "sentenceZh": "度假",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-x7",
+      "german": "Wie heißen Sie?",
+      "zh": "您叫什么名字？",
+      "sentenceDe": "Wie heißen Sie?",
+      "sentenceZh": "您叫什么名字？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-x8",
+      "german": "Wie heißt du?",
+      "zh": "你叫什么名字？",
+      "sentenceDe": "Wie heißt du?",
+      "sentenceZh": "你叫什么名字？",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

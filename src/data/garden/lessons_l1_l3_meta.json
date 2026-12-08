@@ -1,0 +1,200 @@
+[
+  {
+    "lesson_id": "a1-l1-1",
+    "lektion": 1,
+    "teil": 1,
+    "title": "Lektion 1-1 Guten Tag",
+    "short_title": "Guten Tag",
+    "topic": "Guten Tag",
+    "excerpt": "问候，告别，介绍自己的姓名"
+  },
+  {
+    "lesson_id": "a1-l1-2",
+    "lektion": 1,
+    "teil": 2,
+    "title": "Lektion 1-2 Woher kommen Sie?",
+    "short_title": "Woher kommen Sie?",
+    "topic": "Woher kommen Sie?",
+    "excerpt": "介绍自己的籍贯，国籍，居住地，并针对其提问和回答"
+  },
+  {
+    "lesson_id": "a1-l1-3",
+    "lektion": 1,
+    "teil": 3,
+    "title": "Lektion 1-3 Die Welt",
+    "short_title": "Die Welt",
+    "topic": "Die Welt",
+    "excerpt": "六大洲和国家名称介绍"
+  },
+  {
+    "lesson_id": "a1-l1-4",
+    "lektion": 1,
+    "teil": 4,
+    "title": "Lektion 1-4 wo & woher & wohin",
+    "short_title": "wo & woher & wohin",
+    "topic": "wo & woher & wohin",
+    "excerpt": "wo, woher, wohin 引导的特殊疑问句及回答"
+  },
+  {
+    "lesson_id": "a1-l1-5",
+    "lektion": 1,
+    "teil": 5,
+    "title": "Lektion 1-5 Mitten in Europa",
+    "short_title": "Mitten in Europa",
+    "topic": "Mitten in Europa",
+    "excerpt": "代词及动词 sein 的变位"
+  },
+  {
+    "lesson_id": "a1-l1-6",
+    "lektion": 1,
+    "teil": 6,
+    "title": "Lektion 1-6 Ein Zug in Deutschland",
+    "short_title": "Ein Zug in Deutschland",
+    "topic": "Ein Zug in Deutschland",
+    "excerpt": "动词变位 (规则变化)"
+  },
+  {
+    "lesson_id": "a1-l1-7",
+    "lektion": 1,
+    "teil": 7,
+    "title": "Lektion 1-7 wer & Zahlen",
+    "short_title": "wer & Zahlen",
+    "topic": "wer & Zahlen",
+    "excerpt": "动词变位 (不规则变化)；wer 引导的特殊疑问句；数字1～100"
+  },
+  {
+    "lesson_id": "a1-l1-8",
+    "lektion": 1,
+    "teil": 8,
+    "title": "Lektion 1-8 Auf Wiedersehen",
+    "short_title": "Auf Wiedersehen",
+    "topic": "Auf Wiedersehen",
+    "excerpt": "询问别人的信息；祈使句的用法"
+  },
+  {
+    "lesson_id": "a1-l2-1",
+    "lektion": 2,
+    "teil": 1,
+    "title": "Lektion 2-1 Bilder aus Deutschland",
+    "short_title": "Bilder aus Deutschland",
+    "topic": "Bilder aus Deutschland",
+    "excerpt": "重点词汇"
+  },
+  {
+    "lesson_id": "a1-l2-2",
+    "lektion": 2,
+    "teil": 2,
+    "title": "Lektion 2-2 Artikel Sg./Pl.",
+    "short_title": "Artikel Sg./Pl.",
+    "topic": "Artikel Sg./Pl.",
+    "excerpt": "冠词和代词；单数和复数"
+  },
+  {
+    "lesson_id": "a1-l2-3",
+    "lektion": 2,
+    "teil": 3,
+    "title": "Lektion 2-3 Eine Stadt, ein Dorf",
+    "short_title": "Eine Stadt, ein Dorf",
+    "topic": "Eine Stadt, ein Dorf",
+    "excerpt": "形容词和复合词"
+  },
+  {
+    "lesson_id": "a1-l2-4",
+    "lektion": 2,
+    "teil": 4,
+    "title": "Lektion 2-4 Die Stadt Frankfurt",
+    "short_title": "Die Stadt Frankfurt",
+    "topic": "Die Stadt Frankfurt",
+    "excerpt": "kein 和 nicht"
+  },
+  {
+    "lesson_id": "a1-l2-5",
+    "lektion": 2,
+    "teil": 5,
+    "title": "Lektion 2-5 In Köln",
+    "short_title": "In Köln",
+    "topic": "In Köln",
+    "excerpt": "重点词汇"
+  },
+  {
+    "lesson_id": "a1-l2-6",
+    "lektion": 2,
+    "teil": 6,
+    "title": "Lektion 2-6 Wie alt bist du?",
+    "short_title": "Wie alt bist du?",
+    "topic": "Wie alt bist du?",
+    "excerpt": "数字 (一百到一百万)"
+  },
+  {
+    "lesson_id": "a1-l3-1",
+    "lektion": 3,
+    "teil": 1,
+    "title": "Lektion 3-1 Meine Familie und ich",
+    "short_title": "Meine Familie und ich",
+    "topic": "Meine Familie und ich",
+    "excerpt": "重点词汇"
+  },
+  {
+    "lesson_id": "a1-l3-2",
+    "lektion": 3,
+    "teil": 2,
+    "title": "Lektion 3-2 haben & sein",
+    "short_title": "haben & sein",
+    "topic": "haben & sein",
+    "excerpt": "询问姓名，年龄，职业，婚姻状况，子女；haben 和 sein；物主代词mein, dein, Ihr. 我的，你的，您的"
+  },
+  {
+    "lesson_id": "a1-l3-3",
+    "lektion": 3,
+    "teil": 3,
+    "title": "Lektion 3-3 Die Hobbys von Frau Mainka",
+    "short_title": "Die Hobbys von Frau Mainka",
+    "topic": "Die Hobbys von Frau Mainka",
+    "excerpt": "询问兴趣爱好；框架结构 (1)"
+  },
+  {
+    "lesson_id": "a1-l3-4",
+    "lektion": 3,
+    "teil": 4,
+    "title": "Lektion 3-4 Montag, 9 Uhr, Studio 21",
+    "short_title": "Montag, 9 Uhr, Studio 21",
+    "topic": "Montag, 9 Uhr, Studio 21",
+    "excerpt": "重点词汇"
+  },
+  {
+    "lesson_id": "a1-l3-5",
+    "lektion": 3,
+    "teil": 5,
+    "title": "Lektion 3-5 Wie viel Uhr ist es?",
+    "short_title": "Wie viel Uhr ist es?",
+    "topic": "Wie viel Uhr ist es?",
+    "excerpt": "官方报时；情态动词 (möchte)；可分动词"
+  },
+  {
+    "lesson_id": "a1-l3-6",
+    "lektion": 3,
+    "teil": 6,
+    "title": "Lektion 3-6 ihr & sein & Briefformat",
+    "short_title": "ihr & sein & Briefformat",
+    "topic": "ihr & sein & Briefformat",
+    "excerpt": "框架结构 (2)；物主代词：她的，他的，它的；信件格式"
+  },
+  {
+    "lesson_id": "a1-l3-7",
+    "lektion": 3,
+    "teil": 7,
+    "title": "Lektion 3-7 Ein Brief aus Tübingen",
+    "short_title": "Ein Brief aus Tübingen",
+    "topic": "Ein Brief aus Tübingen",
+    "excerpt": "重点词汇；表示称呼的名词"
+  },
+  {
+    "lesson_id": "a1-l3-8",
+    "lektion": 3,
+    "teil": 8,
+    "title": "Lektion 3-8 Im Deutschkurs",
+    "short_title": "Im Deutschkurs",
+    "topic": "Im Deutschkurs",
+    "excerpt": "物主代词：我们的，你们的，他们的"
+  }
+]

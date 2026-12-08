@@ -1,0 +1,183 @@
+{
+  "id": "pd-a1-l2-6",
+  "order": 14,
+  "title": "Wie alt bist du?",
+  "hook": "数字 (一百到一百万)",
+  "tip": "本课整理自走遍德国笔记：Lektion 2-6 Wie alt bist du?",
+  "recap": "你完成本课《Wie alt bist du?》的词句整理。",
+  "goal": "掌握本课核心词句（Wie alt bist du?）",
+  "grammarFocus": "走遍德国 A1 Lektion 2-6",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l2-6-v00061",
+      "german": "das Papier",
+      "zh": "纸",
+      "sentenceDe": "Ich finde kein Papier.",
+      "sentenceZh": "我找不到纸。",
+      "gender": "das",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-6-v00062",
+      "german": "der Kugelschreiber",
+      "zh": "圆珠笔",
+      "sentenceDe": "der Kugelschreiber",
+      "sentenceZh": "圆珠笔",
+      "gender": "der",
+      "plural": "-",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-6-v00063",
+      "german": "der Radiergummi",
+      "zh": "橡皮",
+      "sentenceDe": "der Radiergummi",
+      "sentenceZh": "橡皮",
+      "gender": "der",
+      "plural": "-s",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-6-v00064",
+      "german": "die Grammatik",
+      "zh": "语法",
+      "sentenceDe": "die Grammatik",
+      "sentenceZh": "语法",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-6-v00065",
+      "german": "die Seite",
+      "zh": "页",
+      "sentenceDe": "Die Aufgabe ist auf Seite",
+      "sentenceZh": "30. 作业在第30页上。",
+      "gender": "die",
+      "plural": "-n",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-6-p00339",
+      "german": "1 eins",
+      "zh": "一百到一百万",
+      "sentenceDe": "1 eins",
+      "sentenceZh": "一百到一百万",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00340",
+      "german": "21 einundzwanzig",
+      "zh": "一百到一百万",
+      "sentenceDe": "21 einundzwanzig",
+      "sentenceZh": "一百到一百万",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00341",
+      "german": "100 einhundert",
+      "zh": "一百到一百万",
+      "sentenceDe": "100 einhundert",
+      "sentenceZh": "一百到一百万",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00343",
+      "german": "Okay. Vielen Dank für das Interview.",
+      "zh": "非常感谢",
+      "sentenceDe": "Okay. Vielen Dank für das Interview.",
+      "sentenceZh": "非常感谢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00344",
+      "german": "für",
+      "zh": "为了",
+      "sentenceDe": "für",
+      "sentenceZh": "为了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00345",
+      "german": "Bitte, gern geshehen.",
+      "zh": "不用谢，乐意为您效劳。",
+      "sentenceDe": "Bitte, gern geshehen.",
+      "sentenceZh": "不用谢，乐意为您效劳。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00346",
+      "german": "Wie alt? Wie viele?",
+      "zh": "(询问年龄，数量等)",
+      "sentenceDe": "Wie alt? Wie viele?",
+      "sentenceZh": "(询问年龄，数量等)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00347",
+      "german": "Wie alt...?",
+      "zh": "多老",
+      "sentenceDe": "Wie alt...?",
+      "sentenceZh": "多老",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00348",
+      "german": "Wie lang...?",
+      "zh": "多长",
+      "sentenceDe": "Wie lang...?",
+      "sentenceZh": "多长",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00349",
+      "german": "Wie hoch...?",
+      "zh": "多高",
+      "sentenceDe": "Wie hoch...?",
+      "sentenceZh": "多高",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00350",
+      "german": "Wie viele...?",
+      "zh": "多少",
+      "sentenceDe": "Wie viele...?",
+      "sentenceZh": "多少",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00351",
+      "german": "Wie groß...?",
+      "zh": "多大，多高",
+      "sentenceDe": "Wie groß...?",
+      "sentenceZh": "多大，多高",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00352",
+      "german": "Wie viel...?",
+      "zh": "多少",
+      "sentenceDe": "Wie viel...?",
+      "sentenceZh": "多少",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00353",
+      "german": "Wie alt bist du?",
+      "zh": "你几岁？",
+      "sentenceDe": "Wie alt bist du?",
+      "sentenceZh": "你几岁？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p00354",
+      "german": "Ich bin 20 Jahre alt.",
+      "zh": "我20岁。",
+      "sentenceDe": "Ich bin 20 Jahre alt.",
+      "sentenceZh": "我20岁。",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

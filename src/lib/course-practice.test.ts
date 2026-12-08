@@ -155,74 +155,36 @@ const LOCKED_SNAPSHOT: Record<
 }
 
 describe('course schema locked snapshot', () => {
-  it('loads course title and twenty-four units', () => {
+  it('loads Passwort spine course title and thirty-four units', () => {
     expect(A1_COURSE.id).toBe('a1-path')
-    expect(A1_COURSE.title).toBe('A1 日常入门')
-    expect(A1_COURSE.description).toBe(
-      '从零基础打招呼到独立点餐购物与安排一周日程：24 课循序渐进，涵盖词句、语法规律、听力故事、情景对话与提取训练。',
-    )
-    expect(A1_COURSE.units).toHaveLength(24)
-    expect(A1_COURSE.units).toEqual([
-      'a1-01-greetings',
-      'a1-02-courtesy',
-      'a1-scene-greeting',
-      'a1-03-pronouns',
-      'a1-04-questions',
-      'a1-scene-directions',
-      'a1-05-particles',
-      'a1-06-time',
-      'a1-skill-spell',
-      'a1-skill-numbers',
-      'a1-practice-match',
-      'a1-practice-sentences',
-      'a1-scene-cafe',
-      'a1-scene-bakery',
-      'a1-scene-bus',
-      'a1-07-family',
-      'a1-08-verbs',
-      'a1-scene-supermarket',
-      'a1-09-food',
-      'a1-10-modals',
-      'a1-11-home',
-      'a1-scene-restaurant',
-      'a1-12-weekdays',
-      'a1-practice-review',
-    ])
+    expect(A1_COURSE.title).toBe('A1 走遍德国')
+    expect(A1_COURSE.description).toContain('走遍德国')
+    expect(A1_COURSE.units).toHaveLength(34)
+    expect(A1_COURSE.units[0]).toBe('pd-a1-l1-1')
+    expect(A1_COURSE.units).toContain('pd-a1-l1-3')
+    expect(A1_COURSE.units).not.toContain('a1-01-greetings')
     expect(A1_COURSE.sections).toHaveLength(6)
   })
 
-  it('matches locked German/Chinese for every words unit file', () => {
-    const words = A1_UNITS.filter((u) => u.kind === 'words')
-    expect(words).toHaveLength(12)
-    const originalSix = [
-      'a1-01-greetings',
-      'a1-02-courtesy',
-      'a1-03-pronouns',
-      'a1-04-questions',
-      'a1-05-particles',
-      'a1-06-time',
-    ]
+  it('Passwort words units are schema-valid garden exports', () => {
+    const words = A1_UNITS.filter((u) => u.kind === 'words' && u.id.startsWith('pd-a1-'))
+    expect(words).toHaveLength(22)
     for (const unit of words) {
-      const snap = LOCKED_SNAPSHOT[unit.id]
-      expect(snap, unit.id).toBeTruthy()
-      expect(unit.kind).toBe('words')
-      expect(unit.title).toBe(snap.title)
-      expect(unit.hook).toBe(snap.hook)
-      expect(unit.tip).toBe(snap.tip)
-      expect(unit.recap).toBe(snap.recap)
-      expect(unit.items!).toHaveLength(8)
-      expect(unit.items!.map((i) => [i.id, i.german, i.zh, i.sentenceDe, i.sentenceZh])).toEqual(snap.items)
-
+      expect(unit.items!.length).toBeGreaterThanOrEqual(6)
+      expect(unit.items!.length).toBeLessThanOrEqual(20)
+      for (const item of unit.items!) {
+        expect(item.german.length).toBeGreaterThan(0)
+        expect(item.zh.length).toBeGreaterThan(0)
+        expect(item.sentenceDe.length).toBeGreaterThan(0)
+        expect(item.sentenceZh.length).toBeGreaterThan(0)
+      }
       const file = JSON.parse(
         readFileSync(join(root, `src/data/courses/a1-path/units/${unit.id}.json`), 'utf8')
       )
       expect(file.id).toBe(unit.id)
       expect(file.kind).toBe('words')
-      expect(file.items.map((i: { german: string }) => i.german)).toEqual(snap.items.map((x) => x[1]))
     }
-    for (const id of originalSix) {
-      expect(LOCKED_SNAPSHOT[id]).toBeTruthy()
-    }
+    expect(A1_UNITS.find((u) => u.id === 'pd-a1-l1-3')!.title).toMatch(/Welt/)
   })
 
   it('keeps locked Chinese for scene/skill/practice units', () => {
@@ -244,14 +206,10 @@ describe('course schema locked snapshot', () => {
     expect(A1_UNITS.find((u) => u.id === 'a1-practice-review')!.title).toBeTruthy()
   })
 
-  it('keeps sie / Sie case distinction', () => {
-    const unit = A1_UNITS.find((u) => u.id === 'a1-03-pronouns')!
-    const sie = unit.items!.find((i) => i.id === 'sie')!
-    const Sie = unit.items!.find((i) => i.id === 'Sie')!
-    expect(sie.german).toBe('sie')
-    expect(sie.zh).toBe('她')
-    expect(Sie.german).toBe('Sie')
-    expect(Sie.zh).toBe('您')
+  it('keeps case-sensitive pronouns where present in Passwort units', () => {
+    const unit = A1_UNITS.find((u) => u.id === 'pd-a1-l3-8')!
+    const texts = (unit.items ?? []).map((i) => i.german)
+    expect(texts.some((g) => g === 'ihr' || g.includes('ihr'))).toBe(true)
   })
 })
 

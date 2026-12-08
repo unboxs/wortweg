@@ -1,0 +1,100 @@
+/* COM-23: site-wide Duo shell overrides (no proprietary hashed classes) */
+
+html {
+  background-color: var(--duo-bg, #f4f7f9);
+}
+
+html.dark {
+  background-color: var(--duo-bg, #13161a);
+}
+
+body {
+  background-color: var(--duo-bg, #f4f7f9);
+  color: var(--duo-text, #2b3440);
+}
+
+html.dark body {
+  background-color: var(--duo-bg, #13161a);
+  color: var(--duo-text, #e6edf3);
+}
+
+.app-shell-duo {
+  overflow-x: hidden;
+  min-height: 100dvh;
+  background: var(--duo-bg, #f4f7f9);
+  color: var(--duo-text, #2b3440);
+}
+
+html.dark .app-shell-duo {
+  background: var(--duo-bg, #13161a);
+  color: var(--duo-text, #e6edf3);
+}
+
+.card {
+  border-width: 2px;
+  border-radius: var(--duo-radius, 16px);
+  box-shadow: var(--duo-shadow-sm, 0 1px 2px rgb(15 23 42 / 0.06));
+}
+
+/* Lesson / practice shell: top / scroll mid / sticky footer */
+.duo-lesson-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: min(100dvh, 100%);
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.duo-lesson-top {
+  flex: 0 0 auto;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--duo-bg, #f4f7f9);
+  padding: 0.5rem 0.25rem;
+}
+
+html.dark .duo-lesson-top {
+  background: var(--duo-bg, #13161a);
+}
+
+.duo-lesson-main {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0.5rem 0.25rem 1rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.duo-lesson-footer {
+  flex: 0 0 auto;
+  position: sticky;
+  bottom: 0;
+  z-index: 20;
+  padding: 0.75rem 0.25rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: color-mix(in srgb, var(--duo-bg, #f4f7f9) 92%, transparent);
+  border-top: 2px solid var(--duo-border, #e2e8f0);
+  backdrop-filter: blur(8px);
+}
+
+html.dark .duo-lesson-footer {
+  background: color-mix(in srgb, var(--duo-bg, #13161a) 92%, transparent);
+  border-top-color: var(--duo-border, #2f3640);
+}
+
+.duo-lesson-footer .btn,
+.duo-lesson-footer .btn-gold,
+.duo-lesson-footer .btn-duo-green {
+  min-height: 48px;
+  width: 100%;
+  font-size: 1rem;
+}
+
+/* Course path current nodes already use duo in prior PR; reinforce amber leftovers */
+.course-path-current,
+.path-node-current {
+  --path-accent: var(--duo-green, #58cc02);
+}

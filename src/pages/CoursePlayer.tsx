@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import QuestBridgeBanner from '../components/QuestBridgeBanner'
+import { shouldOfferVerbQuest } from '../data/courses/a1-path/buildPasswortUnit'
 import { BookOpen, Check, ListOrdered, Star, Turtle, Volume2, X } from 'lucide-react'
 import { A1_COURSE, unitById } from '../data/courses/a1-path'
 import type { CourseItem, CourseStep, CourseUnit } from '../data/courses/types'
@@ -215,7 +217,10 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
               </div>
               <p className="mt-1 text-sm font-medium text-amber-700 dark:text-amber-300">本课 {runStars} / 5 星</p>
             </div>
-            <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.recap}</p>
+            <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.recap}
+            {shouldOfferVerbQuest(unit) ? (
+              <div className="mt-4 w-full max-w-md"><QuestBridgeBanner compact={false} /></div>
+            ) : null}</p>
             <p className="mt-3 text-xs leading-relaxed text-zinc-400">{unit.tip}</p>
             <div className="mt-auto flex flex-col gap-2 pt-8">
               {next && nextUnlocked && (
@@ -1503,7 +1508,10 @@ function RecapPane({
           </div>
           <p className="mt-1 text-sm font-medium text-amber-700 dark:text-amber-300">本课 {filled} / 5 星</p>
         </div>
-        <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.recap}</p>
+        <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{unit.recap}
+            {shouldOfferVerbQuest(unit) ? (
+              <div className="mt-4 w-full max-w-md"><QuestBridgeBanner compact={false} /></div>
+            ) : null}</p>
         <p className="mt-3 text-xs leading-relaxed text-zinc-400">{unit.tip}</p>
         <ul className="mt-5 space-y-1.5 text-sm">
           {(unit.items ?? []).map((it) => (
@@ -1516,7 +1524,7 @@ function RecapPane({
           ))}
         </ul>
         {missItems.length > 0 && (
-          <div className="mt-5 rounded-xl border border-amber-400/40 bg-amber-50/80 p-3 dark:bg-amber-400/10">
+          <div className="mt-5 rounded-xl border border-[#58cc02]/40 bg-amber-50/80 p-3 dark:bg-amber-400/10">
             <p className="text-sm font-medium text-amber-700 dark:text-amber-300">本课错过：</p>
             <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-300">
               {missItems.map((m) => m.german).join(' · ')}
@@ -1532,7 +1540,7 @@ function RecapPane({
           {missItems.length > 0 && (
             <Link
               to="/course/errors"
-              className={`w-full ${next && nextUnlocked ? 'btn btn-ghost border border-amber-400/40' : 'btn btn-gold'}`}
+              className={`w-full ${next && nextUnlocked ? 'btn btn-ghost border border-[#58cc02]/40' : 'btn btn-gold'}`}
               onClick={clearPlay}
             >
               先练错题

@@ -1,0 +1,173 @@
+{
+  "id": "pd-a1-l1-4",
+  "order": 4,
+  "title": "wo & woher & wohin",
+  "hook": "wo, woher, wohin 引导的特殊疑问句及回答",
+  "tip": "本课整理自走遍德国笔记：Lektion 1-4 wo & woher & wohin",
+  "recap": "你完成本课《wo & woher & wohin》的词句整理。",
+  "goal": "掌握本课核心词句（wo & woher & wohin）",
+  "grammarFocus": "走遍德国 A1 Lektion 1-4",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l1-4-v00002",
+      "german": "nach",
+      "zh": "去",
+      "sentenceDe": "nach",
+      "sentenceZh": "去"
+    },
+    {
+      "id": "pd-a1-l1-4-v00003",
+      "german": "vielleicht",
+      "zh": "也许",
+      "sentenceDe": "vielleicht",
+      "sentenceZh": "也许",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a1-l1-4-p00098",
+      "german": "Wo wohnen Sie?",
+      "zh": "示例",
+      "sentenceDe": "Wo wohnen Sie?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00099",
+      "german": "Wo lernen Sie Deutsch?",
+      "zh": "示例",
+      "sentenceDe": "Wo lernen Sie Deutsch?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00100",
+      "german": "Wo sprechen viele Menschen Deutsch?",
+      "zh": "示例",
+      "sentenceDe": "Wo sprechen viele Menschen Deutsch?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00101",
+      "german": "Wo liegt Deutschland?",
+      "zh": "示例",
+      "sentenceDe": "Wo liegt Deutschland?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00102",
+      "german": "Wo ist die Schweiz?",
+      "zh": "示例",
+      "sentenceDe": "Wo ist die Schweiz?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00107",
+      "german": "Liegt Deutschland in Europa?",
+      "zh": "示例",
+      "sentenceDe": "Liegt Deutschland in Europa?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00108",
+      "german": "Liegt China in Europa?",
+      "zh": "示例",
+      "sentenceDe": "Liegt China in Europa?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00113",
+      "german": "Woher kommen Sie?",
+      "zh": "示例",
+      "sentenceDe": "Woher kommen Sie?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00114",
+      "german": "Woher kommen die Produkte?",
+      "zh": "示例",
+      "sentenceDe": "Woher kommen die Produkte?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00115",
+      "german": "Woher kommt das Bier?",
+      "zh": "示例",
+      "sentenceDe": "Woher kommt das Bier?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00116",
+      "german": "Woher kommt der Computer?",
+      "zh": "示例",
+      "sentenceDe": "Woher kommt der Computer?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00121",
+      "german": "Kommen die Produkte aus Deutschland?",
+      "zh": "示例",
+      "sentenceDe": "Kommen die Produkte aus Deutschland?",
+      "sentenceZh": "示例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00126",
+      "german": "Osten",
+      "zh": "东",
+      "sentenceDe": "Osten",
+      "sentenceZh": "东",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00127",
+      "german": "Süden",
+      "zh": "南",
+      "sentenceDe": "Süden",
+      "sentenceZh": "南",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00128",
+      "german": "Westen",
+      "zh": "西",
+      "sentenceDe": "Westen",
+      "sentenceZh": "西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00129",
+      "german": "Norden",
+      "zh": "北",
+      "sentenceDe": "Norden",
+      "sentenceZh": "北",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00130",
+      "german": "jeden Tag",
+      "zh": "每天",
+      "sentenceDe": "jeden Tag",
+      "sentenceZh": "每天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p00131",
+      "german": "Jeden Tag lerne ich Deutsch.",
+      "zh": "我每天都学德语",
+      "sentenceDe": "Jeden Tag lerne ich Deutsch.",
+      "sentenceZh": "我每天都学德语",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

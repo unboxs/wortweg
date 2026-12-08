@@ -1,55 +1,89 @@
 {
   "id": "a1-path",
   "level": "A1",
-  "title": "A1 日常入门",
-  "shortTitle": "A1 入门",
-  "description": "从零基础打招呼到独立点餐购物与安排一周日程：24 课循序渐进，涵盖词句、语法规律、听力故事、情景对话与提取训练。",
+  "title": "A1 走遍德国",
+  "shortTitle": "走遍德国 A1",
+  "description": "以《走遍德国》A1 Lektion 1–3 为脊梁：花园笔记词句进主路径，再衔接基本功、生活场景与巩固。词句来自 GermanGarden / 沪江走遍德国笔记，私人学习。",
   "units": [
-    "a1-01-greetings",
-    "a1-02-courtesy",
-    "a1-scene-greeting",
-    "a1-03-pronouns",
-    "a1-04-questions",
-    "a1-scene-directions",
-    "a1-05-particles",
-    "a1-06-time",
+    "pd-a1-l1-1",
+    "pd-a1-l1-2",
+    "pd-a1-l1-3",
+    "pd-a1-l1-4",
+    "pd-a1-l1-5",
+    "pd-a1-l1-6",
+    "pd-a1-l1-7",
+    "pd-a1-l1-8",
+    "pd-a1-l2-1",
+    "pd-a1-l2-2",
+    "pd-a1-l2-3",
+    "pd-a1-l2-4",
+    "pd-a1-l2-5",
+    "pd-a1-l2-6",
+    "pd-a1-l3-1",
+    "pd-a1-l3-2",
+    "pd-a1-l3-3",
+    "pd-a1-l3-4",
+    "pd-a1-l3-5",
+    "pd-a1-l3-6",
+    "pd-a1-l3-7",
+    "pd-a1-l3-8",
     "a1-skill-spell",
     "a1-skill-numbers",
     "a1-practice-match",
     "a1-practice-sentences",
+    "a1-scene-greeting",
+    "a1-scene-directions",
     "a1-scene-cafe",
     "a1-scene-bakery",
     "a1-scene-bus",
-    "a1-07-family",
-    "a1-08-verbs",
     "a1-scene-supermarket",
-    "a1-09-food",
-    "a1-10-modals",
-    "a1-11-home",
     "a1-scene-restaurant",
-    "a1-12-weekdays",
     "a1-practice-review"
   ],
   "sections": [
     {
       "id": "stop-1",
-      "title": "第 1 站 · 见面打招呼",
-      "unitIds": ["a1-01-greetings", "a1-02-courtesy", "a1-scene-greeting"]
+      "title": "第 1 站 · 走遍德国 Lektion 1",
+      "unitIds": [
+        "pd-a1-l1-1",
+        "pd-a1-l1-2",
+        "pd-a1-l1-3",
+        "pd-a1-l1-4",
+        "pd-a1-l1-5",
+        "pd-a1-l1-6",
+        "pd-a1-l1-7",
+        "pd-a1-l1-8"
+      ]
     },
     {
       "id": "stop-2",
-      "title": "第 2 站 · 把话说清楚",
+      "title": "第 2 站 · 走遍德国 Lektion 2",
       "unitIds": [
-        "a1-03-pronouns",
-        "a1-04-questions",
-        "a1-scene-directions",
-        "a1-05-particles",
-        "a1-06-time"
+        "pd-a1-l2-1",
+        "pd-a1-l2-2",
+        "pd-a1-l2-3",
+        "pd-a1-l2-4",
+        "pd-a1-l2-5",
+        "pd-a1-l2-6"
       ]
     },
     {
       "id": "stop-3",
-      "title": "第 3 站 · 基本功",
+      "title": "第 3 站 · 走遍德国 Lektion 3",
+      "unitIds": [
+        "pd-a1-l3-1",
+        "pd-a1-l3-2",
+        "pd-a1-l3-3",
+        "pd-a1-l3-4",
+        "pd-a1-l3-5",
+        "pd-a1-l3-6",
+        "pd-a1-l3-7",
+        "pd-a1-l3-8"
+      ]
+    },
+    {
+      "id": "stop-4",
+      "title": "第 4 站 · 基本功",
       "unitIds": [
         "a1-skill-spell",
         "a1-skill-numbers",
@@ -58,24 +92,22 @@
       ]
     },
     {
-      "id": "stop-4",
-      "title": "第 4 站 · 出门办事",
-      "unitIds": ["a1-scene-cafe", "a1-scene-bakery", "a1-scene-bus"]
-    },
-    {
       "id": "stop-5",
-      "title": "第 5 站 · 家人与核心动词",
-      "unitIds": ["a1-07-family", "a1-08-verbs", "a1-scene-supermarket"]
+      "title": "第 5 站 · 生活场景",
+      "unitIds": [
+        "a1-scene-greeting",
+        "a1-scene-directions",
+        "a1-scene-cafe",
+        "a1-scene-bakery",
+        "a1-scene-bus",
+        "a1-scene-supermarket",
+        "a1-scene-restaurant"
+      ]
     },
     {
       "id": "stop-6",
-      "title": "第 6 站 · 饮食、居家与情态表达",
+      "title": "第 6 站 · 巩固",
       "unitIds": [
-        "a1-09-food",
-        "a1-10-modals",
-        "a1-11-home",
-        "a1-scene-restaurant",
-        "a1-12-weekdays",
         "a1-practice-review"
       ]
     }

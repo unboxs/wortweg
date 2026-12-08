@@ -1,0 +1,97 @@
+{
+  "id": "pd-a1-l1-5",
+  "order": 5,
+  "title": "Mitten in Europa",
+  "hook": "代词及动词 sein 的变位",
+  "tip": "本课整理自走遍德国笔记：Lektion 1-5 Mitten in Europa",
+  "recap": "你完成本课《Mitten in Europa》的词句整理。",
+  "goal": "掌握本课核心词句（Mitten in Europa）",
+  "grammarFocus": "走遍德国 A1 Lektion 1-5",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l1-5-v00004",
+      "german": "die Situation",
+      "zh": "情景",
+      "sentenceDe": "die Situation",
+      "sentenceZh": "情景",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l1-5-v00005",
+      "german": "richtig",
+      "zh": "正确的",
+      "sentenceDe": "richtig",
+      "sentenceZh": "正确的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a1-l1-5-v00006",
+      "german": "falsch",
+      "zh": "错误的",
+      "sentenceDe": "falsch",
+      "sentenceZh": "错误的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a1-l1-5-v00007",
+      "german": "spielen",
+      "zh": "玩",
+      "sentenceDe": "spielen",
+      "sentenceZh": "玩"
+    },
+    {
+      "id": "pd-a1-l1-5-v00008",
+      "german": "der Urlaub",
+      "zh": "假期",
+      "sentenceDe": "der Urlaub",
+      "sentenceZh": "假期",
+      "gender": "der",
+      "plural": "-e",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l1-5-v00009",
+      "german": "machen",
+      "zh": "做",
+      "sentenceDe": "machen",
+      "sentenceZh": "做"
+    },
+    {
+      "id": "pd-a1-l1-5-v00011",
+      "german": "das Artikel",
+      "zh": "这个",
+      "sentenceDe": "das Artikel",
+      "sentenceZh": "这个",
+      "gender": "das",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l1-5-p00154",
+      "german": "Wo ist der Zug?... Woher kommt er?",
+      "zh": "课文讲解",
+      "sentenceDe": "Wo ist der Zug?... Woher kommt er?",
+      "sentenceZh": "课文讲解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-5-p00157",
+      "german": "Ich komme aus Deutschland.",
+      "zh": "词汇补充",
+      "sentenceDe": "Ich komme aus Deutschland.",
+      "sentenceZh": "词汇补充",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-5-p00158",
+      "german": "Ich komme nicht aus Deutschland.",
+      "zh": "词汇补充",
+      "sentenceDe": "Ich komme nicht aus Deutschland.",
+      "sentenceZh": "词汇补充",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

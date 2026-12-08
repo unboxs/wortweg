@@ -8,55 +8,75 @@ import type {
   ListenQuestion,
 } from '../types'
 import courseMeta from './course.json'
-import unit01 from './units/a1-01-greetings.json'
-import unit02 from './units/a1-02-courtesy.json'
-import unitSceneGreeting from './units/a1-scene-greeting.json'
-import unit03 from './units/a1-03-pronouns.json'
-import unit04 from './units/a1-04-questions.json'
-import unitSceneDirections from './units/a1-scene-directions.json'
-import unit05 from './units/a1-05-particles.json'
-import unit06 from './units/a1-06-time.json'
+import unitPdA1L11 from './units/pd-a1-l1-1.json'
+import unitPdA1L12 from './units/pd-a1-l1-2.json'
+import unitPdA1L13 from './units/pd-a1-l1-3.json'
+import unitPdA1L14 from './units/pd-a1-l1-4.json'
+import unitPdA1L15 from './units/pd-a1-l1-5.json'
+import unitPdA1L16 from './units/pd-a1-l1-6.json'
+import unitPdA1L17 from './units/pd-a1-l1-7.json'
+import unitPdA1L18 from './units/pd-a1-l1-8.json'
+import unitPdA1L21 from './units/pd-a1-l2-1.json'
+import unitPdA1L22 from './units/pd-a1-l2-2.json'
+import unitPdA1L23 from './units/pd-a1-l2-3.json'
+import unitPdA1L24 from './units/pd-a1-l2-4.json'
+import unitPdA1L25 from './units/pd-a1-l2-5.json'
+import unitPdA1L26 from './units/pd-a1-l2-6.json'
+import unitPdA1L31 from './units/pd-a1-l3-1.json'
+import unitPdA1L32 from './units/pd-a1-l3-2.json'
+import unitPdA1L33 from './units/pd-a1-l3-3.json'
+import unitPdA1L34 from './units/pd-a1-l3-4.json'
+import unitPdA1L35 from './units/pd-a1-l3-5.json'
+import unitPdA1L36 from './units/pd-a1-l3-6.json'
+import unitPdA1L37 from './units/pd-a1-l3-7.json'
+import unitPdA1L38 from './units/pd-a1-l3-8.json'
 import unitSkillSpell from './units/a1-skill-spell.json'
 import unitSkillNumbers from './units/a1-skill-numbers.json'
 import unitPracticeMatch from './units/a1-practice-match.json'
 import unitPracticeSentences from './units/a1-practice-sentences.json'
+import unitSceneGreeting from './units/a1-scene-greeting.json'
+import unitSceneDirections from './units/a1-scene-directions.json'
 import unitSceneCafe from './units/a1-scene-cafe.json'
 import unitSceneBakery from './units/a1-scene-bakery.json'
 import unitSceneBus from './units/a1-scene-bus.json'
-import unit07 from './units/a1-07-family.json'
-import unit08 from './units/a1-08-verbs.json'
 import unitSceneSupermarket from './units/a1-scene-supermarket.json'
-import unit09 from './units/a1-09-food.json'
-import unit10 from './units/a1-10-modals.json'
-import unit11 from './units/a1-11-home.json'
 import unitSceneRestaurant from './units/a1-scene-restaurant.json'
-import unit12 from './units/a1-12-weekdays.json'
 import unitPracticeReview from './units/a1-practice-review.json'
 
 const UNIT_FILES: CourseUnit[] = [
-  unit01 as CourseUnit,
-  unit02 as CourseUnit,
-  unitSceneGreeting as CourseUnit,
-  unit03 as CourseUnit,
-  unit04 as CourseUnit,
-  unitSceneDirections as CourseUnit,
-  unit05 as CourseUnit,
-  unit06 as CourseUnit,
+  unitPdA1L11 as CourseUnit,
+  unitPdA1L12 as CourseUnit,
+  unitPdA1L13 as CourseUnit,
+  unitPdA1L14 as CourseUnit,
+  unitPdA1L15 as CourseUnit,
+  unitPdA1L16 as CourseUnit,
+  unitPdA1L17 as CourseUnit,
+  unitPdA1L18 as CourseUnit,
+  unitPdA1L21 as CourseUnit,
+  unitPdA1L22 as CourseUnit,
+  unitPdA1L23 as CourseUnit,
+  unitPdA1L24 as CourseUnit,
+  unitPdA1L25 as CourseUnit,
+  unitPdA1L26 as CourseUnit,
+  unitPdA1L31 as CourseUnit,
+  unitPdA1L32 as CourseUnit,
+  unitPdA1L33 as CourseUnit,
+  unitPdA1L34 as CourseUnit,
+  unitPdA1L35 as CourseUnit,
+  unitPdA1L36 as CourseUnit,
+  unitPdA1L37 as CourseUnit,
+  unitPdA1L38 as CourseUnit,
   unitSkillSpell as CourseUnit,
   unitSkillNumbers as CourseUnit,
   unitPracticeMatch as CourseUnit,
   unitPracticeSentences as CourseUnit,
+  unitSceneGreeting as CourseUnit,
+  unitSceneDirections as CourseUnit,
   unitSceneCafe as CourseUnit,
   unitSceneBakery as CourseUnit,
   unitSceneBus as CourseUnit,
-  unit07 as CourseUnit,
-  unit08 as CourseUnit,
   unitSceneSupermarket as CourseUnit,
-  unit09 as CourseUnit,
-  unit10 as CourseUnit,
-  unit11 as CourseUnit,
   unitSceneRestaurant as CourseUnit,
-  unit12 as CourseUnit,
   unitPracticeReview as CourseUnit,
 ]
 
@@ -92,8 +112,9 @@ function assertUnit(unit: CourseUnit, expectedId: string, order: number) {
   }
   if (!KINDS.has(unit.kind)) throw new Error(`未知 kind：${unit.id}/${unit.kind}`)
   if (unit.kind === 'words') {
-    if (!Array.isArray(unit.items) || unit.items.length !== 8) {
-      throw new Error(`词课词条数量必须为 8：${unit.id}`)
+    const n = unit.items?.length ?? 0
+    if (!Array.isArray(unit.items) || n < 6 || n > 20) {
+      throw new Error(`词课词条数量须为 6–20：${unit.id}（${n}）`)
     }
     for (const item of unit.items) assertItem(item, unit.id)
   } else if (unit.kind === 'scene') {
@@ -105,11 +126,14 @@ function assertUnit(unit: CourseUnit, expectedId: string, order: number) {
 
 export const A1_COURSE: Course = courseMeta as Course
 
-if (A1_COURSE.id !== 'a1-path' || A1_COURSE.title !== 'A1 日常入门') {
+if (A1_COURSE.id !== 'a1-path' || A1_COURSE.title !== 'A1 走遍德国') {
   throw new Error('课程元数据被改动')
 }
-if (A1_COURSE.units.length !== 24) {
-  throw new Error('A1 课程单元数量必须为 24')
+if (A1_COURSE.units.length !== 34) {
+  throw new Error('A1 课程单元数量必须为 34')
+}
+if (!A1_COURSE.units.includes('pd-a1-l1-3') || A1_COURSE.units.includes('a1-01-greetings')) {
+  throw new Error('A1 路径脊梁须为走遍德国 pd-a1-*，且不含旧 a1-01-greetings')
 }
 
 const byId = new Map<string, CourseUnit>()

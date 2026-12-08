@@ -1,0 +1,168 @@
+{
+  "id": "pd-a1-l2-4",
+  "order": 12,
+  "title": "Die Stadt Frankfurt",
+  "hook": "kein 和 nicht",
+  "tip": "本课整理自走遍德国笔记：Lektion 2-4 Die Stadt Frankfurt",
+  "recap": "你完成本课《Die Stadt Frankfurt》的词句整理。",
+  "goal": "掌握本课核心词句（Die Stadt Frankfurt）",
+  "grammarFocus": "走遍德国 A1 Lektion 2-4",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l2-4-v00048",
+      "german": "der Stadtrand",
+      "zh": "市郊",
+      "sentenceDe": "Wir wohnen am Stadtrand.",
+      "sentenceZh": "市郊",
+      "gender": "der",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-4-v00050",
+      "german": "das Kaufhaus",
+      "zh": "百货公司",
+      "sentenceDe": "das Kaufhaus",
+      "sentenceZh": "百货公司",
+      "gender": "das",
+      "plural": "-häuser",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-4-v00052",
+      "german": "alle",
+      "zh": "所有的",
+      "sentenceDe": "Alle Straßen sind voll.",
+      "sentenceZh": "所有的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a1-l2-4-v00053",
+      "german": "das Wohnhaus",
+      "zh": "住宅楼",
+      "sentenceDe": "das Wohnhaus",
+      "sentenceZh": "住宅楼",
+      "gender": "das",
+      "plural": "-häuser",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-4-v00054",
+      "german": "die Universität",
+      "zh": "大学",
+      "sentenceDe": "die Universität",
+      "sentenceZh": "大学",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-4-v00055",
+      "german": "die Schule",
+      "zh": "学校",
+      "sentenceDe": "die Schule",
+      "sentenceZh": "学校",
+      "gender": "die",
+      "plural": "-n",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-4-p00259",
+      "german": "am Stadtrand",
+      "zh": "在城郊",
+      "sentenceDe": "am Stadtrand",
+      "sentenceZh": "在城郊",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p00260",
+      "german": "am = an dem",
+      "zh": "挨着，靠着",
+      "sentenceDe": "am = an dem",
+      "sentenceZh": "挨着，靠着",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p00264",
+      "german": "Wohnhaus = wohn(en) + Haus",
+      "zh": "词汇讲解",
+      "sentenceDe": "Wohnhaus = wohn(en) + Haus",
+      "sentenceZh": "词汇讲解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p00265",
+      "german": "Schule",
+      "zh": "中小学；Universität: 综合大学。",
+      "sentenceDe": "Schule",
+      "sentenceZh": "中小学；Universität: 综合大学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p00266",
+      "german": "Wir wohnen am Stadtrand.",
+      "zh": "词汇讲解",
+      "sentenceDe": "Wir wohnen am Stadtrand.",
+      "sentenceZh": "词汇讲解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p00267",
+      "german": "Alle Straßen sind voll.",
+      "zh": "词汇讲解",
+      "sentenceDe": "Alle Straßen sind voll.",
+      "sentenceZh": "词汇讲解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p00272",
+      "german": "Das ist eine Kirche.",
+      "zh": "这是一座教堂",
+      "sentenceDe": "Das ist eine Kirche.",
+      "sentenceZh": "这是一座教堂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p00275",
+      "german": "Tee, Kaffee",
+      "zh": "不可数名词，如",
+      "sentenceDe": "Tee, Kaffee",
+      "sentenceZh": "不可数名词，如",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p00286",
+      "german": "Das ist die Kirche.",
+      "zh": "这就是那个座教堂",
+      "sentenceDe": "Das ist die Kirche.",
+      "sentenceZh": "这就是那个座教堂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p00290",
+      "german": "nicht",
+      "zh": "没有词尾变化",
+      "sentenceDe": "nicht",
+      "sentenceZh": "没有词尾变化",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p00301",
+      "german": "Das Rathaus ist alt.",
+      "zh": "这个市政厅很古老了。",
+      "sentenceDe": "Das Rathaus ist alt.",
+      "sentenceZh": "这个市政厅很古老了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-18",
+      "german": "das Haus",
+      "zh": "房子",
+      "sentenceDe": "das Haus",
+      "sentenceZh": "房子",
+      "gender": "das",
+      "pos": "noun"
+    }
+  ],
+  "listen": []
+}

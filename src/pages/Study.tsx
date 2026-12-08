@@ -437,7 +437,7 @@ export default function Study() {
           <div className="study-home-topbar-inner">
             <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-2 text-lg font-bold tracking-tight">
-                <Headphones size={20} className="text-amber-500 dark:text-amber-300" />
+                <Headphones size={20} className="text-[#58cc02]" />
                 学习模式
               </div>
               <button type="button" onClick={() => nav('/')} className="btn btn-ghost h-9">
@@ -495,14 +495,14 @@ export default function Study() {
                 <span className="min-w-0 flex-1">
                   <span className="block text-base font-bold leading-tight">变位大冒险</span>
                   <span className="mt-0.5 block truncate text-sm text-zinc-500 dark:text-zinc-400">
-                    图解实验室 · 闯关大冒险 · 情景对话工坊（含花园 A1 短语/词汇）
+                    图解实验室 · 闯关 · 对话（走遍德国动词课可从课程进入）
                   </span>
                 </span>
                 <span className="btn btn-3d btn-duo-green h-9 shrink-0 px-3 text-sm">开始</span>
               </Link>
               <CourseHomeCard />
               <p className="mx-auto mt-4 max-w-lg px-4 text-center text-[11px] leading-relaxed text-zinc-400">
-                在课程里练过的词会计入今日目标。
+                课程脊梁为《走遍德国》A1 Lektion 1–3（GermanGarden 笔记）。练过的词会计入今日目标。
               </p>
             </div>
           ) : (

@@ -346,5 +346,10 @@ function PathStation({
 
 /** Kept for tests that still look for the home card entry point name. */
 export function CourseHomeCard() {
-  return <CoursePath />
+  return (
+    <div>
+      <CoursePath />
+      <p className="mx-auto mt-3 max-w-lg px-4 text-center text-[11px] text-zinc-400">词句来自 GermanGarden / 沪江《走遍德国》笔记，私人学习</p>
+    </div>
+  )
 }

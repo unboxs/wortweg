@@ -1,0 +1,209 @@
+{
+  "id": "pd-a1-l3-4",
+  "order": 18,
+  "title": "Montag, 9 Uhr, Studio 21",
+  "hook": "重点词汇",
+  "tip": "本课整理自走遍德国笔记：Lektion 3-4 Montag, 9 Uhr, Studio 21",
+  "recap": "你完成本课《Montag, 9 Uhr, Studio 21》的词句整理。",
+  "goal": "掌握本课核心词句（Montag, 9 Uhr, Studio 21）",
+  "grammarFocus": "走遍德国 A1 Lektion 3-4",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l3-4-v00086",
+      "german": "das Formular",
+      "zh": "表格",
+      "sentenceDe": "das Formular",
+      "sentenceZh": "表格",
+      "gender": "das",
+      "plural": "-e",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00087",
+      "german": "die Produktion",
+      "zh": "(此处为)产品",
+      "sentenceDe": "Wer macht die Produktion?",
+      "sentenceZh": "这是谁出品/制作的？",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00088",
+      "german": "der Druckbuchstabe",
+      "zh": "印刷体字母",
+      "sentenceDe": "Bitte schreiben Sie in Druckbuchstaben.",
+      "sentenceZh": "请您用印刷体书写。",
+      "gender": "der",
+      "plural": "-n",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00089",
+      "german": "die Postleitzahl",
+      "zh": "邮政编码",
+      "sentenceDe": "Wie ist Ihre Postleitzahl?",
+      "sentenceZh": "您的邮政编码是多少？",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00090",
+      "german": "der Film",
+      "zh": "电影",
+      "sentenceDe": "Ich sehe gern Filme.",
+      "sentenceZh": "我喜欢看电影。",
+      "gender": "der",
+      "plural": "-e",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00091",
+      "german": "der Ehemann",
+      "zh": "丈夫",
+      "sentenceDe": "der Ehemann",
+      "sentenceZh": "丈夫",
+      "gender": "der",
+      "plural": "-männer",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00092",
+      "german": "die Ehefrau",
+      "zh": "妻子",
+      "sentenceDe": "die Ehefrau",
+      "sentenceZh": "妻子",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00093",
+      "german": "der Partner",
+      "zh": "男搭档，男伴侣",
+      "sentenceDe": "der Partner",
+      "sentenceZh": "男搭档，男伴侣",
+      "gender": "der",
+      "plural": "-",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00094",
+      "german": "die Partnerin",
+      "zh": "女搭档，女伴侣",
+      "sentenceDe": "die Partnerin",
+      "sentenceZh": "女搭档，女伴侣",
+      "gender": "die",
+      "plural": "-nen",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00095",
+      "german": "der Schüler",
+      "zh": "中小学生",
+      "sentenceDe": "der Schüler",
+      "sentenceZh": "中小学生",
+      "gender": "der",
+      "plural": "-",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00096",
+      "german": "die Schülerin",
+      "zh": "中小女学生",
+      "sentenceDe": "die Schülerin",
+      "sentenceZh": "中小女学生",
+      "gender": "die",
+      "plural": "-nen",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00097",
+      "german": "der Student",
+      "zh": "大学生",
+      "sentenceDe": "der Student",
+      "sentenceZh": "大学生",
+      "gender": "der",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00098",
+      "german": "die Studentin",
+      "zh": "大学女生",
+      "sentenceDe": "die Studentin",
+      "sentenceZh": "大学女生",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00099",
+      "german": "die Ehe",
+      "zh": "婚姻",
+      "sentenceDe": "Mann und Frau",
+      "sentenceZh": "丈夫和妻子/男人和女人",
+      "gender": "die",
+      "plural": "-n",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00100",
+      "german": "der Produzent",
+      "zh": "制片人",
+      "sentenceDe": "Der Produzent ist schon da.",
+      "sentenceZh": "制作人已经到了。",
+      "gender": "der",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00102",
+      "german": "die Assistentin",
+      "zh": "女助手",
+      "sentenceDe": "Wo ist Frau Schnell, die Assistentin?",
+      "sentenceZh": "Schnell 女士，那个助理，她在哪里？",
+      "gender": "die",
+      "plural": "-nen",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00103",
+      "german": "der Assistent",
+      "zh": "男助手",
+      "sentenceDe": "der Assistent",
+      "sentenceZh": "男助手",
+      "gender": "der",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v00104",
+      "german": "die Eltern",
+      "zh": "父母",
+      "sentenceDe": "Seine Eltern sind nicht da.",
+      "sentenceZh": "他的父母不在这。",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-p00498",
+      "german": "Wie ist Ihr Name?",
+      "zh": "词汇讲解",
+      "sentenceDe": "Wie ist Ihr Name?",
+      "sentenceZh": "词汇讲解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p00499",
+      "german": "Wie ist Ihre Adresse/Telefonnummer?",
+      "zh": "词汇讲解",
+      "sentenceDe": "Wie ist Ihre Adresse/Telefonnummer?",
+      "sentenceZh": "词汇讲解",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

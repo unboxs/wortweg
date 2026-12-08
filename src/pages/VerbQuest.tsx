@@ -9,10 +9,10 @@ import type { VerbQuestState, PronounId } from '../lib/verbQuest/types'
 
 type TabId = 'lab' | 'adventure' | 'studio'
 
-const TABS: { id: TabId; label: string }[] = [
-  { id: 'lab', label: '图解实验室' },
-  { id: 'adventure', label: '闯关大冒险' },
-  { id: 'studio', label: '情景对话工坊' },
+const TABS: { id: TabId; label: string; full: string }[] = [
+  { id: 'lab', label: '实验室', full: '图解实验室' },
+  { id: 'adventure', label: '闯关', full: '闯关大冒险' },
+  { id: 'studio', label: '对话', full: '情景对话工坊' },
 ]
 
 export default function VerbQuest() {
@@ -33,13 +33,13 @@ export default function VerbQuest() {
   }
 
   return (
-    <div className="vq-shell">
+    <div className="vq-shell duo-lesson-shell">
       <header className="vq-hud" style={{ marginBottom: '0.75rem' }}>
         <Link to="/study" className="btn btn-ghost h-9">
           ← 返回
         </Link>
         <h1 style={{ fontSize: '1.1rem', fontWeight: 800, margin: 0 }}>变位大冒险</h1>
-        <div style={{ display: 'flex', gap: '0.75rem', fontWeight: 700 }}>
+        <div className="vq-hud-stats" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', fontWeight: 700 }}>
           <span className="vq-hud-hearts">❤️ {state.hearts}</span>
           <span className="vq-hud-xp">⭐ {state.xp} XP</span>
         </div>
@@ -51,6 +51,8 @@ export default function VerbQuest() {
             key={tab.id}
             type="button"
             className={`vq-tab ${activeTab === tab.id ? 'vq-tab--active' : ''}`}
+            aria-label={tab.full}
+            aria-pressed={activeTab === tab.id}
             onClick={() => setActiveTab(tab.id)}
           >
             {tab.label}
