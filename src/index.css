@@ -574,12 +574,29 @@ html.dark .teach-action-title {
   min-height: 0;
   max-width: 36rem;
   margin-inline: auto;
+  /* t152：牌桌四周留白，让 Cards 效果后面的叠牌露出来（官方 demo 是小牌放在大舞台里）。 */
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0;
+  container-type: size;
 }
 
+/* 牌面本体：不铺满牌桌，比例接近官方 Cards demo 的 240×320（3:4）。
+   两侧各留约 17% 给左右的叠牌；舞台偏矮（横屏）时按高度收窄，仍保持 3:4。
+   桌面端最宽 22rem。 */
 .teach-swiper .swiper {
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
+  position: relative;
+  width: min(66cqw, calc(100cqh * 3 / 4), 22rem);
+  aspect-ratio: 3 / 4;
+  height: auto;
+  max-height: 100%;
+  margin: auto;
+  flex: 0 1 auto;
+  min-height: 0;
+  /* 覆盖 swiper 自带的 overflow:hidden，否则偏移/旋转出去的后排牌被裁掉。
+     外层 .teach-shell 仍然 overflow:hidden，不会出现页面横向滚动。 */
+  overflow: visible;
 }
 
 .teach-swiper .swiper-slide,

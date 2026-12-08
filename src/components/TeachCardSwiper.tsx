@@ -61,13 +61,14 @@ export default function TeachCardSwiper<T>({
       <Swiper
         modules={[EffectCards]}
         effect="cards"
-        cardsEffect={{ perSlideRotate: 2, perSlideOffset: 8, rotate: true, slideShadows: true }}
+        // t152：加大每张后排牌的偏移和旋转，让叠牌/收牌更明显（牌面已缩小，偏移才看得出来）。
+        cardsEffect={{ perSlideRotate: 4, perSlideOffset: 12, rotate: true, slideShadows: true }}
         loop={false}
         resistance
         resistanceRatio={0.85}
         simulateTouch
         grabCursor
-        speed={420}
+        speed={460}
         initialSlide={index}
         threshold={12}
         touchAngle={35}
