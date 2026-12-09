@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
-import { Download, FileUp, Moon, Sun, Trash2, Volume2 } from 'lucide-react'
+import { Download, FileUp, Monitor, Moon, Sun, Trash2, Volume2 } from 'lucide-react'
+import { THEME_LABEL, THEME_ORDER, normalizeTheme } from '../lib/theme-mode'
 import { useStore, exportMasteredCSV } from '../store'
 import { BACKUP_MEDIA_NOTE, CLEAR_IMPORTED_FAILED_MESSAGE } from '../lib/apkg/messages'
 import { forgetAllImported, reloadImportedDecks } from '../hooks/useImportedDecks'
@@ -297,21 +298,26 @@ export default function Settings() {
       {/* 外观 */}
       <section>
         <SectionTitle>外观</SectionTitle>
-        <div className="card flex items-center justify-between p-5">
-          <span className="text-sm">主题 —— 深色为默认，金色点缀呼应 Goldlist</span>
-          <div className="flex rounded-xl border border-zinc-200 p-1 dark:border-white/10">
-            <button
-              onClick={() => setSettings({ theme: 'dark' })}
-              className={`flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm transition ${settings.theme === 'dark' ? 'bg-duo-soft text-duo' : 'text-zinc-400'}`}
-            >
-              <Moon size={14} /> 深色
-            </button>
-            <button
-              onClick={() => setSettings({ theme: 'light' })}
-              className={`flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm transition ${settings.theme === 'light' ? 'bg-duo-soft text-duo' : 'text-zinc-400'}`}
-            >
-              <Sun size={14} /> 亮色
-            </button>
+        <div className="card flex flex-col gap-3 p-5">
+          <span className="text-sm">主题 —— 白天、夜晚，或自动跟随手机系统</span>
+          <div className="grid grid-cols-3 gap-1 rounded-xl border border-zinc-200 p-1 dark:border-white/10" role="radiogroup" aria-label="主题">
+            {THEME_ORDER.map((mode) => {
+              const Icon = mode === 'light' ? Sun : mode === 'dark' ? Moon : Monitor
+              const on = normalizeTheme(settings.theme) === mode
+              return (
+                <button
+                  key={mode}
+                  type="button"
+                  role="radio"
+                  aria-checked={on}
+                  onClick={() => setSettings({ theme: mode })}
+                  className={`flex min-h-14 cursor-pointer flex-col items-center justify-center gap-1 rounded-lg px-2 py-2 text-sm transition ${on ? 'bg-duo-soft text-duo' : 'text-zinc-400'}`}
+                >
+                  <Icon size={18} className="shrink-0" aria-hidden />
+                  <span className="whitespace-nowrap">{THEME_LABEL[mode]}</span>
+                </button>
+              )
+            })}
           </div>
         </div>
       </section>

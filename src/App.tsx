@@ -1,7 +1,9 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { useStore } from './store'
 import { initVoices } from './lib/tts'
+import { normalizeTheme, resolveDark } from './lib/theme-mode'
+import { recordAppOpen } from './lib/open-days'
 import Layout from './components/Layout'
 import Dashboard from './pages/Dashboard'
 import Lists from './pages/Lists'
@@ -28,16 +30,31 @@ function ScrollToTop() {
 
 export default function App() {
   const theme = useStore((s) => s.settings.theme)
+  const setSettings = useStore((s) => s.setSettings)
+  // 打开 App 即记录今天（包括直接进入学习/课程等无侧栏页面）
+  useState(() => recordAppOpen())
   useEffect(() => {
-    const dark = theme === 'dark'
-    document.documentElement.classList.toggle('dark', dark)
-    // 顶栏实色：浅色白、深色 zinc-950。状态栏跟这块颜色走，而不是纯黑。
-    document
-      .querySelector('meta[name="theme-color"]')
-      ?.setAttribute('content', dark ? '#09090b' : '#ffffff')
-    document
-      .querySelector('meta[name="apple-mobile-web-app-status-bar-style"]')
-      ?.setAttribute('content', dark ? 'black-translucent' : 'default')
+    // COM-31: 迁移无效/缺失主题 → dark（已存 dark/light 保持）
+    const normalized = normalizeTheme(theme)
+    if (normalized !== theme) setSettings({ theme: normalized })
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+  useEffect(() => {
+    const mq = typeof window !== 'undefined' && window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null
+    const apply = () => {
+      const dark = resolveDark(normalizeTheme(theme), mq ? mq.matches : true)
+      document.documentElement.classList.toggle('dark', dark)
+      document
+        .querySelector('meta[name="theme-color"]')
+        ?.setAttribute('content', dark ? '#09090b' : '#ffffff')
+      document
+        .querySelector('meta[name="apple-mobile-web-app-status-bar-style"]')
+        ?.setAttribute('content', dark ? 'black-translucent' : 'default')
+    }
+    apply()
+    if (!mq || normalizeTheme(theme) !== 'auto') return
+    mq.addEventListener('change', apply)
+    return () => mq.removeEventListener('change', apply)
   }, [theme])
   useEffect(() => {
     initVoices()

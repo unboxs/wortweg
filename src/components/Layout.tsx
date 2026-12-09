@@ -1,7 +1,15 @@
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { Flame, Headphones, LayoutDashboard, List as ListIcon, Moon, PlusCircle, Settings as SettingsIcon, Sun, TrendingUp } from 'lucide-react'
+import { Flame, Headphones, LayoutDashboard, List as ListIcon, Monitor, Moon, PlusCircle, Settings as SettingsIcon, Sun, TrendingUp } from 'lucide-react'
+import { useEffect, useState } from 'react'
 import { useStore } from '../store'
+import { THEME_LABEL, nextTheme, normalizeTheme } from '../lib/theme-mode'
+import {
+  countDistinctLearnedWords,
+  loadBankLearned,
+  mobileHeaderStatsText,
+  recordAppOpen,
+} from '../lib/open-days'
 import { levelProgress } from '../lib/xp'
 import { dayKey } from '../lib/goldlist'
 import Toasts from './Toasts'
@@ -17,16 +25,48 @@ const NAV = [
 ]
 
 function ThemeToggle() {
-  const theme = useStore((s) => s.settings.theme)
+  const rawTheme = useStore((s) => s.settings.theme)
+  const theme = normalizeTheme(rawTheme)
   const setSettings = useStore((s) => s.setSettings)
+  const next = nextTheme(theme)
+  const Icon = theme === 'light' ? Sun : theme === 'dark' ? Moon : Monitor
+  const label = `主题：${THEME_LABEL[theme]}（点击切换到${THEME_LABEL[next]}）`
   return (
     <button
-      onClick={() => setSettings({ theme: theme === 'dark' ? 'light' : 'dark' })}
-      className="cursor-pointer rounded-xl border-2 border-duo p-2 text-zinc-500 transition hover:text-zinc-800 dark:text-zinc-400 dark:hover:text-zinc-100"
-      title="切换亮/暗色"
+      type="button"
+      onClick={() => setSettings({ theme: next })}
+      className="shrink-0 cursor-pointer rounded-xl border-2 border-duo p-2 text-zinc-500 transition hover:text-zinc-800 dark:text-zinc-400 dark:hover:text-zinc-100"
+      title={label}
+      aria-label={label}
     >
-      {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
+      <Icon size={16} />
     </button>
+  )
+}
+
+function MobileHeaderStats() {
+  const lists = useStore((s) => s.lists)
+  const xp = useStore((s) => s.xp)
+  const [openStreak] = useState(() => recordAppOpen())
+  const [bankLearned, setBankLearned] = useState(() => loadBankLearned())
+  // 背单词「学过」存在独立 localStorage；切回页面/存储变化时刷新
+  useEffect(() => {
+    const refresh = () => setBankLearned(loadBankLearned())
+    window.addEventListener('focus', refresh)
+    window.addEventListener('storage', refresh)
+    document.addEventListener('visibilitychange', refresh)
+    return () => {
+      window.removeEventListener('focus', refresh)
+      window.removeEventListener('storage', refresh)
+      document.removeEventListener('visibilitychange', refresh)
+    }
+  }, [])
+  const learnedCount = countDistinctLearnedWords(bankLearned, lists)
+  const text = mobileHeaderStatsText(openStreak, learnedCount, levelProgress(xp).level)
+  return (
+    <p className="min-w-0 flex-1 text-[11px] font-semibold leading-snug text-zinc-700 dark:text-zinc-200" data-testid="mobile-header-stats">
+      {text}
+    </p>
   )
 }
 
@@ -96,8 +136,8 @@ export default function Layout() {
                 }`
               }
             >
-              <Icon size={17} />
-              {label}
+              <Icon size={17} className="shrink-0" />
+              <span className="whitespace-nowrap">{label}</span>
             </NavLink>
           ))}
         </nav>
@@ -112,14 +152,8 @@ export default function Layout() {
       </aside>
 
       {/* ── 移动端顶栏 ── */}
-      <header className="duo-header app-header sticky top-0 z-40 flex items-center justify-between pb-3 md:hidden">
-        <div className="flex items-center gap-2">
-          <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#58cc02] text-sm font-bold text-white">W</div>
-          <span className="leading-tight">
-            <span className="block font-bold tracking-tight">Wortweg</span>
-            <span className="block text-[10px] text-duo-muted">Goldlist · B1–B2</span>
-          </span>
-        </div>
+      <header className="duo-header app-header sticky top-0 z-40 flex items-center justify-between gap-3 pb-3 md:hidden">
+        <MobileHeaderStats />
         <ThemeToggle />
       </header>
 
@@ -151,8 +185,8 @@ export default function Layout() {
               }`
             }
           >
-            <Icon size={22} />
-            {label.replace(' Headlist', '')}
+            <Icon size={22} className="shrink-0" />
+            <span className="whitespace-nowrap">{label.replace(' Headlist', '')}</span>
           </NavLink>
         ))}
       </nav>

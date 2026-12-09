@@ -105,7 +105,7 @@ export interface DistillEvent {
   mastered: number
 }
 
-export type ThemeMode = 'dark' | 'light'
+export type ThemeMode = 'dark' | 'light' | 'auto'
 
 /** 发音源：系统 Web Speech / VoiceRSS / ElevenLabs */
 export type TtsSource = 'system' | 'voicerss' | 'elevenlabs'
