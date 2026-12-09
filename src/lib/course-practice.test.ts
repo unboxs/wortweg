@@ -160,10 +160,10 @@ describe('course schema locked snapshot', () => {
     expect(A1_COURSE.title).toBe('走遍德国')
     expect(A1_COURSE.description).toContain('走遍德国')
     expect(A1_COURSE.units).toHaveLength(209)
-    expect(A1_COURSE.units[0]).toBe('pd-a1-l1-1')
+    expect(A1_COURSE.units[0]).toBe('a1-skill-spell')
     expect(A1_COURSE.units).toContain('pd-a1-l1-3')
     expect(A1_COURSE.units).toContain('a1-01-greetings')
-    expect(A1_COURSE.sections).toHaveLength(34)
+    expect(A1_COURSE.sections).toHaveLength(33)
   })
 
   it('Passwort words units are remote-note spine + thematic units stay local', () => {

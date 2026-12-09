@@ -3,8 +3,9 @@
   "level": "A1",
   "title": "走遍德国",
   "shortTitle": "走遍德国",
-  "description": "以《走遍德国》Lektion 1–30（A1/A2/B1）完整笔记为脊梁，再衔接生活主题词、基本功、生活场景与巩固。笔记来自 GermanGarden / 沪江走遍德国，私人学习。",
+  "description": "以《走遍德国》Lektion 1–30（A1/A2/B1）完整笔记为脊梁，并把基本功插进第 1 课附近，再衔接生活主题词、生活场景与巩固。笔记来自 GermanGarden / 沪江走遍德国，私人学习。",
   "units": [
+    "a1-skill-spell",
     "pd-a1-l1-1",
     "pd-a1-l1-2",
     "pd-a1-l1-3",
@@ -12,7 +13,11 @@
     "pd-a1-l1-5",
     "pd-a1-l1-6",
     "pd-a1-l1-7",
+    "a1-skill-numbers",
     "pd-a1-l1-8",
+    "a1-practice-match",
+    "a1-practice-translate",
+    "a1-practice-sentences",
     "pd-a1-l2-1",
     "pd-a1-l2-2",
     "pd-a1-l2-3",
@@ -201,11 +206,6 @@
     "a1-10-modals",
     "a1-11-home",
     "a1-12-weekdays",
-    "a1-skill-spell",
-    "a1-skill-numbers",
-    "a1-practice-match",
-    "a1-practice-translate",
-    "a1-practice-sentences",
     "a1-scene-greeting",
     "a1-scene-directions",
     "a1-scene-cafe",
@@ -220,6 +220,7 @@
       "id": "stop-1",
       "title": "第 1 站 · 走遍德国 Lektion 1",
       "unitIds": [
+        "a1-skill-spell",
         "pd-a1-l1-1",
         "pd-a1-l1-2",
         "pd-a1-l1-3",
@@ -227,7 +228,11 @@
         "pd-a1-l1-5",
         "pd-a1-l1-6",
         "pd-a1-l1-7",
-        "pd-a1-l1-8"
+        "a1-skill-numbers",
+        "pd-a1-l1-8",
+        "a1-practice-match",
+        "a1-practice-translate",
+        "a1-practice-sentences"
       ]
     },
     {
@@ -600,18 +605,7 @@
     },
     {
       "id": "stop-32",
-      "title": "第 32 站 · 基本功",
-      "unitIds": [
-        "a1-skill-spell",
-        "a1-skill-numbers",
-        "a1-practice-match",
-        "a1-practice-translate",
-        "a1-practice-sentences"
-      ]
-    },
-    {
-      "id": "stop-33",
-      "title": "第 33 站 · 生活场景",
+      "title": "第 32 站 · 生活场景",
       "unitIds": [
         "a1-scene-greeting",
         "a1-scene-directions",
@@ -623,8 +617,8 @@
       ]
     },
     {
-      "id": "stop-34",
-      "title": "第 34 站 · 巩固",
+      "id": "stop-33",
+      "title": "第 33 站 · 巩固",
       "unitIds": [
         "a1-practice-review"
       ]

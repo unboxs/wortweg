@@ -22,35 +22,39 @@ describe('course path offsets and sections', () => {
     expect(COURSE_PATH_OFFSETS).toHaveLength(24)
   })
 
-  it('groups 34 sections: Lektion 1–30 then later stations', () => {
+  it('groups 33 sections: Lektion 1–30 then later stations (基本功 in Lektion 1)', () => {
     const sections = A1_COURSE.sections!
-    expect(sections).toHaveLength(34)
+    expect(sections).toHaveLength(33)
     expect(sections[0].title).toBe('第 1 站 · 走遍德国 Lektion 1')
     expect(sections[29].title).toBe('第 30 站 · 走遍德国 Lektion 30')
     expect(sections[30].title).toBe('第 31 站 · 生活主题词')
-    expect(sections[31].title).toBe('第 32 站 · 基本功')
-    expect(sections[32].title).toBe('第 33 站 · 生活场景')
-    expect(sections[33].title).toBe('第 34 站 · 巩固')
+    expect(sections[31].title).toBe('第 32 站 · 生活场景')
+    expect(sections[32].title).toBe('第 33 站 · 巩固')
+    expect(sections.every((s) => !s.title.includes('基本功'))).toBe(true)
     expect([...sections[0].unitIds]).toEqual([
-      'pd-a1-l1-1','pd-a1-l1-2','pd-a1-l1-3','pd-a1-l1-4','pd-a1-l1-5','pd-a1-l1-6','pd-a1-l1-7','pd-a1-l1-8',
+      'a1-skill-spell',
+      'pd-a1-l1-1','pd-a1-l1-2','pd-a1-l1-3','pd-a1-l1-4','pd-a1-l1-5','pd-a1-l1-6','pd-a1-l1-7',
+      'a1-skill-numbers',
+      'pd-a1-l1-8',
+      'a1-practice-match','a1-practice-translate','a1-practice-sentences',
     ])
     expect(A1_COURSE.units).toContain('pd-a2-l11-1')
     expect(A1_COURSE.units).toContain('pd-b1-l21-1')
     expect([...sections[30].unitIds][0]).toBe('a1-01-greetings')
-    expect([...sections[33].unitIds]).toEqual(['a1-practice-review'])
+    expect([...sections[32].unitIds]).toEqual(['a1-practice-review'])
   })
 })
 
 describe('course path nodes', () => {
   it('marks locked / current / completed and mid-progress; every node has a title', () => {
-    const completed = ['pd-a1-l1-1']
-    const current = 'pd-a1-l1-2'
+    const completed = ['a1-skill-spell']
+    const current = 'pd-a1-l1-1'
     const nodes = buildCoursePathNodes({
       units: A1_UNITS,
       completedUnitIds: completed,
       currentUnitId: current,
-      isUnlocked: (id) => id === 'pd-a1-l1-1' || id === 'pd-a1-l1-2',
-      midProgressUnitId: 'pd-a1-l1-2',
+      isUnlocked: (id) => id === 'a1-skill-spell' || id === 'pd-a1-l1-1',
+      midProgressUnitId: 'pd-a1-l1-1',
     })
     expect(nodes[0].state).toBe('completed')
     expect(nodes[1].state).toBe('current')
@@ -64,9 +68,9 @@ describe('course path nodes', () => {
     expect(nodes).toHaveLength(209)
 
     const sections = buildCoursePathSections(nodes)
-    expect(sections).toHaveLength(34)
+    expect(sections).toHaveLength(33)
     expect(sections[0].completedInSection).toBe(1)
-    expect(sections[0].totalInSection).toBe(8)
+    expect(sections[0].totalInSection).toBe(13)
   })
 
   it('kindChip labels stay short', () => {
@@ -128,10 +132,11 @@ describe('course teach rewrite contracts', () => {
       expect.arrayContaining([
         '第 1 站 · 走遍德国 Lektion 1',
         '第 31 站 · 生活主题词',
-        '第 32 站 · 基本功',
-        '第 34 站 · 巩固',
+        '第 32 站 · 生活场景',
+        '第 33 站 · 巩固',
       ]),
     )
+    expect(A1_COURSE.sections?.some((s) => s.title.includes('基本功'))).toBe(false)
     expect(helpers).toContain('course.sections')
     expect(pathComp).toContain('section.title')
     expect(pathComp).toContain('nodeCenterInTrail')

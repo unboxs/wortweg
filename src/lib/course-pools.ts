@@ -1,8 +1,35 @@
 import { ALL_UNITS, itemsFromCompletedWords, unitsOfCourse } from '../data/courses/catalog'
 import type { CourseId, CourseItem } from '../data/courses/types'
+import { itemsForCompletedPasswort } from '../data/courses/a1-path/passwort-l1-seed'
+import { SPELL_STARTER } from '../data/courses/a1-path/spell-starter'
 import { spellable, type SpellQ } from './spell-dictation'
 import { buildCloze, buildSentenceTiles, tokenizeSentence, type PracticeSentence } from './practice-games'
 import { shuffle, transcribed } from './exercises'
+
+const PLACEHOLDER = '（笔记短语）'
+
+function hasRealZh(it: CourseItem): boolean {
+  if (!it.zh || it.zh === PLACEHOLDER) return false
+  if (it.sentenceZh === PLACEHOLDER) return false
+  return true
+}
+
+/**
+ * 课程路径四个基本功节点（字母听写/连线/翻译/句子补齐）的题池来源。
+ * 生成的走遍德国单元 items 为空，故对已完成的 pd-* 小节并入本地第 1 课种子词句，
+ * 再叠加嵌入 items（生活主题词等）。过滤掉占位中文「（笔记短语）」。
+ */
+function courseDrillItems(completedUnitIds: string[], courseId?: CourseId): CourseItem[] {
+  const embedded = itemsFromCompletedWords(completedUnitIds, courseId)
+  const seed = itemsForCompletedPasswort(completedUnitIds)
+  const merged = [...seed, ...embedded]
+  const seen = new Set<string>()
+  return merged.filter((it) => {
+    if (!hasRealZh(it) || seen.has(it.id)) return false
+    seen.add(it.id)
+    return true
+  })
+}
 
 export function completedWordsItems(
   completedUnitIds: string[],
@@ -26,7 +53,8 @@ export function spellPoolFromCourse(
   completedUnitIds: string[],
   courseId?: CourseId,
 ): SpellQ[] {
-  return completedWordsItems(completedUnitIds, courseId)
+  // 字母听写在路径最前，首次到访无已完成课，故始终并入起步词池。
+  return [...SPELL_STARTER, ...courseDrillItems(completedUnitIds, courseId)]
     .map((it) => spellable({ german: it.german, zh: it.zh }))
     .filter((q): q is SpellQ => q !== null)
 }
@@ -35,7 +63,7 @@ export function matchPairsFromCourse(
   completedUnitIds: string[],
   courseId?: CourseId,
 ): { id: string; german: string; zh: string }[] {
-  return completedWordsItems(completedUnitIds, courseId).map((it) => ({
+  return courseDrillItems(completedUnitIds, courseId).map((it) => ({
     id: it.id,
     german: it.german,
     zh: it.zh,
@@ -48,7 +76,7 @@ export function sentencePoolFromCourse(
   courseId?: CourseId,
 ): PracticeSentence[] {
   const out: PracticeSentence[] = []
-  for (const it of completedWordsItems(completedUnitIds, courseId)) {
+  for (const it of courseDrillItems(completedUnitIds, courseId)) {
     if (tokenizeSentence(it.sentenceDe).length < 2) continue
     out.push({ de: it.sentenceDe, zh: it.sentenceZh })
   }
@@ -64,9 +92,8 @@ export function buildCourseSentenceDrills(
   limit = 8,
   courseId?: CourseId,
 ): CourseSentenceDrill[] {
-  const items = completedWordsItems(completedUnitIds, courseId)
   const drills: CourseSentenceDrill[] = []
-  for (const it of items) {
+  for (const it of courseDrillItems(completedUnitIds, courseId)) {
     const sentence: PracticeSentence = { de: it.sentenceDe, zh: it.sentenceZh }
     const cloze = buildCloze(it.sentenceDe, it.german)
     if (
@@ -131,7 +158,7 @@ export function buildCourseTranslateDrills(
   limit = 8,
   courseId?: CourseId,
 ): CourseTranslateDrill[] {
-  const items = completedWordsItems(completedUnitIds, courseId)
+  const items = courseDrillItems(completedUnitIds, courseId)
   if (items.length === 0) return []
   const drills: CourseTranslateDrill[] = []
   const shuffled = shuffle([...items])

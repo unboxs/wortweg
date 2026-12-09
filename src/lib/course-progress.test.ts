@@ -46,15 +46,16 @@ function completeWords(unitId: string, now = Date.now()) {
 describe('course sequential unlock (15 mixed units)', () => {
   it('unlocks only the first unit initially; completed stay replayable', () => {
     const s = emptyProgress()
-    expect(isUnitUnlocked(s, 'pd-a1-l1-1')).toBe(true)
+    expect(isUnitUnlocked(s, 'a1-skill-spell')).toBe(true)
+    expect(isUnitUnlocked(s, 'pd-a1-l1-1')).toBe(false)
     expect(isUnitUnlocked(s, 'pd-a1-l1-2')).toBe(false)
-    expect(isUnitUnlocked(s, 'pd-a1-l1-3')).toBe(false)
-    expect(currentUnitId(s)).toBe('pd-a1-l1-1')
+    expect(currentUnitId(s)).toBe('a1-skill-spell')
   })
 
   it('treats early Passwort completions and advances current unit', () => {
     let s = emptyProgress()
     for (const id of [
+      'a1-skill-spell',
       'pd-a1-l1-1',
       'pd-a1-l1-2',
       'pd-a1-l1-3',
@@ -68,18 +69,22 @@ describe('course sequential unlock (15 mixed units)', () => {
       }
       s = completeUnit(s, id, 1000)
     }
+    expect(isUnitCompleted(s, 'a1-skill-spell')).toBe(true)
     expect(isUnitCompleted(s, 'pd-a1-l1-1')).toBe(true)
     expect(isUnitCompleted(s, 'pd-a1-l1-6')).toBe(true)
     expect(currentUnitId(s)).toBe('pd-a1-l1-7')
     expect(isUnitUnlocked(s, 'pd-a1-l1-7')).toBe(true)
     expect(isUnitUnlocked(s, 'pd-a1-l1-3')).toBe(true)
-    expect(isUnitUnlocked(s, 'a1-skill-spell')).toBe(false)
+    expect(isUnitUnlocked(s, 'a1-skill-spell')).toBe(true)
     expect(homePrimaryCta(s, 1000).kind).toBe('continue')
     expect(homePrimaryCta(s, 1000)).toMatchObject({ unitId: 'pd-a1-l1-7' })
   })
 
   it('unlocks unit N only after every earlier unit is complete', () => {
     let s = emptyProgress()
+    s = completeUnit(s, 'a1-skill-spell', 500)
+    expect(isUnitUnlocked(s, 'pd-a1-l1-1')).toBe(true)
+    expect(isUnitUnlocked(s, 'pd-a1-l1-2')).toBe(false)
     s = completeUnit(s, 'pd-a1-l1-1', 1_000)
     expect(isUnitUnlocked(s, 'pd-a1-l1-2')).toBe(true)
     expect(isUnitUnlocked(s, 'pd-a1-l1-3')).toBe(false)
@@ -154,6 +159,7 @@ describe('home CTA priority', () => {
 
   it('saves and restores words in-progress, clears on complete', () => {
     let s = emptyProgress()
+    s = completeUnit(s, 'a1-skill-spell', 50)
     s = saveWordsInProgress(s, {
       unitId: 'pd-a1-l1-1',
       step: 'teach',
@@ -183,7 +189,8 @@ describe('home CTA priority', () => {
     expect(A1_UNITS).toHaveLength(209)
     expect(A1_COURSE.units).toEqual(A1_UNITS.map((u) => u.id))
     expect(A1_UNITS.map((u) => u.kind).filter((k) => k === 'words')).toHaveLength(196)
-    expect(A1_UNITS[0].id).toBe('pd-a1-l1-1')
+    expect(A1_UNITS[0].id).toBe('a1-skill-spell')
+    expect(A1_UNITS[1].id).toBe('pd-a1-l1-1')
     expect(A1_COURSE.units).toContain('pd-a1-l1-3')
     expect(A1_COURSE.units).toContain('a1-01-greetings')
   })
