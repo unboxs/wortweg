@@ -49,6 +49,13 @@ import { decideTeachAutoplay } from '../lib/teach-autoplay'
 import { courseTeachAutoplayText } from '../lib/course-listen-ui'
 import { courseRunStars } from '../lib/course-stars'
 import { courseCorrectDelayMs, courseVerdictCta } from '../lib/course-verdict'
+import {
+  classifyDrillKey,
+  isTextInputTarget,
+  judgeTypedEnter,
+  shouldAutofocusDrillInput,
+  typedAnswerMatches,
+} from '../lib/drill-shortcuts'
 import { courseTeachSwipeHint } from '../lib/teach-swipe-hint'
 import {
   WRONG_ERROR_BOOK,
@@ -84,6 +91,92 @@ function highlightGerman(sentence: string, target: string) {
       {sentence.slice(i + needle.length)}
     </>
   )
+}
+
+
+/**
+ * COM-30: shared live-match + desktop keyboard wiring for course typed write/cloze.
+ * Declared before any early return so hook order stays stable.
+ */
+function useCourseTypedKeys(opts: {
+  resetKey: string
+  enabled: boolean
+  answer: string
+  typed: string
+  status: 'idle' | 'correct' | 'wrong'
+  onCorrectNow: () => void
+  onWrong: () => void
+  onContinue: () => void
+  onReplay: () => void
+}) {
+  const inputRef = useRef<HTMLInputElement | null>(null)
+  const lockRef = useRef(false)
+  const latest = useRef(opts)
+  latest.current = opts
+
+  useEffect(() => {
+    lockRef.current = false
+    if (latest.current.enabled && shouldAutofocusDrillInput()) inputRef.current?.focus()
+  }, [opts.resetKey])
+
+  const correctNow = () => {
+    if (lockRef.current) return
+    lockRef.current = true
+    latest.current.onCorrectNow()
+  }
+
+  const onChange = (value: string, setTyped: (v: string) => void) => {
+    setTyped(value)
+    const o = latest.current
+    if (!o.enabled || o.status !== 'idle' || lockRef.current) return
+    if (typedAnswerMatches(value, o.answer)) correctNow()
+  }
+
+  const handle = (e: KeyboardEvent, inTextInput: boolean) => {
+    const o = latest.current
+    const action = classifyDrillKey(e, { inTextInput, allowUnknown: false, allowMcDigits: false })
+    if (action === 'replay') {
+      e.preventDefault()
+      o.onReplay()
+      return
+    }
+    if (action !== 'enter') return
+    if (o.status === 'wrong') {
+      e.preventDefault()
+      o.onContinue()
+      return
+    }
+    if (!o.enabled || o.status !== 'idle' || !inTextInput) return
+    const verdict = judgeTypedEnter({
+      typed: o.typed,
+      answer: o.answer,
+      wrongShowing: false,
+      isComposing: e.isComposing,
+    })
+    if (verdict === 'advance') {
+      e.preventDefault()
+      correctNow()
+    } else if (verdict === 'wrong') {
+      e.preventDefault()
+      o.onWrong()
+    }
+  }
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (isTextInputTarget(e.target)) return
+      handle(e, false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
+  return {
+    inputRef,
+    onChange,
+    onKeyDown: (e: { nativeEvent: KeyboardEvent }) => handle(e.nativeEvent, true),
+  }
 }
 
 export default function CoursePlayer() {
@@ -271,6 +364,24 @@ function CourseTranslateActivity({
   const advanceTimer = useRef<number | null>(null)
   const recordStudy = useStore((s) => s.recordStudy)
   const { speak, stop } = useSpeech()
+  const typedDrill = drills[index] as CourseTranslateDrill | undefined
+  const typedActions = useRef({
+    correct: () => {},
+    wrong: () => {},
+    cont: () => {},
+    replay: () => {},
+  })
+  const typedKeys = useCourseTypedKeys({
+    resetKey: `translate:${index}`,
+    enabled: typedDrill?.kind === 'write',
+    answer: typedDrill && typedDrill.kind === 'write' ? typedDrill.answer : '',
+    typed,
+    status,
+    onCorrectNow: () => typedActions.current.correct(),
+    onWrong: () => typedActions.current.wrong(),
+    onContinue: () => typedActions.current.cont(),
+    onReplay: () => typedActions.current.replay(),
+  })
 
   useEffect(() => {
     setTyped('')
@@ -325,6 +436,24 @@ function CourseTranslateActivity({
     if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
     advanceTimer.current = window.setTimeout(() => advanceIdle(), courseCorrectDelayMs())
   }
+  /** COM-30: typed write/cloze correct → next immediately (no success delay). Same scoring as markCorrect. */
+  const markCorrectNow = () => {
+    recordStudy(1)
+    if (advanceTimer.current) {
+      window.clearTimeout(advanceTimer.current)
+      advanceTimer.current = null
+    }
+    advanceIdle()
+  }
+
+  typedActions.current = {
+    correct: markCorrectNow,
+    wrong: markWrong,
+    cont: () => advanceIdle(),
+    replay: () => {
+      if (current.kind === 'write') void speak(current.sentence.de)
+    },
+  }
 
   return (
     <div className="duo-lesson-shell p-safe bg-[var(--duo-bg)]">
@@ -347,19 +476,17 @@ function CourseTranslateActivity({
                 }`}
                 lang="de"
                 autoCapitalize="off"
+                ref={typedKeys.inputRef}
                 value={typed}
                 disabled={status !== 'idle'}
-                onChange={(e) => setTyped(e.target.value)}
+                autoComplete="off"
+                enterKeyHint="done"
+                onChange={(e) => typedKeys.onChange(e.target.value, setTyped)}
+                onKeyDown={(e) => typedKeys.onKeyDown(e)}
               />
-              {status === 'idle' && (
-                <button
-                  type="button"
-                  className="btn btn-gold mt-3 w-full"
-                  onClick={() => (transcribed(typed, current.answer) ? markCorrect() : markWrong())}
-                >
-                  提交
-                </button>
-              )}
+              <p className="shortcut-hint mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-500" aria-hidden>
+                输入正确即下一词 · Enter 判断 · Alt+R 重播
+              </p>
             </>
           )}
           {current.kind === 'read' && (
@@ -444,6 +571,24 @@ function CourseSentenceActivity({
   const advanceTimer = useRef<number | null>(null)
   const recordStudy = useStore((s) => s.recordStudy)
   const { speak, stop } = useSpeech()
+  const clozeDrill = drills[index] as CourseSentenceDrill | undefined
+  const typedActions = useRef({
+    correct: () => {},
+    wrong: () => {},
+    cont: () => {},
+    replay: () => {},
+  })
+  const typedKeys = useCourseTypedKeys({
+    resetKey: `sentence:${index}`,
+    enabled: clozeDrill?.kind === 'cloze',
+    answer: clozeDrill && clozeDrill.kind === 'cloze' ? clozeDrill.answer : '',
+    typed,
+    status,
+    onCorrectNow: () => typedActions.current.correct(),
+    onWrong: () => typedActions.current.wrong(),
+    onContinue: () => typedActions.current.cont(),
+    onReplay: () => typedActions.current.replay(),
+  })
 
   useEffect(() => {
     setTyped('')
@@ -498,6 +643,24 @@ function CourseSentenceActivity({
     if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
     advanceTimer.current = window.setTimeout(() => advanceIdle(), courseCorrectDelayMs())
   }
+  /** COM-30: typed write/cloze correct → next immediately (no success delay). Same scoring as markCorrect. */
+  const markCorrectNow = () => {
+    recordStudy(1)
+    if (advanceTimer.current) {
+      window.clearTimeout(advanceTimer.current)
+      advanceTimer.current = null
+    }
+    advanceIdle()
+  }
+
+  typedActions.current = {
+    correct: markCorrectNow,
+    wrong: markWrong,
+    cont: () => advanceIdle(),
+    replay: () => {
+      if (current.sentence?.de) void speak(current.sentence.de)
+    },
+  }
 
   return (
     <div className="duo-lesson-shell p-safe bg-[var(--duo-bg)]">
@@ -520,19 +683,17 @@ function CourseSentenceActivity({
                 }`}
                 lang="de"
                 autoCapitalize="off"
+                ref={typedKeys.inputRef}
                 value={typed}
                 disabled={status !== 'idle'}
-                onChange={(e) => setTyped(e.target.value)}
+                autoComplete="off"
+                enterKeyHint="done"
+                onChange={(e) => typedKeys.onChange(e.target.value, setTyped)}
+                onKeyDown={(e) => typedKeys.onKeyDown(e)}
               />
-              {status === 'idle' && (
-                <button
-                  type="button"
-                  className="btn btn-gold mt-3 w-full"
-                  onClick={() => (gradeCloze(typed, current.answer) ? markCorrect() : markWrong())}
-                >
-                  提交
-                </button>
-              )}
+              <p className="shortcut-hint mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-500" aria-hidden>
+                输入正确即下一词 · Enter 判断 · Alt+R 重播
+              </p>
             </>
           )}
           {current.kind === 'tiles' && (
@@ -1235,6 +1396,23 @@ function PracticePane({
   const missRef = useRef<Set<string>>(new Set())
   const advanceTimer = useRef<number | null>(null)
   const finishedRef = useRef(false)
+  const typedActions = useRef({
+    correct: () => {},
+    wrong: () => {},
+    cont: () => {},
+    replay: () => {},
+  })
+  const typedKeys = useCourseTypedKeys({
+    resetKey: `practice:${index}:${current?.itemId ?? ''}`,
+    enabled: current?.kind === 'write' || current?.kind === 'cloze',
+    answer: current && (current.kind === 'write' || current.kind === 'cloze') ? current.answer : '',
+    typed,
+    status,
+    onCorrectNow: () => typedActions.current.correct(),
+    onWrong: () => typedActions.current.wrong(),
+    onContinue: () => typedActions.current.cont(),
+    onReplay: () => typedActions.current.replay(),
+  })
 
   useEffect(() => {
     setTyped('')
@@ -1298,6 +1476,27 @@ function PracticePane({
     recordStudy(1)
     if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
     advanceTimer.current = window.setTimeout(() => advanceIdle(), courseCorrectDelayMs())
+  }
+  /** COM-30: typed write/cloze correct → next immediately (no success delay). Same scoring as markCorrect. */
+  const markCorrectNow = () => {
+    recordStudy(1)
+    if (advanceTimer.current) {
+      window.clearTimeout(advanceTimer.current)
+      advanceTimer.current = null
+    }
+    advanceIdle()
+  }
+
+  typedActions.current = {
+    correct: markCorrectNow,
+    wrong: markWrong,
+    cont: () => advanceIdle(),
+    replay: () => {
+      if (current.kind === 'write' || current.kind === 'cloze') {
+        const de = current.sentence?.de
+        if (de) void playText(de, 'normal')
+      }
+    },
   }
 
   /** Reset verdict to idle in the same update as the next item (or finish). */
@@ -1486,29 +1685,18 @@ function PracticePane({
               autoCapitalize="off"
               autoCorrect="off"
               spellCheck={false}
+              ref={typedKeys.inputRef}
               value={typed}
               disabled={status !== 'idle'}
-              onChange={(e) => setTyped(e.target.value)}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' && status === 'idle' && !e.nativeEvent.isComposing) {
-                  if (transcribed(typed, current.answer)) markCorrect()
-                  else markWrong()
-                }
-              }}
+              autoComplete="off"
+              enterKeyHint="done"
+              onChange={(e) => typedKeys.onChange(e.target.value, setTyped)}
+              onKeyDown={(e) => typedKeys.onKeyDown(e)}
               placeholder="写下德语…"
             />
-            {status === 'idle' && (
-              <button
-                type="button"
-                className="btn btn-gold mt-3 w-full"
-                onClick={() => {
-                  if (transcribed(typed, current.answer)) markCorrect()
-                  else markWrong()
-                }}
-              >
-                提交
-              </button>
-            )}
+            <p className="shortcut-hint mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-500" aria-hidden>
+                输入正确即下一词 · Enter 判断 · Alt+R 重播
+            </p>
           </>
         )}
 
@@ -1526,29 +1714,18 @@ function PracticePane({
               autoCapitalize="off"
               autoCorrect="off"
               spellCheck={false}
+              ref={typedKeys.inputRef}
               value={typed}
               disabled={status !== 'idle'}
-              onChange={(e) => setTyped(e.target.value)}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' && status === 'idle' && !e.nativeEvent.isComposing) {
-                  if (gradeCloze(typed, current.answer)) markCorrect()
-                  else markWrong()
-                }
-              }}
+              autoComplete="off"
+              enterKeyHint="done"
+              onChange={(e) => typedKeys.onChange(e.target.value, setTyped)}
+              onKeyDown={(e) => typedKeys.onKeyDown(e)}
               placeholder="填入空缺…"
             />
-            {status === 'idle' && (
-              <button
-                type="button"
-                className="btn btn-gold mt-3 w-full"
-                onClick={() => {
-                  if (gradeCloze(typed, current.answer)) markCorrect()
-                  else markWrong()
-                }}
-              >
-                提交
-              </button>
-            )}
+            <p className="shortcut-hint mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-500" aria-hidden>
+                输入正确即下一词 · Enter 判断 · Alt+R 重播
+            </p>
           </>
         )}
 

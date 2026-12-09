@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { BookA, Check, Library, PlusCircle, Volume2, X } from 'lucide-react'
 import { BANK } from '../data/bank'
@@ -31,6 +31,13 @@ import {
   type LearnPhase,
 } from '../lib/bank-vocab-learn'
 import { primeMobileTtsAudio, unlockMobileSpeech } from '../lib/tts'
+import {
+  classifyDrillKey,
+  isTextInputTarget,
+  judgeTypedEnter,
+  shouldAutofocusDrillInput,
+  typedAnswerMatches,
+} from '../lib/drill-shortcuts'
 
 type View = 'home' | 'learn' | 'summary' | 'test' | 'learned'
 
@@ -240,6 +247,17 @@ export default function BankVocabPanel() {
     setStepIdx((i) => i + 1)
   }
 
+  /**
+   * 测试里点「这个不会，记录」：本轮 学会 → 不会；不标学过。
+   * 退出测试回到「过滤结果」时，还不会列表会包含它。
+   */
+  const recordTestDontKnow = (step: BankRoundStep) => {
+    if (step.kind === 'match') return
+    const w = step.word
+    setKnownWords((prev) => prev.filter((k) => k.key !== w.key))
+    setUnknownWords((prev) => (prev.some((k) => k.key === w.key) ? prev : [...prev, w]))
+  }
+
   const learnedEntries = useMemo(() => {
     const out: BankWordRef[] = []
     for (const cat of BANK) {
@@ -387,6 +405,8 @@ export default function BankVocabPanel() {
           </span>
         </div>
         <LearnCard
+          key={`${phase}:${cardIdx}:${word.key}`}
+          cardKey={`${phase}:${cardIdx}:${word.key}`}
           word={word}
           phaseLabel={phaseChip(phase)}
           progressLabel={`${cardIdx + 1} / ${queue.length} · ${categoryName}`}
@@ -536,11 +556,15 @@ export default function BankVocabPanel() {
           play={play}
           onCorrect={() => {
             onStepCorrect(step)
-            window.setTimeout(advanceTest, 650)
+            advanceTest()
           }}
           onWrongContinue={advanceTest}
           onMatchComplete={(ok) => {
             if (ok) onStepCorrect(step)
+            advanceTest()
+          }}
+          onDontKnow={() => {
+            recordTestDontKnow(step)
             advanceTest()
           }}
         />
@@ -595,8 +619,21 @@ export default function BankVocabPanel() {
   )
 }
 
+const LEARN_HINT = '打对即下一词 · Enter 判断 · Alt+R 重播 · Alt+U 这个不会，记录'
+const TEST_TYPED_HINT = '输入正确即下一词 · Enter 判断 · Alt+R 重播 · Alt+U 这个不会，记录'
+const TEST_MC_HINT = '1–4 选答案 · 答错后 Enter 继续 · Alt+R 重播 · Alt+U 这个不会，记录'
+
+function DesktopShortcutHint({ text }: { text: string }) {
+  return (
+    <p className="shortcut-hint mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-500" aria-hidden>
+      {text}
+    </p>
+  )
+}
+
 function LearnCard({
   word,
+  cardKey,
   phaseLabel,
   progressLabel,
   play,
@@ -604,16 +641,81 @@ function LearnCard({
   onUnknown,
 }: {
   word: BankWordRef
+  cardKey: string
   phaseLabel: string
   progressLabel: string
   play: (text: string, rate?: number) => void
   onKnown: () => void
   onUnknown: () => void
 }) {
+  const [typed, setTyped] = useState('')
+  const [mismatch, setMismatch] = useState(false)
+  const inputRef = useRef<HTMLInputElement | null>(null)
+  const doneRef = useRef(false)
+
   useEffect(() => {
+    doneRef.current = false
+    setTyped('')
+    setMismatch(false)
     play(word.german)
+    if (shouldAutofocusDrillInput()) inputRef.current?.focus()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [word.german])
+  }, [cardKey])
+
+  const finish = (known: boolean) => {
+    if (doneRef.current) return
+    doneRef.current = true
+    if (known) onKnown()
+    else onUnknown()
+  }
+
+  // Live match: only a full match advances; prefixes never count as wrong.
+  const onTypedChange = (value: string) => {
+    if (doneRef.current) return
+    setTyped(value)
+    setMismatch(false)
+    if (typedAnswerMatches(value, word.german)) finish(true)
+  }
+
+  const handleKey = (e: KeyboardEvent | ReactKeyboardEvent<HTMLInputElement>, inTextInput: boolean) => {
+    const action = classifyDrillKey(e, { inTextInput, allowUnknown: true, allowMcDigits: false })
+    if (action === 'replay') {
+      e.preventDefault()
+      play(word.german)
+      return
+    }
+    if (action === 'unknown') {
+      e.preventDefault()
+      finish(false)
+      return
+    }
+    if (action === 'enter' && inTextInput) {
+      const verdict = judgeTypedEnter({
+        typed,
+        answer: word.german,
+        wrongShowing: false,
+        isComposing: Boolean((e as { isComposing?: boolean }).isComposing || (e as KeyboardEvent).isComposing),
+      })
+      if (verdict === 'advance') {
+        e.preventDefault()
+        finish(true)
+      } else if (verdict === 'wrong') {
+        e.preventDefault()
+        // Learn pass: do not mark 不认识 automatically; let the learner retry.
+        setMismatch(true)
+      }
+    }
+  }
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (isTextInputTarget(e.target)) return
+      handleKey(e, false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cardKey, typed])
 
   return (
     <div className="card flex flex-col p-5">
@@ -631,14 +733,35 @@ function LearnCard({
       <button type="button" className="btn btn-gold mt-5 min-h-12 w-full" onClick={() => play(word.german)}>
         <Volume2 size={16} /> 听单词
       </button>
-      <div className="mt-4 grid grid-cols-2 gap-2">
-        <button type="button" className="btn btn-gold min-h-12 w-full" onClick={onKnown}>
-          认识
-        </button>
-        <button type="button" className="btn btn-ghost min-h-12 w-full" onClick={onUnknown}>
-          不认识
-        </button>
-      </div>
+      <label className="mt-4 block text-sm font-semibold text-zinc-600 dark:text-zinc-300" htmlFor={`learn-type-${word.key}`}>
+        照着上面的德语打一遍
+      </label>
+      <input
+        id={`learn-type-${word.key}`}
+        ref={inputRef}
+        className={`mt-2 w-full rounded-xl border bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:bg-zinc-900 ${
+          mismatch ? 'border-red-400 dark:border-red-500/60' : 'border-zinc-200 dark:border-white/10'
+        }`}
+        lang="de"
+        autoCapitalize="off"
+        autoCorrect="off"
+        spellCheck={false}
+        autoComplete="off"
+        enterKeyHint="done"
+        value={typed}
+        onChange={(e) => onTypedChange(e.target.value)}
+        onKeyDown={(e) => handleKey(e, true)}
+        placeholder="打出这个德语词"
+      />
+      {mismatch ? (
+        <p role="alert" className="mt-2 text-sm font-medium text-red-600 dark:text-red-300">
+          还没对上。对照上面的德语再打一次；不会可以点「这个不会，记录」。
+        </p>
+      ) : null}
+      <button type="button" className="btn btn-ghost mt-4 min-h-12 w-full" onClick={() => finish(false)}>
+        这个不会，记录
+      </button>
+      <DesktopShortcutHint text={LEARN_HINT} />
     </div>
   )
 }
@@ -650,12 +773,15 @@ function BankRoundStepView({
   onCorrect,
   onWrongContinue,
   onMatchComplete,
+  onDontKnow,
 }: {
   step: BankRoundStep
   play: (text: string, rate?: number) => void
   onCorrect: () => void
   onWrongContinue: () => void
   onMatchComplete: (ok: boolean) => void
+  /** 「这个不会，记录」：记为本轮不会并立即下一题 */
+  onDontKnow: () => void
 }) {
   const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
   const [typed, setTyped] = useState('')
@@ -665,23 +791,127 @@ function BankRoundStepView({
   const stepKey =
     step.kind === 'match' ? `match:${step.pairs.map((p) => p.id).join('|')}` : `${step.kind}:${step.word.key}`
 
+  const inputRef = useRef<HTMLInputElement | null>(null)
+  const doneRef = useRef(false)
+  const statusRef = useRef(status)
+  statusRef.current = status
+
   useEffect(() => {
     setStatus('idle')
     setTyped('')
     setChosen(null)
     setShake(false)
+    doneRef.current = false
+    if (step.kind !== 'match' && step.kind !== 'translate-mc' && shouldAutofocusDrillInput()) {
+      inputRef.current?.focus()
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stepKey])
 
-  if (step.kind === 'match') {
-    return <InlineMatchStep pairs={step.pairs} onDone={() => onMatchComplete(true)} />
+  const typedAnswer =
+    step.kind === 'cloze' ? step.answer : step.kind === 'translate-write' || step.kind === 'dictation' ? step.answerDe : ''
+
+  const succeed = () => {
+    if (doneRef.current) return
+    doneRef.current = true
+    setStatus('correct')
+    onCorrect()
   }
 
   const markWrong = () => {
+    if (doneRef.current) return
     setStatus('wrong')
     setShake(true)
     window.setTimeout(() => setShake(false), 420)
     if (step.kind === 'dictation') play(step.speakText, 1.35)
-    else play(step.word.german, 1.35)
+    else if (step.kind !== 'match') play(step.word.german, 1.35)
+  }
+
+  const onTypedChange = (value: string) => {
+    if (doneRef.current || statusRef.current !== 'idle') return
+    setTyped(value)
+    if (typedAnswer && typedAnswerMatches(value, typedAnswer)) succeed()
+  }
+
+  const chooseMc = (zh: string) => {
+    if (step.kind !== 'translate-mc' || statusRef.current !== 'idle' || doneRef.current) return
+    setChosen(zh)
+    if (zh === step.answerZh) succeed()
+    else markWrong()
+  }
+
+  const dontKnow = () => {
+    if (doneRef.current) return
+    doneRef.current = true
+    onDontKnow()
+  }
+
+  const replayAudio = () => {
+    if (step.kind === 'dictation') play(step.speakText)
+    else if (step.kind !== 'match') play(step.word.german)
+  }
+
+  const handleKey = (e: KeyboardEvent, inTextInput: boolean) => {
+    const action = classifyDrillKey(e, {
+      inTextInput,
+      allowUnknown: true,
+      allowMcDigits: step.kind === 'translate-mc',
+    })
+    if (action === 'replay') {
+      e.preventDefault()
+      replayAudio()
+      return
+    }
+    if (action === 'unknown') {
+      e.preventDefault()
+      dontKnow()
+      return
+    }
+    if (action.startsWith('mc-') && step.kind === 'translate-mc') {
+      const idx = Number(action.slice(3)) - 1
+      const opt = step.optionsZh[idx]
+      if (opt !== undefined) {
+        e.preventDefault()
+        chooseMc(opt)
+      }
+      return
+    }
+    if (action === 'enter') {
+      if (statusRef.current === 'wrong') {
+        e.preventDefault()
+        onWrongContinue()
+        return
+      }
+      if (!inTextInput || !typedAnswer) return
+      const verdict = judgeTypedEnter({
+        typed,
+        answer: typedAnswer,
+        wrongShowing: false,
+        isComposing: e.isComposing,
+      })
+      if (verdict === 'advance') {
+        e.preventDefault()
+        succeed()
+      } else if (verdict === 'wrong') {
+        e.preventDefault()
+        markWrong()
+      }
+    }
+  }
+
+  useEffect(() => {
+    if (step.kind === 'match') return
+    const onKey = (e: KeyboardEvent) => {
+      if (isTextInputTarget(e.target)) return
+      handleKey(e, false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stepKey, typed, status])
+
+  if (step.kind === 'match') {
+    return <InlineMatchStep pairs={step.pairs} onDone={() => onMatchComplete(true)} />
   }
 
   const title =
@@ -717,14 +947,11 @@ function BankRoundStepView({
                   type="button"
                   disabled={status !== 'idle'}
                   className={cls}
-                  onClick={() => {
-                    setChosen(zh)
-                    if (zh === step.answerZh) {
-                      setStatus('correct')
-                      onCorrect()
-                    } else markWrong()
-                  }}
+                  onClick={() => chooseMc(zh)}
                 >
+                  <span className="shortcut-hint mr-2 inline-block min-w-5 rounded border border-zinc-300 px-1 text-center text-xs text-zinc-400 dark:border-white/20">
+                    {step.optionsZh.indexOf(zh) + 1}
+                  </span>
                   {zh}
                 </button>
               )
@@ -744,25 +971,15 @@ function BankRoundStepView({
             autoCapitalize="off"
             autoCorrect="off"
             spellCheck={false}
+            ref={inputRef}
             value={typed}
             disabled={status !== 'idle'}
-            onChange={(e) => setTyped(e.target.value)}
+            autoComplete="off"
+            enterKeyHint="done"
+            onChange={(e) => onTypedChange(e.target.value)}
+            onKeyDown={(e) => handleKey(e.nativeEvent, true)}
             placeholder="写出德语…"
           />
-          {status === 'idle' && (
-            <button
-              type="button"
-              className="btn btn-gold mt-3 min-h-12 w-full"
-              onClick={() => {
-                if (transcribed(typed, step.answerDe)) {
-                  setStatus('correct')
-                  onCorrect()
-                } else markWrong()
-              }}
-            >
-              提交
-            </button>
-          )}
         </>
       )}
 
@@ -780,25 +997,15 @@ function BankRoundStepView({
             autoCapitalize="off"
             autoCorrect="off"
             spellCheck={false}
+            ref={inputRef}
             value={typed}
             disabled={status !== 'idle'}
-            onChange={(e) => setTyped(e.target.value)}
+            autoComplete="off"
+            enterKeyHint="done"
+            onChange={(e) => onTypedChange(e.target.value)}
+            onKeyDown={(e) => handleKey(e.nativeEvent, true)}
             placeholder="填入空缺…"
           />
-          {status === 'idle' && (
-            <button
-              type="button"
-              className="btn btn-gold mt-3 min-h-12 w-full"
-              onClick={() => {
-                if (gradeCloze(typed, step.answer) || transcribed(typed, step.answer)) {
-                  setStatus('correct')
-                  onCorrect()
-                } else markWrong()
-              }}
-            >
-              提交
-            </button>
-          )}
         </>
       )}
 
@@ -817,25 +1024,15 @@ function BankRoundStepView({
             autoCapitalize="off"
             autoCorrect="off"
             spellCheck={false}
+            ref={inputRef}
             value={typed}
             disabled={status !== 'idle'}
-            onChange={(e) => setTyped(e.target.value)}
+            autoComplete="off"
+            enterKeyHint="done"
+            onChange={(e) => onTypedChange(e.target.value)}
+            onKeyDown={(e) => handleKey(e.nativeEvent, true)}
             placeholder="默写德语…"
           />
-          {status === 'idle' && (
-            <button
-              type="button"
-              className="btn btn-gold mt-3 min-h-12 w-full"
-              onClick={() => {
-                if (transcribed(typed, step.answerDe)) {
-                  setStatus('correct')
-                  onCorrect()
-                } else markWrong()
-              }}
-            >
-              提交
-            </button>
-          )}
         </>
       )}
 
@@ -852,7 +1049,10 @@ function BankRoundStepView({
           </button>
         </div>
       )}
-      {status === 'correct' && <p className="mt-4 font-semibold text-[#58cc02]">太棒了！</p>}
+      <button type="button" className="btn btn-ghost mt-4 min-h-12 w-full" onClick={dontKnow}>
+        这个不会，记录
+      </button>
+      <DesktopShortcutHint text={step.kind === 'translate-mc' ? TEST_MC_HINT : TEST_TYPED_HINT} />
     </div>
   )
 }
