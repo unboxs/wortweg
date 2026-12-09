@@ -1,0 +1,230 @@
+{
+  "lessonId": "a2-l15-1",
+  "unitId": "pd-a2-l15-1",
+  "items": [
+    {
+      "id": "pd-a2-l15-1-v1",
+      "german": "der Staat",
+      "zh": "国，国家",
+      "sentenceDe": "der Staat",
+      "sentenceZh": "国，国家",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-1-v2",
+      "german": "die Völkerverständigung",
+      "zh": "民族谅解",
+      "sentenceDe": "die Völkerverständigung",
+      "sentenceZh": "民族谅解",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-1-p1",
+      "german": "Staat",
+      "zh": "和 Land 的区别",
+      "sentenceDe": "Staat",
+      "sentenceZh": "和 Land 的区别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p2",
+      "german": "Land",
+      "zh": "更侧重于地理上的国家概念",
+      "sentenceDe": "Land",
+      "sentenceZh": "更侧重于地理上的国家概念",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p3",
+      "german": "den Wienern",
+      "zh": "第三格 = für die Wiener",
+      "sentenceDe": "den Wienern",
+      "sentenceZh": "第三格 = für die Wiener",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-v3",
+      "german": "belagern",
+      "zh": "包围",
+      "sentenceDe": "belagern",
+      "sentenceZh": "包围",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l15-1-v4",
+      "german": "liefern",
+      "zh": "提供",
+      "sentenceDe": "liefern",
+      "sentenceZh": "提供",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l15-1-v5",
+      "german": "der Lieferant",
+      "zh": "供应商，卖方",
+      "sentenceDe": "der Lieferant",
+      "sentenceZh": "供应商，卖方",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-1-p4",
+      "german": "Eine der wichtigsten kulturellen Einrichtungen der Stadt steht seit 1869 in der Ringstraße: die Wiener Staatsoper, eine der ersten Opernadressen der Welt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Eine der wichtigsten kulturellen Einrichtungen der Stadt steht seit 1869 in der Ringstraße: die Wiener Staatsoper, eine der ersten Opernadressen der Welt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p5",
+      "german": "eine/eines/einer der …",
+      "zh": "什么之一",
+      "sentenceDe": "eine/eines/einer der …",
+      "sentenceZh": "什么之一",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p6",
+      "german": "Aus Bühne und Parkett wird für eine Nacht ein großer Tanzboden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aus Bühne und Parkett wird für eine Nacht ein großer Tanzboden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p7",
+      "german": "hier befinden sich unter anderem ein Konferenzzentrum, die Nationalbibliothek, verschiedene Museen und Sammlungen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "hier befinden sich unter anderem ein Konferenzzentrum, die Nationalbibliothek, verschiedene Museen und Sammlungen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p8",
+      "german": "unter anderem",
+      "zh": "(缩略形式 u.a.) 除此以外",
+      "sentenceDe": "unter anderem",
+      "sentenceZh": "(缩略形式 u.a.) 除此以外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p9",
+      "german": "Er erzählt u.a. über sein Leben in Wien.",
+      "zh": "除此以外他还介绍了关于自己在维也纳的生活。",
+      "sentenceDe": "Er erzählt u.a. über sein Leben in Wien.",
+      "sentenceZh": "除此以外他还介绍了关于自己在维也纳的生活。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p10",
+      "german": "sich befinden",
+      "zh": "位于",
+      "sentenceDe": "sich befinden",
+      "sentenceZh": "位于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p11",
+      "german": "Mein Zimmer befindet sich im 2. Stock.",
+      "zh": "我的房间位于两楼。",
+      "sentenceDe": "Mein Zimmer befindet sich im 2. Stock.",
+      "sentenceZh": "我的房间位于两楼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p12",
+      "german": "Deshalb waren die Wiener stolz, als man 1979 am Ufer der Donau die UNO-City eröffnete und Wien somit nach New York und Genf die dritte UNO-Stadt wurde.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Deshalb waren die Wiener stolz, als man 1979 am Ufer der Donau die UNO-City eröffnete und Wien somit nach New York und Genf die dritte UNO-Stadt wurde.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p13",
+      "german": "stolz sein auf A/jn.",
+      "zh": "以 … 为自豪，为骄傲",
+      "sentenceDe": "stolz sein auf A/jn.",
+      "sentenceZh": "以 … 为自豪，为骄傲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p14",
+      "german": "Er ist sehr stolz auf seinen Sohn.",
+      "zh": "他对自己的儿子感到非常的骄傲。",
+      "sentenceDe": "Er ist sehr stolz auf seinen Sohn.",
+      "sentenceZh": "他对自己的儿子感到非常的骄傲。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p15",
+      "german": "Damals war Wien von den Türken belagert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Damals war Wien von den Türken belagert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p16",
+      "german": "die Belagerung",
+      "zh": "名词",
+      "sentenceDe": "die Belagerung",
+      "sentenceZh": "名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p17",
+      "german": "Die Zuschauer belagern die Tischtennisspieler wegen Autogramme.",
+      "zh": "观众们把这个乒乓球选手包围起来了，希望得到他的签名。",
+      "sentenceDe": "Die Zuschauer belagern die Tischtennisspieler wegen Autogramme.",
+      "sentenceZh": "观众们把这个乒乓球选手包围起来了，希望得到他的签名。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p18",
+      "german": "Die vier 70 Meter hohen Gasometer lieferten bis 1984 Gas für die Stadt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die vier 70 Meter hohen Gasometer lieferten bis 1984 Gas für die Stadt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p19",
+      "german": "Das Geschäft liefert Waren ins Haus.",
+      "zh": "这家商店是供货上门的。",
+      "sentenceDe": "Das Geschäft liefert Waren ins Haus.",
+      "sentenceZh": "这家商店是供货上门的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p20",
+      "german": "Lieferung f.",
+      "zh": "交货，货品",
+      "sentenceDe": "Lieferung f.",
+      "sentenceZh": "交货，货品",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p21",
+      "german": "Die Lieferung erfolgt in 4 Wochen.",
+      "zh": "4个星期之后成功的交货。",
+      "sentenceDe": "Die Lieferung erfolgt in 4 Wochen.",
+      "sentenceZh": "4个星期之后成功的交货。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p22",
+      "german": "Die Meinungen über diesen Umbau sind geteilt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Meinungen über diesen Umbau sind geteilt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-1-p23",
+      "german": "geteilt = nicht einig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "geteilt = nicht einig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

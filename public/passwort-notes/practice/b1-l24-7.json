@@ -1,0 +1,838 @@
+{
+  "lessonId": "b1-l24-7",
+  "unitId": "pd-b1-l24-7",
+  "items": [
+    {
+      "id": "pd-b1-l24-7-v1",
+      "german": "der Gesprächspartner",
+      "zh": "对话伙伴",
+      "sentenceDe": "der Gesprächspartner",
+      "sentenceZh": "对话伙伴",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-7-v2",
+      "german": "der Überzeugung",
+      "zh": "确信",
+      "sentenceDe": "der Überzeugung",
+      "sentenceZh": "确信",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-7-v3",
+      "german": "die Überzeugung",
+      "zh": "信念",
+      "sentenceDe": "die Überzeugung",
+      "sentenceZh": "信念",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-7-v4",
+      "german": "der Kreis",
+      "zh": "范围，圈",
+      "sentenceDe": "der Kreis",
+      "sentenceZh": "范围，圈",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-7-v5",
+      "german": "der Freundeskreis",
+      "zh": "朋友圈",
+      "sentenceDe": "der Freundeskreis",
+      "sentenceZh": "朋友圈",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-7-v6",
+      "german": "das Kartenlegen",
+      "zh": "纸牌占卜",
+      "sentenceDe": "das Kartenlegen",
+      "sentenceZh": "纸牌占卜",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-7-v7",
+      "german": "der Quatsch",
+      "zh": "胡说八道；废话",
+      "sentenceDe": "der Quatsch",
+      "sentenceZh": "胡说八道；废话",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-7-v8",
+      "german": "die Spitzenposition",
+      "zh": "最高地位",
+      "sentenceDe": "die Spitzenposition",
+      "sentenceZh": "最高地位",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-7-v9",
+      "german": "die Vorhersage",
+      "zh": "预言",
+      "sentenceDe": "die Vorhersage",
+      "sentenceZh": "预言",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-7-p1",
+      "german": "jn. von D überzeugen",
+      "zh": "使某人坚信什么，说服某人什么",
+      "sentenceDe": "jn. von D überzeugen",
+      "sentenceZh": "使某人坚信什么，说服某人什么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p2",
+      "german": "überzeugt",
+      "zh": "深信不疑的",
+      "sentenceDe": "überzeugt",
+      "sentenceZh": "深信不疑的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p3",
+      "german": "Ich bin überzeugt.",
+      "zh": "我深信不疑",
+      "sentenceDe": "Ich bin überzeugt.",
+      "sentenceZh": "我深信不疑",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p4",
+      "german": "Ich bin der Meinung, dass …",
+      "zh": "我的观点是 …",
+      "sentenceDe": "Ich bin der Meinung, dass …",
+      "sentenceZh": "我的观点是 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p5",
+      "german": "erstellen",
+      "zh": "制成 Laura kann das genaue Horoskop einer Person erstellen. Laura 可以算出一个人确切的星座运程。",
+      "sentenceDe": "erstellen",
+      "sentenceZh": "制成 Laura kann das genaue Horoskop einer Person erstellen. Laura 可以算出一个人确切的星座运程。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p6",
+      "german": "erstellen = aus/arbeiten",
+      "zh": "做出，制作出",
+      "sentenceDe": "erstellen = aus/arbeiten",
+      "sentenceZh": "做出，制作出",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p7",
+      "german": "einen Plan erstellen",
+      "zh": "制作一个计划",
+      "sentenceDe": "einen Plan erstellen",
+      "sentenceZh": "制作一个计划",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p8",
+      "german": "zu/treffen",
+      "zh": "适用 Die Aussagen eines Horoskops treffen nur auf bestimmte Menschen zu. 某个星座运程的说法其实只适合某些特定的人。",
+      "sentenceDe": "zu/treffen",
+      "sentenceZh": "适用 Die Aussagen eines Horoskops treffen nur auf bestimmte Menschen zu. 某个星座运程的说法其实只适合某些特定的人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p9",
+      "german": "auf jn. zu/treffen",
+      "zh": "适用某人",
+      "sentenceDe": "auf jn. zu/treffen",
+      "sentenceZh": "适用某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p10",
+      "german": "auf jn. zu/treffen = für jn gelten",
+      "zh": "对某人有效的",
+      "sentenceDe": "auf jn. zu/treffen = für jn gelten",
+      "sentenceZh": "对某人有效的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p11",
+      "german": "Die Aussagen eines Horoskops gelten nur für bestimmte Menschen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Aussagen eines Horoskops gelten nur für bestimmte Menschen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p12",
+      "german": "in meinem Freundeskreis",
+      "zh": "在我的朋友圈",
+      "sentenceDe": "in meinem Freundeskreis",
+      "sentenceZh": "在我的朋友圈",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p13",
+      "german": "legen",
+      "zh": "平放",
+      "sentenceDe": "legen",
+      "sentenceZh": "平放",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p14",
+      "german": "etwas für etwas (A) halten",
+      "zh": "把什么看作为 ...",
+      "sentenceDe": "etwas für etwas (A) halten",
+      "sentenceZh": "把什么看作为 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p15",
+      "german": "klingeln",
+      "zh": "按铃 Eventuell hat jemand an der Tür geklingelt. 可能有人按响了门铃。",
+      "sentenceDe": "klingeln",
+      "sentenceZh": "按铃 Eventuell hat jemand an der Tür geklingelt. 可能有人按响了门铃。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p16",
+      "german": "Das Telephone klingelt.",
+      "zh": "电话在响。",
+      "sentenceDe": "Das Telephone klingelt.",
+      "sentenceZh": "电话在响。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p17",
+      "german": "an der Tür klingeln",
+      "zh": "按门铃",
+      "sentenceDe": "an der Tür klingeln",
+      "sentenceZh": "按门铃",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p18",
+      "german": "interpretieren",
+      "zh": "阐明 Wie interpretieren Sie die Symbole auf den drei Karten? 这三张纸牌上的符号您要怎么解释呢？",
+      "sentenceDe": "interpretieren",
+      "sentenceZh": "阐明 Wie interpretieren Sie die Symbole auf den drei Karten? 这三张纸牌上的符号您要怎么解释呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p19",
+      "german": "erklären",
+      "zh": "近义词",
+      "sentenceDe": "erklären",
+      "sentenceZh": "近义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p20",
+      "german": "etwas kommt auf jn. zu",
+      "zh": "走近，将要发生 Etwas Neues wird auf Sie zukommen. 一些新鲜事会发生在您的身上。",
+      "sentenceDe": "etwas kommt auf jn. zu",
+      "sentenceZh": "走近，将要发生 Etwas Neues wird auf Sie zukommen. 一些新鲜事会发生在您的身上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p21",
+      "german": "vorher",
+      "zh": "事先",
+      "sentenceDe": "vorher",
+      "sentenceZh": "事先",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p22",
+      "german": "geschehen",
+      "zh": "发生 Was ist hier geschehen? 这里发生了什么？",
+      "sentenceDe": "geschehen",
+      "sentenceZh": "发生 Was ist hier geschehen? 这里发生了什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p23",
+      "german": "passieren",
+      "zh": "近义词",
+      "sentenceDe": "passieren",
+      "sentenceZh": "近义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p24",
+      "german": "geschehen",
+      "zh": "和 passieren 都表示人们事先无法预料到发生的事情",
+      "sentenceDe": "geschehen",
+      "sentenceZh": "和 passieren 都表示人们事先无法预料到发生的事情",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p25",
+      "german": "geschah, ist geschehen",
+      "zh": "动词变位",
+      "sentenceDe": "geschah, ist geschehen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p26",
+      "german": "Sie haben ja, wenn man das so sagen darf, auch beruflich einige Gemeinsamkeiten.",
+      "zh": "您二位，请允许我这样说，职业上其实是有些共同点的。",
+      "sentenceDe": "Sie haben ja, wenn man das so sagen darf, auch beruflich einige Gemeinsamkeiten.",
+      "sentenceZh": "您二位，请允许我这样说，职业上其实是有些共同点的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p27",
+      "german": "einige Gemeinsamkeiten",
+      "zh": "一些共同点",
+      "sentenceDe": "einige Gemeinsamkeiten",
+      "sentenceZh": "一些共同点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p28",
+      "german": "Was ist denn der genaue Unterschied zwischen den beiden?",
+      "zh": "这两者之间确切的区别到底在哪儿呢？",
+      "sentenceDe": "Was ist denn der genaue Unterschied zwischen den beiden?",
+      "sentenceZh": "这两者之间确切的区别到底在哪儿呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p29",
+      "german": "In der Astronomie beobachtet man alle Himmelskörper wie Planeten, Satelliten, Sterne.",
+      "zh": "在天文学里人们观察所有的天体，像行星，卫星，恒星。",
+      "sentenceDe": "In der Astronomie beobachtet man alle Himmelskörper wie Planeten, Satelliten, Sterne.",
+      "sentenceZh": "在天文学里人们观察所有的天体，像行星，卫星，恒星。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p30",
+      "german": "beobachten",
+      "zh": "观察 (动态的事物)",
+      "sentenceDe": "beobachten",
+      "sentenceZh": "观察 (动态的事物)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p31",
+      "german": "Man erforscht ihre Eigenschaften, untersucht ihren Bau und ihre Bewegungen, ihre Entstehung und Entwicklung.",
+      "zh": "人们研究这些天体的特性，结构，运行轨迹，产生以及发展。",
+      "sentenceDe": "Man erforscht ihre Eigenschaften, untersucht ihren Bau und ihre Bewegungen, ihre Entstehung und Entwicklung.",
+      "sentenceZh": "人们研究这些天体的特性，结构，运行轨迹，产生以及发展。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p32",
+      "german": "erforschen",
+      "zh": "研究 + (四格宾语)",
+      "sentenceDe": "erforschen",
+      "sentenceZh": "研究 + (四格宾语)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p33",
+      "german": "Die Astrologen dagegen behaupten, dass es einen Zusammenhang zwischen Ereignissen auf der Erde und den Positionen von Sonne, Mond und Sternen gibt.",
+      "zh": "与此相对的是，占星师却号称：在地球上发生的事件和太阳，月亮，星星位置之间的关联。",
+      "sentenceDe": "Die Astrologen dagegen behaupten, dass es einen Zusammenhang zwischen Ereignissen auf der Erde und den Positionen von Sonne, Mond und Sternen gibt.",
+      "sentenceZh": "与此相对的是，占星师却号称：在地球上发生的事件和太阳，月亮，星星位置之间的关联。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p34",
+      "german": "dagegen",
+      "zh": "与此相反",
+      "sentenceDe": "dagegen",
+      "sentenceZh": "与此相反",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p35",
+      "german": "es gibt einen Zusammenhang zwischen + D",
+      "zh": "在两者之间有一定的关联",
+      "sentenceDe": "es gibt einen Zusammenhang zwischen + D",
+      "sentenceZh": "在两者之间有一定的关联",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p36",
+      "german": "Warum musst du nur immer so negativ darüber sprechen?",
+      "zh": "你对我们的占星术怎么总是这么低的评价呢？",
+      "sentenceDe": "Warum musst du nur immer so negativ darüber sprechen?",
+      "sentenceZh": "你对我们的占星术怎么总是这么低的评价呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p37",
+      "german": "Auch wenn du selbst nicht an Horoskope glaubst, musst du respektieren, andere dadurch Hilfe für ihr Leben bekommen und sich und ihre Persönlichkeit besser verstehen lernen.",
+      "zh": "即使你自己不相信星座，你也应该尊重这个事实，其他人可以通过占星术获得对他们生活有用的帮助。",
+      "sentenceDe": "Auch wenn du selbst nicht an Horoskope glaubst, musst du respektieren, andere dadurch Hilfe für ihr Leben bekommen und sich und ihre Persönlichkeit besser verstehen lernen.",
+      "sentenceZh": "即使你自己不相信星座，你也应该尊重这个事实，其他人可以通过占星术获得对他们生活有用的帮助。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p38",
+      "german": "auch wenn",
+      "zh": "引导让步状语从句：即使",
+      "sentenceDe": "auch wenn",
+      "sentenceZh": "引导让步状语从句：即使",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p39",
+      "german": "an + etwas (A) glauben",
+      "zh": "相信 …",
+      "sentenceDe": "an + etwas (A) glauben",
+      "sentenceZh": "相信 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p40",
+      "german": "Hilfe für ihr Leben bekommen",
+      "zh": "获得对生活的帮助",
+      "sentenceDe": "Hilfe für ihr Leben bekommen",
+      "sentenceZh": "获得对生活的帮助",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p41",
+      "german": "lernen",
+      "zh": "+ 不定式原形",
+      "sentenceDe": "lernen",
+      "sentenceZh": "+ 不定式原形",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p42",
+      "german": "Also, nicht die Sterne selbst helfen, aber ich kann die individuellen Sternkonstellationen interpretieren.",
+      "zh": "星星本身是不能帮助人们的，但是我可以解释每个人各自的星象运程。",
+      "sentenceDe": "Also, nicht die Sterne selbst helfen, aber ich kann die individuellen Sternkonstellationen interpretieren.",
+      "sentenceZh": "星星本身是不能帮助人们的，但是我可以解释每个人各自的星象运程。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p43",
+      "german": "Sternkonstellation",
+      "zh": "星座的位置",
+      "sentenceDe": "Sternkonstellation",
+      "sentenceZh": "星座的位置",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p44",
+      "german": "interpretieren",
+      "zh": "解释，诠释",
+      "sentenceDe": "interpretieren",
+      "sentenceZh": "解释，诠释",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p45",
+      "german": "Die Position der Sterne bei der Geburt beeinflusst den Charakter, die Persönlichkeit eines Menschen.",
+      "zh": "一个人出生时星星的位置会对他的性格产生影响。",
+      "sentenceDe": "Die Position der Sterne bei der Geburt beeinflusst den Charakter, die Persönlichkeit eines Menschen.",
+      "sentenceZh": "一个人出生时星星的位置会对他的性格产生影响。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p46",
+      "german": "beeinflussen",
+      "zh": "影响",
+      "sentenceDe": "beeinflussen",
+      "sentenceZh": "影响",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p47",
+      "german": "Wenn ich die genaue Uhrzeit und den Ort der Geburt kenne, erstelle ich ein Horoskop.",
+      "zh": "如果我能知道你出生的确切时间和地点，我就能够制作星座运程。",
+      "sentenceDe": "Wenn ich die genaue Uhrzeit und den Ort der Geburt kenne, erstelle ich ein Horoskop.",
+      "sentenceZh": "如果我能知道你出生的确切时间和地点，我就能够制作星座运程。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p48",
+      "german": "ein Horoskop erstellen",
+      "zh": "制作星座运程",
+      "sentenceDe": "ein Horoskop erstellen",
+      "sentenceZh": "制作星座运程",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p49",
+      "german": "Diese Aussagen sind doch meistens so allgemein, dass sie auf alle Leute zutreffen könnten.",
+      "zh": "你的那些话都是泛泛而谈，都可以适用于所有的人了。",
+      "sentenceDe": "Diese Aussagen sind doch meistens so allgemein, dass sie auf alle Leute zutreffen könnten.",
+      "sentenceZh": "你的那些话都是泛泛而谈，都可以适用于所有的人了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p50",
+      "german": "so … dass …",
+      "zh": "如此 … 以至于 …",
+      "sentenceDe": "so … dass …",
+      "sentenceZh": "如此 … 以至于 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p51",
+      "german": "auf alle Leute zutreffen",
+      "zh": "适用于所有人",
+      "sentenceDe": "auf alle Leute zutreffen",
+      "sentenceZh": "适用于所有人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p52",
+      "german": "Du weißt genau, dass man meine Horoskope nicht mit denen vergleichen kann, die man in jeder Zeitschrift findet.",
+      "zh": "你知道的，我做的那些星座运程和那些杂志社登的可不一样。",
+      "sentenceDe": "Du weißt genau, dass man meine Horoskope nicht mit denen vergleichen kann, die man in jeder Zeitschrift findet.",
+      "sentenceZh": "你知道的，我做的那些星座运程和那些杂志社登的可不一样。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p53",
+      "german": "Zu mir kommen die Leute, weil sie wissen, dass meine Prognosen individuell für sie berechnet werden.",
+      "zh": "之所以那些人会到我这里来寻求我的帮助，是因为他们知道我的预测是根据每个人量身定做的。",
+      "sentenceDe": "Zu mir kommen die Leute, weil sie wissen, dass meine Prognosen individuell für sie berechnet werden.",
+      "sentenceZh": "之所以那些人会到我这里来寻求我的帮助，是因为他们知道我的预测是根据每个人量身定做的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p54",
+      "german": "berechnen",
+      "zh": "计算",
+      "sentenceDe": "berechnen",
+      "sentenceZh": "计算",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p55",
+      "german": "individuell",
+      "zh": "个人的，个体的",
+      "sentenceDe": "individuell",
+      "sentenceZh": "个人的，个体的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p56",
+      "german": "Unterschiedlicher Lebens- und Bildungsstand, unterschiedliches Alter, bunt gemischt.",
+      "zh": "因为来找我的人，他们的生活水平，教育水平各不相同，年龄也不一样，可以说是五花八门的顾客群体吧。",
+      "sentenceDe": "Unterschiedlicher Lebens- und Bildungsstand, unterschiedliches Alter, bunt gemischt.",
+      "sentenceZh": "因为来找我的人，他们的生活水平，教育水平各不相同，年龄也不一样，可以说是五花八门的顾客群体吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p57",
+      "german": "bunt",
+      "zh": "彩色的",
+      "sentenceDe": "bunt",
+      "sentenceZh": "彩色的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p58",
+      "german": "mischen",
+      "zh": "混合",
+      "sentenceDe": "mischen",
+      "sentenceZh": "混合",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p59",
+      "german": "Im Moment beschäftige ich mich sehr intensiv mit der Kunst des Kartenlegens.",
+      "zh": "眼下我非常热衷纸牌占卜。",
+      "sentenceDe": "Im Moment beschäftige ich mich sehr intensiv mit der Kunst des Kartenlegens.",
+      "sentenceZh": "眼下我非常热衷纸牌占卜。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p60",
+      "german": "sich mit etwas (D) beschäftigen",
+      "zh": "忙于什么，从事于什么",
+      "sentenceDe": "sich mit etwas (D) beschäftigen",
+      "sentenceZh": "忙于什么，从事于什么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p61",
+      "german": "im Moment = jetzt",
+      "zh": "现在",
+      "sentenceDe": "im Moment = jetzt",
+      "sentenceZh": "现在",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p62",
+      "german": "Ich probiere die verschiedenen Methoden aus, mit denen man die Zukunft aus Karten lesen kann.",
+      "zh": "我尝试各种不同的纸牌占卜的方法。",
+      "sentenceDe": "Ich probiere die verschiedenen Methoden aus, mit denen man die Zukunft aus Karten lesen kann.",
+      "sentenceZh": "我尝试各种不同的纸牌占卜的方法。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p63",
+      "german": "die verschiedenen Methoden aus/probieren",
+      "zh": "尝试不同的方法",
+      "sentenceDe": "die verschiedenen Methoden aus/probieren",
+      "sentenceZh": "尝试不同的方法",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p64",
+      "german": "Also, ziehen Sie drei Karten und legen Sie die nebeneinander.",
+      "zh": "请您抽三张卡片，并将它们依次排开。",
+      "sentenceDe": "Also, ziehen Sie drei Karten und legen Sie die nebeneinander.",
+      "sentenceZh": "请您抽三张卡片，并将它们依次排开。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p65",
+      "german": "nebeneinander",
+      "zh": "一个挨着一个",
+      "sentenceDe": "nebeneinander",
+      "sentenceZh": "一个挨着一个",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p66",
+      "german": "Damit werden Sie neue Türen öffnen, Sie werden Dinge entdecken, die bisher versteckt waren.",
+      "zh": "用这把钥匙，您可以打开新的大门。您将发现那些以前隐藏的东西。",
+      "sentenceDe": "Damit werden Sie neue Türen öffnen, Sie werden Dinge entdecken, die bisher versteckt waren.",
+      "sentenceZh": "用这把钥匙，您可以打开新的大门。您将发现那些以前隐藏的东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p67",
+      "german": "versteckt",
+      "zh": "隐藏的，被藏起来的",
+      "sentenceDe": "versteckt",
+      "sentenceZh": "隐藏的，被藏起来的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p68",
+      "german": "Er wird das für Quatsch halten.",
+      "zh": "也许他觉得他老婆就是在胡扯吧。",
+      "sentenceDe": "Er wird das für Quatsch halten.",
+      "sentenceZh": "也许他觉得他老婆就是在胡扯吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p69",
+      "german": "etwas für etwas halten",
+      "zh": "认为什么是什么",
+      "sentenceDe": "etwas für etwas halten",
+      "sentenceZh": "认为什么是什么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p70",
+      "german": "Eventuell hat jemand an der Tür geklingelt.",
+      "zh": "也许有人按门铃。",
+      "sentenceDe": "Eventuell hat jemand an der Tür geklingelt.",
+      "sentenceZh": "也许有人按门铃。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p71",
+      "german": "an der Tür klingeln",
+      "zh": "按响门铃",
+      "sentenceDe": "an der Tür klingeln",
+      "sentenceZh": "按响门铃",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p72",
+      "german": "Sie werden sehr einsam sein.",
+      "zh": "可能您很寂寞。",
+      "sentenceDe": "Sie werden sehr einsam sein.",
+      "sentenceZh": "可能您很寂寞。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p73",
+      "german": "einsam",
+      "zh": "形容词：孤独，寂寞",
+      "sentenceDe": "einsam",
+      "sentenceZh": "形容词：孤独，寂寞",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p74",
+      "german": "Sie werden sich unsicher fühlen.",
+      "zh": "您可能没有安全感。",
+      "sentenceDe": "Sie werden sich unsicher fühlen.",
+      "sentenceZh": "您可能没有安全感。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p75",
+      "german": "sich sicher fühlen",
+      "zh": "有安全感",
+      "sentenceDe": "sich sicher fühlen",
+      "sentenceZh": "有安全感",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p76",
+      "german": "Er wird auf und ab gehen.",
+      "zh": "可能会经历波动起伏。",
+      "sentenceDe": "Er wird auf und ab gehen.",
+      "sentenceZh": "可能会经历波动起伏。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p77",
+      "german": "auf gehen",
+      "zh": "向上走，ab gehen 跌下来",
+      "sentenceDe": "auf gehen",
+      "sentenceZh": "向上走，ab gehen 跌下来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p78",
+      "german": "Sie werden eine Spitzenposition bekommen.",
+      "zh": "可能您会获得一个最高的地位。",
+      "sentenceDe": "Sie werden eine Spitzenposition bekommen.",
+      "sentenceZh": "可能您会获得一个最高的地位。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p79",
+      "german": "eine Spitzenposition bekommen",
+      "zh": "得到一个最高地位",
+      "sentenceDe": "eine Spitzenposition bekommen",
+      "sentenceZh": "得到一个最高地位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p80",
+      "german": "Eine neue Beziehung wird auf Sie zukommen.",
+      "zh": "您将开始一段新的恋情。",
+      "sentenceDe": "Eine neue Beziehung wird auf Sie zukommen.",
+      "sentenceZh": "您将开始一段新的恋情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p81",
+      "german": "Eine neue Beziehung kommt auf Sie zu.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Eine neue Beziehung kommt auf Sie zu.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p82",
+      "german": "Beziehung",
+      "zh": "恋爱关系",
+      "sentenceDe": "Beziehung",
+      "sentenceZh": "恋爱关系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p83",
+      "german": "sicher (一定)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sicher (一定)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p84",
+      "german": "wahrscheinlich (可能性很大)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wahrscheinlich (可能性很大)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p85",
+      "german": "vielleicht, eventuell (可能性比较低)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "vielleicht, eventuell (可能性比较低)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p86",
+      "german": "Er hat keine Zeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hat keine Zeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p87",
+      "german": "Er hat wahrscheinlich keine Zeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hat wahrscheinlich keine Zeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p88",
+      "german": "Wahrscheinlich hat er keine Zeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wahrscheinlich hat er keine Zeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p89",
+      "german": "Er hält das für Quatsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hält das für Quatsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p90",
+      "german": "Er hält das wahrscheinlich für Quatsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hält das wahrscheinlich für Quatsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p91",
+      "german": "Er hält das vielleicht für Quatsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hält das vielleicht für Quatsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p92",
+      "german": "Er hält das sicher für Quatsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hält das sicher für Quatsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p93",
+      "german": "Er hat wahrscheinlich keine Zeit. = Er wird keine Zeit haben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hat wahrscheinlich keine Zeit. = Er wird keine Zeit haben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p94",
+      "german": "Er hält das wahrscheinlich für Quatsch. = Er wird das für Quatsch halten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hält das wahrscheinlich für Quatsch. = Er wird das für Quatsch halten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-7-p95",
+      "german": "werden",
+      "zh": "+ 动词原形 (werden 放在第二位，根据人称变位)",
+      "sentenceDe": "werden",
+      "sentenceZh": "+ 动词原形 (werden 放在第二位，根据人称变位)",
+      "pos": "phrase"
+    }
+  ]
+}

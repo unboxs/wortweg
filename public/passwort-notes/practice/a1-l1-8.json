@@ -1,0 +1,198 @@
+{
+  "lessonId": "a1-l1-8",
+  "unitId": "pd-a1-l1-8",
+  "items": [
+    {
+      "id": "pd-a1-l1-8-p1",
+      "german": "Vielleicht kommt ihr einmal nach Köln.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Vielleicht kommt ihr einmal nach Köln.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p2",
+      "german": "Oder du kommst mal nach Bremen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Oder du kommst mal nach Bremen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p3",
+      "german": "oder",
+      "zh": "是一个不占位的连词，当它在句子首位时，不算第一位。",
+      "sentenceDe": "oder",
+      "sentenceZh": "是一个不占位的连词，当它在句子首位时，不算第一位。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p4",
+      "german": "Marlene Steinmann ist ein Name. / Marlene: der Vorname",
+      "zh": "名; vor, 在...前面 / Steinmann: der Nachname, 姓; nach, 在...的后面",
+      "sentenceDe": "Marlene Steinmann ist ein Name. / Marlene: der Vorname",
+      "sentenceZh": "名; vor, 在...前面 / Steinmann: der Nachname, 姓; nach, 在...的后面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p5",
+      "german": "Marlene Steinmann ist ein Fotografin. / Fotografin ist ein Beruf.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Marlene Steinmann ist ein Fotografin. / Fotografin ist ein Beruf.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p6",
+      "german": "Lindenthaler Straße",
+      "zh": "24 (街名 + 门牌号) / 50935 Köln (邮编 + 城市名) / 50935：die Postleitzahl 邮政编码 = Post 邮政 + leit 引导 + zahl 数字",
+      "sentenceDe": "Lindenthaler Straße",
+      "sentenceZh": "24 (街名 + 门牌号) / 50935 Köln (邮编 + 城市名) / 50935：die Postleitzahl 邮政编码 = Post 邮政 + leit 引导 + zahl 数字",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p7",
+      "german": "Tel./Fax",
+      "zh": "(电话/传真)：02 21/36 57 91 / 02 21：die Vorwahl 区号 = vor 在...之前 + Wahl 拨号",
+      "sentenceDe": "Tel./Fax",
+      "sentenceZh": "(电话/传真)：02 21/36 57 91 / 02 21：die Vorwahl 区号 = vor 在...之前 + Wahl 拨号",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p8",
+      "german": "Wie heißt du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie heißt du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p9",
+      "german": "Wie ist dein Name?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie ist dein Name?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p10",
+      "german": "Was machst du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was machst du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p11",
+      "german": "Was bist du (von Beruf)?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was bist du (von Beruf)?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p12",
+      "german": "Wo wohnst du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo wohnst du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p13",
+      "german": "Wie ist deine Adresse?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie ist deine Adresse?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p14",
+      "german": "Wie ist deine Telefonnummer?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie ist deine Telefonnummer?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p15",
+      "german": "Imperativsatz (Sie)",
+      "zh": "当对象为“您”时：祈使句",
+      "sentenceDe": "Imperativsatz (Sie)",
+      "sentenceZh": "当对象为“您”时：祈使句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p16",
+      "german": "HörenSie bitte die Dialog.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "HörenSie bitte die Dialog.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p17",
+      "german": "BuchstabierenSie das Verb.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "BuchstabierenSie das Verb.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p18",
+      "german": "OrdnenSie die Sätze.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "OrdnenSie die Sätze.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p19",
+      "german": "AntwortenSie bitte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "AntwortenSie bitte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p20",
+      "german": "Hören Sie bitte die Dialog.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hören Sie bitte die Dialog.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p21",
+      "german": "Bitte hören Sie die Dialog.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bitte hören Sie die Dialog.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p22",
+      "german": "Hören Sie die Dialog bitte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hören Sie die Dialog bitte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p23",
+      "german": "sein",
+      "zh": "特殊情况",
+      "sentenceDe": "sein",
+      "sentenceZh": "特殊情况",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-8-p24",
+      "german": "Seien Sie bitte ruhig! / ruhig: adj.",
+      "zh": "安静的 -> ruhig sein 保持安静",
+      "sentenceDe": "Seien Sie bitte ruhig! / ruhig: adj.",
+      "sentenceZh": "安静的 -> ruhig sein 保持安静",
+      "pos": "phrase"
+    }
+  ]
+}

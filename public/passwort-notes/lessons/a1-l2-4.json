@@ -1,0 +1,1109 @@
+{
+  "id": "a1-l2-4",
+  "level": "A1",
+  "lektion": 2,
+  "teil": 4,
+  "title": "Lektion 2-4 Die Stadt Frankfurt",
+  "topic": "Die Stadt Frankfurt",
+  "excerpt": "kein 和 nicht",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 2"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 2"
+  ],
+  "date": "2013-06-24",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%202/2013/06/24/lektion-2-4.html",
+  "images": [
+    {
+      "path": "img/Passwort Deutsch/A1/Lektion 2-4/Die-Negation.png",
+      "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%202-4/Die-Negation.png",
+      "local_file": "repo/img/Passwort Deutsch/A1/Lektion 2-4/Die-Negation.png",
+      "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%202-4/Die-Negation.png"
+    },
+    {
+      "path": "img/Passwort Deutsch/A1/Lektion 2-4/Negation-kein.png",
+      "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%202-4/Negation-kein.png",
+      "local_file": "repo/img/Passwort Deutsch/A1/Lektion 2-4/Negation-kein.png",
+      "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%202-4/Negation-kein.png"
+    },
+    {
+      "path": "img/Passwort Deutsch/A1/Lektion 2-4/Negation-nicht.png",
+      "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%202-4/Negation-nicht.png",
+      "local_file": "repo/img/Passwort Deutsch/A1/Lektion 2-4/Negation-nicht.png",
+      "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%202-4/Negation-nicht.png"
+    }
+  ],
+  "sections": [
+    {
+      "id": "a1-l2-4-s01",
+      "order": 1,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. der Stadtrand (nur Sg.) 市郊 Wir wohnen am Stadtrand.\nder Stadtrand = die Stadt (城市) + der Rand (边缘)\n2. am Stadtrand 在城郊\nam = an dem 挨着，靠着\n3. das Kaufhaus, -häuser 百货公司\ndas Kaufhaus = kauf(en) 买，购买 + das Haus 房子\n4. alle Adj. 所有的 Alle Straßen sind voll.\nalle 也可以作为代词，意为所有的人，所有的事物。alle 只能代替或修饰可数名词。\n5. alles 所有的一切 Ich verstehe alles.\nalles 只能作单数。Alles ist richtig.\n6. das Wohnhaus, -häuser 住宅楼\nWohnhaus = wohn(en) + Haus\n7. die Universität, -en 大学\n来自英语并以 ty 结尾的名词，ty在德语中 = tät，阴性，且复数为 -en。\n8. die Schule, -n 学校\nSchule: 中小学；Universität: 综合大学。\n9. weiß -> wissen 知道 Ich weiß nicht.\n | wissen 动词变位\nich | weiß\ner/es/sie | weiß\ndu | weißt\nihr | wisst\nwir/Sie/sie | wissen",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "",
+            "wissen 动词变位"
+          ],
+          "rows": [
+            [
+              "",
+              "wissen 动词变位"
+            ],
+            [
+              "ich",
+              "weiß"
+            ],
+            [
+              "er/es/sie",
+              "weiß"
+            ],
+            [
+              "du",
+              "weißt"
+            ],
+            [
+              "ihr",
+              "wisst"
+            ],
+            [
+              "wir/Sie/sie",
+              "wissen"
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. der Stadtrand (nur Sg.) 市郊 Wir wohnen am Stadtrand."
+        },
+        {
+          "type": "paragraph",
+          "text": "der Stadtrand = die Stadt (城市) + der Rand (边缘)"
+        },
+        {
+          "type": "paragraph",
+          "text": "2. am Stadtrand 在城郊"
+        },
+        {
+          "type": "paragraph",
+          "text": "am = an dem 挨着，靠着"
+        },
+        {
+          "type": "paragraph",
+          "text": "3. das Kaufhaus, -häuser 百货公司"
+        },
+        {
+          "type": "paragraph",
+          "text": "das Kaufhaus = kauf(en) 买，购买 + das Haus 房子"
+        },
+        {
+          "type": "paragraph",
+          "text": "4. alle Adj. 所有的 Alle Straßen sind voll."
+        },
+        {
+          "type": "paragraph",
+          "text": "alle 也可以作为代词，意为所有的人，所有的事物。alle 只能代替或修饰可数名词。"
+        },
+        {
+          "type": "paragraph",
+          "text": "5. alles 所有的一切 Ich verstehe alles."
+        },
+        {
+          "type": "paragraph",
+          "text": "alles 只能作单数。Alles ist richtig."
+        },
+        {
+          "type": "paragraph",
+          "text": "6. das Wohnhaus, -häuser 住宅楼"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wohnhaus = wohn(en) + Haus"
+        },
+        {
+          "type": "paragraph",
+          "text": "7. die Universität, -en 大学"
+        },
+        {
+          "type": "paragraph",
+          "text": "来自英语并以 ty 结尾的名词，ty在德语中 = tät，阴性，且复数为 -en。"
+        },
+        {
+          "type": "paragraph",
+          "text": "8. die Schule, -n 学校"
+        },
+        {
+          "type": "paragraph",
+          "text": "Schule: 中小学；Universität: 综合大学。"
+        },
+        {
+          "type": "paragraph",
+          "text": "9. weiß -> wissen 知道 Ich weiß nicht."
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "",
+              "wissen 动词变位"
+            ],
+            "rows": [
+              [
+                "",
+                "wissen 动词变位"
+              ],
+              [
+                "ich",
+                "weiß"
+              ],
+              [
+                "er/es/sie",
+                "weiß"
+              ],
+              [
+                "du",
+                "weißt"
+              ],
+              [
+                "ihr",
+                "wisst"
+              ],
+              [
+                "wir/Sie/sie",
+                "wissen"
+              ]
+            ],
+            "n_rows": 6,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "am Stadtrand",
+          "zh": "在城郊",
+          "kind": "phrase"
+        },
+        {
+          "de": "am = an dem",
+          "zh": "挨着，靠着",
+          "kind": "phrase"
+        },
+        {
+          "de": "alle",
+          "zh": "也可以作为代词，意为所有的人，所有的事物。alle 只能代替或修饰可数名词。",
+          "kind": "word"
+        },
+        {
+          "de": "alles",
+          "zh": "所有的一切 Ich verstehe alles.",
+          "kind": "word"
+        },
+        {
+          "de": "alles",
+          "zh": "只能作单数。Alles ist richtig.",
+          "kind": "word"
+        },
+        {
+          "de": "Wohnhaus = wohn(en) + Haus",
+          "kind": "phrase"
+        },
+        {
+          "de": "Schule",
+          "zh": "中小学；Universität: 综合大学。",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Stadtrand",
+          "article": "der",
+          "zh": "市郊",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Stadtrand",
+          "article": "der",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Kaufhaus",
+          "article": "das",
+          "plural": "-häuser",
+          "zh": "百货公司",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Kaufhaus",
+          "article": "das",
+          "zh": "买，购买 + das Haus 房子",
+          "pos": "noun"
+        },
+        {
+          "lemma": "alle",
+          "zh": "所有的",
+          "pos": "adj"
+        },
+        {
+          "lemma": "Wohnhaus",
+          "article": "das",
+          "plural": "-häuser",
+          "zh": "住宅楼",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Universität",
+          "article": "die",
+          "plural": "-en",
+          "zh": "大学",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Schule",
+          "article": "die",
+          "plural": "-n",
+          "zh": "学校",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l2-4-s02",
+      "order": 2,
+      "heading": "否定：Die Negation",
+      "level": "h2",
+      "heading_path": [
+        "否定：Die Negation"
+      ],
+      "kind": "other",
+      "body_text": "[image] img/Passwort Deutsch/A1/Lektion 2-4/Die-Negation.png",
+      "notes_zh": "",
+      "tables": [],
+      "images": [
+        {
+          "path": "img/Passwort Deutsch/A1/Lektion 2-4/Die-Negation.png",
+          "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%202-4/Die-Negation.png",
+          "local_file": "repo/img/Passwort Deutsch/A1/Lektion 2-4/Die-Negation.png",
+          "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%202-4/Die-Negation.png"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "image": {
+            "path": "img/Passwort Deutsch/A1/Lektion 2-4/Die-Negation.png",
+            "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%202-4/Die-Negation.png",
+            "local_file": "repo/img/Passwort Deutsch/A1/Lektion 2-4/Die-Negation.png"
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-4-s03",
+      "order": 3,
+      "heading": "I. 否定词 kein: Negation \"kein\"",
+      "level": "h3",
+      "heading_path": [
+        "否定：Die Negation",
+        "I. 否定词 kein: Negation \"kein\""
+      ],
+      "kind": "other",
+      "body_text": "[image] img/Passwort Deutsch/A1/Lektion 2-4/Negation-kein.png",
+      "notes_zh": "",
+      "tables": [],
+      "images": [
+        {
+          "path": "img/Passwort Deutsch/A1/Lektion 2-4/Negation-kein.png",
+          "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%202-4/Negation-kein.png",
+          "local_file": "repo/img/Passwort Deutsch/A1/Lektion 2-4/Negation-kein.png",
+          "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%202-4/Negation-kein.png"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "image": {
+            "path": "img/Passwort Deutsch/A1/Lektion 2-4/Negation-kein.png",
+            "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%202-4/Negation-kein.png",
+            "local_file": "repo/img/Passwort Deutsch/A1/Lektion 2-4/Negation-kein.png"
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-4-s04",
+      "order": 4,
+      "heading": "A. 不定冠词 umbestimmter Artikel",
+      "level": "h4",
+      "heading_path": [
+        "否定：Die Negation",
+        "I. 否定词 kein: Negation \"kein\"",
+        "A. 不定冠词 umbestimmter Artikel"
+      ],
+      "kind": "mixed",
+      "body_text": " |  | \nm (阳性) | Das ist ein Hafen. | Das ist kein Hafen.\nn (中性) | Das ist ein Theater. | Das ist kein Theater.\nf (阴性) | Das ist eine Kirche. | Das ist keine Kirche.\n[note] kein 需要根据单词的阴阳中性以及格数发生变化。",
+      "notes_zh": "kein 需要根据单词的阴阳中性以及格数发生变化。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "m (阳性)",
+              "Das ist ein Hafen.",
+              "Das ist kein Hafen."
+            ],
+            [
+              "n (中性)",
+              "Das ist ein Theater.",
+              "Das ist kein Theater."
+            ],
+            [
+              "f (阴性)",
+              "Das ist eine Kirche.",
+              "Das ist keine Kirche."
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "m (阳性)",
+                "Das ist ein Hafen.",
+                "Das ist kein Hafen."
+              ],
+              [
+                "n (中性)",
+                "Das ist ein Theater.",
+                "Das ist kein Theater."
+              ],
+              [
+                "f (阴性)",
+                "Das ist eine Kirche.",
+                "Das ist keine Kirche."
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "kein 需要根据单词的阴阳中性以及格数发生变化。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Das ist ein Hafen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist kein Hafen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist ein Theater.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist kein Theater.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist eine Kirche.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist keine Kirche.",
+          "kind": "sentence"
+        },
+        {
+          "de": "kein",
+          "zh": "需要根据单词的阴阳中性以及格数发生变化。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-4-s05",
+      "order": 5,
+      "heading": "B. 零冠词 Nullartikel (Pl.)",
+      "level": "h4",
+      "heading_path": [
+        "否定：Die Negation",
+        "I. 否定词 kein: Negation \"kein\"",
+        "B. 零冠词 Nullartikel (Pl.)"
+      ],
+      "kind": "mixed",
+      "body_text": "没有冠词的情况包括两种：\n- 不定冠词的复数形式\n- 不可数名词，如：Tee, Kaffee\n目前涉及到的零冠词情况为第一种。\n |  | \nPl. | Das sind Häfen. | Das sind keine Häfen.\nPl. | Das sind Autos. | Das sind keine Autos.\nPl. | Das sind Kirchen. | Das sind keine Kirchen.\n[note] 不管名词是何词性，复数零冠词形式下，否定都用 keine。",
+      "notes_zh": "不管名词是何词性，复数零冠词形式下，否定都用 keine。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "Pl.",
+              "Das sind Häfen.",
+              "Das sind keine Häfen."
+            ],
+            [
+              "Pl.",
+              "Das sind Autos.",
+              "Das sind keine Autos."
+            ],
+            [
+              "Pl.",
+              "Das sind Kirchen.",
+              "Das sind keine Kirchen."
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "没有冠词的情况包括两种："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "不定冠词的复数形式",
+              "children": []
+            },
+            {
+              "text": "不可数名词，如：Tee, Kaffee",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "目前涉及到的零冠词情况为第一种。"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "Pl.",
+                "Das sind Häfen.",
+                "Das sind keine Häfen."
+              ],
+              [
+                "Pl.",
+                "Das sind Autos.",
+                "Das sind keine Autos."
+              ],
+              [
+                "Pl.",
+                "Das sind Kirchen.",
+                "Das sind keine Kirchen."
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "不管名词是何词性，复数零冠词形式下，否定都用 keine。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Tee, Kaffee",
+          "zh": "不可数名词，如",
+          "kind": "phrase"
+        },
+        {
+          "de": "Das sind Häfen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das sind keine Häfen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das sind Autos.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das sind keine Autos.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das sind Kirchen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das sind keine Kirchen.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-4-s06",
+      "order": 6,
+      "heading": "II. 否定词 nicht: Negation \"nicht\"",
+      "level": "h3",
+      "heading_path": [
+        "否定：Die Negation",
+        "II. 否定词 nicht: Negation \"nicht\""
+      ],
+      "kind": "other",
+      "body_text": "[image] img/Passwort Deutsch/A1/Lektion 2-4/Negation-nicht.png",
+      "notes_zh": "",
+      "tables": [],
+      "images": [
+        {
+          "path": "img/Passwort Deutsch/A1/Lektion 2-4/Negation-nicht.png",
+          "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%202-4/Negation-nicht.png",
+          "local_file": "repo/img/Passwort Deutsch/A1/Lektion 2-4/Negation-nicht.png",
+          "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%202-4/Negation-nicht.png"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "image": {
+            "path": "img/Passwort Deutsch/A1/Lektion 2-4/Negation-nicht.png",
+            "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%202-4/Negation-nicht.png",
+            "local_file": "repo/img/Passwort Deutsch/A1/Lektion 2-4/Negation-nicht.png"
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-4-s07",
+      "order": 7,
+      "heading": "A. 定冠词 bestimmter Artikel",
+      "level": "h4",
+      "heading_path": [
+        "否定：Die Negation",
+        "II. 否定词 nicht: Negation \"nicht\"",
+        "A. 定冠词 bestimmter Artikel"
+      ],
+      "kind": "mixed",
+      "body_text": "定冠词有：der, die, das 以及复数 die。\nm | Das ist der Hafen. | Das ist nicht der Hafen.\nn | Das ist das Theater. | Das ist nicht das Theater.\nf | Das ist die Kirche. | Das ist nicht die Kirche.\nPl. | Das sind die Häuser. | Das sind nicht die Häuser.\n[note] - 忽略词性和复数，只要有定冠词，即用 nicht 来否定\n[note] - nicht 没有词尾变化",
+      "notes_zh": "忽略词性和复数，只要有定冠词，即用 nicht 来否定\nnicht 没有词尾变化",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "m",
+              "Das ist der Hafen.",
+              "Das ist nicht der Hafen."
+            ],
+            [
+              "n",
+              "Das ist das Theater.",
+              "Das ist nicht das Theater."
+            ],
+            [
+              "f",
+              "Das ist die Kirche.",
+              "Das ist nicht die Kirche."
+            ],
+            [
+              "Pl.",
+              "Das sind die Häuser.",
+              "Das sind nicht die Häuser."
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "定冠词有：der, die, das 以及复数 die。"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "m",
+                "Das ist der Hafen.",
+                "Das ist nicht der Hafen."
+              ],
+              [
+                "n",
+                "Das ist das Theater.",
+                "Das ist nicht das Theater."
+              ],
+              [
+                "f",
+                "Das ist die Kirche.",
+                "Das ist nicht die Kirche."
+              ],
+              [
+                "Pl.",
+                "Das sind die Häuser.",
+                "Das sind nicht die Häuser."
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "忽略词性和复数，只要有定冠词，即用 nicht 来否定",
+                  "children": []
+                },
+                {
+                  "text": "nicht 没有词尾变化",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Das ist der Hafen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist nicht der Hafen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist das Theater.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist nicht das Theater.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist die Kirche.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist nicht die Kirche.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das sind die Häuser.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das sind nicht die Häuser.",
+          "kind": "sentence"
+        },
+        {
+          "de": "nicht",
+          "zh": "没有词尾变化",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-4-s08",
+      "order": 8,
+      "heading": "B. 动词 Verb",
+      "level": "h4",
+      "heading_path": [
+        "否定：Die Negation",
+        "II. 否定词 nicht: Negation \"nicht\"",
+        "B. 动词 Verb"
+      ],
+      "kind": "mixed",
+      "body_text": "Ich arbeite. | Ich arbeite nicht.\nWir schlafen. | Wir schlafen nicht.\nEr lernt Deutsch. | Er lernt Deutsch nicht.",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Ich arbeite.",
+              "Ich arbeite nicht."
+            ],
+            [
+              "Wir schlafen.",
+              "Wir schlafen nicht."
+            ],
+            [
+              "Er lernt Deutsch.",
+              "Er lernt Deutsch nicht."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Ich arbeite.",
+                "Ich arbeite nicht."
+              ],
+              [
+                "Wir schlafen.",
+                "Wir schlafen nicht."
+              ],
+              [
+                "Er lernt Deutsch.",
+                "Er lernt Deutsch nicht."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich arbeite.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich arbeite nicht.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir schlafen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir schlafen nicht.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Er lernt Deutsch.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Er lernt Deutsch nicht.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-4-s09",
+      "order": 9,
+      "heading": "C. 形容词 Adjektiv",
+      "level": "h4",
+      "heading_path": [
+        "否定：Die Negation",
+        "II. 否定词 nicht: Negation \"nicht\"",
+        "C. 形容词 Adjektiv"
+      ],
+      "kind": "mixed",
+      "body_text": "Der Zug ist leer. | Der Zug ist nicht leer.\nDas Eis ist groß. | Das Eis ist nicht groß.\nDas Rathaus ist alt. | Das Rathaus ist nicht alt.",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Der Zug ist leer.",
+              "Der Zug ist nicht leer."
+            ],
+            [
+              "Das Eis ist groß.",
+              "Das Eis ist nicht groß."
+            ],
+            [
+              "Das Rathaus ist alt.",
+              "Das Rathaus ist nicht alt."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Der Zug ist leer.",
+                "Der Zug ist nicht leer."
+              ],
+              [
+                "Das Eis ist groß.",
+                "Das Eis ist nicht groß."
+              ],
+              [
+                "Das Rathaus ist alt.",
+                "Das Rathaus ist nicht alt."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Der Zug ist leer.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Der Zug ist nicht leer.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Eis ist groß.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Eis ist nicht groß.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Rathaus ist alt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Rathaus ist nicht alt.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-4-s10",
+      "order": 10,
+      "heading": "D. 句子成分 Satzteil",
+      "level": "h4",
+      "heading_path": [
+        "否定：Die Negation",
+        "II. 否定词 nicht: Negation \"nicht\"",
+        "D. 句子成分 Satzteil"
+      ],
+      "kind": "mixed",
+      "body_text": "句子成分：宾语，介词宾语，状语等各种成分。一般而言，nicht 放在需要否定的成分前面。\nIch komme aus Frankfurt. | Ich komme nicht aus Frankfurt. (不能说成 Ich komme aus nicht Frankfurt。介词短语不可以随便拆开)\nAnna wohnt in Köln. | Anna wohnt nicht in Köln.\nEr lernt Deutsch. | Er lernt nicht Deutsch.\nWir fahren heute nach Berlin. | Wir fahren nicht heute nach Berlin. / Wir fahren heute nicht nach Berlin.\nIch liebe dich. | Ich liebe dich nicht. / Ich liebe nicht dich.",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Ich komme aus Frankfurt.",
+              "Ich komme nicht aus Frankfurt. (不能说成 Ich komme aus nicht Frankfurt。介词短语不可以随便拆开)"
+            ],
+            [
+              "Anna wohnt in Köln.",
+              "Anna wohnt nicht in Köln."
+            ],
+            [
+              "Er lernt Deutsch.",
+              "Er lernt nicht Deutsch."
+            ],
+            [
+              "Wir fahren heute nach Berlin.",
+              "Wir fahren nicht heute nach Berlin. / Wir fahren heute nicht nach Berlin."
+            ],
+            [
+              "Ich liebe dich.",
+              "Ich liebe dich nicht. / Ich liebe nicht dich."
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "句子成分：宾语，介词宾语，状语等各种成分。一般而言，nicht 放在需要否定的成分前面。"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Ich komme aus Frankfurt.",
+                "Ich komme nicht aus Frankfurt. (不能说成 Ich komme aus nicht Frankfurt。介词短语不可以随便拆开)"
+              ],
+              [
+                "Anna wohnt in Köln.",
+                "Anna wohnt nicht in Köln."
+              ],
+              [
+                "Er lernt Deutsch.",
+                "Er lernt nicht Deutsch."
+              ],
+              [
+                "Wir fahren heute nach Berlin.",
+                "Wir fahren nicht heute nach Berlin. / Wir fahren heute nicht nach Berlin."
+              ],
+              [
+                "Ich liebe dich.",
+                "Ich liebe dich nicht. / Ich liebe nicht dich."
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich komme aus Frankfurt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich komme nicht aus Frankfurt.",
+          "zh": "(不能说成 Ich komme aus nicht Frankfurt。介词短语不可以随便拆开)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Anna wohnt in Köln.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Anna wohnt nicht in Köln.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Er lernt Deutsch.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Er lernt nicht Deutsch.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir fahren heute nach Berlin.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir fahren nicht heute nach Berlin. / Wir fahren heute nicht nach Berlin.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich liebe dich.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich liebe dich nicht. / Ich liebe nicht dich.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

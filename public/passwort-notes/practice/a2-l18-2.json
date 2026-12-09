@@ -1,0 +1,286 @@
+{
+  "lessonId": "a2-l18-2",
+  "unitId": "pd-a2-l18-2",
+  "items": [
+    {
+      "id": "pd-a2-l18-2-v1",
+      "german": "das Weltall",
+      "zh": "宇宙",
+      "sentenceDe": "das Weltall",
+      "sentenceZh": "宇宙",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-2-v2",
+      "german": "der Astronaut",
+      "zh": "宇航员",
+      "sentenceDe": "der Astronaut",
+      "sentenceZh": "宇航员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-2-v3",
+      "german": "das All",
+      "zh": "宇宙",
+      "sentenceDe": "das All",
+      "sentenceZh": "宇宙",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-2-v4",
+      "german": "der Belichtungmesser",
+      "zh": "曝光表",
+      "sentenceDe": "der Belichtungmesser",
+      "sentenceZh": "曝光表",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-2-p1",
+      "german": "Der Japaner Kazuo Tashima gründete 1928 in Zusammenarbeit mit deutschen Ingenieuren in Osaka die Firma “Shashinki Shoten”, die “Deutsch-Japanische Fotofirma”. Anfangs hatte die Firma nur 20 Mitarbeiter.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Japaner Kazuo Tashima gründete 1928 in Zusammenarbeit mit deutschen Ingenieuren in Osaka die Firma “Shashinki Shoten”, die “Deutsch-Japanische Fotofirma”. Anfangs hatte die Firma nur 20 Mitarbeiter.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p2",
+      "german": "anfangs = am Anfang",
+      "zh": "起初，起先",
+      "sentenceDe": "anfangs = am Anfang",
+      "sentenceZh": "起初，起先",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p3",
+      "german": "Die erste Kamera, die “Nifcalette” hieß, kam 1929 auf den Markt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die erste Kamera, die “Nifcalette” hieß, kam 1929 auf den Markt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p4",
+      "german": "auf den Markt kommen",
+      "zh": "上市销售",
+      "sentenceDe": "auf den Markt kommen",
+      "sentenceZh": "上市销售",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p5",
+      "german": "Es blieb jedoch nicht nur bei Kameras: 1958 produzierte die Firma ihr erstes Planetarium und zwei Jahre später dann ihren ersten Kopierer, den “Minolta CopyMaster”.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es blieb jedoch nicht nur bei Kameras: 1958 produzierte die Firma ihr erstes Planetarium und zwei Jahre später dann ihren ersten Kopierer, den “Minolta CopyMaster”.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p6",
+      "german": "jedoch",
+      "zh": "然而，但是",
+      "sentenceDe": "jedoch",
+      "sentenceZh": "然而，但是",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p7",
+      "german": "1962 reiste Minolta das erste Mal ins Weltall.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1962 reiste Minolta das erste Mal ins Weltall.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p8",
+      "german": "US-Astronauten machten beim ersten bemannten Raumflug mit der HI-Matic-Kamera sensationelle Bilder von der Erde. Sechs Jahre später flog Minolta zum zweiten Mal ins All: Astronauten benutzten an Bord der Apollo 8 einen Minolta-Belichtungsmesser.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "US-Astronauten machten beim ersten bemannten Raumflug mit der HI-Matic-Kamera sensationelle Bilder von der Erde. Sechs Jahre später flog Minolta zum zweiten Mal ins All: Astronauten benutzten an Bord der Apollo 8 einen Minolta-Belichtungsmesser.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p9",
+      "german": "US = USA",
+      "zh": "美国",
+      "sentenceDe": "US = USA",
+      "sentenceZh": "美国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p10",
+      "german": "bemannt",
+      "zh": "载人的，有人驾驶的 -> bemannen 的第二分词形式",
+      "sentenceDe": "bemannt",
+      "sentenceZh": "载人的，有人驾驶的 -> bemannen 的第二分词形式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p11",
+      "german": "Ich bin noch nicht bemannt.",
+      "zh": "我还没有嫁人。",
+      "sentenceDe": "Ich bin noch nicht bemannt.",
+      "sentenceZh": "我还没有嫁人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p12",
+      "german": "sensationell",
+      "zh": "引起轰动的",
+      "sentenceDe": "sensationell",
+      "sentenceZh": "引起轰动的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p13",
+      "german": "Der Erfolg war sensationell.",
+      "zh": "这次的成功引起了轰动。",
+      "sentenceDe": "Der Erfolg war sensationell.",
+      "sentenceZh": "这次的成功引起了轰动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p14",
+      "german": "1985 starb der Firmengründer Tashima, doch mit der Firma ging es weiterhin bergauf.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1985 starb der Firmengründer Tashima, doch mit der Firma ging es weiterhin bergauf.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p15",
+      "german": "bergauf",
+      "zh": "副词，上山，上坡",
+      "sentenceDe": "bergauf",
+      "sentenceZh": "副词，上山，上坡",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p16",
+      "german": "bergauf gehen",
+      "zh": "走上山路，呈上升趋势",
+      "sentenceDe": "bergauf gehen",
+      "sentenceZh": "走上山路，呈上升趋势",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p17",
+      "german": "doch",
+      "zh": "然而",
+      "sentenceDe": "doch",
+      "sentenceZh": "然而",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p18",
+      "german": "jedoch vs. doch vs. aber",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jedoch vs. doch vs. aber",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p19",
+      "german": "aber",
+      "zh": "相对于 doch 和 jedoch 比较口语化，doch 和 jedoch 在口语中不常用",
+      "sentenceDe": "aber",
+      "sentenceZh": "相对于 doch 和 jedoch 比较口语化，doch 和 jedoch 在口语中不常用",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p20",
+      "german": "Ich habe ihn zu meiner Party eingeladen, aber er ist nicht gekommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe ihn zu meiner Party eingeladen, aber er ist nicht gekommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p21",
+      "german": "Ich habe ihn zu meiner Party eingeladen, doch er ist nicht gekommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe ihn zu meiner Party eingeladen, doch er ist nicht gekommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p22",
+      "german": "Ich habe ihn zu meiner Party eingeladen, jedoch ist er nicht gekommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe ihn zu meiner Party eingeladen, jedoch ist er nicht gekommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p23",
+      "german": "In den 80er Jahren begannen die Minolta-Techniker mit der Videoproduktion",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In den 80er Jahren begannen die Minolta-Techniker mit der Videoproduktion",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p24",
+      "german": "mit + etwas (D) beginnen",
+      "zh": "开始做某事",
+      "sentenceDe": "mit + etwas (D) beginnen",
+      "sentenceZh": "开始做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p25",
+      "german": "mit + etwas (D) angangen",
+      "zh": "开始某事",
+      "sentenceDe": "mit + etwas (D) angangen",
+      "sentenceZh": "开始某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p26",
+      "german": "haben",
+      "zh": "和 sein 属于特殊变化。",
+      "sentenceDe": "haben",
+      "sentenceZh": "和 sein 属于特殊变化。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p27",
+      "german": "Stamm (词干) + Präteritumsendung (-te) + Personalendungen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Stamm (词干) + Präteritumsendung (-te) + Personalendungen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p28",
+      "german": "US-Astronauten machten sensationelle Bilder von der Erde.",
+      "zh": "美国宇航员拍摄了一组轰动一时的地球照片。",
+      "sentenceDe": "US-Astronauten machten sensationelle Bilder von der Erde.",
+      "sentenceZh": "美国宇航员拍摄了一组轰动一时的地球照片。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p29",
+      "german": "Sechs Jahre später flog Minolta zum zweiten Mal ins All.",
+      "zh": "6年之后 Minolta 再一次进军宇宙。",
+      "sentenceDe": "Sechs Jahre später flog Minolta zum zweiten Mal ins All.",
+      "sentenceZh": "6年之后 Minolta 再一次进军宇宙。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p30",
+      "german": "Wie war doch Ihr Telefonnummer?",
+      "zh": "您的电话是多少呢？",
+      "sentenceDe": "Wie war doch Ihr Telefonnummer?",
+      "sentenceZh": "您的电话是多少呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-2-p31",
+      "german": "haben",
+      "zh": "和 sein 在口语和书面语中，都是常用过去式，少用现在完成时。",
+      "sentenceDe": "haben",
+      "sentenceZh": "和 sein 在口语和书面语中，都是常用过去式，少用现在完成时。",
+      "pos": "phrase"
+    }
+  ]
+}

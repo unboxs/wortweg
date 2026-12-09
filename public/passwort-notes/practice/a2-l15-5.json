@@ -1,0 +1,294 @@
+{
+  "lessonId": "a2-l15-5",
+  "unitId": "pd-a2-l15-5",
+  "items": [
+    {
+      "id": "pd-a2-l15-5-v1",
+      "german": "die Ausstattung",
+      "zh": "布置",
+      "sentenceDe": "die Ausstattung",
+      "sentenceZh": "布置",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-5-v2",
+      "german": "ein/richten",
+      "zh": "布置",
+      "sentenceDe": "ein/richten",
+      "sentenceZh": "布置",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l15-5-v3",
+      "german": "durchwehen",
+      "zh": "充满，充溢",
+      "sentenceDe": "durchwehen",
+      "sentenceZh": "充满，充溢",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l15-5-v4",
+      "german": "die Küche",
+      "zh": "烹饪法",
+      "sentenceDe": "die Küche",
+      "sentenceZh": "烹饪法",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-5-v5",
+      "german": "unbedingt",
+      "zh": "无条件的",
+      "sentenceDe": "unbedingt",
+      "sentenceZh": "无条件的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l15-5-v6",
+      "german": "das Muss",
+      "zh": "必须做的一件事情",
+      "sentenceDe": "das Muss",
+      "sentenceZh": "必须做的一件事情",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-5-v7",
+      "german": "der Gaststättenführer",
+      "zh": "旅馆指南",
+      "sentenceDe": "der Gaststättenführer",
+      "sentenceZh": "旅馆指南",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-5-p1",
+      "german": "Ausstatung",
+      "zh": "相当于 Einrichtung",
+      "sentenceDe": "Ausstatung",
+      "sentenceZh": "相当于 Einrichtung",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p2",
+      "german": "richtet ein, eingerichtet",
+      "zh": "动词变位",
+      "sentenceDe": "richtet ein, eingerichtet",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p3",
+      "german": "durchwehen",
+      "zh": "不可分动词",
+      "sentenceDe": "durchwehen",
+      "sentenceZh": "不可分动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p4",
+      "german": "A + durchwehen",
+      "zh": "把 … 充满",
+      "sentenceDe": "A + durchwehen",
+      "sentenceZh": "把 … 充满",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p5",
+      "german": "Küche = Kochkunst",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Küche = Kochkunst",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p6",
+      "german": "nach",
+      "zh": "根据，按照",
+      "sentenceDe": "nach",
+      "sentenceZh": "根据，按照",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p7",
+      "german": "Gaststätte = Hotel",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Gaststätte = Hotel",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-v8",
+      "german": "edel",
+      "zh": "贵族的，高贵的",
+      "sentenceDe": "edel",
+      "sentenceZh": "贵族的，高贵的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l15-5-p8",
+      "german": "Vis-à-vis der Universität, auch für Langschläfer (Frühstück bis 20 Uhr)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Vis-à-vis der Universität, auch für Langschläfer (Frühstück bis 20 Uhr)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p9",
+      "german": "Gegenüber dem Bahnhof steht ein modernes Hochhaus.",
+      "zh": "在火车站的对面矗立着一座非常现代化的高楼。",
+      "sentenceDe": "Gegenüber dem Bahnhof steht ein modernes Hochhaus.",
+      "sentenceZh": "在火车站的对面矗立着一座非常现代化的高楼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p10",
+      "german": "Langschläfer",
+      "zh": "爱睡懒觉的人",
+      "sentenceDe": "Langschläfer",
+      "sentenceZh": "爱睡懒觉的人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p11",
+      "german": "in zentraler Lage, nur wenige Schritte vom Stephansdom",
+      "zh": "（笔记短语）",
+      "sentenceDe": "in zentraler Lage, nur wenige Schritte vom Stephansdom",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p12",
+      "german": "in zentraler Lage = in der Stadtmitte",
+      "zh": "（笔记短语）",
+      "sentenceDe": "in zentraler Lage = in der Stadtmitte",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p13",
+      "german": "Prächtige Ausstellung, warme, wohnliche Atmosphäre, die junge Menschen anzieht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Prächtige Ausstellung, warme, wohnliche Atmosphäre, die junge Menschen anzieht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p14",
+      "german": "Die Atmosphäre zieht junge Menschen an.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Atmosphäre zieht junge Menschen an.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p15",
+      "german": "Edle, aber kühle Atmosphäre, für gemütlichen Plausch nicht geeignet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Edle, aber kühle Atmosphäre, für gemütlichen Plausch nicht geeignet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p16",
+      "german": "edle Atmosphäre",
+      "zh": "（笔记短语）",
+      "sentenceDe": "edle Atmosphäre",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p17",
+      "german": "Guter Wein gefällt mir sehr.",
+      "zh": "我喜欢好的酒。",
+      "sentenceDe": "Guter Wein gefällt mir sehr.",
+      "sentenceZh": "我喜欢好的酒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p18",
+      "german": "Leckeres Essen ist für uns ganz wichtig.",
+      "zh": "食物可口对我们来说非常的重要。",
+      "sentenceDe": "Leckeres Essen ist für uns ganz wichtig.",
+      "sentenceZh": "食物可口对我们来说非常的重要。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p19",
+      "german": "In Wien sind viele schöne Kaffeehäuser.",
+      "zh": "在维也纳有很多漂亮的咖啡馆。",
+      "sentenceDe": "In Wien sind viele schöne Kaffeehäuser.",
+      "sentenceZh": "在维也纳有很多漂亮的咖啡馆。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p20",
+      "german": "Ich trinke gerne guten Wein.",
+      "zh": "我喜欢喝好酒。",
+      "sentenceDe": "Ich trinke gerne guten Wein.",
+      "sentenceZh": "我喜欢喝好酒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p21",
+      "german": "Ich trage gern blaue Hose.",
+      "zh": "我喜欢穿蓝色的裤子。",
+      "sentenceDe": "Ich trage gern blaue Hose.",
+      "sentenceZh": "我喜欢穿蓝色的裤子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p22",
+      "german": "In Wien gibt es schöne Kaffeehäuser.",
+      "zh": "在维也纳有好的咖啡馆。",
+      "sentenceDe": "In Wien gibt es schöne Kaffeehäuser.",
+      "sentenceZh": "在维也纳有好的咖啡馆。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p23",
+      "german": "Er ist zufrieden mit gutem Wein.",
+      "zh": "他对好酒感到非常的满意。",
+      "sentenceDe": "Er ist zufrieden mit gutem Wein.",
+      "sentenceZh": "他对好酒感到非常的满意。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p24",
+      "german": "Das Kaffeehaus liegt in zentraler Lage.",
+      "zh": "这个咖啡馆位于中心的位置。",
+      "sentenceDe": "Das Kaffeehaus liegt in zentraler Lage.",
+      "sentenceZh": "这个咖啡馆位于中心的位置。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p25",
+      "german": "Bei solch schönem Wetter sollten wir einen Ausflug machen.",
+      "zh": "在这样的好天气下，我们应该去远足。",
+      "sentenceDe": "Bei solch schönem Wetter sollten wir einen Ausflug machen.",
+      "sentenceZh": "在这样的好天气下，我们应该去远足。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p26",
+      "german": "Das Kind bekommt viel neues Spielzeug.",
+      "zh": "那个孩子得到了很多新的玩具。",
+      "sentenceDe": "Das Kind bekommt viel neues Spielzeug.",
+      "sentenceZh": "那个孩子得到了很多新的玩具。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p27",
+      "german": "Dieser Laden hat nur wenig gute Sachen.",
+      "zh": "这些小店只有很少的一些好东西。",
+      "sentenceDe": "Dieser Laden hat nur wenig gute Sachen.",
+      "sentenceZh": "这些小店只有很少的一些好东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-5-p28",
+      "german": "Wir brauchen mehr aktive Mitglieder.",
+      "zh": "我们需要更多比较积极的成员。",
+      "sentenceDe": "Wir brauchen mehr aktive Mitglieder.",
+      "sentenceZh": "我们需要更多比较积极的成员。",
+      "pos": "phrase"
+    }
+  ]
+}

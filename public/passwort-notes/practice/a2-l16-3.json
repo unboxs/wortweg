@@ -1,0 +1,390 @@
+{
+  "lessonId": "a2-l16-3",
+  "unitId": "pd-a2-l16-3",
+  "items": [
+    {
+      "id": "pd-a2-l16-3-v1",
+      "german": "die Beschäftigung",
+      "zh": "活动",
+      "sentenceDe": "die Beschäftigung",
+      "sentenceZh": "活动",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-3-v2",
+      "german": "der Einkaufsbummel",
+      "zh": "逛街买东西",
+      "sentenceDe": "der Einkaufsbummel",
+      "sentenceZh": "逛街买东西",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-3-v3",
+      "german": "der Ausflug",
+      "zh": "郊游，远足",
+      "sentenceDe": "der Ausflug",
+      "sentenceZh": "郊游，远足",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-3-p1",
+      "german": "nach jm. / etw. (D) + suchen",
+      "zh": "试着寻找，想找到",
+      "sentenceDe": "nach jm. / etw. (D) + suchen",
+      "sentenceZh": "试着寻找，想找到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p2",
+      "german": "Der Mann sucht gerade nach einem Vorwand.",
+      "zh": "这男人想找到一个借口。",
+      "sentenceDe": "Der Mann sucht gerade nach einem Vorwand.",
+      "sentenceZh": "这男人想找到一个借口。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p3",
+      "german": "einen Ausflug machen",
+      "zh": "去郊游，去远足",
+      "sentenceDe": "einen Ausflug machen",
+      "sentenceZh": "去郊游，去远足",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p4",
+      "german": "aufhören",
+      "zh": "不及物动词，表示 “停止，终止” Jeanette hört heute erst um 6 Uhr auf zu arbeiten. Jeanette 今天直到6点才结束工作。",
+      "sentenceDe": "aufhören",
+      "sentenceZh": "不及物动词，表示 “停止，终止” Jeanette hört heute erst um 6 Uhr auf zu arbeiten. Jeanette 今天直到6点才结束工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p5",
+      "german": "Der Regen hat aufgehört.",
+      "zh": "雨停了。",
+      "sentenceDe": "Der Regen hat aufgehört.",
+      "sentenceZh": "雨停了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p6",
+      "german": "Hör endlich auf!",
+      "zh": "你闭嘴! 给我打住!",
+      "sentenceDe": "Hör endlich auf!",
+      "sentenceZh": "你闭嘴! 给我打住!",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p7",
+      "german": "versprechen",
+      "zh": "答应，许诺 Susanne verspricht pünktlich zu kommen. Susanne 答应说会准时来。",
+      "sentenceDe": "versprechen",
+      "sentenceZh": "答应，许诺 Susanne verspricht pünktlich zu kommen. Susanne 答应说会准时来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p8",
+      "german": "jm. etw. versprechen",
+      "zh": "向某人许诺某事",
+      "sentenceDe": "jm. etw. versprechen",
+      "sentenceZh": "向某人许诺某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p9",
+      "german": "Ich verspreche meinem Sohn ein Fahrrad.",
+      "zh": "我向我的儿子承诺，我要给他买俩自行车。",
+      "sentenceDe": "Ich verspreche meinem Sohn ein Fahrrad.",
+      "sentenceZh": "我向我的儿子承诺，我要给他买俩自行车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p10",
+      "german": "sich (D) etw. von jm. / etw. (D) versprechen",
+      "zh": "对某人/某事有所期待",
+      "sentenceDe": "sich (D) etw. von jm. / etw. (D) versprechen",
+      "sentenceZh": "对某人/某事有所期待",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p11",
+      "german": "Was versprichst du dir von dem Geburtstagsgeschenk?",
+      "zh": "你对生日礼物有什么期待吗？",
+      "sentenceDe": "Was versprichst du dir von dem Geburtstagsgeschenk?",
+      "sentenceZh": "你对生日礼物有什么期待吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p12",
+      "german": "Ich verspreche mir davon ein Fahrrad.",
+      "zh": "我想要一辆自行车。",
+      "sentenceDe": "Ich verspreche mir davon ein Fahrrad.",
+      "sentenceZh": "我想要一辆自行车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p13",
+      "german": "Ich hatte mir von dem neuen Mitarbeiter eigentlich mehr versprochen.",
+      "zh": "我对这个新人其实期待是更多的。",
+      "sentenceDe": "Ich hatte mir von dem neuen Mitarbeiter eigentlich mehr versprochen.",
+      "sentenceZh": "我对这个新人其实期待是更多的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p14",
+      "german": "unternehmen",
+      "zh": "进行，做 Susanne findet es toll, etwas mit Jeanette zu unternehmen. Susanne 觉得跟 Jeanette 一起做点儿什么真是太棒了。",
+      "sentenceDe": "unternehmen",
+      "sentenceZh": "进行，做 Susanne findet es toll, etwas mit Jeanette zu unternehmen. Susanne 觉得跟 Jeanette 一起做点儿什么真是太棒了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p15",
+      "german": "einen Ausflug unternehmen",
+      "zh": "进行一场远足",
+      "sentenceDe": "einen Ausflug unternehmen",
+      "sentenceZh": "进行一场远足",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p16",
+      "german": "einen Spaziergang unternehmen",
+      "zh": "去散步",
+      "sentenceDe": "einen Spaziergang unternehmen",
+      "sentenceZh": "去散步",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p17",
+      "german": "absagen (通知)",
+      "zh": "取消 (预订的活动) Susanne versucht ihren Termin abzusagen. Susanne 试着取消她的预约行程。",
+      "sentenceDe": "absagen (通知)",
+      "sentenceZh": "取消 (预订的活动) Susanne versucht ihren Termin abzusagen. Susanne 试着取消她的预约行程。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p18",
+      "german": "den Besuch absagen",
+      "zh": "取消拜访",
+      "sentenceDe": "den Besuch absagen",
+      "sentenceZh": "取消拜访",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p19",
+      "german": "zu dritt",
+      "zh": "三人一起 Es ist bestimmt lustig, zu dritt auszugehen. 三个人一起出行一定会很有趣。",
+      "sentenceDe": "zu dritt",
+      "sentenceZh": "三人一起 Es ist bestimmt lustig, zu dritt auszugehen. 三个人一起出行一定会很有趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p20",
+      "german": "zu",
+      "zh": "+ 序数词",
+      "sentenceDe": "zu",
+      "sentenceZh": "+ 序数词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p21",
+      "german": "zu zweit spielen",
+      "zh": "两个人一起玩",
+      "sentenceDe": "zu zweit spielen",
+      "sentenceZh": "两个人一起玩",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p22",
+      "german": "zu viertel reisen",
+      "zh": "四个人一起去郊游",
+      "sentenceDe": "zu viertel reisen",
+      "sentenceZh": "四个人一起去郊游",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p23",
+      "german": "Ja, dringend.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, dringend.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p24",
+      "german": "dringend",
+      "zh": "迫切的，急需的",
+      "sentenceDe": "dringend",
+      "sentenceZh": "迫切的，急需的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p25",
+      "german": "Nein, aber ich habe angefangen meinen Schreibtisch aufzuräumen. Das totale Chaos, sag ich dir … Außerdem muss ich heute früher gehen wegen meiner Arbeitserlaubnis.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nein, aber ich habe angefangen meinen Schreibtisch aufzuräumen. Das totale Chaos, sag ich dir … Außerdem muss ich heute früher gehen wegen meiner Arbeitserlaubnis.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p26",
+      "german": "Am Vormittag schaue ich mir ‘ne Wohnung an.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Am Vormittag schaue ich mir ‘ne Wohnung an.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p27",
+      "german": "Kannst du die Wohnung nicht an einem anderen Tag anschauen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kannst du die Wohnung nicht an einem anderen Tag anschauen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p28",
+      "german": "Wenn das Wetter so schön ist wie heute, dann können wir natürlich auch einen Ausflug machen. Auf den Uetliberg zum Beispiel.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn das Wetter so schön ist wie heute, dann können wir natürlich auch einen Ausflug machen. Auf den Uetliberg zum Beispiel.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p29",
+      "german": "Hast du von dem schon mal gehöft?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hast du von dem schon mal gehöft?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p30",
+      "german": "von etw. (D) hören",
+      "zh": "听到，得知",
+      "sentenceDe": "von etw. (D) hören",
+      "sentenceZh": "听到，得知",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p31",
+      "german": "Der Hausberg von Zürich sozusagen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Hausberg von Zürich sozusagen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p32",
+      "german": "Manche Verben / Normen / Adjektive",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Manche Verben / Normen / Adjektive",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p33",
+      "german": "Susanne hat früh angefangen, den Schreibtisch aufzuräumen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Susanne hat früh angefangen, den Schreibtisch aufzuräumen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p34",
+      "german": "Sie hört um 15 Uhr auf zu arbeiten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie hört um 15 Uhr auf zu arbeiten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p35",
+      "german": "Sie versucht Ihren Termin abzusagen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie versucht Ihren Termin abzusagen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p36",
+      "german": "Susanne hat Zeit, am Bahnhof anzurufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Susanne hat Zeit, am Bahnhof anzurufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p37",
+      "german": "Es ist angenehm, auf dem Hechtplatz in der Sonne zu sitzen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es ist angenehm, auf dem Hechtplatz in der Sonne zu sitzen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p38",
+      "german": "Es ist anstrengend, am Samstag in der Stadt einzukaufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es ist anstrengend, am Samstag in der Stadt einzukaufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p39",
+      "german": "es ist wichtig …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "es ist wichtig …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p40",
+      "german": "es ist schlecht …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "es ist schlecht …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p41",
+      "german": "es ist richtig …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "es ist richtig …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p42",
+      "german": "es ist schwierig …",
+      "zh": "等等",
+      "sentenceDe": "es ist schwierig …",
+      "sentenceZh": "等等",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p43",
+      "german": "Ich wünsche zu schlafen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich wünsche zu schlafen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p44",
+      "german": "Es ist angenehm, in der Sonne zu sitzen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es ist angenehm, in der Sonne zu sitzen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-3-p45",
+      "german": "zu",
+      "zh": "放在前缀和词干的中间，不能分开",
+      "sentenceDe": "zu",
+      "sentenceZh": "放在前缀和词干的中间，不能分开",
+      "pos": "phrase"
+    }
+  ]
+}

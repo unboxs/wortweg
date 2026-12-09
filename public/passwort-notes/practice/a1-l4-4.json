@@ -1,0 +1,534 @@
+{
+  "lessonId": "a1-l4-4",
+  "unitId": "pd-a1-l4-4",
+  "items": [
+    {
+      "id": "pd-a1-l4-4-p1",
+      "german": "Das ist ein Computer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist ein Computer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p2",
+      "german": "Das ist kein Computer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist kein Computer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p3",
+      "german": "Das ist ein Telefon.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist ein Telefon.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p4",
+      "german": "Das ist kein Telefon.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist kein Telefon.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p5",
+      "german": "Das ist eine Wohnung.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist eine Wohnung.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p6",
+      "german": "Das ist keine Wohnung.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist keine Wohnung.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p7",
+      "german": "Das sind Bücher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind Bücher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p8",
+      "german": "Das sind keine Bücher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind keine Bücher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p9",
+      "german": "Ich habe einen Computer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe einen Computer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p10",
+      "german": "Ich habe keinen Computer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe keinen Computer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p11",
+      "german": "Ich habe ein Telefon.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe ein Telefon.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p12",
+      "german": "Ich habe kein Telefon.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe kein Telefon.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p13",
+      "german": "Ich habe eine Wohnung.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe eine Wohnung.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p14",
+      "german": "Ich habe keine Wohnung.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe keine Wohnung.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p15",
+      "german": "Ich habe Bücher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe Bücher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p16",
+      "german": "Ich habe keine Bücher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe keine Bücher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p17",
+      "german": "keine",
+      "zh": "零冠词的复数名词",
+      "sentenceDe": "keine",
+      "sentenceZh": "零冠词的复数名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-v1",
+      "german": "der Unterricht",
+      "zh": "(阳性不可数名词)：否定词用",
+      "sentenceDe": "der Unterricht",
+      "sentenceZh": "(阳性不可数名词)：否定词用",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v2",
+      "german": "das Geld",
+      "zh": "(中性不可数名词)：否定词用",
+      "sentenceDe": "das Geld",
+      "sentenceZh": "(中性不可数名词)：否定词用",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v3",
+      "german": "die Zeit",
+      "zh": "(阴性不可数名词)：否定词用",
+      "sentenceDe": "die Zeit",
+      "sentenceZh": "(阴性不可数名词)：否定词用",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-p18",
+      "german": "Ich habe Unterricht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe Unterricht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p19",
+      "german": "Ich habe keinen Unterricht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe keinen Unterricht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p20",
+      "german": "Ich habe Geld.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe Geld.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p21",
+      "german": "Ich habe kein Geld.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe kein Geld.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p22",
+      "german": "Ich habe Zeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe Zeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p23",
+      "german": "Ich habe keine Zeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe keine Zeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p24",
+      "german": "aber (例外)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "aber (例外)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p25",
+      "german": "Ich habe viel Geld.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe viel Geld.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p26",
+      "german": "Ich habe nicht viel Geld.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe nicht viel Geld.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-v4",
+      "german": "die Bestellung",
+      "zh": "点菜，点单",
+      "sentenceDe": "die Bestellung",
+      "sentenceZh": "点菜，点单",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v5",
+      "german": "das Wetter",
+      "zh": "天气",
+      "sentenceDe": "das Wetter",
+      "sentenceZh": "天气",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v6",
+      "german": "die Idee",
+      "zh": "主意",
+      "sentenceDe": "die Idee",
+      "sentenceZh": "主意",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v7",
+      "german": "das Stück",
+      "zh": "(量词) 块，段",
+      "sentenceDe": "das Stück",
+      "sentenceZh": "(量词) 块，段",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v8",
+      "german": "das Stück (Kuchen)",
+      "zh": "一块 (糕点)",
+      "sentenceDe": "das Stück (Kuchen)",
+      "sentenceZh": "一块 (糕点)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v9",
+      "german": "die Dame",
+      "zh": "女士",
+      "sentenceDe": "die Dame",
+      "sentenceZh": "女士",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v10",
+      "german": "die Speisekarte",
+      "zh": "菜单",
+      "sentenceDe": "die Speisekarte",
+      "sentenceZh": "菜单",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-p27",
+      "german": "bestellen",
+      "zh": "点单，点菜，预定 ein Buch / eine Karte bestellen. 预定一本书，一张门票。",
+      "sentenceDe": "bestellen",
+      "sentenceZh": "点单，点菜，预定 ein Buch / eine Karte bestellen. 预定一本书，一张门票。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p28",
+      "german": "Wir möchten gern bestellen.",
+      "zh": "我们想点菜。",
+      "sentenceDe": "Wir möchten gern bestellen.",
+      "sentenceZh": "我们想点菜。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p29",
+      "german": "Das Wetter ist nicht schön.",
+      "zh": "天气不好。",
+      "sentenceDe": "Das Wetter ist nicht schön.",
+      "sentenceZh": "天气不好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p30",
+      "german": "Ich habe eine Idee!",
+      "zh": "我有一个想法！",
+      "sentenceDe": "Ich habe eine Idee!",
+      "sentenceZh": "我有一个想法！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p31",
+      "german": "bitte schön (此处)",
+      "zh": "请问 Bitte schön, was nehmen Sie? 请问您想点什么呢？",
+      "sentenceDe": "bitte schön (此处)",
+      "sentenceZh": "请问 Bitte schön, was nehmen Sie? 请问您想点什么呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p32",
+      "german": "A: Danke schön.",
+      "zh": "谢谢。",
+      "sentenceDe": "A: Danke schön.",
+      "sentenceZh": "谢谢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p33",
+      "german": "B: Bitte schön.",
+      "zh": "不客气。",
+      "sentenceDe": "B: Bitte schön.",
+      "sentenceZh": "不客气。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p34",
+      "german": "nehmen (此处)",
+      "zh": "要，买 Ich nehme den Bus. 我乘坐公共汽车。",
+      "sentenceDe": "nehmen (此处)",
+      "sentenceZh": "要，买 Ich nehme den Bus. 我乘坐公共汽车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p35",
+      "german": "Ich nehme den Computer.",
+      "zh": "我买这台电脑了。",
+      "sentenceDe": "Ich nehme den Computer.",
+      "sentenceZh": "我买这台电脑了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p36",
+      "german": "Was nimmst du, Peter? Peter",
+      "zh": "你吃什么？",
+      "sentenceDe": "Was nimmst du, Peter? Peter",
+      "sentenceZh": "你吃什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p37",
+      "german": "Ich möchte ein Stück Obstkuchen.",
+      "zh": "我想要一块水果蛋糕。",
+      "sentenceDe": "Ich möchte ein Stück Obstkuchen.",
+      "sentenceZh": "我想要一块水果蛋糕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p38",
+      "german": "ein Stück Obstkuchen Stück",
+      "zh": "做量词",
+      "sentenceDe": "ein Stück Obstkuchen Stück",
+      "sentenceZh": "做量词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p39",
+      "german": "zwölf Stücke Stück",
+      "zh": "做名词",
+      "sentenceDe": "zwölf Stücke Stück",
+      "sentenceZh": "做名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p40",
+      "german": "Meine Damen und Herren ...",
+      "zh": "我的女士们，先生们",
+      "sentenceDe": "Meine Damen und Herren ...",
+      "sentenceZh": "我的女士们，先生们",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p41",
+      "german": "machen",
+      "zh": "等于，合计 Das macht fünfzehn Euro zwangzig. 这些共计15欧20分。",
+      "sentenceDe": "machen",
+      "sentenceZh": "等于，合计 Das macht fünfzehn Euro zwangzig. 这些共计15欧20分。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p42",
+      "german": "Drei und fünf macht acht.",
+      "zh": "3加5等于8。",
+      "sentenceDe": "Drei und fünf macht acht.",
+      "sentenceZh": "3加5等于8。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p43",
+      "german": "zurück (此处)",
+      "zh": "找回 Eine Karte nach Freiburg und zurück. 往返弗莱堡的车票。",
+      "sentenceDe": "zurück (此处)",
+      "sentenceZh": "找回 Eine Karte nach Freiburg und zurück. 往返弗莱堡的车票。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p44",
+      "german": "Vielen Dank, und 4 Euro zurück.",
+      "zh": "谢谢，找您4欧。",
+      "sentenceDe": "Vielen Dank, und 4 Euro zurück.",
+      "sentenceZh": "谢谢，找您4欧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-p45",
+      "german": "Speisekarte bitte.",
+      "zh": "请拿一下菜单。",
+      "sentenceDe": "Speisekarte bitte.",
+      "sentenceZh": "请拿一下菜单。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-4-v11",
+      "german": "der Käse",
+      "zh": "(不可数名词) 奶酪，芝士",
+      "sentenceDe": "der Käse",
+      "sentenceZh": "(不可数名词) 奶酪，芝士",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v12",
+      "german": "der Kuchen",
+      "zh": "(切成块状的) 蛋糕",
+      "sentenceDe": "der Kuchen",
+      "sentenceZh": "(切成块状的) 蛋糕",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v13",
+      "german": "die Torte",
+      "zh": "(圆形的) 蛋糕",
+      "sentenceDe": "die Torte",
+      "sentenceZh": "(圆形的) 蛋糕",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v14",
+      "german": "der Saft",
+      "zh": "果汁，蔬菜汁",
+      "sentenceDe": "der Saft",
+      "sentenceZh": "果汁，蔬菜汁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v15",
+      "german": "der Apfelsaft",
+      "zh": "苹果汁",
+      "sentenceDe": "der Apfelsaft",
+      "sentenceZh": "苹果汁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v16",
+      "german": "die Wurst",
+      "zh": "(冷的) 香肠",
+      "sentenceDe": "die Wurst",
+      "sentenceZh": "(冷的) 香肠",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v17",
+      "german": "das Würstchen",
+      "zh": "(热的) 小香肠",
+      "sentenceDe": "das Würstchen",
+      "sentenceZh": "(热的) 小香肠",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v18",
+      "german": "die Milch",
+      "zh": "牛奶",
+      "sentenceDe": "die Milch",
+      "sentenceZh": "牛奶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v19",
+      "german": "das Mineralwasser",
+      "zh": "矿泉水",
+      "sentenceDe": "das Mineralwasser",
+      "sentenceZh": "矿泉水",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v20",
+      "german": "das Wasser",
+      "zh": "水",
+      "sentenceDe": "das Wasser",
+      "sentenceZh": "水",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-4-v21",
+      "german": "das Mineral",
+      "zh": "矿物质",
+      "sentenceDe": "das Mineral",
+      "sentenceZh": "矿物质",
+      "pos": "noun"
+    }
+  ]
+}

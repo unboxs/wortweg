@@ -1,0 +1,534 @@
+{
+  "lessonId": "b1-l28-7",
+  "unitId": "pd-b1-l28-7",
+  "items": [
+    {
+      "id": "pd-b1-l28-7-p1",
+      "german": "Partizip Perfekt: ist ... geworden",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Partizip Perfekt: ist ... geworden",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p2",
+      "german": "Ich möchte später Arzt werden.",
+      "zh": "我今后想要做医生。",
+      "sentenceDe": "Ich möchte später Arzt werden.",
+      "sentenceZh": "我今后想要做医生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p3",
+      "german": "Hans ist Vater geworden.",
+      "zh": "汉斯做爸爸了。",
+      "sentenceDe": "Hans ist Vater geworden.",
+      "sentenceZh": "汉斯做爸爸了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p4",
+      "german": "werden",
+      "zh": "变，变成，＋ 第一格。",
+      "sentenceDe": "werden",
+      "sentenceZh": "变，变成，＋ 第一格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p5",
+      "german": "Es wird immer wärmer.",
+      "zh": "天气越来越暖和了。",
+      "sentenceDe": "Es wird immer wärmer.",
+      "sentenceZh": "天气越来越暖和了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p6",
+      "german": "Du wirst immer schöner.",
+      "zh": "你变得越来越漂亮了。",
+      "sentenceDe": "Du wirst immer schöner.",
+      "sentenceZh": "你变得越来越漂亮了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p7",
+      "german": "werden",
+      "zh": "变，成为",
+      "sentenceDe": "werden",
+      "sentenceZh": "变，成为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p8",
+      "german": "Ich habe heute Geburtstag. Ich werde",
+      "zh": "18. 我今天过生日，我18岁了。",
+      "sentenceDe": "Ich habe heute Geburtstag. Ich werde",
+      "sentenceZh": "18. 我今天过生日，我18岁了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p9",
+      "german": "Es wird in der Zukunft immer mehr Autos geben.",
+      "zh": "未来会有越来越多的汽车。",
+      "sentenceDe": "Es wird in der Zukunft immer mehr Autos geben.",
+      "sentenceZh": "未来会有越来越多的汽车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p10",
+      "german": "Nach dem Studium werde ich eine Firma gründen.",
+      "zh": "大学毕业之后，我想建立一个公司。",
+      "sentenceDe": "Nach dem Studium werde ich eine Firma gründen.",
+      "sentenceZh": "大学毕业之后，我想建立一个公司。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p11",
+      "german": "Das Problem wird gelöst.",
+      "zh": "这个问题正在被解决。",
+      "sentenceDe": "Das Problem wird gelöst.",
+      "sentenceZh": "这个问题正在被解决。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p12",
+      "german": "Das Problem wurde gelöst.",
+      "zh": "这个问题过去被解决了。",
+      "sentenceDe": "Das Problem wurde gelöst.",
+      "sentenceZh": "这个问题过去被解决了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p13",
+      "german": "Das Problem ist gelöst worden.",
+      "zh": "这个问题已经被解决了。",
+      "sentenceDe": "Das Problem ist gelöst worden.",
+      "sentenceZh": "这个问题已经被解决了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p14",
+      "german": "Das Problem wird gelöst werden.",
+      "zh": "这个问题将要被解决。",
+      "sentenceDe": "Das Problem wird gelöst werden.",
+      "sentenceZh": "这个问题将要被解决。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p15",
+      "german": "wird",
+      "zh": "将来时助动词，werden：被动态助动词。",
+      "sentenceDe": "wird",
+      "sentenceZh": "将来时助动词，werden：被动态助动词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p16",
+      "german": "Und niemand hat mich unterbrochen, ich hatte das Gefühl, die hören mir richtig zu und so, und das Spielen hat auf einmal total Spaß gemacht und dieses Prüfungsgefühl war weg … Na ja, ich war also, ehrlich gesagt, nicht so überrascht, dass ich in die zweite Runde gekommen bin.",
+      "zh": "在考试的时候，都没有人打断我。当时我有这种感觉，那些考官都在仔细地听我说。突然一下子我的表演给我自己带来了乐趣，我忘记了自己在考试。所以说实话，我进入第二轮我自己一点儿都不惊讶。",
+      "sentenceDe": "Und niemand hat mich unterbrochen, ich hatte das Gefühl, die hören mir richtig zu und so, und das Spielen hat auf einmal total Spaß gemacht und dieses Prüfungsgefühl war weg … Na ja, ich war also, ehrlich gesagt, nicht so überrascht, dass ich in die zweite Runde gekommen bin.",
+      "sentenceZh": "在考试的时候，都没有人打断我。当时我有这种感觉，那些考官都在仔细地听我说。突然一下子我的表演给我自己带来了乐趣，我忘记了自己在考试。所以说实话，我进入第二轮我自己一点儿都不惊讶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p17",
+      "german": "auf einmal ＝ plötzlich",
+      "zh": "（笔记短语）",
+      "sentenceDe": "auf einmal ＝ plötzlich",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p18",
+      "german": "ehrlich gesagt",
+      "zh": "说实话",
+      "sentenceDe": "ehrlich gesagt",
+      "sentenceZh": "说实话",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p19",
+      "german": "Und das war dann wohl auch der Grund, warum ich meinen Monolog in der zweiten Runde so vermasselt hab': einfach die Angst.",
+      "zh": "这也就是为什么，我在第二轮考试的时候搞砸了自己的内心独白表演：因为害怕。",
+      "sentenceDe": "Und das war dann wohl auch der Grund, warum ich meinen Monolog in der zweiten Runde so vermasselt hab': einfach die Angst.",
+      "sentenceZh": "这也就是为什么，我在第二轮考试的时候搞砸了自己的内心独白表演：因为害怕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p20",
+      "german": "vermasseln",
+      "zh": "因为自己表现不佳而搞砸了某事",
+      "sentenceDe": "vermasseln",
+      "sentenceZh": "因为自己表现不佳而搞砸了某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-v1",
+      "german": "die Kommunikationsmedien",
+      "zh": "通讯媒介，通讯手段",
+      "sentenceDe": "die Kommunikationsmedien",
+      "sentenceZh": "通讯媒介，通讯手段",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v2",
+      "german": "die Massenmedien",
+      "zh": "大众传媒",
+      "sentenceDe": "die Massenmedien",
+      "sentenceZh": "大众传媒",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v3",
+      "german": "die Lesefähigkeit",
+      "zh": "阅读能力",
+      "sentenceDe": "die Lesefähigkeit",
+      "sentenceZh": "阅读能力",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v4",
+      "german": "die Empfehlung",
+      "zh": "推荐",
+      "sentenceDe": "die Empfehlung",
+      "sentenceZh": "推荐",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v5",
+      "german": "das ZDF",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das ZDF",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v6",
+      "german": "das Sendezentrum",
+      "zh": "发射中心",
+      "sentenceDe": "das Sendezentrum",
+      "sentenceZh": "发射中心",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v7",
+      "german": "die Kunst",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Kunst",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v8",
+      "german": "der Künstler",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Künstler",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v9",
+      "german": "die Kulisse",
+      "zh": "布景",
+      "sentenceDe": "die Kulisse",
+      "sentenceZh": "布景",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v10",
+      "german": "der Sender",
+      "zh": "电台，电视台",
+      "sentenceDe": "der Sender",
+      "sentenceZh": "电台，电视台",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v11",
+      "german": "die Sendung",
+      "zh": "节目",
+      "sentenceDe": "die Sendung",
+      "sentenceZh": "节目",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v12",
+      "german": "das Gelände",
+      "zh": "场地，场馆",
+      "sentenceDe": "das Gelände",
+      "sentenceZh": "场地，场馆",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v13",
+      "german": "das EXPO-Gelände",
+      "zh": "世博场地",
+      "sentenceDe": "das EXPO-Gelände",
+      "sentenceZh": "世博场地",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v14",
+      "german": "der Kick",
+      "zh": ") 乐趣",
+      "sentenceDe": "der Kick",
+      "sentenceZh": ") 乐趣",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v15",
+      "german": "der Pop",
+      "zh": "流行音乐，通俗音乐",
+      "sentenceDe": "der Pop",
+      "sentenceZh": "流行音乐，通俗音乐",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v16",
+      "german": "das Abonnement",
+      "zh": ") 订阅，预定",
+      "sentenceDe": "das Abonnement",
+      "sentenceZh": ") 订阅，预定",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v17",
+      "german": "der Briefkasten",
+      "zh": "信箱",
+      "sentenceDe": "der Briefkasten",
+      "sentenceZh": "信箱",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v18",
+      "german": "der Vorzugspreis",
+      "zh": "特价，优惠价格",
+      "sentenceDe": "der Vorzugspreis",
+      "sentenceZh": "特价，优惠价格",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v19",
+      "german": "der Vorzug",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Vorzug",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-v20",
+      "german": "der Leserbrief",
+      "zh": "读者来信",
+      "sentenceDe": "der Leserbrief",
+      "sentenceZh": "读者来信",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-7-p21",
+      "german": "lesen ＋ die Fähigkeit, -en",
+      "zh": "（笔记短语）",
+      "sentenceDe": "lesen ＋ die Fähigkeit, -en",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p22",
+      "german": "Adj. fähig",
+      "zh": "有能力的",
+      "sentenceDe": "Adj. fähig",
+      "sentenceZh": "有能力的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p23",
+      "german": "ig",
+      "zh": "结尾的形容词名词化 ＋ keit",
+      "sentenceDe": "ig",
+      "sentenceZh": "结尾的形容词名词化 ＋ keit",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p24",
+      "german": "jm etw (A) empfehlen",
+      "zh": "向某人推荐某物",
+      "sentenceDe": "jm etw (A) empfehlen",
+      "sentenceZh": "向某人推荐某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p25",
+      "german": "… steht für …",
+      "zh": "代表",
+      "sentenceDe": "… steht für …",
+      "sentenceZh": "代表",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p26",
+      "german": "senden",
+      "zh": "发射",
+      "sentenceDe": "senden",
+      "sentenceZh": "发射",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p27",
+      "german": "am Rand (e)",
+      "zh": "在边上",
+      "sentenceDe": "am Rand (e)",
+      "sentenceZh": "在边上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p28",
+      "german": "am Rand einer Stadt",
+      "zh": "城市的郊区",
+      "sentenceDe": "am Rand einer Stadt",
+      "sentenceZh": "城市的郊区",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p29",
+      "german": "künstlerisch",
+      "zh": "艺术的 Künstlerische Produktionen entstehen woanders. 艺术方面的制作在别处完成。",
+      "sentenceDe": "künstlerisch",
+      "sentenceZh": "艺术的 Künstlerische Produktionen entstehen woanders. 艺术方面的制作在别处完成。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p30",
+      "german": "künstlich",
+      "zh": "人造的，反义词 natürlich",
+      "sentenceDe": "künstlich",
+      "sentenceZh": "人造的，反义词 natürlich",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p31",
+      "german": "künstliche Blumen",
+      "zh": "人造花",
+      "sentenceDe": "künstliche Blumen",
+      "sentenceZh": "人造花",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p32",
+      "german": "künstliche Zähne",
+      "zh": "假牙",
+      "sentenceDe": "künstliche Zähne",
+      "sentenceZh": "假牙",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p33",
+      "german": "tausende",
+      "zh": "成千的，上千的 Jährlich besichtigen tausende Besucher das weitläufige Gelände. 每年都有成千上万的游客来参观这块广阔的土地。",
+      "sentenceDe": "tausende",
+      "sentenceZh": "成千的，上千的 Jährlich besichtigen tausende Besucher das weitläufige Gelände. 每年都有成千上万的游客来参观这块广阔的土地。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p34",
+      "german": "weitläufig",
+      "zh": "广阔的，宽敞的",
+      "sentenceDe": "weitläufig",
+      "sentenceZh": "广阔的，宽敞的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p35",
+      "german": "gehören (+Part. Perf)",
+      "zh": "需要，该 So ein Lärm gehört doch verboten! 这样的噪音应该被禁止。",
+      "sentenceDe": "gehören (+Part. Perf)",
+      "sentenceZh": "需要，该 So ein Lärm gehört doch verboten! 这样的噪音应该被禁止。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p36",
+      "german": "etwas gehört",
+      "zh": "＋ 第二分词: etw sollte oder müsste getan werden",
+      "sentenceDe": "etwas gehört",
+      "sentenceZh": "＋ 第二分词: etw sollte oder müsste getan werden",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p37",
+      "german": "\"SWR Eins gehört gehört\" ist ein Wortspiel für eine Werbung. \"SWR Eins gehört gehört\"",
+      "zh": "是广告中的文字游戏。",
+      "sentenceDe": "\"SWR Eins gehört gehört\" ist ein Wortspiel für eine Werbung. \"SWR Eins gehört gehört\"",
+      "sentenceZh": "是广告中的文字游戏。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p38",
+      "german": "meist",
+      "zh": "大多数的，大部分的 SWR3 ist der meistgehörte Jugendsender. 西南三台是听众最多的流行电台。",
+      "sentenceDe": "meist",
+      "sentenceZh": "大多数的，大部分的 SWR3 ist der meistgehörte Jugendsender. 西南三台是听众最多的流行电台。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p39",
+      "german": "meistverkauft",
+      "zh": "卖的最好的",
+      "sentenceDe": "meistverkauft",
+      "sentenceZh": "卖的最好的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p40",
+      "german": "meistdiskutiert",
+      "zh": "被讨论最多的",
+      "sentenceDe": "meistdiskutiert",
+      "sentenceZh": "被讨论最多的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p41",
+      "german": "meistgehört",
+      "zh": "听众最多的",
+      "sentenceDe": "meistgehört",
+      "sentenceZh": "听众最多的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p42",
+      "german": "Hit",
+      "zh": "具体的一首流行歌；Pop 一个完整的音乐种类",
+      "sentenceDe": "Hit",
+      "sentenceZh": "具体的一首流行歌；Pop 一个完整的音乐种类",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p43",
+      "german": "zuverlässig",
+      "zh": "可靠地，可信赖的",
+      "sentenceDe": "zuverlässig",
+      "sentenceZh": "可靠地，可信赖的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p44",
+      "german": "auf/geben (Brief)",
+      "zh": "邮寄，发出",
+      "sentenceDe": "auf/geben (Brief)",
+      "sentenceZh": "邮寄，发出",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p45",
+      "german": "etw (A) geht (jdm) aus",
+      "zh": "用尽，耗尽 (Mir) ist das Benzin ausgegangen. 汽油用完了。",
+      "sentenceDe": "etw (A) geht (jdm) aus",
+      "sentenceZh": "用尽，耗尽 (Mir) ist das Benzin ausgegangen. 汽油用完了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-7-p46",
+      "german": "allmählich",
+      "zh": "渐渐地，逐渐地 Gehen der Menschheit allmählich die Ideen aus? 人类就再也没有新的点子了吗？",
+      "sentenceDe": "allmählich",
+      "sentenceZh": "渐渐地，逐渐地 Gehen der Menschheit allmählich die Ideen aus? 人类就再也没有新的点子了吗？",
+      "pos": "phrase"
+    }
+  ]
+}

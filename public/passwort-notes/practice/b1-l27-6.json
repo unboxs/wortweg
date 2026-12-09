@@ -1,0 +1,669 @@
+{
+  "lessonId": "b1-l27-6",
+  "unitId": "pd-b1-l27-6",
+  "items": [
+    {
+      "id": "pd-b1-l27-6-p1",
+      "german": "Wenn ich doch viel Geld hätte!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn ich doch viel Geld hätte!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p2",
+      "german": "Wenn ich sehr viel Geld hätte, würde ich eine Reise um die Welt machen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn ich sehr viel Geld hätte, würde ich eine Reise um die Welt machen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p3",
+      "german": "Er tut so",
+      "zh": "他做出这样一副样子 …",
+      "sentenceDe": "Er tut so",
+      "sentenceZh": "他做出这样一副样子 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p4",
+      "german": "Er redet so",
+      "zh": "他夸夸奇谈的样子 …",
+      "sentenceDe": "Er redet so",
+      "sentenceZh": "他夸夸奇谈的样子 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p5",
+      "german": "Er sieht so aus",
+      "zh": "他看起来好像是那副样子 …",
+      "sentenceDe": "Er sieht so aus",
+      "sentenceZh": "他看起来好像是那副样子 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p6",
+      "german": "Es scheint",
+      "zh": "事情看起来 …",
+      "sentenceDe": "Es scheint",
+      "sentenceZh": "事情看起来 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p7",
+      "german": "Es macht den Eindruck",
+      "zh": "给人留下这样的印象 …",
+      "sentenceDe": "Es macht den Eindruck",
+      "sentenceZh": "给人留下这样的印象 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p8",
+      "german": "Ich habe den Eindruck",
+      "zh": "我有这样的印象 ...",
+      "sentenceDe": "Ich habe den Eindruck",
+      "sentenceZh": "我有这样的印象 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p9",
+      "german": "Er tut so, als ob er nichts davon wüsste.",
+      "zh": "他做出一副他对此一无所知的样子。",
+      "sentenceDe": "Er tut so, als ob er nichts davon wüsste.",
+      "sentenceZh": "他做出一副他对此一无所知的样子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p10",
+      "german": "Es scheint, als ob er nichts davon gehört hätte.",
+      "zh": "看起来他没有听闻这件事的任何消息。",
+      "sentenceDe": "Es scheint, als ob er nichts davon gehört hätte.",
+      "sentenceZh": "看起来他没有听闻这件事的任何消息。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p11",
+      "german": "Ich habe den Eindruck, als hätte er nichts davon gehört.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe den Eindruck, als hätte er nichts davon gehört.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p12",
+      "german": "Es scheint, als ob er nichts davon gehört hätte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es scheint, als ob er nichts davon gehört hätte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p13",
+      "german": "Er tut so, als ob er nichts davon wüsste.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er tut so, als ob er nichts davon wüsste.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p14",
+      "german": "als ob er gar kein Interesse daran hätte. / als hätte er gar kein Interesse daran.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "als ob er gar kein Interesse daran hätte. / als hätte er gar kein Interesse daran.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p15",
+      "german": "als ob er die Prüfung schon bestanden hätte. / als hätte er die Prüfung schon bestanden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "als ob er die Prüfung schon bestanden hätte. / als hätte er die Prüfung schon bestanden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p16",
+      "german": "Er tut so, als ob er gar kein Interesse daran hätte.",
+      "zh": "他 (现在) 做出一副他对此好像没有任何兴趣的样子。",
+      "sentenceDe": "Er tut so, als ob er gar kein Interesse daran hätte.",
+      "sentenceZh": "他 (现在) 做出一副他对此好像没有任何兴趣的样子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p17",
+      "german": "Er tat so, als ob er gar kein Interesse daran hätte.",
+      "zh": "他 (当时) 做出一副他对此好像没有任何兴趣的样子。",
+      "sentenceDe": "Er tat so, als ob er gar kein Interesse daran hätte.",
+      "sentenceZh": "他 (当时) 做出一副他对此好像没有任何兴趣的样子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p18",
+      "german": "Er tut so, als ob er die Prüfung schon bestanden hätte.",
+      "zh": "他 (现在) 做出一副好像已经通过了考试的样子。",
+      "sentenceDe": "Er tut so, als ob er die Prüfung schon bestanden hätte.",
+      "sentenceZh": "他 (现在) 做出一副好像已经通过了考试的样子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p19",
+      "german": "Er tat so, als ob er die Prüfung schon bestanden hätte.",
+      "zh": "他 (当时) 做出一副好像已经通过了考试的样子。",
+      "sentenceDe": "Er tat so, als ob er die Prüfung schon bestanden hätte.",
+      "sentenceZh": "他 (当时) 做出一副好像已经通过了考试的样子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-v1",
+      "german": "das Schmetterlingshaus",
+      "zh": "蝴蝶屋",
+      "sentenceDe": "das Schmetterlingshaus",
+      "sentenceZh": "蝴蝶屋",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v2",
+      "german": "das Wichtigste",
+      "zh": "最重要的",
+      "sentenceDe": "das Wichtigste",
+      "sentenceZh": "最重要的",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v3",
+      "german": "das Arboretum",
+      "zh": "苗圃",
+      "sentenceDe": "das Arboretum",
+      "sentenceZh": "苗圃",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v4",
+      "german": "selten",
+      "zh": "很少",
+      "sentenceDe": "selten",
+      "sentenceZh": "很少",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-b1-l27-6-v5",
+      "german": "der Prinz",
+      "zh": "王子",
+      "sentenceDe": "der Prinz",
+      "sentenceZh": "王子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v6",
+      "german": "das Zauberschloss",
+      "zh": "魔法宫殿",
+      "sentenceDe": "das Zauberschloss",
+      "sentenceZh": "魔法宫殿",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v7",
+      "german": "überraschen",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "überraschen",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "vt"
+    },
+    {
+      "id": "pd-b1-l27-6-v8",
+      "german": "die Sorge",
+      "zh": "担忧，忧虑",
+      "sentenceDe": "die Sorge",
+      "sentenceZh": "担忧，忧虑",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v9",
+      "german": "der Regenwald",
+      "zh": "雨林",
+      "sentenceDe": "der Regenwald",
+      "sentenceZh": "雨林",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v10",
+      "german": "die Beschwerde",
+      "zh": "牢骚，抱怨",
+      "sentenceDe": "die Beschwerde",
+      "sentenceZh": "牢骚，抱怨",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v11",
+      "german": "die Beschwerden",
+      "zh": "病痛",
+      "sentenceDe": "die Beschwerden",
+      "sentenceZh": "病痛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v12",
+      "german": "der Betrug",
+      "zh": "欺骗，诈骗",
+      "sentenceDe": "der Betrug",
+      "sentenceZh": "欺骗，诈骗",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v13",
+      "german": "betrügen",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "betrügen",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "vt"
+    },
+    {
+      "id": "pd-b1-l27-6-v14",
+      "german": "der Durst",
+      "zh": "渴，口渴",
+      "sentenceDe": "der Durst",
+      "sentenceZh": "渴，口渴",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v15",
+      "german": "Schlange stehen",
+      "zh": "排长队",
+      "sentenceDe": "Schlange stehen",
+      "sentenceZh": "排长队"
+    },
+    {
+      "id": "pd-b1-l27-6-v16",
+      "german": "der Kuss",
+      "zh": "吻",
+      "sentenceDe": "der Kuss",
+      "sentenceZh": "吻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v17",
+      "german": "die Zigarette",
+      "zh": "香烟",
+      "sentenceDe": "die Zigarette",
+      "sentenceZh": "香烟",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-p20",
+      "german": "tiefblau",
+      "zh": "深蓝色的 Der See hat tiefblaues Wasser. 湖水是深蓝色的。",
+      "sentenceDe": "tiefblau",
+      "sentenceZh": "深蓝色的 Der See hat tiefblaues Wasser. 湖水是深蓝色的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p21",
+      "german": "dunkel",
+      "zh": "修饰颜色",
+      "sentenceDe": "dunkel",
+      "sentenceZh": "修饰颜色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p22",
+      "german": "dunkelblau",
+      "zh": "深蓝",
+      "sentenceDe": "dunkelblau",
+      "sentenceZh": "深蓝",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p23",
+      "german": "Prinzessin, -nen",
+      "zh": "公主",
+      "sentenceDe": "Prinzessin, -nen",
+      "sentenceZh": "公主",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p24",
+      "german": "spazieren",
+      "zh": "散步，漫步 Man kann in aller Ruhe durch den Garten spazieren. 人们可以悠闲地在花园中散步。",
+      "sentenceDe": "spazieren",
+      "sentenceZh": "散步，漫步 Man kann in aller Ruhe durch den Garten spazieren. 人们可以悠闲地在花园中散步。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p25",
+      "german": "er spaziert, spazierte, ist spaziert",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er spaziert, spazierte, ist spaziert",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p26",
+      "german": "in aller Ruhe",
+      "zh": "悠闲地；(内心) 平静地",
+      "sentenceDe": "in aller Ruhe",
+      "sentenceZh": "悠闲地；(内心) 平静地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p27",
+      "german": "spazieren gehen",
+      "zh": "去散步",
+      "sentenceDe": "spazieren gehen",
+      "sentenceZh": "去散步",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p28",
+      "german": "doppelt so (+Adj.)",
+      "zh": "加倍的，双倍的 In der Sonne sehen die Blütenbilder doppelt so schön aus. 在阳光下这些盛开的花朵显得愈加的美丽。",
+      "sentenceDe": "doppelt so (+Adj.)",
+      "sentenceZh": "加倍的，双倍的 In der Sonne sehen die Blütenbilder doppelt so schön aus. 在阳光下这些盛开的花朵显得愈加的美丽。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p29",
+      "german": "es ist einem, als …",
+      "zh": "使某人觉得好像 … Es ist einem, als hätte man Flügel zum Fliegen und könnte wie ein Vogel über das Blumenmeer fliegen. 让人觉得似乎拥有了翅膀可以飞跃这片花海一样。",
+      "sentenceDe": "es ist einem, als …",
+      "sentenceZh": "使某人觉得好像 … Es ist einem, als hätte man Flügel zum Fliegen und könnte wie ein Vogel über das Blumenmeer fliegen. 让人觉得似乎拥有了翅膀可以飞跃这片花海一样。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p30",
+      "german": "einem",
+      "zh": "是代词 einer/man 的三格形式",
+      "sentenceDe": "einem",
+      "sentenceZh": "是代词 einer/man 的三格形式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p31",
+      "german": "überrascht (Adv./Adj.)",
+      "zh": "惊讶的，惊喜的 Man betrachtet sie überrascht. 人们吃惊地看着她。",
+      "sentenceDe": "überrascht (Adv./Adj.)",
+      "sentenceZh": "惊讶的，惊喜的 Man betrachtet sie überrascht. 人们吃惊地看着她。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p32",
+      "german": "sorglos",
+      "zh": "无忧无虑的 Sie wirken so sorglos, wenn man sie von Blatt zu Blatt flattern sieht. 看着这些蝴蝶在花丛中翩翩起舞，是多么让人无忧无虑。",
+      "sentenceDe": "sorglos",
+      "sentenceZh": "无忧无虑的 Sie wirken so sorglos, wenn man sie von Blatt zu Blatt flattern sieht. 看着这些蝴蝶在花丛中翩翩起舞，是多么让人无忧无虑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p33",
+      "german": "von Blatt zu Blatt",
+      "zh": "由一片叶子到另一片",
+      "sentenceDe": "von Blatt zu Blatt",
+      "sentenceZh": "由一片叶子到另一片",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p34",
+      "german": "flattern",
+      "zh": "翩翩飞舞 Vögel fliegen, aber Schmetterlinge flattern. 鸟儿飞翔，蝴蝶翩翩起舞。",
+      "sentenceDe": "flattern",
+      "sentenceZh": "翩翩飞舞 Vögel fliegen, aber Schmetterlinge flattern. 鸟儿飞翔，蝴蝶翩翩起舞。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p35",
+      "german": "es flattert, flatterte, ist geflattert",
+      "zh": "（笔记短语）",
+      "sentenceDe": "es flattert, flatterte, ist geflattert",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p36",
+      "german": "als ob",
+      "zh": "好像，似乎 Sie sehen aus, als ob sie keine Sorgen hätten. 它们看起来好像没有烦恼。",
+      "sentenceDe": "als ob",
+      "sentenceZh": "好像，似乎 Sie sehen aus, als ob sie keine Sorgen hätten. 它们看起来好像没有烦恼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p37",
+      "german": "Sie sehen aus, als hätten sie keine Sorgen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie sehen aus, als hätten sie keine Sorgen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p38",
+      "german": "etwas ist in Gefahr.",
+      "zh": "某事处于危机中",
+      "sentenceDe": "etwas ist in Gefahr.",
+      "sentenceZh": "某事处于危机中",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p39",
+      "german": "duften",
+      "zh": "散发香气",
+      "sentenceDe": "duften",
+      "sentenceZh": "散发香气",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p40",
+      "german": "der duftende Kaffee",
+      "zh": "散发着香气的咖啡",
+      "sentenceDe": "der duftende Kaffee",
+      "sentenceZh": "散发着香气的咖啡",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p41",
+      "german": "an/pflanzen",
+      "zh": "种植 Auf der Insel Mainau hat man Bäume aus fernen Ländern angepflanzt. 在 Mainau 这座岛上人们种植了来自远方国家的很多树木。",
+      "sentenceDe": "an/pflanzen",
+      "sentenceZh": "种植 Auf der Insel Mainau hat man Bäume aus fernen Ländern angepflanzt. 在 Mainau 这座岛上人们种植了来自远方国家的很多树木。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p42",
+      "german": "etw. zu + Inf. haben",
+      "zh": "有 (事情) 要 … Herr Bosse hat viel zu meckern. Bosse 先生有很多牢骚。",
+      "sentenceDe": "etw. zu + Inf. haben",
+      "sentenceZh": "有 (事情) 要 … Herr Bosse hat viel zu meckern. Bosse 先生有很多牢骚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p43",
+      "german": "Ich habe noch viel zu sagen/tun.",
+      "zh": "我还有很多话要说/我还有很多活要干。",
+      "sentenceDe": "Ich habe noch viel zu sagen/tun.",
+      "sentenceZh": "我还有很多话要说/我还有很多活要干。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p44",
+      "german": "meckern",
+      "zh": "发牢骚，挑剔 Er meckert über die hohen Preise. 他抱怨物价太高。",
+      "sentenceDe": "meckern",
+      "sentenceZh": "发牢骚，挑剔 Er meckert über die hohen Preise. 他抱怨物价太高。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p45",
+      "german": "über etw (A) meckern",
+      "zh": "对 … 发牢骚",
+      "sentenceDe": "über etw (A) meckern",
+      "sentenceZh": "对 … 发牢骚",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p46",
+      "german": "sich (A) über etwas beschweren",
+      "zh": "抱怨",
+      "sentenceDe": "sich (A) über etwas beschweren",
+      "sentenceZh": "抱怨",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p47",
+      "german": "Er beschwert sich über die hohen Preise.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er beschwert sich über die hohen Preise.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p48",
+      "german": "Seit wann haben Sie die Beschwerden?",
+      "zh": "你不舒服多久了？",
+      "sentenceDe": "Seit wann haben Sie die Beschwerden?",
+      "sentenceZh": "你不舒服多久了？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p49",
+      "german": "sich (D) etwas gefallen lassen",
+      "zh": "容忍，将就 Muss man sich denn hier alles gefallen lassen? 这里所有的一切都得容忍接受吗？",
+      "sentenceDe": "sich (D) etwas gefallen lassen",
+      "sentenceZh": "容忍，将就 Muss man sich denn hier alles gefallen lassen? 这里所有的一切都得容忍接受吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p50",
+      "german": "(keinen) Durst haben",
+      "zh": "口渴",
+      "sentenceDe": "(keinen) Durst haben",
+      "sentenceZh": "口渴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p51",
+      "german": "jemandem einen Kuss geben",
+      "zh": "亲吻某人",
+      "sentenceDe": "jemandem einen Kuss geben",
+      "sentenceZh": "亲吻某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p52",
+      "german": "eine Zigarette rauchen",
+      "zh": "抽一支烟",
+      "sentenceDe": "eine Zigarette rauchen",
+      "sentenceZh": "抽一支烟",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p53",
+      "german": "Es ist ungesund, Zigarette zu rauchen.",
+      "zh": "抽烟对身体不好。",
+      "sentenceDe": "Es ist ungesund, Zigarette zu rauchen.",
+      "sentenceZh": "抽烟对身体不好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-v18",
+      "german": "betreten",
+      "zh": "踏上，走入",
+      "sentenceDe": "betreten",
+      "sentenceZh": "踏上，走入",
+      "pos": "vt"
+    },
+    {
+      "id": "pd-b1-l27-6-v19",
+      "german": "die Welt",
+      "zh": "离开世俗的世界",
+      "sentenceDe": "die Welt",
+      "sentenceZh": "离开世俗的世界",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-v20",
+      "german": "das Paradies",
+      "zh": "来到天堂",
+      "sentenceDe": "das Paradies",
+      "sentenceZh": "来到天堂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-6-p54",
+      "german": "Wer mit dem Boot auf der Mainau ankommt, betritt eine Märcheninsel.",
+      "zh": "凡是乘坐小船来到 Mainau 的人，都会踏上一个童话小岛。",
+      "sentenceDe": "Wer mit dem Boot auf der Mainau ankommt, betritt eine Märcheninsel.",
+      "sentenceZh": "凡是乘坐小船来到 Mainau 的人，都会踏上一个童话小岛。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p55",
+      "german": "ankommen",
+      "zh": "到达 (irgendwo ankommen)",
+      "sentenceDe": "ankommen",
+      "sentenceZh": "到达 (irgendwo ankommen)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p56",
+      "german": "Ein kurzer Spaziergang durch den Schlosspark mit seinen herrlichen Blumen, ein Blick auf das tiefblaue Wasser des Sees – schon fühlt man sich, als wäre man ein Prinz und würde durch den Garten eines Zauberschlosses spazieren.",
+      "zh": "在开满娇艳鲜花的宫殿公园漫步，望着深蓝色的湖水，此刻人们就仿佛已然成为在魔法宫殿花园中散步的王子。",
+      "sentenceDe": "Ein kurzer Spaziergang durch den Schlosspark mit seinen herrlichen Blumen, ein Blick auf das tiefblaue Wasser des Sees – schon fühlt man sich, als wäre man ein Prinz und würde durch den Garten eines Zauberschlosses spazieren.",
+      "sentenceZh": "在开满娇艳鲜花的宫殿公园漫步，望着深蓝色的湖水，此刻人们就仿佛已然成为在魔法宫殿花园中散步的王子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p57",
+      "german": "Die warme südliche Sonne lässt die Blütenbilder doppelt so schön aussehen, der Duft der Rosen erfüllt die Luft, und es ist einem, als hätte man Flügel und könnte wie ein Vogel über das Blumenmeer fliegen.",
+      "zh": "温暖的南方阳光使得鲜花美景愈加的美丽，空气中到处弥漫着玫瑰的香气，这感觉就好像我们长出了翅膀，能像小鸟一样飞过这美丽的花海。",
+      "sentenceDe": "Die warme südliche Sonne lässt die Blütenbilder doppelt so schön aussehen, der Duft der Rosen erfüllt die Luft, und es ist einem, als hätte man Flügel und könnte wie ein Vogel über das Blumenmeer fliegen.",
+      "sentenceZh": "温暖的南方阳光使得鲜花美景愈加的美丽，空气中到处弥漫着玫瑰的香气，这感觉就好像我们长出了翅膀，能像小鸟一样飞过这美丽的花海。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p58",
+      "german": "… als ob man Flügel hätte und wie ein Vogel über das Blumenmeer fliegen könnte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "… als ob man Flügel hätte und wie ein Vogel über das Blumenmeer fliegen könnte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p59",
+      "german": "Im Arboretum, dem Park von Friedrich I., fühlt man sich, als hätte man die Welt verlassen und das Paradies betreten.",
+      "zh": "在苗圃，弗里德里希一世的公园中，人们会产生自己已经离开喧嚣尘世来到天堂的错觉。",
+      "sentenceDe": "Im Arboretum, dem Park von Friedrich I., fühlt man sich, als hätte man die Welt verlassen und das Paradies betreten.",
+      "sentenceZh": "在苗圃，弗里德里希一世的公园中，人们会产生自己已经离开喧嚣尘世来到天堂的错觉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p60",
+      "german": "… als ob man die Welt verlassen und das Paradies betreten hätte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "… als ob man die Welt verlassen und das Paradies betreten hätte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p61",
+      "german": "Mehr als 500 seltene Bäume wachsen hier, als wären sie aus aller Welt hergekommen, um die Schönheit der Insel zu genießen.",
+      "zh": "这里种植着500多株罕见的树木，就好像这些树木为了欣赏小岛的美景而从全世界赶到了这里。",
+      "sentenceDe": "Mehr als 500 seltene Bäume wachsen hier, als wären sie aus aller Welt hergekommen, um die Schönheit der Insel zu genießen.",
+      "sentenceZh": "这里种植着500多株罕见的树木，就好像这些树木为了欣赏小岛的美景而从全世界赶到了这里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p62",
+      "german": "Schweigend fährt man über das Wasser, als ob man gerade aus einem wundervollen Traum aufgewacht wäre.",
+      "zh": "人们默默无语地行驶在湖面上，就好似刚从一个美妙的梦中醒来一般。",
+      "sentenceDe": "Schweigend fährt man über das Wasser, als ob man gerade aus einem wundervollen Traum aufgewacht wäre.",
+      "sentenceZh": "人们默默无语地行驶在湖面上，就好似刚从一个美妙的梦中醒来一般。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-6-p63",
+      "german": "aufwachen",
+      "zh": "醒来 (ist aufgewacht)",
+      "sentenceDe": "aufwachen",
+      "sentenceZh": "醒来 (ist aufgewacht)",
+      "pos": "phrase"
+    }
+  ]
+}

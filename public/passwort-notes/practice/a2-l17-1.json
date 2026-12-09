@@ -1,0 +1,310 @@
+{
+  "lessonId": "a2-l17-1",
+  "unitId": "pd-a2-l17-1",
+  "items": [
+    {
+      "id": "pd-a2-l17-1-v1",
+      "german": "die Schwabe",
+      "zh": "(德国南部) 施瓦本人",
+      "sentenceDe": "die Schwabe",
+      "sentenceZh": "(德国南部) 施瓦本人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-1-v2",
+      "german": "die Schwäbin",
+      "zh": "(女) 施瓦本人",
+      "sentenceDe": "die Schwäbin",
+      "sentenceZh": "(女) 施瓦本人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-1-v3",
+      "german": "der Bierbrauer",
+      "zh": "啤酒酿造者",
+      "sentenceDe": "der Bierbrauer",
+      "sentenceZh": "啤酒酿造者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-1-v4",
+      "german": "der Brauer",
+      "zh": "啤酒酿造者",
+      "sentenceDe": "der Brauer",
+      "sentenceZh": "啤酒酿造者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-1-v5",
+      "german": "das Hintergebäude",
+      "zh": "后部建筑物 (背街建筑物，后排建筑物)",
+      "sentenceDe": "das Hintergebäude",
+      "sentenceZh": "后部建筑物 (背街建筑物，后排建筑物)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-1-v6",
+      "german": "das Hintergebäode",
+      "zh": "(在...后面) + das Gebäude (建筑物)",
+      "sentenceDe": "das Hintergebäode",
+      "sentenceZh": "(在...后面) + das Gebäude (建筑物)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-1-v7",
+      "german": "die Feinmechanik",
+      "zh": "精密机械学",
+      "sentenceDe": "die Feinmechanik",
+      "sentenceZh": "精密机械学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-1-v8",
+      "german": "die Werkstatt",
+      "zh": "手工工作者的工作室，作坊",
+      "sentenceDe": "die Werkstatt",
+      "sentenceZh": "手工工作者的工作室，作坊",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-1-v9",
+      "german": "die Lehre",
+      "zh": "学徒的学习期",
+      "sentenceDe": "die Lehre",
+      "sentenceZh": "学徒的学习期",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-1-v10",
+      "german": "das Stadtgebiet",
+      "zh": "城区",
+      "sentenceDe": "das Stadtgebiet",
+      "sentenceZh": "城区",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-1-p1",
+      "german": "industriestark",
+      "zh": "工业发达的 Stuttgart ist das Zentrum einer der industriestärksten Bundesrepublik. 斯图加特是联邦德国工业发达地区之一的中心。",
+      "sentenceDe": "industriestark",
+      "sentenceZh": "工业发达的 Stuttgart ist das Zentrum einer der industriestärksten Bundesrepublik. 斯图加特是联邦德国工业发达地区之一的中心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p2",
+      "german": "industriestark = die Industrie (工业) + stark (强大的)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "industriestark = die Industrie (工业) + stark (强大的)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p3",
+      "german": "Stuttgart ist das Zentrum einer Region.",
+      "zh": "斯图加特是一个地区的中心。",
+      "sentenceDe": "Stuttgart ist das Zentrum einer Region.",
+      "sentenceZh": "斯图加特是一个地区的中心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p4",
+      "german": "Die Region ist eine der industriestärksten Regionen.",
+      "zh": "这个地区是工业发达地区中的一个。",
+      "sentenceDe": "Die Region ist eine der industriestärksten Regionen.",
+      "sentenceZh": "这个地区是工业发达地区中的一个。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p5",
+      "german": "Die sind die Regionen der Bundesrepublik.",
+      "zh": "这些地区是德国的工业发达地区。",
+      "sentenceDe": "Die sind die Regionen der Bundesrepublik.",
+      "sentenceZh": "这些地区是德国的工业发达地区。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p6",
+      "german": "besitzen",
+      "zh": "拥有; 享有 Viele Leute hier besitzen einen kleinen Weinberg. 这里很多人拥有一个小型的葡萄种植园。",
+      "sentenceDe": "besitzen",
+      "sentenceZh": "拥有; 享有 Viele Leute hier besitzen einen kleinen Weinberg. 这里很多人拥有一个小型的葡萄种植园。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p7",
+      "german": "etw. (A) besitzen",
+      "zh": "表示拥有某物，比如拥有某处房产/某种天分/能力或者品味。",
+      "sentenceDe": "etw. (A) besitzen",
+      "sentenceZh": "表示拥有某物，比如拥有某处房产/某种天分/能力或者品味。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p8",
+      "german": "Er besitzt gute Sprachkenntnisse",
+      "zh": "他有良好的语言知识。",
+      "sentenceDe": "Er besitzt gute Sprachkenntnisse",
+      "sentenceZh": "他有良好的语言知识。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p9",
+      "german": "selb…",
+      "zh": "同样的...",
+      "sentenceDe": "selb…",
+      "sentenceZh": "同样的...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p10",
+      "german": "am selben Tag",
+      "zh": "同一天",
+      "sentenceDe": "am selben Tag",
+      "sentenceZh": "同一天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p11",
+      "german": "beim selben Arzt",
+      "zh": "看同一个医生",
+      "sentenceDe": "beim selben Arzt",
+      "sentenceZh": "看同一个医生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p12",
+      "german": "im selben Moment",
+      "zh": "在同一个瞬间",
+      "sentenceDe": "im selben Moment",
+      "sentenceZh": "在同一个瞬间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p13",
+      "german": "Stadtbezirk",
+      "zh": "城区",
+      "sentenceDe": "Stadtbezirk",
+      "sentenceZh": "城区",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p14",
+      "german": "Stadtgebiet",
+      "zh": "表示在这座城市的区域内，是一个整体的概念。",
+      "sentenceDe": "Stadtgebiet",
+      "sentenceZh": "表示在这座城市的区域内，是一个整体的概念。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p15",
+      "german": "Stadtbezirk",
+      "zh": "则是分区，比如上海分了普陀，徐汇，浦东等。",
+      "sentenceDe": "Stadtbezirk",
+      "sentenceZh": "则是分区，比如上海分了普陀，徐汇，浦东等。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p16",
+      "german": "eine Rolle spielen (此处为)",
+      "zh": "起作用 Die Automobilindustrie spielt eine zentrale Rolle für die ganze Region. 汽车工业在整个地区起到了重要的作用。",
+      "sentenceDe": "eine Rolle spielen (此处为)",
+      "sentenceZh": "起作用 Die Automobilindustrie spielt eine zentrale Rolle für die ganze Region. 汽车工业在整个地区起到了重要的作用。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p17",
+      "german": "botanisch",
+      "zh": "植物的 Die “Wilhelma” ist nicht nur ein zoologischer, sondern auch ein botanischer Garten. Wilhelma 是一座不仅有动物而且有植物的花园，也就是动植物园。",
+      "sentenceDe": "botanisch",
+      "sentenceZh": "植物的 Die “Wilhelma” ist nicht nur ein zoologischer, sondern auch ein botanischer Garten. Wilhelma 是一座不仅有动物而且有植物的花园，也就是动植物园。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p18",
+      "german": "nicht nur… sondern auch…",
+      "zh": "不仅...而且...",
+      "sentenceDe": "nicht nur… sondern auch…",
+      "sentenceZh": "不仅...而且...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p19",
+      "german": "Rund 440 000 Arbeitsplätze bietet die Stadt allein, 1,3 Millionen die ganze Region.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Rund 440 000 Arbeitsplätze bietet die Stadt allein, 1,3 Millionen die ganze Region.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p20",
+      "german": "In keiner anderen deutschen Großstadt wird aber auch so viel Wein produziert wie hier.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In keiner anderen deutschen Großstadt wird aber auch so viel Wein produziert wie hier.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p21",
+      "german": "Es gibt Leute, die neben ihrem normalen Job einen kleinen Weinberg besitzen und sich in ihrer Freizeit darum kümmern.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es gibt Leute, die neben ihrem normalen Job einen kleinen Weinberg besitzen und sich in ihrer Freizeit darum kümmern.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p22",
+      "german": "Es gibt Leute, die neben ihrem normalen Job einen kleinen Weinberg besitzen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es gibt Leute, die neben ihrem normalen Job einen kleinen Weinberg besitzen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p23",
+      "german": "Also, ich heiße Klaus Strecker, bin in Stuttgart geboren. Ich schaff seit 25 Jahren als Industriemeister bei Bosch in Feuerbach, da haben auch schon mein Vater und Großvater geschafft.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Also, ich heiße Klaus Strecker, bin in Stuttgart geboren. Ich schaff seit 25 Jahren als Industriemeister bei Bosch in Feuerbach, da haben auch schon mein Vater und Großvater geschafft.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p24",
+      "german": "in schaffe",
+      "zh": "我在工作 (schaffen 可以用 arbeiten 替换)",
+      "sentenceDe": "in schaffe",
+      "sentenceZh": "我在工作 (schaffen 可以用 arbeiten 替换)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p25",
+      "german": "Stuttgart ist die Heimat des ältesten Automobilherstellers der Welt und überhaupt dreht sich hier fast alles ums Auto.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Stuttgart ist die Heimat des ältesten Automobilherstellers der Welt und überhaupt dreht sich hier fast alles ums Auto.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p26",
+      "german": "sich um etw. (A) drehen",
+      "zh": "围绕着，关系到",
+      "sentenceDe": "sich um etw. (A) drehen",
+      "sentenceZh": "围绕着，关系到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p27",
+      "german": "drehen",
+      "zh": "旋转，转动",
+      "sentenceDe": "drehen",
+      "sentenceZh": "旋转，转动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-1-p28",
+      "german": "Der Unterricht geht es um Stuttgart.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Unterricht geht es um Stuttgart.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

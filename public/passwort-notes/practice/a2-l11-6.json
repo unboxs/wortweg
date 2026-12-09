@@ -1,0 +1,413 @@
+{
+  "lessonId": "a2-l11-6",
+  "unitId": "pd-a2-l11-6",
+  "items": [
+    {
+      "id": "pd-a2-l11-6-v1",
+      "german": "die Rente",
+      "zh": "退休金，养老金",
+      "sentenceDe": "die Rente",
+      "sentenceZh": "退休金，养老金",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-6-v2",
+      "german": "der Kassettenrekorder",
+      "zh": "磁带录音机",
+      "sentenceDe": "der Kassettenrekorder",
+      "sentenceZh": "磁带录音机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-6-v3",
+      "german": "die Kassette",
+      "zh": "磁带录音机",
+      "sentenceDe": "die Kassette",
+      "sentenceZh": "磁带录音机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-6-v4",
+      "german": "verstecken",
+      "zh": "藏",
+      "sentenceDe": "verstecken",
+      "sentenceZh": "藏",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l11-6-v5",
+      "german": "Verstecken spielen",
+      "zh": "捉迷藏",
+      "sentenceDe": "Verstecken spielen",
+      "sentenceZh": "捉迷藏"
+    },
+    {
+      "id": "pd-a2-l11-6-v6",
+      "german": "der Platzwart",
+      "zh": "场地管理员",
+      "sentenceDe": "der Platzwart",
+      "sentenceZh": "场地管理员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-6-v7",
+      "german": "der Wart",
+      "zh": "守护者",
+      "sentenceDe": "der Wart",
+      "sentenceZh": "守护者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-6-v8",
+      "german": "der Hauswart",
+      "zh": "看管房屋者",
+      "sentenceDe": "der Hauswart",
+      "sentenceZh": "看管房屋者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-6-v9",
+      "german": "der Tankwart",
+      "zh": "加油站管理员",
+      "sentenceDe": "der Tankwart",
+      "sentenceZh": "加油站管理员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-6-p1",
+      "german": "zu Ende gehen",
+      "zh": "临近结束 Ein lustiger Abend geht zu Ende. 一个有趣的夜晚马上就要结束了。",
+      "sentenceDe": "zu Ende gehen",
+      "sentenceZh": "临近结束 Ein lustiger Abend geht zu Ende. 一个有趣的夜晚马上就要结束了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p2",
+      "german": "zu Ende sein",
+      "zh": "结束 Der Sommer ist zu Ende. 夏天已经结束了。",
+      "sentenceDe": "zu Ende sein",
+      "sentenceZh": "结束 Der Sommer ist zu Ende. 夏天已经结束了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p3",
+      "german": "in Rente sein",
+      "zh": "已经退休",
+      "sentenceDe": "in Rente sein",
+      "sentenceZh": "已经退休",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p4",
+      "german": "Er ist schon in Rente.",
+      "zh": "他已经退休了。",
+      "sentenceDe": "Er ist schon in Rente.",
+      "sentenceZh": "他已经退休了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p5",
+      "german": "sich (Akk.) unterhalten",
+      "zh": "聊天，闲聊 Jetzt unterhalten sie sich über den neuen Film. 现在他们正在讨论新上映的电影。",
+      "sentenceDe": "sich (Akk.) unterhalten",
+      "sentenceZh": "聊天，闲聊 Jetzt unterhalten sie sich über den neuen Film. 现在他们正在讨论新上映的电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p6",
+      "german": "Sie unterhält sich mit mir über den Krimi.",
+      "zh": "她正在跟我讨论侦探片。",
+      "sentenceDe": "Sie unterhält sich mit mir über den Krimi.",
+      "sentenceZh": "她正在跟我讨论侦探片。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p7",
+      "german": "den ganzen Abend lang",
+      "zh": "整个晚上",
+      "sentenceDe": "den ganzen Abend lang",
+      "sentenceZh": "整个晚上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p8",
+      "german": "lang",
+      "zh": "置于四格时间名词后，表示 “一整个...”",
+      "sentenceDe": "lang",
+      "sentenceZh": "置于四格时间名词后，表示 “一整个...”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p9",
+      "german": "einen Sommer lang",
+      "zh": "一整个夏天 / zehn Jahre lang 十年之久 / Er hat sein Leben lang hart gearbeitet. 他艰苦劳动了一生。",
+      "sentenceDe": "einen Sommer lang",
+      "sentenceZh": "一整个夏天 / zehn Jahre lang 十年之久 / Er hat sein Leben lang hart gearbeitet. 他艰苦劳动了一生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p10",
+      "german": "Die Kinder spielen immer noch Verstcken auf dem Campingplatz.",
+      "zh": "孩子们一直在野营地上玩捉迷藏的游戏。",
+      "sentenceDe": "Die Kinder spielen immer noch Verstcken auf dem Campingplatz.",
+      "sentenceZh": "孩子们一直在野营地上玩捉迷藏的游戏。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p11",
+      "german": "ab/holen",
+      "zh": "拿，取；接人 Er hat heute ein Packet von der Post abgeholt. 他今天去邮局取来了包裹。 / Warte auf mich. Ich hole dich am Bahnhof ab. 等等我，我去火车站接你。",
+      "sentenceDe": "ab/holen",
+      "sentenceZh": "拿，取；接人 Er hat heute ein Packet von der Post abgeholt. 他今天去邮局取来了包裹。 / Warte auf mich. Ich hole dich am Bahnhof ab. 等等我，我去火车站接你。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p12",
+      "german": "gehen",
+      "zh": "+ 动词原形 Ich gehe schwimmen. 我去游泳。 / Ich gehe Kaffee trinken. 我去喝咖啡。",
+      "sentenceDe": "gehen",
+      "sentenceZh": "+ 动词原形 Ich gehe schwimmen. 我去游泳。 / Ich gehe Kaffee trinken. 我去喝咖啡。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p13",
+      "german": "aus/machen",
+      "zh": "(1) 使熄灭 (2) 约定 Dietrich, mach den Grill aus. Dietrich, 把烤架的火关一关。 / Jetzt machen wir einen Termin aus. 我们现在来定下一个见面时间。",
+      "sentenceDe": "aus/machen",
+      "sentenceZh": "(1) 使熄灭 (2) 约定 Dietrich, mach den Grill aus. Dietrich, 把烤架的火关一关。 / Jetzt machen wir einen Termin aus. 我们现在来定下一个见面时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p14",
+      "german": "Licht/Radio/Feuer ausmachen",
+      "zh": "关灯/广播/火",
+      "sentenceDe": "Licht/Radio/Feuer ausmachen",
+      "sentenceZh": "关灯/广播/火",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p15",
+      "german": "schlafen gehen",
+      "zh": "去睡觉 Warum geht ihr nicht endlich schlafen? 你们为什么现在还不去睡觉？",
+      "sentenceDe": "schlafen gehen",
+      "sentenceZh": "去睡觉 Warum geht ihr nicht endlich schlafen? 你们为什么现在还不去睡觉？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p16",
+      "german": "ins Bett gehen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ins Bett gehen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p17",
+      "german": "Ich gehe jeden Tag um 10 Uhr ins Bett.",
+      "zh": "我每晚准时10点睡觉。",
+      "sentenceDe": "Ich gehe jeden Tag um 10 Uhr ins Bett.",
+      "sentenceZh": "我每晚准时10点睡觉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p18",
+      "german": "an/machen",
+      "zh": "打开 Hoscha, mach mal bitte den Kassettenrekorder an. Hoscha, 请你把录音机打开。",
+      "sentenceDe": "an/machen",
+      "sentenceZh": "打开 Hoscha, mach mal bitte den Kassettenrekorder an. Hoscha, 请你把录音机打开。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p19",
+      "german": "Licht/Radio/Computer anmachen",
+      "zh": "打开灯/广播/电脑",
+      "sentenceDe": "Licht/Radio/Computer anmachen",
+      "sentenceZh": "打开灯/广播/电脑",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-v10",
+      "german": "gefälligst",
+      "zh": "请 (不太愉快的命令)",
+      "sentenceDe": "gefälligst",
+      "sentenceZh": "请 (不太愉快的命令)",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a2-l11-6-v11",
+      "german": "statt",
+      "zh": "不是...而是",
+      "sentenceDe": "statt",
+      "sentenceZh": "不是...而是",
+      "pos": "konj"
+    },
+    {
+      "id": "pd-a2-l11-6-p20",
+      "german": "Setz dich doch einfach noch dazu.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Setz dich doch einfach noch dazu.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p21",
+      "german": "sich setzen",
+      "zh": "+ 方向补足语 (Akk.) sich setzen auf den Stuhl 坐到椅子上",
+      "sentenceDe": "sich setzen",
+      "sentenceZh": "+ 方向补足语 (Akk.) sich setzen auf den Stuhl 坐到椅子上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p22",
+      "german": "sich setzen auf die Couch",
+      "zh": "坐到沙发上",
+      "sentenceDe": "sich setzen auf die Couch",
+      "sentenceZh": "坐到沙发上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p23",
+      "german": "Aber jetzt mal im Ernst…",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aber jetzt mal im Ernst…",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p24",
+      "german": "im Ernst",
+      "zh": "严肃一点",
+      "sentenceDe": "im Ernst",
+      "sentenceZh": "严肃一点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p25",
+      "german": "Mach gefälligst die Tür zu!",
+      "zh": "请把门关上。",
+      "sentenceDe": "Mach gefälligst die Tür zu!",
+      "sentenceZh": "请把门关上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p26",
+      "german": "Und ihr Kinder, warum geht ihr nicht endlich schlafen statt auf dem Campingplatz rumzurennen wie die Wilden?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Und ihr Kinder, warum geht ihr nicht endlich schlafen statt auf dem Campingplatz rumzurennen wie die Wilden?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p27",
+      "german": "Er geht ins Bett, statt zu arbeiten.",
+      "zh": "他不干活而去睡觉了。",
+      "sentenceDe": "Er geht ins Bett, statt zu arbeiten.",
+      "sentenceZh": "他不干活而去睡觉了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p28",
+      "german": "Statt Hüten trägt sie Kopftücher.",
+      "zh": "她经常不戴帽子而是戴头巾。",
+      "sentenceDe": "Statt Hüten trägt sie Kopftücher.",
+      "sentenceZh": "她经常不戴帽子而是戴头巾。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p29",
+      "german": "Na, was ist den mit euch los?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Na, was ist den mit euch los?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p30",
+      "german": "los sein",
+      "zh": "发生",
+      "sentenceDe": "los sein",
+      "sentenceZh": "发生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p31",
+      "german": "Was ist hier los?",
+      "zh": "这儿发生了什么事情？",
+      "sentenceDe": "Was ist hier los?",
+      "sentenceZh": "这儿发生了什么事情？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p32",
+      "german": "Was ist mit dir los?",
+      "zh": "你发生了什么事情？",
+      "sentenceDe": "Was ist mit dir los?",
+      "sentenceZh": "你发生了什么事情？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p33",
+      "german": "Eine andere Person will, dass etwas passiert.",
+      "zh": "表示他人的希望，要求。",
+      "sentenceDe": "Eine andere Person will, dass etwas passiert.",
+      "sentenceZh": "表示他人的希望，要求。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p34",
+      "german": "Der Arzt hat gesagt, dass Sie viel Obst essen und viel Wasser trinken sollen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Arzt hat gesagt, dass Sie viel Obst essen und viel Wasser trinken sollen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p35",
+      "german": "sollen + Infinitiv = eine Aufforderung, Auftrag oder Notwendigkeit oder Verpflichtung.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sollen + Infinitiv = eine Aufforderung, Auftrag oder Notwendigkeit oder Verpflichtung.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p36",
+      "german": "Meine Mutter sagt, dass ich jetzt mein Zimmer aufräumen soll.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine Mutter sagt, dass ich jetzt mein Zimmer aufräumen soll.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p37",
+      "german": "Die Sekretärin soll Kaffee machen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Sekretärin soll Kaffee machen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p38",
+      "german": "Man soll Rücksicht auf andere Menschen nehmen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man soll Rücksicht auf andere Menschen nehmen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p39",
+      "german": "Ihr sollt jetzt aufräumen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ihr sollt jetzt aufräumen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-6-p40",
+      "german": "Soll ich noch warten?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Soll ich noch warten?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

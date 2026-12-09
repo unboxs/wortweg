@@ -1,0 +1,854 @@
+{
+  "id": "a1-l1-7",
+  "level": "A1",
+  "lektion": 1,
+  "teil": 7,
+  "title": "Lektion 1-7 wer & Zahlen",
+  "topic": "wer & Zahlen",
+  "excerpt": "动词变位 (不规则变化)；wer 引导的特殊疑问句；数字1～100",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 1"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 1"
+  ],
+  "date": "2013-06-12",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%201/2013/06/12/lektion-1-7.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l1-7-s01",
+      "order": 1,
+      "heading": "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+      "level": "h2",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-7-s02",
+      "order": 2,
+      "heading": "II.不规则变化 (词干元音为-a-的不规则动词)",
+      "level": "h3",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "II.不规则变化 (词干元音为-a-的不规则动词)"
+      ],
+      "kind": "grammar",
+      "body_text": "Ich fahre nach Hannover. / Der Zug fährt nach Hannover.\n- 动词 fahren 为带有元音 a 的不规则动词。\n- 不规则动词不能按照一般动词的变位形式来变化。\n- 不规则动词的不规则变化只出现在第二人称 du, 以及第三人称单数 er/sie/er 上。\nich | fahre\ndu | fährst\ner/sie/es | fährt\nihr | fahrt\nwie/Sie/sie | fahren\nfahren | fahr || en\nfahr | fähr\na | ä -> 变音\n[note] - 不是所有带元音字母 a 的动词都是不规则动词，比如 machen 就是规则动词。\n[note] - 不规则动词需要累积记忆，除了上面所提到的 fahren, 还有schlafen 也是不规则动词。",
+      "notes_zh": "不是所有带元音字母 a 的动词都是不规则动词，比如 machen 就是规则动词。\n不规则动词需要累积记忆，除了上面所提到的 fahren, 还有schlafen 也是不规则动词。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "ich",
+              "fahre"
+            ],
+            [
+              "du",
+              "fährst"
+            ],
+            [
+              "er/sie/es",
+              "fährt"
+            ],
+            [
+              "ihr",
+              "fahrt"
+            ],
+            [
+              "wie/Sie/sie",
+              "fahren"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "fahren",
+              "fahr || en"
+            ],
+            [
+              "fahr",
+              "fähr"
+            ],
+            [
+              "a",
+              "ä -> 变音"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ich fahre nach Hannover. / Der Zug fährt nach Hannover."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "动词 fahren 为带有元音 a 的不规则动词。",
+              "children": []
+            },
+            {
+              "text": "不规则动词不能按照一般动词的变位形式来变化。",
+              "children": []
+            },
+            {
+              "text": "不规则动词的不规则变化只出现在第二人称 du, 以及第三人称单数 er/sie/er 上。",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "ich",
+                "fahre"
+              ],
+              [
+                "du",
+                "fährst"
+              ],
+              [
+                "er/sie/es",
+                "fährt"
+              ],
+              [
+                "ihr",
+                "fahrt"
+              ],
+              [
+                "wie/Sie/sie",
+                "fahren"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "fahren",
+                "fahr || en"
+              ],
+              [
+                "fahr",
+                "fähr"
+              ],
+              [
+                "a",
+                "ä -> 变音"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "不是所有带元音字母 a 的动词都是不规则动词，比如 machen 就是规则动词。",
+                  "children": []
+                },
+                {
+                  "text": "不规则动词需要累积记忆，除了上面所提到的 fahren, 还有schlafen 也是不规则动词。",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich fahre nach Hannover. / Der Zug fährt nach Hannover.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-7-s03",
+      "order": 3,
+      "heading": "wer引导的特殊疑问句",
+      "level": "h2",
+      "heading_path": [
+        "wer引导的特殊疑问句"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-7-s04",
+      "order": 4,
+      "heading": "示例：",
+      "level": "h3",
+      "heading_path": [
+        "wer引导的特殊疑问句",
+        "示例："
+      ],
+      "kind": "phrases",
+      "body_text": "Frau Schmidt kommt aus Dortmund. / -> Wer kommt aus Dortmund?\nLisa und Tobias spielen Karten. / -> Wer spielt Karten?\n[note] wer 相当于 who, 当成单数来看待。\nDas ist Martin Miller. / -> Wer ist das?\nIch bin Mark. / -> Wer bist du? / -> Wer sind Sie?\n[note] 特殊句型 (您是谁？你是谁？)，动词根据后面的主语来变化。",
+      "notes_zh": "wer 相当于 who, 当成单数来看待。\n特殊句型 (您是谁？你是谁？)，动词根据后面的主语来变化。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Frau Schmidt kommt aus Dortmund. / -> Wer kommt aus Dortmund?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lisa und Tobias spielen Karten. / -> Wer spielt Karten?"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "wer 相当于 who, 当成单数来看待。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Das ist Martin Miller. / -> Wer ist das?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich bin Mark. / -> Wer bist du? / -> Wer sind Sie?"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "特殊句型 (您是谁？你是谁？)，动词根据后面的主语来变化。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "wer",
+          "zh": "相当于 who, 当成单数来看待。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-7-s05",
+      "order": 5,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. bis präp. 直到 / bald Adv. 很快 / Bis bald! 回头见！\n[note] bald 相当于英语里面的 soon。 / 不能表示速度上的快，比如：这辆火车开的很快就不能用 bald; 这辆火车很快就开了可以用 bald。\n2. danke Int. 谢谢！\n[note] Danke! 的回答用 \"Bitte!\" (不用谢！)\n3. also Partikel 那，那么\n[note] also 用于转换一个话题，或者对前面的话进行总结。",
+      "notes_zh": "bald 相当于英语里面的 soon。 / 不能表示速度上的快，比如：这辆火车开的很快就不能用 bald; 这辆火车很快就开了可以用 bald。\nDanke! 的回答用 \"Bitte!\" (不用谢！)\nalso 用于转换一个话题，或者对前面的话进行总结。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. bis präp. 直到 / bald Adv. 很快 / Bis bald! 回头见！"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "bald 相当于英语里面的 soon。 / 不能表示速度上的快，比如：这辆火车开的很快就不能用 bald; 这辆火车很快就开了可以用 bald。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. danke Int. 谢谢！"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Danke! 的回答用 \"Bitte!\" (不用谢！)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. also Partikel 那，那么"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "also 用于转换一个话题，或者对前面的话进行总结。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "bald",
+          "zh": "相当于英语里面的 soon。 / 不能表示速度上的快，比如：这辆火车开的很快就不能用 bald; 这辆火车很快就开了可以用 bald。",
+          "kind": "word"
+        },
+        {
+          "de": "danke Int.",
+          "zh": "谢谢！",
+          "kind": "sentence"
+        },
+        {
+          "de": "Danke!",
+          "zh": "的回答用 \"Bitte!\" (不用谢！)",
+          "kind": "sentence"
+        },
+        {
+          "de": "also Partikel",
+          "zh": "那，那么",
+          "kind": "phrase"
+        },
+        {
+          "de": "also",
+          "zh": "用于转换一个话题，或者对前面的话进行总结。",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "bis",
+          "zh": "直到",
+          "pos": "präp"
+        },
+        {
+          "lemma": "bald",
+          "zh": "很快",
+          "pos": "adv"
+        }
+      ]
+    },
+    {
+      "id": "a1-l1-7-s06",
+      "order": 6,
+      "heading": "数字1~100",
+      "level": "h2",
+      "heading_path": [
+        "数字1~100"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-7-s07",
+      "order": 7,
+      "heading": "Zahlen 0 ~ 12",
+      "level": "h3",
+      "heading_path": [
+        "数字1~100",
+        "Zahlen 0 ~ 12"
+      ],
+      "kind": "table",
+      "body_text": "0 null | 1 eins | 2 zwei | 3 drei | 4 vier\n5 fünf | 6 sechs | 7 sieben | 8 acht | 9 neun\n10 zehn | 11 elf | 12 zwölf |  | ",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "0 null",
+              "1 eins",
+              "2 zwei",
+              "3 drei",
+              "4 vier"
+            ],
+            [
+              "5 fünf",
+              "6 sechs",
+              "7 sieben",
+              "8 acht",
+              "9 neun"
+            ],
+            [
+              "10 zehn",
+              "11 elf",
+              "12 zwölf",
+              "",
+              ""
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "0 null",
+                "1 eins",
+                "2 zwei",
+                "3 drei",
+                "4 vier"
+              ],
+              [
+                "5 fünf",
+                "6 sechs",
+                "7 sieben",
+                "8 acht",
+                "9 neun"
+              ],
+              [
+                "10 zehn",
+                "11 elf",
+                "12 zwölf",
+                "",
+                ""
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-7-s08",
+      "order": 8,
+      "heading": "Zahlen 13 ~ 19",
+      "level": "h3",
+      "heading_path": [
+        "数字1~100",
+        "Zahlen 13 ~ 19"
+      ],
+      "kind": "mixed",
+      "body_text": "13 dreizehn | 14 vierzehn | 15 fünfzehn | 16 sechzehn | 17 siebzehn\n18 achtzehn | 19 neunzehn |  |  | \n[note] “十几” 在德语中就是 “几” 即个位数+ “十即 zehn” 组成的，注意个位数在前，十在后。\n[note] 注意：\n[note] - sechzehn = sechs + zehn (去掉了 sechs 的词尾 s)\n[note] - siebzehn = sieben + zehn (去掉了 sieben 的词尾 en)\n[note] - 注意 achtzehn 的读音，tz 发 z 的音",
+      "notes_zh": "“十几” 在德语中就是 “几” 即个位数+ “十即 zehn” 组成的，注意个位数在前，十在后。\n注意：\nsechzehn = sechs + zehn (去掉了 sechs 的词尾 s)\nsiebzehn = sieben + zehn (去掉了 sieben 的词尾 en)\n注意 achtzehn 的读音，tz 发 z 的音",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "13 dreizehn",
+              "14 vierzehn",
+              "15 fünfzehn",
+              "16 sechzehn",
+              "17 siebzehn"
+            ],
+            [
+              "18 achtzehn",
+              "19 neunzehn",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "13 dreizehn",
+                "14 vierzehn",
+                "15 fünfzehn",
+                "16 sechzehn",
+                "17 siebzehn"
+              ],
+              [
+                "18 achtzehn",
+                "19 neunzehn",
+                "",
+                "",
+                ""
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“十几” 在德语中就是 “几” 即个位数+ “十即 zehn” 组成的，注意个位数在前，十在后。"
+            },
+            {
+              "type": "paragraph",
+              "text": "注意："
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "sechzehn = sechs + zehn (去掉了 sechs 的词尾 s)",
+                  "children": []
+                },
+                {
+                  "text": "siebzehn = sieben + zehn (去掉了 sieben 的词尾 en)",
+                  "children": []
+                },
+                {
+                  "text": "注意 achtzehn 的读音，tz 发 z 的音",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "sechzehn = sechs + zehn",
+          "zh": "(去掉了 sechs 的词尾 s)",
+          "kind": "phrase"
+        },
+        {
+          "de": "siebzehn = sieben + zehn",
+          "zh": "(去掉了 sieben 的词尾 en)",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-7-s09",
+      "order": 9,
+      "heading": "“几十” 的说法",
+      "level": "h3",
+      "heading_path": [
+        "数字1~100",
+        "“几十” 的说法"
+      ],
+      "kind": "mixed",
+      "body_text": "20 zwanzig | 30 dreißig | 40 vierzig | 50 fünfzig | 60 sechzig\n70 siebzig | 80 achtzig | 90 neunzig |  | \n[note] “几十” 的表达，一般是 “个位数+ zig”, 但也是有特例的。\n[note] 注意：\n[note] - 20 zwanzig, “2” 写作 zwan, 而不是 zwei。\n[note] - 30 dreißig, \"十\" 写作 ßig, 而不是 zig。\n[note] - sechzig = sechs + zig (去掉了 sechs 的词尾 s)\n[note] - siebzig = sieben + zig (去掉了 sieben 的词尾 en)\n[note] - 同样要注意 achtzehn 的读音。",
+      "notes_zh": "“几十” 的表达，一般是 “个位数+ zig”, 但也是有特例的。\n注意：\n20 zwanzig, “2” 写作 zwan, 而不是 zwei。\n30 dreißig, \"十\" 写作 ßig, 而不是 zig。\nsechzig = sechs + zig (去掉了 sechs 的词尾 s)\nsiebzig = sieben + zig (去掉了 sieben 的词尾 en)\n同样要注意 achtzehn 的读音。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "20 zwanzig",
+              "30 dreißig",
+              "40 vierzig",
+              "50 fünfzig",
+              "60 sechzig"
+            ],
+            [
+              "70 siebzig",
+              "80 achtzig",
+              "90 neunzig",
+              "",
+              ""
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "20 zwanzig",
+                "30 dreißig",
+                "40 vierzig",
+                "50 fünfzig",
+                "60 sechzig"
+              ],
+              [
+                "70 siebzig",
+                "80 achtzig",
+                "90 neunzig",
+                "",
+                ""
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "“几十” 的表达，一般是 “个位数+ zig”, 但也是有特例的。"
+            },
+            {
+              "type": "paragraph",
+              "text": "注意："
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "20 zwanzig, “2” 写作 zwan, 而不是 zwei。",
+                  "children": []
+                },
+                {
+                  "text": "30 dreißig, \"十\" 写作 ßig, 而不是 zig。",
+                  "children": []
+                },
+                {
+                  "text": "sechzig = sechs + zig (去掉了 sechs 的词尾 s)",
+                  "children": []
+                },
+                {
+                  "text": "siebzig = sieben + zig (去掉了 sieben 的词尾 en)",
+                  "children": []
+                },
+                {
+                  "text": "同样要注意 achtzehn 的读音。",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "20 zwanzig",
+          "zh": "“2” 写作 zwan, 而不是 zwei。",
+          "kind": "phrase"
+        },
+        {
+          "de": "30 dreißig, \"",
+          "zh": "十\" 写作 ßig, 而不是 zig。",
+          "kind": "phrase"
+        },
+        {
+          "de": "sechzig = sechs + zig",
+          "zh": "(去掉了 sechs 的词尾 s)",
+          "kind": "phrase"
+        },
+        {
+          "de": "siebzig = sieben + zig",
+          "zh": "(去掉了 sieben 的词尾 en)",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-7-s10",
+      "order": 10,
+      "heading": "Zahlen 21 ~ 29",
+      "level": "h3",
+      "heading_path": [
+        "数字1~100",
+        "Zahlen 21 ~ 29"
+      ],
+      "kind": "table",
+      "body_text": "21 einundzwanzig | 22 zweiundzwanzig | 23 dreiundzwanzig\n24 vierundzwanzig | 25 fünfundzwanzig | 26 sechsundzwanzig\n27 siebenundzwanzig | 28 achtundzwanzig | 29 neunundzwanzig\n[note] 德语的 “几十几” 跟中文是相反的，先说个位数，再说十位数。\n[note] 凡是遇到 “几十一”，“一” 都是 ein, 而不是 eins。",
+      "notes_zh": "德语的 “几十几” 跟中文是相反的，先说个位数，再说十位数。\n凡是遇到 “几十一”，“一” 都是 ein, 而不是 eins。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "21 einundzwanzig",
+              "22 zweiundzwanzig",
+              "23 dreiundzwanzig"
+            ],
+            [
+              "24 vierundzwanzig",
+              "25 fünfundzwanzig",
+              "26 sechsundzwanzig"
+            ],
+            [
+              "27 siebenundzwanzig",
+              "28 achtundzwanzig",
+              "29 neunundzwanzig"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "21 einundzwanzig",
+                "22 zweiundzwanzig",
+                "23 dreiundzwanzig"
+              ],
+              [
+                "24 vierundzwanzig",
+                "25 fünfundzwanzig",
+                "26 sechsundzwanzig"
+              ],
+              [
+                "27 siebenundzwanzig",
+                "28 achtundzwanzig",
+                "29 neunundzwanzig"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "德语的 “几十几” 跟中文是相反的，先说个位数，再说十位数。"
+            },
+            {
+              "type": "paragraph",
+              "text": "凡是遇到 “几十一”，“一” 都是 ein, 而不是 eins。"
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-7-s11",
+      "order": 11,
+      "heading": "Zahlen 100",
+      "level": "h3",
+      "heading_path": [
+        "数字1~100",
+        "Zahlen 100"
+      ],
+      "kind": "table",
+      "body_text": "100 hundert",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "100 hundert"
+            ]
+          ],
+          "n_rows": 1,
+          "n_cols": 1,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "100 hundert"
+              ]
+            ],
+            "n_rows": 1,
+            "n_cols": 1,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    }
+  ]
+}

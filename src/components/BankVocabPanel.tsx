@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { BookA, Check, Library, PlusCircle, Volume2, X } from 'lucide-react'
-import { BANK } from '../data/bank'
+import { useWordBank } from '../hooks/useWordBank'
 import type { BankCategory } from '../types'
 import BankCategoryGroups from './BankCategoryGroups'
 import { useSpeech } from '../hooks/useSpeech'
@@ -50,6 +50,7 @@ export default function BankVocabPanel() {
   const createList = useStore((s) => s.createList)
   const recordStudy = useStore((s) => s.recordStudy)
   const { speak } = useSpeech()
+  const { categories: BANK, status: bankStatus, error: bankError } = useWordBank()
   const [learned, setLearned] = useState<Set<BankLearnedKey>>(() => loadBankLearned())
   const [view, setView] = useState<View>('home')
   const [selectedCat, setSelectedCat] = useState<BankCategory | null>(null)
@@ -591,6 +592,12 @@ export default function BankVocabPanel() {
         </button>
       </div>
 
+      {bankStatus === 'loading' ? (
+        <p className="px-1 text-sm text-zinc-500">词库加载中…</p>
+      ) : null}
+      {bankStatus === 'error' ? (
+        <p className="px-1 text-sm text-rose-600">{bankError}</p>
+      ) : null}
       <BankCategoryGroups
         categories={BANK}
         selectedId={selectedCat?.id}

@@ -1,0 +1,206 @@
+{
+  "lessonId": "a2-l20-6",
+  "unitId": "pd-a2-l20-6",
+  "items": [
+    {
+      "id": "pd-a2-l20-6-v1",
+      "german": "die Kontrolle",
+      "zh": "对某事的控制权",
+      "sentenceDe": "die Kontrolle",
+      "sentenceZh": "对某事的控制权",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-6-v2",
+      "german": "der Steinkohlebergbau",
+      "zh": "煤矿业",
+      "sentenceDe": "der Steinkohlebergbau",
+      "sentenceZh": "煤矿业",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-6-v3",
+      "german": "das Tausend",
+      "zh": "不确定的概数，几千的集合",
+      "sentenceDe": "das Tausend",
+      "sentenceZh": "不确定的概数，几千的集合",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-6-p1",
+      "german": "Im letzten Jahrhundert war das Saarland zweimal selbstständig, genauer gesagt, zweimal unter französischem Einfluss.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Im letzten Jahrhundert war das Saarland zweimal selbstständig, genauer gesagt, zweimal unter französischem Einfluss.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p2",
+      "german": "unter dem Einfluss von jm/etwas (D) stehen",
+      "zh": "处在某人/某事的影响下",
+      "sentenceDe": "unter dem Einfluss von jm/etwas (D) stehen",
+      "sentenceZh": "处在某人/某事的影响下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p3",
+      "german": "genauer gesagt",
+      "zh": "更准确地说",
+      "sentenceDe": "genauer gesagt",
+      "sentenceZh": "更准确地说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p4",
+      "german": "Zwei Jahre nach dem Ende des Ersten Weltkriegs (1914 - 1918) trennte man Teile Preußens und der Pfalz unter dem Namen “Saargebiet” von Deutschland ab, um dem französischen Staat die wirtschaftliche Kontrolle über die saarländische Industrie, vor allem über den Steinkohlebergbau, zu geben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zwei Jahre nach dem Ende des Ersten Weltkriegs (1914 - 1918) trennte man Teile Preußens und der Pfalz unter dem Namen “Saargebiet” von Deutschland ab, um dem französischen Staat die wirtschaftliche Kontrolle über die saarländische Industrie, vor allem über den Steinkohlebergbau, zu geben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p5",
+      "german": "A + von irgendwo + ab/trennen",
+      "zh": "把某物从某处分离开",
+      "sentenceDe": "A + von irgendwo + ab/trennen",
+      "sentenceZh": "把某物从某处分离开",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p6",
+      "german": "über etwas (A) kontrollieren",
+      "zh": "控制某物",
+      "sentenceDe": "über etwas (A) kontrollieren",
+      "sentenceZh": "控制某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p7",
+      "german": "1935 stimmte die große Mehrheit der Saarländer dafür, wieder zu Deutschland zu kommen - obwohl in Deutschland die Nationalsozialisten an der Macht waren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1935 stimmte die große Mehrheit der Saarländer dafür, wieder zu Deutschland zu kommen - obwohl in Deutschland die Nationalsozialisten an der Macht waren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p8",
+      "german": "jd/etwas jetzt an der Macht sein",
+      "zh": "某人/某物正在执政",
+      "sentenceDe": "jd/etwas jetzt an der Macht sein",
+      "sentenceZh": "某人/某物正在执政",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p9",
+      "german": "Tausende von Demokraten mussten das Saarland verlassen, um nicht in den Gefängnissen der Nazis zu landen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Tausende von Demokraten mussten das Saarland verlassen, um nicht in den Gefängnissen der Nazis zu landen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p10",
+      "german": "Tausende von Euro",
+      "zh": "好几千欧",
+      "sentenceDe": "Tausende von Euro",
+      "sentenceZh": "好几千欧",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p11",
+      "german": "Danach kam das Saarland 1947 wieder unter französische Kontrolle.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Danach kam das Saarland 1947 wieder unter französische Kontrolle.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p12",
+      "german": "unter jds Konrolle",
+      "zh": "在某人的统治之下",
+      "sentenceDe": "unter jds Konrolle",
+      "sentenceZh": "在某人的统治之下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p13",
+      "german": "Viele Saarländer kehrten in ihre Heimat zurück und waren mit der politischen Nähe zu Frankreich sehr zufrieden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Viele Saarländer kehrten in ihre Heimat zurück und waren mit der politischen Nähe zu Frankreich sehr zufrieden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p14",
+      "german": "mit + etwas (D) zufrieden sein",
+      "zh": "表示对某事比较满意",
+      "sentenceDe": "mit + etwas (D) zufrieden sein",
+      "sentenceZh": "表示对某事比较满意",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p15",
+      "german": "Bei den Olympischen Spielen von Helsinki 1952 gab es dann sogar eine saarländische Mannschaft (neben der westdeutschen Mannschaft).",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bei den Olympischen Spielen von Helsinki 1952 gab es dann sogar eine saarländische Mannschaft (neben der westdeutschen Mannschaft).",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p16",
+      "german": "Im Supermarkt gibt es neben Lebensmitteln auch Teller und Tassen zu kaufen.",
+      "zh": "在超市除了能买到食品，还可以买到盘子和杯子。",
+      "sentenceDe": "Im Supermarkt gibt es neben Lebensmitteln auch Teller und Tassen zu kaufen.",
+      "sentenceZh": "在超市除了能买到食品，还可以买到盘子和杯子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p17",
+      "german": "Aber in der zweiten Volksabstimmung Mitte der 50er Jahre entschieden sich zwei Drittel der Saarländer für eine Zugehörigkeit zu Deutschland (und ein Drittel dagegen).",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aber in der zweiten Volksabstimmung Mitte der 50er Jahre entschieden sich zwei Drittel der Saarländer für eine Zugehörigkeit zu Deutschland (und ein Drittel dagegen).",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p18",
+      "german": "zwei Drittel",
+      "zh": "三分之二",
+      "sentenceDe": "zwei Drittel",
+      "sentenceZh": "三分之二",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p19",
+      "german": "ein Drittel",
+      "zh": "三分之一",
+      "sentenceDe": "ein Drittel",
+      "sentenceZh": "三分之一",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p20",
+      "german": "Viele Sprachen haben im Lauf der Jahrhunderte die deutsche Sprache beeinflusst und verändert, vor allem aber haben sie ihr viele neue Wörter gegeben: Lateinisch, Griechisch, Arabisch, Italienisch, Englisch und andere.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Viele Sprachen haben im Lauf der Jahrhunderte die deutsche Sprache beeinflusst und verändert, vor allem aber haben sie ihr viele neue Wörter gegeben: Lateinisch, Griechisch, Arabisch, Italienisch, Englisch und andere.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p21",
+      "german": "im Lauf der Zeit",
+      "zh": "随着时间的流逝",
+      "sentenceDe": "im Lauf der Zeit",
+      "sentenceZh": "随着时间的流逝",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-6-p22",
+      "german": "im Lauf des Lebens",
+      "zh": "随着生命的流逝，在这过去的一生中",
+      "sentenceDe": "im Lauf des Lebens",
+      "sentenceZh": "随着生命的流逝，在这过去的一生中",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
-import { resolve } from 'node:path'
+import { join, resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { A1_UNITS, findListenRef } from '../data/courses/a1-path'
 import {
@@ -37,8 +37,10 @@ describe('A1 listen courseware', () => {
     expect(words.length).toBeGreaterThanOrEqual(22)
     for (const unit of words.filter((u) => u.id.startsWith('pd-a1-'))) {
       expect(unit.listen ?? []).toEqual([])
-      expect(unit.items!.length).toBeGreaterThanOrEqual(6)
-      expect(unit.items!.length).toBeLessThanOrEqual(20)
+      expect(unit.practiceRemote).toBe(true)
+      expect(unit.noteLessonId).toBeTruthy()
+      // some note-only lessons legitimately have 0 extractable practice items
+      expect(Array.isArray(unit.items)).toBe(true)
     }
     const scenes = A1_UNITS.filter((u) => u.kind === 'scene')
     expect(scenes).toHaveLength(7)
@@ -47,7 +49,12 @@ describe('A1 listen courseware', () => {
   it('keeps Die Welt unit on the Passwort spine', () => {
     const welt = A1_UNITS.find((u) => u.id === 'pd-a1-l1-3')
     expect(welt?.title).toContain('Welt')
-    expect(welt?.items?.some((i) => /Schweiz|Afrika|Asien/i.test(i.german))).toBe(true)
+    expect(welt?.noteLessonId).toBe('a1-l1-3')
+    expect(welt?.practiceRemote).toBe(true)
+    const practice = JSON.parse(
+      readFileSync(resolve(__dirname, '../../public/passwort-notes/practice/a1-l1-3.json'), 'utf8'),
+    ) as { items: { german: string }[] }
+    expect(practice.items.some((i) => /Schweiz|Afrika|Asien/i.test(i.german))).toBe(true)
   })
 
   it('adds listenQuestions to the seven scene units', () => {

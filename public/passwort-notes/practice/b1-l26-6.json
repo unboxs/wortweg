@@ -1,0 +1,661 @@
+{
+  "lessonId": "b1-l26-6",
+  "unitId": "pd-b1-l26-6",
+  "items": [
+    {
+      "id": "pd-b1-l26-6-v1",
+      "german": "der Besteiger",
+      "zh": "登山者，攀登者",
+      "sentenceDe": "der Besteiger",
+      "sentenceZh": "登山者，攀登者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-v2",
+      "german": "besteigen",
+      "zh": "攀登",
+      "sentenceDe": "besteigen",
+      "sentenceZh": "攀登",
+      "pos": "vt"
+    },
+    {
+      "id": "pd-b1-l26-6-v3",
+      "german": "die Psychologie",
+      "zh": "心理学",
+      "sentenceDe": "die Psychologie",
+      "sentenceZh": "心理学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-v4",
+      "german": "der Nachname",
+      "zh": "姓氏",
+      "sentenceDe": "der Nachname",
+      "sentenceZh": "姓氏",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-v5",
+      "german": "der Vorname",
+      "zh": "名字",
+      "sentenceDe": "der Vorname",
+      "sentenceZh": "名字",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-v6",
+      "german": "der Tod",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Tod",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-v7",
+      "german": "das Drama",
+      "zh": "悲剧，戏剧",
+      "sentenceDe": "das Drama",
+      "sentenceZh": "悲剧，戏剧",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-v8",
+      "german": "der Held",
+      "zh": "英雄",
+      "sentenceDe": "der Held",
+      "sentenceZh": "英雄",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-v9",
+      "german": "der Nationalstolz",
+      "zh": "民族自尊，民族骄傲",
+      "sentenceDe": "der Nationalstolz",
+      "sentenceZh": "民族自尊，民族骄傲",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-v10",
+      "german": "der Stolz",
+      "zh": "骄傲",
+      "sentenceDe": "der Stolz",
+      "sentenceZh": "骄傲",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-v11",
+      "german": "Schlagzeilen machen",
+      "zh": "引起轰动",
+      "sentenceDe": "Schlagzeilen machen",
+      "sentenceZh": "引起轰动"
+    },
+    {
+      "id": "pd-b1-l26-6-v12",
+      "german": "die Ausrüstung",
+      "zh": "装备",
+      "sentenceDe": "die Ausrüstung",
+      "sentenceZh": "装备",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-v13",
+      "german": "riskant",
+      "zh": "有风险的",
+      "sentenceDe": "riskant",
+      "sentenceZh": "有风险的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l26-6-v14",
+      "german": "riskieren",
+      "zh": "冒险",
+      "sentenceDe": "riskieren",
+      "sentenceZh": "冒险",
+      "pos": "vt"
+    },
+    {
+      "id": "pd-b1-l26-6-p1",
+      "german": "rutschen",
+      "zh": "滑，滑倒 Rüdiger hat einen Unfall und rutscht 80m tief. Rüdiger 发生了事故，向下滑行了80米。",
+      "sentenceDe": "rutschen",
+      "sentenceZh": "滑，滑倒 Rüdiger hat einen Unfall und rutscht 80m tief. Rüdiger 发生了事故，向下滑行了80米。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p2",
+      "german": "aus/rutschen",
+      "zh": "滑出去",
+      "sentenceDe": "aus/rutschen",
+      "sentenceZh": "滑出去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p3",
+      "german": "hinrunter/rutschen",
+      "zh": "向下滑",
+      "sentenceDe": "hinrunter/rutschen",
+      "sentenceZh": "向下滑",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p4",
+      "german": "in Gefahr geraten",
+      "zh": "陷入危险中 (动态四格)",
+      "sentenceDe": "in Gefahr geraten",
+      "sentenceZh": "陷入危险中 (动态四格)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p5",
+      "german": "in eine schlimme Situation geraten",
+      "zh": "陷入糟糕的处境",
+      "sentenceDe": "in eine schlimme Situation geraten",
+      "sentenceZh": "陷入糟糕的处境",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p6",
+      "german": "in Gefahr sein",
+      "zh": "处于危险中 (静态三格)",
+      "sentenceDe": "in Gefahr sein",
+      "sentenceZh": "处于危险中 (静态三格)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p7",
+      "german": "Das Leben der Bergsteiger war in Gefahr.",
+      "zh": "当时登山队员们的生命处于危险中。",
+      "sentenceDe": "Das Leben der Bergsteiger war in Gefahr.",
+      "sentenceZh": "当时登山队员们的生命处于危险中。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p8",
+      "german": "deren ta (们)",
+      "zh": "的 Es waren vier Besteiger, deren Ziel die gefährlichste Wand der Alpen war. 就是那四位登山队员，他们的目标是阿尔卑斯山地区最危险的山壁。",
+      "sentenceDe": "deren ta (们)",
+      "sentenceZh": "的 Es waren vier Besteiger, deren Ziel die gefährlichste Wand der Alpen war. 就是那四位登山队员，他们的目标是阿尔卑斯山地区最危险的山壁。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p9",
+      "german": "dessen ta",
+      "zh": "的 Einer von ihnen war Ernst, dessen Hand verletzt wurde. 他们中的一个人 Ernst，他的手受伤了。",
+      "sentenceDe": "dessen ta",
+      "sentenceZh": "的 Einer von ihnen war Ernst, dessen Hand verletzt wurde. 他们中的一个人 Ernst，他的手受伤了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p10",
+      "german": "psychisch",
+      "zh": "心理的，精神的 Seine psychische Kraft war am größten.",
+      "sentenceDe": "psychisch",
+      "sentenceZh": "心理的，精神的 Seine psychische Kraft war am größten.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p11",
+      "german": "psychologisch",
+      "zh": "心理学的",
+      "sentenceDe": "psychologisch",
+      "sentenceZh": "心理学的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p12",
+      "german": "beinahe",
+      "zh": "几乎，差一点儿",
+      "sentenceDe": "beinahe",
+      "sentenceZh": "几乎，差一点儿",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p13",
+      "german": "tödlich",
+      "zh": "致命的 Sein Unfall wäre beinahe tödlich gewesen. 他的那次事故差点致命。",
+      "sentenceDe": "tödlich",
+      "sentenceZh": "致命的 Sein Unfall wäre beinahe tödlich gewesen. 他的那次事故差点致命。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p14",
+      "german": "nicht einmal",
+      "zh": "连 … 也不 Der Eiger ist nicht einmal 4000 Meter hoch. 艾格峰连4000米都不到。",
+      "sentenceDe": "nicht einmal",
+      "sentenceZh": "连 … 也不 Der Eiger ist nicht einmal 4000 Meter hoch. 艾格峰连4000米都不到。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p15",
+      "german": "sich abspielen",
+      "zh": "发生，进行 Doch in der Nordwand haben sich schon viele Bergsteiger-Dramen abgespielt. 虽然艾格峰不是很高，但是在其北壁已经发生了很多悲剧了。",
+      "sentenceDe": "sich abspielen",
+      "sentenceZh": "发生，进行 Doch in der Nordwand haben sich schon viele Bergsteiger-Dramen abgespielt. 虽然艾格峰不是很高，但是在其北壁已经发生了很多悲剧了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p16",
+      "german": "meist",
+      "zh": "大多，大都",
+      "sentenceDe": "meist",
+      "sentenceZh": "大多，大都",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p17",
+      "german": "gelingen",
+      "zh": "成功 Der Plan ist gut gelungen. 计划取得了圆满成功。",
+      "sentenceDe": "gelingen",
+      "sentenceZh": "成功 Der Plan ist gut gelungen. 计划取得了圆满成功。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p18",
+      "german": "es gelingt jm, etwas zu tun.",
+      "zh": "某人成功地做了某事",
+      "sentenceDe": "es gelingt jm, etwas zu tun.",
+      "sentenceZh": "某人成功地做了某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p19",
+      "german": "Es ist mir gelungen, die Prüfung zu bestehen.",
+      "zh": "我成功地通过了考试。",
+      "sentenceDe": "Es ist mir gelungen, die Prüfung zu bestehen.",
+      "sentenceZh": "我成功地通过了考试。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p20",
+      "german": "folgen",
+      "zh": "追随，学 … 的样 Viele versuchten ihrem Beispiel zu folgen. 很多人尝试去模仿他们。",
+      "sentenceDe": "folgen",
+      "sentenceZh": "追随，学 … 的样 Viele versuchten ihrem Beispiel zu folgen. 很多人尝试去模仿他们。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p21",
+      "german": "Ich folge dir.",
+      "zh": "我跟着你。",
+      "sentenceDe": "Ich folge dir.",
+      "sentenceZh": "我跟着你。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p22",
+      "german": "stolz + auf etwas (A)",
+      "zh": "骄傲的",
+      "sentenceDe": "stolz + auf etwas (A)",
+      "sentenceZh": "骄傲的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p23",
+      "german": "Ich bin stolz auf dich.",
+      "zh": "我为你感到骄傲。",
+      "sentenceDe": "Ich bin stolz auf dich.",
+      "sentenceZh": "我为你感到骄傲。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p24",
+      "german": "Ich bin stolz auf meine Nation.",
+      "zh": "我为我的国家骄傲。",
+      "sentenceDe": "Ich bin stolz auf meine Nation.",
+      "sentenceZh": "我为我的国家骄傲。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p25",
+      "german": "verlaufen",
+      "zh": "进行，经过 Das Eiger-Abenteuer verlief erfolgreich. 艾格峰的冒险进行得非常顺利。",
+      "sentenceDe": "verlaufen",
+      "sentenceZh": "进行，经过 Das Eiger-Abenteuer verlief erfolgreich. 艾格峰的冒险进行得非常顺利。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p26",
+      "german": "etwas verläuft irgendwie",
+      "zh": "（笔记短语）",
+      "sentenceDe": "etwas verläuft irgendwie",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p27",
+      "german": "feiern (als)",
+      "zh": "庆祝，庆贺 Die Bergsteiger wurden als Helden gefeiert. 登山队员们得到了英雄凯旋般的欢迎。",
+      "sentenceDe": "feiern (als)",
+      "sentenceZh": "庆祝，庆贺 Die Bergsteiger wurden als Helden gefeiert. 登山队员们得到了英雄凯旋般的欢迎。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p28",
+      "german": "ausrüsten",
+      "zh": "装备",
+      "sentenceDe": "ausrüsten",
+      "sentenceZh": "装备",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p29",
+      "german": "ein Risiko eingehen",
+      "zh": "冒风险 Warum gehen die Bergsteiger so ein Risiko ein? 登山队员们为什么要冒这样的风险？",
+      "sentenceDe": "ein Risiko eingehen",
+      "sentenceZh": "冒风险 Warum gehen die Bergsteiger so ein Risiko ein? 登山队员们为什么要冒这样的风险？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p30",
+      "german": "kein Risiko eingehen",
+      "zh": "不冒风险",
+      "sentenceDe": "kein Risiko eingehen",
+      "sentenceZh": "不冒风险",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p31",
+      "german": "Der Plan ist riskant.",
+      "zh": "计划有风险",
+      "sentenceDe": "Der Plan ist riskant.",
+      "sentenceZh": "计划有风险",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p32",
+      "german": "sein Leben riskieren",
+      "zh": "冒生命危险",
+      "sentenceDe": "sein Leben riskieren",
+      "sentenceZh": "冒生命危险",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p33",
+      "german": "die (Sg.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die (Sg.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p34",
+      "german": "die (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p35",
+      "german": "Der Eiger, dessen Höhe weniger als 4000 Meter beträgt, ist einer der berühmtesten Berge in den Alpen.",
+      "zh": "高度不足4000米的艾格峰是阿尔卑斯山地区最著名的山之一。",
+      "sentenceDe": "Der Eiger, dessen Höhe weniger als 4000 Meter beträgt, ist einer der berühmtesten Berge in den Alpen.",
+      "sentenceZh": "高度不足4000米的艾格峰是阿尔卑斯山地区最著名的山之一。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p36",
+      "german": "Rüdigers Tagebuch, dessen Tinte inzwischen ganz blass geworden ist, erzählt von seinen Bergabenteuern. Rüdiger",
+      "zh": "那本已经褪色的日记讲述了他当时登山的冒险经历。",
+      "sentenceDe": "Rüdigers Tagebuch, dessen Tinte inzwischen ganz blass geworden ist, erzählt von seinen Bergabenteuern. Rüdiger",
+      "sentenceZh": "那本已经褪色的日记讲述了他当时登山的冒险经历。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p37",
+      "german": "Die Eiger-Nordwand, deren Besteigung sehr gefährlich ist, wird trotzdem immer wieder bestiegen.",
+      "zh": "攀越起来极其危险的艾格峰北壁，仍然受到众多登山爱好者的欢迎。",
+      "sentenceDe": "Die Eiger-Nordwand, deren Besteigung sehr gefährlich ist, wird trotzdem immer wieder bestiegen.",
+      "sentenceZh": "攀越起来极其危险的艾格峰北壁，仍然受到众多登山爱好者的欢迎。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p38",
+      "german": "Die Bergsteiger, deren Leben in Gefahr war, sind stolz auf ihren Erfolg.",
+      "zh": "那些当时生命处于危险的运动员们都对自己的成功感到骄傲。",
+      "sentenceDe": "Die Bergsteiger, deren Leben in Gefahr war, sind stolz auf ihren Erfolg.",
+      "sentenceZh": "那些当时生命处于危险的运动员们都对自己的成功感到骄傲。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p39",
+      "german": "Die 1800 Meter hohe Nordwand, in der sich schon so viele Bergersteiger-Dramen abgespielt haben, macht den Eiger so berühmt.",
+      "zh": "在1800米高的北壁发生了很多登山者的悲剧，使得艾格峰这么有名。",
+      "sentenceDe": "Die 1800 Meter hohe Nordwand, in der sich schon so viele Bergersteiger-Dramen abgespielt haben, macht den Eiger so berühmt.",
+      "sentenceZh": "在1800米高的北壁发生了很多登山者的悲剧，使得艾格峰这么有名。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p40",
+      "german": "sich abspielen",
+      "zh": "发生",
+      "sentenceDe": "sich abspielen",
+      "sentenceZh": "发生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p41",
+      "german": "Das kann jedem passieren.",
+      "zh": "这会发生在每个人的身上。",
+      "sentenceDe": "Das kann jedem passieren.",
+      "sentenceZh": "这会发生在每个人的身上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p42",
+      "german": "kann",
+      "zh": "表示可能性",
+      "sentenceDe": "kann",
+      "sentenceZh": "表示可能性",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p43",
+      "german": "Vor drei Wochen war ich beim Klettern in den Bergen, als es unerwartet zu schneien anfing.",
+      "zh": "三周前当毫无征兆开始下雪的时候我正在山里爬山。",
+      "sentenceDe": "Vor drei Wochen war ich beim Klettern in den Bergen, als es unerwartet zu schneien anfing.",
+      "sentenceZh": "三周前当毫无征兆开始下雪的时候我正在山里爬山。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p44",
+      "german": "Es war furchtbar kalt, meine Finger waren blau gefroren und ich konnte mich fast nicht mehr an den Griffen in der Wand festhalten.",
+      "zh": "当时实在是太冷了，我的手指都已经冻紫了，我几乎不能抓住山壁上的把手。",
+      "sentenceDe": "Es war furchtbar kalt, meine Finger waren blau gefroren und ich konnte mich fast nicht mehr an den Griffen in der Wand festhalten.",
+      "sentenceZh": "当时实在是太冷了，我的手指都已经冻紫了，我几乎不能抓住山壁上的把手。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p45",
+      "german": "blau",
+      "zh": "指因为冻僵手指变成紫色",
+      "sentenceDe": "blau",
+      "sentenceZh": "指因为冻僵手指变成紫色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p46",
+      "german": "sich an den Griffen festhalten",
+      "zh": "抓住把手",
+      "sentenceDe": "sich an den Griffen festhalten",
+      "sentenceZh": "抓住把手",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p47",
+      "german": "Und gerade ein begeistert Bergsteiger wie ich kann jederzeit wieder in eine Notlage geraten.",
+      "zh": "就像我这样一个爱好登山的人，随时随地都可能再次陷入这样的危险处境。",
+      "sentenceDe": "Und gerade ein begeistert Bergsteiger wie ich kann jederzeit wieder in eine Notlage geraten.",
+      "sentenceZh": "就像我这样一个爱好登山的人，随时随地都可能再次陷入这样的危险处境。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p48",
+      "german": "ein begeistert Bergsteiger",
+      "zh": "一位狂热的登山爱好者",
+      "sentenceDe": "ein begeistert Bergsteiger",
+      "sentenceZh": "一位狂热的登山爱好者",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p49",
+      "german": "Ich habe schließlich selbst erfahren, mit welcher Energie ihr euch bemüht, Menschenleben zu retten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe schließlich selbst erfahren, mit welcher Energie ihr euch bemüht, Menschenleben zu retten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p50",
+      "german": "sich bemühen, etwas zu tun",
+      "zh": "努力做某事",
+      "sentenceDe": "sich bemühen, etwas zu tun",
+      "sentenceZh": "努力做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-v15",
+      "german": "verletzen",
+      "zh": "伤害",
+      "sentenceDe": "verletzen",
+      "sentenceZh": "伤害",
+      "pos": "vt"
+    },
+    {
+      "id": "pd-b1-l26-6-v16",
+      "german": "brechen",
+      "zh": "断",
+      "sentenceDe": "brechen",
+      "sentenceZh": "断",
+      "pos": "vi"
+    },
+    {
+      "id": "pd-b1-l26-6-v17",
+      "german": "wehtun",
+      "zh": "疼痛的部位做主语",
+      "sentenceDe": "wehtun",
+      "sentenceZh": "疼痛的部位做主语",
+      "pos": "vi"
+    },
+    {
+      "id": "pd-b1-l26-6-v18",
+      "german": "der Krankenwagen",
+      "zh": "救护车",
+      "sentenceDe": "der Krankenwagen",
+      "sentenceZh": "救护车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-6-p51",
+      "german": "Hilfe!",
+      "zh": "救命啊！",
+      "sentenceDe": "Hilfe!",
+      "sentenceZh": "救命啊！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p52",
+      "german": "Ich brauche Hilfe!",
+      "zh": "我需要帮助！",
+      "sentenceDe": "Ich brauche Hilfe!",
+      "sentenceZh": "我需要帮助！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p53",
+      "german": "Ich bin verletzt.",
+      "zh": "我受伤了。",
+      "sentenceDe": "Ich bin verletzt.",
+      "sentenceZh": "我受伤了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p54",
+      "german": "Ich blute.",
+      "zh": "我在流血。",
+      "sentenceDe": "Ich blute.",
+      "sentenceZh": "我在流血。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p55",
+      "german": "Mein Arm ist gebrochen.",
+      "zh": "我的胳膊断了。",
+      "sentenceDe": "Mein Arm ist gebrochen.",
+      "sentenceZh": "我的胳膊断了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p56",
+      "german": "Können Sie mir bitte helfen?",
+      "zh": "您能帮助我吗？",
+      "sentenceDe": "Können Sie mir bitte helfen?",
+      "sentenceZh": "您能帮助我吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p57",
+      "german": "Was ist passiert?",
+      "zh": "发生了什么事？",
+      "sentenceDe": "Was ist passiert?",
+      "sentenceZh": "发生了什么事？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p58",
+      "german": "Können Sie mich hören?",
+      "zh": "您能听见我说话吗？",
+      "sentenceDe": "Können Sie mich hören?",
+      "sentenceZh": "您能听见我说话吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p59",
+      "german": "Wo tut es weh?",
+      "zh": "哪儿疼？",
+      "sentenceDe": "Wo tut es weh?",
+      "sentenceZh": "哪儿疼？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p60",
+      "german": "Mir tut der Kopf weh.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mir tut der Kopf weh.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p61",
+      "german": "Sind Sie verletzt?",
+      "zh": "您受伤了吗？",
+      "sentenceDe": "Sind Sie verletzt?",
+      "sentenceZh": "您受伤了吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p62",
+      "german": "Haben Sie sich etwas gebrochen?",
+      "zh": "身上有哪里骨折了吗？",
+      "sentenceDe": "Haben Sie sich etwas gebrochen?",
+      "sentenceZh": "身上有哪里骨折了吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p63",
+      "german": "sich (D) etwas (A) brechen",
+      "zh": "断，骨折",
+      "sentenceDe": "sich (D) etwas (A) brechen",
+      "sentenceZh": "断，骨折",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-6-p64",
+      "german": "Ich rufe sofort einen Krankenwagen.",
+      "zh": "我马上就叫救护车。",
+      "sentenceDe": "Ich rufe sofort einen Krankenwagen.",
+      "sentenceZh": "我马上就叫救护车。",
+      "pos": "phrase"
+    }
+  ]
+}

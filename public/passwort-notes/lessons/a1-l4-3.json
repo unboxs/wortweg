@@ -1,0 +1,313 @@
+{
+  "id": "a1-l4-3",
+  "level": "A1",
+  "lektion": 4,
+  "teil": 3,
+  "title": "Lektion 4-3 was & wen",
+  "topic": "was & wen",
+  "excerpt": "was & wen",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 4"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 4"
+  ],
+  "date": "2013-07-28",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%204/2013/07/28/lektion-4-3.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l4-3-s01",
+      "order": 1,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-3-s02",
+      "order": 2,
+      "heading": "was oder wer (was 还是 wer)",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "was oder wer (was 还是 wer)"
+      ],
+      "kind": "phrases",
+      "body_text": "Beispiele:\n1. Der Mann (N.) kommt aus Deutschland. / Wer (N.) kommt aus Deutschland?\n2. Das Auto (N.) kommt aus Deutschland. / Was (N.) kommt aus Deutschland?\n[note] 提问：wer 针对人的第一格，was 针对物的第一格。",
+      "notes_zh": "提问：wer 针对人的第一格，was 针对物的第一格。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Der Mann (N.) kommt aus Deutschland. / Wer (N.) kommt aus Deutschland?"
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Das Auto (N.) kommt aus Deutschland. / Was (N.) kommt aus Deutschland?"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "提问：wer 针对人的第一格，was 针对物的第一格。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Der Mann (N.) kommt aus Deutschland. / Wer (N.) kommt aus Deutschland?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Auto (N.) kommt aus Deutschland. / Was (N.) kommt aus Deutschland?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-3-s03",
+      "order": 3,
+      "heading": "was oder wen (was 还是 wen)",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "was oder wen (was 还是 wen)"
+      ],
+      "kind": "phrases",
+      "body_text": "Beispiele:\n1. Timo fotografiert die Marktfrau (A.). / Wen fotografiert Timo?\n[note] 德语中各成分的语序不能决定句子的意义。wen 在句子中是宾格成分，只能翻译成 \"Timo 在给谁拍照？\"。\n[note] Wer fotografiert Timo? 谁在给 Timo 拍照？\n2. Timo fotografiert den Marktstand (A.). / Was fotografiert Timo?\n[note] 询问事物时，无论是一格还是四格，都用疑问词 \"was\"; 询问人时，一格用疑问词 \"wer\", 四格用 \"wen\"。",
+      "notes_zh": "德语中各成分的语序不能决定句子的意义。wen 在句子中是宾格成分，只能翻译成 \"Timo 在给谁拍照？\"。\nWer fotografiert Timo? 谁在给 Timo 拍照？\n询问事物时，无论是一格还是四格，都用疑问词 \"was\"; 询问人时，一格用疑问词 \"wer\", 四格用 \"wen\"。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Timo fotografiert die Marktfrau (A.). / Wen fotografiert Timo?"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "德语中各成分的语序不能决定句子的意义。wen 在句子中是宾格成分，只能翻译成 \"Timo 在给谁拍照？\"。"
+            },
+            {
+              "type": "paragraph",
+              "text": "Wer fotografiert Timo? 谁在给 Timo 拍照？"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Timo fotografiert den Marktstand (A.). / Was fotografiert Timo?"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "询问事物时，无论是一格还是四格，都用疑问词 \"was\"; 询问人时，一格用疑问词 \"wer\", 四格用 \"wen\"。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Timo fotografiert die Marktfrau (A.). / Wen fotografiert Timo?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wer fotografiert Timo?",
+          "zh": "谁在给 Timo 拍照？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Timo fotografiert den Marktstand (A.). / Was fotografiert Timo?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-3-s04",
+      "order": 4,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. die Freiburgerin, -nen 女弗莱堡人 Kartin Berger ist Freiburgerin. Kartin Berger 是弗莱堡人。\n[note] 地名 + er: ... (地方的) 人\n[note] 例：北京人 Beijinger; 上海人 Shanghaier\n[note] -er: 默认为男性，女性则需要在 er 基础上再加 -in。\n[note] -en: 常用作男性身份或职业转化为女性的词尾，复数为 -nen。\n2. brauchen 需要 Studenten brauchen einen Computer. 大学生都需要电脑。\n[note] Ich brauche Geld. 我需要钱。\n3. das Fahrrad, -räder 自行车 Kartin braucht kein Auto, sie fährt Farrad. Kartin 不需要汽车，她骑自行车。\n[note] Fahrrad fahren 骑自行车",
+      "notes_zh": "地名 + er: ... (地方的) 人\n例：北京人 Beijinger; 上海人 Shanghaier\n-er: 默认为男性，女性则需要在 er 基础上再加 -in。\n-en: 常用作男性身份或职业转化为女性的词尾，复数为 -nen。\nIch brauche Geld. 我需要钱。\nFahrrad fahren 骑自行车",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. die Freiburgerin, -nen 女弗莱堡人 Kartin Berger ist Freiburgerin. Kartin Berger 是弗莱堡人。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "地名 + er: ... (地方的) 人"
+            },
+            {
+              "type": "paragraph",
+              "text": "例：北京人 Beijinger; 上海人 Shanghaier"
+            },
+            {
+              "type": "paragraph",
+              "text": "-er: 默认为男性，女性则需要在 er 基础上再加 -in。"
+            },
+            {
+              "type": "paragraph",
+              "text": "-en: 常用作男性身份或职业转化为女性的词尾，复数为 -nen。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. brauchen 需要 Studenten brauchen einen Computer. 大学生都需要电脑。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ich brauche Geld. 我需要钱。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. das Fahrrad, -räder 自行车 Kartin braucht kein Auto, sie fährt Farrad. Kartin 不需要汽车，她骑自行车。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Fahrrad fahren 骑自行车"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "er",
+          "zh": "默认为男性，女性则需要在 er 基础上再加 -in。",
+          "kind": "word"
+        },
+        {
+          "de": "en",
+          "zh": "常用作男性身份或职业转化为女性的词尾，复数为 -nen。",
+          "kind": "word"
+        },
+        {
+          "de": "brauchen",
+          "zh": "需要 Studenten brauchen einen Computer. 大学生都需要电脑。",
+          "kind": "word"
+        },
+        {
+          "de": "Ich brauche Geld.",
+          "zh": "我需要钱。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Freiburgerin",
+          "article": "die",
+          "plural": "-nen",
+          "zh": "女弗莱堡人",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Fahrrad",
+          "article": "das",
+          "plural": "-räder",
+          "zh": "自行车",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Fahrrad fahren",
+          "zh": "骑自行车"
+        }
+      ]
+    },
+    {
+      "id": "a1-l4-3-s05",
+      "order": 5,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "phrases",
+      "body_text": "1. In Freiburg gibt es eine Universität und viele Studentinnen und Studenten. 在弗莱堡有一所大学以及很多大学生。\n[note] - 将学生分开说并将女性名词放前面，表示对女性的尊重和强调\n[note] - 单用 viele Studenten 就可以表示很多男女学生",
+      "notes_zh": "将学生分开说并将女性名词放前面，表示对女性的尊重和强调\n单用 viele Studenten 就可以表示很多男女学生",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. In Freiburg gibt es eine Universität und viele Studentinnen und Studenten. 在弗莱堡有一所大学以及很多大学生。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "将学生分开说并将女性名词放前面，表示对女性的尊重和强调",
+                  "children": []
+                },
+                {
+                  "text": "单用 viele Studenten 就可以表示很多男女学生",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "In Freiburg gibt es eine Universität und viele Studentinnen und Studenten.",
+          "zh": "在弗莱堡有一所大学以及很多大学生。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

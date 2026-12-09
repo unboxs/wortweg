@@ -1,0 +1,1571 @@
+{
+  "id": "b1-l26-2",
+  "level": "B1",
+  "lektion": 26,
+  "teil": 2,
+  "title": "Lektion 26-2 Schweizer Verhältnisse",
+  "topic": "Schweizer Verhältnisse",
+  "excerpt": "间接引语和第一虚拟式",
+  "categories": [
+    "Passwort Deutsch",
+    "B1",
+    "Lektion 26"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch B1",
+    "Passwort Deutsch B1 Lektion 26"
+  ],
+  "date": "2015-03-26",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/b1/lektion%2026/2015/03/26/lektion-26-2.html",
+  "images": [
+    {
+      "path": "img/Passwort Deutsch/B1/Lektion 26-2/Vergangenheit.png",
+      "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/B1/Lektion%2026-2/Vergangenheit.png",
+      "local_file": "repo/img/Passwort Deutsch/B1/Lektion 26-2/Vergangenheit.png",
+      "appSrc": "/passwort-notes/img/Passwort%20Deutsch/B1/Lektion%2026-2/Vergangenheit.png"
+    }
+  ],
+  "sections": [
+    {
+      "id": "b1-l26-2-s01",
+      "order": 1,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. die Nachricht, -en 新闻\n[note] Nachrichten lesen 看报纸，读新闻\n[note] Nachrichten sehen 看新闻\n2. täglich 每天\n[note] = jeden Tag\n[note] 注意 jeden Tag 只能做状语\n3. wöchentlich 每周\n[note] = jede Woche\n4. monatlich 每月的\n[note] = jeden Monat\n5. die Schlagzeile, -n 大标题\n[note] Schlagzeile machen 引起轰动；上头条",
+      "notes_zh": "Nachrichten lesen 看报纸，读新闻\nNachrichten sehen 看新闻\n= jeden Tag\n注意 jeden Tag 只能做状语\n= jede Woche\n= jeden Monat\nSchlagzeile machen 引起轰动；上头条",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. die Nachricht, -en 新闻"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Nachrichten lesen 看报纸，读新闻"
+            },
+            {
+              "type": "paragraph",
+              "text": "Nachrichten sehen 看新闻"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. täglich 每天"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "= jeden Tag"
+            },
+            {
+              "type": "paragraph",
+              "text": "注意 jeden Tag 只能做状语"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. wöchentlich 每周"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "= jede Woche"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. monatlich 每月的"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "= jeden Monat"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "5. die Schlagzeile, -n 大标题"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Schlagzeile machen 引起轰动；上头条"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "täglich",
+          "zh": "每天",
+          "kind": "word"
+        },
+        {
+          "de": "wöchentlich",
+          "zh": "每周",
+          "kind": "word"
+        },
+        {
+          "de": "monatlich",
+          "zh": "每月的",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Nachricht",
+          "article": "die",
+          "plural": "-en",
+          "zh": "新闻",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Nachrichten lesen",
+          "zh": "看报纸，读新闻"
+        },
+        {
+          "lemma": "Nachrichten sehen",
+          "zh": "看新闻"
+        },
+        {
+          "lemma": "Schlagzeile",
+          "article": "die",
+          "plural": "-n",
+          "zh": "大标题",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Schlagzeile machen",
+          "zh": "引起轰动；上头条"
+        }
+      ]
+    },
+    {
+      "id": "b1-l26-2-s02",
+      "order": 2,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "b1-l26-2-s03",
+      "order": 3,
+      "heading": "Indirekte Rede und Konjunktiv I 间接引语和第一虚拟式",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Indirekte Rede und Konjunktiv I 间接引语和第一虚拟式"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "b1-l26-2-s04",
+      "order": 4,
+      "heading": "1. Gebrauch - 用途 客观转述，对转述内容不承担责任",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Indirekte Rede und Konjunktiv I 间接引语和第一虚拟式",
+        "1. Gebrauch - 用途 客观转述，对转述内容不承担责任"
+      ],
+      "kind": "mixed",
+      "body_text": "直接引语 Direkte Rede | Peter sagt: „Ich spreche gut Deutsch.“\n间接引语 Indirekte Rede | Peter sagt, dass er gut Deutsch spreche.\n在日常生活中，第一虚拟式使用较少。即便是转述别人说的话，直陈式使用的更多。使用间接引语强调转述的人对转述的话不承担责任。\nDeshalb kommt Konjuntiv I oft hinter solchen Verben vor:\n- sagen 说\n- antworten 回答\n- behaupten 号称\n- berichten 报道\n- erklären 解释\n- erzählen 叙述\n- betonen 强调\n- bitten 请求\n- vermuten 估计\n- erwarten 期待\n- hoffen 希望\n- glauben, denken, meinen, 认为\n- fragen 问\n- eine Frage stellen 提问\n- wissen wollen 想知道",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "直接引语 Direkte Rede",
+              "Peter sagt: „Ich spreche gut Deutsch.“"
+            ],
+            [
+              "间接引语 Indirekte Rede",
+              "Peter sagt, dass er gut Deutsch spreche."
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "直接引语 Direkte Rede",
+                "Peter sagt: „Ich spreche gut Deutsch.“"
+              ],
+              [
+                "间接引语 Indirekte Rede",
+                "Peter sagt, dass er gut Deutsch spreche."
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "在日常生活中，第一虚拟式使用较少。即便是转述别人说的话，直陈式使用的更多。使用间接引语强调转述的人对转述的话不承担责任。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Deshalb kommt Konjuntiv I oft hinter solchen Verben vor:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "sagen 说",
+              "children": []
+            },
+            {
+              "text": "antworten 回答",
+              "children": []
+            },
+            {
+              "text": "behaupten 号称",
+              "children": []
+            },
+            {
+              "text": "berichten 报道",
+              "children": []
+            },
+            {
+              "text": "erklären 解释",
+              "children": []
+            },
+            {
+              "text": "erzählen 叙述",
+              "children": []
+            },
+            {
+              "text": "betonen 强调",
+              "children": []
+            },
+            {
+              "text": "bitten 请求",
+              "children": []
+            },
+            {
+              "text": "vermuten 估计",
+              "children": []
+            },
+            {
+              "text": "erwarten 期待",
+              "children": []
+            },
+            {
+              "text": "hoffen 希望",
+              "children": []
+            },
+            {
+              "text": "glauben, denken, meinen, 认为",
+              "children": []
+            },
+            {
+              "text": "fragen 问",
+              "children": []
+            },
+            {
+              "text": "eine Frage stellen 提问",
+              "children": []
+            },
+            {
+              "text": "wissen wollen 想知道",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Peter sagt, dass er gut Deutsch spreche.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Deshalb kommt Konjuntiv I oft hinter solchen Verben vor",
+          "kind": "phrase"
+        },
+        {
+          "de": "sagen",
+          "zh": "说",
+          "kind": "word"
+        },
+        {
+          "de": "antworten",
+          "zh": "回答",
+          "kind": "word"
+        },
+        {
+          "de": "behaupten",
+          "zh": "号称",
+          "kind": "word"
+        },
+        {
+          "de": "berichten",
+          "zh": "报道",
+          "kind": "word"
+        },
+        {
+          "de": "erklären",
+          "zh": "解释",
+          "kind": "word"
+        },
+        {
+          "de": "erzählen",
+          "zh": "叙述",
+          "kind": "word"
+        },
+        {
+          "de": "betonen",
+          "zh": "强调",
+          "kind": "word"
+        },
+        {
+          "de": "bitten",
+          "zh": "请求",
+          "kind": "word"
+        },
+        {
+          "de": "vermuten",
+          "zh": "估计",
+          "kind": "word"
+        },
+        {
+          "de": "erwarten",
+          "zh": "期待",
+          "kind": "word"
+        },
+        {
+          "de": "hoffen",
+          "zh": "希望",
+          "kind": "word"
+        },
+        {
+          "de": "glauben, denken, meinen",
+          "zh": "认为",
+          "kind": "phrase"
+        },
+        {
+          "de": "fragen",
+          "zh": "问",
+          "kind": "word"
+        },
+        {
+          "de": "eine Frage stellen",
+          "zh": "提问",
+          "kind": "phrase"
+        },
+        {
+          "de": "wissen wollen",
+          "zh": "想知道",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "b1-l26-2-s05",
+      "order": 5,
+      "heading": "2. Bildung - 构成",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Indirekte Rede und Konjunktiv I 间接引语和第一虚拟式",
+        "2. Bildung - 构成"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "b1-l26-2-s06",
+      "order": 6,
+      "heading": "A. Gegenwart - 现在",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Indirekte Rede und Konjunktiv I 间接引语和第一虚拟式",
+        "2. Bildung - 构成",
+        "A. Gegenwart - 现在"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "b1-l26-2-s07",
+      "order": 7,
+      "heading": "Regel - 规则一 基本形态的构成：词干 + e",
+      "level": "h6",
+      "heading_path": [
+        "语法讲堂",
+        "Indirekte Rede und Konjunktiv I 间接引语和第一虚拟式",
+        "2. Bildung - 构成",
+        "A. Gegenwart - 现在",
+        "Regel - 规则一 基本形态的构成：词干 + e"
+      ],
+      "kind": "grammar",
+      "body_text": "ich | habe\ner/sie/es | habe\ndu | habest\nihr | habet\nwir/Sie/sie | haben\nBeispiele\n动词原形 | 第一虚拟式 | 直陈式\nmachen | mache | ich mache\nkönnen | könne | ich kann\nwissen | wisse | ich weiß",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "ich",
+              "habe"
+            ],
+            [
+              "er/sie/es",
+              "habe"
+            ],
+            [
+              "du",
+              "habest"
+            ],
+            [
+              "ihr",
+              "habet"
+            ],
+            [
+              "wir/Sie/sie",
+              "haben"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "动词原形",
+              "第一虚拟式",
+              "直陈式"
+            ],
+            [
+              "machen",
+              "mache",
+              "ich mache"
+            ],
+            [
+              "können",
+              "könne",
+              "ich kann"
+            ],
+            [
+              "wissen",
+              "wisse",
+              "ich weiß"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "ich",
+                "habe"
+              ],
+              [
+                "er/sie/es",
+                "habe"
+              ],
+              [
+                "du",
+                "habest"
+              ],
+              [
+                "ihr",
+                "habet"
+              ],
+              [
+                "wir/Sie/sie",
+                "haben"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "动词原形",
+                "第一虚拟式",
+                "直陈式"
+              ],
+              [
+                "machen",
+                "mache",
+                "ich mache"
+              ],
+              [
+                "können",
+                "könne",
+                "ich kann"
+              ],
+              [
+                "wissen",
+                "wisse",
+                "ich weiß"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "b1-l26-2-s08",
+      "order": 8,
+      "heading": "Regel - 规则二 第一虚拟式和直陈式一致时，采用第二虚拟式",
+      "level": "h6",
+      "heading_path": [
+        "语法讲堂",
+        "Indirekte Rede und Konjunktiv I 间接引语和第一虚拟式",
+        "2. Bildung - 构成",
+        "A. Gegenwart - 现在",
+        "Regel - 规则二 第一虚拟式和直陈式一致时，采用第二虚拟式"
+      ],
+      "kind": "grammar",
+      "body_text": "ich | habe | hätte\ner/sie/es | habe | \ndu | habest | \nihr | habet | \nwir/Sie/sie | haben | \nwerden | 第一虚拟式 | 直陈式 | \nich | werde | werde | würde\ner/sie/es | werde | wird | \ndu | werdest | wirst | \nihr | werdet | werdet | würdet\nwir/Sie/sie | werden | werden | würden\n总结：\n- 基本形态的构成：动词词干 + e\n- 第一虚拟式和直陈式一致时，采用第二虚拟式\n- 第一虚拟式要求同学们熟练掌握直陈式和第二虚拟式动词变位",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "ich",
+              "habe",
+              "hätte"
+            ],
+            [
+              "er/sie/es",
+              "habe",
+              ""
+            ],
+            [
+              "du",
+              "habest",
+              ""
+            ],
+            [
+              "ihr",
+              "habet",
+              ""
+            ],
+            [
+              "wir/Sie/sie",
+              "haben",
+              ""
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "werden",
+              "第一虚拟式",
+              "直陈式",
+              ""
+            ],
+            [
+              "ich",
+              "werde",
+              "werde",
+              "würde"
+            ],
+            [
+              "er/sie/es",
+              "werde",
+              "wird",
+              ""
+            ],
+            [
+              "du",
+              "werdest",
+              "wirst",
+              ""
+            ],
+            [
+              "ihr",
+              "werdet",
+              "werdet",
+              "würdet"
+            ],
+            [
+              "wir/Sie/sie",
+              "werden",
+              "werden",
+              "würden"
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "ich",
+                "habe",
+                "hätte"
+              ],
+              [
+                "er/sie/es",
+                "habe",
+                ""
+              ],
+              [
+                "du",
+                "habest",
+                ""
+              ],
+              [
+                "ihr",
+                "habet",
+                ""
+              ],
+              [
+                "wir/Sie/sie",
+                "haben",
+                ""
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "werden",
+                "第一虚拟式",
+                "直陈式",
+                ""
+              ],
+              [
+                "ich",
+                "werde",
+                "werde",
+                "würde"
+              ],
+              [
+                "er/sie/es",
+                "werde",
+                "wird",
+                ""
+              ],
+              [
+                "du",
+                "werdest",
+                "wirst",
+                ""
+              ],
+              [
+                "ihr",
+                "werdet",
+                "werdet",
+                "würdet"
+              ],
+              [
+                "wir/Sie/sie",
+                "werden",
+                "werden",
+                "würden"
+              ]
+            ],
+            "n_rows": 6,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "总结："
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "基本形态的构成：动词词干 + e",
+              "children": []
+            },
+            {
+              "text": "第一虚拟式和直陈式一致时，采用第二虚拟式",
+              "children": []
+            },
+            {
+              "text": "第一虚拟式要求同学们熟练掌握直陈式和第二虚拟式动词变位",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "b1-l26-2-s09",
+      "order": 9,
+      "heading": "B. Vergangenheit - 过去",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Indirekte Rede und Konjunktiv I 间接引语和第一虚拟式",
+        "2. Bildung - 构成",
+        "B. Vergangenheit - 过去"
+      ],
+      "kind": "mixed",
+      "body_text": "[image] img/Passwort Deutsch/B1/Lektion 26-2/Vergangenheit.png\nRegel 规则：\n如果原句中使用的是现在完成时、过去时或者过去完成时，那么转述全部使用第一虚拟式的完成时。\nBeispiele\n现在：\nPeter sagt: \"Ich bin krank.\"\n-> Peter sagt, dass er krank sei.\n过去：\nPeter sagt: \"Ich war krank.\"\nPeter sagt: \"Ich bin krank gewesen.\"\n-> Peter sagt, dass er krank gewesen sei.\nPeter sagt: \"Ich wusste nichts davon.\"\nPeter sagt: \"Ich habe nichts davon gewusst.\"\n-> Peter sagt, dass er nichts davon gewusst habe.\nMan muss noch auf Zeitangabe/Ortsangabe/Personalpronomen/Possessivpronomen aufpassen.\n在将直接引语改为间接引语时，还得注意时间状语，地点状语以及人称代词和物主代词的变化。\nhier | -> | dort\nmorgen | -> | am nächsten Tag\ngestern | -> | am vorigen Tag\n间接引语的时态只取决于原来主句的时态！\n例子\n1. Meine Mutter sagt: \" Ich fahre morgen nach Beijing. \" 我妈妈说：＂我明天要坐车去北京。＂\nMeine Mutter sagt, dass sie am nächsten Tag nach Beijing fahre. 我妈妈说，她在第二天要去北京。\n2. Lisa sagt: \"Mein Bruder kann sehr gut Chinesisch sprechen. \" Lisa说：＂我兄弟的中文说的很好。＂\nLisa sagt, dass ihr Bruder sehr gut Chinesisch sprechen könne. Lisa说：＂我兄弟的中文说的很好。＂\n3. In der Zeitung steht: \" In den letzten Jahren wurde der Verkehr immer dichter. \" 报纸上登着：＂在过去的几年里交通越来越拥堵了。＂\nIn der Zeitung steht, dass in den letzten Jahren der Verkehr immer dichter geworden sei. 报纸上登着：＂在过去的几年里交通越来越拥堵了。＂\n注意 werden 在这里的变化，区别于 werden 被动态的完成时。\n4. Die Kinder sagen: \" Wir spielten gestern hier Fußball. \" 孩子们说：＂我们昨天在这踢足球来着。＂\nDie Kinder sagen, dass sie am vorigen Tag dort Fußball gespielt hätten. 孩子们说：＂我们昨天在这踢足球来着。＂\n5. Meine Eltern fragen mich: ”Hast du deine Hausaufgaben gemacht?” 我父母问我说：＂你作业做完了吗？＂\nMeine Eltern fragen mich, ob ich meine Hausaufgaben gemacht hätte.\n一般疑问句由 ob 引导。",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "hier",
+              "->",
+              "dort"
+            ],
+            [
+              "morgen",
+              "->",
+              "am nächsten Tag"
+            ],
+            [
+              "gestern",
+              "->",
+              "am vorigen Tag"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [
+        {
+          "path": "img/Passwort Deutsch/B1/Lektion 26-2/Vergangenheit.png",
+          "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/B1/Lektion%2026-2/Vergangenheit.png",
+          "local_file": "repo/img/Passwort Deutsch/B1/Lektion 26-2/Vergangenheit.png",
+          "appSrc": "/passwort-notes/img/Passwort%20Deutsch/B1/Lektion%2026-2/Vergangenheit.png"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "image": {
+            "path": "img/Passwort Deutsch/B1/Lektion 26-2/Vergangenheit.png",
+            "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/B1/Lektion%2026-2/Vergangenheit.png",
+            "local_file": "repo/img/Passwort Deutsch/B1/Lektion 26-2/Vergangenheit.png"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Regel 规则："
+        },
+        {
+          "type": "paragraph",
+          "text": "如果原句中使用的是现在完成时、过去时或者过去完成时，那么转述全部使用第一虚拟式的完成时。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele"
+        },
+        {
+          "type": "paragraph",
+          "text": "现在："
+        },
+        {
+          "type": "paragraph",
+          "text": "Peter sagt: \"Ich bin krank.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Peter sagt, dass er krank sei."
+        },
+        {
+          "type": "paragraph",
+          "text": "过去："
+        },
+        {
+          "type": "paragraph",
+          "text": "Peter sagt: \"Ich war krank.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Peter sagt: \"Ich bin krank gewesen.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Peter sagt, dass er krank gewesen sei."
+        },
+        {
+          "type": "paragraph",
+          "text": "Peter sagt: \"Ich wusste nichts davon.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Peter sagt: \"Ich habe nichts davon gewusst.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Peter sagt, dass er nichts davon gewusst habe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Man muss noch auf Zeitangabe/Ortsangabe/Personalpronomen/Possessivpronomen aufpassen."
+        },
+        {
+          "type": "paragraph",
+          "text": "在将直接引语改为间接引语时，还得注意时间状语，地点状语以及人称代词和物主代词的变化。"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "hier",
+                "->",
+                "dort"
+              ],
+              [
+                "morgen",
+                "->",
+                "am nächsten Tag"
+              ],
+              [
+                "gestern",
+                "->",
+                "am vorigen Tag"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "间接引语的时态只取决于原来主句的时态！"
+        },
+        {
+          "type": "paragraph",
+          "text": "例子"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Meine Mutter sagt: \" Ich fahre morgen nach Beijing. \" 我妈妈说：＂我明天要坐车去北京。＂"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meine Mutter sagt, dass sie am nächsten Tag nach Beijing fahre. 我妈妈说，她在第二天要去北京。"
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Lisa sagt: \"Mein Bruder kann sehr gut Chinesisch sprechen. \" Lisa说：＂我兄弟的中文说的很好。＂"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lisa sagt, dass ihr Bruder sehr gut Chinesisch sprechen könne. Lisa说：＂我兄弟的中文说的很好。＂"
+        },
+        {
+          "type": "paragraph",
+          "text": "3. In der Zeitung steht: \" In den letzten Jahren wurde der Verkehr immer dichter. \" 报纸上登着：＂在过去的几年里交通越来越拥堵了。＂"
+        },
+        {
+          "type": "paragraph",
+          "text": "In der Zeitung steht, dass in den letzten Jahren der Verkehr immer dichter geworden sei. 报纸上登着：＂在过去的几年里交通越来越拥堵了。＂"
+        },
+        {
+          "type": "paragraph",
+          "text": "注意 werden 在这里的变化，区别于 werden 被动态的完成时。"
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Die Kinder sagen: \" Wir spielten gestern hier Fußball. \" 孩子们说：＂我们昨天在这踢足球来着。＂"
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Kinder sagen, dass sie am vorigen Tag dort Fußball gespielt hätten. 孩子们说：＂我们昨天在这踢足球来着。＂"
+        },
+        {
+          "type": "paragraph",
+          "text": "5. Meine Eltern fragen mich: ”Hast du deine Hausaufgaben gemacht?” 我父母问我说：＂你作业做完了吗？＂"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meine Eltern fragen mich, ob ich meine Hausaufgaben gemacht hätte."
+        },
+        {
+          "type": "paragraph",
+          "text": "一般疑问句由 ob 引导。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Regel",
+          "zh": "规则",
+          "kind": "word"
+        },
+        {
+          "de": "Peter sagt: \"Ich bin krank.\"",
+          "kind": "sentence"
+        },
+        {
+          "de": "Peter sagt: \"Ich war krank.\"",
+          "kind": "sentence"
+        },
+        {
+          "de": "Peter sagt: \"Ich bin krank gewesen.\"",
+          "kind": "sentence"
+        },
+        {
+          "de": "Peter sagt: \"Ich wusste nichts davon.\"",
+          "kind": "sentence"
+        },
+        {
+          "de": "Peter sagt: \"Ich habe nichts davon gewusst.\"",
+          "kind": "sentence"
+        },
+        {
+          "de": "Man muss noch auf Zeitangabe/Ortsangabe/Personalpronomen/Possessivpronomen aufpassen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Meine Mutter sagt: \" Ich fahre morgen nach Beijing. \"",
+          "zh": "我妈妈说：＂我明天要坐车去北京。＂",
+          "kind": "phrase"
+        },
+        {
+          "de": "Meine Mutter sagt, dass sie am nächsten Tag nach Beijing fahre.",
+          "zh": "我妈妈说，她在第二天要去北京。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Lisa sagt: \"Mein Bruder kann sehr gut Chinesisch sprechen. \" Lisa",
+          "zh": "说：＂我兄弟的中文说的很好。＂",
+          "kind": "phrase"
+        },
+        {
+          "de": "Lisa sagt, dass ihr Bruder sehr gut Chinesisch sprechen könne. Lisa",
+          "zh": "说：＂我兄弟的中文说的很好。＂",
+          "kind": "phrase"
+        },
+        {
+          "de": "In der Zeitung steht: \" In den letzten Jahren wurde der Verkehr immer dichter. \"",
+          "zh": "报纸上登着：＂在过去的几年里交通越来越拥堵了。＂",
+          "kind": "phrase"
+        },
+        {
+          "de": "In der Zeitung steht, dass in den letzten Jahren der Verkehr immer dichter geworden sei.",
+          "zh": "报纸上登着：＂在过去的几年里交通越来越拥堵了。＂",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Kinder sagen: \" Wir spielten gestern hier Fußball. \"",
+          "zh": "孩子们说：＂我们昨天在这踢足球来着。＂",
+          "kind": "phrase"
+        },
+        {
+          "de": "Die Kinder sagen, dass sie am vorigen Tag dort Fußball gespielt hätten.",
+          "zh": "孩子们说：＂我们昨天在这踢足球来着。＂",
+          "kind": "sentence"
+        },
+        {
+          "de": "Meine Eltern fragen mich: ”Hast du deine Hausaufgaben gemacht?”",
+          "zh": "我父母问我说：＂你作业做完了吗？＂",
+          "kind": "sentence"
+        },
+        {
+          "de": "Meine Eltern fragen mich, ob ich meine Hausaufgaben gemacht hätte.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "b1-l26-2-s10",
+      "order": 10,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "mixed",
+      "body_text": "1. Grüezi, wir kommen von der Berner Zeitung. Dürfen wir Ihnen eine Frage stellen? 你好，我们是伯尔尼报社的，能不能问您个问题呢？\n[note] jm eine Frage stellen 向某人提问\n[note] Dürfen wir eine Frage an Sie stellen?\n2. Was verbinden Sie mit der Schweiz? Also, ich meine, was fällt Ihnen als Erstes ein, wenn Sie an Ihr Land denken? 您会把什么和瑞士联系起来呢? 呃，我的意思是，如果想到您的国家，您首先想到的是什么？\n[note] etwas mit etwas verbinden 把 … 和 … 联系起来\n[note] als Erstes = zuerst 首先\n[note] an + A denken 想到\n[note] etwas fällt jm ein 某事出现在脑海里；想到\n3. Wir kommen von der Berner Zeitung und wüssten gern, was Sie für typisch schweizerisch halten. 我们来自伯尔尼报社，我们很想要知道，您觉得什么是典型的瑞士呢？\n[note] wüssten 第二虚拟式，表示客气礼貌\n[note] etwas für etwas halten 觉得 … 怎么样\n4. Entschuldigen Sie bitte. Wir wollen herausfinden, was eigentlich für die Schweiz charakteristisch ist. 对不起打扰下。我们想知道对于瑞士来说到底什么才是典型的。\n[note] charakteristisch = typisch 典型的；支配介词 für\n5. Was meinen Sie? 您怎么看？\n[note] = Was sagen Sie?\n6. Das ist für mich die Neutralität. 我觉得应该是它的中立吧。\n[note] neutral -> Neutralität\n7. Ja, und ich denke da an unser Militär und die vielen Reservisten. 我想到了我们的军队还有我们的预备役军人。\n[note] der Reservist, -en 预备役军人\n8. Wir können uns selber wehren. 我们可以自己保护自己。\n[note] wehren Vt. 保护\n9. Schweizer von sich selbst überzeugt. 瑞士人对自己坚信不疑。\n[note] jn von etwas überzeugen 说服某人相信某事\n[note] von etwas überzeugt sein 对某事深信不疑\n10. Schweizer Schokolade sei die beste Schokolade der Welt, so ein weit verbreiteter Standpunkt unter den Schweizern. 在瑞士人中广为传播的一种观点是，瑞士巧克力是世界上最好的巧克力。\n[note] so + 人名：表示某人的观点，某人如是说\n[note] Wir werden mit Deutschland weiter zusammenarbeiten. 我们将继续和德国深入合作.\n[note] Wir würden mit Deutschland weiter zusammenarbeiten, so der Präsident Xi.\n[note] verbreitet 第二分词做形容词\n[note] unter den Schweizern 在瑞士人之间\n11. Überhaupt seien die Schweizer bekannt für ihre Korrektheit und Sauberkeit, alles funktioniere bei ihnen bestens.\n[note] bekannt für 以 … 闻名\n12. Viele der Befragten nennen die politische Neutralität eine Schweizer Eigenschaft. 有很多被访这也提到了，瑞士政治上的中立也是瑞士的特征。\n[note] nennen 举例，提及\n13. Dass die Schweizer im Falle eines Angriffs sich selbst verteidigen könnten, weil jeder Mann eine Waffe besitze, behaupten dagegen nur wenige der Befrageten. 与之相反，被访者中少数人号称，瑞士人如果受到攻击完全可以自己保卫自己，因为每一个瑞士男公民都拥有武器。\n[note] dagegen 与之相反\n[note] im Falle eines Angriffs 碰到被攻击的情况\n[note] sich verteidigen 自己保卫自己\n[note] eine Waffe besitzen 拥有武器\n14. Mehrfach gelobt wurde die Sprachenvielfalt; sie mache die Schweizer interessant, heißt es. 语言的多样性也被多次夸赞，因为语言多样性使得瑞士人更加有趣了。\n[note] loben 表扬\n[note] es heißt = man sagt 据说\n15. Über eine Sache klagen allerdings viele. 但是还有很多人抱怨一件事。\n[note] über etwas klagen 抱怨",
+      "notes_zh": "jm eine Frage stellen 向某人提问\nDürfen wir eine Frage an Sie stellen?\netwas mit etwas verbinden 把 … 和 … 联系起来\nals Erstes = zuerst 首先\nan + A denken 想到\netwas fällt jm ein 某事出现在脑海里；想到\nwüssten 第二虚拟式，表示客气礼貌\netwas für etwas halten 觉得 … 怎么样\ncharakteristisch = typisch 典型的；支配介词 für\n= Was sagen Sie?\nneutral -> Neutralität\nder Reservist, -en 预备役军人\nwehren Vt. 保护\njn von etwas überzeugen 说服某人相信某事\nvon etwas überzeugt sein 对某事深信不疑\nso + 人名：表示某人的观点，某人如是说\nWir werden mit Deutschland weiter zusammenarbeiten. 我们将继续和德国深入合作.\nWir würden mit Deutschland weiter zusammenarbeiten, so der Präsident Xi.\nverbreitet 第二分词做形容词\nunter den Schweizern 在瑞士人之间\nbekannt für 以 … 闻名\nnennen 举例，提及\ndagegen 与之相反\nim Falle eines Angriffs 碰到被攻击的情况\nsich verteidigen 自己保卫自己\neine Waffe besitzen 拥有武器\nloben 表扬\nes heißt = man sagt 据说\nüber etwas klagen 抱怨",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Grüezi, wir kommen von der Berner Zeitung. Dürfen wir Ihnen eine Frage stellen? 你好，我们是伯尔尼报社的，能不能问您个问题呢？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "jm eine Frage stellen 向某人提问"
+            },
+            {
+              "type": "paragraph",
+              "text": "Dürfen wir eine Frage an Sie stellen?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Was verbinden Sie mit der Schweiz? Also, ich meine, was fällt Ihnen als Erstes ein, wenn Sie an Ihr Land denken? 您会把什么和瑞士联系起来呢? 呃，我的意思是，如果想到您的国家，您首先想到的是什么？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "etwas mit etwas verbinden 把 … 和 … 联系起来"
+            },
+            {
+              "type": "paragraph",
+              "text": "als Erstes = zuerst 首先"
+            },
+            {
+              "type": "paragraph",
+              "text": "an + A denken 想到"
+            },
+            {
+              "type": "paragraph",
+              "text": "etwas fällt jm ein 某事出现在脑海里；想到"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Wir kommen von der Berner Zeitung und wüssten gern, was Sie für typisch schweizerisch halten. 我们来自伯尔尼报社，我们很想要知道，您觉得什么是典型的瑞士呢？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "wüssten 第二虚拟式，表示客气礼貌"
+            },
+            {
+              "type": "paragraph",
+              "text": "etwas für etwas halten 觉得 … 怎么样"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Entschuldigen Sie bitte. Wir wollen herausfinden, was eigentlich für die Schweiz charakteristisch ist. 对不起打扰下。我们想知道对于瑞士来说到底什么才是典型的。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "charakteristisch = typisch 典型的；支配介词 für"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "5. Was meinen Sie? 您怎么看？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "= Was sagen Sie?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "6. Das ist für mich die Neutralität. 我觉得应该是它的中立吧。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "neutral -> Neutralität"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "7. Ja, und ich denke da an unser Militär und die vielen Reservisten. 我想到了我们的军队还有我们的预备役军人。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "der Reservist, -en 预备役军人"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "8. Wir können uns selber wehren. 我们可以自己保护自己。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "wehren Vt. 保护"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "9. Schweizer von sich selbst überzeugt. 瑞士人对自己坚信不疑。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "jn von etwas überzeugen 说服某人相信某事"
+            },
+            {
+              "type": "paragraph",
+              "text": "von etwas überzeugt sein 对某事深信不疑"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "10. Schweizer Schokolade sei die beste Schokolade der Welt, so ein weit verbreiteter Standpunkt unter den Schweizern. 在瑞士人中广为传播的一种观点是，瑞士巧克力是世界上最好的巧克力。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "so + 人名：表示某人的观点，某人如是说"
+            },
+            {
+              "type": "paragraph",
+              "text": "Wir werden mit Deutschland weiter zusammenarbeiten. 我们将继续和德国深入合作."
+            },
+            {
+              "type": "paragraph",
+              "text": "Wir würden mit Deutschland weiter zusammenarbeiten, so der Präsident Xi."
+            },
+            {
+              "type": "paragraph",
+              "text": "verbreitet 第二分词做形容词"
+            },
+            {
+              "type": "paragraph",
+              "text": "unter den Schweizern 在瑞士人之间"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "11. Überhaupt seien die Schweizer bekannt für ihre Korrektheit und Sauberkeit, alles funktioniere bei ihnen bestens."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "bekannt für 以 … 闻名"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "12. Viele der Befragten nennen die politische Neutralität eine Schweizer Eigenschaft. 有很多被访这也提到了，瑞士政治上的中立也是瑞士的特征。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "nennen 举例，提及"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "13. Dass die Schweizer im Falle eines Angriffs sich selbst verteidigen könnten, weil jeder Mann eine Waffe besitze, behaupten dagegen nur wenige der Befrageten. 与之相反，被访者中少数人号称，瑞士人如果受到攻击完全可以自己保卫自己，因为每一个瑞士男公民都拥有武器。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "dagegen 与之相反"
+            },
+            {
+              "type": "paragraph",
+              "text": "im Falle eines Angriffs 碰到被攻击的情况"
+            },
+            {
+              "type": "paragraph",
+              "text": "sich verteidigen 自己保卫自己"
+            },
+            {
+              "type": "paragraph",
+              "text": "eine Waffe besitzen 拥有武器"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "14. Mehrfach gelobt wurde die Sprachenvielfalt; sie mache die Schweizer interessant, heißt es. 语言的多样性也被多次夸赞，因为语言多样性使得瑞士人更加有趣了。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "loben 表扬"
+            },
+            {
+              "type": "paragraph",
+              "text": "es heißt = man sagt 据说"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "15. Über eine Sache klagen allerdings viele. 但是还有很多人抱怨一件事。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "über etwas klagen 抱怨"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Grüezi, wir kommen von der Berner Zeitung. Dürfen wir Ihnen eine Frage stellen?",
+          "zh": "你好，我们是伯尔尼报社的，能不能问您个问题呢？",
+          "kind": "sentence"
+        },
+        {
+          "de": "jm eine Frage stellen",
+          "zh": "向某人提问",
+          "kind": "phrase"
+        },
+        {
+          "de": "Dürfen wir eine Frage an Sie stellen?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Was verbinden Sie mit der Schweiz? Also, ich meine, was fällt Ihnen als Erstes ein, wenn Sie an Ihr Land denken?",
+          "zh": "您会把什么和瑞士联系起来呢? 呃，我的意思是，如果想到您的国家，您首先想到的是什么？",
+          "kind": "sentence"
+        },
+        {
+          "de": "etwas mit etwas verbinden",
+          "zh": "把 … 和 … 联系起来",
+          "kind": "phrase"
+        },
+        {
+          "de": "als Erstes = zuerst",
+          "zh": "首先",
+          "kind": "phrase"
+        },
+        {
+          "de": "etwas fällt jm ein",
+          "zh": "某事出现在脑海里；想到",
+          "kind": "phrase"
+        },
+        {
+          "de": "Wir kommen von der Berner Zeitung und wüssten gern, was Sie für typisch schweizerisch halten.",
+          "zh": "我们来自伯尔尼报社，我们很想要知道，您觉得什么是典型的瑞士呢？",
+          "kind": "sentence"
+        },
+        {
+          "de": "wüssten",
+          "zh": "第二虚拟式，表示客气礼貌",
+          "kind": "word"
+        },
+        {
+          "de": "etwas für etwas halten",
+          "zh": "觉得 … 怎么样",
+          "kind": "phrase"
+        },
+        {
+          "de": "Entschuldigen Sie bitte. Wir wollen herausfinden, was eigentlich für die Schweiz charakteristisch ist.",
+          "zh": "对不起打扰下。我们想知道对于瑞士来说到底什么才是典型的。",
+          "kind": "sentence"
+        },
+        {
+          "de": "charakteristisch = typisch",
+          "zh": "典型的；支配介词 für",
+          "kind": "phrase"
+        },
+        {
+          "de": "Was meinen Sie?",
+          "zh": "您怎么看？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist für mich die Neutralität.",
+          "zh": "我觉得应该是它的中立吧。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ja, und ich denke da an unser Militär und die vielen Reservisten.",
+          "zh": "我想到了我们的军队还有我们的预备役军人。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir können uns selber wehren.",
+          "zh": "我们可以自己保护自己。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Schweizer von sich selbst überzeugt.",
+          "zh": "瑞士人对自己坚信不疑。",
+          "kind": "sentence"
+        },
+        {
+          "de": "jn von etwas überzeugen",
+          "zh": "说服某人相信某事",
+          "kind": "phrase"
+        },
+        {
+          "de": "von etwas überzeugt sein",
+          "zh": "对某事深信不疑",
+          "kind": "phrase"
+        },
+        {
+          "de": "Schweizer Schokolade sei die beste Schokolade der Welt, so ein weit verbreiteter Standpunkt unter den Schweizern.",
+          "zh": "在瑞士人中广为传播的一种观点是，瑞士巧克力是世界上最好的巧克力。",
+          "kind": "sentence"
+        },
+        {
+          "de": "so",
+          "zh": "+ 人名：表示某人的观点，某人如是说",
+          "kind": "word"
+        },
+        {
+          "de": "Wir werden mit Deutschland weiter zusammenarbeiten.",
+          "zh": "我们将继续和德国深入合作.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir würden mit Deutschland weiter zusammenarbeiten, so der Präsident Xi.",
+          "kind": "sentence"
+        },
+        {
+          "de": "verbreitet",
+          "zh": "第二分词做形容词",
+          "kind": "word"
+        },
+        {
+          "de": "unter den Schweizern",
+          "zh": "在瑞士人之间",
+          "kind": "phrase"
+        },
+        {
+          "de": "Überhaupt seien die Schweizer bekannt für ihre Korrektheit und Sauberkeit, alles funktioniere bei ihnen bestens.",
+          "kind": "sentence"
+        },
+        {
+          "de": "bekannt für",
+          "zh": "以 … 闻名",
+          "kind": "phrase"
+        },
+        {
+          "de": "Viele der Befragten nennen die politische Neutralität eine Schweizer Eigenschaft.",
+          "zh": "有很多被访这也提到了，瑞士政治上的中立也是瑞士的特征。",
+          "kind": "sentence"
+        },
+        {
+          "de": "nennen",
+          "zh": "举例，提及",
+          "kind": "word"
+        },
+        {
+          "de": "Dass die Schweizer im Falle eines Angriffs sich selbst verteidigen könnten, weil jeder Mann eine Waffe besitze, behaupten dagegen nur wenige der Befrageten.",
+          "zh": "与之相反，被访者中少数人号称，瑞士人如果受到攻击完全可以自己保卫自己，因为每一个瑞士男公民都拥有武器。",
+          "kind": "sentence"
+        },
+        {
+          "de": "dagegen",
+          "zh": "与之相反",
+          "kind": "word"
+        },
+        {
+          "de": "im Falle eines Angriffs",
+          "zh": "碰到被攻击的情况",
+          "kind": "phrase"
+        },
+        {
+          "de": "sich verteidigen",
+          "zh": "自己保卫自己",
+          "kind": "phrase"
+        },
+        {
+          "de": "eine Waffe besitzen",
+          "zh": "拥有武器",
+          "kind": "phrase"
+        },
+        {
+          "de": "Mehrfach gelobt wurde die Sprachenvielfalt; sie mache die Schweizer interessant, heißt es.",
+          "zh": "语言的多样性也被多次夸赞，因为语言多样性使得瑞士人更加有趣了。",
+          "kind": "sentence"
+        },
+        {
+          "de": "loben",
+          "zh": "表扬",
+          "kind": "word"
+        },
+        {
+          "de": "es heißt = man sagt",
+          "zh": "据说",
+          "kind": "phrase"
+        },
+        {
+          "de": "Über eine Sache klagen allerdings viele.",
+          "zh": "但是还有很多人抱怨一件事。",
+          "kind": "sentence"
+        },
+        {
+          "de": "über etwas klagen",
+          "zh": "抱怨",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Reservist",
+          "article": "der",
+          "plural": "-en",
+          "zh": "预备役军人",
+          "pos": "noun"
+        },
+        {
+          "lemma": "wehren",
+          "zh": "保护",
+          "pos": "vt"
+        }
+      ]
+    }
+  ]
+}

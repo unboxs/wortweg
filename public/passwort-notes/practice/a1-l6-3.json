@@ -1,0 +1,317 @@
+{
+  "lessonId": "a1-l6-3",
+  "unitId": "pd-a1-l6-3",
+  "items": [
+    {
+      "id": "pd-a1-l6-3-v1",
+      "german": "der Geburtstag",
+      "zh": "生日",
+      "sentenceDe": "der Geburtstag",
+      "sentenceZh": "生日",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-3-v2",
+      "german": "die Geburt",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Geburt",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-3-v3",
+      "german": "Geburtstag haben",
+      "zh": "过生日",
+      "sentenceDe": "Geburtstag haben",
+      "sentenceZh": "过生日"
+    },
+    {
+      "id": "pd-a1-l6-3-v4",
+      "german": "die Woche",
+      "zh": "星期",
+      "sentenceDe": "die Woche",
+      "sentenceZh": "星期",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-3-p1",
+      "german": "passieren",
+      "zh": "发生 (不及物动词) Elisabeth ist nicht gekommen. Was ist passiert? Elisabeth 没有来，发生了什么事呢？",
+      "sentenceDe": "passieren",
+      "sentenceZh": "发生 (不及物动词) Elisabeth ist nicht gekommen. Was ist passiert? Elisabeth 没有来，发生了什么事呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p2",
+      "german": "fliegen",
+      "zh": "飞 Wir fliegen nach Leipzig. 我们飞往莱比锡。",
+      "sentenceDe": "fliegen",
+      "sentenceZh": "飞 Wir fliegen nach Leipzig. 我们飞往莱比锡。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p3",
+      "german": "krank werden",
+      "zh": "生病了",
+      "sentenceDe": "krank werden",
+      "sentenceZh": "生病了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p4",
+      "german": "krank",
+      "zh": "生病的 Mein Vater ist ziemlich krank. 我爸爸病的很重。",
+      "sentenceDe": "krank",
+      "sentenceZh": "生病的 Mein Vater ist ziemlich krank. 我爸爸病的很重。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p5",
+      "german": "krank sein",
+      "zh": "生病了",
+      "sentenceDe": "krank sein",
+      "sentenceZh": "生病了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p6",
+      "german": "werden",
+      "zh": "变，成为",
+      "sentenceDe": "werden",
+      "sentenceZh": "变，成为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p7",
+      "german": "Martin wird Journalist. (Martin",
+      "zh": "当上了记者。) 强调变化从 “不是” 变成 “是”。",
+      "sentenceDe": "Martin wird Journalist. (Martin",
+      "sentenceZh": "当上了记者。) 强调变化从 “不是” 变成 “是”。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p8",
+      "german": "Martin ist Journalist. (Martin",
+      "zh": "是一名记者。) 描述一种状态。",
+      "sentenceDe": "Martin ist Journalist. (Martin",
+      "sentenceZh": "是一名记者。) 描述一种状态。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p9",
+      "german": "werden",
+      "zh": "+ 数词",
+      "sentenceDe": "werden",
+      "sentenceZh": "+ 数词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p10",
+      "german": "Wir möchten ihren Geburtstag feiern.",
+      "zh": "我们想要庆祝她的生日。",
+      "sentenceDe": "Wir möchten ihren Geburtstag feiern.",
+      "sentenceZh": "我们想要庆祝她的生日。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p11",
+      "german": "Geburtstagskind",
+      "zh": "寿星",
+      "sentenceDe": "Geburtstagskind",
+      "sentenceZh": "寿星",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p12",
+      "german": "bleiben",
+      "zh": "停留，留下 Ich möchte in China bleiben. 我想留在中国。",
+      "sentenceDe": "bleiben",
+      "sentenceZh": "停留，留下 Ich möchte in China bleiben. 我想留在中国。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p13",
+      "german": "ein paar",
+      "zh": "一些，若干 Sie möchte ein paar Tage hier bleiben. 她想在这逗留几天。",
+      "sentenceDe": "ein paar",
+      "sentenceZh": "一些，若干 Sie möchte ein paar Tage hier bleiben. 她想在这逗留几天。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p14",
+      "german": "ein paar Tage",
+      "zh": "几天，若干天",
+      "sentenceDe": "ein paar Tage",
+      "sentenceZh": "几天，若干天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p15",
+      "german": "letzte Woche",
+      "zh": "上周 Letzte Woche waren wir in Prag. 我们上星期在布拉格。",
+      "sentenceDe": "letzte Woche",
+      "sentenceZh": "上周 Letzte Woche waren wir in Prag. 我们上星期在布拉格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p16",
+      "german": "letzte",
+      "zh": "是在形容词 letzt 的词尾加上 e。",
+      "sentenceDe": "letzte",
+      "sentenceZh": "是在形容词 letzt 的词尾加上 e。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p17",
+      "german": "letztes Jahr",
+      "zh": "去年 Wo hast du letztes Jahr Urlaub gemacht? 你去年在哪里度的假？",
+      "sentenceDe": "letztes Jahr",
+      "sentenceZh": "去年 Wo hast du letztes Jahr Urlaub gemacht? 你去年在哪里度的假？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p18",
+      "german": "Woche",
+      "zh": "是阴性的，所以 letzt 词尾加 e。",
+      "sentenceDe": "Woche",
+      "sentenceZh": "是阴性的，所以 letzt 词尾加 e。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p19",
+      "german": "Jahr",
+      "zh": "是中性的，所以 letzt 词尾加 es。",
+      "sentenceDe": "Jahr",
+      "sentenceZh": "是中性的，所以 letzt 词尾加 es。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p20",
+      "german": "letztes Jahr",
+      "zh": "第四格作时间状语。",
+      "sentenceDe": "letztes Jahr",
+      "sentenceZh": "第四格作时间状语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p21",
+      "german": "im Jahr",
+      "zh": "2000 在2000年 Wir haben (im Jahr) 2000 ein Klassentreffen gemacht. 我们在2000年举行了同学聚会。",
+      "sentenceDe": "im Jahr",
+      "sentenceZh": "2000 在2000年 Wir haben (im Jahr) 2000 ein Klassentreffen gemacht. 我们在2000年举行了同学聚会。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p22",
+      "german": "in",
+      "zh": "+ 年份 是错误的。",
+      "sentenceDe": "in",
+      "sentenceZh": "+ 年份 是错误的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p23",
+      "german": "Satzklammer!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Satzklammer!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p24",
+      "german": "zwei Hilfsverben!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "zwei Hilfsverben!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p25",
+      "german": "haben / sein。",
+      "zh": "德语现在完成时有两个助动词",
+      "sentenceDe": "haben / sein。",
+      "sentenceZh": "德语现在完成时有两个助动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p26",
+      "german": "werden",
+      "zh": "变",
+      "sentenceDe": "werden",
+      "sentenceZh": "变",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p27",
+      "german": "Martin wird Fotograf. Martin",
+      "zh": "成为了摄影师。(Martin 原来不是摄影师，现在成为了摄影师，状态发生了变化)",
+      "sentenceDe": "Martin wird Fotograf. Martin",
+      "sentenceZh": "成为了摄影师。(Martin 原来不是摄影师，现在成为了摄影师，状态发生了变化)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p28",
+      "german": "Du wirst schön.",
+      "zh": "你变漂亮了。(你原本没有那么漂亮，现在漂亮了，状态发生了变化)",
+      "sentenceDe": "Du wirst schön.",
+      "sentenceZh": "你变漂亮了。(你原本没有那么漂亮，现在漂亮了，状态发生了变化)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p29",
+      "german": "passieren",
+      "zh": "发生",
+      "sentenceDe": "passieren",
+      "sentenceZh": "发生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p30",
+      "german": "Was ist passiert?",
+      "zh": "发生了什么事？(发生前后状态发生了变化)",
+      "sentenceDe": "Was ist passiert?",
+      "sentenceZh": "发生了什么事？(发生前后状态发生了变化)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p31",
+      "german": "sterben",
+      "zh": "去世，死亡 (状态发生了根本的变化，所以搭配 sein 这个助动词)",
+      "sentenceDe": "sterben",
+      "sentenceZh": "去世，死亡 (状态发生了根本的变化，所以搭配 sein 这个助动词)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p32",
+      "german": "sein",
+      "zh": "和 bleiben 不符合前面两种情况，但是这两个动词要搭配 sein, 属于特殊情况。三个系动词：sein, werden 和 bleiben 都是使用 sein 这个助动词。",
+      "sentenceDe": "sein",
+      "sentenceZh": "和 bleiben 不符合前面两种情况，但是这两个动词要搭配 sein, 属于特殊情况。三个系动词：sein, werden 和 bleiben 都是使用 sein 这个助动词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p33",
+      "german": "A. regelmäßige Verben",
+      "zh": "规则动词",
+      "sentenceDe": "A. regelmäßige Verben",
+      "sentenceZh": "规则动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p34",
+      "german": "ge + Verbstamm + t",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ge + Verbstamm + t",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-3-p35",
+      "german": "ge",
+      "zh": "+ 词干 + t",
+      "sentenceDe": "ge",
+      "sentenceZh": "+ 词干 + t",
+      "pos": "phrase"
+    }
+  ]
+}

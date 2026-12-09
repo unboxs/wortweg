@@ -1,0 +1,613 @@
+{
+  "lessonId": "b1-l23-6",
+  "unitId": "pd-b1-l23-6",
+  "items": [
+    {
+      "id": "pd-b1-l23-6-p1",
+      "german": "Ja, aber man bekommet einen Strafzettel.",
+      "zh": "可以呀，你可以随便停，不过你会吃罚单的。",
+      "sentenceDe": "Ja, aber man bekommet einen Strafzettel.",
+      "sentenceZh": "可以呀，你可以随便停，不过你会吃罚单的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p2",
+      "german": "einen Strafzettel bekommen",
+      "zh": "得到一张罚单",
+      "sentenceDe": "einen Strafzettel bekommen",
+      "sentenceZh": "得到一张罚单",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p3",
+      "german": "Nein, nirgends, nur noch im Parkhaus.",
+      "zh": "不不，这里哪儿都不可以停，只可以把车停到停车大楼里去。",
+      "sentenceDe": "Nein, nirgends, nur noch im Parkhaus.",
+      "sentenceZh": "不不，这里哪儿都不可以停，只可以把车停到停车大楼里去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p4",
+      "german": "irgendwo",
+      "zh": "任意哪里 <--> nirgends 无处，没有一个地方",
+      "sentenceDe": "irgendwo",
+      "sentenceZh": "任意哪里 <--> nirgends 无处，没有一个地方",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p5",
+      "german": "Nein, niemand von uns hat noch Kleingeld.",
+      "zh": "我们没有人还有零钱啦。",
+      "sentenceDe": "Nein, niemand von uns hat noch Kleingeld.",
+      "sentenceZh": "我们没有人还有零钱啦。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p6",
+      "german": "irgendjemand",
+      "zh": "随便有谁 niemand 没有人",
+      "sentenceDe": "irgendjemand",
+      "sentenceZh": "随便有谁 niemand 没有人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p7",
+      "german": "Ich glaube, der fängt überhaupt nie mehr an!",
+      "zh": "我觉得游行是不会再开始了！",
+      "sentenceDe": "Ich glaube, der fängt überhaupt nie mehr an!",
+      "sentenceZh": "我觉得游行是不会再开始了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p8",
+      "german": "nie",
+      "zh": "永远不会 <--> irgendwann 某个时间",
+      "sentenceDe": "nie",
+      "sentenceZh": "永远不会 <--> irgendwann 某个时间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p9",
+      "german": "Ich will lieber nichts essen wegen dem Ringelspiel.",
+      "zh": "因为要坐旋转木马，我还是宁愿不要吃东西吧。",
+      "sentenceDe": "Ich will lieber nichts essen wegen dem Ringelspiel.",
+      "sentenceZh": "因为要坐旋转木马，我还是宁愿不要吃东西吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p10",
+      "german": "nichts",
+      "zh": "没有什么东西 <--> irgendwas 随便什么东西",
+      "sentenceDe": "nichts",
+      "sentenceZh": "没有什么东西 <--> irgendwas 随便什么东西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p11",
+      "german": "Hm, ich sehe leider keine.",
+      "zh": "我觉得这里没有。",
+      "sentenceDe": "Hm, ich sehe leider keine.",
+      "sentenceZh": "我觉得这里没有。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p12",
+      "german": "keine (复数)",
+      "zh": "什么也不是 <--> irgendwelche (复数) 随便什么东西",
+      "sentenceDe": "keine (复数)",
+      "sentenceZh": "什么也不是 <--> irgendwelche (复数) 随便什么东西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p13",
+      "german": "indefinit = umbestimmt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "indefinit = umbestimmt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p14",
+      "german": "bestimmt",
+      "zh": "确定",
+      "sentenceDe": "bestimmt",
+      "sentenceZh": "确定",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p15",
+      "german": "bestimmter Artikel",
+      "zh": "定冠词",
+      "sentenceDe": "bestimmter Artikel",
+      "sentenceZh": "定冠词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p16",
+      "german": "Ich habe diesen Mann irgendwo gesehen.",
+      "zh": "这位先生我之前在哪里见过。",
+      "sentenceDe": "Ich habe diesen Mann irgendwo gesehen.",
+      "sentenceZh": "这位先生我之前在哪里见过。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p17",
+      "german": "Ich habe diesen Mann nirgends gesehen.",
+      "zh": "这位先生我从来没有在哪里见过他。",
+      "sentenceDe": "Ich habe diesen Mann nirgends gesehen.",
+      "sentenceZh": "这位先生我从来没有在哪里见过他。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p18",
+      "german": "A: Fahren wir am Wochenende irgendwohin?",
+      "zh": "我们周末随便开车去哪儿吗？",
+      "sentenceDe": "A: Fahren wir am Wochenende irgendwohin?",
+      "sentenceZh": "我们周末随便开车去哪儿吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p19",
+      "german": "B: Nein, ich möchte am Wochenende nirgendwohin fahren. Das Wetter ist schlecht.",
+      "zh": "不，周末我哪儿都不想去。天气太糟糕了。",
+      "sentenceDe": "B: Nein, ich möchte am Wochenende nirgendwohin fahren. Das Wetter ist schlecht.",
+      "sentenceZh": "不，周末我哪儿都不想去。天气太糟糕了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p20",
+      "german": "A: Heute hast du Geburtstag. Hast du irgendein Geschenk bekommen?",
+      "zh": "今天是你生日。你有收到随便什么礼物吗？",
+      "sentenceDe": "A: Heute hast du Geburtstag. Hast du irgendein Geschenk bekommen?",
+      "sentenceZh": "今天是你生日。你有收到随便什么礼物吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p21",
+      "german": "B: Nein, leider habe ich kein Geschenk bekommen.",
+      "zh": "可惜我一件礼物都没有收到。",
+      "sentenceDe": "B: Nein, leider habe ich kein Geschenk bekommen.",
+      "sentenceZh": "可惜我一件礼物都没有收到。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p22",
+      "german": "A: Kann mir irgendjemand bei der Arbeit helfen?",
+      "zh": "有没有谁可以在这件工作上帮助我一下？",
+      "sentenceDe": "A: Kann mir irgendjemand bei der Arbeit helfen?",
+      "sentenceZh": "有没有谁可以在这件工作上帮助我一下？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p23",
+      "german": "B: Leider kann dir niemand dabei helfen.",
+      "zh": "很可惜在这件事情上没有人可以帮助你。",
+      "sentenceDe": "B: Leider kann dir niemand dabei helfen.",
+      "sentenceZh": "很可惜在这件事情上没有人可以帮助你。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p24",
+      "german": "A: Ich habe heute viel Geld verdient. Ich möchte irgendwas kaufen.",
+      "zh": "我今天赚了很多钱，我相随便买点什么。",
+      "sentenceDe": "A: Ich habe heute viel Geld verdient. Ich möchte irgendwas kaufen.",
+      "sentenceZh": "我今天赚了很多钱，我相随便买点什么。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p25",
+      "german": "B: Ich habe kein Geld. Ich kaufe nichts.",
+      "zh": "我可没钱。我什么都不买。",
+      "sentenceDe": "B: Ich habe kein Geld. Ich kaufe nichts.",
+      "sentenceZh": "我可没钱。我什么都不买。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p26",
+      "german": "A: Glaubst du, dass du die schwierige Prüfung irgendwann bestehen kannst?",
+      "zh": "你觉得那个很难的考试还能过吗？",
+      "sentenceDe": "A: Glaubst du, dass du die schwierige Prüfung irgendwann bestehen kannst?",
+      "sentenceZh": "你觉得那个很难的考试还能过吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p27",
+      "german": "B: Nein, die kann ich nie bestehen.",
+      "zh": "过不了，这个考试我永远都过不了。",
+      "sentenceDe": "B: Nein, die kann ich nie bestehen.",
+      "sentenceZh": "过不了，这个考试我永远都过不了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-v1",
+      "german": "der Anlass",
+      "zh": "理由",
+      "sentenceDe": "der Anlass",
+      "sentenceZh": "理由",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v2",
+      "german": "die Umstrukturierung",
+      "zh": "结构改变",
+      "sentenceDe": "die Umstrukturierung",
+      "sentenceZh": "结构改变",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v3",
+      "german": "der Krammarkt",
+      "zh": "旧物市场",
+      "sentenceDe": "der Krammarkt",
+      "sentenceZh": "旧物市场",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v4",
+      "german": "der Kram",
+      "zh": "旧物",
+      "sentenceDe": "der Kram",
+      "sentenceZh": "旧物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v5",
+      "german": "die Kirmes",
+      "zh": "教堂落成纪念日年市",
+      "sentenceDe": "die Kirmes",
+      "sentenceZh": "教堂落成纪念日年市",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v6",
+      "german": "die Kirchweih",
+      "zh": "教堂落成纪念日年市",
+      "sentenceDe": "die Kirchweih",
+      "sentenceZh": "教堂落成纪念日年市",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v7",
+      "german": "die Formen",
+      "zh": "呈现出某种形式",
+      "sentenceDe": "die Formen",
+      "sentenceZh": "呈现出某种形式",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v8",
+      "german": "die Prüfung",
+      "zh": "把考试改期到下个礼拜一",
+      "sentenceDe": "die Prüfung",
+      "sentenceZh": "把考试改期到下个礼拜一",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v9",
+      "german": "der Beschützer",
+      "zh": "守卫者",
+      "sentenceDe": "der Beschützer",
+      "sentenceZh": "守卫者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v10",
+      "german": "die Befreiung",
+      "zh": "解放",
+      "sentenceDe": "die Befreiung",
+      "sentenceZh": "解放",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v11",
+      "german": "das Kennzeichen",
+      "zh": "标志",
+      "sentenceDe": "das Kennzeichen",
+      "sentenceZh": "标志",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v12",
+      "german": "die Geselligkeit",
+      "zh": "社交活动",
+      "sentenceDe": "die Geselligkeit",
+      "sentenceZh": "社交活动",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v13",
+      "german": "die Religion",
+      "zh": "宗教",
+      "sentenceDe": "die Religion",
+      "sentenceZh": "宗教",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v14",
+      "german": "die Entstehung",
+      "zh": "产生",
+      "sentenceDe": "die Entstehung",
+      "sentenceZh": "产生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-6-v15",
+      "german": "Gemüse frisch erhalten",
+      "zh": "保持蔬菜新鲜",
+      "sentenceDe": "Gemüse frisch erhalten",
+      "sentenceZh": "保持蔬菜新鲜"
+    },
+    {
+      "id": "pd-b1-l23-6-p28",
+      "german": "üben (Verhalten)",
+      "zh": "练习，训练 Ein Brauch ist ein bei gewissen Anlässen geübt es Verhalten. 风俗就是在特定场合下反复进行的行为。",
+      "sentenceDe": "üben (Verhalten)",
+      "sentenceZh": "练习，训练 Ein Brauch ist ein bei gewissen Anlässen geübt es Verhalten. 风俗就是在特定场合下反复进行的行为。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p29",
+      "german": "bei gewissen Anlässen",
+      "zh": "在特定场合下",
+      "sentenceDe": "bei gewissen Anlässen",
+      "sentenceZh": "在特定场合下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p30",
+      "german": "sich nach den Sternen orientieren",
+      "zh": "按照星星确定方位",
+      "sentenceDe": "sich nach den Sternen orientieren",
+      "sentenceZh": "按照星星确定方位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p31",
+      "german": "v.a. (= vor allem)",
+      "zh": "首先 Sie werden v.a. auf dem Land gepflegt. 他们首先在农村得到精心的照料。",
+      "sentenceDe": "v.a. (= vor allem)",
+      "sentenceZh": "首先 Sie werden v.a. auf dem Land gepflegt. 他们首先在农村得到精心的照料。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p32",
+      "german": "um/strukturieren",
+      "zh": "改变结构",
+      "sentenceDe": "um/strukturieren",
+      "sentenceZh": "改变结构",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p33",
+      "german": "einen Betrieb umstrukturieren",
+      "zh": "给企业改组",
+      "sentenceDe": "einen Betrieb umstrukturieren",
+      "sentenceZh": "给企业改组",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p34",
+      "german": "ab/halten",
+      "zh": "举行 Sie werden einmal oder mehrmals im Jahr abgehalten. 他们每年都举行一次或者多次。",
+      "sentenceDe": "ab/halten",
+      "sentenceZh": "举行 Sie werden einmal oder mehrmals im Jahr abgehalten. 他们每年都举行一次或者多次。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p35",
+      "german": "einen Kurs veranstalten/abhalten",
+      "zh": "举办一个课程",
+      "sentenceDe": "einen Kurs veranstalten/abhalten",
+      "sentenceZh": "举办一个课程",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p36",
+      "german": "häufig",
+      "zh": "经常的 Kircht age sind häufig mit Krammärkten verbunden. 教堂纪念日活动通常总是与旧货市场一起举办。",
+      "sentenceDe": "häufig",
+      "sentenceZh": "经常的 Kircht age sind häufig mit Krammärkten verbunden. 教堂纪念日活动通常总是与旧货市场一起举办。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p37",
+      "german": "häufig = oft",
+      "zh": "（笔记短语）",
+      "sentenceDe": "häufig = oft",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p38",
+      "german": "etwas fällt mit etwas (D) zusammen = etwas und etwas geschehen zur gleichen Zeit",
+      "zh": "（笔记短语）",
+      "sentenceDe": "etwas fällt mit etwas (D) zusammen = etwas und etwas geschehen zur gleichen Zeit",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p39",
+      "german": "an/nehmen (此处)",
+      "zh": "呈现 Die Kirchweih nahm schon früh Formen weltlicher Volksfeste an. 在较早的时期教堂落成纪念日年市就已经呈现出世俗民族节日的形式。",
+      "sentenceDe": "an/nehmen (此处)",
+      "sentenceZh": "呈现 Die Kirchweih nahm schon früh Formen weltlicher Volksfeste an. 在较早的时期教堂落成纪念日年市就已经呈现出世俗民族节日的形式。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p40",
+      "german": "an/nehmen = deutlich zeigen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "an/nehmen = deutlich zeigen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p41",
+      "german": "zumeist",
+      "zh": "多半",
+      "sentenceDe": "zumeist",
+      "sentenceZh": "多半",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p42",
+      "german": "zumeist = meistens",
+      "zh": "（笔记短语）",
+      "sentenceDe": "zumeist = meistens",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p43",
+      "german": "verlegen (此处)",
+      "zh": "将 … 改期 Volksfeste wurden zumeist in den Herbst verlegt, weil dann die Ernte vorbei war. 民族节日通常会被改期到秋天举行，因为那个时候收割已经完成了。",
+      "sentenceDe": "verlegen (此处)",
+      "sentenceZh": "将 … 改期 Volksfeste wurden zumeist in den Herbst verlegt, weil dann die Ernte vorbei war. 民族节日通常会被改期到秋天举行，因为那个时候收割已经完成了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p44",
+      "german": "etwas (A) auf etwas (A) verlegen",
+      "zh": "改期",
+      "sentenceDe": "etwas (A) auf etwas (A) verlegen",
+      "sentenceZh": "改期",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p45",
+      "german": "der/die Heilige, -n",
+      "zh": "圣徒",
+      "sentenceDe": "der/die Heilige, -n",
+      "sentenceZh": "圣徒",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p46",
+      "german": "heilig",
+      "zh": "神圣的",
+      "sentenceDe": "heilig",
+      "sentenceZh": "神圣的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p47",
+      "german": "der heilige Abend",
+      "zh": "平安夜",
+      "sentenceDe": "der heilige Abend",
+      "sentenceZh": "平安夜",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p48",
+      "german": "beschützen",
+      "zh": "保护",
+      "sentenceDe": "beschützen",
+      "sentenceZh": "保护",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p49",
+      "german": "verehren",
+      "zh": "崇敬",
+      "sentenceDe": "verehren",
+      "sentenceZh": "崇敬",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p50",
+      "german": "verehren = hoch schätzen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "verehren = hoch schätzen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p51",
+      "german": "jemanden von etwas (D) befreien",
+      "zh": "把某人从某事中解放出来",
+      "sentenceDe": "jemanden von etwas (D) befreien",
+      "sentenceZh": "把某人从某事中解放出来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p52",
+      "german": "kennzeichnen",
+      "zh": "以 … 为标志 Sie sind gekennzeichnet durch Arbeitsruhe und Geselligkeit. 他们的标志就是不用工作而且可以进行社交活动。",
+      "sentenceDe": "kennzeichnen",
+      "sentenceZh": "以 … 为标志 Sie sind gekennzeichnet durch Arbeitsruhe und Geselligkeit. 他们的标志就是不用工作而且可以进行社交活动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p53",
+      "german": "den Weg durch Steine kennzeichnen",
+      "zh": "用石头为小路作标记",
+      "sentenceDe": "den Weg durch Steine kennzeichnen",
+      "sentenceZh": "用石头为小路作标记",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p54",
+      "german": "gesellig",
+      "zh": "合群的，爱好交际的",
+      "sentenceDe": "gesellig",
+      "sentenceZh": "合群的，爱好交际的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p55",
+      "german": "religiös",
+      "zh": "宗教的",
+      "sentenceDe": "religiös",
+      "sentenceZh": "宗教的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p56",
+      "german": "kirchlich",
+      "zh": "教会的",
+      "sentenceDe": "kirchlich",
+      "sentenceZh": "教会的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p57",
+      "german": "u.a. (= und andere-)",
+      "zh": "以及其他等等 Viele ursprünglich kirchliche Feste entwickelten sich im Mittelalter, verbunden mit Jahrmärkten, u.a. zu weltlichen Volksfesten. 随着年会以及其他一些列活动的举办，很多原本只是教会的节日在中世纪发展成了世俗的民族节日。",
+      "sentenceDe": "u.a. (= und andere-)",
+      "sentenceZh": "以及其他等等 Viele ursprünglich kirchliche Feste entwickelten sich im Mittelalter, verbunden mit Jahrmärkten, u.a. zu weltlichen Volksfesten. 随着年会以及其他一些列活动的举办，很多原本只是教会的节日在中世纪发展成了世俗的民族节日。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p58",
+      "german": "etwas entwickelt sich zu etwas (D)",
+      "zh": "某物发展成为另一样东西",
+      "sentenceDe": "etwas entwickelt sich zu etwas (D)",
+      "sentenceZh": "某物发展成为另一样东西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p59",
+      "german": "entstehen vi.",
+      "zh": "产生",
+      "sentenceDe": "entstehen vi.",
+      "sentenceZh": "产生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p60",
+      "german": "erhalten bleiben",
+      "zh": "保持 Das Erntedankfest ist bis heute erhalten geblieben. 收货感恩节被保持到了今天。",
+      "sentenceDe": "erhalten bleiben",
+      "sentenceZh": "保持 Das Erntedankfest ist bis heute erhalten geblieben. 收货感恩节被保持到了今天。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-6-p61",
+      "german": "trotz + Gen.",
+      "zh": "尽管 Das Oktoberfest beginnt trotz seines Namens im September. 尽管十月慕尼黑啤酒节叫十月啤酒节，但其实是在九月份开始的。",
+      "sentenceDe": "trotz + Gen.",
+      "sentenceZh": "尽管 Das Oktoberfest beginnt trotz seines Namens im September. 尽管十月慕尼黑啤酒节叫十月啤酒节，但其实是在九月份开始的。",
+      "pos": "phrase"
+    }
+  ]
+}

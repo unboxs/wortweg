@@ -1,0 +1,510 @@
+{
+  "lessonId": "a1-l9-5",
+  "unitId": "pd-a1-l9-5",
+  "items": [
+    {
+      "id": "pd-a1-l9-5-v1",
+      "german": "die Zusammenarbeit",
+      "zh": "和...的合作",
+      "sentenceDe": "die Zusammenarbeit",
+      "sentenceZh": "和...的合作",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-5-v2",
+      "german": "der Freund",
+      "zh": "朋友",
+      "sentenceDe": "der Freund",
+      "sentenceZh": "朋友",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-5-v3",
+      "german": "der Libanon",
+      "zh": "黎巴嫩",
+      "sentenceDe": "der Libanon",
+      "sentenceZh": "黎巴嫩",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-5-v4",
+      "german": "die Ordnung",
+      "zh": "秩序",
+      "sentenceDe": "die Ordnung",
+      "sentenceZh": "秩序",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-5-v5",
+      "german": "die Muttersprache",
+      "zh": "母语",
+      "sentenceDe": "die Muttersprache",
+      "sentenceZh": "母语",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-5-v6",
+      "german": "das Vaterland",
+      "zh": "祖国",
+      "sentenceDe": "das Vaterland",
+      "sentenceZh": "祖国",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-5-v7",
+      "german": "die Niederlande",
+      "zh": "荷兰",
+      "sentenceDe": "die Niederlande",
+      "sentenceZh": "荷兰",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-5-v8",
+      "german": "die Türkei",
+      "zh": "土耳其",
+      "sentenceDe": "die Türkei",
+      "sentenceZh": "土耳其",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-5-v9",
+      "german": "die Nationalität",
+      "zh": "国籍",
+      "sentenceDe": "die Nationalität",
+      "sentenceZh": "国籍",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-5-v10",
+      "german": "die Nation",
+      "zh": "国家， 民族",
+      "sentenceDe": "die Nation",
+      "sentenceZh": "国家， 民族",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-5-p1",
+      "german": "zusammen/arbeiten",
+      "zh": "合作 Ich arbeite gern mit ihnen zusammen. 我非常喜欢和他们一起工作。",
+      "sentenceDe": "zusammen/arbeiten",
+      "sentenceZh": "合作 Ich arbeite gern mit ihnen zusammen. 我非常喜欢和他们一起工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p2",
+      "german": "arbeiten",
+      "zh": "工作; zusammen 一起",
+      "sentenceDe": "arbeiten",
+      "sentenceZh": "工作; zusammen 一起",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p3",
+      "german": "mit jemandem zusammenarbeiten",
+      "zh": "和...合作",
+      "sentenceDe": "mit jemandem zusammenarbeiten",
+      "sentenceZh": "和...合作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p4",
+      "german": "befreundet",
+      "zh": "交上朋友的 Mit einer kollegin bin ich besonders befreundet. 我和一个女同事尤其的要好。",
+      "sentenceDe": "befreundet",
+      "sentenceZh": "交上朋友的 Mit einer kollegin bin ich besonders befreundet. 我和一个女同事尤其的要好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p5",
+      "german": "mit jemandem befreundet sein",
+      "zh": "与某人是朋友的， 与某人交上朋友的",
+      "sentenceDe": "mit jemandem befreundet sein",
+      "sentenceZh": "与某人是朋友的， 与某人交上朋友的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p6",
+      "german": "Ich lebe in dem Libanon.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich lebe in dem Libanon.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p7",
+      "german": "Ich gehe in den Libanon.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich gehe in den Libanon.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p8",
+      "german": "in Ordnung sein",
+      "zh": "不错，可以 Mein Chef ist in Ordnung. 我的老板还不错。",
+      "sentenceDe": "in Ordnung sein",
+      "sentenceZh": "不错，可以 Mein Chef ist in Ordnung. 我的老板还不错。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p9",
+      "german": "Alles in Ordnung",
+      "zh": "一切正常， 一切顺利 (这里省略了 ist)",
+      "sentenceDe": "Alles in Ordnung",
+      "sentenceZh": "一切正常， 一切顺利 (这里省略了 ist)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p10",
+      "german": "zu jemandem nett sein",
+      "zh": "对某人非常友好",
+      "sentenceDe": "zu jemandem nett sein",
+      "sentenceZh": "对某人非常友好",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p11",
+      "german": "zu jemandem höflich sein",
+      "zh": "对某人非常有礼貌",
+      "sentenceDe": "zu jemandem höflich sein",
+      "sentenceZh": "对某人非常有礼貌",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p12",
+      "german": "Muttersprache = die Mutte (母亲) + die Sprache (语言)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Muttersprache = die Mutte (母亲) + die Sprache (语言)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p13",
+      "german": "eine Grenze nach Deutschland",
+      "zh": "此处也可以为",
+      "sentenceDe": "eine Grenze nach Deutschland",
+      "sentenceZh": "此处也可以为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p14",
+      "german": "in den Niederlanden",
+      "zh": "在荷兰",
+      "sentenceDe": "in den Niederlanden",
+      "sentenceZh": "在荷兰",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p15",
+      "german": "Holland",
+      "zh": "荷兰",
+      "sentenceDe": "Holland",
+      "sentenceZh": "荷兰",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p16",
+      "german": "nach Holland gehen",
+      "zh": "去荷兰",
+      "sentenceDe": "nach Holland gehen",
+      "sentenceZh": "去荷兰",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p17",
+      "german": "in Holland arbeiten",
+      "zh": "在荷兰工作",
+      "sentenceDe": "in Holland arbeiten",
+      "sentenceZh": "在荷兰工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p18",
+      "german": "Türkei",
+      "zh": "是带阴性冠词的国家名称",
+      "sentenceDe": "Türkei",
+      "sentenceZh": "是带阴性冠词的国家名称",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p19",
+      "german": "aus der Türkei kommen",
+      "zh": "来自土耳其",
+      "sentenceDe": "aus der Türkei kommen",
+      "sentenceZh": "来自土耳其",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p20",
+      "german": "in der Türkei leben",
+      "zh": "生活在土耳其",
+      "sentenceDe": "in der Türkei leben",
+      "sentenceZh": "生活在土耳其",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p21",
+      "german": "in die Türkei gehen",
+      "zh": "去土耳其",
+      "sentenceDe": "in die Türkei gehen",
+      "sentenceZh": "去土耳其",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p22",
+      "german": "national",
+      "zh": "国家的， 民族的",
+      "sentenceDe": "national",
+      "sentenceZh": "国家的， 民族的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p23",
+      "german": "Ich arbeite erst seit 3 Monaten in der Firma, aber ich finde den Job gut.",
+      "zh": "我在这家公司做只有三个月， 但是我觉得我的工作非常好。",
+      "sentenceDe": "Ich arbeite erst seit 3 Monaten in der Firma, aber ich finde den Job gut.",
+      "sentenceZh": "我在这家公司做只有三个月， 但是我觉得我的工作非常好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p24",
+      "german": "erst (才)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "erst (才)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p25",
+      "german": "schon (已经)",
+      "zh": "反义词",
+      "sentenceDe": "schon (已经)",
+      "sentenceZh": "反义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p26",
+      "german": "Es ist erst 10 Uhr.",
+      "zh": "才10点钟。 Es ist schon 10 Uhr. 已经10点了。",
+      "sentenceDe": "Es ist erst 10 Uhr.",
+      "sentenceZh": "才10点钟。 Es ist schon 10 Uhr. 已经10点了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p27",
+      "german": "seit 3 Monaten",
+      "zh": "自从三个月以来",
+      "sentenceDe": "seit 3 Monaten",
+      "sentenceZh": "自从三个月以来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p28",
+      "german": "seit",
+      "zh": "引导时间状语： 句子时态一般为现在时。",
+      "sentenceDe": "seit",
+      "sentenceZh": "引导时间状语： 句子时态一般为现在时。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p29",
+      "german": "Natürlich habe ich nicht zu allen Kontakt, ich kenne eigentlich nur die Kollegen aus der Exportabteilung.",
+      "zh": "当然我不是和所有的同事都有联系的， 其实我只认识出口部的同事们。",
+      "sentenceDe": "Natürlich habe ich nicht zu allen Kontakt, ich kenne eigentlich nur die Kollegen aus der Exportabteilung.",
+      "sentenceZh": "当然我不是和所有的同事都有联系的， 其实我只认识出口部的同事们。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p30",
+      "german": "Kontakt zu jemandem haben",
+      "zh": "和某人有联系",
+      "sentenceDe": "Kontakt zu jemandem haben",
+      "sentenceZh": "和某人有联系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p31",
+      "german": "Sie ist schon lange in der Firma und ich lerne viel von ihr.",
+      "zh": "她在这家公司已经很久了， 我从她的身上学到了很多东西。",
+      "sentenceDe": "Sie ist schon lange in der Firma und ich lerne viel von ihr.",
+      "sentenceZh": "她在这家公司已经很久了， 我从她的身上学到了很多东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p32",
+      "german": "etwas von jemandem lernen",
+      "zh": "从某人身上学到",
+      "sentenceDe": "etwas von jemandem lernen",
+      "sentenceZh": "从某人身上学到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p33",
+      "german": "Er arbeitet bei mir im Büro und spricht besser Französisch als Deutsch.",
+      "zh": "他和我在一个办公室工作，而且他的法语比德语说得好。",
+      "sentenceDe": "Er arbeitet bei mir im Büro und spricht besser Französisch als Deutsch.",
+      "sentenceZh": "他和我在一个办公室工作，而且他的法语比德语说得好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p34",
+      "german": "im Büro",
+      "zh": "在办公室",
+      "sentenceDe": "im Büro",
+      "sentenceZh": "在办公室",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p35",
+      "german": "bei mir",
+      "zh": "在我那儿",
+      "sentenceDe": "bei mir",
+      "sentenceZh": "在我那儿",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p36",
+      "german": "bei mir im Büro",
+      "zh": "在我的那个办公室",
+      "sentenceDe": "bei mir im Büro",
+      "sentenceZh": "在我的那个办公室",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p37",
+      "german": "Er ist in Ordnung, ich habe keine Probleme mit ihm.",
+      "zh": "这个老板还挺好的， 我跟他没有任何的问题。",
+      "sentenceDe": "Er ist in Ordnung, ich habe keine Probleme mit ihm.",
+      "sentenceZh": "这个老板还挺好的， 我跟他没有任何的问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p38",
+      "german": "in Ordnung sein ( = okay)",
+      "zh": "挺好的",
+      "sentenceDe": "in Ordnung sein ( = okay)",
+      "sentenceZh": "挺好的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p39",
+      "german": "mit jemandem Probleme haben",
+      "zh": "和某人有问题/麻烦",
+      "sentenceDe": "mit jemandem Probleme haben",
+      "sentenceZh": "和某人有问题/麻烦",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p40",
+      "german": "Für wen hat Anna die Torte gekauft?",
+      "zh": "安娜这个蛋糕师给谁买的呢？",
+      "sentenceDe": "Für wen hat Anna die Torte gekauft?",
+      "sentenceZh": "安娜这个蛋糕师给谁买的呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p41",
+      "german": "für + Akk.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "für + Akk.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p42",
+      "german": "Für...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Für...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p43",
+      "german": "sie (Sg.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sie (Sg.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p44",
+      "german": "sie (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sie (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p45",
+      "german": "Mit wem ist Anna ins Kino geganfen?",
+      "zh": "安娜和谁去看的电影？",
+      "sentenceDe": "Mit wem ist Anna ins Kino geganfen?",
+      "sentenceZh": "安娜和谁去看的电影？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p46",
+      "german": "mit + Dat.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mit + Dat.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p47",
+      "german": "Mit...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mit...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p48",
+      "german": "sie (Sg.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sie (Sg.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p49",
+      "german": "sie (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sie (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p50",
+      "german": "wir",
+      "zh": "和 ihr 的三，四格相同， wir -> uns, ihr -> euch",
+      "sentenceDe": "wir",
+      "sentenceZh": "和 ihr 的三，四格相同， wir -> uns, ihr -> euch",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p51",
+      "german": "ich",
+      "zh": "和 du 的三，四格有相似处： 四格以 ch 结尾， 三格以 ir 结尾",
+      "sentenceDe": "ich",
+      "sentenceZh": "和 du 的三，四格有相似处： 四格以 ch 结尾， 三格以 ir 结尾",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p52",
+      "german": "sie (Sg.)",
+      "zh": "和 es 的第四格不发生变化， er 第四格变为 ihn, er 和 es 第三格相同变为 ihm",
+      "sentenceDe": "sie (Sg.)",
+      "sentenceZh": "和 es 的第四格不发生变化， er 第四格变为 ihn, er 和 es 第三格相同变为 ihm",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-5-p53",
+      "german": "sie (Pl.)",
+      "zh": "和 Sie 三，四格一样， 第四格不变， 第三格变为 ihnen/Ihnen。 Sie 的三，四格 首字母要大写",
+      "sentenceDe": "sie (Pl.)",
+      "sentenceZh": "和 Sie 三，四格一样， 第四格不变， 第三格变为 ihnen/Ihnen。 Sie 的三，四格 首字母要大写",
+      "pos": "phrase"
+    }
+  ]
+}

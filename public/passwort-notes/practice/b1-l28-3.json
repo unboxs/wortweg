@@ -1,0 +1,670 @@
+{
+  "lessonId": "b1-l28-3",
+  "unitId": "pd-b1-l28-3",
+  "items": [
+    {
+      "id": "pd-b1-l28-3-p1",
+      "german": "Entschuldige bitte, dass ich mich so lange nicht gemeldet habe, aber ich hatte in letzter Zeit so viel zu tun.",
+      "zh": "不好意思啊，这么久才和你联系，可是前一段时间，我真的很忙。",
+      "sentenceDe": "Entschuldige bitte, dass ich mich so lange nicht gemeldet habe, aber ich hatte in letzter Zeit so viel zu tun.",
+      "sentenceZh": "不好意思啊，这么久才和你联系，可是前一段时间，我真的很忙。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p2",
+      "german": "sich melden",
+      "zh": "通过书信/电话等方式，和某人取得联系",
+      "sentenceDe": "sich melden",
+      "sentenceZh": "通过书信/电话等方式，和某人取得联系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p3",
+      "german": "in letzter Zeit",
+      "zh": "在过去的一段时间内",
+      "sentenceDe": "in letzter Zeit",
+      "sentenceZh": "在过去的一段时间内",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p4",
+      "german": "viel zu tun haben",
+      "zh": "有很多事要做",
+      "sentenceDe": "viel zu tun haben",
+      "sentenceZh": "有很多事要做",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p5",
+      "german": "Ich würde mich freuen, bald von dir zu hören.",
+      "zh": "如果能很快收到你的回信，我会很高兴的。",
+      "sentenceDe": "Ich würde mich freuen, bald von dir zu hören.",
+      "sentenceZh": "如果能很快收到你的回信，我会很高兴的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p6",
+      "german": "Ich warte gespannt auf deine Antwort.",
+      "zh": "非常期待你的回信。",
+      "sentenceDe": "Ich warte gespannt auf deine Antwort.",
+      "sentenceZh": "非常期待你的回信。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p7",
+      "german": "auf etwas warten",
+      "zh": "等待某物，某事",
+      "sentenceDe": "auf etwas warten",
+      "sentenceZh": "等待某物，某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p8",
+      "german": "gespannt",
+      "zh": "紧张而又期待",
+      "sentenceDe": "gespannt",
+      "sentenceZh": "紧张而又期待",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p9",
+      "german": "Richte bitte deinen Eltern schöne Grüße von mir aus.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Richte bitte deinen Eltern schöne Grüße von mir aus.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p10",
+      "german": "jm etw ausrichten",
+      "zh": "通过第三者，像对方传达自己的信息/问候",
+      "sentenceDe": "jm etw ausrichten",
+      "sentenceZh": "通过第三者，像对方传达自己的信息/问候",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p11",
+      "german": "Meinem Bruder geht es momentan nicht so gut.",
+      "zh": "眼下，我兄弟的情况不是太好。",
+      "sentenceDe": "Meinem Bruder geht es momentan nicht so gut.",
+      "sentenceZh": "眼下，我兄弟的情况不是太好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p12",
+      "german": "meinem Bruder",
+      "zh": "三格",
+      "sentenceDe": "meinem Bruder",
+      "sentenceZh": "三格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p13",
+      "german": "es geht jm irgendwie",
+      "zh": "固定搭配",
+      "sentenceDe": "es geht jm irgendwie",
+      "sentenceZh": "固定搭配",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p14",
+      "german": "momentan",
+      "zh": "眼下 = zurzeit，im Moment",
+      "sentenceDe": "momentan",
+      "sentenceZh": "眼下 = zurzeit，im Moment",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p15",
+      "german": "Es gibt hier in Graz viele nette Kneipen.",
+      "zh": "格拉茨这里有很多很棒的小酒馆。",
+      "sentenceDe": "Es gibt hier in Graz viele nette Kneipen.",
+      "sentenceZh": "格拉茨这里有很多很棒的小酒馆。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p16",
+      "german": "es gibt …",
+      "zh": "固定搭配",
+      "sentenceDe": "es gibt …",
+      "sentenceZh": "固定搭配",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p17",
+      "german": "Gestern war es schrecklich kalt.",
+      "zh": "昨天真的是冷死了。",
+      "sentenceDe": "Gestern war es schrecklich kalt.",
+      "sentenceZh": "昨天真的是冷死了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p18",
+      "german": "es",
+      "zh": "表示天气，不能省略。",
+      "sentenceDe": "es",
+      "sentenceZh": "表示天气，不能省略。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p19",
+      "german": "Das Wetter ist/gerade wunderschön.",
+      "zh": "今天的天气真的是太棒了。",
+      "sentenceDe": "Das Wetter ist/gerade wunderschön.",
+      "sentenceZh": "今天的天气真的是太棒了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p20",
+      "german": "Wie gefällt es dir eigentlich in Graz?",
+      "zh": "你到底喜不喜欢格拉茨呀？",
+      "sentenceDe": "Wie gefällt es dir eigentlich in Graz?",
+      "sentenceZh": "你到底喜不喜欢格拉茨呀？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p21",
+      "german": "es gefällt jm …",
+      "zh": "固定搭配",
+      "sentenceDe": "es gefällt jm …",
+      "sentenceZh": "固定搭配",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p22",
+      "german": "Hoffentlich schneit es bald. Dann kann ich Ski fahren gehen.",
+      "zh": "最好马上就可以下雪，然后我就可以去滑雪了。",
+      "sentenceDe": "Hoffentlich schneit es bald. Dann kann ich Ski fahren gehen.",
+      "sentenceZh": "最好马上就可以下雪，然后我就可以去滑雪了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p23",
+      "german": "Es schneit.",
+      "zh": "下雪，表示天气。",
+      "sentenceDe": "Es schneit.",
+      "sentenceZh": "下雪，表示天气。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p24",
+      "german": "Mir gefällt es in Österreich sehr gut.",
+      "zh": "我很喜欢奥地利。",
+      "sentenceDe": "Mir gefällt es in Österreich sehr gut.",
+      "sentenceZh": "我很喜欢奥地利。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p25",
+      "german": "Es ist langweilig, jeden Tag allein zu Hause zu lernen.",
+      "zh": "每天都独自在家里学习，也是很无聊呢。",
+      "sentenceDe": "Es ist langweilig, jeden Tag allein zu Hause zu lernen.",
+      "sentenceZh": "每天都独自在家里学习，也是很无聊呢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p26",
+      "german": "es ist langweilig, …",
+      "zh": "固定搭配",
+      "sentenceDe": "es ist langweilig, …",
+      "sentenceZh": "固定搭配",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p27",
+      "german": "Das Seminar bei Professor Sonnleitner ist ziemlich langweilig. Sonnleitner",
+      "zh": "教授的讨论课，真的是很无聊。",
+      "sentenceDe": "Das Seminar bei Professor Sonnleitner ist ziemlich langweilig. Sonnleitner",
+      "sentenceZh": "教授的讨论课，真的是很无聊。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p28",
+      "german": "Es ist mir langweilig.",
+      "zh": "(单纯无聊，并没有特别指代无聊的事物。)",
+      "sentenceDe": "Es ist mir langweilig.",
+      "sentenceZh": "(单纯无聊，并没有特别指代无聊的事物。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p29",
+      "german": "Der Film ist langweilig.",
+      "zh": "(直接指出无聊的事物。)",
+      "sentenceDe": "Der Film ist langweilig.",
+      "sentenceZh": "(直接指出无聊的事物。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p30",
+      "german": "Wie spät ist es? - Es ist fünf vor halb elf.",
+      "zh": "现在几点钟啦？现在是10点25。",
+      "sentenceDe": "Wie spät ist es? - Es ist fünf vor halb elf.",
+      "sentenceZh": "现在几点钟啦？现在是10点25。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p31",
+      "german": "es",
+      "zh": "代词，但不等同于英语 \"it\"，德语中 es 通常只代表中性名词。",
+      "sentenceDe": "es",
+      "sentenceZh": "代词，但不等同于英语 \"it\"，德语中 es 通常只代表中性名词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p32",
+      "german": "Das ist ein Buch. Es kostet 20 Yuan.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist ein Buch. Es kostet 20 Yuan.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p33",
+      "german": "Das ist ein Computer. Er kostet 4000 Yuan.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist ein Computer. Er kostet 4000 Yuan.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p34",
+      "german": "Es gibt in Graz auch viele Studenten.",
+      "zh": "格拉茨也有很多的大学生。",
+      "sentenceDe": "Es gibt in Graz auch viele Studenten.",
+      "sentenceZh": "格拉茨也有很多的大学生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p35",
+      "german": "Es gefällt mir in Deutschland sehr gut.",
+      "zh": "我很喜欢德国。",
+      "sentenceDe": "Es gefällt mir in Deutschland sehr gut.",
+      "sentenceZh": "我很喜欢德国。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p36",
+      "german": "es geht jemandem …",
+      "zh": "某人感觉如何",
+      "sentenceDe": "es geht jemandem …",
+      "sentenceZh": "某人感觉如何",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p37",
+      "german": "Es ist hier ziemlich langweilig.",
+      "zh": "这里真的很无聊。",
+      "sentenceDe": "Es ist hier ziemlich langweilig.",
+      "sentenceZh": "这里真的很无聊。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p38",
+      "german": "Du hast es gut./Ich habe es eilig.",
+      "zh": "你倒是开心。/我赶时间。",
+      "sentenceDe": "Du hast es gut./Ich habe es eilig.",
+      "sentenceZh": "你倒是开心。/我赶时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p39",
+      "german": "es gut haben",
+      "zh": "过得很好",
+      "sentenceDe": "es gut haben",
+      "sentenceZh": "过得很好",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p40",
+      "german": "es eilig haben",
+      "zh": "很着急，没时间",
+      "sentenceDe": "es eilig haben",
+      "sentenceZh": "很着急，没时间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p41",
+      "german": "Es ist schon 10 Uhr.",
+      "zh": "已经10点了。",
+      "sentenceDe": "Es ist schon 10 Uhr.",
+      "sentenceZh": "已经10点了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p42",
+      "german": "Es ist schon spät.",
+      "zh": "已经很晚了。",
+      "sentenceDe": "Es ist schon spät.",
+      "sentenceZh": "已经很晚了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p43",
+      "german": "Es ist noch früh.",
+      "zh": "现在还早。",
+      "sentenceDe": "Es ist noch früh.",
+      "sentenceZh": "现在还早。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p44",
+      "german": "Der Winter ist vorbei, es ist Frühling.",
+      "zh": "冬天已经过去了，现在是春天了。",
+      "sentenceDe": "Der Winter ist vorbei, es ist Frühling.",
+      "sentenceZh": "冬天已经过去了，现在是春天了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p45",
+      "german": "Es ist wichtig, dass man jeden Tag Deutsch spricht und hört.",
+      "zh": "每天都说德语，听德语非常的重要。",
+      "sentenceDe": "Es ist wichtig, dass man jeden Tag Deutsch spricht und hört.",
+      "sentenceZh": "每天都说德语，听德语非常的重要。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p46",
+      "german": "Es freut mich, dass du mich bald besuchen wirst.",
+      "zh": "你将很快来拜访我这件事，让我很开心。",
+      "sentenceDe": "Es freut mich, dass du mich bald besuchen wirst.",
+      "sentenceZh": "你将很快来拜访我这件事，让我很开心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p47",
+      "german": "Ich finde es wichtig, dass man jeden Tag Deutsch spricht und hört.",
+      "zh": "我觉得，每天说德语，听德语，是很重要的一件事情。",
+      "sentenceDe": "Ich finde es wichtig, dass man jeden Tag Deutsch spricht und hört.",
+      "sentenceZh": "我觉得，每天说德语，听德语，是很重要的一件事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p48",
+      "german": "es",
+      "zh": "为形式宾语，dass 从句为真正的宾语。",
+      "sentenceDe": "es",
+      "sentenceZh": "为形式宾语，dass 从句为真正的宾语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p49",
+      "german": "Ein junger gut aussehender Mann kommt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ein junger gut aussehender Mann kommt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p50",
+      "german": "es",
+      "zh": "无任何语法功能，谓语动词 kommen，跟随真正的主语 Mann 变位。",
+      "sentenceDe": "es",
+      "sentenceZh": "无任何语法功能，谓语动词 kommen，跟随真正的主语 Mann 变位。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p51",
+      "german": "Es fahren ab Mitternacht keine U-Bahnen mehr.",
+      "zh": "从午夜开始，就再也没有地铁了。",
+      "sentenceDe": "Es fahren ab Mitternacht keine U-Bahnen mehr.",
+      "sentenceZh": "从午夜开始，就再也没有地铁了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p52",
+      "german": "Es klingelt jemand an der Tür.",
+      "zh": "有人在敲门。",
+      "sentenceDe": "Es klingelt jemand an der Tür.",
+      "sentenceZh": "有人在敲门。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-v1",
+      "german": "das Büffet",
+      "zh": "德语中常用",
+      "sentenceDe": "das Büffet",
+      "sentenceZh": "德语中常用",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v2",
+      "german": "das Zimmer",
+      "zh": "装饰房间",
+      "sentenceDe": "das Zimmer",
+      "sentenceZh": "装饰房间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v3",
+      "german": "der Test",
+      "zh": "测试，测验",
+      "sentenceDe": "der Test",
+      "sentenceZh": "测试，测验",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v4",
+      "german": "die Druckerei",
+      "zh": "印刷厂",
+      "sentenceDe": "die Druckerei",
+      "sentenceZh": "印刷厂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v5",
+      "german": "der Drucker",
+      "zh": "打印机，印刷工人",
+      "sentenceDe": "der Drucker",
+      "sentenceZh": "打印机，印刷工人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v6",
+      "german": "die Musikanlage",
+      "zh": "音响设备",
+      "sentenceDe": "die Musikanlage",
+      "sentenceZh": "音响设备",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v7",
+      "german": "die Klimaanlage",
+      "zh": "空调",
+      "sentenceDe": "die Klimaanlage",
+      "sentenceZh": "空调",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v8",
+      "german": "die Musikanlage",
+      "zh": "安装音响设备",
+      "sentenceDe": "die Musikanlage",
+      "sentenceZh": "安装音响设备",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v9",
+      "german": "das Klopapier",
+      "zh": "卫生纸",
+      "sentenceDe": "das Klopapier",
+      "sentenceZh": "卫生纸",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v10",
+      "german": "der Nachfüllpack",
+      "zh": "补充装",
+      "sentenceDe": "der Nachfüllpack",
+      "sentenceZh": "补充装",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v11",
+      "german": "die Selbsthilfe",
+      "zh": "自助",
+      "sentenceDe": "die Selbsthilfe",
+      "sentenceZh": "自助",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-v12",
+      "german": "das Entwicklungsland",
+      "zh": "发展中国家",
+      "sentenceDe": "das Entwicklungsland",
+      "sentenceZh": "发展中国家",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-3-p53",
+      "german": "heute Abend, morgen Abend",
+      "zh": "今天晚上，明天晚上等 Bitte erledigen Sie das bis heute Abend. 请您在今晚之前把这些事情做完。",
+      "sentenceDe": "heute Abend, morgen Abend",
+      "sentenceZh": "今天晚上，明天晚上等 Bitte erledigen Sie das bis heute Abend. 请您在今晚之前把这些事情做完。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p54",
+      "german": "erledigen",
+      "zh": "表示需要投入一定的时间和精力，完成某事。",
+      "sentenceDe": "erledigen",
+      "sentenceZh": "表示需要投入一定的时间和精力，完成某事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p55",
+      "german": "das kalte Buffet, -s",
+      "zh": "自助冷餐",
+      "sentenceDe": "das kalte Buffet, -s",
+      "sentenceZh": "自助冷餐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p56",
+      "german": "dekorieren",
+      "zh": "装饰，装潢 Der Tisch für das kalte Buffet muss noch dekoriert. 用来摆放自助冷餐会的桌子还得装饰一下。",
+      "sentenceDe": "dekorieren",
+      "sentenceZh": "装饰，装潢 Der Tisch für das kalte Buffet muss noch dekoriert. 用来摆放自助冷餐会的桌子还得装饰一下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p57",
+      "german": "auf/hängen",
+      "zh": "挂起，挂上 Wir haben schon die Plakate aufgehängt und das Mikrofon getestet. 我们已经把海报张贴好，也完成了麦克风的测试。",
+      "sentenceDe": "auf/hängen",
+      "sentenceZh": "挂起，挂上 Wir haben schon die Plakate aufgehängt und das Mikrofon getestet. 我们已经把海报张贴好，也完成了麦克风的测试。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p58",
+      "german": "testen",
+      "zh": "测试",
+      "sentenceDe": "testen",
+      "sentenceZh": "测试",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p59",
+      "german": "drucken",
+      "zh": "打印",
+      "sentenceDe": "drucken",
+      "sentenceZh": "打印",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p60",
+      "german": "Fleischer",
+      "zh": "屠夫，die Fleischerei 肉类加工厂，肉铺",
+      "sentenceDe": "Fleischer",
+      "sentenceZh": "屠夫，die Fleischerei 肉类加工厂，肉铺",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p61",
+      "german": "Bäcker",
+      "zh": "烘培师傅，die Bäckerei 面包房",
+      "sentenceDe": "Bäcker",
+      "sentenceZh": "烘培师傅，die Bäckerei 面包房",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p62",
+      "german": "besorgen",
+      "zh": "弄到，设法得到 Wer besorgt das Wechselgeld? 谁去想办法搞一些零钱来？",
+      "sentenceDe": "besorgen",
+      "sentenceZh": "弄到，设法得到 Wer besorgt das Wechselgeld? 谁去想办法搞一些零钱来？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p63",
+      "german": "ab/rechnen",
+      "zh": "算清，结算 Die Kassiererin muss jeden Abend genau abrechnen. 收银员每天晚上都要仔细地清算一下。",
+      "sentenceDe": "ab/rechnen",
+      "sentenceZh": "算清，结算 Die Kassiererin muss jeden Abend genau abrechnen. 收银员每天晚上都要仔细地清算一下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p64",
+      "german": "eine Rolle Klopapier",
+      "zh": "一卷卫生纸",
+      "sentenceDe": "eine Rolle Klopapier",
+      "sentenceZh": "一卷卫生纸",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p65",
+      "german": "nach/füllen",
+      "zh": "重新加满",
+      "sentenceDe": "nach/füllen",
+      "sentenceZh": "重新加满",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p66",
+      "german": "jm (das Glas) nachfüllen",
+      "zh": "替某人满杯",
+      "sentenceDe": "jm (das Glas) nachfüllen",
+      "sentenceZh": "替某人满杯",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p67",
+      "german": "zurzeit",
+      "zh": "现在，目前 An welchen Projekten arbeiten Sie zurzeit? 您眼下在参与哪些项目呢？",
+      "sentenceDe": "zurzeit",
+      "sentenceZh": "现在，目前 An welchen Projekten arbeiten Sie zurzeit? 您眼下在参与哪些项目呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p68",
+      "german": "an etw (D) arbeiten",
+      "zh": "（笔记短语）",
+      "sentenceDe": "an etw (D) arbeiten",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p69",
+      "german": "sich über etwas informieren",
+      "zh": "收集关于某事的信息，打听",
+      "sentenceDe": "sich über etwas informieren",
+      "sentenceZh": "收集关于某事的信息，打听",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p70",
+      "german": "Ihrer Wahl (二格形式)",
+      "zh": "随您的选择",
+      "sentenceDe": "Ihrer Wahl (二格形式)",
+      "sentenceZh": "随您的选择",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-3-p71",
+      "german": "das entwickelte Land/das Industrieland",
+      "zh": "发达国家",
+      "sentenceDe": "das entwickelte Land/das Industrieland",
+      "sentenceZh": "发达国家",
+      "pos": "phrase"
+    }
+  ]
+}

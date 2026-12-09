@@ -1,0 +1,510 @@
+{
+  "lessonId": "a2-l16-4",
+  "unitId": "pd-a2-l16-4",
+  "items": [
+    {
+      "id": "pd-a2-l16-4-v1",
+      "german": "die Welt",
+      "zh": "盲人的世界 (",
+      "sentenceDe": "die Welt",
+      "sentenceZh": "盲人的世界 (",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-4-v2",
+      "german": "die Milch",
+      "zh": "打翻牛奶",
+      "sentenceDe": "die Milch",
+      "sentenceZh": "打翻牛奶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-4-p1",
+      "german": "Ich wollte fragen, ob Sie eventuell für Samstagabend noch was frei haben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich wollte fragen, ob Sie eventuell für Samstagabend noch was frei haben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p2",
+      "german": "Ich wollte fragen.",
+      "zh": "拆分句子",
+      "sentenceDe": "Ich wollte fragen.",
+      "sentenceZh": "拆分句子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p3",
+      "german": "Haben Sie eventuell für Samstagabend noch was frei?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Haben Sie eventuell für Samstagabend noch was frei?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p4",
+      "german": "was = etwas",
+      "zh": "某事/某物",
+      "sentenceDe": "was = etwas",
+      "sentenceZh": "某事/某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p5",
+      "german": "Entschuldigen Sie bitte, ist der Platz noch frei?",
+      "zh": "不好意思，请问这里有人坐吗？",
+      "sentenceDe": "Entschuldigen Sie bitte, ist der Platz noch frei?",
+      "sentenceZh": "不好意思，请问这里有人坐吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p6",
+      "german": "eventuell",
+      "zh": "可能，也许的",
+      "sentenceDe": "eventuell",
+      "sentenceZh": "可能，也许的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p7",
+      "german": "Aha … Moment … Ja! Also da hätten wir noch was frei, aber erst ab 21 Uhr. Wenn Ihnen das nicht zu spät ist …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aha … Moment … Ja! Also da hätten wir noch was frei, aber erst ab 21 Uhr. Wenn Ihnen das nicht zu spät ist …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p8",
+      "german": "da Samstagabend",
+      "zh": "（笔记短语）",
+      "sentenceDe": "da Samstagabend",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p9",
+      "german": "Wenn jm. etwas Adj. ist.",
+      "zh": "如果对某人来说某件事情 …",
+      "sentenceDe": "Wenn jm. etwas Adj. ist.",
+      "sentenceZh": "如果对某人来说某件事情 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p10",
+      "german": "Wenn dir ab 21 Uhr nicht zu spät ist.",
+      "zh": "如果对你来说晚上9点不晚的话。",
+      "sentenceDe": "Wenn dir ab 21 Uhr nicht zu spät ist.",
+      "sentenceZh": "如果对你来说晚上9点不晚的话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p11",
+      "german": "Wenn euch 20 Euro zu teuer ist.",
+      "zh": "如果对你们来说20欧太贵的话。",
+      "sentenceDe": "Wenn euch 20 Euro zu teuer ist.",
+      "sentenceZh": "如果对你们来说20欧太贵的话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p12",
+      "german": "Uns sind 20 Euro für einen Kuchen zu teuer.",
+      "zh": "对我们来说20欧买一个蛋糕实在是太贵了。",
+      "sentenceDe": "Uns sind 20 Euro für einen Kuchen zu teuer.",
+      "sentenceZh": "对我们来说20欧买一个蛋糕实在是太贵了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p13",
+      "german": "Oh, nein, das macht gar nichts. Neun Uhr geht in Ordnung.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Oh, nein, das macht gar nichts. Neun Uhr geht in Ordnung.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p14",
+      "german": "in Ordnung gehen",
+      "zh": "可以的，行的，一切就绪的",
+      "sentenceDe": "in Ordnung gehen",
+      "sentenceZh": "可以的，行的，一切就绪的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p15",
+      "german": "Das geht schon in Ordnung.",
+      "zh": "可以的，就这么定了",
+      "sentenceDe": "Das geht schon in Ordnung.",
+      "sentenceZh": "可以的，就这么定了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p16",
+      "german": "In Ordnung.",
+      "zh": "好的，没有问题。",
+      "sentenceDe": "In Ordnung.",
+      "sentenceZh": "好的，没有问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p17",
+      "german": "Ist es bei Ihnen wirklich total dunkel? Keine Kerzen auf dem Tisch, kein Licht, nichts?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ist es bei Ihnen wirklich total dunkel? Keine Kerzen auf dem Tisch, kein Licht, nichts?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p18",
+      "german": "Genau, im Speisesaal ist es wirklich völlig dunkel.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Genau, im Speisesaal ist es wirklich völlig dunkel.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p19",
+      "german": "völlig",
+      "zh": "加强程度",
+      "sentenceDe": "völlig",
+      "sentenceZh": "加强程度",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p20",
+      "german": "völlig betrunken sein",
+      "zh": "烂醉如泥的",
+      "sentenceDe": "völlig betrunken sein",
+      "sentenceZh": "烂醉如泥的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p21",
+      "german": "völlig sprachlos sein",
+      "zh": "彻底无语的",
+      "sentenceDe": "völlig sprachlos sein",
+      "sentenceZh": "彻底无语的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p22",
+      "german": "Oh nein. Unsere Gäste sind normalerweise nicht blind, sondern, möchten die Welt der Blinden kennen lernen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Oh nein. Unsere Gäste sind normalerweise nicht blind, sondern, möchten die Welt der Blinden kennen lernen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p23",
+      "german": "normalerweise = im Allgemeinen",
+      "zh": "通常",
+      "sentenceDe": "normalerweise = im Allgemeinen",
+      "sentenceZh": "通常",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p24",
+      "german": "sondern",
+      "zh": "不占位连词",
+      "sentenceDe": "sondern",
+      "sentenceZh": "不占位连词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p25",
+      "german": "Wissen Sie, das ist eine ganz besondere Erfahrung nur zu hören, zu tasten und zu schmecken. Da ist dann alles viel intensiver.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wissen Sie, das ist eine ganz besondere Erfahrung nur zu hören, zu tasten und zu schmecken. Da ist dann alles viel intensiver.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p26",
+      "german": "eine Erfahrung zu Infinitiv …",
+      "zh": "的体验",
+      "sentenceDe": "eine Erfahrung zu Infinitiv …",
+      "sentenceZh": "的体验",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p27",
+      "german": "Wenn Sie bei uns ankommen, holt ein Kellner Sie ab und führt Sie zu Ihrem Platz.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn Sie bei uns ankommen, holt ein Kellner Sie ab und führt Sie zu Ihrem Platz.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p28",
+      "german": "irgendwo führen",
+      "zh": "领路",
+      "sentenceDe": "irgendwo führen",
+      "sentenceZh": "领路",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p29",
+      "german": "Ich führe Sie ins Hotel.",
+      "zh": "我带您去酒店。",
+      "sentenceDe": "Ich führe Sie ins Hotel.",
+      "sentenceZh": "我带您去酒店。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p30",
+      "german": "Er hilft Ihnen auch beim Essen, wenn es nötig ist, und ist jederzeit für Sie da.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hilft Ihnen auch beim Essen, wenn es nötig ist, und ist jederzeit für Sie da.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p31",
+      "german": "Er ist jederzeit für Sie da.",
+      "zh": "他随时都在那儿，随传随到。",
+      "sentenceDe": "Er ist jederzeit für Sie da.",
+      "sentenceZh": "他随时都在那儿，随传随到。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p32",
+      "german": "Ich bin jederzeit für dich da.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin jederzeit für dich da.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p33",
+      "german": "Und auf den Toiletten? Ist es da auch dunkel?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Und auf den Toiletten? Ist es da auch dunkel?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p34",
+      "german": "Ich bin wirklich schon ganz gespannt. Also dann reservieren Sie mir bitte einen Tisch für zwei Personen am Samstag um 21 Uhr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin wirklich schon ganz gespannt. Also dann reservieren Sie mir bitte einen Tisch für zwei Personen am Samstag um 21 Uhr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p35",
+      "german": "reservieren",
+      "zh": "预留，保留",
+      "sentenceDe": "reservieren",
+      "sentenceZh": "预留，保留",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p36",
+      "german": "ein Hotelzimmer reservieren",
+      "zh": "预留一间房",
+      "sentenceDe": "ein Hotelzimmer reservieren",
+      "sentenceZh": "预留一间房",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p37",
+      "german": "einen Sitzplatz im Zug reservieren",
+      "zh": "预留一个火车座位",
+      "sentenceDe": "einen Sitzplatz im Zug reservieren",
+      "sentenceZh": "预留一个火车座位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p38",
+      "german": "Wir haben ziemlich lange auf einen freien Tisch gewartet und haben erst spät mit dem Essen angefangen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir haben ziemlich lange auf einen freien Tisch gewartet und haben erst spät mit dem Essen angefangen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p39",
+      "german": "Ich warte ewig auf dich.",
+      "zh": "我等你一辈子。",
+      "sentenceDe": "Ich warte ewig auf dich.",
+      "sentenceZh": "我等你一辈子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p40",
+      "german": "Ich warte schon seit 50 Minuten auf dem Bus. Und der kommt noch nicht.",
+      "zh": "我已经等了50分钟公交车了，车子还不来。",
+      "sentenceDe": "Ich warte schon seit 50 Minuten auf dem Bus. Und der kommt noch nicht.",
+      "sentenceZh": "我已经等了50分钟公交车了，车子还不来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p41",
+      "german": "Ich fange erst 9.30 mit der Arbeit an.",
+      "zh": "我九点半才开始上班。",
+      "sentenceDe": "Ich fange erst 9.30 mit der Arbeit an.",
+      "sentenceZh": "我九点半才开始上班。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p42",
+      "german": "Sie fangen mit einem glücklichen Leben von vorn an.",
+      "zh": "他们从头开始过上了幸福的生活。",
+      "sentenceDe": "Sie fangen mit einem glücklichen Leben von vorn an.",
+      "sentenceZh": "他们从头开始过上了幸福的生活。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p43",
+      "german": "Aber es hat sich gelohnt!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aber es hat sich gelohnt!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p44",
+      "german": "etwas lohnt sich",
+      "zh": "某事是值得的",
+      "sentenceDe": "etwas lohnt sich",
+      "sentenceZh": "某事是值得的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p45",
+      "german": "Die Mühe, die man sich beim Deutschlernen gibt, lohnt sich am Ende.",
+      "zh": "花在德语学习上的辛苦最后都会是值得的。",
+      "sentenceDe": "Die Mühe, die man sich beim Deutschlernen gibt, lohnt sich am Ende.",
+      "sentenceZh": "花在德语学习上的辛苦最后都会是值得的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p46",
+      "german": "Das Essen, der Service, einfach alles war prima. Wir freuen uns schon auf das nächste Mal!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Essen, der Service, einfach alles war prima. Wir freuen uns schon auf das nächste Mal!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p47",
+      "german": "Ich freue mich schon auf dich und die anderen Freunde dort.",
+      "zh": "我已经开始期待跟你还有其他朋友见面了呢。",
+      "sentenceDe": "Ich freue mich schon auf dich und die anderen Freunde dort.",
+      "sentenceZh": "我已经开始期待跟你还有其他朋友见面了呢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p48",
+      "german": "sich auf das nächste Mal freuen",
+      "zh": "期待下一次",
+      "sentenceDe": "sich auf das nächste Mal freuen",
+      "sentenceZh": "期待下一次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p49",
+      "german": "Ich war das erste Mal hier, aber ich habe mich sehr schnell an die Dunkelheit gewöhnt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich war das erste Mal hier, aber ich habe mich sehr schnell an die Dunkelheit gewöhnt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p50",
+      "german": "Der aus Norden Kommende kann sich nicht an das Klima von Süden gewöhnen.",
+      "zh": "这个来自北方的人无法适应南方的天气。",
+      "sentenceDe": "Der aus Norden Kommende kann sich nicht an das Klima von Süden gewöhnen.",
+      "sentenceZh": "这个来自北方的人无法适应南方的天气。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p51",
+      "german": "Ich habe mich vorher nicht für Blinde interessiert, heute haben Sie mir die Augen geöffnet. Herzlichen Dank!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe mich vorher nicht für Blinde interessiert, heute haben Sie mir die Augen geöffnet. Herzlichen Dank!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p52",
+      "german": "Er interessiert sich nicht sehr für Fussball.",
+      "zh": "他对足球不太感兴趣。",
+      "sentenceDe": "Er interessiert sich nicht sehr für Fussball.",
+      "sentenceZh": "他对足球不太感兴趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p53",
+      "german": "Mein Bruder hat mich hier zu einem Geburtstagessen eingeladen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Bruder hat mich hier zu einem Geburtstagessen eingeladen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p54",
+      "german": "Ich habe mich wirklich sehr über ihn geärgert, denn er hat mir nicht erzählt, was das hier ist.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe mich wirklich sehr über ihn geärgert, denn er hat mir nicht erzählt, was das hier ist.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p55",
+      "german": "Ich hatte die ganze Zeit Angst vor der Dunkelheit!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich hatte die ganze Zeit Angst vor der Dunkelheit!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p56",
+      "german": "Ich habe mich hier mit alten Schulfreunden getroffen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe mich hier mit alten Schulfreunden getroffen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p57",
+      "german": "sich mit jm. treffen",
+      "zh": "和朋友见面",
+      "sentenceDe": "sich mit jm. treffen",
+      "sentenceZh": "和朋友见面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p58",
+      "german": "Am Anfang habe ich mein Weinglas umgeschüttet, direkt auf meinen Salatteller.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Am Anfang habe ich mein Weinglas umgeschüttet, direkt auf meinen Salatteller.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p59",
+      "german": "umschütten",
+      "zh": "打翻，把 … 倒进 …",
+      "sentenceDe": "umschütten",
+      "sentenceZh": "打翻，把 … 倒进 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p60",
+      "german": "Milch ins Glas umschütten",
+      "zh": "把牛奶倒进玻璃杯里",
+      "sentenceDe": "Milch ins Glas umschütten",
+      "sentenceZh": "把牛奶倒进玻璃杯里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-4-p61",
+      "german": "Zum Glück hat uns der Kellner beim Essen geholfen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zum Glück hat uns der Kellner beim Essen geholfen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

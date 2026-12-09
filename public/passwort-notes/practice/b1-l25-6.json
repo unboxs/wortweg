@@ -1,0 +1,638 @@
+{
+  "lessonId": "b1-l25-6",
+  "unitId": "pd-b1-l25-6",
+  "items": [
+    {
+      "id": "pd-b1-l25-6-v1",
+      "german": "die Rede",
+      "zh": "谈论的是 …",
+      "sentenceDe": "die Rede",
+      "sentenceZh": "谈论的是 …",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-6-p1",
+      "german": "Entlang des Rheins sind im Lauf der Jahre viele, viele Geschichte entstanden.",
+      "zh": "在流逝的岁月里莱茵河沿岸诞生了很多很多故事。",
+      "sentenceDe": "Entlang des Rheins sind im Lauf der Jahre viele, viele Geschichte entstanden.",
+      "sentenceZh": "在流逝的岁月里莱茵河沿岸诞生了很多很多故事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p2",
+      "german": "die Straße entlang od. der Straße entlang",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die Straße entlang od. der Straße entlang",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p3",
+      "german": "im Lauf der Jahre",
+      "zh": "在过去的日子里",
+      "sentenceDe": "im Lauf der Jahre",
+      "sentenceZh": "在过去的日子里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p4",
+      "german": "entstehen",
+      "zh": "产生",
+      "sentenceDe": "entstehen",
+      "sentenceZh": "产生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p5",
+      "german": "Da ist die Rede von liebenden und treuen Frauen, aber auch von gefährlichen, Männer mordenden.",
+      "zh": "在这些故事中，既有对爱情忠贞不渝的女性，也有非常危险想要夺取男性生命的害人精。",
+      "sentenceDe": "Da ist die Rede von liebenden und treuen Frauen, aber auch von gefährlichen, Männer mordenden.",
+      "sentenceZh": "在这些故事中，既有对爱情忠贞不渝的女性，也有非常危险想要夺取男性生命的害人精。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p6",
+      "german": "liebend",
+      "zh": "爱着的",
+      "sentenceDe": "liebend",
+      "sentenceZh": "爱着的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p7",
+      "german": "mordend",
+      "zh": "谋杀的",
+      "sentenceDe": "mordend",
+      "sentenceZh": "谋杀的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p8",
+      "german": "Da kann man von mutigen Helden lesen, von kämpfenden Männern und klugen Jungen.",
+      "zh": "在故事中人们还可以读到勇敢的英雄，善战的猛士，以及聪明的男孩的故事。",
+      "sentenceDe": "Da kann man von mutigen Helden lesen, von kämpfenden Männern und klugen Jungen.",
+      "sentenceZh": "在故事中人们还可以读到勇敢的英雄，善战的猛士，以及聪明的男孩的故事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p9",
+      "german": "mutig",
+      "zh": "勇敢的",
+      "sentenceDe": "mutig",
+      "sentenceZh": "勇敢的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p10",
+      "german": "kämpfend",
+      "zh": "正在斗争着的",
+      "sentenceDe": "kämpfend",
+      "sentenceZh": "正在斗争着的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p11",
+      "german": "In den Tiefen des Rheins ist ein Schatz versteckt und die Rheintöchter müssen darauf aufpassen.",
+      "zh": "传说在莱茵河的深处埋藏着保藏，而莱茵河的女儿们则担负着看护宝藏的使命。",
+      "sentenceDe": "In den Tiefen des Rheins ist ein Schatz versteckt und die Rheintöchter müssen darauf aufpassen.",
+      "sentenceZh": "传说在莱茵河的深处埋藏着保藏，而莱茵河的女儿们则担负着看护宝藏的使命。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p12",
+      "german": "versteckt",
+      "zh": "已被藏着的",
+      "sentenceDe": "versteckt",
+      "sentenceZh": "已被藏着的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p13",
+      "german": "auf die Kinder aufpassen",
+      "zh": "看护小孩",
+      "sentenceDe": "auf die Kinder aufpassen",
+      "sentenceZh": "看护小孩",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p14",
+      "german": "auf die Tasche aufpassen",
+      "zh": "看这包",
+      "sentenceDe": "auf die Tasche aufpassen",
+      "sentenceZh": "看这包",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p15",
+      "german": "Sie haben die Stadt Andernach vor angreifenden Feinden gerettet.",
+      "zh": "因为他们从来袭的敌人手中救出了整座城市。",
+      "sentenceDe": "Sie haben die Stadt Andernach vor angreifenden Feinden gerettet.",
+      "sentenceZh": "因为他们从来袭的敌人手中救出了整座城市。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p16",
+      "german": "retten",
+      "zh": "救",
+      "sentenceDe": "retten",
+      "sentenceZh": "救",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p17",
+      "german": "jn aus Not retten",
+      "zh": "救某人于困境",
+      "sentenceDe": "jn aus Not retten",
+      "sentenceZh": "救某人于困境",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p18",
+      "german": "jn vor jm retten",
+      "zh": "从某人手里救出某人",
+      "sentenceDe": "jn vor jm retten",
+      "sentenceZh": "从某人手里救出某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p19",
+      "german": "angreifend",
+      "zh": "进攻的，来袭的",
+      "sentenceDe": "angreifend",
+      "sentenceZh": "进攻的，来袭的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p20",
+      "german": "Konnten zwei Jungen wirklich allein die Stadt vor einer so großen Menge fremder Soldaten retten?",
+      "zh": "单凭这两个年轻人的一己之力，真的可以在这么多敌军士兵面前救下整座城市吗？",
+      "sentenceDe": "Konnten zwei Jungen wirklich allein die Stadt vor einer so großen Menge fremder Soldaten retten?",
+      "sentenceZh": "单凭这两个年轻人的一己之力，真的可以在这么多敌军士兵面前救下整座城市吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p21",
+      "german": "allein",
+      "zh": "单独，独自",
+      "sentenceDe": "allein",
+      "sentenceZh": "单独，独自",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p22",
+      "german": "eine große Menge",
+      "zh": "大量的",
+      "sentenceDe": "eine große Menge",
+      "sentenceZh": "大量的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p23",
+      "german": "Als die Feinde durch das Stadttor kommen wollten, ließen die beiden Jungen hunderte von Bienen fliegen.",
+      "zh": "当敌人想要从城门进入城市的时候，这两个年轻人引来了数以百计的蜜蜂。",
+      "sentenceDe": "Als die Feinde durch das Stadttor kommen wollten, ließen die beiden Jungen hunderte von Bienen fliegen.",
+      "sentenceZh": "当敌人想要从城门进入城市的时候，这两个年轻人引来了数以百计的蜜蜂。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p24",
+      "german": "Die Bienen stachen und verletzten die Feinde so sehr, dass sie nur noch fliehen konnten.",
+      "zh": "蜜蜂蛰那些士兵，进攻那些士兵，以至于他们只能落荒而逃。",
+      "sentenceDe": "Die Bienen stachen und verletzten die Feinde so sehr, dass sie nur noch fliehen konnten.",
+      "sentenceZh": "蜜蜂蛰那些士兵，进攻那些士兵，以至于他们只能落荒而逃。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p25",
+      "german": "verletzen",
+      "zh": "伤害",
+      "sentenceDe": "verletzen",
+      "sentenceZh": "伤害",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p26",
+      "german": "so … dass",
+      "zh": "如此 ... 以至于",
+      "sentenceDe": "so … dass",
+      "sentenceZh": "如此 ... 以至于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p27",
+      "german": "Fliehen wollten auch die sieben Schwestern, die auf Schloss Schönburg lebten.",
+      "zh": "生活在 Schönburg 城堡的七个姐妹也想要逃跑。",
+      "sentenceDe": "Fliehen wollten auch die sieben Schwestern, die auf Schloss Schönburg lebten.",
+      "sentenceZh": "生活在 Schönburg 城堡的七个姐妹也想要逃跑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p28",
+      "german": "Viele junge Männer, die reichsten und besten des Landes, wollten die wunderschönen Schwestern heiraten.",
+      "zh": "这个国家很多最有钱最优秀的男性青年都想要娶这些貌若天仙的姐妹为妻。",
+      "sentenceDe": "Viele junge Männer, die reichsten und besten des Landes, wollten die wunderschönen Schwestern heiraten.",
+      "sentenceZh": "这个国家很多最有钱最优秀的男性青年都想要娶这些貌若天仙的姐妹为妻。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p29",
+      "german": "heiraten",
+      "zh": "娶；嫁",
+      "sentenceDe": "heiraten",
+      "sentenceZh": "娶；嫁",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p30",
+      "german": "Sie aber schenkten keinem ihr Herz und dachten gar nicht daran zu heiraten.",
+      "zh": "可是七姐妹从来不将真心交给任何人，也从来没有想过要结婚。",
+      "sentenceDe": "Sie aber schenkten keinem ihr Herz und dachten gar nicht daran zu heiraten.",
+      "sentenceZh": "可是七姐妹从来不将真心交给任何人，也从来没有想过要结婚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p31",
+      "german": "Eines Tages warteten wieder sieben Männer im Schloss darauf, dass Ja-Wort der Schwestern zu bekommen.",
+      "zh": "一天又有七位男士来到城堡，向七姐妹求婚。",
+      "sentenceDe": "Eines Tages warteten wieder sieben Männer im Schloss darauf, dass Ja-Wort der Schwestern zu bekommen.",
+      "sentenceZh": "一天又有七位男士来到城堡，向七姐妹求婚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p32",
+      "german": "eines Tages",
+      "zh": "某一天",
+      "sentenceDe": "eines Tages",
+      "sentenceZh": "某一天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p33",
+      "german": "Ja-Wort",
+      "zh": "我愿意的答复",
+      "sentenceDe": "Ja-Wort",
+      "sentenceZh": "我愿意的答复",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p34",
+      "german": "Die Schwestern aber lachten nur über die wartenden Männer und versuchten in einem Boot zu fliehen.",
+      "zh": "可是七姐妹只是嘲笑这些等候的男士，并试图乘坐小船逃走。",
+      "sentenceDe": "Die Schwestern aber lachten nur über die wartenden Männer und versuchten in einem Boot zu fliehen.",
+      "sentenceZh": "可是七姐妹只是嘲笑这些等候的男士，并试图乘坐小船逃走。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p35",
+      "german": "wartend",
+      "zh": "正在等待的",
+      "sentenceDe": "wartend",
+      "sentenceZh": "正在等待的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p36",
+      "german": "Als sie mit ihrem Boot mitten auf dem Wasser waren, wurden sie in sieben große Felssteine verwandelt.",
+      "zh": "当她们驾驶的小船来到河水中央的时候，她们被变成了七座巨大的岩石。",
+      "sentenceDe": "Als sie mit ihrem Boot mitten auf dem Wasser waren, wurden sie in sieben große Felssteine verwandelt.",
+      "sentenceZh": "当她们驾驶的小船来到河水中央的时候，她们被变成了七座巨大的岩石。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p37",
+      "german": "mitten",
+      "zh": "在中央",
+      "sentenceDe": "mitten",
+      "sentenceZh": "在中央",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p38",
+      "german": "verwandeln",
+      "zh": "把 ... 变成",
+      "sentenceDe": "verwandeln",
+      "sentenceZh": "把 ... 变成",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p39",
+      "german": "Das war die Strafe für ihre Hartherzigkeit.",
+      "zh": "这是对她们铁石心肠的惩罚。",
+      "sentenceDe": "Das war die Strafe für ihre Hartherzigkeit.",
+      "sentenceZh": "这是对她们铁石心肠的惩罚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p40",
+      "german": "hart",
+      "zh": "硬的",
+      "sentenceDe": "hart",
+      "sentenceZh": "硬的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p41",
+      "german": "Mehr Glück mit der Liebe hatte der Ritter Roland.",
+      "zh": "在爱情里骑士 Roland 原本很幸福。",
+      "sentenceDe": "Mehr Glück mit der Liebe hatte der Ritter Roland.",
+      "sentenceZh": "在爱情里骑士 Roland 原本很幸福。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p42",
+      "german": "Glück haben",
+      "zh": "走好运",
+      "sentenceDe": "Glück haben",
+      "sentenceZh": "走好运",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p43",
+      "german": "Hidegund versprach auf ihn zu warten. Hidegund",
+      "zh": "承诺会等他。",
+      "sentenceDe": "Hidegund versprach auf ihn zu warten. Hidegund",
+      "sentenceZh": "承诺会等他。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p44",
+      "german": "versprechen",
+      "zh": "承诺",
+      "sentenceDe": "versprechen",
+      "sentenceZh": "承诺",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p45",
+      "german": "Doch eines Tages bekam sie die schreckliche Nachricht, dass ihr geliebter Roland in Spanien gestorben war.",
+      "zh": "但是有一天她却得到了可怕的消息，她深爱的 Roland 在西班牙牺牲了。",
+      "sentenceDe": "Doch eines Tages bekam sie die schreckliche Nachricht, dass ihr geliebter Roland in Spanien gestorben war.",
+      "sentenceZh": "但是有一天她却得到了可怕的消息，她深爱的 Roland 在西班牙牺牲了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p46",
+      "german": "geliebt",
+      "zh": "被爱的",
+      "sentenceDe": "geliebt",
+      "sentenceZh": "被爱的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p47",
+      "german": "Unglücklich und ohne Lust weiterzuleben ging Hidegund in ein Kloster auf einer Insel im Rhein und führte ab da ein religöses Leben.",
+      "zh": "痛苦不堪的 Hidegund 万念俱灰，于是她便来到莱茵河上一个岛屿的修道院中，从此在那里出家修行。",
+      "sentenceDe": "Unglücklich und ohne Lust weiterzuleben ging Hidegund in ein Kloster auf einer Insel im Rhein und führte ab da ein religöses Leben.",
+      "sentenceZh": "痛苦不堪的 Hidegund 万念俱灰，于是她便来到莱茵河上一个岛屿的修道院中，从此在那里出家修行。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p48",
+      "german": "weiterzuleben",
+      "zh": "不定式做定语",
+      "sentenceDe": "weiterzuleben",
+      "sentenceZh": "不定式做定语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p49",
+      "german": "ein Leben führen",
+      "zh": "生活",
+      "sentenceDe": "ein Leben führen",
+      "sentenceZh": "生活",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p50",
+      "german": "ein glückliches Leben führen",
+      "zh": "过着幸福的生活",
+      "sentenceDe": "ein glückliches Leben führen",
+      "sentenceZh": "过着幸福的生活",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p51",
+      "german": "ein religöses Leben führen",
+      "zh": "过宗教生活，出家",
+      "sentenceDe": "ein religöses Leben führen",
+      "sentenceZh": "过宗教生活，出家",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p52",
+      "german": "ab da",
+      "zh": "从那时起",
+      "sentenceDe": "ab da",
+      "sentenceZh": "从那时起",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p53",
+      "german": "Da musste er dann erfahren, dass er seine Geliebte nicht mehr heiraten konnte.",
+      "zh": "回来之后却得知，自己无法和心爱的女人结婚。",
+      "sentenceDe": "Da musste er dann erfahren, dass er seine Geliebte nicht mehr heiraten konnte.",
+      "sentenceZh": "回来之后却得知，自己无法和心爱的女人结婚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p54",
+      "german": "Das ist die singende junge Frau, die auf dem Berg sitzt und sich das goldene Haar kämmt.",
+      "zh": "这个故事讲述的是在山崖上一边梳着金发一边歌唱的年轻女孩。",
+      "sentenceDe": "Das ist die singende junge Frau, die auf dem Berg sitzt und sich das goldene Haar kämmt.",
+      "sentenceZh": "这个故事讲述的是在山崖上一边梳着金发一边歌唱的年轻女孩。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p55",
+      "german": "singend",
+      "zh": "歌唱着的",
+      "sentenceDe": "singend",
+      "sentenceZh": "歌唱着的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p56",
+      "german": "Man sagt, die vorbeifahrenden Schiffer sind so fasziniert von Loreleis Schönheit und Gesang, dass sie nicht auf das gefährliche Wasser achten und deshalb mit ihren Booten untergehen und sterben.",
+      "zh": "据说驾驶小船从这里经过的人们都会被罗蕾莱的美貌和歌声所吸引，以至于他们忘记注意危险的河面，从而和船一起沉入水中死去。",
+      "sentenceDe": "Man sagt, die vorbeifahrenden Schiffer sind so fasziniert von Loreleis Schönheit und Gesang, dass sie nicht auf das gefährliche Wasser achten und deshalb mit ihren Booten untergehen und sterben.",
+      "sentenceZh": "据说驾驶小船从这里经过的人们都会被罗蕾莱的美貌和歌声所吸引，以至于他们忘记注意危险的河面，从而和船一起沉入水中死去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p57",
+      "german": "vorbeifahrend",
+      "zh": "驶过的",
+      "sentenceDe": "vorbeifahrend",
+      "sentenceZh": "驶过的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p58",
+      "german": "fasziniert",
+      "zh": "被迷住的",
+      "sentenceDe": "fasziniert",
+      "sentenceZh": "被迷住的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p59",
+      "german": "Die singende Frau kämmt sich das goldene Haar. (现在时)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die singende Frau kämmt sich das goldene Haar. (现在时)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p60",
+      "german": "Die singende Frau kämmte sich das goldene Haar. (过去时)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die singende Frau kämmte sich das goldene Haar. (过去时)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p61",
+      "german": "Der Mann, der auf den Bus wartet, liest ein Buch.",
+      "zh": "那位正在等公共汽车的先生正在看一本书。",
+      "sentenceDe": "Der Mann, der auf den Bus wartet, liest ein Buch.",
+      "sentenceZh": "那位正在等公共汽车的先生正在看一本书。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p62",
+      "german": "Die Mutter, die sich um die Kinder kümmert, hat keine Zeit für die Arbeit.",
+      "zh": "那位要照顾孩子的母亲没有时间工作了。",
+      "sentenceDe": "Die Mutter, die sich um die Kinder kümmert, hat keine Zeit für die Arbeit.",
+      "sentenceZh": "那位要照顾孩子的母亲没有时间工作了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p63",
+      "german": "Die Chinesen, die seit Jahren im Ausland leben, vermissen ihre Heimat.",
+      "zh": "那些多年以来居住在国外的中国人想念他们的家乡。",
+      "sentenceDe": "Die Chinesen, die seit Jahren im Ausland leben, vermissen ihre Heimat.",
+      "sentenceZh": "那些多年以来居住在国外的中国人想念他们的家乡。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p64",
+      "german": "verwandelte Frauen",
+      "zh": "被变了形的女士们（女士不是自己变形，而是被别人变形）",
+      "sentenceDe": "verwandelte Frauen",
+      "sentenceZh": "被变了形的女士们（女士不是自己变形，而是被别人变形）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p65",
+      "german": "ein versteckter Schatz",
+      "zh": "被藏起来的宝藏（宝藏不会自己藏自己，是被别人藏起来的）",
+      "sentenceDe": "ein versteckter Schatz",
+      "sentenceZh": "被藏起来的宝藏（宝藏不会自己藏自己，是被别人藏起来的）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p66",
+      "german": "eine liebende Frau",
+      "zh": "（笔记短语）",
+      "sentenceDe": "eine liebende Frau",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p67",
+      "german": "ein geliebter Ritter",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ein geliebter Ritter",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p68",
+      "german": "versunkene Boote",
+      "zh": "已经沉没的小船",
+      "sentenceDe": "versunkene Boote",
+      "sentenceZh": "已经沉没的小船",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p69",
+      "german": "versinken",
+      "zh": "状态发生改变，构成完成时用助动词 sein，并不是被动态",
+      "sentenceDe": "versinken",
+      "sentenceZh": "状态发生改变，构成完成时用助动词 sein，并不是被动态",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p70",
+      "german": "der abgefahrene Zug",
+      "zh": "已经出发的火车",
+      "sentenceDe": "der abgefahrene Zug",
+      "sentenceZh": "已经出发的火车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p71",
+      "german": "abfahren",
+      "zh": "状态发生改变，构成完成时用助动词 sein",
+      "sentenceDe": "abfahren",
+      "sentenceZh": "状态发生改变，构成完成时用助动词 sein",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p72",
+      "german": "Achtung!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Achtung!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p73",
+      "german": "leben",
+      "zh": "的第一分词可以做定语 z.B. die seit Jahren im Ausland lebenden Chinesen",
+      "sentenceDe": "leben",
+      "sentenceZh": "的第一分词可以做定语 z.B. die seit Jahren im Ausland lebenden Chinesen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p74",
+      "german": "Das Partizip Perfekt hat meistens passive Bedeutung. (bei transitiven Verben)",
+      "zh": "及物动词的第二分词有被动含义",
+      "sentenceDe": "Das Partizip Perfekt hat meistens passive Bedeutung. (bei transitiven Verben)",
+      "sentenceZh": "及物动词的第二分词有被动含义",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p75",
+      "german": "Etwas ist vor einer anderen Sache passiert.",
+      "zh": "第二分词表达先时性。",
+      "sentenceDe": "Etwas ist vor einer anderen Sache passiert.",
+      "sentenceZh": "第二分词表达先时性。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p76",
+      "german": "Der Computer, der repariert worden ist, funktioniert wieder.",
+      "zh": "那台已经被修过的电脑，又可以用了。",
+      "sentenceDe": "Der Computer, der repariert worden ist, funktioniert wieder.",
+      "sentenceZh": "那台已经被修过的电脑，又可以用了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p77",
+      "german": "Die Tierarten, die ausgestorben sind, findet man nicht mehr auf der Erde.",
+      "zh": "那些已经灭绝的物种，在地球上再也找不到了。",
+      "sentenceDe": "Die Tierarten, die ausgestorben sind, findet man nicht mehr auf der Erde.",
+      "sentenceZh": "那些已经灭绝的物种，在地球上再也找不到了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-6-p78",
+      "german": "Der Aufsatz, der mehrmals korrigiert worden ist, ist viel besser.",
+      "zh": "那篇经过多次修改的作文，现在好多了。",
+      "sentenceDe": "Der Aufsatz, der mehrmals korrigiert worden ist, ist viel besser.",
+      "sentenceZh": "那篇经过多次修改的作文，现在好多了。",
+      "pos": "phrase"
+    }
+  ]
+}

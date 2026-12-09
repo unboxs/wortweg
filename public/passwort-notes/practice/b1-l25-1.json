@@ -1,0 +1,445 @@
+{
+  "lessonId": "b1-l25-1",
+  "unitId": "pd-b1-l25-1",
+  "items": [
+    {
+      "id": "pd-b1-l25-1-v1",
+      "german": "das Freizeitvergnügen",
+      "zh": "业余消遣，休闲娱乐",
+      "sentenceDe": "das Freizeitvergnügen",
+      "sentenceZh": "业余消遣，休闲娱乐",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v2",
+      "german": "die Chemikalie",
+      "zh": "化学药品",
+      "sentenceDe": "die Chemikalie",
+      "sentenceZh": "化学药品",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v3",
+      "german": "die Wasserleitung",
+      "zh": "自来水管",
+      "sentenceDe": "die Wasserleitung",
+      "sentenceZh": "自来水管",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v4",
+      "german": "die Leitung",
+      "zh": "管道",
+      "sentenceDe": "die Leitung",
+      "sentenceZh": "管道",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v5",
+      "german": "die Pyhsik",
+      "zh": "物理",
+      "sentenceDe": "die Pyhsik",
+      "sentenceZh": "物理",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v6",
+      "german": "die Wasserkraft",
+      "zh": "水力",
+      "sentenceDe": "die Wasserkraft",
+      "sentenceZh": "水力",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v7",
+      "german": "die Kraft",
+      "zh": "力量",
+      "sentenceDe": "die Kraft",
+      "sentenceZh": "力量",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v8",
+      "german": "Energie gewinnen",
+      "zh": "获取能量",
+      "sentenceDe": "Energie gewinnen",
+      "sentenceZh": "获取能量"
+    },
+    {
+      "id": "pd-b1-l25-1-v9",
+      "german": "der Tropfen",
+      "zh": "水滴，滴",
+      "sentenceDe": "der Tropfen",
+      "sentenceZh": "水滴，滴",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v10",
+      "german": "die Reinheit",
+      "zh": "纯净，干净",
+      "sentenceDe": "die Reinheit",
+      "sentenceZh": "纯净，干净",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v11",
+      "german": "die Gewalt",
+      "zh": "威力，力量",
+      "sentenceDe": "die Gewalt",
+      "sentenceZh": "威力，力量",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v12",
+      "german": "die Kraft",
+      "zh": "力气，力量",
+      "sentenceDe": "die Kraft",
+      "sentenceZh": "力气，力量",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v13",
+      "german": "die Gewalt",
+      "zh": "(贬义) 暴力",
+      "sentenceDe": "die Gewalt",
+      "sentenceZh": "(贬义) 暴力",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v14",
+      "german": "das Hochwasser",
+      "zh": "洪水",
+      "sentenceDe": "das Hochwasser",
+      "sentenceZh": "洪水",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-v15",
+      "german": "die Trockenheit",
+      "zh": "干旱",
+      "sentenceDe": "die Trockenheit",
+      "sentenceZh": "干旱",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-1-p1",
+      "german": "verbinden",
+      "zh": "连结，连接 Der Rhein verbindet sechs europäische Länder. 莱茵河连接了六个欧洲国家。",
+      "sentenceDe": "verbinden",
+      "sentenceZh": "连结，连接 Der Rhein verbindet sechs europäische Länder. 莱茵河连接了六个欧洲国家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p2",
+      "german": "A mit B verbinden",
+      "zh": "将 A 和 B 连接起来。",
+      "sentenceDe": "A mit B verbinden",
+      "sentenceZh": "将 A 和 B 连接起来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p3",
+      "german": "verband, hat verbunden",
+      "zh": "动词变位",
+      "sentenceDe": "verband, hat verbunden",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p4",
+      "german": "sonstig",
+      "zh": "其余的，另外的 Ich möchte über mein Land, über meine Familie und über Sonstiges sprechen. 我想谈谈关于我的国家，我的家庭还有其他一些事情。",
+      "sentenceDe": "sonstig",
+      "sentenceZh": "其余的，另外的 Ich möchte über mein Land, über meine Familie und über Sonstiges sprechen. 我想谈谈关于我的国家，我的家庭还有其他一些事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p5",
+      "german": "ander",
+      "zh": "近义词",
+      "sentenceDe": "ander",
+      "sentenceZh": "近义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p6",
+      "german": "weniger … als …",
+      "zh": "比什么少",
+      "sentenceDe": "weniger … als …",
+      "sentenceZh": "比什么少",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p7",
+      "german": "fließen",
+      "zh": "流动，流入",
+      "sentenceDe": "fließen",
+      "sentenceZh": "流动，流入",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p8",
+      "german": "stinken",
+      "zh": "散发臭味 Deshalb stinkt das Wasser nicht mehr so. 所以水也就不再发出臭味了。",
+      "sentenceDe": "stinken",
+      "sentenceZh": "散发臭味 Deshalb stinkt das Wasser nicht mehr so. 所以水也就不再发出臭味了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p9",
+      "german": "Du stinkst.",
+      "zh": "你好臭。",
+      "sentenceDe": "Du stinkst.",
+      "sentenceZh": "你好臭。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p10",
+      "german": "stinkender Tofu",
+      "zh": "臭豆腐",
+      "sentenceDe": "stinkender Tofu",
+      "sentenceZh": "臭豆腐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p11",
+      "german": "stank, hat gestunken",
+      "zh": "动词变位",
+      "sentenceDe": "stank, hat gestunken",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p12",
+      "german": "physikalisch",
+      "zh": "物理 (学) 的 Aus physikalischen Gründen schwimmt ein Schiff auf dem Wasser. 出于物理理由，一艘船可以漂浮在水上。",
+      "sentenceDe": "physikalisch",
+      "sentenceZh": "物理 (学) 的 Aus physikalischen Gründen schwimmt ein Schiff auf dem Wasser. 出于物理理由，一艘船可以漂浮在水上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p13",
+      "german": "aus … Gründen",
+      "zh": "出于什么理由",
+      "sentenceDe": "aus … Gründen",
+      "sentenceZh": "出于什么理由",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p14",
+      "german": "ein Tropfen",
+      "zh": "+ 名词，一滴 …",
+      "sentenceDe": "ein Tropfen",
+      "sentenceZh": "+ 名词，一滴 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p15",
+      "german": "rein",
+      "zh": "纯净的，洁净的",
+      "sentenceDe": "rein",
+      "sentenceZh": "纯净的，洁净的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p16",
+      "german": "über die Ufer treten",
+      "zh": "漫过岸堤",
+      "sentenceDe": "über die Ufer treten",
+      "sentenceZh": "漫过岸堤",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p17",
+      "german": "trocken",
+      "zh": "干的",
+      "sentenceDe": "trocken",
+      "sentenceZh": "干的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p18",
+      "german": "ein Gespräch führen",
+      "zh": "进行 Ich möchte mit Ihnen ein Gespräch führen. 我想跟您谈一下。",
+      "sentenceDe": "ein Gespräch führen",
+      "sentenceZh": "进行 Ich möchte mit Ihnen ein Gespräch führen. 我想跟您谈一下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p19",
+      "german": "ein Gespräch machen/haben",
+      "zh": "其他搭配",
+      "sentenceDe": "ein Gespräch machen/haben",
+      "sentenceZh": "其他搭配",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p20",
+      "german": "dar/stellen (此处为)",
+      "zh": "形成 Welche Gefahren kann Wasser darstellen? 水到底会造成哪些危险呢？",
+      "sentenceDe": "dar/stellen (此处为)",
+      "sentenceZh": "形成 Welche Gefahren kann Wasser darstellen? 水到底会造成哪些危险呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p21",
+      "german": "Ich habe eine sichere Stelle als Verkäuferin in der Galeria Kaufhof, nette Kolleginnen und gute Arbeitszeiten.",
+      "zh": "我在 Galeria 商场做营业员，工作十分有保障，同事们都非常的好，工作时间也很棒。",
+      "sentenceDe": "Ich habe eine sichere Stelle als Verkäuferin in der Galeria Kaufhof, nette Kolleginnen und gute Arbeitszeiten.",
+      "sentenceZh": "我在 Galeria 商场做营业员，工作十分有保障，同事们都非常的好，工作时间也很棒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p22",
+      "german": "eine sichere Stelle",
+      "zh": "一个非常有保障的职位",
+      "sentenceDe": "eine sichere Stelle",
+      "sentenceZh": "一个非常有保障的职位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p23",
+      "german": "Da ich nur halbtags arbeite, habe ich nachmittags frei und Zeit für mein größtes Hobby: Rudern.",
+      "zh": "因为我只是工作半天，所以我下午总是有空还有时间来进行我最大的兴趣：划船。",
+      "sentenceDe": "Da ich nur halbtags arbeite, habe ich nachmittags frei und Zeit für mein größtes Hobby: Rudern.",
+      "sentenceZh": "因为我只是工作半天，所以我下午总是有空还有时间来进行我最大的兴趣：划船。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p24",
+      "german": "Rudern",
+      "zh": "划一人乘坐的小船",
+      "sentenceDe": "Rudern",
+      "sentenceZh": "划一人乘坐的小船",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p25",
+      "german": "Seit 200 Jahren sitze ich nun auf diesem Felsen am Rhein und schaue hinunter ins Wasser.",
+      "zh": "这200年来我就一直坐在莱茵河边的悬崖上向下望着水面。",
+      "sentenceDe": "Seit 200 Jahren sitze ich nun auf diesem Felsen am Rhein und schaue hinunter ins Wasser.",
+      "sentenceZh": "这200年来我就一直坐在莱茵河边的悬崖上向下望着水面。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p26",
+      "german": "Felsen",
+      "zh": "悬崖",
+      "sentenceDe": "Felsen",
+      "sentenceZh": "悬崖",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p27",
+      "german": "Wasser ist sowieso mein Element.",
+      "zh": "我的生命中真的是不能缺水。",
+      "sentenceDe": "Wasser ist sowieso mein Element.",
+      "sentenceZh": "我的生命中真的是不能缺水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p28",
+      "german": "mein Element",
+      "zh": "我的元素",
+      "sentenceDe": "mein Element",
+      "sentenceZh": "我的元素",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p29",
+      "german": "Zuerst als Schiffjunge, dann als Matrose und später als Kapitän auf den Rhein.",
+      "zh": "一开始只是船上打打杂的见习水手，然后成了水手，到最后成为莱茵河上的船长。",
+      "sentenceDe": "Zuerst als Schiffjunge, dann als Matrose und später als Kapitän auf den Rhein.",
+      "sentenceZh": "一开始只是船上打打杂的见习水手，然后成了水手，到最后成为莱茵河上的船长。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p30",
+      "german": "Schiffjunge",
+      "zh": "见习水手",
+      "sentenceDe": "Schiffjunge",
+      "sentenceZh": "见习水手",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p31",
+      "german": "Matrose",
+      "zh": "水手，海员",
+      "sentenceDe": "Matrose",
+      "sentenceZh": "水手，海员",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p32",
+      "german": "Kapitän",
+      "zh": "船长",
+      "sentenceDe": "Kapitän",
+      "sentenceZh": "船长",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p33",
+      "german": "Leider habe ich nicht gezählt, wie oft ich im Leben den Rhein rauf und wieder runter gefahren bin.",
+      "zh": "可惜我们有数过，我这一生在莱茵河来来回回行驶了多少遍。",
+      "sentenceDe": "Leider habe ich nicht gezählt, wie oft ich im Leben den Rhein rauf und wieder runter gefahren bin.",
+      "sentenceZh": "可惜我们有数过，我这一生在莱茵河来来回回行驶了多少遍。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p34",
+      "german": "rauf und runter",
+      "zh": "（笔记短语）",
+      "sentenceDe": "rauf und runter",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p35",
+      "german": "Ich möchte Ihnen einen alten Mann vorstellen, der von Deutschen oft Vater gennat wurde, obwohl er ein echter Europäer ist.",
+      "zh": "我想向您介绍一位老人，虽然这位老人是一位真正的欧洲人，但他却被很多德国人称作为父亲。",
+      "sentenceDe": "Ich möchte Ihnen einen alten Mann vorstellen, der von Deutschen oft Vater gennat wurde, obwohl er ein echter Europäer ist.",
+      "sentenceZh": "我想向您介绍一位老人，虽然这位老人是一位真正的欧洲人，但他却被很多德国人称作为父亲。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p36",
+      "german": "jn. etwas (A) nennen",
+      "zh": "称呼某人",
+      "sentenceDe": "jn. etwas (A) nennen",
+      "sentenceZh": "称呼某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p37",
+      "german": "Er ist der Rhein. Der alte Mann ist der Rhein.",
+      "zh": "对话中的老男人是莱茵河。",
+      "sentenceDe": "Er ist der Rhein. Der alte Mann ist der Rhein.",
+      "sentenceZh": "对话中的老男人是莱茵河。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p38",
+      "german": "Vaterland",
+      "zh": "父亲河",
+      "sentenceDe": "Vaterland",
+      "sentenceZh": "父亲河",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p39",
+      "german": "Erst als der gute alte Vater so verschmutzt war, dass die Fische starben, erst als sein Wasser so oft über die Ufer ging und das Hochwasser viel Schaden verursachte, hat man verstanden, dass man seine Sprache verstehen muss und dass man ihn schützen muss.",
+      "zh": "直到这位年迈的老父亲被人污染的如此的脏，以至于鱼都无法生存。直到他的河水经常漫过岸堤，洪水造成了巨大的损伤，人们才理解我们必须要听得懂这位老父亲的语言，人们才理解，我们必须听得懂这位老父亲的语言，我们也必须去保护他。",
+      "sentenceDe": "Erst als der gute alte Vater so verschmutzt war, dass die Fische starben, erst als sein Wasser so oft über die Ufer ging und das Hochwasser viel Schaden verursachte, hat man verstanden, dass man seine Sprache verstehen muss und dass man ihn schützen muss.",
+      "sentenceZh": "直到这位年迈的老父亲被人污染的如此的脏，以至于鱼都无法生存。直到他的河水经常漫过岸堤，洪水造成了巨大的损伤，人们才理解我们必须要听得懂这位老父亲的语言，人们才理解，我们必须听得懂这位老父亲的语言，我们也必须去保护他。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-1-p40",
+      "german": "erst als, dass …",
+      "zh": "直到 …，才 …",
+      "sentenceDe": "erst als, dass …",
+      "sentenceZh": "直到 …，才 …",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "lessonId": "a1-l2-4",
+  "unitId": "pd-a1-l2-4",
+  "items": [
+    {
+      "id": "pd-a1-l2-4-v1",
+      "german": "der Stadtrand",
+      "zh": "市郊",
+      "sentenceDe": "der Stadtrand",
+      "sentenceZh": "市郊",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-4-v2",
+      "german": "das Kaufhaus",
+      "zh": "百货公司",
+      "sentenceDe": "das Kaufhaus",
+      "sentenceZh": "百货公司",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-4-v3",
+      "german": "alle",
+      "zh": "所有的",
+      "sentenceDe": "alle",
+      "sentenceZh": "所有的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a1-l2-4-v4",
+      "german": "das Wohnhaus",
+      "zh": "住宅楼",
+      "sentenceDe": "das Wohnhaus",
+      "sentenceZh": "住宅楼",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-4-v5",
+      "german": "die Universität",
+      "zh": "大学",
+      "sentenceDe": "die Universität",
+      "sentenceZh": "大学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-4-v6",
+      "german": "die Schule",
+      "zh": "学校",
+      "sentenceDe": "die Schule",
+      "sentenceZh": "学校",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-4-p1",
+      "german": "am Stadtrand",
+      "zh": "在城郊",
+      "sentenceDe": "am Stadtrand",
+      "sentenceZh": "在城郊",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p2",
+      "german": "am = an dem",
+      "zh": "挨着，靠着",
+      "sentenceDe": "am = an dem",
+      "sentenceZh": "挨着，靠着",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p3",
+      "german": "alle",
+      "zh": "也可以作为代词，意为所有的人，所有的事物。alle 只能代替或修饰可数名词。",
+      "sentenceDe": "alle",
+      "sentenceZh": "也可以作为代词，意为所有的人，所有的事物。alle 只能代替或修饰可数名词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p4",
+      "german": "alles",
+      "zh": "所有的一切 Ich verstehe alles.",
+      "sentenceDe": "alles",
+      "sentenceZh": "所有的一切 Ich verstehe alles.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p5",
+      "german": "Wohnhaus = wohn(en) + Haus",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wohnhaus = wohn(en) + Haus",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p6",
+      "german": "Schule",
+      "zh": "中小学；Universität: 综合大学。",
+      "sentenceDe": "Schule",
+      "sentenceZh": "中小学；Universität: 综合大学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p7",
+      "german": "Das ist ein Hafen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist ein Hafen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p8",
+      "german": "Das ist kein Hafen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist kein Hafen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p9",
+      "german": "Das ist ein Theater.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist ein Theater.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p10",
+      "german": "Das ist kein Theater.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist kein Theater.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p11",
+      "german": "Das ist eine Kirche.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist eine Kirche.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p12",
+      "german": "Das ist keine Kirche.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist keine Kirche.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p13",
+      "german": "kein",
+      "zh": "需要根据单词的阴阳中性以及格数发生变化。",
+      "sentenceDe": "kein",
+      "sentenceZh": "需要根据单词的阴阳中性以及格数发生变化。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p14",
+      "german": "Tee, Kaffee",
+      "zh": "不可数名词，如",
+      "sentenceDe": "Tee, Kaffee",
+      "sentenceZh": "不可数名词，如",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p15",
+      "german": "Das sind Häfen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind Häfen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p16",
+      "german": "Das sind keine Häfen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind keine Häfen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p17",
+      "german": "Das sind Autos.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind Autos.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p18",
+      "german": "Das sind keine Autos.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind keine Autos.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p19",
+      "german": "Das sind Kirchen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind Kirchen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p20",
+      "german": "Das sind keine Kirchen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind keine Kirchen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p21",
+      "german": "Das ist der Hafen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist der Hafen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p22",
+      "german": "Das ist nicht der Hafen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist nicht der Hafen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p23",
+      "german": "Das ist das Theater.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist das Theater.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p24",
+      "german": "Das ist nicht das Theater.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist nicht das Theater.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p25",
+      "german": "Das ist die Kirche.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist die Kirche.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p26",
+      "german": "Das ist nicht die Kirche.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist nicht die Kirche.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p27",
+      "german": "Das sind die Häuser.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind die Häuser.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p28",
+      "german": "Das sind nicht die Häuser.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind nicht die Häuser.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p29",
+      "german": "nicht",
+      "zh": "没有词尾变化",
+      "sentenceDe": "nicht",
+      "sentenceZh": "没有词尾变化",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p30",
+      "german": "Ich arbeite.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich arbeite.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p31",
+      "german": "Ich arbeite nicht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich arbeite nicht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p32",
+      "german": "Wir schlafen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir schlafen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p33",
+      "german": "Wir schlafen nicht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir schlafen nicht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p34",
+      "german": "Er lernt Deutsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er lernt Deutsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p35",
+      "german": "Er lernt Deutsch nicht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er lernt Deutsch nicht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p36",
+      "german": "Der Zug ist leer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Zug ist leer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p37",
+      "german": "Der Zug ist nicht leer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Zug ist nicht leer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p38",
+      "german": "Das Eis ist groß.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Eis ist groß.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p39",
+      "german": "Das Eis ist nicht groß.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Eis ist nicht groß.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p40",
+      "german": "Das Rathaus ist alt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Rathaus ist alt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p41",
+      "german": "Das Rathaus ist nicht alt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Rathaus ist nicht alt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p42",
+      "german": "Ich komme aus Frankfurt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich komme aus Frankfurt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p43",
+      "german": "Ich komme nicht aus Frankfurt.",
+      "zh": "(不能说成 Ich komme aus nicht Frankfurt。介词短语不可以随便拆开)",
+      "sentenceDe": "Ich komme nicht aus Frankfurt.",
+      "sentenceZh": "(不能说成 Ich komme aus nicht Frankfurt。介词短语不可以随便拆开)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p44",
+      "german": "Anna wohnt in Köln.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Anna wohnt in Köln.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p45",
+      "german": "Anna wohnt nicht in Köln.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Anna wohnt nicht in Köln.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p46",
+      "german": "Er lernt Deutsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er lernt Deutsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p47",
+      "german": "Er lernt nicht Deutsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er lernt nicht Deutsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p48",
+      "german": "Wir fahren heute nach Berlin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir fahren heute nach Berlin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p49",
+      "german": "Wir fahren nicht heute nach Berlin. / Wir fahren heute nicht nach Berlin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir fahren nicht heute nach Berlin. / Wir fahren heute nicht nach Berlin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p50",
+      "german": "Ich liebe dich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich liebe dich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-4-p51",
+      "german": "Ich liebe dich nicht. / Ich liebe nicht dich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich liebe dich nicht. / Ich liebe nicht dich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

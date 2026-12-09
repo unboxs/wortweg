@@ -11,7 +11,7 @@ import { useGermanVoices, useSpeech } from '../hooks/useSpeech'
 import { PROXY_STATUS_EVENT, armProxyPreview, isMobileSpeechDevice, readProxyStatus, type ProxyStatus } from '../lib/tts'
 import { ELEVEN_VOICES, VOICERSS_VOICES, voiceForSource } from '../../functions/tts-contract.ts'
 import { Modal, SectionTitle } from '../components/ui'
-import { BANK } from '../data/bank'
+import { useWordBank } from '../hooks/useWordBank'
 import type { TtsSource } from '../types'
 
 const VOICE_LABEL: Record<string, string> = {
@@ -58,6 +58,8 @@ function useProxyStatus(): ProxyStatus | null {
 }
 
 export default function Settings() {
+  const { categories: BANK, total: bankTotal, status: bankStatus, error: bankError } = useWordBank()
+
   const settings = useStore((s) => s.settings)
   const setSettings = useStore((s) => s.setSettings)
   const importData = useStore((s) => s.importData)
@@ -386,7 +388,7 @@ export default function Settings() {
             {' '}{settings.cooldownDays} 天 → 蒸馏只留没记住的。面向 B1 和 B2，不闪卡、不逼回忆。
           </p>
           <p>
-            内置词库共 {BANK.reduce((s, c) => s + c.entries.length, 0)} 条、{BANK.length} 个主题：
+            内置词库共 {bankStatus === 'ready' ? bankTotal : '…'} 条、{BANK.length} 个主题：
             A1 {BANK.find((c) => c.id === 'a1')?.entries.length ?? 0}、
             A2 {BANK.find((c) => c.id === 'a2')?.entries.length ?? 0}、
             B1–B2 主题 {BANK.filter((c) => !c.id.startsWith('jc') && c.id !== 'a1' && c.id !== 'a2').reduce((s, c) => s + c.entries.length, 0)}、

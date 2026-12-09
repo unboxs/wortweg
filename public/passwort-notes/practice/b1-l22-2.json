@@ -1,0 +1,446 @@
+{
+  "lessonId": "b1-l22-2",
+  "unitId": "pd-b1-l22-2",
+  "items": [
+    {
+      "id": "pd-b1-l22-2-v1",
+      "german": "entscheidend",
+      "zh": "决定性的",
+      "sentenceDe": "entscheidend",
+      "sentenceZh": "决定性的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l22-2-p1",
+      "german": "Ihr Arzt verschreibt Ihnen medizinische Bäder und eine Klimaveränderung.",
+      "zh": "您的医生为您开出了浴疗的处方，并要求您换一个环境。",
+      "sentenceDe": "Ihr Arzt verschreibt Ihnen medizinische Bäder und eine Klimaveränderung.",
+      "sentenceZh": "您的医生为您开出了浴疗的处方，并要求您换一个环境。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p2",
+      "german": "jm etwas (A) verschreiben",
+      "zh": "给某人开某种药",
+      "sentenceDe": "jm etwas (A) verschreiben",
+      "sentenceZh": "给某人开某种药",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p3",
+      "german": "Sie haben seit Jahren eine starke Allergie. Nichts hilft dagegen. Ihre Freundin rät Ihnen, Akupunktur auszuprobieren.",
+      "zh": "多年来您一直有一种非常厉害的过敏。做什么都没有用。您的朋友建议您试一试针灸。",
+      "sentenceDe": "Sie haben seit Jahren eine starke Allergie. Nichts hilft dagegen. Ihre Freundin rät Ihnen, Akupunktur auszuprobieren.",
+      "sentenceZh": "多年来您一直有一种非常厉害的过敏。做什么都没有用。您的朋友建议您试一试针灸。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p4",
+      "german": "jm etwas (A) raten",
+      "zh": "建议某人某事",
+      "sentenceDe": "jm etwas (A) raten",
+      "sentenceZh": "建议某人某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p5",
+      "german": "Heilbad der Jahrtausend, auch heute noch eine Quelle der Gesundheit, verfügt über alle Einrichtungen der modernen Balneologie.",
+      "zh": "拥有几千年历史的疗养浴场，今天仍然是健康的源泉，在这里你可以找到现代浴疗所有的设备和装置。",
+      "sentenceDe": "Heilbad der Jahrtausend, auch heute noch eine Quelle der Gesundheit, verfügt über alle Einrichtungen der modernen Balneologie.",
+      "sentenceZh": "拥有几千年历史的疗养浴场，今天仍然是健康的源泉，在这里你可以找到现代浴疗所有的设备和装置。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p6",
+      "german": "verfügen über + etwas (A)",
+      "zh": "拥有",
+      "sentenceDe": "verfügen über + etwas (A)",
+      "sentenceZh": "拥有",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p7",
+      "german": "Operationen haben schon vielen Kranken und Verletzten das Leben gerettet oder die Lebensqualität entscheidend verbessert.",
+      "zh": "手术已经挽救了很多病人和伤者的生命，而且也显著的提高了我们的生活质量。",
+      "sentenceDe": "Operationen haben schon vielen Kranken und Verletzten das Leben gerettet oder die Lebensqualität entscheidend verbessert.",
+      "sentenceZh": "手术已经挽救了很多病人和伤者的生命，而且也显著的提高了我们的生活质量。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-v2",
+      "german": "die Krankengymnastik",
+      "zh": "医疗体操",
+      "sentenceDe": "die Krankengymnastik",
+      "sentenceZh": "医疗体操",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v3",
+      "german": "die Pflanze",
+      "zh": "植物",
+      "sentenceDe": "die Pflanze",
+      "sentenceZh": "植物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v4",
+      "german": "natürlich",
+      "zh": "天然的",
+      "sentenceDe": "natürlich",
+      "sentenceZh": "天然的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l22-2-v5",
+      "german": "die Natur",
+      "zh": "自然",
+      "sentenceDe": "die Natur",
+      "sentenceZh": "自然",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v6",
+      "german": "natürlich",
+      "zh": "那当然，理所当然",
+      "sentenceDe": "natürlich",
+      "sentenceZh": "那当然，理所当然",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-b1-l22-2-v7",
+      "german": "die Medizin",
+      "zh": "医学，药物",
+      "sentenceDe": "die Medizin",
+      "sentenceZh": "医学，药物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v8",
+      "german": "die Naturmedizin",
+      "zh": "天然药物",
+      "sentenceDe": "die Naturmedizin",
+      "sentenceZh": "天然药物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v9",
+      "german": "der Geist",
+      "zh": "思想",
+      "sentenceDe": "der Geist",
+      "sentenceZh": "思想",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v10",
+      "german": "die Spritze",
+      "zh": "针剂",
+      "sentenceDe": "die Spritze",
+      "sentenceZh": "针剂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v11",
+      "german": "genug",
+      "zh": "足够的",
+      "sentenceDe": "genug",
+      "sentenceZh": "足够的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l22-2-v12",
+      "german": "die Wirkung",
+      "zh": "效果",
+      "sentenceDe": "die Wirkung",
+      "sentenceZh": "效果",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v13",
+      "german": "die Operation",
+      "zh": "手术",
+      "sentenceDe": "die Operation",
+      "sentenceZh": "手术",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v14",
+      "german": "das Leben",
+      "zh": "救命",
+      "sentenceDe": "das Leben",
+      "sentenceZh": "救命",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v15",
+      "german": "das Magenbluten",
+      "zh": "胃出血",
+      "sentenceDe": "das Magenbluten",
+      "sentenceZh": "胃出血",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v16",
+      "german": "das Gift",
+      "zh": "毒药",
+      "sentenceDe": "das Gift",
+      "sentenceZh": "毒药",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-2-v17",
+      "german": "möglich",
+      "zh": "可能的",
+      "sentenceDe": "möglich",
+      "sentenceZh": "可能的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l22-2-p8",
+      "german": "ab/nehmen",
+      "zh": "取走某人...；【医】切除，摘去 (某一个器官) Fabrizia Gadola nimmt ihren Patienten zuerst Blut ab. Fabrizia Gadola 首先为她的病人们验血。",
+      "sentenceDe": "ab/nehmen",
+      "sentenceZh": "取走某人...；【医】切除，摘去 (某一个器官) Fabrizia Gadola nimmt ihren Patienten zuerst Blut ab. Fabrizia Gadola 首先为她的病人们验血。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p9",
+      "german": "jm etwas (A) abnehmen",
+      "zh": "拿走某人身上的某物",
+      "sentenceDe": "jm etwas (A) abnehmen",
+      "sentenceZh": "拿走某人身上的某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p10",
+      "german": "ab/fahren",
+      "zh": "启程，动身",
+      "sentenceDe": "ab/fahren",
+      "sentenceZh": "启程，动身",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p11",
+      "german": "pflanzlich",
+      "zh": "植物的 Fabrizia empfiehlt pflanzliche Medikamente und natürliche medizinische Verfahren. Fabrizia 推荐植物性药物和自然的医疗方式。",
+      "sentenceDe": "pflanzlich",
+      "sentenceZh": "植物的 Fabrizia empfiehlt pflanzliche Medikamente und natürliche medizinische Verfahren. Fabrizia 推荐植物性药物和自然的医疗方式。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p12",
+      "german": "medizinisch",
+      "zh": "医药的",
+      "sentenceDe": "medizinisch",
+      "sentenceZh": "医药的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p13",
+      "german": "Ich bin für Naturmedizin.",
+      "zh": "我支持天然药物。",
+      "sentenceDe": "Ich bin für Naturmedizin.",
+      "sentenceZh": "我支持天然药物。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p14",
+      "german": "betreffen",
+      "zh": "涉及",
+      "sentenceDe": "betreffen",
+      "sentenceZh": "涉及",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p15",
+      "german": "betrachten",
+      "zh": "观察 Körper, Geist und Seele müssen zusammen betrachtet werden. 身体，思想和情感必须一起来考量。",
+      "sentenceDe": "betrachten",
+      "sentenceZh": "观察 Körper, Geist und Seele müssen zusammen betrachtet werden. 身体，思想和情感必须一起来考量。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p16",
+      "german": "betrachten = an/sehen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "betrachten = an/sehen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p17",
+      "german": "eine Spritze geben",
+      "zh": "打一针",
+      "sentenceDe": "eine Spritze geben",
+      "sentenceZh": "打一针",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p18",
+      "german": "genügen",
+      "zh": "足够 Mir genügt das Geld nicht. 这点钱不够我用。",
+      "sentenceDe": "genügen",
+      "sentenceZh": "足够 Mir genügt das Geld nicht. 这点钱不够我用。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p19",
+      "german": "genügen = aus/reichen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "genügen = aus/reichen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p20",
+      "german": "wirken",
+      "zh": "起作用，有效 Ich möchte, dass die Medikamente möglichst schnell wirken. 我希望药物可以尽可能快的起作用。",
+      "sentenceDe": "wirken",
+      "sentenceZh": "起作用，有效 Ich möchte, dass die Medikamente möglichst schnell wirken. 我希望药物可以尽可能快的起作用。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p21",
+      "german": "etwas wirkt irgendwie auf etwas (A)",
+      "zh": "某物对某物产生怎样的效果",
+      "sentenceDe": "etwas wirkt irgendwie auf etwas (A)",
+      "sentenceZh": "某物对某物产生怎样的效果",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p22",
+      "german": "Die Medikamente wirken gut auf mich.",
+      "zh": "这些药物对我有很好的效果。",
+      "sentenceDe": "Die Medikamente wirken gut auf mich.",
+      "sentenceZh": "这些药物对我有很好的效果。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p23",
+      "german": "retten",
+      "zh": "挽救",
+      "sentenceDe": "retten",
+      "sentenceZh": "挽救",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p24",
+      "german": "operieren",
+      "zh": "手术",
+      "sentenceDe": "operieren",
+      "sentenceZh": "手术",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p25",
+      "german": "schädlich",
+      "zh": "有害的 Sogar ein harmloses Medikament wie Aspirin kann schädlich sein: Man kann Magenbluten davon bekommen! 像阿司匹林这样无害的药物可能也会产生有害的效果：人们可能会胃出血。",
+      "sentenceDe": "schädlich",
+      "sentenceZh": "有害的 Sogar ein harmloses Medikament wie Aspirin kann schädlich sein: Man kann Magenbluten davon bekommen! 像阿司匹林这样无害的药物可能也会产生有害的效果：人们可能会胃出血。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p26",
+      "german": "giftig",
+      "zh": "有毒的",
+      "sentenceDe": "giftig",
+      "sentenceZh": "有毒的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p27",
+      "german": "konfrontieren",
+      "zh": "使面对 Wir werden täglich mit ihnen Konfrontiert. 我们每天都不得不面对他们。",
+      "sentenceDe": "konfrontieren",
+      "sentenceZh": "使面对 Wir werden täglich mit ihnen Konfrontiert. 我们每天都不得不面对他们。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p28",
+      "german": "jn mit etwas (D) konfrontieren",
+      "zh": "使某人不得不面对某事",
+      "sentenceDe": "jn mit etwas (D) konfrontieren",
+      "sentenceZh": "使某人不得不面对某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p29",
+      "german": "ermöglichen",
+      "zh": "使...可能",
+      "sentenceDe": "ermöglichen",
+      "sentenceZh": "使...可能",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p30",
+      "german": "ermöglichen = etwas (A) möglich machen",
+      "zh": "使某事成为可能",
+      "sentenceDe": "ermöglichen = etwas (A) möglich machen",
+      "sentenceZh": "使某事成为可能",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p31",
+      "german": "im Durchschnitt",
+      "zh": "平均 Die Schulmedizin hat es ermöglicht, dass die Menschen heute im Durchschnitt älter werden. 现代医学使人们平均寿命的延长成为可能。",
+      "sentenceDe": "im Durchschnitt",
+      "sentenceZh": "平均 Die Schulmedizin hat es ermöglicht, dass die Menschen heute im Durchschnitt älter werden. 现代医学使人们平均寿命的延长成为可能。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p32",
+      "german": "im Durchschnitt = durchschnittlich",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Durchschnitt = durchschnittlich",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p33",
+      "german": "pflegen",
+      "zh": "照顾 Die Patienten sollten menschlich gut betreut und gepflegt werden. 病人们应该得到非常人性化的，非常好的照料。",
+      "sentenceDe": "pflegen",
+      "sentenceZh": "照顾 Die Patienten sollten menschlich gut betreut und gepflegt werden. 病人们应该得到非常人性化的，非常好的照料。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p34",
+      "german": "pflegen = sorgen für",
+      "zh": "（笔记短语）",
+      "sentenceDe": "pflegen = sorgen für",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p35",
+      "german": "zu/stimmen",
+      "zh": "赞同 Da kann ich dir aber nicht zustimmen. 在这点上我可不能赞同你的观点。",
+      "sentenceDe": "zu/stimmen",
+      "sentenceZh": "赞同 Da kann ich dir aber nicht zustimmen. 在这点上我可不能赞同你的观点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p36",
+      "german": "ab/lehnen",
+      "zh": "拒绝 Ich lehne alternative Medizin zwar nicht ab, aber ich halte auch nicht sehr viel davon. 我虽然不反对除了学院派医学之外的其他医学发展，但我也不认为他们有多好。",
+      "sentenceDe": "ab/lehnen",
+      "sentenceZh": "拒绝 Ich lehne alternative Medizin zwar nicht ab, aber ich halte auch nicht sehr viel davon. 我虽然不反对除了学院派医学之外的其他医学发展，但我也不认为他们有多好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p37",
+      "german": "halten",
+      "zh": "持有 (某种看法) Was hältst du von diesem Film? 你觉得这部电影怎么样？",
+      "sentenceDe": "halten",
+      "sentenceZh": "持有 (某种看法) Was hältst du von diesem Film? 你觉得这部电影怎么样？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-2-p38",
+      "german": "nichts/etwas/viel von etwas (D) halten",
+      "zh": "（笔记短语）",
+      "sentenceDe": "nichts/etwas/viel von etwas (D) halten",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "lessonId": "b1-l28-1",
+  "unitId": "pd-b1-l28-1",
+  "items": [
+    {
+      "id": "pd-b1-l28-1-v1",
+      "german": "das Studium",
+      "zh": "大学毕业",
+      "sentenceDe": "das Studium",
+      "sentenceZh": "大学毕业",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v2",
+      "german": "die Entwicklungshilfe",
+      "zh": "对发展中国家的援助",
+      "sentenceDe": "die Entwicklungshilfe",
+      "sentenceZh": "对发展中国家的援助",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v3",
+      "german": "der Berater",
+      "zh": "顾问，咨询师",
+      "sentenceDe": "der Berater",
+      "sentenceZh": "顾问，咨询师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v4",
+      "german": "die Beratung",
+      "zh": "咨询处",
+      "sentenceDe": "die Beratung",
+      "sentenceZh": "咨询处",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v5",
+      "german": "die Studienberatung",
+      "zh": "学生咨询处",
+      "sentenceDe": "die Studienberatung",
+      "sentenceZh": "学生咨询处",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v6",
+      "german": "die Aufnahme",
+      "zh": "录取",
+      "sentenceDe": "die Aufnahme",
+      "sentenceZh": "录取",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v7",
+      "german": "die Aufnahmeprüfung",
+      "zh": "录取考试",
+      "sentenceDe": "die Aufnahmeprüfung",
+      "sentenceZh": "录取考试",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v8",
+      "german": "der Bewerbungsschluss",
+      "zh": "申请截止",
+      "sentenceDe": "der Bewerbungsschluss",
+      "sentenceZh": "申请截止",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v9",
+      "german": "die Homepage",
+      "zh": ") 主页",
+      "sentenceDe": "die Homepage",
+      "sentenceZh": ") 主页",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v10",
+      "german": "die Benefizveranstaltung",
+      "zh": "慈善活动",
+      "sentenceDe": "die Benefizveranstaltung",
+      "sentenceZh": "慈善活动",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v11",
+      "german": "das Benefizkonzert",
+      "zh": "慈善音乐会",
+      "sentenceDe": "das Benefizkonzert",
+      "sentenceZh": "慈善音乐会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v12",
+      "german": "das Benefizspiel",
+      "zh": "慈善比赛",
+      "sentenceDe": "das Benefizspiel",
+      "sentenceZh": "慈善比赛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v13",
+      "german": "das Organisationstalent",
+      "zh": "组织天才，组织天赋",
+      "sentenceDe": "das Organisationstalent",
+      "sentenceZh": "组织天才，组织天赋",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v14",
+      "german": "das Talent",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Talent",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v15",
+      "german": "der Profi",
+      "zh": "专业人士，专家",
+      "sentenceDe": "der Profi",
+      "sentenceZh": "专业人士，专家",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v16",
+      "german": "der Profifußballer",
+      "zh": "专业球员",
+      "sentenceDe": "der Profifußballer",
+      "sentenceZh": "专业球员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v17",
+      "german": "der Intensivkurs",
+      "zh": "强化班",
+      "sentenceDe": "der Intensivkurs",
+      "sentenceZh": "强化班",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v18",
+      "german": "das Tandem",
+      "zh": "双人自行车",
+      "sentenceDe": "das Tandem",
+      "sentenceZh": "双人自行车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v19",
+      "german": "der Tandempartner",
+      "zh": "母语不同者互相帮助，学习外语。",
+      "sentenceDe": "der Tandempartner",
+      "sentenceZh": "母语不同者互相帮助，学习外语。",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v20",
+      "german": "die Finanzierung",
+      "zh": "筹措资金",
+      "sentenceDe": "die Finanzierung",
+      "sentenceZh": "筹措资金",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v21",
+      "german": "der Auslandsaufenthalt",
+      "zh": "国外逗留，国外居留",
+      "sentenceDe": "der Auslandsaufenthalt",
+      "sentenceZh": "国外逗留，国外居留",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v22",
+      "german": "die Zulassung",
+      "zh": "录取通知书",
+      "sentenceDe": "die Zulassung",
+      "sentenceZh": "录取通知书",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-v23",
+      "german": "der Gratiskurs",
+      "zh": "免费课程",
+      "sentenceDe": "der Gratiskurs",
+      "sentenceZh": "免费课程",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-1-p1",
+      "german": "ab/schließen",
+      "zh": "毕业，结业 Vor kurzem hat sie ihre Ausbildung abgeschlossen. 不久前，她完成了她的学业。",
+      "sentenceDe": "ab/schließen",
+      "sentenceZh": "毕业，结业 Vor kurzem hat sie ihre Ausbildung abgeschlossen. 不久前，她完成了她的学业。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p2",
+      "german": "etwas erfolgreich beenden",
+      "zh": "（笔记短语）",
+      "sentenceDe": "etwas erfolgreich beenden",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p3",
+      "german": "Bildung",
+      "zh": "教育",
+      "sentenceDe": "Bildung",
+      "sentenceZh": "教育",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p4",
+      "german": "Bildungsministerium",
+      "zh": "教育部",
+      "sentenceDe": "Bildungsministerium",
+      "sentenceZh": "教育部",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p5",
+      "german": "Ausbildung",
+      "zh": "专业教育，职业培训",
+      "sentenceDe": "Ausbildung",
+      "sentenceZh": "专业教育，职业培训",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p6",
+      "german": "schloss ab, hat abgeschlossen",
+      "zh": "动词变位",
+      "sentenceDe": "schloss ab, hat abgeschlossen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p7",
+      "german": "absolvieren",
+      "zh": "同义词",
+      "sentenceDe": "absolvieren",
+      "sentenceZh": "同义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p8",
+      "german": "ang，-ung，-ing",
+      "zh": "组成复合词需要加 s",
+      "sentenceDe": "ang，-ung，-ing",
+      "sentenceZh": "组成复合词需要加 s",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p9",
+      "german": "an/melden",
+      "zh": "替 … 报名 Marwan Ayubi möchte sich für einen Sprachkurs anmelden. Marwan Ayubi 想要报名参加一个语言课程。",
+      "sentenceDe": "an/melden",
+      "sentenceZh": "替 … 报名 Marwan Ayubi möchte sich für einen Sprachkurs anmelden. Marwan Ayubi 想要报名参加一个语言课程。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p10",
+      "german": "jn/sich für etw (A) an/melden",
+      "zh": "报名，登记",
+      "sentenceDe": "jn/sich für etw (A) an/melden",
+      "sentenceZh": "报名，登记",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p11",
+      "german": "eine Weile",
+      "zh": "一阵子，一段时间 Er könnte eine Weile bei Verwandten wohnen. 他可以在亲戚那儿住一段时间。",
+      "sentenceDe": "eine Weile",
+      "sentenceZh": "一阵子，一段时间 Er könnte eine Weile bei Verwandten wohnen. 他可以在亲戚那儿住一段时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p12",
+      "german": "beraten",
+      "zh": "咨询，询问 Beraten Sie ihren Partner. 请您给您的伙伴一些建议。",
+      "sentenceDe": "beraten",
+      "sentenceZh": "咨询，询问 Beraten Sie ihren Partner. 请您给您的伙伴一些建议。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p13",
+      "german": "jemandem durch seinen Rat helfen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jemandem durch seinen Rat helfen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p14",
+      "german": "jemanden bei/in etw (D) beraten",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jemanden bei/in etw (D) beraten",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p15",
+      "german": "aufnehmen",
+      "zh": "动词",
+      "sentenceDe": "aufnehmen",
+      "sentenceZh": "动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p16",
+      "german": "die Hochschulaufnahmeprüfung",
+      "zh": "高考",
+      "sentenceDe": "die Hochschulaufnahmeprüfung",
+      "sentenceZh": "高考",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p17",
+      "german": "sich bewerben: sich (A) um etw (A) bewerben",
+      "zh": "申请某物",
+      "sentenceDe": "sich bewerben: sich (A) um etw (A) bewerben",
+      "sentenceZh": "申请某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p18",
+      "german": "Seite",
+      "zh": "页",
+      "sentenceDe": "Seite",
+      "sentenceZh": "页",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p19",
+      "german": "Freude am Lesen haben",
+      "zh": "喜欢阅读",
+      "sentenceDe": "Freude am Lesen haben",
+      "sentenceZh": "喜欢阅读",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p20",
+      "german": "kontaktfreudig",
+      "zh": "乐于交往的",
+      "sentenceDe": "kontaktfreudig",
+      "sentenceZh": "乐于交往的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p21",
+      "german": "arbeitsfreudig",
+      "zh": "热爱工作的",
+      "sentenceDe": "arbeitsfreudig",
+      "sentenceZh": "热爱工作的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p22",
+      "german": "intensiv: Ich muss intensiv lernen.",
+      "zh": "我要加紧学了。",
+      "sentenceDe": "intensiv: Ich muss intensiv lernen.",
+      "sentenceZh": "我要加紧学了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p23",
+      "german": "Italienisch",
+      "zh": "意大利语 Nächstes Jahr lerne ich Italienisch. 明年，我要学意大利语。",
+      "sentenceDe": "Italienisch",
+      "sentenceZh": "意大利语 Nächstes Jahr lerne ich Italienisch. 明年，我要学意大利语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p24",
+      "german": "Russisch",
+      "zh": "俄语 Meine Freundin spricht nur Russisch. 我的女朋友只会说俄语。",
+      "sentenceDe": "Russisch",
+      "sentenceZh": "俄语 Meine Freundin spricht nur Russisch. 我的女朋友只会说俄语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p25",
+      "german": "zu Monatsbeginn",
+      "zh": "在月初 Zu Monatsbeginn finden neue Kurse statt. 在月初，会有新的课程开始。",
+      "sentenceDe": "zu Monatsbeginn",
+      "sentenceZh": "在月初 Zu Monatsbeginn finden neue Kurse statt. 在月初，会有新的课程开始。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p26",
+      "german": "Zu Beginn = am Anfang",
+      "zh": "开始",
+      "sentenceDe": "Zu Beginn = am Anfang",
+      "sentenceZh": "开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p27",
+      "german": "unter (einer Telefonnummer)",
+      "zh": "拨打 (号码) Mehr Informationen bekommen Sie unter dieser Telefonnummer. 想要获取更多的信息，您可以拨打下面的电话号码。",
+      "sentenceDe": "unter (einer Telefonnummer)",
+      "sentenceZh": "拨打 (号码) Mehr Informationen bekommen Sie unter dieser Telefonnummer. 想要获取更多的信息，您可以拨打下面的电话号码。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p28",
+      "german": "Unter dieser Nummer bin ich immer erreichbar.",
+      "zh": "打这个号码，您总能联系到我。",
+      "sentenceDe": "Unter dieser Nummer bin ich immer erreichbar.",
+      "sentenceZh": "打这个号码，您总能联系到我。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p29",
+      "german": "erreichen",
+      "zh": "也可指电话联系上某人",
+      "sentenceDe": "erreichen",
+      "sentenceZh": "也可指电话联系上某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p30",
+      "german": "finanzieren",
+      "zh": "为 … 提供资金",
+      "sentenceDe": "finanzieren",
+      "sentenceZh": "为 … 提供资金",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p31",
+      "german": "zulassen: jemanden zu etw (D) zulassen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "zulassen: jemanden zu etw (D) zulassen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p32",
+      "german": "zur Verfügung stehen",
+      "zh": "随时效力 Für Ihre Fragen stehen wir Ihnen gerne zur Verfügung. 如果您有问题的话，我们随时愿意为您效劳。",
+      "sentenceDe": "zur Verfügung stehen",
+      "sentenceZh": "随时效力 Für Ihre Fragen stehen wir Ihnen gerne zur Verfügung. 如果您有问题的话，我们随时愿意为您效劳。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p33",
+      "german": "jemand/etw (N) steht jemandem zur Verfügung",
+      "zh": "某人或某事供别人使用。",
+      "sentenceDe": "jemand/etw (N) steht jemandem zur Verfügung",
+      "sentenceZh": "某人或某事供别人使用。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p34",
+      "german": "gratis = kostenlos",
+      "zh": "（笔记短语）",
+      "sentenceDe": "gratis = kostenlos",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p35",
+      "german": "smart",
+      "zh": "时髦的，帅气的 Dieser Mann sieht wirklich smart aus. 这位男士看起来真的很帅气。",
+      "sentenceDe": "smart",
+      "sentenceZh": "时髦的，帅气的 Dieser Mann sieht wirklich smart aus. 这位男士看起来真的很帅气。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p36",
+      "german": "elegant gekleidet; clever",
+      "zh": "偏狡猾的聪明",
+      "sentenceDe": "elegant gekleidet; clever",
+      "sentenceZh": "偏狡猾的聪明",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p37",
+      "german": "wenn schon ... dann …",
+      "zh": "既然 … 那么 … Wenn schon lernen, dann mit Freunden! 既然已经开始学习了，那就和朋友们一起来吧！",
+      "sentenceDe": "wenn schon ... dann …",
+      "sentenceZh": "既然 … 那么 … Wenn schon lernen, dann mit Freunden! 既然已经开始学习了，那就和朋友们一起来吧！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p38",
+      "german": "Deutsch lernen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Deutsch lernen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p39",
+      "german": "eine Sprache lernen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "eine Sprache lernen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p40",
+      "german": "eine Fremdsprache lernen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "eine Fremdsprache lernen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p41",
+      "german": "in der Schule lernen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "in der Schule lernen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p42",
+      "german": "kochen lernen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "kochen lernen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p43",
+      "german": "tanzen lernen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "tanzen lernen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p44",
+      "german": "einen Beruf lernen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "einen Beruf lernen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p45",
+      "german": "Seit wann lernst du Deutsch?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Seit wann lernst du Deutsch?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p46",
+      "german": "Seit einem Jahr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Seit einem Jahr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p47",
+      "german": "Jura/Germanistik/Medizin studieren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jura/Germanistik/Medizin studieren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p48",
+      "german": "ein Fach studieren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ein Fach studieren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p49",
+      "german": "an der Universität studieren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "an der Universität studieren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p50",
+      "german": "Was studierst du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was studierst du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p51",
+      "german": "Ich studiere Medizin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich studiere Medizin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p52",
+      "german": "der Lehrer , -/die Lehrerin, -nen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der Lehrer , -/die Lehrerin, -nen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p53",
+      "german": "der Professor, -en/die Professorin, -nen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der Professor, -en/die Professorin, -nen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p54",
+      "german": "an der Universität",
+      "zh": "（笔记短语）",
+      "sentenceDe": "an der Universität",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p55",
+      "german": "an der Schule",
+      "zh": "（笔记短语）",
+      "sentenceDe": "an der Schule",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-1-p56",
+      "german": "Frau Schu lehrt uns Deutsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frau Schu lehrt uns Deutsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

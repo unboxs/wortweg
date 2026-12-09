@@ -1,0 +1,109 @@
+{
+  "lessonId": "a1-l4-3",
+  "unitId": "pd-a1-l4-3",
+  "items": [
+    {
+      "id": "pd-a1-l4-3-p1",
+      "german": "Der Mann (N.) kommt aus Deutschland. / Wer (N.) kommt aus Deutschland?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Mann (N.) kommt aus Deutschland. / Wer (N.) kommt aus Deutschland?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-3-p2",
+      "german": "Das Auto (N.) kommt aus Deutschland. / Was (N.) kommt aus Deutschland?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Auto (N.) kommt aus Deutschland. / Was (N.) kommt aus Deutschland?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-3-p3",
+      "german": "Timo fotografiert die Marktfrau (A.). / Wen fotografiert Timo?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Timo fotografiert die Marktfrau (A.). / Wen fotografiert Timo?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-3-p4",
+      "german": "Wer fotografiert Timo?",
+      "zh": "谁在给 Timo 拍照？",
+      "sentenceDe": "Wer fotografiert Timo?",
+      "sentenceZh": "谁在给 Timo 拍照？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-3-p5",
+      "german": "Timo fotografiert den Marktstand (A.). / Was fotografiert Timo?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Timo fotografiert den Marktstand (A.). / Was fotografiert Timo?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-3-v1",
+      "german": "die Freiburgerin",
+      "zh": "女弗莱堡人",
+      "sentenceDe": "die Freiburgerin",
+      "sentenceZh": "女弗莱堡人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-3-v2",
+      "german": "das Fahrrad",
+      "zh": "自行车",
+      "sentenceDe": "das Fahrrad",
+      "sentenceZh": "自行车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-3-v3",
+      "german": "Fahrrad fahren",
+      "zh": "骑自行车",
+      "sentenceDe": "Fahrrad fahren",
+      "sentenceZh": "骑自行车"
+    },
+    {
+      "id": "pd-a1-l4-3-p6",
+      "german": "er",
+      "zh": "默认为男性，女性则需要在 er 基础上再加 -in。",
+      "sentenceDe": "er",
+      "sentenceZh": "默认为男性，女性则需要在 er 基础上再加 -in。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-3-p7",
+      "german": "en",
+      "zh": "常用作男性身份或职业转化为女性的词尾，复数为 -nen。",
+      "sentenceDe": "en",
+      "sentenceZh": "常用作男性身份或职业转化为女性的词尾，复数为 -nen。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-3-p8",
+      "german": "brauchen",
+      "zh": "需要 Studenten brauchen einen Computer. 大学生都需要电脑。",
+      "sentenceDe": "brauchen",
+      "sentenceZh": "需要 Studenten brauchen einen Computer. 大学生都需要电脑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-3-p9",
+      "german": "Ich brauche Geld.",
+      "zh": "我需要钱。",
+      "sentenceDe": "Ich brauche Geld.",
+      "sentenceZh": "我需要钱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-3-p10",
+      "german": "In Freiburg gibt es eine Universität und viele Studentinnen und Studenten.",
+      "zh": "在弗莱堡有一所大学以及很多大学生。",
+      "sentenceDe": "In Freiburg gibt es eine Universität und viele Studentinnen und Studenten.",
+      "sentenceZh": "在弗莱堡有一所大学以及很多大学生。",
+      "pos": "phrase"
+    }
+  ]
+}

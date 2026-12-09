@@ -1,0 +1,454 @@
+{
+  "lessonId": "a2-l13-3",
+  "unitId": "pd-a2-l13-3",
+  "items": [
+    {
+      "id": "pd-a2-l13-3-v1",
+      "german": "los/gehen",
+      "zh": "开始",
+      "sentenceDe": "los/gehen",
+      "sentenceZh": "开始",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-3-v2",
+      "german": "der Betrieb",
+      "zh": "企业，工厂",
+      "sentenceDe": "der Betrieb",
+      "sentenceZh": "企业，工厂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v3",
+      "german": "der Bau",
+      "zh": "建造，建筑",
+      "sentenceDe": "der Bau",
+      "sentenceZh": "建造，建筑",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v4",
+      "german": "das Gewerbegebiet",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Gewerbegebiet",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v5",
+      "german": "die Kommunikation",
+      "zh": "交际，交流",
+      "sentenceDe": "die Kommunikation",
+      "sentenceZh": "交际，交流",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v6",
+      "german": "das Mobiltelefon",
+      "zh": "移动电话",
+      "sentenceDe": "das Mobiltelefon",
+      "sentenceZh": "移动电话",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v7",
+      "german": "führen",
+      "zh": "通向",
+      "sentenceDe": "führen",
+      "sentenceZh": "通向",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-3-v8",
+      "german": "füllen",
+      "zh": "填满，塞满",
+      "sentenceDe": "füllen",
+      "sentenceZh": "填满，塞满",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-3-v9",
+      "german": "insbesondere",
+      "zh": "尤其，特别",
+      "sentenceDe": "insbesondere",
+      "sentenceZh": "尤其，特别",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a2-l13-3-p1",
+      "german": "Betriebswirtschaftslehre = BWL",
+      "zh": "企业管理学",
+      "sentenceDe": "Betriebswirtschaftslehre = BWL",
+      "sentenceZh": "企业管理学",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p2",
+      "german": "zum Teil",
+      "zh": "部分 Das Industriegebiet liegt zum Teil in Deutschland und zum Teil in den Niederlanden. 这个工商业园区部分位于德国，部分位于荷兰。",
+      "sentenceDe": "zum Teil",
+      "sentenceZh": "部分 Das Industriegebiet liegt zum Teil in Deutschland und zum Teil in den Niederlanden. 这个工商业园区部分位于德国，部分位于荷兰。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p3",
+      "german": "zum Teil = teilweise",
+      "zh": "（笔记短语）",
+      "sentenceDe": "zum Teil = teilweise",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p4",
+      "german": "sein gegen etw.",
+      "zh": "反对",
+      "sentenceDe": "sein gegen etw.",
+      "sentenceZh": "反对",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p5",
+      "german": "sein für etw.",
+      "zh": "支持",
+      "sentenceDe": "sein für etw.",
+      "sentenceZh": "支持",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p6",
+      "german": "Ich bin für/gegen den Protest.",
+      "zh": "我支持/反对这项抗议。",
+      "sentenceDe": "Ich bin für/gegen den Protest.",
+      "sentenceZh": "我支持/反对这项抗议。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p7",
+      "german": "Er hat das Restaurant zehn Jahre geführt.",
+      "zh": "他已经领导了这家饭店有10年了。",
+      "sentenceDe": "Er hat das Restaurant zehn Jahre geführt.",
+      "sentenceZh": "他已经领导了这家饭店有10年了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p8",
+      "german": "etwas füllen",
+      "zh": "把...填满",
+      "sentenceDe": "etwas füllen",
+      "sentenceZh": "把...填满",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p9",
+      "german": "sich füllen",
+      "zh": "把自己填满",
+      "sentenceDe": "sich füllen",
+      "sentenceZh": "把自己填满",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p10",
+      "german": "Ihre Augen füllen sich mit Tränen.",
+      "zh": "她的眼睛充满了泪水。",
+      "sentenceDe": "Ihre Augen füllen sich mit Tränen.",
+      "sentenceZh": "她的眼睛充满了泪水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p11",
+      "german": "insbesondere = besonders",
+      "zh": "（笔记短语）",
+      "sentenceDe": "insbesondere = besonders",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p12",
+      "german": "sich interessieren für …",
+      "zh": "对某事感到有兴趣",
+      "sentenceDe": "sich interessieren für …",
+      "sentenceZh": "对某事感到有兴趣",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p13",
+      "german": "der Bau der Autobahnen läuft und die Räume des Unternehmens “Centipedes” (Kommunikation und Mobiltelefone) sind fast bezugsfertig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der Bau der Autobahnen läuft und die Räume des Unternehmens “Centipedes” (Kommunikation und Mobiltelefone) sind fast bezugsfertig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p14",
+      "german": "laufen",
+      "zh": "进行中，正在着手进行",
+      "sentenceDe": "laufen",
+      "sentenceZh": "进行中，正在着手进行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p15",
+      "german": "Es läuft gut.",
+      "zh": "事情进展的很顺利。",
+      "sentenceDe": "Es läuft gut.",
+      "sentenceZh": "事情进展的很顺利。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p16",
+      "german": "Ungefähr 15 Jahre will man sich noch Zeit nehmen, um das erste grenzüberschreitende Gewerbegebiet Europas zu füllen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ungefähr 15 Jahre will man sich noch Zeit nehmen, um das erste grenzüberschreitende Gewerbegebiet Europas zu füllen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p17",
+      "german": "sich Zeit nehmen",
+      "zh": "花时间做",
+      "sentenceDe": "sich Zeit nehmen",
+      "sentenceZh": "花时间做",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p18",
+      "german": "Nehmen Sie sich Zeit!",
+      "zh": "别着急！",
+      "sentenceDe": "Nehmen Sie sich Zeit!",
+      "sentenceZh": "别着急！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p19",
+      "german": "Man will sich Zeit nehmen, um … zu tun.",
+      "zh": "想要去做某事。",
+      "sentenceDe": "Man will sich Zeit nehmen, um … zu tun.",
+      "sentenceZh": "想要去做某事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p20",
+      "german": "Ich esse sehr viel, um größer zu werden.",
+      "zh": "我吃很多东西，为了能够长高。",
+      "sentenceDe": "Ich esse sehr viel, um größer zu werden.",
+      "sentenceZh": "我吃很多东西，为了能够长高。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-v10",
+      "german": "die Autobahn",
+      "zh": "> 第二格 -> 修饰",
+      "sentenceDe": "die Autobahn",
+      "sentenceZh": "> 第二格 -> 修饰",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v11",
+      "german": "der Bau",
+      "zh": "> 高速公路的建设",
+      "sentenceDe": "der Bau",
+      "sentenceZh": "> 高速公路的建设",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-p21",
+      "german": "der Bau der Autobahn",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der Bau der Autobahn",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p22",
+      "german": "m der Gewerbepark Geschäftsfüjrer des Gewerbeparks",
+      "zh": "工业园区的经理",
+      "sentenceDe": "m der Gewerbepark Geschäftsfüjrer des Gewerbeparks",
+      "sentenceZh": "工业园区的经理",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p23",
+      "german": "f die Autobahn der Bau der Autobahn",
+      "zh": "高速公路的建设",
+      "sentenceDe": "f die Autobahn der Bau der Autobahn",
+      "sentenceZh": "高速公路的建设",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p24",
+      "german": "n das Unternehmen die Räume des Unternehmens",
+      "zh": "企业的房间",
+      "sentenceDe": "n das Unternehmen die Räume des Unternehmens",
+      "sentenceZh": "企业的房间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p25",
+      "german": "Pl. die Natuerschützer Proteste der Naturschützer",
+      "zh": "自然保护者的抗议",
+      "sentenceDe": "Pl. die Natuerschützer Proteste der Naturschützer",
+      "sentenceZh": "自然保护者的抗议",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-v12",
+      "german": "die Freundin",
+      "zh": "这位兄弟的女朋友",
+      "sentenceDe": "die Freundin",
+      "sentenceZh": "这位兄弟的女朋友",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v13",
+      "german": "der Freund",
+      "zh": "这位姐妹的男朋友",
+      "sentenceDe": "der Freund",
+      "sentenceZh": "这位姐妹的男朋友",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v14",
+      "german": "das Dach",
+      "zh": "这个房子的屋顶",
+      "sentenceDe": "das Dach",
+      "sentenceZh": "这个房子的屋顶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v15",
+      "german": "der Bau",
+      "zh": "房子的建设",
+      "sentenceDe": "der Bau",
+      "sentenceZh": "房子的建设",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v16",
+      "german": "das Büro",
+      "zh": "一个领导的办公室",
+      "sentenceDe": "das Büro",
+      "sentenceZh": "一个领导的办公室",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v17",
+      "german": "das Dach",
+      "zh": "一座房子的屋顶",
+      "sentenceDe": "das Dach",
+      "sentenceZh": "一座房子的屋顶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v18",
+      "german": "der Bau",
+      "zh": "高速公路的建设",
+      "sentenceDe": "der Bau",
+      "sentenceZh": "高速公路的建设",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v19",
+      "german": "die Meinung",
+      "zh": "他父亲的意见",
+      "sentenceDe": "die Meinung",
+      "sentenceZh": "他父亲的意见",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v20",
+      "german": "die Freunde",
+      "zh": "他孩子的朋友们",
+      "sentenceDe": "die Freunde",
+      "sentenceZh": "他孩子的朋友们",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-p26",
+      "german": "m, n: -des … s/es",
+      "zh": "（笔记短语）",
+      "sentenceDe": "m, n: -des … s/es",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p27",
+      "german": "p, Pl: der",
+      "zh": "（笔记短语）",
+      "sentenceDe": "p, Pl: der",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p28",
+      "german": "m f n Pl.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "m f n Pl.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p29",
+      "german": "bestimmter Artikel",
+      "zh": "定冠词",
+      "sentenceDe": "bestimmter Artikel",
+      "sentenceZh": "定冠词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p30",
+      "german": "unbestimmter Artikel",
+      "zh": "不定冠词",
+      "sentenceDe": "unbestimmter Artikel",
+      "sentenceZh": "不定冠词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p31",
+      "german": "possessiver Artikel",
+      "zh": "物主冠词",
+      "sentenceDe": "possessiver Artikel",
+      "sentenceZh": "物主冠词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-v21",
+      "german": "die Freundin",
+      "zh": "我兄弟的女朋友",
+      "sentenceDe": "die Freundin",
+      "sentenceZh": "我兄弟的女朋友",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-v22",
+      "german": "die Strategie",
+      "zh": "我们企业的策略",
+      "sentenceDe": "die Strategie",
+      "sentenceZh": "我们企业的策略",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-3-p32",
+      "german": "Frau Schneiders Auto Schneider",
+      "zh": "女士的汽车",
+      "sentenceDe": "Frau Schneiders Auto Schneider",
+      "sentenceZh": "女士的汽车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p33",
+      "german": "Das ist die Tasche meiner Kollegin.",
+      "zh": "这是我同事的包。",
+      "sentenceDe": "Das ist die Tasche meiner Kollegin.",
+      "sentenceZh": "这是我同事的包。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-3-p34",
+      "german": "Das ist das Büro meiner Sekretärin.",
+      "zh": "这是我秘书的办公室。",
+      "sentenceDe": "Das ist das Büro meiner Sekretärin.",
+      "sentenceZh": "这是我秘书的办公室。",
+      "pos": "phrase"
+    }
+  ]
+}

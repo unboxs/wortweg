@@ -1,0 +1,302 @@
+{
+  "lessonId": "b1-l28-4",
+  "unitId": "pd-b1-l28-4",
+  "items": [
+    {
+      "id": "pd-b1-l28-4-v1",
+      "german": "das Dia",
+      "zh": "幻灯片",
+      "sentenceDe": "das Dia",
+      "sentenceZh": "幻灯片",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-4-v2",
+      "german": "das Podium",
+      "zh": "高台",
+      "sentenceDe": "das Podium",
+      "sentenceZh": "高台",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-4-v3",
+      "german": "das Ensemble",
+      "zh": "歌舞团，乐队，剧组等",
+      "sentenceDe": "das Ensemble",
+      "sentenceZh": "歌舞团，乐队，剧组等",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l28-4-p1",
+      "german": "Na ja, ich hab' im Moment furchtbar viel Arbeit.",
+      "zh": "只是我现在有太多的工作了。",
+      "sentenceDe": "Na ja, ich hab' im Moment furchtbar viel Arbeit.",
+      "sentenceZh": "只是我现在有太多的工作了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p2",
+      "german": "im Moment ＝ zurzeit, momentan, jetzt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Moment ＝ zurzeit, momentan, jetzt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p3",
+      "german": "furchtbar",
+      "zh": "可怕的，此处表示程度，修饰 viel",
+      "sentenceDe": "furchtbar",
+      "sentenceZh": "可怕的，此处表示程度，修饰 viel",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p4",
+      "german": "Hélène: Ja, das ist eine Menge Arbeit, sag ich dir.",
+      "zh": "我跟你说，真的是有做不完的事情。",
+      "sentenceDe": "Hélène: Ja, das ist eine Menge Arbeit, sag ich dir.",
+      "sentenceZh": "我跟你说，真的是有做不完的事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p5",
+      "german": "eine Menge Arbeit",
+      "zh": "很多工作",
+      "sentenceDe": "eine Menge Arbeit",
+      "sentenceZh": "很多工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p6",
+      "german": "Da spielt eine äthiopische Musikgruppe, es gibt ein Buffet, einen Diavortrag, eine Podiumsdiskussion, ein Tanzensemble …",
+      "zh": "有一支埃塞俄比亚的乐队来演出，有冷餐会需要组织，有一张播放幻灯片的报告，还有一场嘉宾论坛，还有舞蹈表演。",
+      "sentenceDe": "Da spielt eine äthiopische Musikgruppe, es gibt ein Buffet, einen Diavortrag, eine Podiumsdiskussion, ein Tanzensemble …",
+      "sentenceZh": "有一支埃塞俄比亚的乐队来演出，有冷餐会需要组织，有一张播放幻灯片的报告，还有一场嘉宾论坛，还有舞蹈表演。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p7",
+      "german": "Hélène: Auf alle Fälle!",
+      "zh": "那当然。",
+      "sentenceDe": "Hélène: Auf alle Fälle!",
+      "sentenceZh": "那当然。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p8",
+      "german": "auf jeden Fall",
+      "zh": "无论如何",
+      "sentenceDe": "auf jeden Fall",
+      "sentenceZh": "无论如何",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p9",
+      "german": "Bloß mein Chef, der ist etwas anstrengend, recht unpersönlich, immer gestresst.",
+      "zh": "就只有我老板，他就喜欢折腾人，不通情达理的，总是紧张兮兮的。",
+      "sentenceDe": "Bloß mein Chef, der ist etwas anstrengend, recht unpersönlich, immer gestresst.",
+      "sentenceZh": "就只有我老板，他就喜欢折腾人，不通情达理的，总是紧张兮兮的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p10",
+      "german": "bloß nur",
+      "zh": "（笔记短语）",
+      "sentenceDe": "bloß nur",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p11",
+      "german": "anstrengend",
+      "zh": "让人累的",
+      "sentenceDe": "anstrengend",
+      "sentenceZh": "让人累的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p12",
+      "german": "Und dann verlangt er total viel von uns.",
+      "zh": "这个老板对我们的要求还很高。",
+      "sentenceDe": "Und dann verlangt er total viel von uns.",
+      "sentenceZh": "这个老板对我们的要求还很高。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p13",
+      "german": "etwas von jemandem verlangen",
+      "zh": "向某人索取某物",
+      "sentenceDe": "etwas von jemandem verlangen",
+      "sentenceZh": "向某人索取某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p14",
+      "german": "Die Sachen müssen unbedingt heute erledigt werden.",
+      "zh": "这些事儿，今天必须要做完。",
+      "sentenceDe": "Die Sachen müssen unbedingt heute erledigt werden.",
+      "sentenceZh": "这些事儿，今天必须要做完。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p15",
+      "german": "Man erledigt die Arbeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man erledigt die Arbeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p16",
+      "german": "Die Arbeit wird erledigt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Arbeit wird erledigt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p17",
+      "german": "Man erledigte die Arbeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man erledigte die Arbeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p18",
+      "german": "Die Arbeit wurde erledigt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Arbeit wurde erledigt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p19",
+      "german": "Man wird die Arbeit erledigen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man wird die Arbeit erledigen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p20",
+      "german": "Die Arbeit wird erledigt werden.",
+      "zh": "注意：wird 表示将来，werden 为被动态构成。",
+      "sentenceDe": "Die Arbeit wird erledigt werden.",
+      "sentenceZh": "注意：wird 表示将来，werden 为被动态构成。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p21",
+      "german": "Man muss die Arbeit erledigen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man muss die Arbeit erledigen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p22",
+      "german": "Die Arbeit muss erledigt werden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Arbeit muss erledigt werden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p23",
+      "german": "Man musste die Arbeit erledigen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man musste die Arbeit erledigen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p24",
+      "german": "Die Arbeit musste erledigt werden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Arbeit musste erledigt werden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p25",
+      "german": "Man hat die Arbeit erledigen müssen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man hat die Arbeit erledigen müssen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p26",
+      "german": "Die Arbeit hat erledigt werden müssen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Arbeit hat erledigt werden müssen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p27",
+      "german": "Die Arbeit wird erledigt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Arbeit wird erledigt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p28",
+      "german": "Die Arbeit ist erledigt worden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Arbeit ist erledigt worden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p29",
+      "german": "ist … geworden",
+      "zh": "实义动词 “变为” 的完成时态",
+      "sentenceDe": "ist … geworden",
+      "sentenceZh": "实义动词 “变为” 的完成时态",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p30",
+      "german": "ist … worden",
+      "zh": "被动态助动词的完成时态",
+      "sentenceDe": "ist … worden",
+      "sentenceZh": "被动态助动词的完成时态",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p31",
+      "german": "Aktiv: Man hat die Arbeit erledigt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aktiv: Man hat die Arbeit erledigt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p32",
+      "german": "Passiv: Die Arbeit ist erledigt worden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Passiv: Die Arbeit ist erledigt worden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p33",
+      "german": "Aktiv: Man hatte die Arbeit erledigt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aktiv: Man hatte die Arbeit erledigt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l28-4-p34",
+      "german": "Passiv: Die Arbeit war erledigt worden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Passiv: Die Arbeit war erledigt worden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

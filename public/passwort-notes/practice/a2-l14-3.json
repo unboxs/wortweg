@@ -1,0 +1,638 @@
+{
+  "lessonId": "a2-l14-3",
+  "unitId": "pd-a2-l14-3",
+  "items": [
+    {
+      "id": "pd-a2-l14-3-p1",
+      "german": "deutsch: der Deutsche, die Deutsche, ein Deutscher, eine Deutsche",
+      "zh": "（笔记短语）",
+      "sentenceDe": "deutsch: der Deutsche, die Deutsche, ein Deutscher, eine Deutsche",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p2",
+      "german": "gut: das Gute, das Beste (Superlativ), Alles Gute!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "gut: das Gute, das Beste (Superlativ), Alles Gute!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p3",
+      "german": "angestellt: der/die Angestellte, ein Angestellter",
+      "zh": "（笔记短语）",
+      "sentenceDe": "angestellt: der/die Angestellte, ein Angestellter",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p4",
+      "german": "Es gab früher etwas Besonderes.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es gab früher etwas Besonderes.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p5",
+      "german": "Sie mag nichts Süßes.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie mag nichts Süßes.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p6",
+      "german": "Es gibt wenig Neues.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es gibt wenig Neues.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p7",
+      "german": "der verletzte Mann = der Verletzte",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der verletzte Mann = der Verletzte",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p8",
+      "german": "die verletzte Frau = die Verletzte",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die verletzte Frau = die Verletzte",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p9",
+      "german": "der/die Arbeitslose, Bekannte, Deutsche, Fremde, Jugendliche, Kranke, Verwandte …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der/die Arbeitslose, Bekannte, Deutsche, Fremde, Jugendliche, Kranke, Verwandte …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p10",
+      "german": "der/die Angestellte, Behinderte, Gefangene, Verletzte, Verliebte …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der/die Angestellte, Behinderte, Gefangene, Verletzte, Verliebte …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p11",
+      "german": "Ich wasche das Kind. / Ich wasche mich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich wasche das Kind. / Ich wasche mich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p12",
+      "german": "Hast du dich schon gewaschen? (A.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hast du dich schon gewaschen? (A.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p13",
+      "german": "Ich wünsche mir ein Buch zum Geburtstag. (D.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich wünsche mir ein Buch zum Geburtstag. (D.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p14",
+      "german": "Ich freue mich schon auf die Ferien.",
+      "zh": "对于假期我非常的高兴。",
+      "sentenceDe": "Ich freue mich schon auf die Ferien.",
+      "sentenceZh": "对于假期我非常的高兴。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p15",
+      "german": "Freust du dich auf die Ferien?",
+      "zh": "你对假期感到高兴吗？",
+      "sentenceDe": "Freust du dich auf die Ferien?",
+      "sentenceZh": "你对假期感到高兴吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p16",
+      "german": "Er/Sie/Es stellt sich kurz vor. TA",
+      "zh": "做了简短的自我介绍。",
+      "sentenceDe": "Er/Sie/Es stellt sich kurz vor. TA",
+      "sentenceZh": "做了简短的自我介绍。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p17",
+      "german": "Wir haben uns im Urlaub gut erholt.",
+      "zh": "假期里我们得到了非常好的休息。",
+      "sentenceDe": "Wir haben uns im Urlaub gut erholt.",
+      "sentenceZh": "假期里我们得到了非常好的休息。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p18",
+      "german": "Fühlt ihr euch wohl?",
+      "zh": "你们的身体舒服吗？",
+      "sentenceDe": "Fühlt ihr euch wohl?",
+      "sentenceZh": "你们的身体舒服吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p19",
+      "german": "Beeilen Sie sich bitte!",
+      "zh": "请您加快速度！",
+      "sentenceDe": "Beeilen Sie sich bitte!",
+      "sentenceZh": "请您加快速度！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p20",
+      "german": "sich (A)",
+      "zh": "表示互相，类似英语 each other 的概念。",
+      "sentenceDe": "sich (A)",
+      "sentenceZh": "表示互相，类似英语 each other 的概念。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p21",
+      "german": "sich treffen",
+      "zh": "遇到",
+      "sentenceDe": "sich treffen",
+      "sentenceZh": "遇到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p22",
+      "german": "sich sehen",
+      "zh": "看到",
+      "sentenceDe": "sich sehen",
+      "sentenceZh": "看到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p23",
+      "german": "sich kennenlernen",
+      "zh": "认识",
+      "sentenceDe": "sich kennenlernen",
+      "sentenceZh": "认识",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p24",
+      "german": "sich lieben",
+      "zh": "爱",
+      "sentenceDe": "sich lieben",
+      "sentenceZh": "爱",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p25",
+      "german": "sich begrüßen",
+      "zh": "打招呼",
+      "sentenceDe": "sich begrüßen",
+      "sentenceZh": "打招呼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p26",
+      "german": "Frau Weber und Herr Wolter begrüßen sich. Weber",
+      "zh": "女士和 Wolter 先生互相打了个招呼。",
+      "sentenceDe": "Frau Weber und Herr Wolter begrüßen sich. Weber",
+      "sentenceZh": "女士和 Wolter 先生互相打了个招呼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p27",
+      "german": "Julia und Claudia haben sich im Urlaub kennengelernt. Julia",
+      "zh": "和 Claudia 在假期里面互相认识。",
+      "sentenceDe": "Julia und Claudia haben sich im Urlaub kennengelernt. Julia",
+      "sentenceZh": "和 Claudia 在假期里面互相认识。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p28",
+      "german": "Wir sehen uns nächste Woche.",
+      "zh": "下周见。",
+      "sentenceDe": "Wir sehen uns nächste Woche.",
+      "sentenceZh": "下周见。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p29",
+      "german": "sich (D) etwas (A) ansehen",
+      "zh": "观看",
+      "sentenceDe": "sich (D) etwas (A) ansehen",
+      "sentenceZh": "观看",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p30",
+      "german": "sich (D) etwas (A) wünschen",
+      "zh": "期望，盼望",
+      "sentenceDe": "sich (D) etwas (A) wünschen",
+      "sentenceZh": "期望，盼望",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p31",
+      "german": "sich (D) etwas (A) waschen",
+      "zh": "洗",
+      "sentenceDe": "sich (D) etwas (A) waschen",
+      "sentenceZh": "洗",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p32",
+      "german": "sich (D) etwas (A) leisten",
+      "zh": "买得起，负担得起",
+      "sentenceDe": "sich (D) etwas (A) leisten",
+      "sentenceZh": "买得起，负担得起",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p33",
+      "german": "sich (D) etwas (A) vorstellen",
+      "zh": "想象 …",
+      "sentenceDe": "sich (D) etwas (A) vorstellen",
+      "sentenceZh": "想象 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p34",
+      "german": "Ich wünsche mir ein Buch zum Geburtstag.",
+      "zh": "我希望得到的生日礼物是一本书。",
+      "sentenceDe": "Ich wünsche mir ein Buch zum Geburtstag.",
+      "sentenceZh": "我希望得到的生日礼物是一本书。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p35",
+      "german": "Vor dem Essen hat sich die Mutter die Hände gewaschen.",
+      "zh": "在吃饭前妈妈洗了手。",
+      "sentenceDe": "Vor dem Essen hat sich die Mutter die Hände gewaschen.",
+      "sentenceZh": "在吃饭前妈妈洗了手。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p36",
+      "german": "Leider können wir uns noch kein großes Auto leisten.",
+      "zh": "可惜我们还买不起一辆大车子。",
+      "sentenceDe": "Leider können wir uns noch kein großes Auto leisten.",
+      "sentenceZh": "可惜我们还买不起一辆大车子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p37",
+      "german": "sich",
+      "zh": "的位置：“谁短谁在前”。",
+      "sentenceDe": "sich",
+      "sentenceZh": "的位置：“谁短谁在前”。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p38",
+      "german": "Vor dem Essen hat sie sich die Hände gewaschen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Vor dem Essen hat sie sich die Hände gewaschen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p39",
+      "german": "Vor dem Essen hat sich die Metter die Hände gewaschen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Vor dem Essen hat sich die Metter die Hände gewaschen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p40",
+      "german": "Morgens schminkt sich die Mutter.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Morgens schminkt sich die Mutter.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p41",
+      "german": "Morgens schminkt sie sich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Morgens schminkt sie sich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p42",
+      "german": "Sie zieht sich an. Sie zieht sich ein neues Kleid an.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie zieht sich an. Sie zieht sich ein neues Kleid an.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p43",
+      "german": "Schminkst du dich? Schminkst du dir die Lippen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Schminkst du dich? Schminkst du dir die Lippen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p44",
+      "german": "sich (A) konzentrieren auf",
+      "zh": "集中注意力",
+      "sentenceDe": "sich (A) konzentrieren auf",
+      "sentenceZh": "集中注意力",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p45",
+      "german": "sich (A) gewöhnen an",
+      "zh": "习惯于，适应于",
+      "sentenceDe": "sich (A) gewöhnen an",
+      "sentenceZh": "习惯于，适应于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p46",
+      "german": "sich (A) beschäftigen mit",
+      "zh": "从事，忙于",
+      "sentenceDe": "sich (A) beschäftigen mit",
+      "sentenceZh": "从事，忙于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p47",
+      "german": "sich (A) bewerben um",
+      "zh": "申请",
+      "sentenceDe": "sich (A) bewerben um",
+      "sentenceZh": "申请",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p48",
+      "german": "Ich konzentriere mich auf die Aufgabe.",
+      "zh": "我集中精力于这项任务。",
+      "sentenceDe": "Ich konzentriere mich auf die Aufgabe.",
+      "sentenceZh": "我集中精力于这项任务。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p49",
+      "german": "Gewöhnst du dich an das Wetter in Deutschland?",
+      "zh": "你还习惯德国的天气吗？",
+      "sentenceDe": "Gewöhnst du dich an das Wetter in Deutschland?",
+      "sentenceZh": "你还习惯德国的天气吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p50",
+      "german": "Sie interessiert sich sehr für Musik.",
+      "zh": "她对音乐非常的感兴趣。",
+      "sentenceDe": "Sie interessiert sich sehr für Musik.",
+      "sentenceZh": "她对音乐非常的感兴趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-v1",
+      "german": "vor/kommen",
+      "zh": "出现",
+      "sentenceDe": "vor/kommen",
+      "sentenceZh": "出现",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-3-v2",
+      "german": "an/schauen",
+      "zh": "看，凝视",
+      "sentenceDe": "an/schauen",
+      "sentenceZh": "看，凝视",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-3-v3",
+      "german": "stehen/bleiben",
+      "zh": "站住，停住",
+      "sentenceDe": "stehen/bleiben",
+      "sentenceZh": "站住，停住",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-3-v4",
+      "german": "zeichnen",
+      "zh": "画",
+      "sentenceDe": "zeichnen",
+      "sentenceZh": "画",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-3-v5",
+      "german": "kaum",
+      "zh": "几乎不",
+      "sentenceDe": "kaum",
+      "sentenceZh": "几乎不",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a2-l14-3-p51",
+      "german": "schaut an, hat angeschaut",
+      "zh": "动词变位",
+      "sentenceDe": "schaut an, hat angeschaut",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p52",
+      "german": "lassen",
+      "zh": "让，请 Lass mich schnell eine Skizze machen! 让我快速地来画一幅素描！",
+      "sentenceDe": "lassen",
+      "sentenceZh": "让，请 Lass mich schnell eine Skizze machen! 让我快速地来画一幅素描！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p53",
+      "german": "lässt, hat gelassen",
+      "zh": "动词变位",
+      "sentenceDe": "lässt, hat gelassen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p54",
+      "german": "Lass mich in Ruhe!",
+      "zh": "请让我安静的待会儿！",
+      "sentenceDe": "Lass mich in Ruhe!",
+      "sentenceZh": "请让我安静的待会儿！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p55",
+      "german": "spät dran sein (要做某事)",
+      "zh": "已经晚了 Ich bin schon spät daran. 我已经晚了。",
+      "sentenceDe": "spät dran sein (要做某事)",
+      "sentenceZh": "已经晚了 Ich bin schon spät daran. 我已经晚了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p56",
+      "german": "zeichnet, hat gezeichnet",
+      "zh": "动词变位",
+      "sentenceDe": "zeichnet, hat gezeichnet",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p57",
+      "german": "Ihr Mann will sie zeichnen.",
+      "zh": "她的丈夫想要画她。",
+      "sentenceDe": "Ihr Mann will sie zeichnen.",
+      "sentenceZh": "她的丈夫想要画她。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p58",
+      "german": "kaum = fast gar nicht",
+      "zh": "（笔记短语）",
+      "sentenceDe": "kaum = fast gar nicht",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-v6",
+      "german": "das Bildnis",
+      "zh": "肖像，画像 (钱币上的，雕塑上的)",
+      "sentenceDe": "das Bildnis",
+      "sentenceZh": "肖像，画像 (钱币上的，雕塑上的)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-3-p59",
+      "german": "Nach der Führung schaut Verena sich einige Bilder noch einmal allein an.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nach der Führung schaut Verena sich einige Bilder noch einmal allein an.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p60",
+      "german": "sich (D) etwas (A) an/schauen",
+      "zh": "观察，看",
+      "sentenceDe": "sich (D) etwas (A) an/schauen",
+      "sentenceZh": "观察，看",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p61",
+      "german": "Ich schaue mir einige Bilder noch mal an.",
+      "zh": "我自己又再看了一下几幅图片。",
+      "sentenceDe": "Ich schaue mir einige Bilder noch mal an.",
+      "sentenceZh": "我自己又再看了一下几幅图片。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p62",
+      "german": "Das “Bildnis der Gattin des Künstlers” gefällt ihr sehr gut.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das “Bildnis der Gattin des Künstlers” gefällt ihr sehr gut.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p63",
+      "german": "Was denkt diese Frau? Wie fühlt sie sich? Wohin geht sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was denkt diese Frau? Wie fühlt sie sich? Wohin geht sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p64",
+      "german": "sich fühlen + Adj.",
+      "zh": "感到 …",
+      "sentenceDe": "sich fühlen + Adj.",
+      "sentenceZh": "感到 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p65",
+      "german": "Ich fühle mich wohl, wenn das Wetter gut ist.",
+      "zh": "天气好的时候我觉得很舒服。",
+      "sentenceDe": "Ich fühle mich wohl, wenn das Wetter gut ist.",
+      "sentenceZh": "天气好的时候我觉得很舒服。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p66",
+      "german": "Er fühlt sich schlecht, weil er keine guten Noten bekommt.",
+      "zh": "他感到不太舒服，因为他没有得到好的分数。",
+      "sentenceDe": "Er fühlt sich schlecht, weil er keine guten Noten bekommt.",
+      "sentenceZh": "他感到不太舒服，因为他没有得到好的分数。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p67",
+      "german": "Denn als sie hinaus wollte, sagte ihr Mann plötzlich: , Halt! Bleib so stehen! Beweg dich nicht! Das sieht wunderschön aus. Lass mich schnell eine Skizze machen!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Denn als sie hinaus wollte, sagte ihr Mann plötzlich: , Halt! Bleib so stehen! Beweg dich nicht! Das sieht wunderschön aus. Lass mich schnell eine Skizze machen!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p68",
+      "german": "sich bewegen",
+      "zh": "移动",
+      "sentenceDe": "sich bewegen",
+      "sentenceZh": "移动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p69",
+      "german": "Bitte! Es muss jetzt sein! Dann tu ich auch alles für dich. Was wünschst du dir?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bitte! Es muss jetzt sein! Dann tu ich auch alles für dich. Was wünschst du dir?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p70",
+      "german": "(jm.) etwas wünschen",
+      "zh": "希望，愿望",
+      "sentenceDe": "(jm.) etwas wünschen",
+      "sentenceZh": "希望，愿望",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p71",
+      "german": "Was wünschen Sie, bitte? Sie wünschen? (wünschen + A)",
+      "zh": "您要什么？",
+      "sentenceDe": "Was wünschen Sie, bitte? Sie wünschen? (wünschen + A)",
+      "sentenceZh": "您要什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p72",
+      "german": "Ich wünsche dir eine gute Reise! (wünschen + D + A)",
+      "zh": "祝你旅途愉快",
+      "sentenceDe": "Ich wünsche dir eine gute Reise! (wünschen + D + A)",
+      "sentenceZh": "祝你旅途愉快",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-3-p73",
+      "german": "Sie wünscht sich zu Weihnachten einen Ipad. (sich wünschen + A)",
+      "zh": "她希望自己圣诞节的时候能得到一个 Ipad。",
+      "sentenceDe": "Sie wünscht sich zu Weihnachten einen Ipad. (sich wünschen + A)",
+      "sentenceZh": "她希望自己圣诞节的时候能得到一个 Ipad。",
+      "pos": "phrase"
+    }
+  ]
+}

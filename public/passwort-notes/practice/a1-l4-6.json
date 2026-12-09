@@ -1,0 +1,510 @@
+{
+  "lessonId": "a1-l4-6",
+  "unitId": "pd-a1-l4-6",
+  "items": [
+    {
+      "id": "pd-a1-l4-6-p1",
+      "german": "ein/kaufen",
+      "zh": "采购 Ich muss immer am Samstag einkaufen. 周六我总得采购。",
+      "sentenceDe": "ein/kaufen",
+      "sentenceZh": "采购 Ich muss immer am Samstag einkaufen. 周六我总得采购。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p2",
+      "german": "kaufen",
+      "zh": "购买 ein- 表进来的意思",
+      "sentenceDe": "kaufen",
+      "sentenceZh": "购买 ein- 表进来的意思",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p3",
+      "german": "einkaufen",
+      "zh": "常作不及物动词，表示大采购。常用搭配：was/etwas einkaufen",
+      "sentenceDe": "einkaufen",
+      "sentenceZh": "常作不及物动词，表示大采购。常用搭配：was/etwas einkaufen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p4",
+      "german": "auf Deutsch",
+      "zh": "用德语 \"Computer\" heißt auf Deutsch Rechner. 电脑在德语里叫做 Rechner。",
+      "sentenceDe": "auf Deutsch",
+      "sentenceZh": "用德语 \"Computer\" heißt auf Deutsch Rechner. 电脑在德语里叫做 Rechner。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p5",
+      "german": "rechnen",
+      "zh": "计算",
+      "sentenceDe": "rechnen",
+      "sentenceZh": "计算",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p6",
+      "german": "Wie heißt das auf Deutsch?",
+      "zh": "这个用德语怎么说呀？",
+      "sentenceDe": "Wie heißt das auf Deutsch?",
+      "sentenceZh": "这个用德语怎么说呀？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p7",
+      "german": "Ich muss am Samstag arbeiten",
+      "zh": "我周末必须工作",
+      "sentenceDe": "Ich muss am Samstag arbeiten",
+      "sentenceZh": "我周末必须工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p8",
+      "german": "muss",
+      "zh": "+ 动词原形：构成框架；其他成分放在框架的中间。",
+      "sentenceDe": "muss",
+      "sentenceZh": "+ 动词原形：构成框架；其他成分放在框架的中间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p9",
+      "german": "ich muss Ich muss heute arbeiten.",
+      "zh": "我今天得工作。",
+      "sentenceDe": "ich muss Ich muss heute arbeiten.",
+      "sentenceZh": "我今天得工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p10",
+      "german": "er/sie/es muss Meine Mutter muss am Abend einkaufen.",
+      "zh": "我妈妈晚上要去采购。",
+      "sentenceDe": "er/sie/es muss Meine Mutter muss am Abend einkaufen.",
+      "sentenceZh": "我妈妈晚上要去采购。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p11",
+      "german": "du musst Wann musst du arbeiten?",
+      "zh": "你什么时候得工作呀？",
+      "sentenceDe": "du musst Wann musst du arbeiten?",
+      "sentenceZh": "你什么时候得工作呀？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p12",
+      "german": "ihr müsst Müsst ihr heute auch arbeiten?",
+      "zh": "你们今天也得工作吗？",
+      "sentenceDe": "ihr müsst Müsst ihr heute auch arbeiten?",
+      "sentenceZh": "你们今天也得工作吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p13",
+      "german": "wir/Sie/sie müssen Wir müssen heute nicht arbeiten.",
+      "zh": "我们今天不需要工作。",
+      "sentenceDe": "wir/Sie/sie müssen Wir müssen heute nicht arbeiten.",
+      "sentenceZh": "我们今天不需要工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p14",
+      "german": "ich",
+      "zh": "和 er/sie/es 共用基本形式：muss",
+      "sentenceDe": "ich",
+      "sentenceZh": "和 er/sie/es 共用基本形式：muss",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p15",
+      "german": "ihr",
+      "zh": "和 wir/Sie/sie 都是规则变化，ihr müsst, wir/Sie/sie müssen",
+      "sentenceDe": "ihr",
+      "sentenceZh": "和 wir/Sie/sie 都是规则变化，ihr müsst, wir/Sie/sie müssen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p16",
+      "german": "Heute muss ich arbeiten.",
+      "zh": "今天我必须工作。",
+      "sentenceDe": "Heute muss ich arbeiten.",
+      "sentenceZh": "今天我必须工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p17",
+      "german": "Die Kinder müssen in die Schule gehen.",
+      "zh": "孩子们都必须要上学。",
+      "sentenceDe": "Die Kinder müssen in die Schule gehen.",
+      "sentenceZh": "孩子们都必须要上学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-v1",
+      "german": "die Aufgabe",
+      "zh": "任务",
+      "sentenceDe": "die Aufgabe",
+      "sentenceZh": "任务",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-6-p18",
+      "german": "Sie müssen die Hausaufgaben machen.",
+      "zh": "您必须好好的做作业。",
+      "sentenceDe": "Sie müssen die Hausaufgaben machen.",
+      "sentenceZh": "您必须好好的做作业。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p19",
+      "german": "Du musst die wörter lernen.",
+      "zh": "你必须要学习单词啊。",
+      "sentenceDe": "Du musst die wörter lernen.",
+      "sentenceZh": "你必须要学习单词啊。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p20",
+      "german": "Wir müssen jetzt gehen.",
+      "zh": "我们现在得走了。",
+      "sentenceDe": "Wir müssen jetzt gehen.",
+      "sentenceZh": "我们现在得走了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p21",
+      "german": "Das Kind muss Wasser trinken.",
+      "zh": "这个小孩得喝水。",
+      "sentenceDe": "Das Kind muss Wasser trinken.",
+      "sentenceZh": "这个小孩得喝水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p22",
+      "german": "Ich kann Deutsch sprechen",
+      "zh": "我会说德语",
+      "sentenceDe": "Ich kann Deutsch sprechen",
+      "sentenceZh": "我会说德语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p23",
+      "german": "können",
+      "zh": "的变位形式在第二位，können 所支配的动词原形在末尾，形成框架结构，其他成分放在框架中间。",
+      "sentenceDe": "können",
+      "sentenceZh": "的变位形式在第二位，können 所支配的动词原形在末尾，形成框架结构，其他成分放在框架中间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p24",
+      "german": "ich kann Ich kann Deutsch sprechen.",
+      "zh": "我会说德语。",
+      "sentenceDe": "ich kann Ich kann Deutsch sprechen.",
+      "sentenceZh": "我会说德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p25",
+      "german": "Frau Schu kann Deutsch sprechen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frau Schu kann Deutsch sprechen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p26",
+      "german": "Schu",
+      "zh": "老师会说德语。",
+      "sentenceDe": "Schu",
+      "sentenceZh": "老师会说德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p27",
+      "german": "du kannst Kannst du Deutsch sprechen?",
+      "zh": "你会说德语吗？",
+      "sentenceDe": "du kannst Kannst du Deutsch sprechen?",
+      "sentenceZh": "你会说德语吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p28",
+      "german": "ihr könnt könnt ihr Deutsch sprechen?",
+      "zh": "你们会说德语吗？",
+      "sentenceDe": "ihr könnt könnt ihr Deutsch sprechen?",
+      "sentenceZh": "你们会说德语吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p29",
+      "german": "wir/Sie/sie können Wir könnt auch Deutsch sprechen.",
+      "zh": "我们也会说德语。",
+      "sentenceDe": "wir/Sie/sie können Wir könnt auch Deutsch sprechen.",
+      "sentenceZh": "我们也会说德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p30",
+      "german": "ich",
+      "zh": "和 er/sie/es 共用基本形式：kann",
+      "sentenceDe": "ich",
+      "sentenceZh": "和 er/sie/es 共用基本形式：kann",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p31",
+      "german": "ihr",
+      "zh": "和 wir/Sie/sie 都是规则变化，ihr könnt, wir/Sie/sie können",
+      "sentenceDe": "ihr",
+      "sentenceZh": "和 wir/Sie/sie 都是规则变化，ihr könnt, wir/Sie/sie können",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p32",
+      "german": "Ich kann Auto fahren.",
+      "zh": "我会开车。",
+      "sentenceDe": "Ich kann Auto fahren.",
+      "sentenceZh": "我会开车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p33",
+      "german": "Das Kind kann noch nicht schreiben.",
+      "zh": "这个孩子还不会写字。",
+      "sentenceDe": "Das Kind kann noch nicht schreiben.",
+      "sentenceZh": "这个孩子还不会写字。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p34",
+      "german": "Kannst du Fußball spielen?",
+      "zh": "你会踢球吗？",
+      "sentenceDe": "Kannst du Fußball spielen?",
+      "sentenceZh": "你会踢球吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p35",
+      "german": "Können Sie morgen kommen?",
+      "zh": "您明天能来吗？",
+      "sentenceDe": "Können Sie morgen kommen?",
+      "sentenceZh": "您明天能来吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p36",
+      "german": "Nein, ich kann morgen nicht kommen. Ich muss morgen arbeiten.",
+      "zh": "明天我不能来，明天我必须工作。",
+      "sentenceDe": "Nein, ich kann morgen nicht kommen. Ich muss morgen arbeiten.",
+      "sentenceZh": "明天我不能来，明天我必须工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p37",
+      "german": "Können die Kinder ins Kino gehen?",
+      "zh": "孩子们可以去看电影吗？",
+      "sentenceDe": "Können die Kinder ins Kino gehen?",
+      "sentenceZh": "孩子们可以去看电影吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p38",
+      "german": "Kann ich bei die Show mitmachen?",
+      "zh": "我能不能来参加这次演出呢？",
+      "sentenceDe": "Kann ich bei die Show mitmachen?",
+      "sentenceZh": "我能不能来参加这次演出呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p39",
+      "german": "Ich möchte ein Buch. möchte",
+      "zh": "+ 宾语 实义动词",
+      "sentenceDe": "Ich möchte ein Buch. möchte",
+      "sentenceZh": "+ 宾语 实义动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p40",
+      "german": "Ich möchte ein Buch kaufen. möchte",
+      "zh": "+ 动词不定式 情态动词",
+      "sentenceDe": "Ich möchte ein Buch kaufen. möchte",
+      "sentenceZh": "+ 动词不定式 情态动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p41",
+      "german": "können/müssen + etwas (A)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "können/müssen + etwas (A)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p42",
+      "german": "Mein Vater kann alles gut.",
+      "zh": "我爸爸什么事都很厉害。",
+      "sentenceDe": "Mein Vater kann alles gut.",
+      "sentenceZh": "我爸爸什么事都很厉害。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p43",
+      "german": "Ich kann Deutsch.",
+      "zh": "我会说德语。",
+      "sentenceDe": "Ich kann Deutsch.",
+      "sentenceZh": "我会说德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p44",
+      "german": "können",
+      "zh": "后面可以直接加语言。",
+      "sentenceDe": "können",
+      "sentenceZh": "后面可以直接加语言。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p45",
+      "german": "Das musst du aber nicht.",
+      "zh": "这个你不需要做的。",
+      "sentenceDe": "Das musst du aber nicht.",
+      "sentenceZh": "这个你不需要做的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p46",
+      "german": "können/müssen + irgendwohin (方向说明语)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "können/müssen + irgendwohin (方向说明语)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p47",
+      "german": "Die Kinder müssen in die Schule.",
+      "zh": "孩子们必须去上学。",
+      "sentenceDe": "Die Kinder müssen in die Schule.",
+      "sentenceZh": "孩子们必须去上学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p48",
+      "german": "müssen",
+      "zh": "表示一种义务。",
+      "sentenceDe": "müssen",
+      "sentenceZh": "表示一种义务。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p49",
+      "german": "Die Kinder müssen in die Schule gehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Kinder müssen in die Schule gehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p50",
+      "german": "Muss ich nach Deutschland?",
+      "zh": "我必须去德国吗？",
+      "sentenceDe": "Muss ich nach Deutschland?",
+      "sentenceZh": "我必须去德国吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p51",
+      "german": "Wir können ins Kino.",
+      "zh": "我们可以去看电影。",
+      "sentenceDe": "Wir können ins Kino.",
+      "sentenceZh": "我们可以去看电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p52",
+      "german": "Katrin arbeitet im Münster-Cafe. Sie muss am Samstag arbeiten. Katrin",
+      "zh": "在教堂的咖啡馆工作。她周六都得加班。",
+      "sentenceDe": "Katrin arbeitet im Münster-Cafe. Sie muss am Samstag arbeiten. Katrin",
+      "sentenceZh": "在教堂的咖啡馆工作。她周六都得加班。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p53",
+      "german": "Am Wochenende muss man nicht arbeiten.",
+      "zh": "周末人们都不需要工作。",
+      "sentenceDe": "Am Wochenende muss man nicht arbeiten.",
+      "sentenceZh": "周末人们都不需要工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p54",
+      "german": "man",
+      "zh": "一般翻译为 \"人们，我们\"，但是在句中谓语动词用单数。",
+      "sentenceDe": "man",
+      "sentenceZh": "一般翻译为 \"人们，我们\"，但是在句中谓语动词用单数。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p55",
+      "german": "er/sie/es",
+      "zh": "指代前文曾经出现过，或者说话双方都知道的某一个人/物；man 指代的是非特指的人群",
+      "sentenceDe": "er/sie/es",
+      "sentenceZh": "指代前文曾经出现过，或者说话双方都知道的某一个人/物；man 指代的是非特指的人群",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p56",
+      "german": "Wie spricht man das aus?",
+      "zh": "这个怎么读呀？",
+      "sentenceDe": "Wie spricht man das aus?",
+      "sentenceZh": "这个怎么读呀？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p57",
+      "german": "Wie buchstabiert man das?",
+      "zh": "这个怎么样？",
+      "sentenceDe": "Wie buchstabiert man das?",
+      "sentenceZh": "这个怎么样？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p58",
+      "german": "Wie schreibt man das?",
+      "zh": "这个怎么写？",
+      "sentenceDe": "Wie schreibt man das?",
+      "sentenceZh": "这个怎么写？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p59",
+      "german": "Sagt man auf Deutsch auch \"Computer\"?",
+      "zh": "德语也说 \"Computer\" 吗？",
+      "sentenceDe": "Sagt man auf Deutsch auch \"Computer\"?",
+      "sentenceZh": "德语也说 \"Computer\" 吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p60",
+      "german": "Man muss essen.",
+      "zh": "人必须吃饭。",
+      "sentenceDe": "Man muss essen.",
+      "sentenceZh": "人必须吃饭。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p61",
+      "german": "Was kann man hier einkaufen?",
+      "zh": "这里可以买到什么？",
+      "sentenceDe": "Was kann man hier einkaufen?",
+      "sentenceZh": "这里可以买到什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-6-p62",
+      "german": "man",
+      "zh": "这个代词只能做主语，不能做宾语",
+      "sentenceDe": "man",
+      "sentenceZh": "这个代词只能做主语，不能做宾语",
+      "pos": "phrase"
+    }
+  ]
+}

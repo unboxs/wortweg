@@ -32,7 +32,7 @@ export function capUnitItems(items: CourseItem[], max = 20): CourseItem[] {
 }
 
 export function isPasswortUnitId(id: string): boolean {
-  return /^pd-a1-l[123]-\d+$/.test(id)
+  return /^pd-(a1|a2|b1)-l\d+-\d+$/.test(id)
 }
 
 export function shouldOfferVerbQuest(unit: CourseUnit): boolean {

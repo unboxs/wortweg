@@ -26,6 +26,23 @@ import {
   unitStarsFor,
 } from './course-progress'
 
+
+function firstItemId(unitId: string = 'a1-01-greetings'): string {
+  const unit = A1_UNITS.find((u) => u.id === unitId)
+  const id = unit?.items?.[0]?.id
+  if (!id) throw new Error('missing item for ' + unitId)
+  return id
+}
+
+const ITEM_UNIT = 'a1-01-greetings'
+
+function completeWords(unitId: string, now = Date.now()) {
+  let s = emptyProgress(now)
+  s = { ...s, unlockAll: true }
+  return completeUnit(s, unitId, now)
+}
+
+
 describe('course sequential unlock (15 mixed units)', () => {
   it('unlocks only the first unit initially; completed stay replayable', () => {
     const s = emptyProgress()
@@ -75,42 +92,42 @@ describe('course sequential unlock (15 mixed units)', () => {
 describe('course SRS', () => {
   it('puts completed word-unit items into box 1 with +1 day due', () => {
     const now = 1_700_000_000_000
-    const s = completeUnit(emptyProgress(), 'pd-a1-l1-1', now)
-    const hallo = s.items['pd-a1-l1-1-p00004']
+    const s = completeWords(ITEM_UNIT, now)
+    const hallo = s.items[firstItemId(ITEM_UNIT)]
     expect(hallo.box).toBe(1)
     expect(hallo.dueAt).toBe(dueAfterBox(1, now))
     expect(dueItems(s, now)).toEqual([])
-    expect(dueItems(s, hallo.dueAt)).toContain('pd-a1-l1-1-p00004')
+    expect(dueItems(s, hallo.dueAt)).toContain(firstItemId(ITEM_UNIT))
   })
 
   it('promotes box on correct review and demotes on wrong', () => {
     const now = 1_700_000_000_000
-    let s = completeUnit(emptyProgress(), 'pd-a1-l1-1', now)
-    s = recordReviewCorrect(s, 'pd-a1-l1-1-p00004', now + 10)
-    expect(s.items["pd-a1-l1-1-p00004"].box).toBe(2)
-    s = addError(s, 'pd-a1-l1-1-p00004', now + 20)
-    expect(s.items["pd-a1-l1-1-p00004"].box).toBe(1)
-    expect(unresolvedErrors(s).some((e) => e.itemId === 'pd-a1-l1-1-p00004')).toBe(true)
+    let s = completeWords(ITEM_UNIT, now)
+    s = recordReviewCorrect(s, firstItemId(ITEM_UNIT), now + 10)
+    expect(s.items[firstItemId(ITEM_UNIT)].box).toBe(2)
+    s = addError(s, firstItemId(ITEM_UNIT), now + 20)
+    expect(s.items[firstItemId(ITEM_UNIT)].box).toBe(1)
+    expect(unresolvedErrors(s).some((e) => e.itemId === firstItemId(ITEM_UNIT))).toBe(true)
   })
 })
 
 describe('error book', () => {
   it('adds unresolved errors and resolves on correct practice', () => {
-    let s = completeUnit(emptyProgress(), 'pd-a1-l1-1', 100)
-    s = addError(s, 'pd-a1-l1-1-p00004', 200)
+    let s = completeWords(ITEM_UNIT, 100)
+    s = addError(s, firstItemId(ITEM_UNIT), 200)
     expect(unresolvedErrors(s)).toHaveLength(1)
-    s = resolveErrorCorrect(s, 'pd-a1-l1-1-p00004', 300)
+    s = resolveErrorCorrect(s, firstItemId(ITEM_UNIT), 300)
     expect(unresolvedErrors(s)).toHaveLength(0)
   })
 
   it('persists to the dedicated localStorage key', () => {
     localStorage.clear()
-    let s = completeUnit(emptyProgress(), 'pd-a1-l1-1', 100)
-    s = addError(s, 'pd-a1-l1-1-p00009', 200)
+    let s = completeWords(ITEM_UNIT, 100)
+    s = addError(s, firstItemId(ITEM_UNIT), 200)
     saveCourseProgress(s)
     const loaded = loadCourseProgress()
-    expect(loaded.completedUnitIds).toEqual(['pd-a1-l1-1'])
-    expect(unresolvedErrors(loaded)[0].itemId).toBe('pd-a1-l1-1-p00009')
+    expect(loaded.completedUnitIds).toEqual([ITEM_UNIT])
+    expect(unresolvedErrors(loaded)[0].itemId).toBe(firstItemId(ITEM_UNIT))
     expect(localStorage.getItem(COURSE_PROGRESS_KEY)).toBeTruthy()
   })
 })
@@ -118,18 +135,18 @@ describe('error book', () => {
 describe('home CTA priority', () => {
   it('keeps path CTA even when errors or due exist', () => {
     expect(pathCta(emptyProgress()).kind).toBe('start')
-    let s = completeUnit(emptyProgress(), 'pd-a1-l1-1', 100)
+    let s = completeWords(ITEM_UNIT, 100)
     expect(pathCta(s).kind).toBe('continue')
     expect(hasCompletedWordsUnit(s)).toBe(true)
-    s = addError(s, 'pd-a1-l1-1-p00004', 150)
+    s = addError(s, firstItemId(ITEM_UNIT), 150)
     expect(pathCta(s).kind).toBe('continue')
     expect(reinforceCtas(s, 150).some((c) => c.kind === 'errors')).toBe(true)
     // homePrimaryCta still returns path when incomplete units remain
     expect(homePrimaryCta(s, 150).kind).toBe('continue')
-    s = resolveErrorCorrect(s, 'pd-a1-l1-1-p00004', 160)
+    s = resolveErrorCorrect(s, firstItemId(ITEM_UNIT), 160)
     s = {
       ...s,
-      items: { ...s.items, "pd-a1-l1-1-p00004": { ...s.items["pd-a1-l1-1-p00004"], dueAt: 50 } },
+      items: { ...s.items, [firstItemId(ITEM_UNIT)]: { ...s.items[firstItemId(ITEM_UNIT)], dueAt: 50 } },
     }
     expect(pathCta(s).kind).toBe('continue')
     expect(reinforceCtas(s, 200).some((c) => c.kind === 'due')).toBe(true)
@@ -142,7 +159,7 @@ describe('home CTA priority', () => {
       step: 'teach',
       teachIdx: 3,
       practiceIdx: 0,
-      practiceItems: [{ kind: 'read', itemId: "pd-a1-l1-1-p00004" }],
+      practiceItems: [{ kind: 'read', itemId: firstItemId(ITEM_UNIT) }],
     })
     saveCourseProgress(s)
     const loaded = loadCourseProgress()
@@ -161,11 +178,11 @@ describe('home CTA priority', () => {
     expect(s.inProgress).toBeNull()
   })
 
-  it('covers forty-seven units with Passwort spine plus thematic words', () => {
-    expect(A1_COURSE.units).toHaveLength(47)
-    expect(A1_UNITS).toHaveLength(47)
+  it('covers full Passwort spine units with Passwort spine plus thematic words', () => {
+    expect(A1_COURSE.units).toHaveLength(209)
+    expect(A1_UNITS).toHaveLength(209)
     expect(A1_COURSE.units).toEqual(A1_UNITS.map((u) => u.id))
-    expect(A1_UNITS.map((u) => u.kind).filter((k) => k === 'words')).toHaveLength(34)
+    expect(A1_UNITS.map((u) => u.kind).filter((k) => k === 'words')).toHaveLength(196)
     expect(A1_UNITS[0].id).toBe('pd-a1-l1-1')
     expect(A1_COURSE.units).toContain('pd-a1-l1-3')
     expect(A1_COURSE.units).toContain('a1-01-greetings')

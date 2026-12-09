@@ -1,0 +1,590 @@
+{
+  "lessonId": "b1-l25-5",
+  "unitId": "pd-b1-l25-5",
+  "items": [
+    {
+      "id": "pd-b1-l25-5-v1",
+      "german": "das Flüsschen",
+      "zh": "小河",
+      "sentenceDe": "das Flüsschen",
+      "sentenceZh": "小河",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-5-v2",
+      "german": "der See",
+      "zh": "湖，湖泊",
+      "sentenceDe": "der See",
+      "sentenceZh": "湖，湖泊",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-5-v3",
+      "german": "die See",
+      "zh": "海洋",
+      "sentenceDe": "die See",
+      "sentenceZh": "海洋",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-5-v4",
+      "german": "der Schatz",
+      "zh": "宝藏",
+      "sentenceDe": "der Schatz",
+      "sentenceZh": "宝藏",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-5-v5",
+      "german": "das Haus",
+      "zh": "再次构建这座房子",
+      "sentenceDe": "das Haus",
+      "sentenceZh": "再次构建这座房子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-5-p1",
+      "german": "chen",
+      "zh": "缩小后缀，以这个后缀结尾的词都是中性的",
+      "sentenceDe": "chen",
+      "sentenceZh": "缩小后缀，以这个后缀结尾的词都是中性的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p2",
+      "german": "schwimmen",
+      "zh": "游泳",
+      "sentenceDe": "schwimmen",
+      "sentenceZh": "游泳",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p3",
+      "german": "baden",
+      "zh": "游泳",
+      "sentenceDe": "baden",
+      "sentenceZh": "游泳",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p4",
+      "german": "tauchen",
+      "zh": "潜水",
+      "sentenceDe": "tauchen",
+      "sentenceZh": "潜水",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p5",
+      "german": "unter/gehen",
+      "zh": "下沉，沉没",
+      "sentenceDe": "unter/gehen",
+      "sentenceZh": "下沉，沉没",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p6",
+      "german": "duschen",
+      "zh": "冲淋，洗淋浴",
+      "sentenceDe": "duschen",
+      "sentenceZh": "冲淋，洗淋浴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p7",
+      "german": "Schatz",
+      "zh": "也可以用于对爱人，家人的称呼。",
+      "sentenceDe": "Schatz",
+      "sentenceZh": "也可以用于对爱人，家人的称呼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p8",
+      "german": "rekonstruieren",
+      "zh": "再次建造；追述 Rekonstruieren Sie zusammen im Kurs die Geschichte. 请您在课堂上和其他同学一起把故事还原。",
+      "sentenceDe": "rekonstruieren",
+      "sentenceZh": "再次建造；追述 Rekonstruieren Sie zusammen im Kurs die Geschichte. 请您在课堂上和其他同学一起把故事还原。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p9",
+      "german": "den Unfall rekonstruieren",
+      "zh": "还原事故",
+      "sentenceDe": "den Unfall rekonstruieren",
+      "sentenceZh": "还原事故",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p10",
+      "german": "stechen",
+      "zh": "刺，蛰 Bist du schon einmal von einer Biene gestochen worden? 你有没有曾经被蜜蜂蛰的经历？",
+      "sentenceDe": "stechen",
+      "sentenceZh": "刺，蛰 Bist du schon einmal von einer Biene gestochen worden? 你有没有曾经被蜜蜂蛰的经历？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p11",
+      "german": "Die Biene sticht.",
+      "zh": "蜜蜂会蜇人。",
+      "sentenceDe": "Die Biene sticht.",
+      "sentenceZh": "蜜蜂会蜇人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p12",
+      "german": "malen",
+      "zh": "绘画，绘制 Welcher Künstler hat dieses Bild gemalt? 哪位艺术家绘制了这幅画。",
+      "sentenceDe": "malen",
+      "sentenceZh": "绘画，绘制 Welcher Künstler hat dieses Bild gemalt? 哪位艺术家绘制了这幅画。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p13",
+      "german": "zeichnen (硬笔)",
+      "zh": "绘画",
+      "sentenceDe": "zeichnen (硬笔)",
+      "sentenceZh": "绘画",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p14",
+      "german": "schwitzen",
+      "zh": "出汗，流汗 Bei heißem Wetter schwitzt man viel. 在天气热的时候我们总是出很多汗。",
+      "sentenceDe": "schwitzen",
+      "sentenceZh": "出汗，流汗 Bei heißem Wetter schwitzt man viel. 在天气热的时候我们总是出很多汗。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p15",
+      "german": "Wenn das Wetter heiß ist = Bei heißem Wetter",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn das Wetter heiß ist = Bei heißem Wetter",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p16",
+      "german": "leiden",
+      "zh": "痛苦 Als sein Hund gestorben ist, hat er sehr gelitten. 当他的狗离开人世的时候，他忍受着巨大的痛苦。",
+      "sentenceDe": "leiden",
+      "sentenceZh": "痛苦 Als sein Hund gestorben ist, hat er sehr gelitten. 当他的狗离开人世的时候，他忍受着巨大的痛苦。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p17",
+      "german": "atmen",
+      "zh": "呼吸 Ich bekomme keine Luft! Ich kann nicht atmen. 这里没有空气，我没有办法呼吸了。",
+      "sentenceDe": "atmen",
+      "sentenceZh": "呼吸 Ich bekomme keine Luft! Ich kann nicht atmen. 这里没有空气，我没有办法呼吸了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p18",
+      "german": "winken",
+      "zh": "挥手(示意)；招手 Auf der Brücke steht ein winkendes Kind. 在桥上有一个正在挥手示意的孩子。",
+      "sentenceDe": "winken",
+      "sentenceZh": "挥手(示意)；招手 Auf der Brücke steht ein winkendes Kind. 在桥上有一个正在挥手示意的孩子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-v6",
+      "german": "die Alpen",
+      "zh": "阿尔卑斯山地区",
+      "sentenceDe": "die Alpen",
+      "sentenceZh": "阿尔卑斯山地区",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-5-v7",
+      "german": "der Wasserverbrauch",
+      "zh": "用水",
+      "sentenceDe": "der Wasserverbrauch",
+      "sentenceZh": "用水",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-5-p19",
+      "german": "Unser Planet ist zu 72% mit Wasser bedeckt.",
+      "zh": "我们的星球72%的面积覆盖着水。",
+      "sentenceDe": "Unser Planet ist zu 72% mit Wasser bedeckt.",
+      "sentenceZh": "我们的星球72%的面积覆盖着水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p20",
+      "german": "zu",
+      "zh": "表示百分比",
+      "sentenceDe": "zu",
+      "sentenceZh": "表示百分比",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p21",
+      "german": "Dieses Wasser teilt sich auf in 97% Meerwasser, 2,7% Süßwasser und nur 0,3% Trinkwasser.",
+      "zh": "这些覆盖地球表面72%面积的水，可以分为97%的海水，2.7%的淡水以及 0.3%的饮用水。",
+      "sentenceDe": "Dieses Wasser teilt sich auf in 97% Meerwasser, 2,7% Süßwasser und nur 0,3% Trinkwasser.",
+      "sentenceZh": "这些覆盖地球表面72%面积的水，可以分为97%的海水，2.7%的淡水以及 0.3%的饮用水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p22",
+      "german": "etwas teilt sich in etwas auf",
+      "zh": "某物可以分为 ...",
+      "sentenceDe": "etwas teilt sich in etwas auf",
+      "sentenceZh": "某物可以分为 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p23",
+      "german": "Der menschliche Körper besteht zu 70% aus Wasser.",
+      "zh": "人的身体70%是由水组成的。",
+      "sentenceDe": "Der menschliche Körper besteht zu 70% aus Wasser.",
+      "sentenceZh": "人的身体70%是由水组成的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p24",
+      "german": "Es bringt wichtige Nährstoffe in den Körper und spült nicht benötigte Stoffe wieder aus dem Körper.",
+      "zh": "水会把重要的营养物质带入我们体内，再把我们身体里不再需要的物质带出体外。",
+      "sentenceDe": "Es bringt wichtige Nährstoffe in den Körper und spült nicht benötigte Stoffe wieder aus dem Körper.",
+      "sentenceZh": "水会把重要的营养物质带入我们体内，再把我们身体里不再需要的物质带出体外。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p25",
+      "german": "es",
+      "zh": "指代 Wasser",
+      "sentenceDe": "es",
+      "sentenceZh": "指代 Wasser",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p26",
+      "german": "Ohne Wasser kann man nicht länger als acht Tage überleben.",
+      "zh": "要是没有水，人不能活过8天。",
+      "sentenceDe": "Ohne Wasser kann man nicht länger als acht Tage überleben.",
+      "sentenceZh": "要是没有水，人不能活过8天。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p27",
+      "german": "überleben",
+      "zh": "幸存",
+      "sentenceDe": "überleben",
+      "sentenceZh": "幸存",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p28",
+      "german": "Um daran zu erinnern, welche Bedeutung Wasser hat, und daran, dass Wasser etwas sehr Wertvolles ist ,haben die Vereinten Nationen den 22. März zum „Tag des Wassers“ erklärt.",
+      "zh": "为了提醒大家水的重要意义，以及提醒大家水是非常宝贵的，联合国将3月22日宣布为“世界水日”。",
+      "sentenceDe": "Um daran zu erinnern, welche Bedeutung Wasser hat, und daran, dass Wasser etwas sehr Wertvolles ist ,haben die Vereinten Nationen den 22. März zum „Tag des Wassers“ erklärt.",
+      "sentenceZh": "为了提醒大家水的重要意义，以及提醒大家水是非常宝贵的，联合国将3月22日宣布为“世界水日”。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p29",
+      "german": "etwas (A) zu etwas (D) erklären",
+      "zh": "宣布",
+      "sentenceDe": "etwas (A) zu etwas (D) erklären",
+      "sentenceZh": "宣布",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p30",
+      "german": "Eineinhalb bis zwei Liter Flüssigkeit pro Tag sollte ein Erwachsener zu sich nehmen.",
+      "zh": "一个成年人每天应该摄入1.5到2升的液体。",
+      "sentenceDe": "Eineinhalb bis zwei Liter Flüssigkeit pro Tag sollte ein Erwachsener zu sich nehmen.",
+      "sentenceZh": "一个成年人每天应该摄入1.5到2升的液体。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p31",
+      "german": "etwas zu sich nehmen",
+      "zh": "吃，喝，摄入",
+      "sentenceDe": "etwas zu sich nehmen",
+      "sentenceZh": "吃，喝，摄入",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p32",
+      "german": "Sportler, Schwerstarbeiter und Senioren sollten am häufigsten zur Wasserflasche greifen.",
+      "zh": "而运动员，体力工作者以及退休的老人更应该频繁的喝水。",
+      "sentenceDe": "Sportler, Schwerstarbeiter und Senioren sollten am häufigsten zur Wasserflasche greifen.",
+      "sentenceZh": "而运动员，体力工作者以及退休的老人更应该频繁的喝水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p33",
+      "german": "sollte",
+      "zh": "情态动词的虚拟式， 表建议",
+      "sentenceDe": "sollte",
+      "sentenceZh": "情态动词的虚拟式， 表建议",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p34",
+      "german": "Weiches Wasser bricht den Stein.",
+      "zh": "柔软的水也可以击破石块。",
+      "sentenceDe": "Weiches Wasser bricht den Stein.",
+      "sentenceZh": "柔软的水也可以击破石块。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p35",
+      "german": "ins kalte Wasser springen",
+      "zh": "跳入冰冷的水里 -> 被迫做某事",
+      "sentenceDe": "ins kalte Wasser springen",
+      "sentenceZh": "跳入冰冷的水里 -> 被迫做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p36",
+      "german": "sich über Wasser halten",
+      "zh": "勉强维持生计",
+      "sentenceDe": "sich über Wasser halten",
+      "sentenceZh": "勉强维持生计",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p37",
+      "german": "auch nur mit Wasser kochen",
+      "zh": "无米下锅，生活艰难",
+      "sentenceDe": "auch nur mit Wasser kochen",
+      "sentenceZh": "无米下锅，生活艰难",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p38",
+      "german": "„In neun Jahren dreizehn Mal Hochwasser – da kann man schon verzweifeln.",
+      "zh": "“ 在九年里经历13次洪水，那可真是绝望了。",
+      "sentenceDe": "„In neun Jahren dreizehn Mal Hochwasser – da kann man schon verzweifeln.",
+      "sentenceZh": "“ 在九年里经历13次洪水，那可真是绝望了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p39",
+      "german": "verzweifeln",
+      "zh": "绝望",
+      "sentenceDe": "verzweifeln",
+      "sentenceZh": "绝望",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p40",
+      "german": "Zusammen mit ihrem Mann führte sie bis vor wenigen Jahren ein renommiertes Ausflugslokal direkt am Rheinufer.",
+      "zh": "直到几年前 Elisabeth 还和她的丈夫一起经营一家就位于莱茵河畔的有名的景区餐馆。",
+      "sentenceDe": "Zusammen mit ihrem Mann führte sie bis vor wenigen Jahren ein renommiertes Ausflugslokal direkt am Rheinufer.",
+      "sentenceZh": "直到几年前 Elisabeth 还和她的丈夫一起经营一家就位于莱茵河畔的有名的景区餐馆。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p41",
+      "german": "bis vor wenigen Jahren",
+      "zh": "直到几年前",
+      "sentenceDe": "bis vor wenigen Jahren",
+      "sentenceZh": "直到几年前",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p42",
+      "german": "ein Ausflugslokal führen",
+      "zh": "经营一家景区餐馆",
+      "sentenceDe": "ein Ausflugslokal führen",
+      "sentenceZh": "经营一家景区餐馆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p43",
+      "german": "renommiert",
+      "zh": "有名的",
+      "sentenceDe": "renommiert",
+      "sentenceZh": "有名的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p44",
+      "german": "„Schon wenn die Schneeschmelze in den Alpen begann, konnten wir nicht mehr schlafen – es war Furchtbar.",
+      "zh": "“ 只要阿尔卑斯山的积雪开始融化，我们就夜不成眠，再也无法安心入睡， 因为这一切都太可怕了。",
+      "sentenceDe": "„Schon wenn die Schneeschmelze in den Alpen begann, konnten wir nicht mehr schlafen – es war Furchtbar.",
+      "sentenceZh": "“ 只要阿尔卑斯山的积雪开始融化，我们就夜不成眠，再也无法安心入睡， 因为这一切都太可怕了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p45",
+      "german": "Seit über zehn Jahren geht der „Wasserverbrauch“, die Wassernutzung, in Deutschland zurück.",
+      "zh": "10多年以来，德国的用水持续下降。",
+      "sentenceDe": "Seit über zehn Jahren geht der „Wasserverbrauch“, die Wassernutzung, in Deutschland zurück.",
+      "sentenceZh": "10多年以来，德国的用水持续下降。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p46",
+      "german": "zurückgehen = sinken",
+      "zh": "下降",
+      "sentenceDe": "zurückgehen = sinken",
+      "sentenceZh": "下降",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p47",
+      "german": "Dies ist im Vergleich zu anderen Industriestaaten ein niedriger Wert.",
+      "zh": "这个数值和其他发达国家相比是比较低的数值了。",
+      "sentenceDe": "Dies ist im Vergleich zu anderen Industriestaaten ein niedriger Wert.",
+      "sentenceZh": "这个数值和其他发达国家相比是比较低的数值了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p48",
+      "german": "im Vergleich zu",
+      "zh": "和 … 相比",
+      "sentenceDe": "im Vergleich zu",
+      "sentenceZh": "和 … 相比",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p49",
+      "german": "Das Bild/Die Grafik zeigt …",
+      "zh": "图片/图表描绘了...",
+      "sentenceDe": "Das Bild/Die Grafik zeigt …",
+      "sentenceZh": "图片/图表描绘了...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p50",
+      "german": "Die Grafik zeigt die Aufteilung des häuslichen Wasserverbrauchs in Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Grafik zeigt die Aufteilung des häuslichen Wasserverbrauchs in Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p51",
+      "german": "Die Grafik zeigt die Verwendung vom Trinkwasser in deutschen Haushalten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Grafik zeigt die Verwendung vom Trinkwasser in deutschen Haushalten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p52",
+      "german": "Das Bild/Die Grafik/Der Text gibt Informationen über …",
+      "zh": "图片/图表/文章给出了关于 … 的信息",
+      "sentenceDe": "Das Bild/Die Grafik/Der Text gibt Informationen über …",
+      "sentenceZh": "图片/图表/文章给出了关于 … 的信息",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p53",
+      "german": "Die Grafik gibt Informationen über die Verwendung vom Trinkwasser in deutschen Haushalten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Grafik gibt Informationen über die Verwendung vom Trinkwasser in deutschen Haushalten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p54",
+      "german": "Thema des Bildes/der Grafik/des Textes ist ....",
+      "zh": "图片/图表/文章的主题是 …",
+      "sentenceDe": "Thema des Bildes/der Grafik/des Textes ist ....",
+      "sentenceZh": "图片/图表/文章的主题是 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p55",
+      "german": "Thema der Grafik ist die Verwendung vom Trinkwasser in deutschen Haushalten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Thema der Grafik ist die Verwendung vom Trinkwasser in deutschen Haushalten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p56",
+      "german": "Sehr viele/Die meisten/Nur weinige/Nur ... Prozent/Fast",
+      "zh": "很多/大多数/很少的/只有百分之 … /几乎没有 …",
+      "sentenceDe": "Sehr viele/Die meisten/Nur weinige/Nur ... Prozent/Fast",
+      "sentenceZh": "很多/大多数/很少的/只有百分之 … /几乎没有 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p57",
+      "german": "Im Vergleich zu ....",
+      "zh": "和 … 相比",
+      "sentenceDe": "Im Vergleich zu ....",
+      "sentenceZh": "和 … 相比",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p58",
+      "german": "Es ist interessant, dass beim Kochen und Trinken nur sehr wenig Wasser verbraucht wird.",
+      "zh": "有趣的是，图表中在吃喝方面只用了很少的水。",
+      "sentenceDe": "Es ist interessant, dass beim Kochen und Trinken nur sehr wenig Wasser verbraucht wird.",
+      "sentenceZh": "有趣的是，图表中在吃喝方面只用了很少的水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p59",
+      "german": "Für das Duschen und Baden wird sehr viel Wasser, etwa 40 Liter, verbraucht.",
+      "zh": "用于淋浴和洗澡也要消耗很多水，大约在40升左右。",
+      "sentenceDe": "Für das Duschen und Baden wird sehr viel Wasser, etwa 40 Liter, verbraucht.",
+      "sentenceZh": "用于淋浴和洗澡也要消耗很多水，大约在40升左右。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p60",
+      "german": "Fast ein Drittel des Trinkwassers braucht man für die Toilettenspülung. Das ist genauso viel wie der Wasserverbrauch beim Wäschewaschen.",
+      "zh": "人均每日用水量的三分之一用于卫生间的冲洗。消耗在洗衣服的用水也差不多。",
+      "sentenceDe": "Fast ein Drittel des Trinkwassers braucht man für die Toilettenspülung. Das ist genauso viel wie der Wasserverbrauch beim Wäschewaschen.",
+      "sentenceZh": "人均每日用水量的三分之一用于卫生间的冲洗。消耗在洗衣服的用水也差不多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p61",
+      "german": "Im Vergleich zum Wäschewaschen verbraucht man beim Geschirrspülen und Putzen nur halb so viel Wasser.",
+      "zh": "和洗衣服相比，洗餐具和打扫方面只消耗一半的用水。",
+      "sentenceDe": "Im Vergleich zum Wäschewaschen verbraucht man beim Geschirrspülen und Putzen nur halb so viel Wasser.",
+      "sentenceZh": "和洗衣服相比，洗餐具和打扫方面只消耗一半的用水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p62",
+      "german": "In meinem Land/Bei uns …",
+      "zh": "在我的国家/在我们那 …",
+      "sentenceDe": "In meinem Land/Bei uns …",
+      "sentenceZh": "在我的国家/在我们那 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p63",
+      "german": "Ich finde/Ich glaube, …",
+      "zh": "我觉得 …",
+      "sentenceDe": "Ich finde/Ich glaube, …",
+      "sentenceZh": "我觉得 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p64",
+      "german": "Interessantes ist, dass… /Ich finde es interessant/seltsam, dass ....",
+      "zh": "有意思的是 … /我觉得有点很有趣 … /我觉得有点很奇怪 ....",
+      "sentenceDe": "Interessantes ist, dass… /Ich finde es interessant/seltsam, dass ....",
+      "sentenceZh": "有意思的是 … /我觉得有点很有趣 … /我觉得有点很奇怪 ....",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p65",
+      "german": "Es überrascht mich, dass … /Ich frage mich, warum …",
+      "zh": "有一点令我很惊讶 … /我问我自己，为什么会 …",
+      "sentenceDe": "Es überrascht mich, dass … /Ich frage mich, warum …",
+      "sentenceZh": "有一点令我很惊讶 … /我问我自己，为什么会 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-5-p66",
+      "german": "Ich frage mich, warum die Deutschen so viel Wasser zum Baden und Duschen verwenden, in Deutschland ist es doch gar nicht so heiß.",
+      "zh": "我不知道德国人用于洗澡的水这么多，因为德国并不是很热。",
+      "sentenceDe": "Ich frage mich, warum die Deutschen so viel Wasser zum Baden und Duschen verwenden, in Deutschland ist es doch gar nicht so heiß.",
+      "sentenceZh": "我不知道德国人用于洗澡的水这么多，因为德国并不是很热。",
+      "pos": "phrase"
+    }
+  ]
+}

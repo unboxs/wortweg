@@ -1,0 +1,469 @@
+{
+  "lessonId": "a2-l12-2",
+  "unitId": "pd-a2-l12-2",
+  "items": [
+    {
+      "id": "pd-a2-l12-2-v1",
+      "german": "der Aufzugführer",
+      "zh": "电梯司机",
+      "sentenceDe": "der Aufzugführer",
+      "sentenceZh": "电梯司机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v2",
+      "german": "die Sekunde",
+      "zh": "秒",
+      "sentenceDe": "die Sekunde",
+      "sentenceZh": "秒",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v3",
+      "german": "die Minute",
+      "zh": "分钟",
+      "sentenceDe": "die Minute",
+      "sentenceZh": "分钟",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v4",
+      "german": "die Stunde",
+      "zh": "小时",
+      "sentenceDe": "die Stunde",
+      "sentenceZh": "小时",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v5",
+      "german": "die Glaskuppel",
+      "zh": "玻璃穹顶",
+      "sentenceDe": "die Glaskuppel",
+      "sentenceZh": "玻璃穹顶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v6",
+      "german": "das Erdgeschoss",
+      "zh": "底层",
+      "sentenceDe": "das Erdgeschoss",
+      "sentenceZh": "底层",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v7",
+      "german": "das Dachgeschoss",
+      "zh": "顶层",
+      "sentenceDe": "das Dachgeschoss",
+      "sentenceZh": "顶层",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v8",
+      "german": "das Glas",
+      "zh": "玻璃",
+      "sentenceDe": "das Glas",
+      "sentenceZh": "玻璃",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v9",
+      "german": "das Liftboy",
+      "zh": "电梯司机",
+      "sentenceDe": "das Liftboy",
+      "sentenceZh": "电梯司机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v10",
+      "german": "die Rolltreppe",
+      "zh": "自动电梯 (楼梯状的，商场里每两层楼之间的)",
+      "sentenceDe": "die Rolltreppe",
+      "sentenceZh": "自动电梯 (楼梯状的，商场里每两层楼之间的)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v11",
+      "german": "erzählen",
+      "zh": "讲述",
+      "sentenceDe": "erzählen",
+      "sentenceZh": "讲述",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l12-2-v12",
+      "german": "der Knopf",
+      "zh": "按钮",
+      "sentenceDe": "der Knopf",
+      "sentenceZh": "按钮",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v13",
+      "german": "die Auskunft",
+      "zh": "(打听到的) 情况，(询问后的) 答复",
+      "sentenceDe": "die Auskunft",
+      "sentenceZh": "(打听到的) 情况，(询问后的) 答复",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v14",
+      "german": "Auskunft geben",
+      "zh": "给予答复",
+      "sentenceDe": "Auskunft geben",
+      "sentenceZh": "给予答复"
+    },
+    {
+      "id": "pd-a2-l12-2-v15",
+      "german": "das Ende",
+      "zh": "结束，终结",
+      "sentenceDe": "das Ende",
+      "sentenceZh": "结束，终结",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v16",
+      "german": "die Presse",
+      "zh": "新闻界",
+      "sentenceDe": "die Presse",
+      "sentenceZh": "新闻界",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v17",
+      "german": "die Pressefreiheit",
+      "zh": "新闻自由",
+      "sentenceDe": "die Pressefreiheit",
+      "sentenceZh": "新闻自由",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-v18",
+      "german": "das Pressebüro",
+      "zh": "新闻界办公室",
+      "sentenceDe": "das Pressebüro",
+      "sentenceZh": "新闻界办公室",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-2-p1",
+      "german": "Aufzug (上下直达的)",
+      "zh": "电梯",
+      "sentenceDe": "Aufzug (上下直达的)",
+      "sentenceZh": "电梯",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p2",
+      "german": "Führer",
+      "zh": "领导指挥的人 -> Reiseführer 导游",
+      "sentenceDe": "Führer",
+      "sentenceZh": "领导指挥的人 -> Reiseführer 导游",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p3",
+      "german": "500 Mal",
+      "zh": "500次",
+      "sentenceDe": "500 Mal",
+      "sentenceZh": "500次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p4",
+      "german": "bis zu",
+      "zh": "在...之内 Der Aufzugführer fährt bis zu 500 Mal in 8 Stunden mit dem Aufzug. 电梯司机每天8个小时乘电梯直达500次。",
+      "sentenceDe": "bis zu",
+      "sentenceZh": "在...之内 Der Aufzugführer fährt bis zu 500 Mal in 8 Stunden mit dem Aufzug. 电梯司机每天8个小时乘电梯直达500次。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p5",
+      "german": "nach oben",
+      "zh": "向上 Zuerst fährt er nach oben, dann wieder nach unten. 首先他要往上，接下来他要往下。",
+      "sentenceDe": "nach oben",
+      "sentenceZh": "向上 Zuerst fährt er nach oben, dann wieder nach unten. 首先他要往上，接下来他要往下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p6",
+      "german": "nach",
+      "zh": "+ 方向 + fahren/gehen",
+      "sentenceDe": "nach",
+      "sentenceZh": "+ 方向 + fahren/gehen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p7",
+      "german": "nach links",
+      "zh": "向左 / nach rechts 向右",
+      "sentenceDe": "nach links",
+      "sentenceZh": "向左 / nach rechts 向右",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p8",
+      "german": "aus…",
+      "zh": "由...制成",
+      "sentenceDe": "aus…",
+      "sentenceZh": "由...制成",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p9",
+      "german": "Liftboy = Aufzugführer",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Liftboy = Aufzugführer",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p10",
+      "german": "von etwas (D.) erzählen",
+      "zh": "讲述关于...的事情",
+      "sentenceDe": "von etwas (D.) erzählen",
+      "sentenceZh": "讲述关于...的事情",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p11",
+      "german": "etwas (A.) erzählen, eine Geschichte erzählen",
+      "zh": "我讲一个故事",
+      "sentenceDe": "etwas (A.) erzählen, eine Geschichte erzählen",
+      "sentenceZh": "我讲一个故事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p12",
+      "german": "drücken",
+      "zh": "按，压",
+      "sentenceDe": "drücken",
+      "sentenceZh": "按，压",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p13",
+      "german": "Ende gut, alles gut.",
+      "zh": "结局好一切都好。",
+      "sentenceDe": "Ende gut, alles gut.",
+      "sentenceZh": "结局好一切都好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p14",
+      "german": "geöffnet sein",
+      "zh": "开放的 Wie lange ist das Gebäude geöffnet? 这个建筑一般对外开放多少时间呢？",
+      "sentenceDe": "geöffnet sein",
+      "sentenceZh": "开放的 Wie lange ist das Gebäude geöffnet? 这个建筑一般对外开放多少时间呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p15",
+      "german": "Wie lange ist die Bibliothek geöffnet?",
+      "zh": "图书馆开放多少时间？",
+      "sentenceDe": "Wie lange ist die Bibliothek geöffnet?",
+      "sentenceZh": "图书馆开放多少时间？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p16",
+      "german": "eine Ausstellung veranstalten",
+      "zh": "举办一个展览会",
+      "sentenceDe": "eine Ausstellung veranstalten",
+      "sentenceZh": "举办一个展览会",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p17",
+      "german": "Pressebüros = die Büros für die Presse",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Pressebüros = die Büros für die Presse",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p18",
+      "german": "am Eingang",
+      "zh": "在入口处 Die Aufzüge sind vorn, am Eingang. 电梯在前面入口的地方。",
+      "sentenceDe": "am Eingang",
+      "sentenceZh": "在入口处 Die Aufzüge sind vorn, am Eingang. 电梯在前面入口的地方。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p19",
+      "german": "am Ausgang",
+      "zh": "在出口处",
+      "sentenceDe": "am Ausgang",
+      "sentenceZh": "在出口处",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p20",
+      "german": "Wie komme ich zu …?",
+      "zh": "我怎么去 ...?",
+      "sentenceDe": "Wie komme ich zu …?",
+      "sentenceZh": "我怎么去 ...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p21",
+      "german": "zur = zu der, zum = zu dem",
+      "zh": "例如：zum Supermarkt",
+      "sentenceDe": "zur = zu der, zum = zu dem",
+      "sentenceZh": "例如：zum Supermarkt",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p22",
+      "german": "Wo liegen/liegt …? …",
+      "zh": "在什么地方？",
+      "sentenceDe": "Wo liegen/liegt …? …",
+      "sentenceZh": "在什么地方？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p23",
+      "german": "Entschuldigung, ich suche …",
+      "zh": "不好意思，我正在找 ...",
+      "sentenceDe": "Entschuldigung, ich suche …",
+      "sentenceZh": "不好意思，我正在找 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p24",
+      "german": "Wo sind/ist …? …",
+      "zh": "在哪里？",
+      "sentenceDe": "Wo sind/ist …? …",
+      "sentenceZh": "在哪里？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p25",
+      "german": "Gibt es hier …?",
+      "zh": "这里是 … 吗？",
+      "sentenceDe": "Gibt es hier …?",
+      "sentenceZh": "这里是 … 吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p26",
+      "german": "Entschuldigung!",
+      "zh": "不好意思，打扰了。",
+      "sentenceDe": "Entschuldigung!",
+      "sentenceZh": "不好意思，打扰了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p27",
+      "german": "Können Sie mir helfen?",
+      "zh": "您能帮助我一下吗？",
+      "sentenceDe": "Können Sie mir helfen?",
+      "sentenceZh": "您能帮助我一下吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p28",
+      "german": "Können Sie mir sagen?",
+      "zh": "您能告诉我一下吗？",
+      "sentenceDe": "Können Sie mir sagen?",
+      "sentenceZh": "您能告诉我一下吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p29",
+      "german": "Ich habe eine Frage.",
+      "zh": "我有一个问题，我想问一下。",
+      "sentenceDe": "Ich habe eine Frage.",
+      "sentenceZh": "我有一个问题，我想问一下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p30",
+      "german": "Können Sie mir sagen, wo die Bibliothek ist?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Können Sie mir sagen, wo die Bibliothek ist?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p31",
+      "german": "oben",
+      "zh": "上面 unten - 下面",
+      "sentenceDe": "oben",
+      "sentenceZh": "上面 unten - 下面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p32",
+      "german": "links",
+      "zh": "在左边 rechts - 在右边",
+      "sentenceDe": "links",
+      "sentenceZh": "在左边 rechts - 在右边",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p33",
+      "german": "hinten",
+      "zh": "在后边 in der Mitte - 在中间",
+      "sentenceDe": "hinten",
+      "sentenceZh": "在后边 in der Mitte - 在中间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p34",
+      "german": "sein, liegen, stehen, bleiben",
+      "zh": "等表示状态，静止的动词。",
+      "sentenceDe": "sein, liegen, stehen, bleiben",
+      "sentenceZh": "等表示状态，静止的动词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p35",
+      "german": "nach + Ortsadverbien",
+      "zh": "（笔记短语）",
+      "sentenceDe": "nach + Ortsadverbien",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p36",
+      "german": "nach oben",
+      "zh": "往上 nach unten - 往下",
+      "sentenceDe": "nach oben",
+      "sentenceZh": "往上 nach unten - 往下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p37",
+      "german": "nach links",
+      "zh": "往左 nach rechts - 往右",
+      "sentenceDe": "nach links",
+      "sentenceZh": "往左 nach rechts - 往右",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p38",
+      "german": "nach vorn",
+      "zh": "往前 nach hinten - 往后",
+      "sentenceDe": "nach vorn",
+      "sentenceZh": "往前 nach hinten - 往后",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p39",
+      "german": "in die Mitte",
+      "zh": "往中间",
+      "sentenceDe": "in die Mitte",
+      "sentenceZh": "往中间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-2-p40",
+      "german": "gehen, fahren",
+      "zh": "等表示动态，要加方向补足语的动词。",
+      "sentenceDe": "gehen, fahren",
+      "sentenceZh": "等表示动态，要加方向补足语的动词。",
+      "pos": "phrase"
+    }
+  ]
+}

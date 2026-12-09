@@ -1,10 +1,17 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { describe, expect, it } from 'vitest'
-import { BANK } from '../data/bank'
+import { describe, expect, it, beforeAll } from 'vitest'
+import { BANK, resetWordBankForTests } from '../data/bank'
+import { loadWordBankFromFile } from '../data/bank/loadWordBankFromFile'
 import { startLearnSession, testsUnlocked } from './bank-vocab-learn'
 
 const root = join(import.meta.dirname, '../..')
+
+
+beforeAll(async () => {
+  resetWordBankForTests()
+  await loadWordBankFromFile(join(process.cwd(), 'public/data/word-bank.json'))
+})
 
 describe('COM-29 study tabs + learn-before-test', () => {
   it('every Study home tab has icon + column inner structure', () => {

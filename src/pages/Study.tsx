@@ -20,7 +20,7 @@ import { takeInDeckOrder } from '../lib/apkg/order'
 import { listNotes } from '../lib/apkg/storage'
 import { noteToSeed } from '../lib/apkg/seed'
 import type { StoredNote } from '../lib/apkg/types'
-import { BANK } from '../data/bank'
+import { useWordBank } from '../hooks/useWordBank'
 import { DeckImage, ExampleList, GrammarLine } from '../components/ImportedBits'
 import { IpaLine } from '../components/IpaLine'
 import { Gloss } from '../components/Gloss'
@@ -104,6 +104,8 @@ const typingIn = (e: KeyboardEvent): boolean => {
 }
 
 export default function Study() {
+  const { categories: BANK } = useWordBank()
+
   const nav = useNavigate()
   const lists = useStore((s) => s.lists)
   const settings = useStore((s) => s.settings)

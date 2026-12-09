@@ -1,0 +1,1153 @@
+{
+  "id": "a1-l3-5",
+  "level": "A1",
+  "lektion": 3,
+  "teil": 5,
+  "title": "Lektion 3-5 Wie viel Uhr ist es?",
+  "topic": "Wie viel Uhr ist es?",
+  "excerpt": "官方报时；情态动词 (möchte)；可分动词",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 3"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 3"
+  ],
+  "date": "2013-07-14",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%203/2013/07/14/lektion-3-5.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l3-5-s01",
+      "order": 1,
+      "heading": "die offizielle Zeitangabe 官方报时",
+      "level": "h2",
+      "heading_path": [
+        "die offizielle Zeitangabe 官方报时"
+      ],
+      "kind": "mixed",
+      "body_text": "[note] offiziell 官方的；Angabe 说明；Zeitangabe 时间说明\n[note] 官方报时：电视电台常用；非官方报时：日常生活使用；比如：晚上7点45分，官方报时表达为19点45分，非官方报时表达为晚上七点三刻。\n[note] - Das Casting fängt um zehn Uhr an.\n[note] - Das Casting fängt um zehn Uhr dreißig an.\n[note] um 小时 (24小时制) Uhr 分钟\n[note] 6.00 Uhr | um sechs Uhr\n[note] 8.45 Uhr | um acht Uhr fünfundvierzig\n[note] 9.00 Uhr | um neun Uhr\n[note] 12.30 Uhr | um zwölf Uhr dreißig\n[note] 15.00 Uhr | um fünfzehn Uhr\n[note] 20.15 Uhr | um zwanzig Uhr fünfzehn\n[note] - 在德语中表达时间时钟和分钟之间用 \"点\" 隔开，数字后加 Uhr\n[note] - 朗读时数字中的 \"点\" 不读出来\nBeispiele:\n- Das Casting fängt um zehn Uhr an. 海选10点钟开始。\n- Wann fängt das Casting an? 海选几点钟开始？\n- Frau Braun ist um elf Uhr dran. 在11点轮到 Braun 女士。\n- Wann ist Frau Braun dran? 什么时候轮到 Braun 女士呢？\n- Wir gehen um neunzehn Uhr dreißig ins Kino. 我们19点30分去看电影。\n- Wann geht Ihr ins Kino? 你们什么时候去看电影呢？\nVergleich 比较\n现在几点了？ | 现在...\nWie viel Uhr ist es? | Es ist zehn Uhr.\nWie spät ist es? | Es ist zehn Uhr.\n什么时候...\n[note] - Wann lernst du Deutsch?\n[note] - Ich lerne um 20 Uhr Deutsch. / Ich lerne am Abend Deutsch.\n在几点...? Um wie viel Uhr...?\n[note] - Um wie viel Uhr lernst du Deutsch?\n[note] - Ich lerne um 20 Uhr Deutsch.\n[note] - 在表示时间状语的时候，需要用介词 um\n[note] - 单纯问时间，时间作表语，不加 um",
+      "notes_zh": "offiziell 官方的；Angabe 说明；Zeitangabe 时间说明\n官方报时：电视电台常用；非官方报时：日常生活使用；比如：晚上7点45分，官方报时表达为19点45分，非官方报时表达为晚上七点三刻。\nDas Casting fängt um zehn Uhr an.\nDas Casting fängt um zehn Uhr dreißig an.\num 小时 (24小时制) Uhr 分钟\n在德语中表达时间时钟和分钟之间用 \"点\" 隔开，数字后加 Uhr\n朗读时数字中的 \"点\" 不读出来\nWann lernst du Deutsch?\nIch lerne um 20 Uhr Deutsch. / Ich lerne am Abend Deutsch.\nUm wie viel Uhr lernst du Deutsch?\nIch lerne um 20 Uhr Deutsch.\n在表示时间状语的时候，需要用介词 um\n单纯问时间，时间作表语，不加 um",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "6.00 Uhr",
+              "um sechs Uhr"
+            ],
+            [
+              "8.45 Uhr",
+              "um acht Uhr fünfundvierzig"
+            ],
+            [
+              "9.00 Uhr",
+              "um neun Uhr"
+            ],
+            [
+              "12.30 Uhr",
+              "um zwölf Uhr dreißig"
+            ],
+            [
+              "15.00 Uhr",
+              "um fünfzehn Uhr"
+            ],
+            [
+              "20.15 Uhr",
+              "um zwanzig Uhr fünfzehn"
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "现在几点了？",
+              "现在..."
+            ],
+            [
+              "Wie viel Uhr ist es?",
+              "Es ist zehn Uhr."
+            ],
+            [
+              "Wie spät ist es?",
+              "Es ist zehn Uhr."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "offiziell 官方的；Angabe 说明；Zeitangabe 时间说明"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "官方报时：电视电台常用；非官方报时：日常生活使用；比如：晚上7点45分，官方报时表达为19点45分，非官方报时表达为晚上七点三刻。"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Das Casting fängt um zehn Uhr an.",
+                  "children": []
+                },
+                {
+                  "text": "Das Casting fängt um zehn Uhr dreißig an.",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "um 小时 (24小时制) Uhr 分钟"
+            },
+            {
+              "type": "table",
+              "table": {
+                "header": null,
+                "rows": [
+                  [
+                    "6.00 Uhr",
+                    "um sechs Uhr"
+                  ],
+                  [
+                    "8.45 Uhr",
+                    "um acht Uhr fünfundvierzig"
+                  ],
+                  [
+                    "9.00 Uhr",
+                    "um neun Uhr"
+                  ],
+                  [
+                    "12.30 Uhr",
+                    "um zwölf Uhr dreißig"
+                  ],
+                  [
+                    "15.00 Uhr",
+                    "um fünfzehn Uhr"
+                  ],
+                  [
+                    "20.15 Uhr",
+                    "um zwanzig Uhr fünfzehn"
+                  ]
+                ],
+                "n_rows": 6,
+                "n_cols": 2,
+                "has_spans": false,
+                "images": []
+              }
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "在德语中表达时间时钟和分钟之间用 \"点\" 隔开，数字后加 Uhr",
+                  "children": []
+                },
+                {
+                  "text": "朗读时数字中的 \"点\" 不读出来",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Das Casting fängt um zehn Uhr an. 海选10点钟开始。",
+              "children": []
+            },
+            {
+              "text": "Wann fängt das Casting an? 海选几点钟开始？",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Frau Braun ist um elf Uhr dran. 在11点轮到 Braun 女士。",
+              "children": []
+            },
+            {
+              "text": "Wann ist Frau Braun dran? 什么时候轮到 Braun 女士呢？",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wir gehen um neunzehn Uhr dreißig ins Kino. 我们19点30分去看电影。",
+              "children": []
+            },
+            {
+              "text": "Wann geht Ihr ins Kino? 你们什么时候去看电影呢？",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vergleich 比较"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "现在几点了？",
+                "现在..."
+              ],
+              [
+                "Wie viel Uhr ist es?",
+                "Es ist zehn Uhr."
+              ],
+              [
+                "Wie spät ist es?",
+                "Es ist zehn Uhr."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "什么时候..."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Wann lernst du Deutsch?",
+                  "children": []
+                },
+                {
+                  "text": "Ich lerne um 20 Uhr Deutsch. / Ich lerne am Abend Deutsch.",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "在几点...? Um wie viel Uhr...?"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Um wie viel Uhr lernst du Deutsch?",
+                  "children": []
+                },
+                {
+                  "text": "Ich lerne um 20 Uhr Deutsch.",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "在表示时间状语的时候，需要用介词 um",
+                  "children": []
+                },
+                {
+                  "text": "单纯问时间，时间作表语，不加 um",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "offiziell",
+          "zh": "官方的；Angabe 说明；Zeitangabe 时间说明",
+          "kind": "word"
+        },
+        {
+          "de": "Das Casting fängt um zehn Uhr an.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Casting fängt um zehn Uhr dreißig an.",
+          "kind": "sentence"
+        },
+        {
+          "de": "um",
+          "zh": "小时 (24小时制) Uhr 分钟",
+          "kind": "word"
+        },
+        {
+          "de": "Das Casting fängt um zehn Uhr an.",
+          "zh": "海选10点钟开始。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wann fängt das Casting an?",
+          "zh": "海选几点钟开始？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Frau Braun ist um elf Uhr dran.",
+          "zh": "在11点轮到 Braun 女士。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wann ist Frau Braun dran?",
+          "zh": "什么时候轮到 Braun 女士呢？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir gehen um neunzehn Uhr dreißig ins Kino.",
+          "zh": "我们19点30分去看电影。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wann geht Ihr ins Kino?",
+          "zh": "你们什么时候去看电影呢？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Vergleich",
+          "zh": "比较",
+          "kind": "word"
+        },
+        {
+          "de": "Wie viel Uhr ist es?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Es ist zehn Uhr.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie spät ist es?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wann lernst du Deutsch?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich lerne um 20 Uhr Deutsch. / Ich lerne am Abend Deutsch.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Um wie viel Uhr lernst du Deutsch?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich lerne um 20 Uhr Deutsch.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-5-s02",
+      "order": 2,
+      "heading": "Modalverb \"möchte\" (情态动词 \"möchte\")",
+      "level": "h2",
+      "heading_path": [
+        "Modalverb \"möchte\" (情态动词 \"möchte\")"
+      ],
+      "kind": "phrases",
+      "body_text": "Beispiele:\nIch möchte ein Buch. (我想要一本书) möchte + 宾语 实义动词\n[note] 这里 möchte 解释为 \"想要\"，直接加第四格宾语。如: Ich möchte ein Eis. 我想要冰淇淋。\nIch möchte ein Buch schreiben. (我想要写一本书) möchte + 动词不定式 情态动词\n[note] möchte 作情态动词，加动词不定式 (动词原形)，动词原形放在词尾。\n区分 möchte 作为实义动词和情态动词的方法：\n句子中如果有第二个动词的原形，则 möchte 作为情态动词使用；反之则作为实义动词。\n- Ich möchte ein Buch.\n- Ich möchte ein Buch schreiben.\n[note] möchte 作为实义动词和情态动词的区别，体现在动词变位的不同上。因此一定要掌握区分 möchte 作为实义动词和情态动词的方法。",
+      "notes_zh": "这里 möchte 解释为 \"想要\"，直接加第四格宾语。如: Ich möchte ein Eis. 我想要冰淇淋。\nmöchte 作情态动词，加动词不定式 (动词原形)，动词原形放在词尾。\nmöchte 作为实义动词和情态动词的区别，体现在动词变位的不同上。因此一定要掌握区分 möchte 作为实义动词和情态动词的方法。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich möchte ein Buch. (我想要一本书) möchte + 宾语 实义动词"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "这里 möchte 解释为 \"想要\"，直接加第四格宾语。如: Ich möchte ein Eis. 我想要冰淇淋。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich möchte ein Buch schreiben. (我想要写一本书) möchte + 动词不定式 情态动词"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "möchte 作情态动词，加动词不定式 (动词原形)，动词原形放在词尾。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "区分 möchte 作为实义动词和情态动词的方法："
+        },
+        {
+          "type": "paragraph",
+          "text": "句子中如果有第二个动词的原形，则 möchte 作为情态动词使用；反之则作为实义动词。"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "Ich möchte ein Buch.",
+              "children": []
+            },
+            {
+              "text": "Ich möchte ein Buch schreiben.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "möchte 作为实义动词和情态动词的区别，体现在动词变位的不同上。因此一定要掌握区分 möchte 作为实义动词和情态动词的方法。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich möchte ein Buch. (我想要一本书) möchte",
+          "zh": "+ 宾语 实义动词",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich möchte ein Buch schreiben. (我想要写一本书) möchte",
+          "zh": "+ 动词不定式 情态动词",
+          "kind": "phrase"
+        },
+        {
+          "de": "möchte",
+          "zh": "作情态动词，加动词不定式 (动词原形)，动词原形放在词尾。",
+          "kind": "word"
+        },
+        {
+          "de": "Ich möchte ein Buch.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich möchte ein Buch schreiben.",
+          "kind": "sentence"
+        },
+        {
+          "de": "möchte",
+          "zh": "作为实义动词和情态动词的区别，体现在动词变位的不同上。因此一定要掌握区分 möchte 作为实义动词和情态动词的方法。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-5-s03",
+      "order": 3,
+      "heading": "Konjugation von \"möchte\" (\"möchte\" 作为情态动词的变位)",
+      "level": "h2",
+      "heading_path": [
+        "Konjugation von \"möchte\" (\"möchte\" 作为情态动词的变位)"
+      ],
+      "kind": "grammar",
+      "body_text": "ich | möchte | Ich möchte Deutsch lernen.\ner/sie/er | möchte | Mein Sohn möchte Deutsch lernen.\ndu | möchtest | Möchtest du Deutsch lernen?\nIhr | möchtet | Was möchtet ihr lernen?\nwir/Sie/sie | möchten | Wir möchten auch Deutsch lernen.\n[note] 情态动词的变位形式和普通动词是不一样的，情态动词的变位，第一人称和第三人称单数是同一种变位形式。",
+      "notes_zh": "情态动词的变位形式和普通动词是不一样的，情态动词的变位，第一人称和第三人称单数是同一种变位形式。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "ich",
+              "möchte",
+              "Ich möchte Deutsch lernen."
+            ],
+            [
+              "er/sie/er",
+              "möchte",
+              "Mein Sohn möchte Deutsch lernen."
+            ],
+            [
+              "du",
+              "möchtest",
+              "Möchtest du Deutsch lernen?"
+            ],
+            [
+              "Ihr",
+              "möchtet",
+              "Was möchtet ihr lernen?"
+            ],
+            [
+              "wir/Sie/sie",
+              "möchten",
+              "Wir möchten auch Deutsch lernen."
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "ich",
+                "möchte",
+                "Ich möchte Deutsch lernen."
+              ],
+              [
+                "er/sie/er",
+                "möchte",
+                "Mein Sohn möchte Deutsch lernen."
+              ],
+              [
+                "du",
+                "möchtest",
+                "Möchtest du Deutsch lernen?"
+              ],
+              [
+                "Ihr",
+                "möchtet",
+                "Was möchtet ihr lernen?"
+              ],
+              [
+                "wir/Sie/sie",
+                "möchten",
+                "Wir möchten auch Deutsch lernen."
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "情态动词的变位形式和普通动词是不一样的，情态动词的变位，第一人称和第三人称单数是同一种变位形式。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "ich möchte Ich möchte Deutsch lernen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "er/sie/er möchte Mein Sohn möchte Deutsch lernen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "du möchtest Möchtest du Deutsch lernen?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ihr möchtet Was möchtet ihr lernen?",
+          "kind": "sentence"
+        },
+        {
+          "de": "wir/Sie/sie möchten Wir möchten auch Deutsch lernen.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-5-s04",
+      "order": 4,
+      "heading": "情态动词的语序",
+      "level": "h2",
+      "heading_path": [
+        "情态动词的语序"
+      ],
+      "kind": "mixed",
+      "body_text": " | Modalverb | Satzmitte | Satzende\nIch | möchte | Deutsch | lernen\n[note] möchte 作为变位动词，放在第二位；lernen 放在句尾；宾语成分 Deutsch 放在两者中间。\n | Modalverb | Satzmitte | Satzende\nWir | möchten | um 15 Uhr Fußball | spielen\nWann | möchtet | ihr Urlaub | machen?\n | Möchtest | du die Show | mitmachen?\n[note] 一般疑问句: möchte 放在句首。 mit/machen 可分动词，在搭配情态动词的时候合在一起，以原形出现。",
+      "notes_zh": "möchte 作为变位动词，放在第二位；lernen 放在句尾；宾语成分 Deutsch 放在两者中间。\n一般疑问句: möchte 放在句首。 mit/machen 可分动词，在搭配情态动词的时候合在一起，以原形出现。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Modalverb",
+              "Satzmitte",
+              "Satzende"
+            ],
+            [
+              "Ich",
+              "möchte",
+              "Deutsch",
+              "lernen"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Modalverb",
+              "Satzmitte",
+              "Satzende"
+            ],
+            [
+              "Wir",
+              "möchten",
+              "um 15 Uhr Fußball",
+              "spielen"
+            ],
+            [
+              "Wann",
+              "möchtet",
+              "ihr Urlaub",
+              "machen?"
+            ],
+            [
+              "",
+              "Möchtest",
+              "du die Show",
+              "mitmachen?"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "Modalverb",
+                "Satzmitte",
+                "Satzende"
+              ],
+              [
+                "Ich",
+                "möchte",
+                "Deutsch",
+                "lernen"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "möchte 作为变位动词，放在第二位；lernen 放在句尾；宾语成分 Deutsch 放在两者中间。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "Modalverb",
+                "Satzmitte",
+                "Satzende"
+              ],
+              [
+                "Wir",
+                "möchten",
+                "um 15 Uhr Fußball",
+                "spielen"
+              ],
+              [
+                "Wann",
+                "möchtet",
+                "ihr Urlaub",
+                "machen?"
+              ],
+              [
+                "",
+                "Möchtest",
+                "du die Show",
+                "mitmachen?"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "一般疑问句: möchte 放在句首。 mit/machen 可分动词，在搭配情态动词的时候合在一起，以原形出现。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "möchte",
+          "zh": "作为变位动词，放在第二位；lernen 放在句尾；宾语成分 Deutsch 放在两者中间。",
+          "kind": "word"
+        },
+        {
+          "de": "Wann möchtet ihr Urlaub machen?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Möchtest du die Show mitmachen?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-5-s05",
+      "order": 5,
+      "heading": "Trennbare Verben 可分动词",
+      "level": "h2",
+      "heading_path": [
+        "Trennbare Verben 可分动词"
+      ],
+      "kind": "mixed",
+      "body_text": "fern | / | sehen\n可分前缀 (位于句末) |  | 动词变位部分 (位于句子的第一位或第二位)\nBeispiele:\n1. 陈述句和特殊疑问句：\n | Verb | Satzmitte | Satzende | \nIch | sehe | jeden Tag | fern | 我每天都看电视\nFrau Mainka | macht | sehr gern | mit | Mainka 女士很乐意参加\nDer Produzent | fragt |  | weiter | 制片人继续问道\nWann | findet | das Casting | statt? | 海选什么时候开始？\n2. 一般疑问句和祈使句：\nFüllen | Sie | das Formular | aus | 请您填写下这个表格\nFängt | das Casting | um 10 Uhr | an? | 海选在10点钟开始吗？\nSpielst | du |  | mit? | 你也一起玩吗？\n[note] - 可分动词的动词变位部分和普通动词一样，或位于第一位或位于第二位，根据人称变位\n[note] - 可分动词的前缀在不同的句子里始终位于句末\n[note] - 可分动词和情态动词搭配使用的时候，可分动词不分开\n[note] 可分动词使用的特殊情况：可分动词和情态动词搭配\n[note]  | Verb | Satzmitte | Satzende\n[note] Ich | möchte |  | mitmachen\n[note] Wir | möchten | um 20 Uhr | fernsehen",
+      "notes_zh": "可分动词的动词变位部分和普通动词一样，或位于第一位或位于第二位，根据人称变位\n可分动词的前缀在不同的句子里始终位于句末\n可分动词和情态动词搭配使用的时候，可分动词不分开\n可分动词使用的特殊情况：可分动词和情态动词搭配",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "fern",
+              "/",
+              "sehen"
+            ],
+            [
+              "可分前缀 (位于句末)",
+              "",
+              "动词变位部分 (位于句子的第一位或第二位)"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Verb",
+              "Satzmitte",
+              "Satzende",
+              ""
+            ],
+            [
+              "Ich",
+              "sehe",
+              "jeden Tag",
+              "fern",
+              "我每天都看电视"
+            ],
+            [
+              "Frau Mainka",
+              "macht",
+              "sehr gern",
+              "mit",
+              "Mainka 女士很乐意参加"
+            ],
+            [
+              "Der Produzent",
+              "fragt",
+              "",
+              "weiter",
+              "制片人继续问道"
+            ],
+            [
+              "Wann",
+              "findet",
+              "das Casting",
+              "statt?",
+              "海选什么时候开始？"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "Füllen",
+              "Sie",
+              "das Formular",
+              "aus",
+              "请您填写下这个表格"
+            ],
+            [
+              "Fängt",
+              "das Casting",
+              "um 10 Uhr",
+              "an?",
+              "海选在10点钟开始吗？"
+            ],
+            [
+              "Spielst",
+              "du",
+              "",
+              "mit?",
+              "你也一起玩吗？"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Verb",
+              "Satzmitte",
+              "Satzende"
+            ],
+            [
+              "Ich",
+              "möchte",
+              "",
+              "mitmachen"
+            ],
+            [
+              "Wir",
+              "möchten",
+              "um 20 Uhr",
+              "fernsehen"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "fern",
+                "/",
+                "sehen"
+              ],
+              [
+                "可分前缀 (位于句末)",
+                "",
+                "动词变位部分 (位于句子的第一位或第二位)"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. 陈述句和特殊疑问句："
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "Verb",
+                "Satzmitte",
+                "Satzende",
+                ""
+              ],
+              [
+                "Ich",
+                "sehe",
+                "jeden Tag",
+                "fern",
+                "我每天都看电视"
+              ],
+              [
+                "Frau Mainka",
+                "macht",
+                "sehr gern",
+                "mit",
+                "Mainka 女士很乐意参加"
+              ],
+              [
+                "Der Produzent",
+                "fragt",
+                "",
+                "weiter",
+                "制片人继续问道"
+              ],
+              [
+                "Wann",
+                "findet",
+                "das Casting",
+                "statt?",
+                "海选什么时候开始？"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "2. 一般疑问句和祈使句："
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Füllen",
+                "Sie",
+                "das Formular",
+                "aus",
+                "请您填写下这个表格"
+              ],
+              [
+                "Fängt",
+                "das Casting",
+                "um 10 Uhr",
+                "an?",
+                "海选在10点钟开始吗？"
+              ],
+              [
+                "Spielst",
+                "du",
+                "",
+                "mit?",
+                "你也一起玩吗？"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "可分动词的动词变位部分和普通动词一样，或位于第一位或位于第二位，根据人称变位",
+                  "children": []
+                },
+                {
+                  "text": "可分动词的前缀在不同的句子里始终位于句末",
+                  "children": []
+                },
+                {
+                  "text": "可分动词和情态动词搭配使用的时候，可分动词不分开",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "可分动词使用的特殊情况：可分动词和情态动词搭配"
+            },
+            {
+              "type": "table",
+              "table": {
+                "header": null,
+                "rows": [
+                  [
+                    "",
+                    "Verb",
+                    "Satzmitte",
+                    "Satzende"
+                  ],
+                  [
+                    "Ich",
+                    "möchte",
+                    "",
+                    "mitmachen"
+                  ],
+                  [
+                    "Wir",
+                    "möchten",
+                    "um 20 Uhr",
+                    "fernsehen"
+                  ]
+                ],
+                "n_rows": 3,
+                "n_cols": 4,
+                "has_spans": false,
+                "images": []
+              }
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich sehe jeden Tag fern",
+          "zh": "我每天都看电视",
+          "kind": "phrase"
+        },
+        {
+          "de": "Mainka",
+          "zh": "女士很乐意参加",
+          "kind": "word"
+        },
+        {
+          "de": "Der Produzent fragt weiter",
+          "zh": "制片人继续问道",
+          "kind": "phrase"
+        },
+        {
+          "de": "Wann findet das Casting statt?",
+          "zh": "海选什么时候开始？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Füllen Sie das Formular aus",
+          "zh": "请您填写下这个表格",
+          "kind": "phrase"
+        },
+        {
+          "de": "Fängt das Casting um 10 Uhr an?",
+          "zh": "海选在10点钟开始吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Spielst du mit?",
+          "zh": "你也一起玩吗？",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

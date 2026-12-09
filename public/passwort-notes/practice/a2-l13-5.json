@@ -1,0 +1,438 @@
+{
+  "lessonId": "a2-l13-5",
+  "unitId": "pd-a2-l13-5",
+  "items": [
+    {
+      "id": "pd-a2-l13-5-v1",
+      "german": "die Unterhaltung",
+      "zh": "谈话，闲聊",
+      "sentenceDe": "die Unterhaltung",
+      "sentenceZh": "谈话，闲聊",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-5-v2",
+      "german": "die Dressur",
+      "zh": "驯兽",
+      "sentenceDe": "die Dressur",
+      "sentenceZh": "驯兽",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-5-v3",
+      "german": "das Turnier",
+      "zh": "比赛",
+      "sentenceDe": "das Turnier",
+      "sentenceZh": "比赛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-5-v4",
+      "german": "das Dressurturnier",
+      "zh": "驯兽师比赛",
+      "sentenceDe": "das Dressurturnier",
+      "sentenceZh": "驯兽师比赛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-5-v5",
+      "german": "alljährlich",
+      "zh": "每年的",
+      "sentenceDe": "alljährlich",
+      "sentenceZh": "每年的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-5-v6",
+      "german": "aufmerksam",
+      "zh": "专心的",
+      "sentenceDe": "aufmerksam",
+      "sentenceZh": "专心的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-5-v7",
+      "german": "konzentriert",
+      "zh": "专心的",
+      "sentenceDe": "konzentriert",
+      "sentenceZh": "专心的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-5-v8",
+      "german": "das Fell",
+      "zh": "皮毛",
+      "sentenceDe": "das Fell",
+      "sentenceZh": "皮毛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-5-v9",
+      "german": "erfolgreich",
+      "zh": "成功的",
+      "sentenceDe": "erfolgreich",
+      "sentenceZh": "成功的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-5-v10",
+      "german": "der Erfolg",
+      "zh": "成功",
+      "sentenceDe": "der Erfolg",
+      "sentenceZh": "成功",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-5-v11",
+      "german": "der Charakter",
+      "zh": "性格",
+      "sentenceDe": "der Charakter",
+      "sentenceZh": "性格",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-5-v12",
+      "german": "das Vertrauen",
+      "zh": "信任",
+      "sentenceDe": "das Vertrauen",
+      "sentenceZh": "信任",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-5-v13",
+      "german": "ein/setzen",
+      "zh": "插入，添入",
+      "sentenceDe": "ein/setzen",
+      "sentenceZh": "插入，添入",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-5-v14",
+      "german": "auf/zählen",
+      "zh": "列举，枚举",
+      "sentenceDe": "auf/zählen",
+      "sentenceZh": "列举，枚举",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-5-v15",
+      "german": "fremd",
+      "zh": "外乡的，异地的",
+      "sentenceDe": "fremd",
+      "sentenceZh": "外乡的，异地的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-5-p1",
+      "german": "sich (A) unterhalten (unterhält)",
+      "zh": "聊天，娱乐",
+      "sentenceDe": "sich (A) unterhalten (unterhält)",
+      "sentenceZh": "聊天，娱乐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p2",
+      "german": "Ich unterhalte mich mit meinem Freund über den neuen Film.",
+      "zh": "我和我的朋友一起讨论新的电影。",
+      "sentenceDe": "Ich unterhalte mich mit meinem Freund über den neuen Film.",
+      "sentenceZh": "我和我的朋友一起讨论新的电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p3",
+      "german": "Wir unterhalten uns über den neuen Film.",
+      "zh": "我们讨论新的电影。",
+      "sentenceDe": "Wir unterhalten uns über den neuen Film.",
+      "sentenceZh": "我们讨论新的电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p4",
+      "german": "statt/finden",
+      "zh": "举行，举办 (事情做主语)",
+      "sentenceDe": "statt/finden",
+      "sentenceZh": "举行，举办 (事情做主语)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p5",
+      "german": "veranstalten",
+      "zh": "举行，举办 (举办者做主语)",
+      "sentenceDe": "veranstalten",
+      "sentenceZh": "举行，举办 (举办者做主语)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p6",
+      "german": "Aachen veranstaltet alljährlich ein internationales Dressurturnier.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aachen veranstaltet alljährlich ein internationales Dressurturnier.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p7",
+      "german": "bewundern + etwas (A)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "bewundern + etwas (A)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p8",
+      "german": "beantworten + etwas (A)",
+      "zh": "回答",
+      "sentenceDe": "beantworten + etwas (A)",
+      "sentenceZh": "回答",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p9",
+      "german": "Beantworten Sie die Fragen.",
+      "zh": "请你来回答这些问题。",
+      "sentenceDe": "Beantworten Sie die Fragen.",
+      "sentenceZh": "请你来回答这些问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p10",
+      "german": "Antworten Sie auf die Fragen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Antworten Sie auf die Fragen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p11",
+      "german": "Viel Erfolg!",
+      "zh": "祝你成功！",
+      "sentenceDe": "Viel Erfolg!",
+      "sentenceZh": "祝你成功！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p12",
+      "german": "Sie hat einen guten Charakter.",
+      "zh": "她有一个非常好的性格。",
+      "sentenceDe": "Sie hat einen guten Charakter.",
+      "sentenceZh": "她有一个非常好的性格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p13",
+      "german": "Sie hat einen schlechten Charakter.",
+      "zh": "她的性格不太好。",
+      "sentenceDe": "Sie hat einen schlechten Charakter.",
+      "sentenceZh": "她的性格不太好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p14",
+      "german": "Sie hat einen starken Charakter.",
+      "zh": "她的性格有点强势。",
+      "sentenceDe": "Sie hat einen starken Charakter.",
+      "sentenceZh": "她的性格有点强势。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p15",
+      "german": "Sie hat einen schwachen Charakter.",
+      "zh": "她的性格有点弱势。",
+      "sentenceDe": "Sie hat einen schwachen Charakter.",
+      "sentenceZh": "她的性格有点弱势。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p16",
+      "german": "vertrauen vi.",
+      "zh": "信任",
+      "sentenceDe": "vertrauen vi.",
+      "sentenceZh": "信任",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p17",
+      "german": "Der Reiter muss dem Pferd vertrauen.",
+      "zh": "骑手要非常相信他的马。",
+      "sentenceDe": "Der Reiter muss dem Pferd vertrauen.",
+      "sentenceZh": "骑手要非常相信他的马。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p18",
+      "german": "Diese Sache ist mir fremd.",
+      "zh": "我不太熟悉这件事情。",
+      "sentenceDe": "Diese Sache ist mir fremd.",
+      "sentenceZh": "我不太熟悉这件事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-v16",
+      "german": "ein/marschieren",
+      "zh": "入场，进场",
+      "sentenceDe": "ein/marschieren",
+      "sentenceZh": "入场，进场",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-5-v17",
+      "german": "verpassen",
+      "zh": "错过，耽误",
+      "sentenceDe": "verpassen",
+      "sentenceZh": "错过，耽误",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-5-p19",
+      "german": "Das große Ereignis für alle Pferdefreunde ist durch seine ganz besondere Atmosphäre inzwischen so beliebt geworden, dass jährlich bis zu 3000, 000 Zuschauer nach Aachen zum CHIO kommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das große Ereignis für alle Pferdefreunde ist durch seine ganz besondere Atmosphäre inzwischen so beliebt geworden, dass jährlich bis zu 3000, 000 Zuschauer nach Aachen zum CHIO kommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p20",
+      "german": "so … dass …",
+      "zh": "太 … 以至于 …",
+      "sentenceDe": "so … dass …",
+      "sentenceZh": "太 … 以至于 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p21",
+      "german": "Ja, klar. Sie sind aber ganz schön spät. Sie haben den Einmarsch der Reiter verpasst.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, klar. Sie sind aber ganz schön spät. Sie haben den Einmarsch der Reiter verpasst.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p22",
+      "german": "Die Sportler marschieren ins Stadion ein.",
+      "zh": "选手们进入了运动场。",
+      "sentenceDe": "Die Sportler marschieren ins Stadion ein.",
+      "sentenceZh": "选手们进入了运动场。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p23",
+      "german": "Ich habe den Zug/das Flugzeug verpasst.",
+      "zh": "我错过了火车/飞机。",
+      "sentenceDe": "Ich habe den Zug/das Flugzeug verpasst.",
+      "sentenceZh": "我错过了火车/飞机。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p24",
+      "german": "Na ja, Sie interessieren sich für die Reiter mit den schicken Uniformen, mir sind die Stände mit dem leckeren Essen wichtiger.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Na ja, Sie interessieren sich für die Reiter mit den schicken Uniformen, mir sind die Stände mit dem leckeren Essen wichtiger.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p25",
+      "german": "mir = für mich",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mir = für mich",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p26",
+      "german": "sich interessieren für etw.",
+      "zh": "对 … 感兴趣",
+      "sentenceDe": "sich interessieren für etw.",
+      "sentenceZh": "对 … 感兴趣",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p27",
+      "german": "Interessierst du dich für Sport?",
+      "zh": "你对体育运动感兴趣吗？",
+      "sentenceDe": "Interessierst du dich für Sport?",
+      "sentenceZh": "你对体育运动感兴趣吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p28",
+      "german": "Gucken Sie mal, was die Dame dort für einen verrückten Hut auf dem Kopf hat. ts ts ts …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Gucken Sie mal, was die Dame dort für einen verrückten Hut auf dem Kopf hat. ts ts ts …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p29",
+      "german": "Wie immer bei diesem Paar bin ich überzeugt von dem intelligenten Charakter des Pferdes und dem großen Vertrauen zwischen Reiterin und Pferd.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie immer bei diesem Paar bin ich überzeugt von dem intelligenten Charakter des Pferdes und dem großen Vertrauen zwischen Reiterin und Pferd.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p30",
+      "german": "wie immer",
+      "zh": "像往常一样",
+      "sentenceDe": "wie immer",
+      "sentenceZh": "像往常一样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p31",
+      "german": "überzeugt von … sein",
+      "zh": "对 … 深信不疑",
+      "sentenceDe": "überzeugt von … sein",
+      "sentenceZh": "对 … 深信不疑",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p32",
+      "german": "m f n Pl.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "m f n Pl.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p33",
+      "german": "N. Der schöne Park liegt in der Stadtmitte.",
+      "zh": "这个漂亮的公园位于市中心。",
+      "sentenceDe": "N. Der schöne Park liegt in der Stadtmitte.",
+      "sentenceZh": "这个漂亮的公园位于市中心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p34",
+      "german": "A. Ich möchte das tolle Auto kaufen.",
+      "zh": "我想买这辆非常好的车。",
+      "sentenceDe": "A. Ich möchte das tolle Auto kaufen.",
+      "sentenceZh": "我想买这辆非常好的车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p35",
+      "german": "D. Die Dame mit dem weißen Hut ist Frau Meier.",
+      "zh": "戴着一顶白色帽子的是 Meier 女士。",
+      "sentenceDe": "D. Die Dame mit dem weißen Hut ist Frau Meier.",
+      "sentenceZh": "戴着一顶白色帽子的是 Meier 女士。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p36",
+      "german": "G. Der Applaus des internationalen Publikums gefällt dem Pferd gar nicht.",
+      "zh": "这匹马一点都不喜欢来自全球各地的观众的掌声。",
+      "sentenceDe": "G. Der Applaus des internationalen Publikums gefällt dem Pferd gar nicht.",
+      "sentenceZh": "这匹马一点都不喜欢来自全球各地的观众的掌声。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-5-p37",
+      "german": "dieser, jener, jeder, mancher, welcher, alle, irgendwelche",
+      "zh": "视作定冠词，形容词词尾变化一样。",
+      "sentenceDe": "dieser, jener, jeder, mancher, welcher, alle, irgendwelche",
+      "sentenceZh": "视作定冠词，形容词词尾变化一样。",
+      "pos": "phrase"
+    }
+  ]
+}

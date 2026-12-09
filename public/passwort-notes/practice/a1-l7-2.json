@@ -1,0 +1,357 @@
+{
+  "lessonId": "a1-l7-2",
+  "unitId": "pd-a1-l7-2",
+  "items": [
+    {
+      "id": "pd-a1-l7-2-v1",
+      "german": "die Freizeit",
+      "zh": "空闲时间",
+      "sentenceDe": "die Freizeit",
+      "sentenceZh": "空闲时间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-2-v2",
+      "german": "früh",
+      "zh": "早的",
+      "sentenceDe": "früh",
+      "sentenceZh": "早的",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a1-l7-2-v3",
+      "german": "das Frühstück",
+      "zh": "早餐",
+      "sentenceDe": "das Frühstück",
+      "sentenceZh": "早餐",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-2-v4",
+      "german": "das Handtuch",
+      "zh": "毛巾，手巾",
+      "sentenceDe": "das Handtuch",
+      "sentenceZh": "毛巾，手巾",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-2-v5",
+      "german": "die Pause",
+      "zh": "休息，间歇",
+      "sentenceDe": "die Pause",
+      "sentenceZh": "休息，间歇",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-2-v6",
+      "german": "Pause machen",
+      "zh": "休息",
+      "sentenceDe": "Pause machen",
+      "sentenceZh": "休息"
+    },
+    {
+      "id": "pd-a1-l7-2-p1",
+      "german": "in meiner Freizeit",
+      "zh": "在我的空闲时间",
+      "sentenceDe": "in meiner Freizeit",
+      "sentenceZh": "在我的空闲时间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p2",
+      "german": "angefangen",
+      "zh": "是 an/fangen 的过去分词",
+      "sentenceDe": "angefangen",
+      "sentenceZh": "是 an/fangen 的过去分词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p3",
+      "german": "früh",
+      "zh": "的反义词是 spät (晚的)",
+      "sentenceDe": "früh",
+      "sentenceZh": "的反义词是 spät (晚的)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p4",
+      "german": "auf/stehen",
+      "zh": "起床",
+      "sentenceDe": "auf/stehen",
+      "sentenceZh": "起床",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p5",
+      "german": "er steht auf",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er steht auf",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p6",
+      "german": "ist aufgestanden",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ist aufgestanden",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p7",
+      "german": "stehen",
+      "zh": "表示站立，没有状态的变化，过去分词助动词为 hat。",
+      "sentenceDe": "stehen",
+      "sentenceZh": "表示站立，没有状态的变化，过去分词助动词为 hat。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p8",
+      "german": "auf/stehen",
+      "zh": "表示起床 (auf 有表示起来，上升之意)，位置和状态发生了变化，助动词用 ist。",
+      "sentenceDe": "auf/stehen",
+      "sentenceZh": "表示起床 (auf 有表示起来，上升之意)，位置和状态发生了变化，助动词用 ist。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p9",
+      "german": "Wann stehst du jeden Tag auf?",
+      "zh": "你每天几点起床呀？",
+      "sentenceDe": "Wann stehst du jeden Tag auf?",
+      "sentenceZh": "你每天几点起床呀？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p10",
+      "german": "Um 6 Uhr sind die Zimmermädchen aufgestanden.",
+      "zh": "服务员早上6点就已经起床了。",
+      "sentenceDe": "Um 6 Uhr sind die Zimmermädchen aufgestanden.",
+      "sentenceZh": "服务员早上6点就已经起床了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p11",
+      "german": "ab/fahren",
+      "zh": "出发，启程",
+      "sentenceDe": "ab/fahren",
+      "sentenceZh": "出发，启程",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p12",
+      "german": "er fährt ab",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er fährt ab",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p13",
+      "german": "ist abgefahren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ist abgefahren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p14",
+      "german": "ab",
+      "zh": "表示脱离。",
+      "sentenceDe": "ab",
+      "sentenceZh": "表示脱离。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p15",
+      "german": "Wann fährt der Zug ab?",
+      "zh": "火车什么时候开呀？",
+      "sentenceDe": "Wann fährt der Zug ab?",
+      "sentenceZh": "火车什么时候开呀？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p16",
+      "german": "Der Bus ist schon abgefahren.",
+      "zh": "公共汽车已经开走了。",
+      "sentenceDe": "Der Bus ist schon abgefahren.",
+      "sentenceZh": "公共汽车已经开走了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p17",
+      "german": "an/kommen",
+      "zh": "到达，来到 Neue Gäste sind angekommen. 新客人已经抵达了。",
+      "sentenceDe": "an/kommen",
+      "sentenceZh": "到达，来到 Neue Gäste sind angekommen. 新客人已经抵达了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p18",
+      "german": "er kommt an",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er kommt an",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p19",
+      "german": "ist angekommen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ist angekommen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p20",
+      "german": "an",
+      "zh": "表示趋近，挨着。",
+      "sentenceDe": "an",
+      "sentenceZh": "表示趋近，挨着。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p21",
+      "german": "erreichen",
+      "zh": "表示到达，是及物动词：Shanghai erreichen。",
+      "sentenceDe": "erreichen",
+      "sentenceZh": "表示到达，是及物动词：Shanghai erreichen。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p22",
+      "german": "an/kommen",
+      "zh": "也表示到达，是不及物动词：in Shanghai ankommen。",
+      "sentenceDe": "an/kommen",
+      "sentenceZh": "也表示到达，是不及物动词：in Shanghai ankommen。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p23",
+      "german": "aus/wechseln",
+      "zh": "更换 Die Zimmermädchen haben Handtücher ausgewechselt. 服务员已经把毛巾更换过了。",
+      "sentenceDe": "aus/wechseln",
+      "sentenceZh": "更换 Die Zimmermädchen haben Handtücher ausgewechselt. 服务员已经把毛巾更换过了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p24",
+      "german": "wechseln (替换)",
+      "zh": "表示：用另一种物体替换老的，旧的，如换衣服，换住房，换专业以及换男朋友。",
+      "sentenceDe": "wechseln (替换)",
+      "sentenceZh": "表示：用另一种物体替换老的，旧的，如换衣服，换住房，换专业以及换男朋友。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p25",
+      "german": "aus",
+      "zh": "表示出来，aus/wechseln 表示把旧的，用坏的部分换出来，如换新的灯泡，换新的灯芯。",
+      "sentenceDe": "aus",
+      "sentenceZh": "表示出来，aus/wechseln 表示把旧的，用坏的部分换出来，如换新的灯泡，换新的灯芯。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p26",
+      "german": "auf/machen",
+      "zh": "打开",
+      "sentenceDe": "auf/machen",
+      "sentenceZh": "打开",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p27",
+      "german": "auf",
+      "zh": "打开，开着：Alle Bücher auf! 打开书本。",
+      "sentenceDe": "auf",
+      "sentenceZh": "打开，开着：Alle Bücher auf! 打开书本。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p28",
+      "german": "auf/machen = öffnen",
+      "zh": "打开",
+      "sentenceDe": "auf/machen = öffnen",
+      "sentenceZh": "打开",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p29",
+      "german": "Machen Sie das Fenster auf! = Öffnen Sie das Fenster!",
+      "zh": "请您把窗打开！",
+      "sentenceDe": "Machen Sie das Fenster auf! = Öffnen Sie das Fenster!",
+      "sentenceZh": "请您把窗打开！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p30",
+      "german": "zu/machen (auf/machen",
+      "zh": "的反义词) = schließen",
+      "sentenceDe": "zu/machen (auf/machen",
+      "sentenceZh": "的反义词) = schließen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p31",
+      "german": "Machen Sie das Buch zu.",
+      "zh": "请大家合上书本。",
+      "sentenceDe": "Machen Sie das Buch zu.",
+      "sentenceZh": "请大家合上书本。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p32",
+      "german": "putzen",
+      "zh": "打扫 Barbara hat das Bad geputzt. Barbara 已经打扫了房间。",
+      "sentenceDe": "putzen",
+      "sentenceZh": "打扫 Barbara hat das Bad geputzt. Barbara 已经打扫了房间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p33",
+      "german": "Putzfrau",
+      "zh": "专门打扫房间的清洁女工",
+      "sentenceDe": "Putzfrau",
+      "sentenceZh": "专门打扫房间的清洁女工",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p34",
+      "german": "eine kurze Pause machen",
+      "zh": "简短的休息",
+      "sentenceDe": "eine kurze Pause machen",
+      "sentenceZh": "简短的休息",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p35",
+      "german": "ge",
+      "zh": "+ 词干 + t",
+      "sentenceDe": "ge",
+      "sentenceZh": "+ 词干 + t",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p36",
+      "german": "Präfix + Partizip + Perfekt (des Verbs)",
+      "zh": "前缀 + 动词的过去分词",
+      "sentenceDe": "Präfix + Partizip + Perfekt (des Verbs)",
+      "sentenceZh": "前缀 + 动词的过去分词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p37",
+      "german": "stehen hat gestanden",
+      "zh": "表示站立的状态",
+      "sentenceDe": "stehen hat gestanden",
+      "sentenceZh": "表示站立的状态",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-2-p38",
+      "german": "auf/stehen ist aufgestanden",
+      "zh": "表示起立，起床 (位置，状态发生了变化)",
+      "sentenceDe": "auf/stehen ist aufgestanden",
+      "sentenceZh": "表示起立，起床 (位置，状态发生了变化)",
+      "pos": "phrase"
+    }
+  ]
+}

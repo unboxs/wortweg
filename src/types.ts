@@ -163,6 +163,11 @@ export interface BankEntry {
   german: string
   zh: string
   example?: string
+  /** builtin | garden | builtin+garden — JSON 词库元数据 */
+  source?: string
+  lessonIds?: string[]
+  level?: string
+  confidence?: number
 }
 
 export interface BankCategory {

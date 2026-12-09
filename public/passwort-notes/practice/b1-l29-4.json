@@ -1,0 +1,668 @@
+{
+  "lessonId": "b1-l29-4",
+  "unitId": "pd-b1-l29-4",
+  "items": [
+    {
+      "id": "pd-b1-l29-4-v1",
+      "german": "das Regal",
+      "zh": "架子",
+      "sentenceDe": "das Regal",
+      "sentenceZh": "架子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v2",
+      "german": "das Bücherregal",
+      "zh": "书架",
+      "sentenceDe": "das Bücherregal",
+      "sentenceZh": "书架",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v3",
+      "german": "das Bookcrossing",
+      "zh": "图书漂流",
+      "sentenceDe": "das Bookcrossing",
+      "sentenceZh": "图书漂流",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v4",
+      "german": "das Verpacktsein",
+      "zh": "打成了包",
+      "sentenceDe": "das Verpacktsein",
+      "sentenceZh": "打成了包",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v5",
+      "german": "der Schaltkasten",
+      "zh": "配电箱",
+      "sentenceDe": "der Schaltkasten",
+      "sentenceZh": "配电箱",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v6",
+      "german": "der Schalter",
+      "zh": "开关",
+      "sentenceDe": "der Schalter",
+      "sentenceZh": "开关",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v7",
+      "german": "die Lichtanlage",
+      "zh": "照明设施",
+      "sentenceDe": "die Lichtanlage",
+      "sentenceZh": "照明设施",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v8",
+      "german": "die Anlage",
+      "zh": "大型设备",
+      "sentenceDe": "die Anlage",
+      "sentenceZh": "大型设备",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v9",
+      "german": "die Schicht",
+      "zh": "阶层",
+      "sentenceDe": "die Schicht",
+      "sentenceZh": "阶层",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v10",
+      "german": "die Belletristik",
+      "zh": "纯文学",
+      "sentenceDe": "die Belletristik",
+      "sentenceZh": "纯文学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v11",
+      "german": "der Amerikaner",
+      "zh": "美国人",
+      "sentenceDe": "der Amerikaner",
+      "sentenceZh": "美国人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v12",
+      "german": "der Bücherfreund",
+      "zh": "书友",
+      "sentenceDe": "der Bücherfreund",
+      "sentenceZh": "书友",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v13",
+      "german": "die Parkbank",
+      "zh": "公园长椅",
+      "sentenceDe": "die Parkbank",
+      "sentenceZh": "公园长椅",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v14",
+      "german": "die Bank",
+      "zh": "银行",
+      "sentenceDe": "die Bank",
+      "sentenceZh": "银行",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v15",
+      "german": "die Nachricht",
+      "zh": "消息",
+      "sentenceDe": "die Nachricht",
+      "sentenceZh": "消息",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v16",
+      "german": "der Idealfall",
+      "zh": "理想情况",
+      "sentenceDe": "der Idealfall",
+      "sentenceZh": "理想情况",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v17",
+      "german": "das Lebenszeichen",
+      "zh": "消息，音讯",
+      "sentenceDe": "das Lebenszeichen",
+      "sentenceZh": "消息，音讯",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v18",
+      "german": "Meinungen austauschen",
+      "zh": "交换观点",
+      "sentenceDe": "Meinungen austauschen",
+      "sentenceZh": "交换观点"
+    },
+    {
+      "id": "pd-b1-l29-4-v19",
+      "german": "Studenten austauschen",
+      "zh": "交流学生",
+      "sentenceDe": "Studenten austauschen",
+      "sentenceZh": "交流学生"
+    },
+    {
+      "id": "pd-b1-l29-4-v20",
+      "german": "das Aussehen",
+      "zh": "外貌，外观",
+      "sentenceDe": "das Aussehen",
+      "sentenceZh": "外貌，外观",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v21",
+      "german": "die Seite",
+      "zh": "页",
+      "sentenceDe": "die Seite",
+      "sentenceZh": "页",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-v22",
+      "german": "der Umschlag",
+      "zh": "封面",
+      "sentenceDe": "der Umschlag",
+      "sentenceZh": "封面",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-4-p1",
+      "german": "weg/werfen",
+      "zh": "扔掉 Bücher wirft man nicht weg. 书是不会被扔掉的。",
+      "sentenceDe": "weg/werfen",
+      "sentenceZh": "扔掉 Bücher wirft man nicht weg. 书是不会被扔掉的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p2",
+      "german": "er wirft weg, warf weg, hat weggeworfen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er wirft weg, warf weg, hat weggeworfen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p3",
+      "german": "Kleider in den Koffer packen",
+      "zh": "把衣服装入箱子里",
+      "sentenceDe": "Kleider in den Koffer packen",
+      "sentenceZh": "把衣服装入箱子里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p4",
+      "german": "es sei denn, …",
+      "zh": "除非，... Es sei denn, man hat das Bookcrossing entdeckt. 除非人们发现了图书漂流这个活动。",
+      "sentenceDe": "es sei denn, …",
+      "sentenceZh": "除非，... Es sei denn, man hat das Bookcrossing entdeckt. 除非人们发现了图书漂流这个活动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p5",
+      "german": "verstauben",
+      "zh": "蒙上灰尘 Es ist eine Alternative zum Verstauben von Büchern in Regalen oder zum Verpacktsein in engen Kisten. 除了把书籍放在书架上蒙灰或者收集到满满的箱子里，这是另外一种选择。",
+      "sentenceDe": "verstauben",
+      "sentenceZh": "蒙上灰尘 Es ist eine Alternative zum Verstauben von Büchern in Regalen oder zum Verpacktsein in engen Kisten. 除了把书籍放在书架上蒙灰或者收集到满满的箱子里，这是另外一种选择。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p6",
+      "german": "es verstaubt, verstaubte, ist verstaubt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "es verstaubt, verstaubte, ist verstaubt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p7",
+      "german": "verpacken",
+      "zh": "包装，打包",
+      "sentenceDe": "verpacken",
+      "sentenceZh": "包装，打包",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p8",
+      "german": "etwas in etwas (A) verpacken",
+      "zh": "（笔记短语）",
+      "sentenceDe": "etwas in etwas (A) verpacken",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p9",
+      "german": "Waren in Kartons verpacken",
+      "zh": "把商品包到纸盒里",
+      "sentenceDe": "Waren in Kartons verpacken",
+      "sentenceZh": "把商品包到纸盒里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p10",
+      "german": "ausgewählt",
+      "zh": "选定的，挑选出的",
+      "sentenceDe": "ausgewählt",
+      "sentenceZh": "选定的，挑选出的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p11",
+      "german": "aus/wählen",
+      "zh": "选出",
+      "sentenceDe": "aus/wählen",
+      "sentenceZh": "选出",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p12",
+      "german": "schichtübergreifend",
+      "zh": "打破阶级界限的",
+      "sentenceDe": "schichtübergreifend",
+      "sentenceZh": "打破阶级界限的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p13",
+      "german": "Arbeiterschicht",
+      "zh": "工人阶层",
+      "sentenceDe": "Arbeiterschicht",
+      "sentenceZh": "工人阶层",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p14",
+      "german": "Unterschicht",
+      "zh": "下层阶级",
+      "sentenceDe": "Unterschicht",
+      "sentenceZh": "下层阶级",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p15",
+      "german": "Führungsschicht",
+      "zh": "领导阶层",
+      "sentenceDe": "Führungsschicht",
+      "sentenceZh": "领导阶层",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p16",
+      "german": "Romane",
+      "zh": "长篇小说",
+      "sentenceDe": "Romane",
+      "sentenceZh": "长篇小说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p17",
+      "german": "Erzählungen",
+      "zh": "短篇小说",
+      "sentenceDe": "Erzählungen",
+      "sentenceZh": "短篇小说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p18",
+      "german": "Novellen",
+      "zh": "中篇小说",
+      "sentenceDe": "Novellen",
+      "sentenceZh": "中篇小说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p19",
+      "german": "trivial",
+      "zh": "通俗的，平庸的",
+      "sentenceDe": "trivial",
+      "sentenceZh": "通俗的，平庸的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p20",
+      "german": "Trivialliteratur, Trivialroman",
+      "zh": "通俗文学，通俗小说",
+      "sentenceDe": "Trivialliteratur, Trivialroman",
+      "sentenceZh": "通俗文学，通俗小说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p21",
+      "german": "staunen",
+      "zh": "对 … 表示惊讶 Einige ehrenamtliche Anwohner betreuen die Objekte und staunen darüber, dass noch nichts kaputtgemacht worden ist. 一些住在附近的居民义务地对这些书籍和设施进行打理，他们对还没有物品被损坏感到非常惊讶。",
+      "sentenceDe": "staunen",
+      "sentenceZh": "对 … 表示惊讶 Einige ehrenamtliche Anwohner betreuen die Objekte und staunen darüber, dass noch nichts kaputtgemacht worden ist. 一些住在附近的居民义务地对这些书籍和设施进行打理，他们对还没有物品被损坏感到非常惊讶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p22",
+      "german": "über jemanden/etwas staunen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "über jemanden/etwas staunen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p23",
+      "german": "kaputt/machen",
+      "zh": "弄坏 Ich habe die Bücher kaputtgemacht. 是我把书弄坏的。",
+      "sentenceDe": "kaputt/machen",
+      "sentenceZh": "弄坏 Ich habe die Bücher kaputtgemacht. 是我把书弄坏的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p24",
+      "german": "Die Bücher sind kaputtgegangen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Bücher sind kaputtgegangen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p25",
+      "german": "etwas fällt jm ins Auge",
+      "zh": "跃入 … 的眼帘，看见 Auf dem Heimweg fiel ihr eines Abends ein Buch ins Auge. 一天晚上在回家路上一本书突然跃入她的眼帘。",
+      "sentenceDe": "etwas fällt jm ins Auge",
+      "sentenceZh": "跃入 … 的眼帘，看见 Auf dem Heimweg fiel ihr eines Abends ein Buch ins Auge. 一天晚上在回家路上一本书突然跃入她的眼帘。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p26",
+      "german": "zu bedeuten haben",
+      "zh": "有意义，有含义 Was hat das wohl zu bedeuten? 这可能是什么含义呢？",
+      "sentenceDe": "zu bedeuten haben",
+      "sentenceZh": "有意义，有含义 Was hat das wohl zu bedeuten? 这可能是什么含义呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p27",
+      "german": "von jm stammen",
+      "zh": "出自某人之手",
+      "sentenceDe": "von jm stammen",
+      "sentenceZh": "出自某人之手",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p28",
+      "german": "aus etwas stammen",
+      "zh": "来源",
+      "sentenceDe": "aus etwas stammen",
+      "sentenceZh": "来源",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p29",
+      "german": "werben (für)",
+      "zh": "做广告，宣传 Seit 2001 wirbt er auf der Webseite für sein Projekt. 自2001年起他就在网页上为他的项目做广告。",
+      "sentenceDe": "werben (für)",
+      "sentenceZh": "做广告，宣传 Seit 2001 wirbt er auf der Webseite für sein Projekt. 自2001年起他就在网页上为他的项目做广告。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p30",
+      "german": "für etwas werben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "für etwas werben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p31",
+      "german": "er wirbt, warb, hat geworben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er wirbt, warb, hat geworben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p32",
+      "german": "freund …",
+      "zh": "爱好者",
+      "sentenceDe": "freund …",
+      "sentenceZh": "爱好者",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p33",
+      "german": "aus/sortieren (分类)",
+      "zh": "挑出，拣出 Sofort sortierte Patrizia einige Bücher aus. Patrizia 马上就挑选出了一些书出来。",
+      "sentenceDe": "aus/sortieren (分类)",
+      "sentenceZh": "挑出，拣出 Sofort sortierte Patrizia einige Bücher aus. Patrizia 马上就挑选出了一些书出来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p34",
+      "german": "auswählen",
+      "zh": "选出",
+      "sentenceDe": "auswählen",
+      "sentenceZh": "选出",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p35",
+      "german": "benachrichtigen",
+      "zh": "通知，告知 Wenn sich der nächste Finder auf der Webseite meldet, wird Patrizia per E-Mail benachrichtigt. 如果书籍的下一位登记者在网页上进行了登陆，Patrizia 马上就会收到邮件通知。",
+      "sentenceDe": "benachrichtigen",
+      "sentenceZh": "通知，告知 Wenn sich der nächste Finder auf der Webseite meldet, wird Patrizia per E-Mail benachrichtigt. 如果书籍的下一位登记者在网页上进行了登陆，Patrizia 马上就会收到邮件通知。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p36",
+      "german": "jn von etwas benachrichtigen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jn von etwas benachrichtigen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p37",
+      "german": "im Idealfall",
+      "zh": "在理想情况下",
+      "sentenceDe": "im Idealfall",
+      "sentenceZh": "在理想情况下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p38",
+      "german": "kein Lebenszeichen von jm bekommen",
+      "zh": "某人杳无音讯",
+      "sentenceDe": "kein Lebenszeichen von jm bekommen",
+      "sentenceZh": "某人杳无音讯",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p39",
+      "german": "ein Lebenszeichen von sich geben",
+      "zh": "发出自己的音讯 Mein Bruder hat sich seit Monaten kein Lebenszeichen mehr von sich gegeben. 我的兄弟已经几个月都杳无音讯了。",
+      "sentenceDe": "ein Lebenszeichen von sich geben",
+      "sentenceZh": "发出自己的音讯 Mein Bruder hat sich seit Monaten kein Lebenszeichen mehr von sich gegeben. 我的兄弟已经几个月都杳无音讯了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p40",
+      "german": "sich (A) (über etwas) austauschen",
+      "zh": "交换，交流 Ich suche jemanden, mit dem ich mich über Bücher austauschen kann. 我想找一个我可以跟他交流书籍想法的人。",
+      "sentenceDe": "sich (A) (über etwas) austauschen",
+      "sentenceZh": "交换，交流 Ich suche jemanden, mit dem ich mich über Bücher austauschen kann. 我想找一个我可以跟他交流书籍想法的人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p41",
+      "german": "herum/liegen",
+      "zh": "乱摆，散乱地放着 Bei mir liegen so viele Sachen herum. 我家里东西摆得乱七八糟的。",
+      "sentenceDe": "herum/liegen",
+      "sentenceZh": "乱摆，散乱地放着 Bei mir liegen so viele Sachen herum. 我家里东西摆得乱七八糟的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p42",
+      "german": "aussehen",
+      "zh": "看起来 …",
+      "sentenceDe": "aussehen",
+      "sentenceZh": "看起来 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p43",
+      "german": "Du siehst heute sehr schön aus.",
+      "zh": "你今天看起来很漂亮。",
+      "sentenceDe": "Du siehst heute sehr schön aus.",
+      "sentenceZh": "你今天看起来很漂亮。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p44",
+      "german": "auf … Seite",
+      "zh": "在第几页上",
+      "sentenceDe": "auf … Seite",
+      "sentenceZh": "在第几页上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p45",
+      "german": "Briefumschlag",
+      "zh": "信封",
+      "sentenceDe": "Briefumschlag",
+      "sentenceZh": "信封",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p46",
+      "german": "Bücher in Bewegung",
+      "zh": "移动中的书本",
+      "sentenceDe": "Bücher in Bewegung",
+      "sentenceZh": "移动中的书本",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p47",
+      "german": "in Bewegung",
+      "zh": "处于移动中的",
+      "sentenceDe": "in Bewegung",
+      "sentenceZh": "处于移动中的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p48",
+      "german": "In zwei ausgewählten Mainzer Stadtteilen bauten sie Schaltkästen für Ampeln oder Lichtanlagen an öffentlichen Plätzen um, gaben ihnen einen neue Funktion als offene Bibliothek und stellten sie den Bewohnern zur freien Benutzung zur Verfügung.",
+      "zh": "他们选择了美因茨的两个城区，对公共场所的交通信号灯以及照明装置的配电箱进行了改造，赋予这些配电箱新的功能—公共图书馆，并且提供给这里的居民无偿使用。",
+      "sentenceDe": "In zwei ausgewählten Mainzer Stadtteilen bauten sie Schaltkästen für Ampeln oder Lichtanlagen an öffentlichen Plätzen um, gaben ihnen einen neue Funktion als offene Bibliothek und stellten sie den Bewohnern zur freien Benutzung zur Verfügung.",
+      "sentenceZh": "他们选择了美因茨的两个城区，对公共场所的交通信号灯以及照明装置的配电箱进行了改造，赋予这些配电箱新的功能—公共图书馆，并且提供给这里的居民无偿使用。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p49",
+      "german": "umbauen",
+      "zh": "改建",
+      "sentenceDe": "umbauen",
+      "sentenceZh": "改建",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p50",
+      "german": "jm etwas zur Verfügung stellen",
+      "zh": "把某物提供给某人使用",
+      "sentenceDe": "jm etwas zur Verfügung stellen",
+      "sentenceZh": "把某物提供给某人使用",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p51",
+      "german": "zur freien Benutzung",
+      "zh": "免费使用",
+      "sentenceDe": "zur freien Benutzung",
+      "sentenceZh": "免费使用",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p52",
+      "german": "Neugierig betrachtete sie dieses etwas näher und entdeckte darauf die Inschrift.",
+      "zh": "出于好奇 Patrizia 仔细打量起这本书来，并在上面发现了一句留言。",
+      "sentenceDe": "Neugierig betrachtete sie dieses etwas näher und entdeckte darauf die Inschrift.",
+      "sentenceZh": "出于好奇 Patrizia 仔细打量起这本书来，并在上面发现了一句留言。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p53",
+      "german": "betrachten",
+      "zh": "仔细打量，仔细看",
+      "sentenceDe": "betrachten",
+      "sentenceZh": "仔细打量，仔细看",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p54",
+      "german": "Überall sollten Menschen Bücher an öffentlichen Orten liegen lassen, damit andere sie finden, lesen und für den nächsten Bücherfreund wieder in die Freiheit entlassen.",
+      "zh": "不管在哪人们都可以把书留在任何公共场所，这样别人就可以找到这些书，阅读这些书，并在读完之后再把它们放到公共场合，让它们有机会到达下一位读书者的手中。",
+      "sentenceDe": "Überall sollten Menschen Bücher an öffentlichen Orten liegen lassen, damit andere sie finden, lesen und für den nächsten Bücherfreund wieder in die Freiheit entlassen.",
+      "sentenceZh": "不管在哪人们都可以把书留在任何公共场所，这样别人就可以找到这些书，阅读这些书，并在读完之后再把它们放到公共场合，让它们有机会到达下一位读书者的手中。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p55",
+      "german": "jn entlassen",
+      "zh": "允许某人离开",
+      "sentenceDe": "jn entlassen",
+      "sentenceZh": "允许某人离开",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p56",
+      "german": "Zurzeit sind bereits eine halbe Million Bücher auf allen Kontinenten unterwegs, doppelt so viele wie noch vor sechs Monaten.",
+      "zh": "眼下全球约有50万本书在路上，这个数字和6个月前比已经翻了一翻。",
+      "sentenceDe": "Zurzeit sind bereits eine halbe Million Bücher auf allen Kontinenten unterwegs, doppelt so viele wie noch vor sechs Monaten.",
+      "sentenceZh": "眼下全球约有50万本书在路上，这个数字和6个月前比已经翻了一翻。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p57",
+      "german": "auf allen Kontinenten",
+      "zh": "在所有大洲上，全球",
+      "sentenceDe": "auf allen Kontinenten",
+      "sentenceZh": "在所有大洲上，全球",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p58",
+      "german": "A. dass man im Internet eigene Kommentare zu Büchern veröffentlichen kann.",
+      "zh": "可以在网络上发表自己对于不同书籍的评论。",
+      "sentenceDe": "A. dass man im Internet eigene Kommentare zu Büchern veröffentlichen kann.",
+      "sentenceZh": "可以在网络上发表自己对于不同书籍的评论。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p59",
+      "german": "Kommentare veröffentlichen",
+      "zh": "发表评论",
+      "sentenceDe": "Kommentare veröffentlichen",
+      "sentenceZh": "发表评论",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p60",
+      "german": "B. um seinen Weg zu verfolgen.",
+      "zh": "为了追寻它的踪迹",
+      "sentenceDe": "B. um seinen Weg zu verfolgen.",
+      "sentenceZh": "为了追寻它的踪迹",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-4-p61",
+      "german": "verfolgen",
+      "zh": "追踪",
+      "sentenceDe": "verfolgen",
+      "sentenceZh": "追踪",
+      "pos": "phrase"
+    }
+  ]
+}

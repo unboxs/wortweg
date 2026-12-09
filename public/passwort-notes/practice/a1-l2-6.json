@@ -1,0 +1,342 @@
+{
+  "lessonId": "a1-l2-6",
+  "unitId": "pd-a1-l2-6",
+  "items": [
+    {
+      "id": "pd-a1-l2-6-p1",
+      "german": "1 eins",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1 eins",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p2",
+      "german": "21 einundzwanzig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "21 einundzwanzig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p3",
+      "german": "100 einhundert",
+      "zh": "（笔记短语）",
+      "sentenceDe": "100 einhundert",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p4",
+      "german": "(...und jetzt noch ein Paar Zahlen.) Wie alt ist die Stadt Köln eigentlich? (现在还想问些数字",
+      "zh": ") 科隆这座城市到底有多古老了呢？",
+      "sentenceDe": "(...und jetzt noch ein Paar Zahlen.) Wie alt ist die Stadt Köln eigentlich? (现在还想问些数字",
+      "sentenceZh": ") 科隆这座城市到底有多古老了呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p5",
+      "german": "Okay. Vielen Dank für das Interview.",
+      "zh": "非常感谢 (接受我的) 采访。",
+      "sentenceDe": "Okay. Vielen Dank für das Interview.",
+      "sentenceZh": "非常感谢 (接受我的) 采访。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p6",
+      "german": "für",
+      "zh": "为了",
+      "sentenceDe": "für",
+      "sentenceZh": "为了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p7",
+      "german": "Bitte, gern geshehen.",
+      "zh": "不用谢，乐意为您效劳。",
+      "sentenceDe": "Bitte, gern geshehen.",
+      "sentenceZh": "不用谢，乐意为您效劳。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p8",
+      "german": "Wie alt? Wie viele?",
+      "zh": "(询问年龄，数量等)",
+      "sentenceDe": "Wie alt? Wie viele?",
+      "sentenceZh": "(询问年龄，数量等)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p9",
+      "german": "Wie alt...?",
+      "zh": "多老 (询问年代，年龄)",
+      "sentenceDe": "Wie alt...?",
+      "sentenceZh": "多老 (询问年代，年龄)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p10",
+      "german": "Wie lang...?",
+      "zh": "多长 (问长度)",
+      "sentenceDe": "Wie lang...?",
+      "sentenceZh": "多长 (问长度)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p11",
+      "german": "Wie hoch...?",
+      "zh": "多高 (问高度)",
+      "sentenceDe": "Wie hoch...?",
+      "sentenceZh": "多高 (问高度)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p12",
+      "german": "Wie viele...?",
+      "zh": "多少 (可数) (问数量)",
+      "sentenceDe": "Wie viele...?",
+      "sentenceZh": "多少 (可数) (问数量)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p13",
+      "german": "Wie groß...?",
+      "zh": "多大，多高 (人) (问大小，身高)",
+      "sentenceDe": "Wie groß...?",
+      "sentenceZh": "多大，多高 (人) (问大小，身高)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p14",
+      "german": "Wie viel...?",
+      "zh": "多少 (不可数) (问数量)",
+      "sentenceDe": "Wie viel...?",
+      "sentenceZh": "多少 (不可数) (问数量)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p15",
+      "german": "Wie alt bist du?",
+      "zh": "你几岁？",
+      "sentenceDe": "Wie alt bist du?",
+      "sentenceZh": "你几岁？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p16",
+      "german": "Ich bin 20 Jahre alt.",
+      "zh": "我20岁。",
+      "sentenceDe": "Ich bin 20 Jahre alt.",
+      "sentenceZh": "我20岁。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p17",
+      "german": "Wie hoch ist der Berg?",
+      "zh": "那座山多高？",
+      "sentenceDe": "Wie hoch ist der Berg?",
+      "sentenceZh": "那座山多高？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p18",
+      "german": "Der Berg ist 300 Meter hoch.",
+      "zh": "那座山有300米高。",
+      "sentenceDe": "Der Berg ist 300 Meter hoch.",
+      "sentenceZh": "那座山有300米高。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p19",
+      "german": "Wie groß ist Hans?",
+      "zh": "汉斯多高？",
+      "sentenceDe": "Wie groß ist Hans?",
+      "sentenceZh": "汉斯多高？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p20",
+      "german": "Es ist 1, 75 Meter groß.",
+      "zh": "他有1米75。",
+      "sentenceDe": "Es ist 1, 75 Meter groß.",
+      "sentenceZh": "他有1米75。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p21",
+      "german": "Wie lang ist der Flus?",
+      "zh": "这条河有多长？",
+      "sentenceDe": "Wie lang ist der Flus?",
+      "sentenceZh": "这条河有多长？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p22",
+      "german": "Der Fluss ist 100 Kilometer lang.",
+      "zh": "这条河有100千米长。",
+      "sentenceDe": "Der Fluss ist 100 Kilometer lang.",
+      "sentenceZh": "这条河有100千米长。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p23",
+      "german": "Wie viele Kinder spielen Fußball?",
+      "zh": "有多少小孩在踢足球？",
+      "sentenceDe": "Wie viele Kinder spielen Fußball?",
+      "sentenceZh": "有多少小孩在踢足球？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p24",
+      "german": "Drei Kinder spielen Fußball.",
+      "zh": "有三个小孩在踢足球。",
+      "sentenceDe": "Drei Kinder spielen Fußball.",
+      "sentenceZh": "有三个小孩在踢足球。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p25",
+      "german": "Wie viel verstehen Sie?",
+      "zh": "您懂了多少？",
+      "sentenceDe": "Wie viel verstehen Sie?",
+      "sentenceZh": "您懂了多少？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p26",
+      "german": "Ich verstehe alles.",
+      "zh": "我全懂了。",
+      "sentenceDe": "Ich verstehe alles.",
+      "sentenceZh": "我全懂了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-v1",
+      "german": "das Papier",
+      "zh": "纸",
+      "sentenceDe": "das Papier",
+      "sentenceZh": "纸",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-6-v2",
+      "german": "der Kugelschreiber",
+      "zh": "圆珠笔",
+      "sentenceDe": "der Kugelschreiber",
+      "sentenceZh": "圆珠笔",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-6-v3",
+      "german": "der Radiergummi",
+      "zh": "橡皮",
+      "sentenceDe": "der Radiergummi",
+      "sentenceZh": "橡皮",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-6-v4",
+      "german": "die Grammatik",
+      "zh": "语法",
+      "sentenceDe": "die Grammatik",
+      "sentenceZh": "语法",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-6-v5",
+      "german": "die Seite",
+      "zh": "页",
+      "sentenceDe": "die Seite",
+      "sentenceZh": "页",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-6-p27",
+      "german": "Papier Pl.",
+      "zh": "表示文件",
+      "sentenceDe": "Papier Pl.",
+      "sentenceZh": "表示文件",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p28",
+      "german": "Kugel",
+      "zh": "圆珠 + schreiben 写 = Kugelschreiber",
+      "sentenceDe": "Kugel",
+      "sentenceZh": "圆珠 + schreiben 写 = Kugelschreiber",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p29",
+      "german": "radieren",
+      "zh": "擦 + Gummi 橡皮, 橡胶 = Radiergummi",
+      "sentenceDe": "radieren",
+      "sentenceZh": "擦 + Gummi 橡皮, 橡胶 = Radiergummi",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p30",
+      "german": "Grammatik",
+      "zh": "作语法解释时，通常用单数; 复数表示语法书上...。",
+      "sentenceDe": "Grammatik",
+      "sentenceZh": "作语法解释时，通常用单数; 复数表示语法书上...。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p31",
+      "german": "auf",
+      "zh": "在...的上面 (用于平面上)",
+      "sentenceDe": "auf",
+      "sentenceZh": "在...的上面 (用于平面上)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p32",
+      "german": "Wie bitte?",
+      "zh": "您说什么? 请再说一遍。",
+      "sentenceDe": "Wie bitte?",
+      "sentenceZh": "您说什么? 请再说一遍。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p33",
+      "german": "Bitte wiederholen Sie!",
+      "zh": "不好意思, 请您重复。",
+      "sentenceDe": "Bitte wiederholen Sie!",
+      "sentenceZh": "不好意思, 请您重复。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p34",
+      "german": "Ich verstehe nicht, bitte langsam.",
+      "zh": "我不明白, 请说得慢一点。",
+      "sentenceDe": "Ich verstehe nicht, bitte langsam.",
+      "sentenceZh": "我不明白, 请说得慢一点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p35",
+      "german": "Entshuldigung, ich habe eine Frage.",
+      "zh": "对不起，我有一个问题。",
+      "sentenceDe": "Entshuldigung, ich habe eine Frage.",
+      "sentenceZh": "对不起，我有一个问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p36",
+      "german": "Bitte noch einmal.",
+      "zh": "请再来一次。",
+      "sentenceDe": "Bitte noch einmal.",
+      "sentenceZh": "请再来一次。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-6-p37",
+      "german": "ich weiß nicht.",
+      "zh": "我不知道。",
+      "sentenceDe": "ich weiß nicht.",
+      "sentenceZh": "我不知道。",
+      "pos": "phrase"
+    }
+  ]
+}

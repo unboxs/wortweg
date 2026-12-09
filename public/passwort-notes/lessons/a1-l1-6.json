@@ -1,0 +1,1028 @@
+{
+  "id": "a1-l1-6",
+  "level": "A1",
+  "lektion": 1,
+  "teil": 6,
+  "title": "Lektion 1-6 Ein Zug in Deutschland",
+  "topic": "Ein Zug in Deutschland",
+  "excerpt": "动词变位 (规则变化)",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 1"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 1"
+  ],
+  "date": "2013-06-12",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%201/2013/06/12/lektion-1-6.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l1-6-s01",
+      "order": 1,
+      "heading": "课文讲解",
+      "level": "h2",
+      "heading_path": [
+        "课文讲解"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s02",
+      "order": 2,
+      "heading": "词组",
+      "level": "h3",
+      "heading_path": [
+        "课文讲解",
+        "词组"
+      ],
+      "kind": "vocab",
+      "body_text": "- Karten spielen 打牌\n- nach Italien fahren 坐车去意大利\n- Urlaub machen 度假",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Karten spielen 打牌",
+              "children": []
+            },
+            {
+              "text": "nach Italien fahren 坐车去意大利",
+              "children": []
+            },
+            {
+              "text": "Urlaub machen 度假",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "nach Italien fahren",
+          "zh": "坐车去意大利",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Karten spielen",
+          "zh": "打牌"
+        },
+        {
+          "lemma": "Urlaub machen",
+          "zh": "度假"
+        }
+      ]
+    },
+    {
+      "id": "a1-l1-6-s03",
+      "order": 3,
+      "heading": "知识补充",
+      "level": "h3",
+      "heading_path": [
+        "课文讲解",
+        "知识补充"
+      ],
+      "kind": "phrases",
+      "body_text": "- Aus Australien 介词放在名词/名字后面，修饰该名词/名词\n- Heute fährt er nach Köln, morgen vielleicht nach Leipzig, nach Frankfurt oder nach Hannover. 中的 heute...morgen... 表示列举，并不一定指今明两天\n- ein bisschen Deutsch verstehen. 懂一些德语",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Aus Australien 介词放在名词/名字后面，修饰该名词/名词",
+              "children": []
+            },
+            {
+              "text": "Heute fährt er nach Köln, morgen vielleicht nach Leipzig, nach Frankfurt oder nach Hannover. 中的 heute...morgen... 表示列举，并不一定指今明两天",
+              "children": []
+            },
+            {
+              "text": "ein bisschen Deutsch verstehen. 懂一些德语",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Aus Australien",
+          "zh": "介词放在名词/名字后面，修饰该名词/名词",
+          "kind": "phrase"
+        },
+        {
+          "de": "Heute fährt er nach Köln, morgen vielleicht nach Leipzig, nach Frankfurt oder nach Hannover.",
+          "zh": "中的 heute...morgen... 表示列举，并不一定指今明两天",
+          "kind": "sentence"
+        },
+        {
+          "de": "ein bisschen Deutsch verstehen.",
+          "zh": "懂一些德语",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s04",
+      "order": 4,
+      "heading": "区别 \"她\" (sie) & \"他们\" (sie)",
+      "level": "h3",
+      "heading_path": [
+        "课文讲解",
+        "区别 \"她\" (sie) & \"他们\" (sie)"
+      ],
+      "kind": "phrases",
+      "body_text": "- Anna wohnt in Bremen. Sie fährt nach Deutschland.\n- Anna und Thomas wohnen in Bremen. Sie fahren nach Süddeutschland.\n- 第一句中的 sie 代表前句中的 Anna, 表示女她\n- 第二句中的 sie 代表前句中的 Anna 和 Thomas, 表示复数他们",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Anna wohnt in Bremen. Sie fährt nach Deutschland.",
+              "children": []
+            },
+            {
+              "text": "Anna und Thomas wohnen in Bremen. Sie fahren nach Süddeutschland.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "第一句中的 sie 代表前句中的 Anna, 表示女她",
+              "children": []
+            },
+            {
+              "text": "第二句中的 sie 代表前句中的 Anna 和 Thomas, 表示复数他们",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Anna wohnt in Bremen. Sie fährt nach Deutschland.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Anna und Thomas wohnen in Bremen. Sie fahren nach Süddeutschland.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s05",
+      "order": 5,
+      "heading": "如何区别：",
+      "level": "h3",
+      "heading_path": [
+        "课文讲解",
+        "如何区别："
+      ],
+      "kind": "other",
+      "body_text": "- 根据上下文\n- 根据动词的变位形式",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "根据上下文",
+              "children": []
+            },
+            {
+              "text": "根据动词的变位形式",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s06",
+      "order": 6,
+      "heading": "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+      "level": "h2",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s07",
+      "order": 7,
+      "heading": "什么是动词的变位",
+      "level": "h3",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "什么是动词的变位"
+      ],
+      "kind": "grammar",
+      "body_text": "在德语中，动词必须根据句子的时态，人称或者单复数作出相应的变化，这种变化叫做动词变位。\n现在时的作用：\n- 表示经常或每天做的事情\n- 表示正在进行的动作\n[note] - 德语中，动词存在规则变化，也存在不规则变化\n[note] - 要想学会动词变位，首先要学会找出词干 (Verbstamm)\n[note] 例如：kommen -> komm || en -> komm\n[note] - 大部分动词以 -en 结尾，去掉词尾 -en 即为动词词干\n[note] - 也有以 -ern 结尾的动词，去掉词尾 -n 即为该动词词干",
+      "notes_zh": "德语中，动词存在规则变化，也存在不规则变化\n要想学会动词变位，首先要学会找出词干 (Verbstamm)\n例如：kommen -> komm || en -> komm\n大部分动词以 -en 结尾，去掉词尾 -en 即为动词词干\n也有以 -ern 结尾的动词，去掉词尾 -n 即为该动词词干",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "在德语中，动词必须根据句子的时态，人称或者单复数作出相应的变化，这种变化叫做动词变位。"
+        },
+        {
+          "type": "paragraph",
+          "text": "现在时的作用："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "表示经常或每天做的事情",
+              "children": []
+            },
+            {
+              "text": "表示正在进行的动作",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "德语中，动词存在规则变化，也存在不规则变化",
+                  "children": []
+                },
+                {
+                  "text": "要想学会动词变位，首先要学会找出词干 (Verbstamm)",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "例如：kommen -> komm || en -> komm"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "大部分动词以 -en 结尾，去掉词尾 -en 即为动词词干",
+                  "children": []
+                },
+                {
+                  "text": "也有以 -ern 结尾的动词，去掉词尾 -n 即为该动词词干",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s08",
+      "order": 8,
+      "heading": "I. 规则变化，按照人称，单复数分类",
+      "level": "h3",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "I. 规则变化，按照人称，单复数分类"
+      ],
+      "kind": "grammar",
+      "body_text": " | Sg. 单数 | Pl. 复数\nPerson 第一人称 | ich komme | wir kommen\nPerson 第二人称 | du kommst / Sie kommen | ihr kommt / Sie kommen\nPerson 第三人称 | er (der) kommt / sie (die) kommt / es (das) kommt | sie kommen",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "",
+            "Sg. 单数",
+            "Pl. 复数"
+          ],
+          "rows": [
+            [
+              "",
+              "Sg. 单数",
+              "Pl. 复数"
+            ],
+            [
+              "Person 第一人称",
+              "ich komme",
+              "wir kommen"
+            ],
+            [
+              "Person 第二人称",
+              "du kommst / Sie kommen",
+              "ihr kommt / Sie kommen"
+            ],
+            [
+              "Person 第三人称",
+              "er (der) kommt / sie (die) kommt / es (das) kommt",
+              "sie kommen"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "",
+              "Sg. 单数",
+              "Pl. 复数"
+            ],
+            "rows": [
+              [
+                "",
+                "Sg. 单数",
+                "Pl. 复数"
+              ],
+              [
+                "Person 第一人称",
+                "ich komme",
+                "wir kommen"
+              ],
+              [
+                "Person 第二人称",
+                "du kommst / Sie kommen",
+                "ihr kommt / Sie kommen"
+              ],
+              [
+                "Person 第三人称",
+                "er (der) kommt / sie (die) kommt / es (das) kommt",
+                "sie kommen"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Person",
+          "zh": "第一人称",
+          "kind": "word"
+        },
+        {
+          "de": "Person",
+          "zh": "第二人称",
+          "kind": "word"
+        },
+        {
+          "de": "Person",
+          "zh": "第三人称",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s09",
+      "order": 9,
+      "heading": "I. 规则变化：按照变化规律异同分类",
+      "level": "h3",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "I. 规则变化：按照变化规律异同分类"
+      ],
+      "kind": "grammar",
+      "body_text": "人称 | 词干 + 词尾 | 变化解说\nich | komme | 第一人称单数，我，直接+ e\ndu | kommst | 第二人称单数，你，直接+ st\ner/sie/es | kommt | 他/她/它，第三人称单数，直接+ t\nihr | kommt | 第二人称复数，你们，直接+ t\nwir/Sie/sie | kommen | 我们/他们，尊称您/您们，直接+ en",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "人称",
+            "词干 + 词尾",
+            "变化解说"
+          ],
+          "rows": [
+            [
+              "人称",
+              "词干 + 词尾",
+              "变化解说"
+            ],
+            [
+              "ich",
+              "komme",
+              "第一人称单数，我，直接+ e"
+            ],
+            [
+              "du",
+              "kommst",
+              "第二人称单数，你，直接+ st"
+            ],
+            [
+              "er/sie/es",
+              "kommt",
+              "他/她/它，第三人称单数，直接+ t"
+            ],
+            [
+              "ihr",
+              "kommt",
+              "第二人称复数，你们，直接+ t"
+            ],
+            [
+              "wir/Sie/sie",
+              "kommen",
+              "我们/他们，尊称您/您们，直接+ en"
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "人称",
+              "词干 + 词尾",
+              "变化解说"
+            ],
+            "rows": [
+              [
+                "人称",
+                "词干 + 词尾",
+                "变化解说"
+              ],
+              [
+                "ich",
+                "komme",
+                "第一人称单数，我，直接+ e"
+              ],
+              [
+                "du",
+                "kommst",
+                "第二人称单数，你，直接+ st"
+              ],
+              [
+                "er/sie/es",
+                "kommt",
+                "他/她/它，第三人称单数，直接+ t"
+              ],
+              [
+                "ihr",
+                "kommt",
+                "第二人称复数，你们，直接+ t"
+              ],
+              [
+                "wir/Sie/sie",
+                "kommen",
+                "我们/他们，尊称您/您们，直接+ en"
+              ]
+            ],
+            "n_rows": 6,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s10",
+      "order": 10,
+      "heading": "I.规则变化：例外1",
+      "level": "h3",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "I.规则变化：例外1"
+      ],
+      "kind": "grammar",
+      "body_text": "Ich arbeite in Shanghai. / Er arbeitet auch in Shanghai.\n为了方便发音，也为了体现词尾的人称变化，需要在中间+ e。\nich | arbeite | -e\ndu | arbeitest | -est\ner/sie/es | arbeitet | -et\nihr | arbeitet | -et\nwir/Sie/sie | arbeiten | -en\n[note] 重点记忆：\n[note] 当动词词干以 -t, -d, -ffn, -tm, -gn, -chn, -dn 结尾时，注意变化词尾时部分+ e。\n[note] 词干以 m, n 结尾，且前面紧跟着辅音字母的动词，正常变位会造成发音困难或无差别，所以变化有部分例外。",
+      "notes_zh": "重点记忆：\n当动词词干以 -t, -d, -ffn, -tm, -gn, -chn, -dn 结尾时，注意变化词尾时部分+ e。\n词干以 m, n 结尾，且前面紧跟着辅音字母的动词，正常变位会造成发音困难或无差别，所以变化有部分例外。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "ich",
+              "arbeite",
+              "-e"
+            ],
+            [
+              "du",
+              "arbeitest",
+              "-est"
+            ],
+            [
+              "er/sie/es",
+              "arbeitet",
+              "-et"
+            ],
+            [
+              "ihr",
+              "arbeitet",
+              "-et"
+            ],
+            [
+              "wir/Sie/sie",
+              "arbeiten",
+              "-en"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ich arbeite in Shanghai. / Er arbeitet auch in Shanghai."
+        },
+        {
+          "type": "paragraph",
+          "text": "为了方便发音，也为了体现词尾的人称变化，需要在中间+ e。"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "ich",
+                "arbeite",
+                "-e"
+              ],
+              [
+                "du",
+                "arbeitest",
+                "-est"
+              ],
+              [
+                "er/sie/es",
+                "arbeitet",
+                "-et"
+              ],
+              [
+                "ihr",
+                "arbeitet",
+                "-et"
+              ],
+              [
+                "wir/Sie/sie",
+                "arbeiten",
+                "-en"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "重点记忆："
+            },
+            {
+              "type": "paragraph",
+              "text": "当动词词干以 -t, -d, -ffn, -tm, -gn, -chn, -dn 结尾时，注意变化词尾时部分+ e。"
+            },
+            {
+              "type": "paragraph",
+              "text": "词干以 m, n 结尾，且前面紧跟着辅音字母的动词，正常变位会造成发音困难或无差别，所以变化有部分例外。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich arbeite in Shanghai. / Er arbeitet auch in Shanghai.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s11",
+      "order": 11,
+      "heading": "I.规则变化：例外2",
+      "level": "h3",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "I.规则变化：例外2"
+      ],
+      "kind": "grammar",
+      "body_text": "Wie heißen Sie? / Wie heißt du?\nß 本身发 /s/, 和第二人称变位词尾 -st 中的 s 发音冲突，所以只加 t。\nich | heiße | -e\ndu | heißt | -t\ner/sie/es | heißt | -t\nihr | heißt | -t\nwir/Sie/sie | heißen | -en\n[note] 重点记忆：\n[note] 当动词词干以 -ß, -s, -x, -z 结尾时，第二人称单数只加 t。",
+      "notes_zh": "重点记忆：\n当动词词干以 -ß, -s, -x, -z 结尾时，第二人称单数只加 t。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "ich",
+              "heiße",
+              "-e"
+            ],
+            [
+              "du",
+              "heißt",
+              "-t"
+            ],
+            [
+              "er/sie/es",
+              "heißt",
+              "-t"
+            ],
+            [
+              "ihr",
+              "heißt",
+              "-t"
+            ],
+            [
+              "wir/Sie/sie",
+              "heißen",
+              "-en"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wie heißen Sie? / Wie heißt du?"
+        },
+        {
+          "type": "paragraph",
+          "text": "ß 本身发 /s/, 和第二人称变位词尾 -st 中的 s 发音冲突，所以只加 t。"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "ich",
+                "heiße",
+                "-e"
+              ],
+              [
+                "du",
+                "heißt",
+                "-t"
+              ],
+              [
+                "er/sie/es",
+                "heißt",
+                "-t"
+              ],
+              [
+                "ihr",
+                "heißt",
+                "-t"
+              ],
+              [
+                "wir/Sie/sie",
+                "heißen",
+                "-en"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "重点记忆："
+            },
+            {
+              "type": "paragraph",
+              "text": "当动词词干以 -ß, -s, -x, -z 结尾时，第二人称单数只加 t。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie heißen Sie? / Wie heißt du?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s12",
+      "order": 12,
+      "heading": "规则动词现在时变位总结",
+      "level": "h3",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "规则动词现在时变位总结"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s13",
+      "order": 13,
+      "heading": "1. 动词词干",
+      "level": "h4",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "规则动词现在时变位总结",
+        "1. 动词词干"
+      ],
+      "kind": "other",
+      "body_text": "以 -en 结尾的动词去掉 en 即为动词词干；以 -ern 结尾的动词去掉 -n 即为动词词干。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "以 -en 结尾的动词去掉 en 即为动词词干；以 -ern 结尾的动词去掉 -n 即为动词词干。"
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s14",
+      "order": 14,
+      "heading": "2. 一般的规则动词",
+      "level": "h4",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "规则动词现在时变位总结",
+        "2. 一般的规则动词"
+      ],
+      "kind": "grammar",
+      "body_text": "ich | 动词词干+ e\ndu | 动词词干+ st\ner/sie/es | 动词词干+ t\nihr | 动词词干+ t\nwir/Sie/sie | 动词原形",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "ich",
+              "动词词干+ e"
+            ],
+            [
+              "du",
+              "动词词干+ st"
+            ],
+            [
+              "er/sie/es",
+              "动词词干+ t"
+            ],
+            [
+              "ihr",
+              "动词词干+ t"
+            ],
+            [
+              "wir/Sie/sie",
+              "动词原形"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "ich",
+                "动词词干+ e"
+              ],
+              [
+                "du",
+                "动词词干+ st"
+              ],
+              [
+                "er/sie/es",
+                "动词词干+ t"
+              ],
+              [
+                "ihr",
+                "动词词干+ t"
+              ],
+              [
+                "wir/Sie/sie",
+                "动词原形"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "wir/Sie/sie",
+          "zh": "动词原形",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s15",
+      "order": 15,
+      "heading": "3. 以 -t, -d, -ffn, -tm, -gn, -chn, -dn 结尾的动词",
+      "level": "h4",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "规则动词现在时变位总结",
+        "3. 以 -t, -d, -ffn, -tm, -gn, -chn, -dn 结尾的动词"
+      ],
+      "kind": "table",
+      "body_text": "du | 动词词干+ est\ner/sie/es | 动词词干+ et\nihr | 动词词干+ et",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "du",
+              "动词词干+ est"
+            ],
+            [
+              "er/sie/es",
+              "动词词干+ et"
+            ],
+            [
+              "ihr",
+              "动词词干+ et"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "du",
+                "动词词干+ est"
+              ],
+              [
+                "er/sie/es",
+                "动词词干+ et"
+              ],
+              [
+                "ihr",
+                "动词词干+ et"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-6-s16",
+      "order": 16,
+      "heading": "4. 以 -ß, -s, -x, -z 结尾的动词",
+      "level": "h4",
+      "heading_path": [
+        "动词变位 (现在时): Konjugation der Verben (das Prösens)",
+        "规则动词现在时变位总结",
+        "4. 以 -ß, -s, -x, -z 结尾的动词"
+      ],
+      "kind": "table",
+      "body_text": "du | 动词词干+ t",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "du",
+              "动词词干+ t"
+            ]
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "du",
+                "动词词干+ t"
+              ]
+            ],
+            "n_rows": 1,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    }
+  ]
+}

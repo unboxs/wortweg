@@ -1,0 +1,350 @@
+{
+  "lessonId": "a1-l5-6",
+  "unitId": "pd-a1-l5-6",
+  "items": [
+    {
+      "id": "pd-a1-l5-6-p1",
+      "german": "Auf nicht verneinte Fragen",
+      "zh": "对于没有否定词的问题",
+      "sentenceDe": "Auf nicht verneinte Fragen",
+      "sentenceZh": "对于没有否定词的问题",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p2",
+      "german": "Auf verneinte Fragen",
+      "zh": "对于有否定词的问题",
+      "sentenceDe": "Auf verneinte Fragen",
+      "sentenceZh": "对于有否定词的问题",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p3",
+      "german": "Kommen Sie aus China?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kommen Sie aus China?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p4",
+      "german": "Ja, ich komme aus China.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, ich komme aus China.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p5",
+      "german": "Nein, ich komme nicht aus China. Ich komme aus Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nein, ich komme nicht aus China. Ich komme aus Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p6",
+      "german": "Kommen Sie nicht aus China?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kommen Sie nicht aus China?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p7",
+      "german": "Doch, ich komme aus China.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Doch, ich komme aus China.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p8",
+      "german": "Nein, ich komme nicht aus China.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nein, ich komme nicht aus China.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p9",
+      "german": "Martin Miller: Waren Sie schon einmal hier?",
+      "zh": "您曾经来过这儿吗？",
+      "sentenceDe": "Martin Miller: Waren Sie schon einmal hier?",
+      "sentenceZh": "您曾经来过这儿吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p10",
+      "german": "Erna König: Ja, schon oft.",
+      "zh": "是的，我经常来。",
+      "sentenceDe": "Erna König: Ja, schon oft.",
+      "sentenceZh": "是的，我经常来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p11",
+      "german": "Martin Miller: War denn früher alles gut? Frau König?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Martin Miller: War denn früher alles gut? Frau König?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p12",
+      "german": "Erna König: Nein, natürlich nicht. Aber man hatte mehr Zeit.",
+      "zh": "不，当然不是过去什么都是好的，只是过去人们有更多的时间而已。",
+      "sentenceDe": "Erna König: Nein, natürlich nicht. Aber man hatte mehr Zeit.",
+      "sentenceZh": "不，当然不是过去什么都是好的，只是过去人们有更多的时间而已。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p13",
+      "german": "Martin Miller: Ist das nicht gut?",
+      "zh": "这难道不好吗？",
+      "sentenceDe": "Martin Miller: Ist das nicht gut?",
+      "sentenceZh": "这难道不好吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p14",
+      "german": "Erna König: Doch, aber früher gab es dort immer Zeit für Gespräch.",
+      "zh": "好是好的，但是从前有时间可以聊聊天。",
+      "sentenceDe": "Erna König: Doch, aber früher gab es dort immer Zeit für Gespräch.",
+      "sentenceZh": "好是好的，但是从前有时间可以聊聊天。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p15",
+      "german": "Martin Miller: Sind Sie nicht aus Deutschland?",
+      "zh": "您不是德国人吗？",
+      "sentenceDe": "Martin Miller: Sind Sie nicht aus Deutschland?",
+      "sentenceZh": "您不是德国人吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p16",
+      "german": "Erna König: Nein, ich komme aus Australien.",
+      "zh": "对的，我不是德国人，我是澳大利亚人。",
+      "sentenceDe": "Erna König: Nein, ich komme aus Australien.",
+      "sentenceZh": "对的，我不是德国人，我是澳大利亚人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p17",
+      "german": "Haben Sie heute Unterricht?",
+      "zh": "您今天有课吗？",
+      "sentenceDe": "Haben Sie heute Unterricht?",
+      "sentenceZh": "您今天有课吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p18",
+      "german": "Nein, ich habe keinen Unterricht.",
+      "zh": "不，我没有课。",
+      "sentenceDe": "Nein, ich habe keinen Unterricht.",
+      "sentenceZh": "不，我没有课。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p19",
+      "german": "Haben Sie heute keinen Unterricht?",
+      "zh": "您今天没有课吗？",
+      "sentenceDe": "Haben Sie heute keinen Unterricht?",
+      "sentenceZh": "您今天没有课吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p20",
+      "german": "Nein, ich have keinen Unterricht.",
+      "zh": "对的，我没有课。",
+      "sentenceDe": "Nein, ich have keinen Unterricht.",
+      "sentenceZh": "对的，我没有课。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p21",
+      "german": "Ja, ich habe Unterricht.",
+      "zh": "是的，我有课。",
+      "sentenceDe": "Ja, ich habe Unterricht.",
+      "sentenceZh": "是的，我有课。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p22",
+      "german": "Doch, ich habe Unterricht.",
+      "zh": "不，我今天有课的。",
+      "sentenceDe": "Doch, ich habe Unterricht.",
+      "sentenceZh": "不，我今天有课的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-v1",
+      "german": "der Tipp",
+      "zh": "建议",
+      "sentenceDe": "der Tipp",
+      "sentenceZh": "建议",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-6-v2",
+      "german": "das Auto",
+      "zh": "洗了那辆车",
+      "sentenceDe": "das Auto",
+      "sentenceZh": "洗了那辆车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-6-v3",
+      "german": "die Äpfel",
+      "zh": "削苹果",
+      "sentenceDe": "die Äpfel",
+      "sentenceZh": "削苹果",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-6-v4",
+      "german": "die Kartoffeln",
+      "zh": "给土豆削皮",
+      "sentenceDe": "die Kartoffeln",
+      "sentenceZh": "给土豆削皮",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-6-v5",
+      "german": "die Suppe",
+      "zh": "汤",
+      "sentenceDe": "die Suppe",
+      "sentenceZh": "汤",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-6-v6",
+      "german": "der Schluss",
+      "zh": "结束",
+      "sentenceDe": "der Schluss",
+      "sentenceZh": "结束",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-6-v7",
+      "german": "die Zubereitung",
+      "zh": "烹饪，烧菜",
+      "sentenceDe": "die Zubereitung",
+      "sentenceZh": "烹饪，烧菜",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-6-p23",
+      "german": "vielen Dank",
+      "zh": "非常感谢",
+      "sentenceDe": "vielen Dank",
+      "sentenceZh": "非常感谢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p24",
+      "german": "waschen",
+      "zh": "洗 Zuerst wäscht er den Aal. 首先他先洗了鳗鱼。",
+      "sentenceDe": "waschen",
+      "sentenceZh": "洗 Zuerst wäscht er den Aal. 首先他先洗了鳗鱼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p25",
+      "german": "schneiden",
+      "zh": "剪；切 Das Messer schneidet sehr gut. 这把刀切起来很好。(schneiden 这里是不及物动词)",
+      "sentenceDe": "schneiden",
+      "sentenceZh": "剪；切 Das Messer schneidet sehr gut. 这把刀切起来很好。(schneiden 这里是不及物动词)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p26",
+      "german": "Die Mutter schneidet die Wurst.",
+      "zh": "妈妈正在切香肠。(这里的 schneiden 是及物动词)",
+      "sentenceDe": "Die Mutter schneidet die Wurst.",
+      "sentenceZh": "妈妈正在切香肠。(这里的 schneiden 是及物动词)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p27",
+      "german": "legen",
+      "zh": "平放 Ich lege das Buch auf den Tisch. 我把这本书放在桌子上。",
+      "sentenceDe": "legen",
+      "sentenceZh": "平放 Ich lege das Buch auf den Tisch. 我把这本书放在桌子上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p28",
+      "german": "auf...",
+      "zh": "到某物的表面上，或者在某物的表面上。",
+      "sentenceDe": "auf...",
+      "sentenceZh": "到某物的表面上，或者在某物的表面上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p29",
+      "german": "Er legt den Aal ins Wasser.",
+      "zh": "他把鳗鱼放进水里。(这里鳗鱼是进入到水里，而不是在水的表面，所以这里用 in 而不用 auf。)",
+      "sentenceDe": "Er legt den Aal ins Wasser.",
+      "sentenceZh": "他把鳗鱼放进水里。(这里鳗鱼是进入到水里，而不是在水的表面，所以这里用 in 而不用 auf。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p30",
+      "german": "kochen",
+      "zh": "烹饪，烧菜 Clemens kocht eine Brühe. Clemens 正在煮一个汤。",
+      "sentenceDe": "kochen",
+      "sentenceZh": "烹饪，烧菜 Clemens kocht eine Brühe. Clemens 正在煮一个汤。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p31",
+      "german": "schälen",
+      "zh": "削...的皮 Clemens schält die Karotte. Clemens 给萝卜削皮。",
+      "sentenceDe": "schälen",
+      "sentenceZh": "削...的皮 Clemens schält die Karotte. Clemens 给萝卜削皮。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p32",
+      "german": "eine Suppe essen",
+      "zh": "喝汤",
+      "sentenceDe": "eine Suppe essen",
+      "sentenceZh": "喝汤",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p33",
+      "german": "schließen",
+      "zh": "关上，关闭 Schluss machen 结束",
+      "sentenceDe": "schließen",
+      "sentenceZh": "关上，关闭 Schluss machen 结束",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p34",
+      "german": "zum Schluss",
+      "zh": "最后 Zum Schluss kommt der Aal in die Suppe. 最后要把鳗鱼放进汤里。",
+      "sentenceDe": "zum Schluss",
+      "sentenceZh": "最后 Zum Schluss kommt der Aal in die Suppe. 最后要把鳗鱼放进汤里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p35",
+      "german": "zuerst",
+      "zh": "首先 dann/danach 然后，接着 zum Schluss 最后",
+      "sentenceDe": "zuerst",
+      "sentenceZh": "首先 dann/danach 然后，接着 zum Schluss 最后",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-6-p36",
+      "german": "zu/bereiten",
+      "zh": "烹饪，烧菜 (及物动词)",
+      "sentenceDe": "zu/bereiten",
+      "sentenceZh": "烹饪，烧菜 (及物动词)",
+      "pos": "phrase"
+    }
+  ]
+}

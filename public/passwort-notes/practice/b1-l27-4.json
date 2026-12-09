@@ -1,0 +1,366 @@
+{
+  "lessonId": "b1-l27-4",
+  "unitId": "pd-b1-l27-4",
+  "items": [
+    {
+      "id": "pd-b1-l27-4-v1",
+      "german": "die Gasse",
+      "zh": "小巷，弄堂；比街道小一些。",
+      "sentenceDe": "die Gasse",
+      "sentenceZh": "小巷，弄堂；比街道小一些。",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-4-v2",
+      "german": "die Durchsage",
+      "zh": "广播通知。",
+      "sentenceDe": "die Durchsage",
+      "sentenceZh": "广播通知。",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-4-p1",
+      "german": "In der Bodenseeregion morgen zunächst noch überwiegend freundlich mit Tageshöchsttemperaturen bis 28 Grad.",
+      "zh": "明天博登湖附近的天气先是非常晴朗，日最高温为28度。",
+      "sentenceDe": "In der Bodenseeregion morgen zunächst noch überwiegend freundlich mit Tageshöchsttemperaturen bis 28 Grad.",
+      "sentenceZh": "明天博登湖附近的天气先是非常晴朗，日最高温为28度。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p2",
+      "german": "überwiegend freundlich",
+      "zh": "非常友好的，引申出非常晴朗的。",
+      "sentenceDe": "überwiegend freundlich",
+      "sentenceZh": "非常友好的，引申出非常晴朗的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p3",
+      "german": "Die Große Bodenseerundfahrt dauert viereinhalb Stunden und kostet für Erwachsene 11,50 Euro.",
+      "zh": "博登湖游览，全程4.5个小时，成人票是11.5欧。",
+      "sentenceDe": "Die Große Bodenseerundfahrt dauert viereinhalb Stunden und kostet für Erwachsene 11,50 Euro.",
+      "sentenceZh": "博登湖游览，全程4.5个小时，成人票是11.5欧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p4",
+      "german": "einhalb",
+      "zh": "0.5，半个；可跟数字，如 zweieinhalb 2.5。",
+      "sentenceDe": "einhalb",
+      "sentenceZh": "0.5，半个；可跟数字，如 zweieinhalb 2.5。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p5",
+      "german": "Das Kasino liegt in der Nähe der Neuen Seebrücke.",
+      "zh": "赌场就在新桥的附近。",
+      "sentenceDe": "Das Kasino liegt in der Nähe der Neuen Seebrücke.",
+      "sentenceZh": "赌场就在新桥的附近。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p6",
+      "german": "in der Nähe",
+      "zh": "＋ 二格：在 … 的附近",
+      "sentenceDe": "in der Nähe",
+      "sentenceZh": "＋ 二格：在 … 的附近",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p7",
+      "german": "Ja, also wenn Sie hier vom Segelhafen aus Richtung Zentrum laufen und sich rechts halten, dann kommen Sie automatisch in die Fischergasse.",
+      "zh": "如果你们从这里出发，往市中心的方向靠右行走，那么你们自然而然就会来到 Fischer 小巷。",
+      "sentenceDe": "Ja, also wenn Sie hier vom Segelhafen aus Richtung Zentrum laufen und sich rechts halten, dann kommen Sie automatisch in die Fischergasse.",
+      "sentenceZh": "如果你们从这里出发，往市中心的方向靠右行走，那么你们自然而然就会来到 Fischer 小巷。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p8",
+      "german": "Das können Sie gar nicht verfehlen.",
+      "zh": "您一定不会找不到的。",
+      "sentenceDe": "Das können Sie gar nicht verfehlen.",
+      "sentenceZh": "您一定不会找不到的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p9",
+      "german": "verfehlen",
+      "zh": "错过",
+      "sentenceDe": "verfehlen",
+      "sentenceZh": "错过",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p10",
+      "german": "den Weg verfehlen",
+      "zh": "走错路",
+      "sentenceDe": "den Weg verfehlen",
+      "sentenceZh": "走错路",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p11",
+      "german": "den Zug verfehlen",
+      "zh": "错过火车",
+      "sentenceDe": "den Zug verfehlen",
+      "sentenceZh": "错过火车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p12",
+      "german": "Der InterRegioExpress nach Konstanz fährt heute ausnahmsweise von Gleis 2 ab.",
+      "zh": "和平常不同，今天开往康斯坦茨的区间特快列车是从2号站台出发的。",
+      "sentenceDe": "Der InterRegioExpress nach Konstanz fährt heute ausnahmsweise von Gleis 2 ab.",
+      "sentenceZh": "和平常不同，今天开往康斯坦茨的区间特快列车是从2号站台出发的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p13",
+      "german": "abfahren",
+      "zh": "出发",
+      "sentenceDe": "abfahren",
+      "sentenceZh": "出发",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p14",
+      "german": "Achtung auf Gleis",
+      "zh": "2. 2号站台的乘客请注意。",
+      "sentenceDe": "Achtung auf Gleis",
+      "sentenceZh": "2. 2号站台的乘客请注意。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p15",
+      "german": "Achtung",
+      "zh": "提醒大家注意，在机场/车站经常听到。",
+      "sentenceDe": "Achtung",
+      "sentenceZh": "提醒大家注意，在机场/车站经常听到。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p16",
+      "german": "Der InterRegioExpress 3110 von Lindau nach Konstanz über Friedrichshafen, Überlingen, Radolfzell, planmäßige Abfahrt 9.04 Uhr auf Gleis 2, wird wegen einer Signalstörung voraussichtlich 20 Minuten später abfahren.",
+      "zh": "区间特快3110从 Lindau 出发，途经 Friedrichshafen，Überlingen，Radolfzell，最终开往 Konstanz，原定9点04分从2号站台发车，由于信号问题预计晚出发20分钟。",
+      "sentenceDe": "Der InterRegioExpress 3110 von Lindau nach Konstanz über Friedrichshafen, Überlingen, Radolfzell, planmäßige Abfahrt 9.04 Uhr auf Gleis 2, wird wegen einer Signalstörung voraussichtlich 20 Minuten später abfahren.",
+      "sentenceZh": "区间特快3110从 Lindau 出发，途经 Friedrichshafen，Überlingen，Radolfzell，最终开往 Konstanz，原定9点04分从2号站台发车，由于信号问题预计晚出发20分钟。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p17",
+      "german": "von … über … nach …",
+      "zh": "从某地出发；途经某地；到达某地。",
+      "sentenceDe": "von … über … nach …",
+      "sentenceZh": "从某地出发；途经某地；到达某地。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p18",
+      "german": "wegen",
+      "zh": "提示原因，加二格。",
+      "sentenceDe": "wegen",
+      "sentenceZh": "提示原因，加二格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p19",
+      "german": "Hätte sich Papa doch wenigstens einmal vorher um unsere Unterkunft gekümmert!",
+      "zh": "要是爸爸在出发前就关心过我们的住宿问题就好了！",
+      "sentenceDe": "Hätte sich Papa doch wenigstens einmal vorher um unsere Unterkunft gekümmert!",
+      "sentenceZh": "要是爸爸在出发前就关心过我们的住宿问题就好了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p20",
+      "german": "sich um etwas kümmern",
+      "zh": "关心，照顾。",
+      "sentenceDe": "sich um etwas kümmern",
+      "sentenceZh": "关心，照顾。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p21",
+      "german": "Papa wäre dann am liebsten auf den Campingplatz gegangen, aber Mama hat durchgesetzt, dass wir in ein Hotel gehen.",
+      "zh": "于是爸爸希望去露营地住宿，但是妈妈坚持认为我们应该去酒店住宿。",
+      "sentenceDe": "Papa wäre dann am liebsten auf den Campingplatz gegangen, aber Mama hat durchgesetzt, dass wir in ein Hotel gehen.",
+      "sentenceZh": "于是爸爸希望去露营地住宿，但是妈妈坚持认为我们应该去酒店住宿。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p22",
+      "german": "am liebsten gern",
+      "zh": "的最高级，最喜欢。",
+      "sentenceDe": "am liebsten gern",
+      "sentenceZh": "的最高级，最喜欢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p23",
+      "german": "Am dritten Tag hat es dann angefangen zu regnen und nicht mehr aufgehört.",
+      "zh": "第三天开始下雨了，之后一直没有停过。",
+      "sentenceDe": "Am dritten Tag hat es dann angefangen zu regnen und nicht mehr aufgehört.",
+      "sentenceZh": "第三天开始下雨了，之后一直没有停过。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p24",
+      "german": "auf/hören",
+      "zh": "停止，+ mit",
+      "sentenceDe": "auf/hören",
+      "sentenceZh": "停止，+ mit",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p25",
+      "german": "Ich habe mit dem Rauchen aufgehört.",
+      "zh": "我戒烟了。/我停止抽烟了。",
+      "sentenceDe": "Ich habe mit dem Rauchen aufgehört.",
+      "sentenceZh": "我戒烟了。/我停止抽烟了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p26",
+      "german": "Wären wir doch bloß nach Italien gefahren!",
+      "zh": "要是我们 (没有在德国，而是) 去了意大利就好了啊！",
+      "sentenceDe": "Wären wir doch bloß nach Italien gefahren!",
+      "sentenceZh": "要是我们 (没有在德国，而是) 去了意大利就好了啊！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p27",
+      "german": "Am dritten Tag unseres Aufenthaltes musste Papa unbedingt ins Kasino gehen.",
+      "zh": "到了第三天，爸爸无论如何都想去赌场玩一玩。",
+      "sentenceDe": "Am dritten Tag unseres Aufenthaltes musste Papa unbedingt ins Kasino gehen.",
+      "sentenceZh": "到了第三天，爸爸无论如何都想去赌场玩一玩。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p28",
+      "german": "unseres Aufenthaltes",
+      "zh": "二格，表示我们在岛上停留的时间。",
+      "sentenceDe": "unseres Aufenthaltes",
+      "sentenceZh": "二格，表示我们在岛上停留的时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p29",
+      "german": "Hätte er das bloß nicht gemacht!",
+      "zh": "他要是没有这么做就好了！",
+      "sentenceDe": "Hätte er das bloß nicht gemacht!",
+      "sentenceZh": "他要是没有这么做就好了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p30",
+      "german": "250 € waren weg und Papa und Mama hatten ab sofort nur noch Streit miteinander.",
+      "zh": "250欧就这样没有了，从那以后爸爸和妈妈就一直在争吵。",
+      "sentenceDe": "250 € waren weg und Papa und Mama hatten ab sofort nur noch Streit miteinander.",
+      "sentenceZh": "250欧就这样没有了，从那以后爸爸和妈妈就一直在争吵。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p31",
+      "german": "Geld verlieren/gewinnen",
+      "zh": "输钱/赢钱。",
+      "sentenceDe": "Geld verlieren/gewinnen",
+      "sentenceZh": "输钱/赢钱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p32",
+      "german": "Stattdessen Pizza, Pizza und noch mal Pizza! (大餐飞了)",
+      "zh": "取而代之的是披萨，披萨，披萨！",
+      "sentenceDe": "Stattdessen Pizza, Pizza und noch mal Pizza! (大餐飞了)",
+      "sentenceZh": "取而代之的是披萨，披萨，披萨！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p33",
+      "german": "stattdessen",
+      "zh": "副词，替代前文所说的事情。",
+      "sentenceDe": "stattdessen",
+      "sentenceZh": "副词，替代前文所说的事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p34",
+      "german": "Und Mamas Bodenseerundfahrt wäre nicht ins Wasser gefallen, die konnten wir uns ja nicht mehr leisten.",
+      "zh": "妈妈的博登湖游览也就不会泡汤了，我们已经无法负担博登湖游览了。",
+      "sentenceDe": "Und Mamas Bodenseerundfahrt wäre nicht ins Wasser gefallen, die konnten wir uns ja nicht mehr leisten.",
+      "sentenceZh": "妈妈的博登湖游览也就不会泡汤了，我们已经无法负担博登湖游览了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p35",
+      "german": "sich etwas nicht leisten",
+      "zh": "无法负担",
+      "sentenceDe": "sich etwas nicht leisten",
+      "sentenceZh": "无法负担",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p36",
+      "german": "Wenn ich 10 Millionen Euro hätte, kaufte ich mir ein großes Haus.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn ich 10 Millionen Euro hätte, kaufte ich mir ein großes Haus.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p37",
+      "german": "Konjunktiv II ohne würde ist bei regelmäßigen Verben selten, weil er sich nicht vom Indikativ Präteritum unterscheidet.",
+      "zh": "即：常用 würde ＋ 动词原形。",
+      "sentenceDe": "Konjunktiv II ohne würde ist bei regelmäßigen Verben selten, weil er sich nicht vom Indikativ Präteritum unterscheidet.",
+      "sentenceZh": "即：常用 würde ＋ 动词原形。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p38",
+      "german": "Könnten Sie mir sagen, ob die Prüfung schwer ist?",
+      "zh": "您能否告诉我，考试难不难呢？ 使得说话语气更加委婉，客气。",
+      "sentenceDe": "Könnten Sie mir sagen, ob die Prüfung schwer ist?",
+      "sentenceZh": "您能否告诉我，考试难不难呢？ 使得说话语气更加委婉，客气。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p39",
+      "german": "An deiner Stelle würde ich fleißig lernen.",
+      "zh": "要我是你的话，我就努力学习。",
+      "sentenceDe": "An deiner Stelle würde ich fleißig lernen.",
+      "sentenceZh": "要我是你的话，我就努力学习。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p40",
+      "german": "wenn ich du wäre",
+      "zh": "如果我是你。",
+      "sentenceDe": "wenn ich du wäre",
+      "sentenceZh": "如果我是你。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p41",
+      "german": "haben (K II) + Partizip II",
+      "zh": "（笔记短语）",
+      "sentenceDe": "haben (K II) + Partizip II",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p42",
+      "german": "sein (K II) + Partizip II",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sein (K II) + Partizip II",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-4-p43",
+      "german": "Diese Form steht für alle indikativischen Vergangenheitsformen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Diese Form steht für alle indikativischen Vergangenheitsformen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

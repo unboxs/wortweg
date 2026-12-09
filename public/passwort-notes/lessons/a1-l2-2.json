@@ -1,0 +1,1047 @@
+{
+  "id": "a1-l2-2",
+  "level": "A1",
+  "lektion": 2,
+  "teil": 2,
+  "title": "Lektion 2-2 Artikel Sg./Pl.",
+  "topic": "Artikel Sg./Pl.",
+  "excerpt": "冠词和代词；单数和复数",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 2"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 2"
+  ],
+  "date": "2013-06-20",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%202/2013/06/20/lektion-2-2.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l2-2-s01",
+      "order": 1,
+      "heading": "冠词：Der Artikel",
+      "level": "h2",
+      "heading_path": [
+        "冠词：Der Artikel"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-2-s02",
+      "order": 2,
+      "heading": "I. 不定冠词 unbestimmter Artikel",
+      "level": "h3",
+      "heading_path": [
+        "冠词：Der Artikel",
+        "I. 不定冠词 unbestimmter Artikel"
+      ],
+      "kind": "phrases",
+      "body_text": "用法：\n- 泛指，如第一次提到某人某物。\n- 根据单词的阳性中性，作出相应的词尾变化。\n示例：\n- Das ist ein Hafen.\n- Das ist eine Stadt.",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "用法："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "泛指，如第一次提到某人某物。",
+              "children": []
+            },
+            {
+              "text": "根据单词的阳性中性，作出相应的词尾变化。",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "示例："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Das ist ein Hafen.",
+              "children": []
+            },
+            {
+              "text": "Das ist eine Stadt.",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Das ist ein Hafen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist eine Stadt.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-2-s03",
+      "order": 3,
+      "heading": "II. 定冠词 bestimmter Artikel",
+      "level": "h3",
+      "heading_path": [
+        "冠词：Der Artikel",
+        "II. 定冠词 bestimmter Artikel"
+      ],
+      "kind": "mixed",
+      "body_text": "用法：\n- 特指；谈话双方都明确或前文出现过的人或事物。\n示例：\n- Das Rathaus ist alt.\n- Das ist ein Hafen. Der Hafen ist groß.\n | der | das | die | Pl.\nunbestimmt / 不定冠词 | ein Hafen | ein Haus | eine Stadt | Schiffe\n[note] - 阳性和中性名词，其不定冠词相同，都用 ein。\n[note] - 阴性名词用 eine。\n[note] - 复数没有不定冠词形式，例：ein Schiff -> Schiffe。\n | der | das | die | Pl.\nbestimmt / 定冠词 | der Hafen | das Haus | die Stadt | die Schiffe\n[note] - 阳性名词 = der，中性名词 = das，阴性名词 = die，复数名词 = die。\n[note] - 如果在一篇课文里反复出现同一个名词，如：der Hafen，重复使用会显得累赘，这个时候可以用代词指代这个名词。\n | der | das | die | Pl.\nunbestimmt | ein Hafen | ein Haus | eine Stadt | Schiffe\nbestimmt | der Hafen | das Haus | die Stadt | die Schiffe\nPronomen | er | es | sie | sie",
+      "notes_zh": "阳性和中性名词，其不定冠词相同，都用 ein。\n阴性名词用 eine。\n复数没有不定冠词形式，例：ein Schiff -> Schiffe。\n阳性名词 = der，中性名词 = das，阴性名词 = die，复数名词 = die。\n如果在一篇课文里反复出现同一个名词，如：der Hafen，重复使用会显得累赘，这个时候可以用代词指代这个名词。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "der",
+              "das",
+              "die",
+              "Pl."
+            ],
+            [
+              "unbestimmt / 不定冠词",
+              "ein Hafen",
+              "ein Haus",
+              "eine Stadt",
+              "Schiffe"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "der",
+              "das",
+              "die",
+              "Pl."
+            ],
+            [
+              "bestimmt / 定冠词",
+              "der Hafen",
+              "das Haus",
+              "die Stadt",
+              "die Schiffe"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "der",
+              "das",
+              "die",
+              "Pl."
+            ],
+            [
+              "unbestimmt",
+              "ein Hafen",
+              "ein Haus",
+              "eine Stadt",
+              "Schiffe"
+            ],
+            [
+              "bestimmt",
+              "der Hafen",
+              "das Haus",
+              "die Stadt",
+              "die Schiffe"
+            ],
+            [
+              "Pronomen",
+              "er",
+              "es",
+              "sie",
+              "sie"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "用法："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "特指；谈话双方都明确或前文出现过的人或事物。",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "示例："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Das Rathaus ist alt.",
+              "children": []
+            },
+            {
+              "text": "Das ist ein Hafen. Der Hafen ist groß.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "der",
+                "das",
+                "die",
+                "Pl."
+              ],
+              [
+                "unbestimmt / 不定冠词",
+                "ein Hafen",
+                "ein Haus",
+                "eine Stadt",
+                "Schiffe"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "阳性和中性名词，其不定冠词相同，都用 ein。",
+                  "children": []
+                },
+                {
+                  "text": "阴性名词用 eine。",
+                  "children": []
+                },
+                {
+                  "text": "复数没有不定冠词形式，例：ein Schiff -> Schiffe。",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "der",
+                "das",
+                "die",
+                "Pl."
+              ],
+              [
+                "bestimmt / 定冠词",
+                "der Hafen",
+                "das Haus",
+                "die Stadt",
+                "die Schiffe"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "阳性名词 = der，中性名词 = das，阴性名词 = die，复数名词 = die。",
+                  "children": []
+                },
+                {
+                  "text": "如果在一篇课文里反复出现同一个名词，如：der Hafen，重复使用会显得累赘，这个时候可以用代词指代这个名词。",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "der",
+                "das",
+                "die",
+                "Pl."
+              ],
+              [
+                "unbestimmt",
+                "ein Hafen",
+                "ein Haus",
+                "eine Stadt",
+                "Schiffe"
+              ],
+              [
+                "bestimmt",
+                "der Hafen",
+                "das Haus",
+                "die Stadt",
+                "die Schiffe"
+              ],
+              [
+                "Pronomen",
+                "er",
+                "es",
+                "sie",
+                "sie"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Das Rathaus ist alt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist ein Hafen. Der Hafen ist groß.",
+          "kind": "sentence"
+        },
+        {
+          "de": "der das die Pl.",
+          "kind": "sentence"
+        },
+        {
+          "de": "unbestimmt",
+          "zh": "不定冠词",
+          "kind": "word"
+        },
+        {
+          "de": "bestimmt",
+          "zh": "定冠词",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-2-s04",
+      "order": 4,
+      "heading": "III. 综合示例:",
+      "level": "h3",
+      "heading_path": [
+        "冠词：Der Artikel",
+        "III. 综合示例:"
+      ],
+      "kind": "mixed",
+      "body_text": "Das ist ein Hafen. | Der Hafen ist in Rostock. | Er ist groß.\nDer ist ein Haus. | Das Haus liegt im Zentrum. | Es ist alt.\nDas ist eine Stadt. | Die Stadt liegt in Deutschland. | Sie ist schön.\nDas sind Schiffe. | Die Schiffe fahren nach Norden. | Sie sind voll.",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Das ist ein Hafen.",
+              "Der Hafen ist in Rostock.",
+              "Er ist groß."
+            ],
+            [
+              "Der ist ein Haus.",
+              "Das Haus liegt im Zentrum.",
+              "Es ist alt."
+            ],
+            [
+              "Das ist eine Stadt.",
+              "Die Stadt liegt in Deutschland.",
+              "Sie ist schön."
+            ],
+            [
+              "Das sind Schiffe.",
+              "Die Schiffe fahren nach Norden.",
+              "Sie sind voll."
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Das ist ein Hafen.",
+                "Der Hafen ist in Rostock.",
+                "Er ist groß."
+              ],
+              [
+                "Der ist ein Haus.",
+                "Das Haus liegt im Zentrum.",
+                "Es ist alt."
+              ],
+              [
+                "Das ist eine Stadt.",
+                "Die Stadt liegt in Deutschland.",
+                "Sie ist schön."
+              ],
+              [
+                "Das sind Schiffe.",
+                "Die Schiffe fahren nach Norden.",
+                "Sie sind voll."
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Das ist ein Hafen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Der Hafen ist in Rostock.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Er ist groß.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Der ist ein Haus.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Haus liegt im Zentrum.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Es ist alt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist eine Stadt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Stadt liegt in Deutschland.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sie ist schön.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das sind Schiffe.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Schiffe fahren nach Norden.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sie sind voll.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-2-s05",
+      "order": 5,
+      "heading": "冠词和代词：Der Artikel und das Pronomen",
+      "level": "h2",
+      "heading_path": [
+        "冠词和代词：Der Artikel und das Pronomen"
+      ],
+      "kind": "mixed",
+      "body_text": " | der | das | die | Pl.\nunbestimmt | ein | ein | eine | /\nbestimmt | der | das | die | die\nPronomen | er | es | sie | sie",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "der",
+              "das",
+              "die",
+              "Pl."
+            ],
+            [
+              "unbestimmt",
+              "ein",
+              "ein",
+              "eine",
+              "/"
+            ],
+            [
+              "bestimmt",
+              "der",
+              "das",
+              "die",
+              "die"
+            ],
+            [
+              "Pronomen",
+              "er",
+              "es",
+              "sie",
+              "sie"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "der",
+                "das",
+                "die",
+                "Pl."
+              ],
+              [
+                "unbestimmt",
+                "ein",
+                "ein",
+                "eine",
+                "/"
+              ],
+              [
+                "bestimmt",
+                "der",
+                "das",
+                "die",
+                "die"
+              ],
+              [
+                "Pronomen",
+                "er",
+                "es",
+                "sie",
+                "sie"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "der das die Pl.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-2-s06",
+      "order": 6,
+      "heading": "单数和复数：Singular (Sg.) und Plural (Pl.)",
+      "level": "h2",
+      "heading_path": [
+        "单数和复数：Singular (Sg.) und Plural (Pl.)"
+      ],
+      "kind": "table",
+      "body_text": "单 | 复 | 单 | 复\nder Zug | die Züge | der Bus | die Busse\ndie Stadt | die Städte | das Auto | die Autos\ndas Haus | die Häuser | die Kirche | die Kirchen\n[note] - 名词变复数时需用复数冠词 die，名词本身同时发生变化。\n[note] - 名词的复数形式是名词重要的一部分，学习名词时也要掌握其复数形式的词形和读音。\n[note] - 读音规则可以帮助记忆名词复数形式。\n[note] - 部分名词根据词义只用单数或只用复数形。例如： 啤酒 das Bier (常用单数)，die Biere (表示不同的啤酒种类)。",
+      "notes_zh": "名词变复数时需用复数冠词 die，名词本身同时发生变化。\n名词的复数形式是名词重要的一部分，学习名词时也要掌握其复数形式的词形和读音。\n读音规则可以帮助记忆名词复数形式。\n部分名词根据词义只用单数或只用复数形。例如： 啤酒 das Bier (常用单数)，die Biere (表示不同的啤酒种类)。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "单",
+              "复",
+              "单",
+              "复"
+            ],
+            [
+              "der Zug",
+              "die Züge",
+              "der Bus",
+              "die Busse"
+            ],
+            [
+              "die Stadt",
+              "die Städte",
+              "das Auto",
+              "die Autos"
+            ],
+            [
+              "das Haus",
+              "die Häuser",
+              "die Kirche",
+              "die Kirchen"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "单",
+                "复",
+                "单",
+                "复"
+              ],
+              [
+                "der Zug",
+                "die Züge",
+                "der Bus",
+                "die Busse"
+              ],
+              [
+                "die Stadt",
+                "die Städte",
+                "das Auto",
+                "die Autos"
+              ],
+              [
+                "das Haus",
+                "die Häuser",
+                "die Kirche",
+                "die Kirchen"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "名词变复数时需用复数冠词 die，名词本身同时发生变化。",
+                  "children": []
+                },
+                {
+                  "text": "名词的复数形式是名词重要的一部分，学习名词时也要掌握其复数形式的词形和读音。",
+                  "children": []
+                },
+                {
+                  "text": "读音规则可以帮助记忆名词复数形式。",
+                  "children": []
+                },
+                {
+                  "text": "部分名词根据词义只用单数或只用复数形。例如： 啤酒 das Bier (常用单数)，die Biere (表示不同的啤酒种类)。",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-2-s07",
+      "order": 7,
+      "heading": "德语常见复数形式构成",
+      "level": "h3",
+      "heading_path": [
+        "单数和复数：Singular (Sg.) und Plural (Pl.)",
+        "德语常见复数形式构成"
+      ],
+      "kind": "table",
+      "body_text": "形式 | Singular | Plural\n- | der Morgen | die Morgern\n变元音 | der Hafen | die Häfen\n-e | der Tag | die Tage\n变元音 + e | der Zug | die Züge\n-er | das Bild | die Bilder\n变元音 + er | das Land | die Länder\n-n | die Frage | die Fragen\n-en | die Antwort | die Antworten\n-s | das Auto | die Autos",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "形式",
+              "Singular",
+              "Plural"
+            ],
+            [
+              "-",
+              "der Morgen",
+              "die Morgern"
+            ],
+            [
+              "变元音",
+              "der Hafen",
+              "die Häfen"
+            ],
+            [
+              "-e",
+              "der Tag",
+              "die Tage"
+            ],
+            [
+              "变元音 + e",
+              "der Zug",
+              "die Züge"
+            ],
+            [
+              "-er",
+              "das Bild",
+              "die Bilder"
+            ],
+            [
+              "变元音 + er",
+              "das Land",
+              "die Länder"
+            ],
+            [
+              "-n",
+              "die Frage",
+              "die Fragen"
+            ],
+            [
+              "-en",
+              "die Antwort",
+              "die Antworten"
+            ],
+            [
+              "-s",
+              "das Auto",
+              "die Autos"
+            ]
+          ],
+          "n_rows": 10,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "形式",
+                "Singular",
+                "Plural"
+              ],
+              [
+                "-",
+                "der Morgen",
+                "die Morgern"
+              ],
+              [
+                "变元音",
+                "der Hafen",
+                "die Häfen"
+              ],
+              [
+                "-e",
+                "der Tag",
+                "die Tage"
+              ],
+              [
+                "变元音 + e",
+                "der Zug",
+                "die Züge"
+              ],
+              [
+                "-er",
+                "das Bild",
+                "die Bilder"
+              ],
+              [
+                "变元音 + er",
+                "das Land",
+                "die Länder"
+              ],
+              [
+                "-n",
+                "die Frage",
+                "die Fragen"
+              ],
+              [
+                "-en",
+                "die Antwort",
+                "die Antworten"
+              ],
+              [
+                "-s",
+                "das Auto",
+                "die Autos"
+              ]
+            ],
+            "n_rows": 10,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-2-s08",
+      "order": 8,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "der Mann, Männer 男人 / die Frau, -en 女人\n[note] Herr 和 Frau 表示称谓。比如，王先生 (Herr Wang)，王太太 (Frau Wang)。表示男人和女人的时候则要用 der Mann 和 die Frau。\n[note] 所有的球类都是和 spielen 搭配的。比如：Basketball spielen，(打篮球)；Tennis spielen，(打网球)。",
+      "notes_zh": "Herr 和 Frau 表示称谓。比如，王先生 (Herr Wang)，王太太 (Frau Wang)。表示男人和女人的时候则要用 der Mann 和 die Frau。\n所有的球类都是和 spielen 搭配的。比如：Basketball spielen，(打篮球)；Tennis spielen，(打网球)。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "der Mann, Männer 男人 / die Frau, -en 女人"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Herr 和 Frau 表示称谓。比如，王先生 (Herr Wang)，王太太 (Frau Wang)。表示男人和女人的时候则要用 der Mann 和 die Frau。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "所有的球类都是和 spielen 搭配的。比如：Basketball spielen，(打篮球)；Tennis spielen，(打网球)。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Herr",
+          "zh": "和 Frau 表示称谓。比如，王先生 (Herr Wang)，王太太 (Frau Wang)。表示男人和女人的时候则要用 der Mann 和 die Frau。",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Mann",
+          "article": "der",
+          "plural": "Männer",
+          "zh": "男人",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Frau",
+          "article": "die",
+          "plural": "-en",
+          "zh": "女人",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l2-2-s09",
+      "order": 9,
+      "heading": "反义词",
+      "level": "h2",
+      "heading_path": [
+        "反义词"
+      ],
+      "kind": "mixed",
+      "body_text": "groß (大的) | klein (小的)\ngut (好的) | schlecht (差的)\nheiß (热的，烫的) | kalt (冷的)\npositiv (积极的) | negativ (消极的)\nrichtig (正确的) | falsch (错误的)\nschnell (快的) | langsam (慢的)\nvoll (满的) | leer (空的)",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "groß (大的)",
+              "klein (小的)"
+            ],
+            [
+              "gut (好的)",
+              "schlecht (差的)"
+            ],
+            [
+              "heiß (热的，烫的)",
+              "kalt (冷的)"
+            ],
+            [
+              "positiv (积极的)",
+              "negativ (消极的)"
+            ],
+            [
+              "richtig (正确的)",
+              "falsch (错误的)"
+            ],
+            [
+              "schnell (快的)",
+              "langsam (慢的)"
+            ],
+            [
+              "voll (满的)",
+              "leer (空的)"
+            ]
+          ],
+          "n_rows": 7,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "groß (大的)",
+                "klein (小的)"
+              ],
+              [
+                "gut (好的)",
+                "schlecht (差的)"
+              ],
+              [
+                "heiß (热的，烫的)",
+                "kalt (冷的)"
+              ],
+              [
+                "positiv (积极的)",
+                "negativ (消极的)"
+              ],
+              [
+                "richtig (正确的)",
+                "falsch (错误的)"
+              ],
+              [
+                "schnell (快的)",
+                "langsam (慢的)"
+              ],
+              [
+                "voll (满的)",
+                "leer (空的)"
+              ]
+            ],
+            "n_rows": 7,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "heiß",
+          "zh": "(热的，烫的)",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

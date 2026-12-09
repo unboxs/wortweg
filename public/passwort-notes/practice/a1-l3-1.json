@@ -1,0 +1,260 @@
+{
+  "lessonId": "a1-l3-1",
+  "unitId": "pd-a1-l3-1",
+  "items": [
+    {
+      "id": "pd-a1-l3-1-v1",
+      "german": "der Krimi",
+      "zh": "侦探片，侦探小说",
+      "sentenceDe": "der Krimi",
+      "sentenceZh": "侦探片，侦探小说",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v2",
+      "german": "Krimis sehen",
+      "zh": "看侦探片",
+      "sentenceDe": "Krimis sehen",
+      "sentenceZh": "看侦探片"
+    },
+    {
+      "id": "pd-a1-l3-1-v3",
+      "german": "die Nachricht",
+      "zh": "新闻",
+      "sentenceDe": "die Nachricht",
+      "sentenceZh": "新闻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v4",
+      "german": "Platz nehmen",
+      "zh": "就坐",
+      "sentenceDe": "Platz nehmen",
+      "sentenceZh": "就坐"
+    },
+    {
+      "id": "pd-a1-l3-1-v5",
+      "german": "die Krankenschwester",
+      "zh": "护士",
+      "sentenceDe": "die Krankenschwester",
+      "sentenceZh": "护士",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v6",
+      "german": "die Kranken",
+      "zh": "病人 +",
+      "sentenceDe": "die Kranken",
+      "sentenceZh": "病人 +",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v7",
+      "german": "die Hausfrau",
+      "zh": "家庭妇女",
+      "sentenceDe": "die Hausfrau",
+      "sentenceZh": "家庭妇女",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v8",
+      "german": "das Haus",
+      "zh": "房子 +",
+      "sentenceDe": "das Haus",
+      "sentenceZh": "房子 +",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v9",
+      "german": "der Moment",
+      "zh": "时刻",
+      "sentenceDe": "der Moment",
+      "sentenceZh": "时刻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v10",
+      "german": "das Alter",
+      "zh": "(只有单数) 年龄",
+      "sentenceDe": "das Alter",
+      "sentenceZh": "(只有单数) 年龄",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v11",
+      "german": "der Familienstand",
+      "zh": "婚姻状况",
+      "sentenceDe": "der Familienstand",
+      "sentenceZh": "婚姻状况",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v12",
+      "german": "der Stand",
+      "zh": "状况",
+      "sentenceDe": "der Stand",
+      "sentenceZh": "状况",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-p1",
+      "german": "fern/sehen",
+      "zh": "看电视 Ich sehe jeden Tag fern. 我每天都看电视。",
+      "sentenceDe": "fern/sehen",
+      "sentenceZh": "看电视 Ich sehe jeden Tag fern. 我每天都看电视。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p2",
+      "german": "fantastisch",
+      "zh": "好极了 Ich finde die Show ganz fantastisch. 我觉得这场演出棒极了。",
+      "sentenceDe": "fantastisch",
+      "sentenceZh": "好极了 Ich finde die Show ganz fantastisch. 我觉得这场演出棒极了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p3",
+      "german": "finden + Adj",
+      "zh": "觉得某物...",
+      "sentenceDe": "finden + Adj",
+      "sentenceZh": "觉得某物...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p4",
+      "german": "möchte",
+      "zh": "作情态动词，后加动词原形。Deutsch lernen 是动词不定式原形。情态动词后面所加的动词原形应该放在句子的末尾。",
+      "sentenceDe": "möchte",
+      "sentenceZh": "作情态动词，后加动词原形。Deutsch lernen 是动词不定式原形。情态动词后面所加的动词原形应该放在句子的末尾。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p5",
+      "german": "mit/machen",
+      "zh": "参加 Macht ihr mit? 你们参与吗？Wir machen gern mit. 我们很乐意参与。",
+      "sentenceDe": "mit/machen",
+      "sentenceZh": "参加 Macht ihr mit? 你们参与吗？Wir machen gern mit. 我们很乐意参与。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p6",
+      "german": "mit/fahren",
+      "zh": "一起坐车 Ich fahre nach Beijing. Fährst du mit? 我今天开车去北京。你要不要跟我一起? (坐我的车一起去北京)",
+      "sentenceDe": "mit/fahren",
+      "sentenceZh": "一起坐车 Ich fahre nach Beijing. Fährst du mit? 我今天开车去北京。你要不要跟我一起? (坐我的车一起去北京)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p7",
+      "german": "mit/spielen",
+      "zh": "一起玩 Ich spiele Fußball. Spielst du mit? 我要去踢球。你要不要一起啊？",
+      "sentenceDe": "mit/spielen",
+      "sentenceZh": "一起玩 Ich spiele Fußball. Spielst du mit? 我要去踢球。你要不要一起啊？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p8",
+      "german": "schön",
+      "zh": "好的，漂亮的 Das Dorf ist schön. 这个村庄好漂亮啊。",
+      "sentenceDe": "schön",
+      "sentenceZh": "好的，漂亮的 Das Dorf ist schön. 这个村庄好漂亮啊。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p9",
+      "german": "von Beruf (sein)",
+      "zh": "做...职业 Was sind Sie von Beruf? 您是做什么职业的？/ 缩略句：Was sind Sie? 您是什么职业？",
+      "sentenceDe": "von Beruf (sein)",
+      "sentenceZh": "做...职业 Was sind Sie von Beruf? 您是做什么职业的？/ 缩略句：Was sind Sie? 您是什么职业？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p10",
+      "german": "Einen Moment bitte. / Moment bitte. / Moment mal.",
+      "zh": "稍等片刻",
+      "sentenceDe": "Einen Moment bitte. / Moment bitte. / Moment mal.",
+      "sentenceZh": "稍等片刻",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p11",
+      "german": "im Moment = jetzt",
+      "zh": "眼下，目前",
+      "sentenceDe": "im Moment = jetzt",
+      "sentenceZh": "眼下，目前",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p12",
+      "german": "weiter/fragen",
+      "zh": "继续问 Frau Schnell fragt weiter. Schnell 继续问道。",
+      "sentenceDe": "weiter/fragen",
+      "sentenceZh": "继续问 Frau Schnell fragt weiter. Schnell 继续问道。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p13",
+      "german": "fragen",
+      "zh": "问 weiter: 继续",
+      "sentenceDe": "fragen",
+      "sentenceZh": "问 weiter: 继续",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p14",
+      "german": "weiter/gehen",
+      "zh": "继续走",
+      "sentenceDe": "weiter/gehen",
+      "sentenceZh": "继续走",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p15",
+      "german": "Gehen wir weiter!",
+      "zh": "我们继续走吧！",
+      "sentenceDe": "Gehen wir weiter!",
+      "sentenceZh": "我们继续走吧！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p16",
+      "german": "weiter/fahren",
+      "zh": "继续行驶",
+      "sentenceDe": "weiter/fahren",
+      "sentenceZh": "继续行驶",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p17",
+      "german": "Fahren wir weiter!",
+      "zh": "我们继续开吧！",
+      "sentenceDe": "Fahren wir weiter!",
+      "sentenceZh": "我们继续开吧！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p18",
+      "german": "natürlich",
+      "zh": "当然 Natürlich bin ich verheiratet. 我当然已经结婚了。",
+      "sentenceDe": "natürlich",
+      "sentenceZh": "当然 Natürlich bin ich verheiratet. 我当然已经结婚了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p19",
+      "german": "natürlich: (形容词)",
+      "zh": "自然的，天然的；(副词) 当然。",
+      "sentenceDe": "natürlich: (形容词)",
+      "sentenceZh": "自然的，天然的；(副词) 当然。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p20",
+      "german": "hübsch",
+      "zh": "漂亮 Das Foto ist sehr hübsch. 这张照片真漂亮。",
+      "sentenceDe": "hübsch",
+      "sentenceZh": "漂亮 Das Foto ist sehr hübsch. 这张照片真漂亮。",
+      "pos": "phrase"
+    }
+  ]
+}

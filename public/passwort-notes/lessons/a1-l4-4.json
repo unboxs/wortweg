@@ -1,0 +1,1209 @@
+{
+  "id": "a1-l4-4",
+  "level": "A1",
+  "lektion": 4,
+  "teil": 4,
+  "title": "Lektion 4-4 Das Münster-Café",
+  "topic": "Das Münster-Café",
+  "excerpt": "否定词 kein 的第四格",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 4"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 4"
+  ],
+  "date": "2013-08-03",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%204/2013/08/03/lektion-4-4.html",
+  "images": [
+    {
+      "path": "img/Passwort Deutsch/A1/Lektion 4-4/usage-of-kein.png",
+      "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%204-4/usage-of-kein.png",
+      "local_file": "repo/img/Passwort Deutsch/A1/Lektion 4-4/usage-of-kein.png",
+      "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%204-4/usage-of-kein.png"
+    }
+  ],
+  "sections": [
+    {
+      "id": "a1-l4-4-s01",
+      "order": 1,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-4-s02",
+      "order": 2,
+      "heading": "Der negative Artikel \"kein\" im Akkusativ (否定词 \"kein\" 的第四格)",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Der negative Artikel \"kein\" im Akkusativ (否定词 \"kein\" 的第四格)"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-4-s03",
+      "order": 3,
+      "heading": "\"kein\" im Nominativ (否定词 \"kein\" 的第一格)",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Der negative Artikel \"kein\" im Akkusativ (否定词 \"kein\" 的第四格)",
+        "\"kein\" im Nominativ (否定词 \"kein\" 的第一格)"
+      ],
+      "kind": "mixed",
+      "body_text": "m | Das ist ein Computer. | -> | Das ist kein Computer.\n | 这是一台电脑。 |  | 这不是一台电脑。\nn | Das ist ein Telefon. | -> | Das ist kein Telefon.\n | 这是一台电话。 |  | 这不是一台电话。\nf | Das ist eine Wohnung. | -> | Das ist keine Wohnung.\n | 这是一套住房。 |  | 这不是一套住房。\nPl. | Das sind Bücher. | -> | Das sind keine Bücher.\n | 这些是书。 |  | 这些不是书。",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "m",
+              "Das ist ein Computer.",
+              "->",
+              "Das ist kein Computer."
+            ],
+            [
+              "",
+              "这是一台电脑。",
+              "",
+              "这不是一台电脑。"
+            ],
+            [
+              "n",
+              "Das ist ein Telefon.",
+              "->",
+              "Das ist kein Telefon."
+            ],
+            [
+              "",
+              "这是一台电话。",
+              "",
+              "这不是一台电话。"
+            ],
+            [
+              "f",
+              "Das ist eine Wohnung.",
+              "->",
+              "Das ist keine Wohnung."
+            ],
+            [
+              "",
+              "这是一套住房。",
+              "",
+              "这不是一套住房。"
+            ],
+            [
+              "Pl.",
+              "Das sind Bücher.",
+              "->",
+              "Das sind keine Bücher."
+            ],
+            [
+              "",
+              "这些是书。",
+              "",
+              "这些不是书。"
+            ]
+          ],
+          "n_rows": 8,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "m",
+                "Das ist ein Computer.",
+                "->",
+                "Das ist kein Computer."
+              ],
+              [
+                "",
+                "这是一台电脑。",
+                "",
+                "这不是一台电脑。"
+              ],
+              [
+                "n",
+                "Das ist ein Telefon.",
+                "->",
+                "Das ist kein Telefon."
+              ],
+              [
+                "",
+                "这是一台电话。",
+                "",
+                "这不是一台电话。"
+              ],
+              [
+                "f",
+                "Das ist eine Wohnung.",
+                "->",
+                "Das ist keine Wohnung."
+              ],
+              [
+                "",
+                "这是一套住房。",
+                "",
+                "这不是一套住房。"
+              ],
+              [
+                "Pl.",
+                "Das sind Bücher.",
+                "->",
+                "Das sind keine Bücher."
+              ],
+              [
+                "",
+                "这些是书。",
+                "",
+                "这些不是书。"
+              ]
+            ],
+            "n_rows": 8,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Das ist ein Computer.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist kein Computer.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist ein Telefon.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist kein Telefon.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist eine Wohnung.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist keine Wohnung.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das sind Bücher.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das sind keine Bücher.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-4-s04",
+      "order": 4,
+      "heading": "\"kein\" im Akkusativ (可数名词)",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Der negative Artikel \"kein\" im Akkusativ (否定词 \"kein\" 的第四格)",
+        "\"kein\" im Akkusativ (可数名词)"
+      ],
+      "kind": "mixed",
+      "body_text": "m | Ich habe einen Computer. | -> | Ich habe keinen Computer.\n | 我有一台电脑。 |  | 我没有一台电脑。\nn | Ich habe ein Telefon. | -> | Ich habe kein Telefon.\n | 我有一台电话。 |  | 我没有一台电话。\nf | Ich habe eine Wohnung. | -> | Ich habe keine Wohnung.\n | 我有一套住房。 |  | 我没有一套住房。\nPl. | Ich habe Bücher. | -> | Ich habe keine Bücher.\n | 我有书。 |  | 我没有书。\n[note] - 在不定冠词前加上字母 k, 即可转换为否定句：einen -> keinen; ein -> kein; eine -> keine\n[note] - 零冠词的复数名词：keine\n[image] img/Passwort Deutsch/A1/Lektion 4-4/usage-of-kein.png",
+      "notes_zh": "在不定冠词前加上字母 k, 即可转换为否定句：einen -> keinen; ein -> kein; eine -> keine\n零冠词的复数名词：keine",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "m",
+              "Ich habe einen Computer.",
+              "->",
+              "Ich habe keinen Computer."
+            ],
+            [
+              "",
+              "我有一台电脑。",
+              "",
+              "我没有一台电脑。"
+            ],
+            [
+              "n",
+              "Ich habe ein Telefon.",
+              "->",
+              "Ich habe kein Telefon."
+            ],
+            [
+              "",
+              "我有一台电话。",
+              "",
+              "我没有一台电话。"
+            ],
+            [
+              "f",
+              "Ich habe eine Wohnung.",
+              "->",
+              "Ich habe keine Wohnung."
+            ],
+            [
+              "",
+              "我有一套住房。",
+              "",
+              "我没有一套住房。"
+            ],
+            [
+              "Pl.",
+              "Ich habe Bücher.",
+              "->",
+              "Ich habe keine Bücher."
+            ],
+            [
+              "",
+              "我有书。",
+              "",
+              "我没有书。"
+            ]
+          ],
+          "n_rows": 8,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [
+        {
+          "path": "img/Passwort Deutsch/A1/Lektion 4-4/usage-of-kein.png",
+          "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%204-4/usage-of-kein.png",
+          "local_file": "repo/img/Passwort Deutsch/A1/Lektion 4-4/usage-of-kein.png",
+          "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%204-4/usage-of-kein.png"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "m",
+                "Ich habe einen Computer.",
+                "->",
+                "Ich habe keinen Computer."
+              ],
+              [
+                "",
+                "我有一台电脑。",
+                "",
+                "我没有一台电脑。"
+              ],
+              [
+                "n",
+                "Ich habe ein Telefon.",
+                "->",
+                "Ich habe kein Telefon."
+              ],
+              [
+                "",
+                "我有一台电话。",
+                "",
+                "我没有一台电话。"
+              ],
+              [
+                "f",
+                "Ich habe eine Wohnung.",
+                "->",
+                "Ich habe keine Wohnung."
+              ],
+              [
+                "",
+                "我有一套住房。",
+                "",
+                "我没有一套住房。"
+              ],
+              [
+                "Pl.",
+                "Ich habe Bücher.",
+                "->",
+                "Ich habe keine Bücher."
+              ],
+              [
+                "",
+                "我有书。",
+                "",
+                "我没有书。"
+              ]
+            ],
+            "n_rows": 8,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "在不定冠词前加上字母 k, 即可转换为否定句：einen -> keinen; ein -> kein; eine -> keine",
+                  "children": []
+                },
+                {
+                  "text": "零冠词的复数名词：keine",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "image": {
+            "path": "img/Passwort Deutsch/A1/Lektion 4-4/usage-of-kein.png",
+            "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%204-4/usage-of-kein.png",
+            "local_file": "repo/img/Passwort Deutsch/A1/Lektion 4-4/usage-of-kein.png"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich habe einen Computer.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe keinen Computer.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe ein Telefon.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe kein Telefon.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe eine Wohnung.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe keine Wohnung.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe Bücher.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe keine Bücher.",
+          "kind": "sentence"
+        },
+        {
+          "de": "keine",
+          "zh": "零冠词的复数名词",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-4-s05",
+      "order": 5,
+      "heading": "\"kein\" im Akkusativ (不可数名词)",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Der negative Artikel \"kein\" im Akkusativ (否定词 \"kein\" 的第四格)",
+        "\"kein\" im Akkusativ (不可数名词)"
+      ],
+      "kind": "mixed",
+      "body_text": "m | Ich habe Unterricht. | -> | Ich habe keinen Unterricht.\n | 我有课。 |  | 我没有课。\nn | Ich habe Geld. | -> | Ich habe kein Geld.\n | 我有钱。 |  | 我没有钱。\nf | Ich habe Zeit. | -> | Ich habe keine Zeit.\n | 我有时间。 |  | 我没有时间。\n[note] - der Unterricht (阳性不可数名词)：否定词用 keinen\n[note] - das Geld (中性不可数名词)：否定词用 kein\n[note] - die Zeit (阴性不可数名词)：否定词用 keine\n[note] 不可数名词否定形式的一般规律：\n[note] - 不可数名词用 kein 做否定\n[note] - 否定词 kein 根据不可数名词不同的词性作相应的变化\n[note] aber (例外):\n[note] Ich habe Geld. | -> | Ich habe kein Geld.\n[note] 我有钱。 |  | 我没有钱。kein 否定零冠词名词\n[note] Ich habe viel Geld. | -> | Ich habe nicht viel Geld.\n[note] 我有很多钱。 |  | 我没有很多钱。否定的是形容词 viel, 所以用 nicht。nicht 否定形容词。",
+      "notes_zh": "der Unterricht (阳性不可数名词)：否定词用 keinen\ndas Geld (中性不可数名词)：否定词用 kein\ndie Zeit (阴性不可数名词)：否定词用 keine\n不可数名词否定形式的一般规律：\n不可数名词用 kein 做否定\n否定词 kein 根据不可数名词不同的词性作相应的变化\naber (例外):",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "m",
+              "Ich habe Unterricht.",
+              "->",
+              "Ich habe keinen Unterricht."
+            ],
+            [
+              "",
+              "我有课。",
+              "",
+              "我没有课。"
+            ],
+            [
+              "n",
+              "Ich habe Geld.",
+              "->",
+              "Ich habe kein Geld."
+            ],
+            [
+              "",
+              "我有钱。",
+              "",
+              "我没有钱。"
+            ],
+            [
+              "f",
+              "Ich habe Zeit.",
+              "->",
+              "Ich habe keine Zeit."
+            ],
+            [
+              "",
+              "我有时间。",
+              "",
+              "我没有时间。"
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "Ich habe Geld.",
+              "->",
+              "Ich habe kein Geld."
+            ],
+            [
+              "我有钱。",
+              "",
+              "我没有钱。kein 否定零冠词名词"
+            ],
+            [
+              "Ich habe viel Geld.",
+              "->",
+              "Ich habe nicht viel Geld."
+            ],
+            [
+              "我有很多钱。",
+              "",
+              "我没有很多钱。否定的是形容词 viel, 所以用 nicht。nicht 否定形容词。"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "m",
+                "Ich habe Unterricht.",
+                "->",
+                "Ich habe keinen Unterricht."
+              ],
+              [
+                "",
+                "我有课。",
+                "",
+                "我没有课。"
+              ],
+              [
+                "n",
+                "Ich habe Geld.",
+                "->",
+                "Ich habe kein Geld."
+              ],
+              [
+                "",
+                "我有钱。",
+                "",
+                "我没有钱。"
+              ],
+              [
+                "f",
+                "Ich habe Zeit.",
+                "->",
+                "Ich habe keine Zeit."
+              ],
+              [
+                "",
+                "我有时间。",
+                "",
+                "我没有时间。"
+              ]
+            ],
+            "n_rows": 6,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "der Unterricht (阳性不可数名词)：否定词用 keinen",
+                  "children": []
+                },
+                {
+                  "text": "das Geld (中性不可数名词)：否定词用 kein",
+                  "children": []
+                },
+                {
+                  "text": "die Zeit (阴性不可数名词)：否定词用 keine",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "不可数名词否定形式的一般规律："
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "不可数名词用 kein 做否定",
+                  "children": []
+                },
+                {
+                  "text": "否定词 kein 根据不可数名词不同的词性作相应的变化",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "aber (例外):"
+            },
+            {
+              "type": "table",
+              "table": {
+                "header": null,
+                "rows": [
+                  [
+                    "Ich habe Geld.",
+                    "->",
+                    "Ich habe kein Geld."
+                  ],
+                  [
+                    "我有钱。",
+                    "",
+                    "我没有钱。kein 否定零冠词名词"
+                  ],
+                  [
+                    "Ich habe viel Geld.",
+                    "->",
+                    "Ich habe nicht viel Geld."
+                  ],
+                  [
+                    "我有很多钱。",
+                    "",
+                    "我没有很多钱。否定的是形容词 viel, 所以用 nicht。nicht 否定形容词。"
+                  ]
+                ],
+                "n_rows": 4,
+                "n_cols": 3,
+                "has_spans": false,
+                "images": []
+              }
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich habe Unterricht.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe keinen Unterricht.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe Geld.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe kein Geld.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe Zeit.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe keine Zeit.",
+          "kind": "sentence"
+        },
+        {
+          "de": "aber (例外)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich habe viel Geld.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe nicht viel Geld.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Unterricht",
+          "article": "der",
+          "zh": "(阳性不可数名词)：否定词用",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Geld",
+          "article": "das",
+          "zh": "(中性不可数名词)：否定词用",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Zeit",
+          "article": "die",
+          "zh": "(阴性不可数名词)：否定词用",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l4-4-s06",
+      "order": 6,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. bestellen 点单，点菜，预定 ein Buch / eine Karte bestellen. 预定一本书，一张门票。\n[note] - Wir möchten gern bestellen. 我们想点菜。\n[note] - die Bestellung, -en 点菜，点单\n2. das Wetter (nur Sg.) 天气 Das Wetter ist so schön. 天气真好。\n[note] Das Wetter ist nicht schön. 天气不好。\n3. die Idee, -n 主意 Das ist eine gute Idee! 这真是一个好点子！\n[note] Ich habe eine Idee! 我有一个想法！\n4. bitte schön (此处) 请问 Bitte schön, was nehmen Sie? 请问您想点什么呢？\n[note] - A: Danke schön. 谢谢。\n[note] - B: Bitte schön. 不客气。\n5. nehmen (此处) 要，买 Ich nehme den Bus. 我乘坐公共汽车。\n[note] - Ich nehme den Computer. 我买这台电脑了。\n[note] - Was nimmst du, Peter? Peter, 你吃什么？\n6. das Stück, -e (量词) 块，段 Die Torte hat zwölf Stücke.\n[note] das Stück (Kuchen) 一块 (糕点)\n[note] Ich möchte ein Stück Obstkuchen. 我想要一块水果蛋糕。\n[note] - ein Stück Obstkuchen Stück 做量词\n[note] - zwölf Stücke Stück 做名词\n[note] 名词和量词的差别在于：它们的后面还有没有其他名词。\n7. die Dame, -n 女士 Und die Dame? Was möchten Sie? 那位女士呢？您想吃点什么？\n[note] Meine Damen und Herren ...我的女士们，先生们\n8. machen 等于，合计 Das macht fünfzehn Euro zwangzig. 这些共计15欧20分。\n[note] Drei und fünf macht acht. 3加5等于8。\n9. zurück (此处) 找回 Eine Karte nach Freiburg und zurück. 往返弗莱堡的车票。\n[note] Vielen Dank, und 4 Euro zurück. 谢谢，找您4欧。\n10. die Speisekarte, -n 菜单 Die Kellnerin bringt die Speisekarte. 服务员把菜单拿来了。\n[note] Speisekarte bitte. 请拿一下菜单。",
+      "notes_zh": "Wir möchten gern bestellen. 我们想点菜。\ndie Bestellung, -en 点菜，点单\nDas Wetter ist nicht schön. 天气不好。\nIch habe eine Idee! 我有一个想法！\nA: Danke schön. 谢谢。\nB: Bitte schön. 不客气。\nIch nehme den Computer. 我买这台电脑了。\nWas nimmst du, Peter? Peter, 你吃什么？\ndas Stück (Kuchen) 一块 (糕点)\nIch möchte ein Stück Obstkuchen. 我想要一块水果蛋糕。\nein Stück Obstkuchen Stück 做量词\nzwölf Stücke Stück 做名词\n名词和量词的差别在于：它们的后面还有没有其他名词。\nMeine Damen und Herren ...我的女士们，先生们\nDrei und fünf macht acht. 3加5等于8。\nVielen Dank, und 4 Euro zurück. 谢谢，找您4欧。\nSpeisekarte bitte. 请拿一下菜单。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. bestellen 点单，点菜，预定 ein Buch / eine Karte bestellen. 预定一本书，一张门票。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Wir möchten gern bestellen. 我们想点菜。",
+                  "children": []
+                },
+                {
+                  "text": "die Bestellung, -en 点菜，点单",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. das Wetter (nur Sg.) 天气 Das Wetter ist so schön. 天气真好。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Das Wetter ist nicht schön. 天气不好。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. die Idee, -n 主意 Das ist eine gute Idee! 这真是一个好点子！"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ich habe eine Idee! 我有一个想法！"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. bitte schön (此处) 请问 Bitte schön, was nehmen Sie? 请问您想点什么呢？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "A: Danke schön. 谢谢。",
+                  "children": []
+                },
+                {
+                  "text": "B: Bitte schön. 不客气。",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "5. nehmen (此处) 要，买 Ich nehme den Bus. 我乘坐公共汽车。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Ich nehme den Computer. 我买这台电脑了。",
+                  "children": []
+                },
+                {
+                  "text": "Was nimmst du, Peter? Peter, 你吃什么？",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "6. das Stück, -e (量词) 块，段 Die Torte hat zwölf Stücke."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "das Stück (Kuchen) 一块 (糕点)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ich möchte ein Stück Obstkuchen. 我想要一块水果蛋糕。"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "ein Stück Obstkuchen Stück 做量词",
+                  "children": []
+                },
+                {
+                  "text": "zwölf Stücke Stück 做名词",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "名词和量词的差别在于：它们的后面还有没有其他名词。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "7. die Dame, -n 女士 Und die Dame? Was möchten Sie? 那位女士呢？您想吃点什么？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meine Damen und Herren ...我的女士们，先生们"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "8. machen 等于，合计 Das macht fünfzehn Euro zwangzig. 这些共计15欧20分。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Drei und fünf macht acht. 3加5等于8。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "9. zurück (此处) 找回 Eine Karte nach Freiburg und zurück. 往返弗莱堡的车票。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Vielen Dank, und 4 Euro zurück. 谢谢，找您4欧。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "10. die Speisekarte, -n 菜单 Die Kellnerin bringt die Speisekarte. 服务员把菜单拿来了。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Speisekarte bitte. 请拿一下菜单。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "bestellen",
+          "zh": "点单，点菜，预定 ein Buch / eine Karte bestellen. 预定一本书，一张门票。",
+          "kind": "word"
+        },
+        {
+          "de": "Wir möchten gern bestellen.",
+          "zh": "我们想点菜。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Wetter ist nicht schön.",
+          "zh": "天气不好。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe eine Idee!",
+          "zh": "我有一个想法！",
+          "kind": "sentence"
+        },
+        {
+          "de": "bitte schön (此处)",
+          "zh": "请问 Bitte schön, was nehmen Sie? 请问您想点什么呢？",
+          "kind": "phrase"
+        },
+        {
+          "de": "A: Danke schön.",
+          "zh": "谢谢。",
+          "kind": "sentence"
+        },
+        {
+          "de": "B: Bitte schön.",
+          "zh": "不客气。",
+          "kind": "sentence"
+        },
+        {
+          "de": "nehmen (此处)",
+          "zh": "要，买 Ich nehme den Bus. 我乘坐公共汽车。",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich nehme den Computer.",
+          "zh": "我买这台电脑了。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Was nimmst du, Peter? Peter",
+          "zh": "你吃什么？",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich möchte ein Stück Obstkuchen.",
+          "zh": "我想要一块水果蛋糕。",
+          "kind": "sentence"
+        },
+        {
+          "de": "ein Stück Obstkuchen Stück",
+          "zh": "做量词",
+          "kind": "phrase"
+        },
+        {
+          "de": "zwölf Stücke Stück",
+          "zh": "做名词",
+          "kind": "phrase"
+        },
+        {
+          "de": "Meine Damen und Herren ...",
+          "zh": "我的女士们，先生们",
+          "kind": "sentence"
+        },
+        {
+          "de": "machen",
+          "zh": "等于，合计 Das macht fünfzehn Euro zwangzig. 这些共计15欧20分。",
+          "kind": "word"
+        },
+        {
+          "de": "Drei und fünf macht acht.",
+          "zh": "3加5等于8。",
+          "kind": "sentence"
+        },
+        {
+          "de": "zurück (此处)",
+          "zh": "找回 Eine Karte nach Freiburg und zurück. 往返弗莱堡的车票。",
+          "kind": "phrase"
+        },
+        {
+          "de": "Vielen Dank, und 4 Euro zurück.",
+          "zh": "谢谢，找您4欧。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Speisekarte bitte.",
+          "zh": "请拿一下菜单。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Bestellung",
+          "article": "die",
+          "plural": "-en",
+          "zh": "点菜，点单",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Wetter",
+          "article": "das",
+          "zh": "天气",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Idee",
+          "article": "die",
+          "plural": "-n",
+          "zh": "主意",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Stück",
+          "article": "das",
+          "plural": "-e",
+          "zh": "(量词) 块，段",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Stück (Kuchen)",
+          "article": "das",
+          "zh": "一块 (糕点)",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Dame",
+          "article": "die",
+          "plural": "-n",
+          "zh": "女士",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Speisekarte",
+          "article": "die",
+          "plural": "-n",
+          "zh": "菜单",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l4-4-s07",
+      "order": 7,
+      "heading": "Essen und trinken",
+      "level": "h3",
+      "heading_path": [
+        "词汇讲解",
+        "Essen und trinken"
+      ],
+      "kind": "vocab",
+      "body_text": "- der Käse (Sg.) (不可数名词) 奶酪，芝士\n- der Kuchen, - (切成块状的) 蛋糕\n- die Torte, -n (圆形的) 蛋糕\n- der Saft, Säfte 果汁，蔬菜汁 Säfte: 各种不同的果汁\n- der Apfelsaft (Sg.) 苹果汁\n- die Wurst, Würste (冷的) 香肠\n- das Würstchen, -(热的) 小香肠 -chen 结尾的名词表示 \"小...\", 这类名词一般是中性\n- die Milch (Sg.) 牛奶\n- das Mineralwasser (Sg.) 矿泉水\n- das Wasser, -水\n- das Mineral, -e 矿物质",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "der Käse (Sg.) (不可数名词) 奶酪，芝士",
+              "children": []
+            },
+            {
+              "text": "der Kuchen, - (切成块状的) 蛋糕",
+              "children": []
+            },
+            {
+              "text": "die Torte, -n (圆形的) 蛋糕",
+              "children": []
+            },
+            {
+              "text": "der Saft, Säfte 果汁，蔬菜汁 Säfte: 各种不同的果汁",
+              "children": []
+            },
+            {
+              "text": "der Apfelsaft (Sg.) 苹果汁",
+              "children": []
+            },
+            {
+              "text": "die Wurst, Würste (冷的) 香肠",
+              "children": []
+            },
+            {
+              "text": "das Würstchen, -(热的) 小香肠 -chen 结尾的名词表示 \"小...\", 这类名词一般是中性",
+              "children": []
+            },
+            {
+              "text": "die Milch (Sg.) 牛奶",
+              "children": []
+            },
+            {
+              "text": "das Mineralwasser (Sg.) 矿泉水",
+              "children": []
+            },
+            {
+              "text": "das Wasser, -水",
+              "children": []
+            },
+            {
+              "text": "das Mineral, -e 矿物质",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": [
+        {
+          "lemma": "Käse",
+          "article": "der",
+          "zh": "(不可数名词) 奶酪，芝士",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Kuchen",
+          "article": "der",
+          "plural": "-",
+          "zh": "(切成块状的) 蛋糕",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Torte",
+          "article": "die",
+          "plural": "-n",
+          "zh": "(圆形的) 蛋糕",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Saft",
+          "article": "der",
+          "plural": "Säfte",
+          "zh": "果汁，蔬菜汁",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Apfelsaft",
+          "article": "der",
+          "zh": "苹果汁",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Wurst",
+          "article": "die",
+          "plural": "Würste",
+          "zh": "(冷的) 香肠",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Würstchen",
+          "article": "das",
+          "plural": "-",
+          "zh": "(热的) 小香肠",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Milch",
+          "article": "die",
+          "zh": "牛奶",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Mineralwasser",
+          "article": "das",
+          "zh": "矿泉水",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Wasser",
+          "article": "das",
+          "zh": "水",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Mineral",
+          "article": "das",
+          "plural": "-e",
+          "zh": "矿物质",
+          "pos": "noun"
+        }
+      ]
+    }
+  ]
+}

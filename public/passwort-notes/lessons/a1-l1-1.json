@@ -1,0 +1,570 @@
+{
+  "id": "a1-l1-1",
+  "level": "A1",
+  "lektion": 1,
+  "teil": 1,
+  "title": "Lektion 1-1 Guten Tag",
+  "topic": "Guten Tag",
+  "excerpt": "问候，告别，介绍自己的姓名",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 1"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 1"
+  ],
+  "date": "2013-06-01",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%201/2013/06/01/lektion-1-1.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l1-1-s01",
+      "order": 1,
+      "heading": "begrüßen (问候)",
+      "level": "h2",
+      "heading_path": [
+        "begrüßen (问候)"
+      ],
+      "kind": "phrases",
+      "body_text": "- Guten Morgen!\n- Guten Tag!\n- Guten Abend!\n- Hallo!\nGuten Morgen 表示早上好，适用时间段为早上～11:00 AM。 Guten Tag 意为你好，白天的时候都可以用。 Guten Abend 表示晚上好，适用时间段为天黑～11:00 PM。 Hallo 主要用于朋友，同学之间打招呼，属非正式表达。\n另外，Guten Morgen，Guten Tag，Guten Abend 中的 Guten 都可以省略，可以直接说 Morgen，Tag，Abend，也属于非正式用法。\n[note] Guten 其实对应的是一个形容词 gut, 当形容词作表语时，其词尾不需要变化；当形容词位于名词前作定语时，形容词根据名词的性数格作相应的变化，这称为形容词词尾变格。",
+      "notes_zh": "Guten 其实对应的是一个形容词 gut, 当形容词作表语时，其词尾不需要变化；当形容词位于名词前作定语时，形容词根据名词的性数格作相应的变化，这称为形容词词尾变格。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Guten Morgen!",
+              "children": []
+            },
+            {
+              "text": "Guten Tag!",
+              "children": []
+            },
+            {
+              "text": "Guten Abend!",
+              "children": []
+            },
+            {
+              "text": "Hallo!",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Guten Morgen 表示早上好，适用时间段为早上～11:00 AM。 Guten Tag 意为你好，白天的时候都可以用。 Guten Abend 表示晚上好，适用时间段为天黑～11:00 PM。 Hallo 主要用于朋友，同学之间打招呼，属非正式表达。"
+        },
+        {
+          "type": "paragraph",
+          "text": "另外，Guten Morgen，Guten Tag，Guten Abend 中的 Guten 都可以省略，可以直接说 Morgen，Tag，Abend，也属于非正式用法。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Guten 其实对应的是一个形容词 gut, 当形容词作表语时，其词尾不需要变化；当形容词位于名词前作定语时，形容词根据名词的性数格作相应的变化，这称为形容词词尾变格。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Guten Morgen!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Guten Tag!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Guten Abend!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Hallo!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Guten Morgen",
+          "zh": "表示早上好，适用时间段为早上～11:00 AM。 Guten Tag 意为你好，白天的时候都可以用。 Guten Abend 表示晚上好，适用时间段为天黑～11:00 PM。 Hallo 主要用于朋友，同学之间打招呼，属非正式表达。",
+          "kind": "phrase"
+        },
+        {
+          "de": "Guten",
+          "zh": "其实对应的是一个形容词 gut, 当形容词作表语时，其词尾不需要变化；当形容词位于名词前作定语时，形容词根据名词的性数格作相应的变化，这称为形容词词尾变格。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-1-s02",
+      "order": 2,
+      "heading": "sich verabschieden (告别)",
+      "level": "h2",
+      "heading_path": [
+        "sich verabschieden (告别)"
+      ],
+      "kind": "phrases",
+      "body_text": "- Auf Wiedersehen!\n- Wiedersehen!\n- Tschüs!\n- Tschau! / Ciao\n其中 Wiedersehen, Tschüs, Tschau, Ciao 属于非正式表达。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Auf Wiedersehen!",
+              "children": []
+            },
+            {
+              "text": "Wiedersehen!",
+              "children": []
+            },
+            {
+              "text": "Tschüs!",
+              "children": []
+            },
+            {
+              "text": "Tschau! / Ciao",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "其中 Wiedersehen, Tschüs, Tschau, Ciao 属于非正式表达。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Auf Wiedersehen!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wiedersehen!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Tschüs!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Tschau! / Ciao",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-1-s03",
+      "order": 3,
+      "heading": "sich vorstellen (自我介绍)",
+      "level": "h2",
+      "heading_path": [
+        "sich vorstellen (自我介绍)"
+      ],
+      "kind": "phrases",
+      "body_text": "- Ich heiße...\n- Ich bin...\n- Mein Name ist...\nIch heiße 后面既可接姓名，也可以单独接姓或名（视双方关系而定）。 Ich bin 后面不直接加姓氏，只能接姓名或名。 Mein Name ist 同 Ich heiße。\n[note] bin 是德语动词 “是” sein 的一种变位，sein 和英语中的 be 一样，根据人称的不同变化。其变位形式为：\n[note] - Ich bin Anna.\n[note] - Du bist Philipp.\n[note] - Ihr seid Hansen und Philipp.\n[note] - Sie sind Herr Schmidt.\n[note] - Sie sind Herr Schmidt und Herr Hansen.\n[note] - Das ist Christian.\n[note] 德语中的 ich 的首字母 i 不在句首时是不用大写的（注意和英语的 I 区分）。",
+      "notes_zh": "bin 是德语动词 “是” sein 的一种变位，sein 和英语中的 be 一样，根据人称的不同变化。其变位形式为：\nIch bin Anna.\nDu bist Philipp.\nIhr seid Hansen und Philipp.\nSie sind Herr Schmidt.\nSie sind Herr Schmidt und Herr Hansen.\nDas ist Christian.\n德语中的 ich 的首字母 i 不在句首时是不用大写的（注意和英语的 I 区分）。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ich heiße...",
+              "children": []
+            },
+            {
+              "text": "Ich bin...",
+              "children": []
+            },
+            {
+              "text": "Mein Name ist...",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich heiße 后面既可接姓名，也可以单独接姓或名（视双方关系而定）。 Ich bin 后面不直接加姓氏，只能接姓名或名。 Mein Name ist 同 Ich heiße。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "bin 是德语动词 “是” sein 的一种变位，sein 和英语中的 be 一样，根据人称的不同变化。其变位形式为："
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Ich bin Anna.",
+                  "children": []
+                },
+                {
+                  "text": "Du bist Philipp.",
+                  "children": []
+                },
+                {
+                  "text": "Ihr seid Hansen und Philipp.",
+                  "children": []
+                },
+                {
+                  "text": "Sie sind Herr Schmidt.",
+                  "children": []
+                },
+                {
+                  "text": "Sie sind Herr Schmidt und Herr Hansen.",
+                  "children": []
+                },
+                {
+                  "text": "Das ist Christian.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "德语中的 ich 的首字母 i 不在句首时是不用大写的（注意和英语的 I 区分）。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich heiße...",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin...",
+          "kind": "sentence"
+        },
+        {
+          "de": "Mein Name ist...",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich heiße",
+          "zh": "后面既可接姓名，也可以单独接姓或名（视双方关系而定）。 Ich bin 后面不直接加姓氏，只能接姓名或名。 Mein Name ist 同 Ich heiße。",
+          "kind": "phrase"
+        },
+        {
+          "de": "bin",
+          "zh": "是德语动词 “是” sein 的一种变位，sein 和英语中的 be 一样，根据人称的不同变化。其变位形式为",
+          "kind": "word"
+        },
+        {
+          "de": "Ich bin Anna.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Du bist Philipp.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ihr seid Hansen und Philipp.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sie sind Herr Schmidt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sie sind Herr Schmidt und Herr Hansen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das ist Christian.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-1-s04",
+      "order": 4,
+      "heading": "补充知识",
+      "level": "h2",
+      "heading_path": [
+        "补充知识"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-1-s05",
+      "order": 5,
+      "heading": "1. 德语的称呼",
+      "level": "h3",
+      "heading_path": [
+        "补充知识",
+        "1. 德语的称呼"
+      ],
+      "kind": "phrases",
+      "body_text": "在德语中，表达方式分为正式和非正式两种：\n- duzen 称呼“你”\n- siezen 称呼“您”\ndu\n你（表示亲密，亲近的关系），用于：\n- 家庭成员以及亲属之间\n- 朋友之间\n- 学生之间（不论认识与否）\n- 成人对儿童及青少年（约16岁以下）\n- 孩子及年轻人之间（例如在某团体中）\n- 关系较好的同事之间（通过约定）\n- 祷告时对上帝\nSie\n您（表示距离，可表达尊重），用于：\n- 成年人之间（如领导和员工，教授与学生之间）\n- 儿童及青少年对非亲属且不亲密的成年人\n[note] 一般来说双方间的称呼是对等的，但也有不对等的情况，那就是儿童和不亲密的成人对话的时候，儿童用 Sie，成人用 du。\n[note] 另外，在使用 Sie 或者 du 时还应注意：\n[note] - 称呼从 Sie 转换成 du，一定要征得对方同意（约定）。\n[note] - 通常由位高者或年长者提议转换称呼。\n[note] - 约定俗成的规定要注意遵守。\n[note] - Sie（您）的复数仍为 Sie（您们），du（你）的复数为 ihr（你们）。\n[note] - 当对方两人有称呼 Sie 也有称呼 du 的时候，可用 Sie 称呼。",
+      "notes_zh": "一般来说双方间的称呼是对等的，但也有不对等的情况，那就是儿童和不亲密的成人对话的时候，儿童用 Sie，成人用 du。\n另外，在使用 Sie 或者 du 时还应注意：\n称呼从 Sie 转换成 du，一定要征得对方同意（约定）。\n通常由位高者或年长者提议转换称呼。\n约定俗成的规定要注意遵守。\nSie（您）的复数仍为 Sie（您们），du（你）的复数为 ihr（你们）。\n当对方两人有称呼 Sie 也有称呼 du 的时候，可用 Sie 称呼。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "在德语中，表达方式分为正式和非正式两种："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "duzen 称呼“你”",
+              "children": []
+            },
+            {
+              "text": "siezen 称呼“您”",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "du"
+        },
+        {
+          "type": "text",
+          "text": "你（表示亲密，亲近的关系），用于："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "家庭成员以及亲属之间",
+              "children": []
+            },
+            {
+              "text": "朋友之间",
+              "children": []
+            },
+            {
+              "text": "学生之间（不论认识与否）",
+              "children": []
+            },
+            {
+              "text": "成人对儿童及青少年（约16岁以下）",
+              "children": []
+            },
+            {
+              "text": "孩子及年轻人之间（例如在某团体中）",
+              "children": []
+            },
+            {
+              "text": "关系较好的同事之间（通过约定）",
+              "children": []
+            },
+            {
+              "text": "祷告时对上帝",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sie"
+        },
+        {
+          "type": "text",
+          "text": "您（表示距离，可表达尊重），用于："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "成年人之间（如领导和员工，教授与学生之间）",
+              "children": []
+            },
+            {
+              "text": "儿童及青少年对非亲属且不亲密的成年人",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "一般来说双方间的称呼是对等的，但也有不对等的情况，那就是儿童和不亲密的成人对话的时候，儿童用 Sie，成人用 du。"
+            },
+            {
+              "type": "paragraph",
+              "text": "另外，在使用 Sie 或者 du 时还应注意："
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "称呼从 Sie 转换成 du，一定要征得对方同意（约定）。",
+                  "children": []
+                },
+                {
+                  "text": "通常由位高者或年长者提议转换称呼。",
+                  "children": []
+                },
+                {
+                  "text": "约定俗成的规定要注意遵守。",
+                  "children": []
+                },
+                {
+                  "text": "Sie（您）的复数仍为 Sie（您们），du（你）的复数为 ihr（你们）。",
+                  "children": []
+                },
+                {
+                  "text": "当对方两人有称呼 Sie 也有称呼 du 的时候，可用 Sie 称呼。",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "duzen",
+          "zh": "称呼“你”",
+          "kind": "word"
+        },
+        {
+          "de": "siezen",
+          "zh": "称呼“您”",
+          "kind": "word"
+        },
+        {
+          "de": "Sie（您）",
+          "zh": "的复数仍为 Sie（您们），du（你）的复数为 ihr（你们）。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-1-s06",
+      "order": 6,
+      "heading": "2. 如何称呼",
+      "level": "h3",
+      "heading_path": [
+        "补充知识",
+        "2. 如何称呼"
+      ],
+      "kind": "phrases",
+      "body_text": "德语中人名的组成和英语中一致，由姓 (Familienname) +名 (Vorname) 组成。比如 Anna Bauer。\n人与人之间的关系决定了打招呼的方式。\n女士 (Frau) Anna Bauer：\n- Sie: Guten Tag, Frau Bauer!\n- du: Hallo, Anna!\n男士 (Herr) Christian Müller：\n- Sie: Guten Tag, Herr Müller!\n- du: Hallo, Christian!\n[note] Frau 既可以用来称呼未婚女性 (Miss)，也可以用来称呼已婚女性 (Mrs)。\n[note] 当 Anna Bauer 与 Christian Müller 结婚后，其姓名从 Anna Bauer 变成了 Anna Müller, 称呼其为 Frau Müller。",
+      "notes_zh": "Frau 既可以用来称呼未婚女性 (Miss)，也可以用来称呼已婚女性 (Mrs)。\n当 Anna Bauer 与 Christian Müller 结婚后，其姓名从 Anna Bauer 变成了 Anna Müller, 称呼其为 Frau Müller。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "德语中人名的组成和英语中一致，由姓 (Familienname) +名 (Vorname) 组成。比如 Anna Bauer。"
+        },
+        {
+          "type": "paragraph",
+          "text": "人与人之间的关系决定了打招呼的方式。"
+        },
+        {
+          "type": "paragraph",
+          "text": "女士 (Frau) Anna Bauer："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Sie: Guten Tag, Frau Bauer!",
+              "children": []
+            },
+            {
+              "text": "du: Hallo, Anna!",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "男士 (Herr) Christian Müller："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Sie: Guten Tag, Herr Müller!",
+              "children": []
+            },
+            {
+              "text": "du: Hallo, Christian!",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Frau 既可以用来称呼未婚女性 (Miss)，也可以用来称呼已婚女性 (Mrs)。"
+            },
+            {
+              "type": "paragraph",
+              "text": "当 Anna Bauer 与 Christian Müller 结婚后，其姓名从 Anna Bauer 变成了 Anna Müller, 称呼其为 Frau Müller。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Sie: Guten Tag, Frau Bauer!",
+          "kind": "sentence"
+        },
+        {
+          "de": "du: Hallo, Anna!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sie: Guten Tag, Herr Müller!",
+          "kind": "sentence"
+        },
+        {
+          "de": "du: Hallo, Christian!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Frau",
+          "zh": "既可以用来称呼未婚女性 (Miss)，也可以用来称呼已婚女性 (Mrs)。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

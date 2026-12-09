@@ -1,0 +1,637 @@
+{
+  "id": "a1-l3-6",
+  "level": "A1",
+  "lektion": 3,
+  "teil": 6,
+  "title": "Lektion 3-6 ihr & sein & Briefformat",
+  "topic": "ihr & sein & Briefformat",
+  "excerpt": "框架结构 (2)；物主代词：她的，他的，它的；信件格式",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 3"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 3"
+  ],
+  "date": "2013-07-14",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%203/2013/07/14/lektion-3-6.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l3-6-s01",
+      "order": 1,
+      "heading": "Satzklammer (2) 框架结构 (2)",
+      "level": "h2",
+      "heading_path": [
+        "Satzklammer (2) 框架结构 (2)"
+      ],
+      "kind": "grammar",
+      "body_text": " | Verb | Satzmitte | Satzende\nWer | ist | um zehn Uhr | dran?\n[note] 这个句子中的框架就是靠动词 sein 和与其搭配的 dran 一起构成，变位动词 sein 在第二位上，而 dran 则位于句尾。\n | Verb | Satzmitte | Satzende\nHeute | findet | das Casting | statt\n[note] statt/finden: 变位动词放在第二位，可分前缀放在句末。对于可分动词，框架则是由可分动词独立构成的。\n | Verb | Satzmitte | Satzende\nEr | möchte | viel | wissen\n[note] 对于情态动词，框架结构则是靠情态动词本身以及与其搭配的动词原形一起构成的。",
+      "notes_zh": "这个句子中的框架就是靠动词 sein 和与其搭配的 dran 一起构成，变位动词 sein 在第二位上，而 dran 则位于句尾。\nstatt/finden: 变位动词放在第二位，可分前缀放在句末。对于可分动词，框架则是由可分动词独立构成的。\n对于情态动词，框架结构则是靠情态动词本身以及与其搭配的动词原形一起构成的。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Verb",
+              "Satzmitte",
+              "Satzende"
+            ],
+            [
+              "Wer",
+              "ist",
+              "um zehn Uhr",
+              "dran?"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Verb",
+              "Satzmitte",
+              "Satzende"
+            ],
+            [
+              "Heute",
+              "findet",
+              "das Casting",
+              "statt"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Verb",
+              "Satzmitte",
+              "Satzende"
+            ],
+            [
+              "Er",
+              "möchte",
+              "viel",
+              "wissen"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "Verb",
+                "Satzmitte",
+                "Satzende"
+              ],
+              [
+                "Wer",
+                "ist",
+                "um zehn Uhr",
+                "dran?"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "这个句子中的框架就是靠动词 sein 和与其搭配的 dran 一起构成，变位动词 sein 在第二位上，而 dran 则位于句尾。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "Verb",
+                "Satzmitte",
+                "Satzende"
+              ],
+              [
+                "Heute",
+                "findet",
+                "das Casting",
+                "statt"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "statt/finden: 变位动词放在第二位，可分前缀放在句末。对于可分动词，框架则是由可分动词独立构成的。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "Verb",
+                "Satzmitte",
+                "Satzende"
+              ],
+              [
+                "Er",
+                "möchte",
+                "viel",
+                "wissen"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "对于情态动词，框架结构则是靠情态动词本身以及与其搭配的动词原形一起构成的。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wer ist um zehn Uhr dran?",
+          "kind": "sentence"
+        },
+        {
+          "de": "statt/finden",
+          "zh": "变位动词放在第二位，可分前缀放在句末。对于可分动词，框架则是由可分动词独立构成的。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-6-s02",
+      "order": 2,
+      "heading": "物主代词",
+      "level": "h2",
+      "heading_path": [
+        "物主代词"
+      ],
+      "kind": "phrases",
+      "body_text": "已经学过的物主代词：\nmein (我的), dein (你的), Ihr (您的/您们的)\n[note] Ihr 表示您 (们) 的首字母一定要大写！\n- 物主代词 + 阳性/中性单数：物主代词不变。 Ich mein Vater / Ich mein Kind\n- 物主代词 + 复数/阴性单数：物主代词加词尾 e。 Ich meine Mutter / Ich meine Eltern\n- 这个规则不只适用于 mein 这个物主代词，其他所有的物主代词都适用\n- ihr 和 sein 的中文翻译与其德语意思不能完全划等号！德语中代词的使用与其自然属性没有关系，而是与其语法属性 (词性) 息息相关",
+      "notes_zh": "Ihr 表示您 (们) 的首字母一定要大写！",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "已经学过的物主代词："
+        },
+        {
+          "type": "paragraph",
+          "text": "mein (我的), dein (你的), Ihr (您的/您们的)"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ihr 表示您 (们) 的首字母一定要大写！"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "物主代词 + 阳性/中性单数：物主代词不变。 Ich mein Vater / Ich mein Kind",
+              "children": []
+            },
+            {
+              "text": "物主代词 + 复数/阴性单数：物主代词加词尾 e。 Ich meine Mutter / Ich meine Eltern",
+              "children": []
+            },
+            {
+              "text": "这个规则不只适用于 mein 这个物主代词，其他所有的物主代词都适用",
+              "children": []
+            },
+            {
+              "text": "ihr 和 sein 的中文翻译与其德语意思不能完全划等号！德语中代词的使用与其自然属性没有关系，而是与其语法属性 (词性) 息息相关",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "mein (我的), dein (你的), Ihr",
+          "zh": "(您的/您们的)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ihr",
+          "zh": "表示您 (们) 的首字母一定要大写！",
+          "kind": "word"
+        },
+        {
+          "de": "ihr",
+          "zh": "和 sein 的中文翻译与其德语意思不能完全划等号！德语中代词的使用与其自然属性没有关系，而是与其语法属性 (词性) 息息相关",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-6-s03",
+      "order": 3,
+      "heading": "Possessivartikel: ihr, sein 物主代词：她的，他的，它的",
+      "level": "h2",
+      "heading_path": [
+        "Possessivartikel: ihr, sein 物主代词：她的，他的，它的"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-6-s04",
+      "order": 4,
+      "heading": "1. sein 他的，它的",
+      "level": "h3",
+      "heading_path": [
+        "Possessivartikel: ihr, sein 物主代词：她的，他的，它的",
+        "1. sein 他的，它的"
+      ],
+      "kind": "table",
+      "body_text": "物主代词 + 阳性/中性单数：物主代词不变\n | m | n\ner | sein Vater | sein Kind\nes | sein Vater | sein Kind\n物主代词 + 复数/阴性单数：物主代词加词尾 e\n | f | Pl.\ner | seine Mutter | seine Eltern\nes | sein Vater | sein Kind",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "m",
+              "n"
+            ],
+            [
+              "er",
+              "sein Vater",
+              "sein Kind"
+            ],
+            [
+              "es",
+              "sein Vater",
+              "sein Kind"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "f",
+              "Pl."
+            ],
+            [
+              "er",
+              "seine Mutter",
+              "seine Eltern"
+            ],
+            [
+              "es",
+              "sein Vater",
+              "sein Kind"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "物主代词 + 阳性/中性单数：物主代词不变"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "m",
+                "n"
+              ],
+              [
+                "er",
+                "sein Vater",
+                "sein Kind"
+              ],
+              [
+                "es",
+                "sein Vater",
+                "sein Kind"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "物主代词 + 复数/阴性单数：物主代词加词尾 e"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "f",
+                "Pl."
+              ],
+              [
+                "er",
+                "seine Mutter",
+                "seine Eltern"
+              ],
+              [
+                "es",
+                "sein Vater",
+                "sein Kind"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-6-s05",
+      "order": 5,
+      "heading": "2. ihr 她的",
+      "level": "h3",
+      "heading_path": [
+        "Possessivartikel: ihr, sein 物主代词：她的，他的，它的",
+        "2. ihr 她的"
+      ],
+      "kind": "mixed",
+      "body_text": "物主代词 + 阳性/中性单数：物主代词不变\n | m | n\nsie | ihr Vater | ihr Kind\n物主代词 + 复数/阴性单数：物主代词加词尾 e\n | f | Pl.\nsie(Sg.) | ihre Mutter | ihre Eltern\n[note] - 根据词性找对应的物主代词\n[note] - 根据物主代词后面的名词，确定物主代词的词尾变化\n[note] - 一般涉及到人的时候，男性的物主代词是 sein, 女性的物主代词是 ihr\n[note] 特别注意：\n[note] das Kind (孩子) 为中性；das Mädchen (小女孩) 也为中性。",
+      "notes_zh": "根据词性找对应的物主代词\n根据物主代词后面的名词，确定物主代词的词尾变化\n一般涉及到人的时候，男性的物主代词是 sein, 女性的物主代词是 ihr\n特别注意：\ndas Kind (孩子) 为中性；das Mädchen (小女孩) 也为中性。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "m",
+              "n"
+            ],
+            [
+              "sie",
+              "ihr Vater",
+              "ihr Kind"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "f",
+              "Pl."
+            ],
+            [
+              "sie(Sg.)",
+              "ihre Mutter",
+              "ihre Eltern"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "物主代词 + 阳性/中性单数：物主代词不变"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "m",
+                "n"
+              ],
+              [
+                "sie",
+                "ihr Vater",
+                "ihr Kind"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "物主代词 + 复数/阴性单数：物主代词加词尾 e"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "f",
+                "Pl."
+              ],
+              [
+                "sie(Sg.)",
+                "ihre Mutter",
+                "ihre Eltern"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "根据词性找对应的物主代词",
+                  "children": []
+                },
+                {
+                  "text": "根据物主代词后面的名词，确定物主代词的词尾变化",
+                  "children": []
+                },
+                {
+                  "text": "一般涉及到人的时候，男性的物主代词是 sein, 女性的物主代词是 ihr",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "特别注意："
+            },
+            {
+              "type": "paragraph",
+              "text": "das Kind (孩子) 为中性；das Mädchen (小女孩) 也为中性。"
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": [
+        {
+          "lemma": "Kind",
+          "article": "das",
+          "zh": "(孩子) 为中性",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l3-6-s06",
+      "order": 6,
+      "heading": "Briefformat 信件格式",
+      "level": "h2",
+      "heading_path": [
+        "Briefformat 信件格式"
+      ],
+      "kind": "note",
+      "body_text": "[note] - 信件除了最上方的地点和日期是靠右边写，其他部分靠左边写。先写地址再写日期，日期从小到大写\n[note] - 称谓部分：女性用 liebe, 男性用 lieber\n[note] - 称谓后面加逗号，而不是冒号\n[note] - 正文第一个单词 (除非是名词) 应当小写\n[note] - 最后落款的名字要靠左写 (落款名字最好亲笔签名)",
+      "notes_zh": "信件除了最上方的地点和日期是靠右边写，其他部分靠左边写。先写地址再写日期，日期从小到大写\n称谓部分：女性用 liebe, 男性用 lieber\n称谓后面加逗号，而不是冒号\n正文第一个单词 (除非是名词) 应当小写\n最后落款的名字要靠左写 (落款名字最好亲笔签名)",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "信件除了最上方的地点和日期是靠右边写，其他部分靠左边写。先写地址再写日期，日期从小到大写",
+                  "children": []
+                },
+                {
+                  "text": "称谓部分：女性用 liebe, 男性用 lieber",
+                  "children": []
+                },
+                {
+                  "text": "称谓后面加逗号，而不是冒号",
+                  "children": []
+                },
+                {
+                  "text": "正文第一个单词 (除非是名词) 应当小写",
+                  "children": []
+                },
+                {
+                  "text": "最后落款的名字要靠左写 (落款名字最好亲笔签名)",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    }
+  ]
+}

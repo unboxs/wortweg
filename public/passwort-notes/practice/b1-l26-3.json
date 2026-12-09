@@ -1,0 +1,958 @@
+{
+  "lessonId": "b1-l26-3",
+  "unitId": "pd-b1-l26-3",
+  "items": [
+    {
+      "id": "pd-b1-l26-3-v1",
+      "german": "die Einwohnerzahl",
+      "zh": "提高自己居民的人数",
+      "sentenceDe": "die Einwohnerzahl",
+      "sentenceZh": "提高自己居民的人数",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v2",
+      "german": "der Dienst",
+      "zh": "那位值班医生",
+      "sentenceDe": "der Dienst",
+      "sentenceZh": "那位值班医生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v3",
+      "german": "die Ursache",
+      "zh": "确定起因",
+      "sentenceDe": "die Ursache",
+      "sentenceZh": "确定起因",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v4",
+      "german": "die Angabe",
+      "zh": "说明 陈述",
+      "sentenceDe": "die Angabe",
+      "sentenceZh": "说明 陈述",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-p1",
+      "german": "In der Nähe des Emmentaler Dorfes Konolfingen machen Bewohner militärische Schießübungen quer über einen Wanderweg hinweg.",
+      "zh": "在艾门塔尔村附近的 Konolfingen，当地的居民朝着山中步行小道进行军事射击训练。",
+      "sentenceDe": "In der Nähe des Emmentaler Dorfes Konolfingen machen Bewohner militärische Schießübungen quer über einen Wanderweg hinweg.",
+      "sentenceZh": "在艾门塔尔村附近的 Konolfingen，当地的居民朝着山中步行小道进行军事射击训练。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p2",
+      "german": "quer über einen Wanderweg hinweg (射击方向是)",
+      "zh": "横着越过山中小道",
+      "sentenceDe": "quer über einen Wanderweg hinweg (射击方向是)",
+      "sentenceZh": "横着越过山中小道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p3",
+      "german": "Das ist aber gefährlich!",
+      "zh": "这该多危险啊！",
+      "sentenceDe": "Das ist aber gefährlich!",
+      "sentenceZh": "这该多危险啊！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p4",
+      "german": "Zahlreiche Wanderer und Spaziergänger haben sich beschwert.",
+      "zh": "有大量徒步旅行的人和散步的人都对此进行了投诉。",
+      "sentenceDe": "Zahlreiche Wanderer und Spaziergänger haben sich beschwert.",
+      "sentenceZh": "有大量徒步旅行的人和散步的人都对此进行了投诉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p5",
+      "german": "sich beschweren",
+      "zh": "投诉，抱怨",
+      "sentenceDe": "sich beschweren",
+      "sentenceZh": "投诉，抱怨",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p6",
+      "german": "Der Weg liege zwar ein Paar Meter tiefer als der Schießplatz.",
+      "zh": "虽然山间小路的地势要比射击场低了几米。",
+      "sentenceDe": "Der Weg liege zwar ein Paar Meter tiefer als der Schießplatz.",
+      "sentenceZh": "虽然山间小路的地势要比射击场低了几米。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p7",
+      "german": "ein Paar",
+      "zh": "一些 (einige)",
+      "sentenceDe": "ein Paar",
+      "sentenceZh": "一些 (einige)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p8",
+      "german": "ein Paar Meter tiefer als",
+      "zh": "比 … 深，这边可以说比 … 低个几米",
+      "sentenceDe": "ein Paar Meter tiefer als",
+      "sentenceZh": "比 … 深，这边可以说比 … 低个几米",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p9",
+      "german": "Die meisten Schweizer sind mit ihrer Währung, dem Schweizer Franken, ganz zufrieden.",
+      "zh": "大多数瑞士人对自己使用的货币，也就是对瑞士法郎非常满意。",
+      "sentenceDe": "Die meisten Schweizer sind mit ihrer Währung, dem Schweizer Franken, ganz zufrieden.",
+      "sentenceZh": "大多数瑞士人对自己使用的货币，也就是对瑞士法郎非常满意。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p10",
+      "german": "mit etwas (D) zufrieden sein",
+      "zh": "对 … 感到满意",
+      "sentenceDe": "mit etwas (D) zufrieden sein",
+      "sentenceZh": "对 … 感到满意",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p11",
+      "german": "Die Schweiz sei zwar alles andere als preiswert, so die meisten Befragten, doch müsse man dafür nicht so hohe Steuern zahlen wie im restlichen Europa.",
+      "zh": "大多数受访者都认为，虽然瑞士根本称不上是便宜，但是至少不用像欧洲其他国家那样交这么高的税。",
+      "sentenceDe": "Die Schweiz sei zwar alles andere als preiswert, so die meisten Befragten, doch müsse man dafür nicht so hohe Steuern zahlen wie im restlichen Europa.",
+      "sentenceZh": "大多数受访者都认为，虽然瑞士根本称不上是便宜，但是至少不用像欧洲其他国家那样交这么高的税。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p12",
+      "german": "so",
+      "zh": "表示前面那句话是大多数受访者的观点。",
+      "sentenceDe": "so",
+      "sentenceZh": "表示前面那句话是大多数受访者的观点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p13",
+      "german": "alles andere als preiswert",
+      "zh": "根本/一点都不划算",
+      "sentenceDe": "alles andere als preiswert",
+      "sentenceZh": "根本/一点都不划算",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p14",
+      "german": "Steuern zahlen",
+      "zh": "交税",
+      "sentenceDe": "Steuern zahlen",
+      "sentenceZh": "交税",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p15",
+      "german": "In der Schweiz legt jede Gemeinden ihren eigenen Steuersatz fest.",
+      "zh": "在瑞士，每个县/镇的税率是自己确定的。",
+      "sentenceDe": "In der Schweiz legt jede Gemeinden ihren eigenen Steuersatz fest.",
+      "sentenceZh": "在瑞士，每个县/镇的税率是自己确定的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p16",
+      "german": "fest/legen",
+      "zh": "确定，同 bestimmen",
+      "sentenceDe": "fest/legen",
+      "sentenceZh": "确定，同 bestimmen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p17",
+      "german": "Einige Gemeinden legen ihn absichtlich tief, um die Einwohnerzahl zu erhöhen.",
+      "zh": "有些县故意把自己县的税率调的比较低，以提高自己居民的人数（吸引邻县居民来住）。",
+      "sentenceDe": "Einige Gemeinden legen ihn absichtlich tief, um die Einwohnerzahl zu erhöhen.",
+      "sentenceZh": "有些县故意把自己县的税率调的比较低，以提高自己居民的人数（吸引邻县居民来住）。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p18",
+      "german": "erhöhen",
+      "zh": "提高",
+      "sentenceDe": "erhöhen",
+      "sentenceZh": "提高",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p19",
+      "german": "absichtlich",
+      "zh": "有意的 故意的",
+      "sentenceDe": "absichtlich",
+      "sentenceZh": "有意的 故意的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p20",
+      "german": "absichtlich = die Absicht (意图) + lich",
+      "zh": "（笔记短语）",
+      "sentenceDe": "absichtlich = die Absicht (意图) + lich",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p21",
+      "german": "absichtlich = mit Absicht",
+      "zh": "（笔记短语）",
+      "sentenceDe": "absichtlich = mit Absicht",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p22",
+      "german": "Ausschlaggebend für diese Ehrung war die großartige Blumenpracht, Sauberkeit und Ordnung auf der winzigen Fläche seines Gartens.",
+      "zh": "这个面积不大的院子花团锦簇、干净整洁，井然有序，这是他能够获奖的关键因素。",
+      "sentenceDe": "Ausschlaggebend für diese Ehrung war die großartige Blumenpracht, Sauberkeit und Ordnung auf der winzigen Fläche seines Gartens.",
+      "sentenceZh": "这个面积不大的院子花团锦簇、干净整洁，井然有序，这是他能够获奖的关键因素。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p23",
+      "german": "auf der winzigen Fläche seines Gartens",
+      "zh": "在他花园微小的面积上",
+      "sentenceDe": "auf der winzigen Fläche seines Gartens",
+      "sentenceZh": "在他花园微小的面积上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p24",
+      "german": "Am Sonntagabend wurde ein 9-jähriges Mädchen, das an starken Bauchschmerzen litt, in die Notaufnahme eingeliefert.",
+      "zh": "星期天晚上，一名腹痛难忍的九岁女孩被送往医院急诊。",
+      "sentenceDe": "Am Sonntagabend wurde ein 9-jähriges Mädchen, das an starken Bauchschmerzen litt, in die Notaufnahme eingeliefert.",
+      "sentenceZh": "星期天晚上，一名腹痛难忍的九岁女孩被送往医院急诊。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p25",
+      "german": "leiden an etwas (D)",
+      "zh": "忍受 ... (疾病) 的折磨",
+      "sentenceDe": "leiden an etwas (D)",
+      "sentenceZh": "忍受 ... (疾病) 的折磨",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p26",
+      "german": "an starken Bauchschmerzen leiden",
+      "zh": "腹部疼痛难忍",
+      "sentenceDe": "an starken Bauchschmerzen leiden",
+      "sentenceZh": "腹部疼痛难忍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p27",
+      "german": "jemanden in die Notaufnahme einliefern",
+      "zh": "把某人送入医院的急诊",
+      "sentenceDe": "jemanden in die Notaufnahme einliefern",
+      "sentenceZh": "把某人送入医院的急诊",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p28",
+      "german": "Der Bauch sei hart wie ein Stein gewesen, und das Kind habe laut geschrien, berichtet der Dienst habende Arzt.",
+      "zh": "当时值班的医生说，小女孩的肚子硬的像石头一样，而且这个孩子还在大声喊叫不停哭闹。",
+      "sentenceDe": "Der Bauch sei hart wie ein Stein gewesen, und das Kind habe laut geschrien, berichtet der Dienst habende Arzt.",
+      "sentenceZh": "当时值班的医生说，小女孩的肚子硬的像石头一样，而且这个孩子还在大声喊叫不停哭闹。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p29",
+      "german": "Dienst haben",
+      "zh": "值班，原文中是第一分词作形容词的用法。",
+      "sentenceDe": "Dienst haben",
+      "sentenceZh": "值班，原文中是第一分词作形容词的用法。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p30",
+      "german": "Erst nach über einer Stunde konnten die Ärzte die Ursache feststellen.",
+      "zh": "直到一个多小时之后，医生们才确定了腹痛的原因。",
+      "sentenceDe": "Erst nach über einer Stunde konnten die Ärzte die Ursache feststellen.",
+      "sentenceZh": "直到一个多小时之后，医生们才确定了腹痛的原因。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p31",
+      "german": "fest/legen",
+      "zh": "与 fest/stellen",
+      "sentenceDe": "fest/legen",
+      "sentenceZh": "与 fest/stellen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p32",
+      "german": "fest/stellen",
+      "zh": "确定 (经过前期调查得到的结论)",
+      "sentenceDe": "fest/stellen",
+      "sentenceZh": "确定 (经过前期调查得到的结论)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p33",
+      "german": "Das Kind habe nach eigenen Angaben zehn Tafeln Schokolade gegessen.",
+      "zh": "根据小女孩自己的说法，她吃下了整整十块巧克力。",
+      "sentenceDe": "Das Kind habe nach eigenen Angaben zehn Tafeln Schokolade gegessen.",
+      "sentenceZh": "根据小女孩自己的说法，她吃下了整整十块巧克力。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p34",
+      "german": "nach eigenen Angaben",
+      "zh": "根据 (她) 自己的说法",
+      "sentenceDe": "nach eigenen Angaben",
+      "sentenceZh": "根据 (她) 自己的说法",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p35",
+      "german": "1988 erschien das erste Album der Band und schon 1989 hatte Züri West den ersten Platz in der Hitparade.",
+      "zh": "在1988年，这支乐队才发表了他们的第一张专辑。在1989年这支乐队就登上了排行榜的首位。",
+      "sentenceDe": "1988 erschien das erste Album der Band und schon 1989 hatte Züri West den ersten Platz in der Hitparade.",
+      "sentenceZh": "在1988年，这支乐队才发表了他们的第一张专辑。在1989年这支乐队就登上了排行榜的首位。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p36",
+      "german": "den ersten Platz in der Hitparade haben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "den ersten Platz in der Hitparade haben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p37",
+      "german": "Liebi Lüüt, seit ich im Ausland wohne, finde ich es noch viel schöner, dass ihr eure Lieder auf Berndeutsch singt!",
+      "zh": "亲爱的朋友们，亲们，自从我在国外生活，我就愈发觉着，你们能用伯尔尼德语演唱你们的歌曲是件非常美好的事情。",
+      "sentenceDe": "Liebi Lüüt, seit ich im Ausland wohne, finde ich es noch viel schöner, dass ihr eure Lieder auf Berndeutsch singt!",
+      "sentenceZh": "亲爱的朋友们，亲们，自从我在国外生活，我就愈发觉着，你们能用伯尔尼德语演唱你们的歌曲是件非常美好的事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p38",
+      "german": "es",
+      "zh": "形式宾语，指代后面 dass 引导的从句。",
+      "sentenceDe": "es",
+      "sentenceZh": "形式宾语，指代后面 dass 引导的从句。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p39",
+      "german": "viel",
+      "zh": "修饰 schöner，更好的多",
+      "sentenceDe": "viel",
+      "sentenceZh": "修饰 schöner，更好的多",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p40",
+      "german": "Letzte Woche bin ich nach Hause gefahren, um euer Konzert in Bern zu hören – und ihr wart echt toll.",
+      "zh": "上周我回了一次家，是为了去看你们在伯尔尼的音乐会。",
+      "sentenceDe": "Letzte Woche bin ich nach Hause gefahren, um euer Konzert in Bern zu hören – und ihr wart echt toll.",
+      "sentenceZh": "上周我回了一次家，是为了去看你们在伯尔尼的音乐会。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p41",
+      "german": "nach Hause gehen/fahren",
+      "zh": "回家 (动态)",
+      "sentenceDe": "nach Hause gehen/fahren",
+      "sentenceZh": "回家 (动态)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p42",
+      "german": "Nach dem Konzert habe ich versucht ein Autogramm zu bekommen.",
+      "zh": "在音乐会后，我尝试想得到你们的一个亲笔签名。",
+      "sentenceDe": "Nach dem Konzert habe ich versucht ein Autogramm zu bekommen.",
+      "sentenceZh": "在音乐会后，我尝试想得到你们的一个亲笔签名。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p43",
+      "german": "versuchen, etwas zu tun",
+      "zh": "尝试做某事",
+      "sentenceDe": "versuchen, etwas zu tun",
+      "sentenceZh": "尝试做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p44",
+      "german": "Aber man hat mich nicht durchgelassen.",
+      "zh": "但是他们没有让我过去。",
+      "sentenceDe": "Aber man hat mich nicht durchgelassen.",
+      "sentenceZh": "但是他们没有让我过去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p45",
+      "german": "aber",
+      "zh": "表转折，连词 不占位",
+      "sentenceDe": "aber",
+      "sentenceZh": "表转折，连词 不占位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p46",
+      "german": "leider",
+      "zh": "和 trotzdem：副词，占位，后面须直接跟动词",
+      "sentenceDe": "leider",
+      "sentenceZh": "和 trotzdem：副词，占位，后面须直接跟动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p47",
+      "german": "Ich würde mich sehr freuen, wenn ihr alle darauf unterschreibt und mir die Karte dann zurückschickt.",
+      "zh": "要是你们所有的人都能在上面签字，并能把这张票寄还给我的话，我一定会非常高兴的。",
+      "sentenceDe": "Ich würde mich sehr freuen, wenn ihr alle darauf unterschreibt und mir die Karte dann zurückschickt.",
+      "sentenceZh": "要是你们所有的人都能在上面签字，并能把这张票寄还给我的话，我一定会非常高兴的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p48",
+      "german": "sich freuen",
+      "zh": "高兴，愉快",
+      "sentenceDe": "sich freuen",
+      "sentenceZh": "高兴，愉快",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p49",
+      "german": "Viele Grüße und bis bald auf dem nächsten Konzert",
+      "zh": "祝好，下次音乐会再见。",
+      "sentenceDe": "Viele Grüße und bis bald auf dem nächsten Konzert",
+      "sentenceZh": "祝好，下次音乐会再见。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p50",
+      "german": "Viele Grüße",
+      "zh": "写信给朋友或其他以 duzen 相称的朋友的一个问候方式类似的还有 Liebe Grüße",
+      "sentenceDe": "Viele Grüße",
+      "sentenceZh": "写信给朋友或其他以 duzen 相称的朋友的一个问候方式类似的还有 Liebe Grüße",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-v5",
+      "german": "der Taucher",
+      "zh": "潜水者，潜水员",
+      "sentenceDe": "der Taucher",
+      "sentenceZh": "潜水者，潜水员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v6",
+      "german": "die Fan-Post",
+      "zh": "歌 (影) 迷来信",
+      "sentenceDe": "die Fan-Post",
+      "sentenceZh": "歌 (影) 迷来信",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v7",
+      "german": "das Berndeutsch",
+      "zh": "伯尔尼德语",
+      "sentenceDe": "das Berndeutsch",
+      "sentenceZh": "伯尔尼德语",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v8",
+      "german": "das Interesse",
+      "zh": "兴趣",
+      "sentenceDe": "das Interesse",
+      "sentenceZh": "兴趣",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v9",
+      "german": "die Forelle",
+      "zh": "鳟鱼",
+      "sentenceDe": "die Forelle",
+      "sentenceZh": "鳟鱼",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v10",
+      "german": "der Liedtext",
+      "zh": "歌词",
+      "sentenceDe": "der Liedtext",
+      "sentenceZh": "歌词",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v11",
+      "german": "die Strophe",
+      "zh": "段落，节",
+      "sentenceDe": "die Strophe",
+      "sentenceZh": "段落，节",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v12",
+      "german": "der Erzähler",
+      "zh": "讲述者",
+      "sentenceDe": "der Erzähler",
+      "sentenceZh": "讲述者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v13",
+      "german": "der Fischer",
+      "zh": "渔夫",
+      "sentenceDe": "der Fischer",
+      "sentenceZh": "渔夫",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-v14",
+      "german": "die Gefahr",
+      "zh": "危险",
+      "sentenceDe": "die Gefahr",
+      "sentenceZh": "危险",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-3-p51",
+      "german": "tauchen",
+      "zh": "潜水 Sie liebt es, im Meer zu tauchen. 她喜欢在海里潜水。",
+      "sentenceDe": "tauchen",
+      "sentenceZh": "潜水 Sie liebt es, im Meer zu tauchen. 她喜欢在海里潜水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p52",
+      "german": "im Meer zu tauchen",
+      "zh": "带 zu 的不定式，作动词 lieben 的宾语。",
+      "sentenceDe": "im Meer zu tauchen",
+      "sentenceZh": "带 zu 的不定式，作动词 lieben 的宾语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p53",
+      "german": "es",
+      "zh": "形式宾语",
+      "sentenceDe": "es",
+      "sentenceZh": "形式宾语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p54",
+      "german": "tauchen",
+      "zh": "潜水 Ein Taucher kann unter Wasser Fische beobachten. 潜水员可以在水底下观察各种鱼。",
+      "sentenceDe": "tauchen",
+      "sentenceZh": "潜水 Ein Taucher kann unter Wasser Fische beobachten. 潜水员可以在水底下观察各种鱼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p55",
+      "german": "beobachten",
+      "zh": "的宾语必须是移动的、活动的物体或人。",
+      "sentenceDe": "beobachten",
+      "sentenceZh": "的宾语必须是移动的、活动的物体或人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p56",
+      "german": "taub",
+      "zh": "聋的 Bei dieser lauten Musik wird man ja taub! 音乐这么大声，真是震耳欲聋。",
+      "sentenceDe": "taub",
+      "sentenceZh": "聋的 Bei dieser lauten Musik wird man ja taub! 音乐这么大声，真是震耳欲聋。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p57",
+      "german": "Wenn man taub ist, kann man nichts hören.",
+      "zh": "如果人聋的话，那就听不见。",
+      "sentenceDe": "Wenn man taub ist, kann man nichts hören.",
+      "sentenceZh": "如果人聋的话，那就听不见。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p58",
+      "german": "laute Musik: Rockmusik = die Rockmusik",
+      "zh": "摇滚乐",
+      "sentenceDe": "laute Musik: Rockmusik = die Rockmusik",
+      "sentenceZh": "摇滚乐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p59",
+      "german": "stumm",
+      "zh": "哑的，缄默的",
+      "sentenceDe": "stumm",
+      "sentenceZh": "哑的，缄默的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p60",
+      "german": "Man sagt: Stumm wie ein Fisch.",
+      "zh": "形容人沉默寡言。",
+      "sentenceDe": "Man sagt: Stumm wie ein Fisch.",
+      "sentenceZh": "形容人沉默寡言。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p61",
+      "german": "liebi Lüüt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "liebi Lüüt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p62",
+      "german": "auf Berndeutsch singt",
+      "zh": "用伯尔尼德语来演唱",
+      "sentenceDe": "auf Berndeutsch singt",
+      "sentenceZh": "用伯尔尼德语来演唱",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p63",
+      "german": "Liebi Lüüt",
+      "zh": "是对粉丝对乐团所有成员的称谓，可译为 ”亲”。用 ”女士们、先生们” 稍显生分。",
+      "sentenceDe": "Liebi Lüüt",
+      "sentenceZh": "是对粉丝对乐团所有成员的称谓，可译为 ”亲”。用 ”女士们、先生们” 稍显生分。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p64",
+      "german": "durch/lassen",
+      "zh": "允许 … 通过 Ich habe versucht ein Autogramm zu bekommen, aber man hat mich nicht durchgelassen. 我当时尝试想要得到一个亲笔签名，但是人们却并没有让我通过。",
+      "sentenceDe": "durch/lassen",
+      "sentenceZh": "允许 … 通过 Ich habe versucht ein Autogramm zu bekommen, aber man hat mich nicht durchgelassen. 我当时尝试想要得到一个亲笔签名，但是人们却并没有让我通过。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p65",
+      "german": "durch",
+      "zh": "穿过",
+      "sentenceDe": "durch",
+      "sentenceZh": "穿过",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p66",
+      "german": "zurück/schicken",
+      "zh": "寄回，送回 Könntet ihr mir die Karte zurückschicken? 你们可以把我的票子寄还给我吗？",
+      "sentenceDe": "zurück/schicken",
+      "sentenceZh": "寄回，送回 Könntet ihr mir die Karte zurückschicken? 你们可以把我的票子寄还给我吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p67",
+      "german": "könntet",
+      "zh": "第二虚拟式，表示 Höflichkeit。委婉的请求，显得非常礼貌。",
+      "sentenceDe": "könntet",
+      "sentenceZh": "第二虚拟式，表示 Höflichkeit。委婉的请求，显得非常礼貌。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p68",
+      "german": "treiben",
+      "zh": "推动,驱动 Mit der richtigen Technik kann man sich auf dem Wasser treiben lassen, ohne unterzugehen. 如果你技巧运用得当，那么你就会漂浮在水面上，不会沉下去。",
+      "sentenceDe": "treiben",
+      "sentenceZh": "推动,驱动 Mit der richtigen Technik kann man sich auf dem Wasser treiben lassen, ohne unterzugehen. 如果你技巧运用得当，那么你就会漂浮在水面上，不会沉下去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p69",
+      "german": "Die Wellen treiben das Boot.",
+      "zh": "波浪推着这艘小船。",
+      "sentenceDe": "Die Wellen treiben das Boot.",
+      "sentenceZh": "波浪推着这艘小船。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p70",
+      "german": "sich auf dem Wasser treiben lassen",
+      "zh": "漂浮在水面上",
+      "sentenceDe": "sich auf dem Wasser treiben lassen",
+      "sentenceZh": "漂浮在水面上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p71",
+      "german": "treiben",
+      "zh": "本身无漂浮的意思，这句话省略了 Wellen。",
+      "sentenceDe": "treiben",
+      "sentenceZh": "本身无漂浮的意思，这句话省略了 Wellen。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p72",
+      "german": "unter/gehen",
+      "zh": "下沉",
+      "sentenceDe": "unter/gehen",
+      "sentenceZh": "下沉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p73",
+      "german": "Die Sonne geht auf.",
+      "zh": "日出。",
+      "sentenceDe": "Die Sonne geht auf.",
+      "sentenceZh": "日出。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p74",
+      "german": "Die Sonne geht unter.",
+      "zh": "日落。",
+      "sentenceDe": "Die Sonne geht unter.",
+      "sentenceZh": "日落。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p75",
+      "german": "hoch oben",
+      "zh": "上方高处 Hoch oben auf dem Berg steht ein Haus. 在山的上方有一座房子。",
+      "sentenceDe": "hoch oben",
+      "sentenceZh": "上方高处 Hoch oben auf dem Berg steht ein Haus. 在山的上方有一座房子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p76",
+      "german": "tief unten",
+      "zh": "下方深处 (离水平面很远) Tief unten im Meer ist es sehr kalt. 在海底的深处非常的寒冷。",
+      "sentenceDe": "tief unten",
+      "sentenceZh": "下方深处 (离水平面很远) Tief unten im Meer ist es sehr kalt. 在海底的深处非常的寒冷。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p77",
+      "german": "tief",
+      "zh": "水平面往下的深",
+      "sentenceDe": "tief",
+      "sentenceZh": "水平面往下的深",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p78",
+      "german": "weit weg",
+      "zh": "遥远的地方 Diesen Sommer fahren wir weit weg. 这个夏天我们要驾车去很遥远的地方。",
+      "sentenceDe": "weit weg",
+      "sentenceZh": "遥远的地方 Diesen Sommer fahren wir weit weg. 这个夏天我们要驾车去很遥远的地方。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p79",
+      "german": "ab/stürzen",
+      "zh": "坠落 Passt auf, dass ihr nicht abstürzt! 你们要当心，不要跌落下去了！",
+      "sentenceDe": "ab/stürzen",
+      "sentenceZh": "坠落 Passt auf, dass ihr nicht abstürzt! 你们要当心，不要跌落下去了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p80",
+      "german": "sich für etwas (A) interessieren",
+      "zh": "对 … 感兴趣 Ich interessiere mich für dieses Lied. 我对这首歌感兴趣。",
+      "sentenceDe": "sich für etwas (A) interessieren",
+      "sentenceZh": "对 … 感兴趣 Ich interessiere mich für dieses Lied. 我对这首歌感兴趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p81",
+      "german": "interessieren",
+      "zh": "让谁产生对某事物的兴趣",
+      "sentenceDe": "interessieren",
+      "sentenceZh": "让谁产生对某事物的兴趣",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p82",
+      "german": "sich interessieren",
+      "zh": "使自己对某事物感兴趣 (反身用法)",
+      "sentenceDe": "sich interessieren",
+      "sentenceZh": "使自己对某事物感兴趣 (反身用法)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p83",
+      "german": "Interesse an etwas (D) haben",
+      "zh": "对 … 感兴趣",
+      "sentenceDe": "Interesse an etwas (D) haben",
+      "sentenceZh": "对 … 感兴趣",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p84",
+      "german": "interessiert",
+      "zh": "有兴趣的 (Partizip II)",
+      "sentenceDe": "interessiert",
+      "sentenceZh": "有兴趣的 (Partizip II)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p85",
+      "german": "interessiert an etwas (D) sein",
+      "zh": "（笔记短语）",
+      "sentenceDe": "interessiert an etwas (D) sein",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p86",
+      "german": "besonders",
+      "zh": "副词，修饰 lecker",
+      "sentenceDe": "besonders",
+      "sentenceZh": "副词，修饰 lecker",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p87",
+      "german": "klingen",
+      "zh": "相当于英语中的 sound。",
+      "sentenceDe": "klingen",
+      "sentenceZh": "相当于英语中的 sound。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p88",
+      "german": "Die Musik klingt schön.",
+      "zh": "音乐听起来很优美。",
+      "sentenceDe": "Die Musik klingt schön.",
+      "sentenceZh": "音乐听起来很优美。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p89",
+      "german": "weiter/schwimmen",
+      "zh": "继续游 Die Forelle will nicht mehr weiterschwimmen. 这条鳟鱼不愿意再继续往前游了。",
+      "sentenceDe": "weiter/schwimmen",
+      "sentenceZh": "继续游 Die Forelle will nicht mehr weiterschwimmen. 这条鳟鱼不愿意再继续往前游了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p90",
+      "german": "erzählen",
+      "zh": "绘形绘色的讲述",
+      "sentenceDe": "erzählen",
+      "sentenceZh": "绘形绘色的讲述",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p91",
+      "german": "eine Geschichte erzählen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "eine Geschichte erzählen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p92",
+      "german": "fischen (用渔网)",
+      "zh": "捕鱼",
+      "sentenceDe": "fischen (用渔网)",
+      "sentenceZh": "捕鱼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p93",
+      "german": "am Ufer",
+      "zh": "在岸边",
+      "sentenceDe": "am Ufer",
+      "sentenceZh": "在岸边",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p94",
+      "german": "erschrecken",
+      "zh": "惊吓",
+      "sentenceDe": "erschrecken",
+      "sentenceZh": "惊吓",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p95",
+      "german": "Ich bin erschrocken. (强变化)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin erschrocken. (强变化)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p96",
+      "german": "Wenn man Fische angeln will, darf man sie nicht erschrecken. (弱变化)",
+      "zh": "如把该句改成完成时，erschrecken 应变作 erschreckt。如果人们要钓鱼的话，是不可以惊吓到它们的。",
+      "sentenceDe": "Wenn man Fische angeln will, darf man sie nicht erschrecken. (弱变化)",
+      "sentenceZh": "如把该句改成完成时，erschrecken 应变作 erschreckt。如果人们要钓鱼的话，是不可以惊吓到它们的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p97",
+      "german": "fangen",
+      "zh": "抓住，逮住",
+      "sentenceDe": "fangen",
+      "sentenceZh": "抓住，逮住",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p98",
+      "german": "an/fangen",
+      "zh": "开始，不规则变化 (fängt an, fing an, hat angefangen)",
+      "sentenceDe": "an/fangen",
+      "sentenceZh": "开始，不规则变化 (fängt an, fing an, hat angefangen)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p99",
+      "german": "fangen",
+      "zh": "不规则变化 (er fängt, fing, hat gefangen)",
+      "sentenceDe": "fangen",
+      "sentenceZh": "不规则变化 (er fängt, fing, hat gefangen)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p100",
+      "german": "trüb (e)",
+      "zh": "混浊不清的 Letzte Woche hat der Fischer keinen einzigen Fisch gefangen. Er ist zornig geworden und in den Fluss gesprungen. Da ist das Wasser trüb geworden, die Fische konnten nichts mehr sehen. 上一周这个渔夫一条鱼也没抓到。他非常恼火并且跳入了河中。河水变浑浊了，鱼儿们就什么都看不见了。",
+      "sentenceDe": "trüb (e)",
+      "sentenceZh": "混浊不清的 Letzte Woche hat der Fischer keinen einzigen Fisch gefangen. Er ist zornig geworden und in den Fluss gesprungen. Da ist das Wasser trüb geworden, die Fische konnten nichts mehr sehen. 上一周这个渔夫一条鱼也没抓到。他非常恼火并且跳入了河中。河水变浑浊了，鱼儿们就什么都看不见了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p101",
+      "german": "in Gefahr kommen",
+      "zh": "陷入危险 (动态，指进入危险的状态) Die Forelle ist im trüben Wasser in Gefahr gekommen. 鳟鱼在混浊的水中陷入危险。",
+      "sentenceDe": "in Gefahr kommen",
+      "sentenceZh": "陷入危险 (动态，指进入危险的状态) Die Forelle ist im trüben Wasser in Gefahr gekommen. 鳟鱼在混浊的水中陷入危险。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p102",
+      "german": "in Gefahr sein",
+      "zh": "处于危险中 (静态)",
+      "sentenceDe": "in Gefahr sein",
+      "sentenceZh": "处于危险中 (静态)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p103",
+      "german": "Die Forelle ist im trüben Wasser in Gefahr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Forelle ist im trüben Wasser in Gefahr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p104",
+      "german": "jemanden in Gefahr bringen",
+      "zh": "使某人陷入危险中",
+      "sentenceDe": "jemanden in Gefahr bringen",
+      "sentenceZh": "使某人陷入危险中",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-3-p105",
+      "german": "Der Fischer hat die Forelle in Gefahr gebracht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Fischer hat die Forelle in Gefahr gebracht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

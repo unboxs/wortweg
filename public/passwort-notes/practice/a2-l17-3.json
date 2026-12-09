@@ -1,0 +1,406 @@
+{
+  "lessonId": "a2-l17-3",
+  "unitId": "pd-a2-l17-3",
+  "items": [
+    {
+      "id": "pd-a2-l17-3-v1",
+      "german": "die Grafik",
+      "zh": "版画艺术，表格",
+      "sentenceDe": "die Grafik",
+      "sentenceZh": "版画艺术，表格",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-3-v2",
+      "german": "das Diagramm",
+      "zh": "数据表格",
+      "sentenceDe": "das Diagramm",
+      "sentenceZh": "数据表格",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-3-v3",
+      "german": "die Realschule",
+      "zh": "实科中学",
+      "sentenceDe": "die Realschule",
+      "sentenceZh": "实科中学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-3-v4",
+      "german": "die Reihenfolge",
+      "zh": "顺序，次序",
+      "sentenceDe": "die Reihenfolge",
+      "sentenceZh": "顺序，次序",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-3-v5",
+      "german": "die Berufsberatung",
+      "zh": "职业咨询",
+      "sentenceDe": "die Berufsberatung",
+      "sentenceZh": "职业咨询",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-3-v6",
+      "german": "die Tätigkeit",
+      "zh": "工作，职业，工作，任务，职业",
+      "sentenceDe": "die Tätigkeit",
+      "sentenceZh": "工作，职业，工作，任务，职业",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-3-v7",
+      "german": "der Arbeitgeber",
+      "zh": "雇主",
+      "sentenceDe": "der Arbeitgeber",
+      "sentenceZh": "雇主",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-3-p1",
+      "german": "besuchen",
+      "zh": "+ 学校 念某所学校",
+      "sentenceDe": "besuchen",
+      "sentenceZh": "+ 学校 念某所学校",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p2",
+      "german": "das duale System (fester Begriff) (教育)",
+      "zh": "双元制 Das duale System ist ein Berufsausbildungssystem, das aus zwei Teilen besteht. 双元制是由两部分组成的职业培训体系。",
+      "sentenceDe": "das duale System (fester Begriff) (教育)",
+      "sentenceZh": "双元制 Das duale System ist ein Berufsausbildungssystem, das aus zwei Teilen besteht. 双元制是由两部分组成的职业培训体系。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p3",
+      "german": "aus etwas (D) bestehen",
+      "zh": "由...组成",
+      "sentenceDe": "aus etwas (D) bestehen",
+      "sentenceZh": "由...组成",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p4",
+      "german": "zeitliche Reihenfolge",
+      "zh": "时间顺序，按时间安排",
+      "sentenceDe": "zeitliche Reihenfolge",
+      "sentenceZh": "时间顺序，按时间安排",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p5",
+      "german": "anerkannt",
+      "zh": "得到承认的，公认的",
+      "sentenceDe": "anerkannt",
+      "sentenceZh": "得到承认的，公认的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p6",
+      "german": "anerkennen",
+      "zh": "承认，赞赏",
+      "sentenceDe": "anerkennen",
+      "sentenceZh": "承认，赞赏",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p7",
+      "german": "Beruf vs Tätigkeit",
+      "zh": "小贴士",
+      "sentenceDe": "Beruf vs Tätigkeit",
+      "sentenceZh": "小贴士",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p8",
+      "german": "Beruf",
+      "zh": "是指为了获得薪酬而长期从事的劳动，工作，也就是职业，行业。",
+      "sentenceDe": "Beruf",
+      "sentenceZh": "是指为了获得薪酬而长期从事的劳动，工作，也就是职业，行业。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p9",
+      "german": "Tätigkeit",
+      "zh": "指的是任务，工作，律师有律师的 Tätigkeit，老师有老师的 Tätigkeit。",
+      "sentenceDe": "Tätigkeit",
+      "sentenceZh": "指的是任务，工作，律师有律师的 Tätigkeit，老师有老师的 Tätigkeit。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p10",
+      "german": "der/die Jugendliche, -n",
+      "zh": "青年人",
+      "sentenceDe": "der/die Jugendliche, -n",
+      "sentenceZh": "青年人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p11",
+      "german": "jugendlich",
+      "zh": "表示年轻的，青年的",
+      "sentenceDe": "jugendlich",
+      "sentenceZh": "表示年轻的，青年的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p12",
+      "german": "der/die Jugendliche",
+      "zh": "男青年/女青年",
+      "sentenceDe": "der/die Jugendliche",
+      "sentenceZh": "男青年/女青年",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p13",
+      "german": "gar kein, -e",
+      "zh": "根本没有 Viele Jugendliche suchen sehr lange nach eimem Ausbildungsplatz oder finden gar keinen. 很多青年人找培训名额要很久，或者根本找不到。",
+      "sentenceDe": "gar kein, -e",
+      "sentenceZh": "根本没有 Viele Jugendliche suchen sehr lange nach eimem Ausbildungsplatz oder finden gar keinen. 很多青年人找培训名额要很久，或者根本找不到。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p14",
+      "german": "Arbeitgeber = die Arbeit (工作) + der Geber (给予者)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Arbeitgeber = die Arbeit (工作) + der Geber (给予者)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p15",
+      "german": "regeln",
+      "zh": "规定 Der Vertrag regelt einige Dinge, z.B. die Dauer der Ausbildung und die Bezahlung der Lehrlinge. 合同规定了一些事项，比如培训的期限和学徒的报酬。",
+      "sentenceDe": "regeln",
+      "sentenceZh": "规定 Der Vertrag regelt einige Dinge, z.B. die Dauer der Ausbildung und die Bezahlung der Lehrlinge. 合同规定了一些事项，比如培训的期限和学徒的报酬。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p16",
+      "german": "sich regeln (按照计划)",
+      "zh": "某事顺利进行",
+      "sentenceDe": "sich regeln (按照计划)",
+      "sentenceZh": "某事顺利进行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p17",
+      "german": "Die Zusammenarbeit regelt sich exakt nach Plan.",
+      "zh": "双方的合作正严格按照计划进行着。",
+      "sentenceDe": "Die Zusammenarbeit regelt sich exakt nach Plan.",
+      "sentenceZh": "双方的合作正严格按照计划进行着。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p18",
+      "german": "normalerweise",
+      "zh": "通常 Eine Berufsausbildung dauert normalerweise drei oder dreieinhalb Jahre. 一次职业培训通常需要3到3年半。",
+      "sentenceDe": "normalerweise",
+      "sentenceZh": "通常 Eine Berufsausbildung dauert normalerweise drei oder dreieinhalb Jahre. 一次职业培训通常需要3到3年半。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p19",
+      "german": "normalerweise = im Allgemein",
+      "zh": "（笔记短语）",
+      "sentenceDe": "normalerweise = im Allgemein",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p20",
+      "german": "so ähnlich",
+      "zh": "很相似的 Das System gibt es so ähnlich auch in Österreich und in der Schweiz. 这个体系在奥地利和瑞士也是很相似的。",
+      "sentenceDe": "so ähnlich",
+      "sentenceZh": "很相似的 Das System gibt es so ähnlich auch in Österreich und in der Schweiz. 这个体系在奥地利和瑞士也是很相似的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p21",
+      "german": "existieren",
+      "zh": "动词，存在 Es existiert auch noch in einigen anderen Ländern. 它也存在于一些其他的国家。",
+      "sentenceDe": "existieren",
+      "sentenceZh": "动词，存在 Es existiert auch noch in einigen anderen Ländern. 它也存在于一些其他的国家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p22",
+      "german": "Diese Dinge existieren nur in deiner Fantasie.",
+      "zh": "这些事情只存在于你的幻想中。",
+      "sentenceDe": "Diese Dinge existieren nur in deiner Fantasie.",
+      "sentenceZh": "这些事情只存在于你的幻想中。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p23",
+      "german": "bestehen",
+      "zh": "存在",
+      "sentenceDe": "bestehen",
+      "sentenceZh": "存在",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p24",
+      "german": "Der Verein besteht schon lange.",
+      "zh": "这个协会存在已久。",
+      "sentenceDe": "Der Verein besteht schon lange.",
+      "sentenceZh": "这个协会存在已久。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p25",
+      "german": "theoretisch",
+      "zh": "理论的 Neben der praktischen bekommt der Lehrling auch eine theoretische Ausbildung. 除了实用的培训，学徒们也会接受理论培训。",
+      "sentenceDe": "theoretisch",
+      "sentenceZh": "理论的 Neben der praktischen bekommt der Lehrling auch eine theoretische Ausbildung. 除了实用的培训，学徒们也会接受理论培训。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p26",
+      "german": "verantwortlich",
+      "zh": "可以用来形容人",
+      "sentenceDe": "verantwortlich",
+      "sentenceZh": "可以用来形容人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p27",
+      "german": "ein verantwortlicher Redakteur",
+      "zh": "一个负责人的编辑",
+      "sentenceDe": "ein verantwortlicher Redakteur",
+      "sentenceZh": "一个负责人的编辑",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p28",
+      "german": "für etwas (A) verantwortlich sein",
+      "zh": "对...负责",
+      "sentenceDe": "für etwas (A) verantwortlich sein",
+      "sentenceZh": "对...负责",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p29",
+      "german": "Die Eltern sind für die Kinder verantwortlich.",
+      "zh": "父母对孩子负责。",
+      "sentenceDe": "Die Eltern sind für die Kinder verantwortlich.",
+      "sentenceZh": "父母对孩子负责。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p30",
+      "german": "Ich fühle mich dafür verantwortlich.",
+      "zh": "我觉得自己对此有责任。",
+      "sentenceDe": "Ich fühle mich dafür verantwortlich.",
+      "sentenceZh": "我觉得自己对此有责任。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p31",
+      "german": "staatlich",
+      "zh": "国有的，国立的 Die Berufsschulen sind staatliche Schulen. 职业学校是国立的学校。",
+      "sentenceDe": "staatlich",
+      "sentenceZh": "国有的，国立的 Die Berufsschulen sind staatliche Schulen. 职业学校是国立的学校。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p32",
+      "german": "die staatliche Macht",
+      "zh": "国家权力",
+      "sentenceDe": "die staatliche Macht",
+      "sentenceZh": "国家权力",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p33",
+      "german": "raten",
+      "zh": "猜测 Sie müssen raten, wer das ist. 您必须猜猜这是谁。",
+      "sentenceDe": "raten",
+      "sentenceZh": "猜测 Sie müssen raten, wer das ist. 您必须猜猜这是谁。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p34",
+      "german": "Was raten Sie mir?",
+      "zh": "您有什么意见吗？",
+      "sentenceDe": "Was raten Sie mir?",
+      "sentenceZh": "您有什么意见吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p35",
+      "german": "Wenn sie nicht an einer Hochschule studieren, machen junge Leute in Deutschland meistens eine Berufsausbildung, auch Lehre genannt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn sie nicht an einer Hochschule studieren, machen junge Leute in Deutschland meistens eine Berufsausbildung, auch Lehre genannt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p36",
+      "german": "auch Lehre genannt = die auch Lehre genannt wird",
+      "zh": "（笔记短语）",
+      "sentenceDe": "auch Lehre genannt = die auch Lehre genannt wird",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p37",
+      "german": "Arbeitsfelder, zu denen die 380 Berufe gehören, sind z.B. Elektrotechnik, Textil und Bekleidun, Wirtschaft und Verwaltung.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Arbeitsfelder, zu denen die 380 Berufe gehören, sind z.B. Elektrotechnik, Textil und Bekleidun, Wirtschaft und Verwaltung.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p38",
+      "german": "A gehört zu B A",
+      "zh": "是 B 的组成部分",
+      "sentenceDe": "A gehört zu B A",
+      "sentenceZh": "是 B 的组成部分",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p39",
+      "german": "Viele Jugendliche suchen aber sehr lange nach einem Ausbildungsplatz oder finden gar keinen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Viele Jugendliche suchen aber sehr lange nach einem Ausbildungsplatz oder finden gar keinen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p40",
+      "german": "finden gar keinen = finden gar keinen Ausbildungsplatz",
+      "zh": "（笔记短语）",
+      "sentenceDe": "finden gar keinen = finden gar keinen Ausbildungsplatz",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p41",
+      "german": "Arbeitsfelder, zu denen die 380 Berufe gehören, sind z.B. ...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Arbeitsfelder, zu denen die 380 Berufe gehören, sind z.B. ...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p42",
+      "german": "Der Ausbildungsvertrag, in dem Rechte und Pflichten stehen, regelt auch ...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Ausbildungsvertrag, in dem Rechte und Pflichten stehen, regelt auch ...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-3-p43",
+      "german": "Den Teil der Ausbildung, für den der Betrieb verantwortlich ist, verbringen ...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Den Teil der Ausbildung, für den der Betrieb verantwortlich ist, verbringen ...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

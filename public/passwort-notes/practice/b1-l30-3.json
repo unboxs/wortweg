@@ -1,0 +1,789 @@
+{
+  "lessonId": "b1-l30-3",
+  "unitId": "pd-b1-l30-3",
+  "items": [
+    {
+      "id": "pd-b1-l30-3-p1",
+      "german": "Ja, wir mussten das Badezimmer ganz neu einbauen.",
+      "zh": "这个浴室是新做的。",
+      "sentenceDe": "Ja, wir mussten das Badezimmer ganz neu einbauen.",
+      "sentenceZh": "这个浴室是新做的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p2",
+      "german": "ein/bauen",
+      "zh": "建造",
+      "sentenceDe": "ein/bauen",
+      "sentenceZh": "建造",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p3",
+      "german": "bauen",
+      "zh": "建造",
+      "sentenceDe": "bauen",
+      "sentenceZh": "建造",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p4",
+      "german": "ein",
+      "zh": "插入",
+      "sentenceDe": "ein",
+      "sentenceZh": "插入",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p5",
+      "german": "Aber Mama schimpft, wenn ich nicht mindestens jeden zweiten Tag dusche!",
+      "zh": "可要是我两天不洗一次的话，妈妈就要骂了",
+      "sentenceDe": "Aber Mama schimpft, wenn ich nicht mindestens jeden zweiten Tag dusche!",
+      "sentenceZh": "可要是我两天不洗一次的话，妈妈就要骂了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p6",
+      "german": "jeden zweiten Tag",
+      "zh": "每两天",
+      "sentenceDe": "jeden zweiten Tag",
+      "sentenceZh": "每两天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p7",
+      "german": "Hmm, aber weißt du, es ist auch nicht so gut für die Gesundheit, wenn man nicht auf die Sauberkeit achtet.",
+      "zh": "可是你知道吗？如果不注意卫生的话，对健康来说也是不好的。",
+      "sentenceDe": "Hmm, aber weißt du, es ist auch nicht so gut für die Gesundheit, wenn man nicht auf die Sauberkeit achtet.",
+      "sentenceZh": "可是你知道吗？如果不注意卫生的话，对健康来说也是不好的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p8",
+      "german": "Ich würde sofort hier einziehen!",
+      "zh": "我也真想在这里生活呢！",
+      "sentenceDe": "Ich würde sofort hier einziehen!",
+      "sentenceZh": "我也真想在这里生活呢！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p9",
+      "german": "würde (虚拟语气)",
+      "zh": "表达一种非现实的愿望",
+      "sentenceDe": "würde (虚拟语气)",
+      "sentenceZh": "表达一种非现实的愿望",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p10",
+      "german": "Ich denke, dass …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich denke, dass …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p11",
+      "german": "Ich finde, dass … finden (此处)",
+      "zh": "认为，觉得",
+      "sentenceDe": "Ich finde, dass … finden (此处)",
+      "sentenceZh": "认为，觉得",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p12",
+      "german": "Ich glaube, dass …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich glaube, dass …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p13",
+      "german": "Ich meine, dass …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich meine, dass …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p14",
+      "german": "Ich glaube/denke/finde/meine, dass sich Männer und Frauen die Hausarbeit teilen sollen.",
+      "zh": "我认为男女生家务应该分担着做。",
+      "sentenceDe": "Ich glaube/denke/finde/meine, dass sich Männer und Frauen die Hausarbeit teilen sollen.",
+      "sentenceZh": "我认为男女生家务应该分担着做。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p15",
+      "german": "sich (此处)",
+      "zh": "三格反身代词",
+      "sentenceDe": "sich (此处)",
+      "sentenceZh": "三格反身代词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p16",
+      "german": "teilen",
+      "zh": "+ 好的事情 -> 分享",
+      "sentenceDe": "teilen",
+      "sentenceZh": "+ 好的事情 -> 分享",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p17",
+      "german": "die Meinung",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die Meinung",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p18",
+      "german": "die Ansicht",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die Ansicht",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p19",
+      "german": "Ich bin der Meinung, dass …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin der Meinung, dass …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p20",
+      "german": "Ich bin der Ansicht, dass …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin der Ansicht, dass …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p21",
+      "german": "Ich bin der Meinung, dass sich Männer und Frauen die Hausarbeit teilen sollen.",
+      "zh": "我认为男女生家务应该分担着做。",
+      "sentenceDe": "Ich bin der Meinung, dass sich Männer und Frauen die Hausarbeit teilen sollen.",
+      "sentenceZh": "我认为男女生家务应该分担着做。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p22",
+      "german": "Ich vertrete die Meinung, dass …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich vertrete die Meinung, dass …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p23",
+      "german": "Ich vertrete die Ansicht, dass …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich vertrete die Ansicht, dass …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p24",
+      "german": "Ich vertrete den Standpunkt, dass …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich vertrete den Standpunkt, dass …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p25",
+      "german": "Ich vertrete den Standpunkt, dass sich Männer und Frauen die Hausarbeit teilen sollen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich vertrete den Standpunkt, dass sich Männer und Frauen die Hausarbeit teilen sollen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p26",
+      "german": "auf dem Standpunkt stehen",
+      "zh": "我站在如下立场上，Ich stehe auf dem Standpunkt, dass…",
+      "sentenceDe": "auf dem Standpunkt stehen",
+      "sentenceZh": "我站在如下立场上，Ich stehe auf dem Standpunkt, dass…",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p27",
+      "german": "den Standpunkt einnehmen",
+      "zh": "我有这样的观点，Ich nehme den Standpunkt ein, dass…",
+      "sentenceDe": "den Standpunkt einnehmen",
+      "sentenceZh": "我有这样的观点，Ich nehme den Standpunkt ein, dass…",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p28",
+      "german": "Meine Meinung ist (die), dass …",
+      "zh": "我的观点是 …",
+      "sentenceDe": "Meine Meinung ist (die), dass …",
+      "sentenceZh": "我的观点是 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p29",
+      "german": "Mein Standpunt ist (der), dass …",
+      "zh": "我的立场是 …",
+      "sentenceDe": "Mein Standpunt ist (der), dass …",
+      "sentenceZh": "我的立场是 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p30",
+      "german": "Meiner Meinung nach …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meiner Meinung nach …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p31",
+      "german": "Meines Erachtens …",
+      "zh": "注意：此处为第二格，= Meiner Meinung nach …，Meines Erachtens sollen sich Männer und Frauen die Hausarbeit teilen.",
+      "sentenceDe": "Meines Erachtens …",
+      "sentenceZh": "注意：此处为第二格，= Meiner Meinung nach …，Meines Erachtens sollen sich Männer und Frauen die Hausarbeit teilen.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p32",
+      "german": "Meiner Meinung nach",
+      "zh": "和 Ich finde/glaube 不能连用",
+      "sentenceDe": "Meiner Meinung nach",
+      "sentenceZh": "和 Ich finde/glaube 不能连用",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p33",
+      "german": "Meiner Meinung nach glaube ich … (错误)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meiner Meinung nach glaube ich … (错误)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p34",
+      "german": "Meiner Meinung nach",
+      "zh": "后面采用倒装句型。",
+      "sentenceDe": "Meiner Meinung nach",
+      "sentenceZh": "后面采用倒装句型。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p35",
+      "german": "Meine Meinung nach sollen sich Männer und Frauen die Hausarbeit teilen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine Meinung nach sollen sich Männer und Frauen die Hausarbeit teilen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-v1",
+      "german": "der Wohnblock",
+      "zh": "住宅区",
+      "sentenceDe": "der Wohnblock",
+      "sentenceZh": "住宅区",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v2",
+      "german": "der Block",
+      "zh": "方形、块状的东西",
+      "sentenceDe": "der Block",
+      "sentenceZh": "方形、块状的东西",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v3",
+      "german": "das Möbel",
+      "zh": "(一般为复数) 家具",
+      "sentenceDe": "das Möbel",
+      "sentenceZh": "(一般为复数) 家具",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v4",
+      "german": "das Wohnungseigentum",
+      "zh": "住宅财产，住宅所有；不动产",
+      "sentenceDe": "das Wohnungseigentum",
+      "sentenceZh": "住宅财产，住宅所有；不动产",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v5",
+      "german": "die Zimmerdecke",
+      "zh": "房间天花板",
+      "sentenceDe": "die Zimmerdecke",
+      "sentenceZh": "房间天花板",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v6",
+      "german": "die Decke",
+      "zh": "(遮、盖)",
+      "sentenceDe": "die Decke",
+      "sentenceZh": "(遮、盖)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v7",
+      "german": "Benzin verbrauchen",
+      "zh": "使用汽油",
+      "sentenceDe": "Benzin verbrauchen",
+      "sentenceZh": "使用汽油"
+    },
+    {
+      "id": "pd-b1-l30-3-v8",
+      "german": "der Sessel",
+      "zh": "软椅，单人沙发",
+      "sentenceDe": "der Sessel",
+      "sentenceZh": "软椅，单人沙发",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v9",
+      "german": "der Hocker",
+      "zh": "凳子",
+      "sentenceDe": "der Hocker",
+      "sentenceZh": "凳子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v10",
+      "german": "die Türklingel",
+      "zh": "门铃",
+      "sentenceDe": "die Türklingel",
+      "sentenceZh": "门铃",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v11",
+      "german": "das Türschloss",
+      "zh": "门锁",
+      "sentenceDe": "das Türschloss",
+      "sentenceZh": "门锁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v12",
+      "german": "die Wohnqualität",
+      "zh": "居住质量",
+      "sentenceDe": "die Wohnqualität",
+      "sentenceZh": "居住质量",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v13",
+      "german": "die Wohnverhältnisse",
+      "zh": "居住情况",
+      "sentenceDe": "die Wohnverhältnisse",
+      "sentenceZh": "居住情况",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v14",
+      "german": "das Familienleben",
+      "zh": "家庭生活",
+      "sentenceDe": "das Familienleben",
+      "sentenceZh": "家庭生活",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v15",
+      "german": "das Mehrgenerationenhaus",
+      "zh": "几代同堂的家庭",
+      "sentenceDe": "das Mehrgenerationenhaus",
+      "sentenceZh": "几代同堂的家庭",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v16",
+      "german": "die Generation",
+      "zh": "代",
+      "sentenceDe": "die Generation",
+      "sentenceZh": "代",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v17",
+      "german": "der Generationskonflikt",
+      "zh": "代沟",
+      "sentenceDe": "der Generationskonflikt",
+      "sentenceZh": "代沟",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v18",
+      "german": "das Wohnprojekt",
+      "zh": "居住规划",
+      "sentenceDe": "das Wohnprojekt",
+      "sentenceZh": "居住规划",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v19",
+      "german": "die Einsamkeit",
+      "zh": "孤单，寂寞",
+      "sentenceDe": "die Einsamkeit",
+      "sentenceZh": "孤单，寂寞",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-v20",
+      "german": "die Anonymisierung",
+      "zh": "匿名、无名化",
+      "sentenceDe": "die Anonymisierung",
+      "sentenceZh": "匿名、无名化",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-3-p36",
+      "german": "möbliert",
+      "zh": "带有家具的 Wo kann ich ein Zimmer möbliert mieten? 我怎么样可以租到有家具的房间呢？",
+      "sentenceDe": "möbliert",
+      "sentenceZh": "带有家具的 Wo kann ich ein Zimmer möbliert mieten? 我怎么样可以租到有家具的房间呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p37",
+      "german": "möblieren",
+      "zh": "为房间配备家具",
+      "sentenceDe": "möblieren",
+      "sentenceZh": "为房间配备家具",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p38",
+      "german": "eine möblierte Wohnung suchen",
+      "zh": "找个带家具的房子",
+      "sentenceDe": "eine möblierte Wohnung suchen",
+      "sentenceZh": "找个带家具的房子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p39",
+      "german": "mieten",
+      "zh": "租用 In den Ferien mieten wir ein kleines Haus am Strand. 假期里我们在海边租了一个小房子。",
+      "sentenceDe": "mieten",
+      "sentenceZh": "租用 In den Ferien mieten wir ein kleines Haus am Strand. 假期里我们在海边租了一个小房子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p40",
+      "german": "ein Auto mieten",
+      "zh": "租一辆汽车",
+      "sentenceDe": "ein Auto mieten",
+      "sentenceZh": "租一辆汽车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p41",
+      "german": "eigen",
+      "zh": "自己",
+      "sentenceDe": "eigen",
+      "sentenceZh": "自己",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p42",
+      "german": "sparsam",
+      "zh": "节约的 Er sollte sparsamer mit seinem Geld sein. 在钱这件事情上他应该再节省一点。",
+      "sentenceDe": "sparsam",
+      "sentenceZh": "节约的 Er sollte sparsamer mit seinem Geld sein. 在钱这件事情上他应该再节省一点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p43",
+      "german": "sparen",
+      "zh": "节约",
+      "sentenceDe": "sparen",
+      "sentenceZh": "节约",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p44",
+      "german": "verbrauchen",
+      "zh": "消费，使用 Wer Strom sparsam verbraucht, tut etwas für die Umwelt. 节约用电的人，就是在为环境做出贡献。",
+      "sentenceDe": "verbrauchen",
+      "sentenceZh": "消费，使用 Wer Strom sparsam verbraucht, tut etwas für die Umwelt. 节约用电的人，就是在为环境做出贡献。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p45",
+      "german": "gebrauchen",
+      "zh": "表示使用之后还存在",
+      "sentenceDe": "gebrauchen",
+      "sentenceZh": "表示使用之后还存在",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p46",
+      "german": "gebrauchte Autos",
+      "zh": "二手车",
+      "sentenceDe": "gebrauchte Autos",
+      "sentenceZh": "二手车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p47",
+      "german": "Sessel",
+      "zh": "一般搭配介词 in",
+      "sentenceDe": "Sessel",
+      "sentenceZh": "一般搭配介词 in",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p48",
+      "german": "Hocker",
+      "zh": "一般是没有靠背的，或者三条腿的凳子",
+      "sentenceDe": "Hocker",
+      "sentenceZh": "一般是没有靠背的，或者三条腿的凳子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p49",
+      "german": "Das Telephon klingelt.",
+      "zh": "电话铃在响。",
+      "sentenceDe": "Das Telephon klingelt.",
+      "sentenceZh": "电话铃在响。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p50",
+      "german": "Es klingelt.",
+      "zh": "上课铃声响了。/门铃响。",
+      "sentenceDe": "Es klingelt.",
+      "sentenceZh": "上课铃声响了。/门铃响。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p51",
+      "german": "an/klopfen (敲门) = an die Tür klopfen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "an/klopfen (敲门) = an die Tür klopfen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p52",
+      "german": "an/klopfen",
+      "zh": "中的 an 是可分前缀，an die Tür klopfen 中的 an 是介词",
+      "sentenceDe": "an/klopfen",
+      "sentenceZh": "中的 an 是可分前缀，an die Tür klopfen 中的 an 是介词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p53",
+      "german": "Schloss an der Tür",
+      "zh": "门锁",
+      "sentenceDe": "Schloss an der Tür",
+      "sentenceZh": "门锁",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p54",
+      "german": "heizen",
+      "zh": "供暖，暖气 In manchen Ländern heizt man nie. Es muss in diesen Ländern sehr warm sein. 在有些国家从来不需要供暖。在这些国家一定是非常温暖。",
+      "sentenceDe": "heizen",
+      "sentenceZh": "供暖，暖气 In manchen Ländern heizt man nie. Es muss in diesen Ländern sehr warm sein. 在有些国家从来不需要供暖。在这些国家一定是非常温暖。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p55",
+      "german": "schief",
+      "zh": "歪的，斜的 Das Bild hängt schief an der Wand. 这幅画在墙上没有挂正，是歪的。",
+      "sentenceDe": "schief",
+      "sentenceZh": "歪的，斜的 Das Bild hängt schief an der Wand. 这幅画在墙上没有挂正，是歪的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p56",
+      "german": "etwas geht schief",
+      "zh": "某事砸了 Die Prüfung ist schief gegangen. 考试真的算是考砸了。",
+      "sentenceDe": "etwas geht schief",
+      "sentenceZh": "某事砸了 Die Prüfung ist schief gegangen. 考试真的算是考砸了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p57",
+      "german": "zusammen/fassen",
+      "zh": "总结、归纳",
+      "sentenceDe": "zusammen/fassen",
+      "sentenceZh": "总结、归纳",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p58",
+      "german": "aus/sterben",
+      "zh": "灭绝；消逝 So wie manche Tierarten sterben auch die Großfamilien aus. 就和有些物种一样，大家庭也渐渐地消融了。",
+      "sentenceDe": "aus/sterben",
+      "sentenceZh": "灭绝；消逝 So wie manche Tierarten sterben auch die Großfamilien aus. 就和有些物种一样，大家庭也渐渐地消融了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p59",
+      "german": "sterben",
+      "zh": "死去",
+      "sentenceDe": "sterben",
+      "sentenceZh": "死去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p60",
+      "german": "aus",
+      "zh": "完、尽",
+      "sentenceDe": "aus",
+      "sentenceZh": "完、尽",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p61",
+      "german": "starb aus, ist ausgestorben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "starb aus, ist ausgestorben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p62",
+      "german": "kaum = fast nicht",
+      "zh": "几乎没有",
+      "sentenceDe": "kaum = fast nicht",
+      "sentenceZh": "几乎没有",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p63",
+      "german": "Mehr Generationen leben in einem Haus.",
+      "zh": "几代人生活在一幢房子里。",
+      "sentenceDe": "Mehr Generationen leben in einem Haus.",
+      "sentenceZh": "几代人生活在一幢房子里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p64",
+      "german": "der/die allein Erziehende, -n",
+      "zh": "单亲家长",
+      "sentenceDe": "der/die allein Erziehende, -n",
+      "sentenceZh": "单亲家长",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p65",
+      "german": "erziehen",
+      "zh": "教育",
+      "sentenceDe": "erziehen",
+      "sentenceZh": "教育",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p66",
+      "german": "allein",
+      "zh": "独自",
+      "sentenceDe": "allein",
+      "sentenceZh": "独自",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p67",
+      "german": "zusammen/leben",
+      "zh": "共同生活 Können heute mehrere Generationen noch unter einem Dach zusammenleben? 当今社会不同年代的人们还可以在同一屋檐下共同生活吗？",
+      "sentenceDe": "zusammen/leben",
+      "sentenceZh": "共同生活 Können heute mehrere Generationen noch unter einem Dach zusammenleben? 当今社会不同年代的人们还可以在同一屋檐下共同生活吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p68",
+      "german": "die eigenen vier Wände",
+      "zh": "自己的房间 Die Bewohner leben in ihren eigenen vier Wänden, aber sie helfen sich oft gegenseitig aus. 居民虽然住在自己的房间里，但是彼此却互相帮助。",
+      "sentenceDe": "die eigenen vier Wände",
+      "sentenceZh": "自己的房间 Die Bewohner leben in ihren eigenen vier Wänden, aber sie helfen sich oft gegenseitig aus. 居民虽然住在自己的房间里，但是彼此却互相帮助。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p69",
+      "german": "aus/helfen",
+      "zh": "帮忙，救助 Können Sie mir mit einer Briefmarke aushelfen? 你是不是有张邮票可以借给我用下？",
+      "sentenceDe": "aus/helfen",
+      "sentenceZh": "帮忙，救助 Können Sie mir mit einer Briefmarke aushelfen? 你是不是有张邮票可以借给我用下？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p70",
+      "german": "aus/helfen vs. helfen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "aus/helfen vs. helfen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p71",
+      "german": "helfen (普通的)",
+      "zh": "帮助",
+      "sentenceDe": "helfen (普通的)",
+      "sentenceZh": "帮助",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p72",
+      "german": "aus/helfen",
+      "zh": "某人想要一样东西或者借一样东西的时候，予以提供",
+      "sentenceDe": "aus/helfen",
+      "sentenceZh": "某人想要一样东西或者借一样东西的时候，予以提供",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p73",
+      "german": "helfen",
+      "zh": "和 aus/helfen 都是不及物 + 第三格宾语",
+      "sentenceDe": "helfen",
+      "sentenceZh": "和 aus/helfen 都是不及物 + 第三格宾语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p74",
+      "german": "anonym = ohne den Namen",
+      "zh": "没有名字的",
+      "sentenceDe": "anonym = ohne den Namen",
+      "sentenceZh": "没有名字的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p75",
+      "german": "entgegen/wirken",
+      "zh": "抵制，抵抗 Das Wohnprojekt möchte dieser Anonymisierung entgegenwirken. 这个居住规划想要对抗越来越多的人与人之间的冷漠。",
+      "sentenceDe": "entgegen/wirken",
+      "sentenceZh": "抵制，抵抗 Das Wohnprojekt möchte dieser Anonymisierung entgegenwirken. 这个居住规划想要对抗越来越多的人与人之间的冷漠。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p76",
+      "german": "entgegen",
+      "zh": "跟别人对着干",
+      "sentenceDe": "entgegen",
+      "sentenceZh": "跟别人对着干",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p77",
+      "german": "wirken",
+      "zh": "发挥作用",
+      "sentenceDe": "wirken",
+      "sentenceZh": "发挥作用",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-3-p78",
+      "german": "entgegen/wirken",
+      "zh": "不及物动词 + 三格宾语",
+      "sentenceDe": "entgegen/wirken",
+      "sentenceZh": "不及物动词 + 三格宾语",
+      "pos": "phrase"
+    }
+  ]
+}

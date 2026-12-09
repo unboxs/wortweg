@@ -1,0 +1,342 @@
+{
+  "lessonId": "a1-l3-4",
+  "unitId": "pd-a1-l3-4",
+  "items": [
+    {
+      "id": "pd-a1-l3-4-v1",
+      "german": "das Formular",
+      "zh": "表格",
+      "sentenceDe": "das Formular",
+      "sentenceZh": "表格",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v2",
+      "german": "die Produktion",
+      "zh": "(此处为)产品",
+      "sentenceDe": "die Produktion",
+      "sentenceZh": "(此处为)产品",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v3",
+      "german": "der Druckbuchstabe",
+      "zh": "印刷体字母",
+      "sentenceDe": "der Druckbuchstabe",
+      "sentenceZh": "印刷体字母",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v4",
+      "german": "die Postleitzahl",
+      "zh": "邮政编码",
+      "sentenceDe": "die Postleitzahl",
+      "sentenceZh": "邮政编码",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v5",
+      "german": "der Film",
+      "zh": "电影",
+      "sentenceDe": "der Film",
+      "sentenceZh": "电影",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v6",
+      "german": "der Ehemann",
+      "zh": "丈夫",
+      "sentenceDe": "der Ehemann",
+      "sentenceZh": "丈夫",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v7",
+      "german": "die Ehefrau",
+      "zh": "妻子",
+      "sentenceDe": "die Ehefrau",
+      "sentenceZh": "妻子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v8",
+      "german": "der Partner",
+      "zh": "男搭档，男伴侣",
+      "sentenceDe": "der Partner",
+      "sentenceZh": "男搭档，男伴侣",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v9",
+      "german": "die Partnerin",
+      "zh": "女搭档，女伴侣",
+      "sentenceDe": "die Partnerin",
+      "sentenceZh": "女搭档，女伴侣",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v10",
+      "german": "der Schüler",
+      "zh": "中小学生",
+      "sentenceDe": "der Schüler",
+      "sentenceZh": "中小学生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v11",
+      "german": "die Schülerin",
+      "zh": "中小女学生",
+      "sentenceDe": "die Schülerin",
+      "sentenceZh": "中小女学生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v12",
+      "german": "der Student",
+      "zh": "大学生",
+      "sentenceDe": "der Student",
+      "sentenceZh": "大学生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v13",
+      "german": "die Studentin",
+      "zh": "大学女生",
+      "sentenceDe": "die Studentin",
+      "sentenceZh": "大学女生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v14",
+      "german": "die Ehe",
+      "zh": "婚姻",
+      "sentenceDe": "die Ehe",
+      "sentenceZh": "婚姻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v15",
+      "german": "der Produzent",
+      "zh": "制片人",
+      "sentenceDe": "der Produzent",
+      "sentenceZh": "制片人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v16",
+      "german": "die Produktion",
+      "zh": "生产 (指过程)",
+      "sentenceDe": "die Produktion",
+      "sentenceZh": "生产 (指过程)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v17",
+      "german": "die Assistentin",
+      "zh": "女助手",
+      "sentenceDe": "die Assistentin",
+      "sentenceZh": "女助手",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v18",
+      "german": "der Assistent",
+      "zh": "男助手",
+      "sentenceDe": "der Assistent",
+      "sentenceZh": "男助手",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-v19",
+      "german": "die Eltern",
+      "zh": "父母",
+      "sentenceDe": "die Eltern",
+      "sentenceZh": "父母",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-4-p1",
+      "german": "aus/füllen",
+      "zh": "填写 Bitte füllen Sie das Formular aus. 请您填写这个表格。",
+      "sentenceDe": "aus/füllen",
+      "sentenceZh": "填写 Bitte füllen Sie das Formular aus. 请您填写这个表格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p2",
+      "german": "füllen",
+      "zh": "把...填满；aus 完结",
+      "sentenceDe": "füllen",
+      "sentenceZh": "把...填满；aus 完结",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p3",
+      "german": "buchstabieren",
+      "zh": "拼写；Buchstabe 字母；drucken 印刷",
+      "sentenceDe": "buchstabieren",
+      "sentenceZh": "拼写；Buchstabe 字母；drucken 印刷",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p4",
+      "german": "Post",
+      "zh": "邮件；leit -> leiten 领导，引导；Zahl 数字",
+      "sentenceDe": "Post",
+      "sentenceZh": "邮件；leit -> leiten 领导，引导；Zahl 数字",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p5",
+      "german": "Wie ist Ihr Name?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie ist Ihr Name?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p6",
+      "german": "Wie ist Ihre Adresse/Telefonnummer?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie ist Ihre Adresse/Telefonnummer?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p7",
+      "german": "geschieden",
+      "zh": "离婚的 Er ist nicht mehr verheiratet, es ist geschieden.",
+      "sentenceDe": "geschieden",
+      "sentenceZh": "离婚的 Er ist nicht mehr verheiratet, es ist geschieden.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p8",
+      "german": "nicht mehr = no longer (En)",
+      "zh": "不再",
+      "sentenceDe": "nicht mehr = no longer (En)",
+      "sentenceZh": "不再",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p9",
+      "german": "Ich sehe gern Filme = Ich gehe gern ins Kino",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich sehe gern Filme = Ich gehe gern ins Kino",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p10",
+      "german": "Er und sie",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er und sie",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p11",
+      "german": "Schüler",
+      "zh": "和 Student 的区别：Student 只能指大学生；Schüler 指中小学生",
+      "sentenceDe": "Schüler",
+      "sentenceZh": "和 Student 的区别：Student 只能指大学生；Schüler 指中小学生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p12",
+      "german": "statt/finden",
+      "zh": "举行 Heute findet das Casting für \"Meine Familie und ich\" statt. 今天会举行 \"我和我家\" 海选活动。",
+      "sentenceDe": "statt/finden",
+      "sentenceZh": "举行 Heute findet das Casting für \"Meine Familie und ich\" statt. 今天会举行 \"我和我家\" 海选活动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p13",
+      "german": "da sein",
+      "zh": "在 Frau Schnell ist noch nicht da. Schnell 女士还没有到。",
+      "sentenceDe": "da sein",
+      "sentenceZh": "在 Frau Schnell ist noch nicht da. Schnell 女士还没有到。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p14",
+      "german": "Wir sind da.",
+      "zh": "我们已经到了。",
+      "sentenceDe": "Wir sind da.",
+      "sentenceZh": "我们已经到了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p15",
+      "german": "Ich bin für dich immer da.",
+      "zh": "我总是在你身边的。",
+      "sentenceDe": "Ich bin für dich immer da.",
+      "sentenceZh": "我总是在你身边的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p16",
+      "german": "wann",
+      "zh": "何时 Wann kommt sie? Um 10 Uhr. 她什么时候来？10点钟来。",
+      "sentenceDe": "wann",
+      "sentenceZh": "何时 Wann kommt sie? Um 10 Uhr. 她什么时候来？10点钟来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p17",
+      "german": "Wann lernst du Deutsch?",
+      "zh": "你什么时候学德语？",
+      "sentenceDe": "Wann lernst du Deutsch?",
+      "sentenceZh": "你什么时候学德语？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p18",
+      "german": "an/fangen",
+      "zh": "开始 Das Casting fängt um 10 Unr an. 海选10点钟开始。",
+      "sentenceDe": "an/fangen",
+      "sentenceZh": "开始 Das Casting fängt um 10 Unr an. 海选10点钟开始。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p19",
+      "german": "er fängt an (an/fangen",
+      "zh": "第三人称变音)",
+      "sentenceDe": "er fängt an (an/fangen",
+      "sentenceZh": "第三人称变音)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p20",
+      "german": "Der Deutschunterricht fängt an.",
+      "zh": "德语课开始了。",
+      "sentenceDe": "Der Deutschunterricht fängt an.",
+      "sentenceZh": "德语课开始了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p21",
+      "german": "Wann fängt der Film an?",
+      "zh": "电影什么时候开始呢？",
+      "sentenceDe": "Wann fängt der Film an?",
+      "sentenceZh": "电影什么时候开始呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p22",
+      "german": "in die Schule genen",
+      "zh": "上学 Beate und Stefan gehen gern in die Schule. Beate 和 Stefan 很喜欢去学校上学。",
+      "sentenceDe": "in die Schule genen",
+      "sentenceZh": "上学 Beate und Stefan gehen gern in die Schule. Beate 和 Stefan 很喜欢去学校上学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-4-p23",
+      "german": "Eltern",
+      "zh": "这个单词只有复数形式，谓语动词用复数形式。",
+      "sentenceDe": "Eltern",
+      "sentenceZh": "这个单词只有复数形式，谓语动词用复数形式。",
+      "pos": "phrase"
+    }
+  ]
+}

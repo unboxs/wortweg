@@ -1,0 +1,446 @@
+{
+  "lessonId": "a1-l1-4",
+  "unitId": "pd-a1-l1-4",
+  "items": [
+    {
+      "id": "pd-a1-l1-4-p1",
+      "german": "Wo wohnen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo wohnen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p2",
+      "german": "Wo lernen Sie Deutsch?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo lernen Sie Deutsch?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p3",
+      "german": "Wo sprechen viele Menschen Deutsch?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo sprechen viele Menschen Deutsch?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p4",
+      "german": "Wo liegt Deutschland?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo liegt Deutschland?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p5",
+      "german": "Wo ist die Schweiz?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo ist die Schweiz?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p6",
+      "german": "Wo liegt Deutschland?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo liegt Deutschland?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p7",
+      "german": "Deutschland liegt in Europa. / In Europa.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Deutschland liegt in Europa. / In Europa.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p8",
+      "german": "Wo liegt Berlin?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo liegt Berlin?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p9",
+      "german": "Berlin liegt in Deutschland. / In Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Berlin liegt in Deutschland. / In Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p10",
+      "german": "Liegt Deutschland in Europa?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Liegt Deutschland in Europa?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p11",
+      "german": "Liegt China in Europa?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Liegt China in Europa?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p12",
+      "german": "Liegt Deutschland in Europa?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Liegt Deutschland in Europa?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p13",
+      "german": "Ja, (Deutschland liegt) in Europa.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, (Deutschland liegt) in Europa.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p14",
+      "german": "Liegt China in Europa?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Liegt China in Europa?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p15",
+      "german": "Nein, (China liegt) in Asien.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nein, (China liegt) in Asien.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p16",
+      "german": "Woher kommen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p17",
+      "german": "Woher kommen die Produkte?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommen die Produkte?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p18",
+      "german": "Woher kommt das Bier?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommt das Bier?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p19",
+      "german": "Woher kommt der Computer?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommt der Computer?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p20",
+      "german": "Woher kommen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p21",
+      "german": "Ich komme aus China. / Aus China.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich komme aus China. / Aus China.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p22",
+      "german": "Woher kommen die Produkte?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommen die Produkte?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p23",
+      "german": "Die Produkte kommen aus China. / Aus China.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Produkte kommen aus China. / Aus China.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p24",
+      "german": "Kommen die Produkte aus Deutschland?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kommen die Produkte aus Deutschland?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p25",
+      "german": "Ja, (die Produkte kommen) aus Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, (die Produkte kommen) aus Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p26",
+      "german": "Kommen die Produkte auch aus Deutschland?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kommen die Produkte auch aus Deutschland?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p27",
+      "german": "Nein, (die Produkte kommen) aus China.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nein, (die Produkte kommen) aus China.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-v1",
+      "german": "nach",
+      "zh": "去",
+      "sentenceDe": "nach",
+      "sentenceZh": "去",
+      "pos": "präp"
+    },
+    {
+      "id": "pd-a1-l1-4-v2",
+      "german": "vielleicht",
+      "zh": "也许",
+      "sentenceDe": "vielleicht",
+      "sentenceZh": "也许",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a1-l1-4-p28",
+      "german": "Osten",
+      "zh": "东",
+      "sentenceDe": "Osten",
+      "sentenceZh": "东",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p29",
+      "german": "Süden",
+      "zh": "南",
+      "sentenceDe": "Süden",
+      "sentenceZh": "南",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p30",
+      "german": "Westen",
+      "zh": "西",
+      "sentenceDe": "Westen",
+      "sentenceZh": "西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p31",
+      "german": "Norden",
+      "zh": "北",
+      "sentenceDe": "Norden",
+      "sentenceZh": "北",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p32",
+      "german": "jeden Tag",
+      "zh": "每天",
+      "sentenceDe": "jeden Tag",
+      "sentenceZh": "每天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p33",
+      "german": "Jeden Tag lerne ich Deutsch.",
+      "zh": "我每天都学德语",
+      "sentenceDe": "Jeden Tag lerne ich Deutsch.",
+      "sentenceZh": "我每天都学德语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p34",
+      "german": "jeden Tag",
+      "zh": "是词组，是一个成分，占一位，所以不违反陈述句中动词在第二位的原则。这句话等价为：Ich lerne jeden Tag Deutsch.",
+      "sentenceDe": "jeden Tag",
+      "sentenceZh": "是词组，是一个成分，占一位，所以不违反陈述句中动词在第二位的原则。这句话等价为：Ich lerne jeden Tag Deutsch.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p35",
+      "german": "wohin",
+      "zh": "去哪里",
+      "sentenceDe": "wohin",
+      "sentenceZh": "去哪里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p36",
+      "german": "vielleicht",
+      "zh": "可能性比较低，只有20%~30%左右，用时需注意。",
+      "sentenceDe": "vielleicht",
+      "sentenceZh": "可能性比较低，只有20%~30%左右，用时需注意。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p37",
+      "german": "Ich wohne in Shanghai. Wo wohnen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich wohne in Shanghai. Wo wohnen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p38",
+      "german": "in Shanghai",
+      "zh": "是静态的地点状语，就是说话人的地方，提问用静态的疑问词 wo, 在哪里。",
+      "sentenceDe": "in Shanghai",
+      "sentenceZh": "是静态的地点状语，就是说话人的地方，提问用静态的疑问词 wo, 在哪里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p39",
+      "german": "Der Tee kommt aus China. Woher kommt der Tee?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Tee kommt aus China. Woher kommt der Tee?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p40",
+      "german": "aus China",
+      "zh": "是动态的地点状语，来到说话人的方向，提问用动态的疑问词 woher, 从哪儿来。",
+      "sentenceDe": "aus China",
+      "sentenceZh": "是动态的地点状语，来到说话人的方向，提问用动态的疑问词 woher, 从哪儿来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p41",
+      "german": "Der Zug fährt nach Hangzhou. Wohin fährt der Zug?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Zug fährt nach Hangzhou. Wohin fährt der Zug?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p42",
+      "german": "nach Hangzhou",
+      "zh": "是动态的地点状语，是离开说话人的方向，提问用动态疑问词 wohin, 往哪儿去。",
+      "sentenceDe": "nach Hangzhou",
+      "sentenceZh": "是动态的地点状语，是离开说话人的方向，提问用动态疑问词 wohin, 往哪儿去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p43",
+      "german": "Wohin fahren Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wohin fahren Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p44",
+      "german": "Ich fahre nach Berlin./ Nach Berlin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich fahre nach Berlin./ Nach Berlin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p45",
+      "german": "Wohin gehst du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wohin gehst du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p46",
+      "german": "Ich gehe nach Norden. / Nach Norden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich gehe nach Norden. / Nach Norden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p47",
+      "german": "Woher kommen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p48",
+      "german": "Aus Deutschland. / Aus der Schweiz.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aus Deutschland. / Aus der Schweiz.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p49",
+      "german": "Wo wohnen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo wohnen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p50",
+      "german": "In Deutschland. / In der Schweiz.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In Deutschland. / In der Schweiz.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p51",
+      "german": "Wohin fahren Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wohin fahren Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p52",
+      "german": "Nach Deutschland. / In die Schweiz.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nach Deutschland. / In die Schweiz.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-4-p53",
+      "german": "Aus der Schweiz",
+      "zh": "中的 der 是原本阴性 die 的第三格",
+      "sentenceDe": "Aus der Schweiz",
+      "sentenceZh": "中的 der 是原本阴性 die 的第三格",
+      "pos": "phrase"
+    }
+  ]
+}

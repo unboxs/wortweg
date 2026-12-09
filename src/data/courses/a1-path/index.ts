@@ -7,29 +7,8 @@ import type {
   ListenPiece,
   ListenQuestion,
 } from '../types'
-import courseMeta from './course.json'
-import unitPdA1L11 from './units/pd-a1-l1-1.json'
-import unitPdA1L12 from './units/pd-a1-l1-2.json'
-import unitPdA1L13 from './units/pd-a1-l1-3.json'
-import unitPdA1L14 from './units/pd-a1-l1-4.json'
-import unitPdA1L15 from './units/pd-a1-l1-5.json'
-import unitPdA1L16 from './units/pd-a1-l1-6.json'
-import unitPdA1L17 from './units/pd-a1-l1-7.json'
-import unitPdA1L18 from './units/pd-a1-l1-8.json'
-import unitPdA1L21 from './units/pd-a1-l2-1.json'
-import unitPdA1L22 from './units/pd-a1-l2-2.json'
-import unitPdA1L23 from './units/pd-a1-l2-3.json'
-import unitPdA1L24 from './units/pd-a1-l2-4.json'
-import unitPdA1L25 from './units/pd-a1-l2-5.json'
-import unitPdA1L26 from './units/pd-a1-l2-6.json'
-import unitPdA1L31 from './units/pd-a1-l3-1.json'
-import unitPdA1L32 from './units/pd-a1-l3-2.json'
-import unitPdA1L33 from './units/pd-a1-l3-3.json'
-import unitPdA1L34 from './units/pd-a1-l3-4.json'
-import unitPdA1L35 from './units/pd-a1-l3-5.json'
-import unitPdA1L36 from './units/pd-a1-l3-6.json'
-import unitPdA1L37 from './units/pd-a1-l3-7.json'
-import unitPdA1L38 from './units/pd-a1-l3-8.json'
+import courseMeta from './generated/course-meta.json'
+import passwortUnits from './generated/passwort-units.json'
 import unitA101 from './units/a1-01-greetings.json'
 import unitA102 from './units/a1-02-courtesy.json'
 import unitA103 from './units/a1-03-pronouns.json'
@@ -56,29 +35,7 @@ import unitSceneSupermarket from './units/a1-scene-supermarket.json'
 import unitSceneRestaurant from './units/a1-scene-restaurant.json'
 import unitPracticeReview from './units/a1-practice-review.json'
 
-const UNIT_FILES: CourseUnit[] = [
-  unitPdA1L11 as CourseUnit,
-  unitPdA1L12 as CourseUnit,
-  unitPdA1L13 as CourseUnit,
-  unitPdA1L14 as CourseUnit,
-  unitPdA1L15 as CourseUnit,
-  unitPdA1L16 as CourseUnit,
-  unitPdA1L17 as CourseUnit,
-  unitPdA1L18 as CourseUnit,
-  unitPdA1L21 as CourseUnit,
-  unitPdA1L22 as CourseUnit,
-  unitPdA1L23 as CourseUnit,
-  unitPdA1L24 as CourseUnit,
-  unitPdA1L25 as CourseUnit,
-  unitPdA1L26 as CourseUnit,
-  unitPdA1L31 as CourseUnit,
-  unitPdA1L32 as CourseUnit,
-  unitPdA1L33 as CourseUnit,
-  unitPdA1L34 as CourseUnit,
-  unitPdA1L35 as CourseUnit,
-  unitPdA1L36 as CourseUnit,
-  unitPdA1L37 as CourseUnit,
-  unitPdA1L38 as CourseUnit,
+const EXTRA_UNIT_FILES: CourseUnit[] = [
   unitA101 as CourseUnit,
   unitA102 as CourseUnit,
   unitA103 as CourseUnit,
@@ -105,6 +62,9 @@ const UNIT_FILES: CourseUnit[] = [
   unitSceneRestaurant as CourseUnit,
   unitPracticeReview as CourseUnit,
 ]
+
+const PASSWORT_UNITS = passwortUnits as CourseUnit[]
+const UNIT_FILES: CourseUnit[] = [...PASSWORT_UNITS, ...EXTRA_UNIT_FILES]
 
 const SCENE_IDS = new Set([
   'greeting',
@@ -133,17 +93,25 @@ function assertItem(item: CourseItem, unitId: string) {
 
 function assertUnit(unit: CourseUnit, expectedId: string, order: number) {
   if (unit.id !== expectedId) throw new Error(`单元 id 不匹配：期望 ${expectedId}，实际 ${unit.id}`)
-  if (unit.order !== order) throw new Error(`单元顺序不匹配：${unit.id}`)
+  if (unit.order !== order) throw new Error(`单元顺序不匹配：${unit.id}（order ${unit.order} vs ${order}）`)
   if (!unit.title || !unit.hook || !unit.tip || !unit.recap) {
     throw new Error(`单元文案不完整：${unit.id}`)
   }
   if (!KINDS.has(unit.kind)) throw new Error(`未知 kind：${unit.id}/${unit.kind}`)
   if (unit.kind === 'words') {
+    const remote = Boolean(unit.practiceRemote && unit.noteLessonId)
     const n = unit.items?.length ?? 0
-    if (!Array.isArray(unit.items) || n < 6 || n > 20) {
-      throw new Error(`词课词条数量须为 6–20：${unit.id}（${n}）`)
+    if (remote) {
+      // 练习词条运行时加载；本地可为空
+      if (unit.items) {
+        for (const item of unit.items) assertItem(item, unit.id)
+      }
+    } else {
+      if (!Array.isArray(unit.items) || n < 6 || n > 20) {
+        throw new Error(`词课词条数量须为 6–20：${unit.id}（${n}）`)
+      }
+      for (const item of unit.items) assertItem(item, unit.id)
     }
-    for (const item of unit.items) assertItem(item, unit.id)
   } else if (unit.kind === 'scene') {
     if (!unit.sceneId || !SCENE_IDS.has(unit.sceneId)) {
       throw new Error(`场景课 sceneId 无效：${unit.id}`)
@@ -153,17 +121,22 @@ function assertUnit(unit: CourseUnit, expectedId: string, order: number) {
 
 export const A1_COURSE: Course = courseMeta as Course
 
-if (A1_COURSE.id !== 'a1-path' || A1_COURSE.title !== 'A1 走遍德国') {
+if (A1_COURSE.id !== 'a1-path' || A1_COURSE.title !== '走遍德国') {
   throw new Error('课程元数据被改动')
 }
-if (A1_COURSE.units.length !== 47) {
-  throw new Error('A1 课程单元数量必须为 47')
+if (A1_COURSE.units.length !== 209) {
+  throw new Error(`走遍德国课程单元数量必须为 209，实际 ${A1_COURSE.units.length}`)
 }
-if (!A1_COURSE.units.includes('pd-a1-l1-3') || !A1_COURSE.units.includes('a1-01-greetings')) {
-  throw new Error('A1 路径须含走遍德国 pd-a1-* 脊梁，并挂回生活主题词 a1-01-greetings…a1-12')
+if (
+  !A1_COURSE.units.includes('pd-a1-l1-3') ||
+  !A1_COURSE.units.includes('pd-a2-l11-1') ||
+  !A1_COURSE.units.includes('pd-b1-l21-1') ||
+  !A1_COURSE.units.includes('a1-01-greetings')
+) {
+  throw new Error('课程须含走遍德国 pd-* 脊梁（含 A2/B1）并挂回生活主题词')
 }
 if (!A1_COURSE.units.includes('a1-practice-translate')) {
-  throw new Error('A1 基本功须含翻译节点 a1-practice-translate')
+  throw new Error('基本功须含翻译节点 a1-practice-translate')
 }
 
 const byId = new Map<string, CourseUnit>()
@@ -171,8 +144,12 @@ for (let i = 0; i < A1_COURSE.units.length; i++) {
   const id = A1_COURSE.units[i]
   const unit = UNIT_FILES.find((u) => u.id === id)
   if (!unit) throw new Error(`缺少单元文件：${id}`)
-  assertUnit(unit, id, i + 1)
-  byId.set(id, unit)
+  // Extra units keep their own order field from JSON; rewrite to path order.
+  const normalized: CourseUnit = unit.id.startsWith('pd-')
+    ? unit
+    : { ...unit, order: i + 1 }
+  assertUnit(normalized, id, i + 1)
+  byId.set(id, normalized)
 }
 
 export const A1_UNITS: CourseUnit[] = A1_COURSE.units.map((id) => byId.get(id)!)

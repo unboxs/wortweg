@@ -1,0 +1,342 @@
+{
+  "lessonId": "a2-l11-5",
+  "unitId": "pd-a2-l11-5",
+  "items": [
+    {
+      "id": "pd-a2-l11-5-p1",
+      "german": "Die Wirschows sind Dauercamper. Was ist das? Viele Familien in Deutschland haben einen großen Wohnwagen mit Vorzelt. Er steht das ganze Jahr auf einem Campingplatz.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Wirschows sind Dauercamper. Was ist das? Viele Familien in Deutschland haben einen großen Wohnwagen mit Vorzelt. Er steht das ganze Jahr auf einem Campingplatz.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p2",
+      "german": "Dauercamper",
+      "zh": "经常野营的人",
+      "sentenceDe": "Dauercamper",
+      "sentenceZh": "经常野营的人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p3",
+      "german": "Vorzelt",
+      "zh": "房车前面的遮挡棚",
+      "sentenceDe": "Vorzelt",
+      "sentenceZh": "房车前面的遮挡棚",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p4",
+      "german": "er = Wohnwagen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er = Wohnwagen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p5",
+      "german": "das ganze Jahr (lang)",
+      "zh": "名词第四格直接作时间状语",
+      "sentenceDe": "das ganze Jahr (lang)",
+      "sentenceZh": "名词第四格直接作时间状语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p6",
+      "german": "So kann die Familie ihre Ferien und Wochenenden auf dem Land im Grünen verbringen und braucht kein Hotel.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "So kann die Familie ihre Ferien und Wochenenden auf dem Land im Grünen verbringen und braucht kein Hotel.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p7",
+      "german": "verbringen vt.",
+      "zh": "度过（Uhrlaub 假期，Ferien 假期，die Zeit 时间）",
+      "sentenceDe": "verbringen vt.",
+      "sentenceZh": "度过（Uhrlaub 假期，Ferien 假期，die Zeit 时间）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p8",
+      "german": "Ich verbringe die Zeit mit Lesen / Deutschlernen.",
+      "zh": "我看书 / 学德语来打发时间。",
+      "sentenceDe": "Ich verbringe die Zeit mit Lesen / Deutschlernen.",
+      "sentenceZh": "我看书 / 学德语来打发时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p9",
+      "german": "auf dem Land",
+      "zh": "在乡下",
+      "sentenceDe": "auf dem Land",
+      "sentenceZh": "在乡下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p10",
+      "german": "im Grünen",
+      "zh": "在野外",
+      "sentenceDe": "im Grünen",
+      "sentenceZh": "在野外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p11",
+      "german": "Oft haben Dauerwohnwagen auch einen kleinen Garten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Oft haben Dauerwohnwagen auch einen kleinen Garten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p12",
+      "german": "Dauerwohnwagen",
+      "zh": "一直停在野营公园的房车",
+      "sentenceDe": "Dauerwohnwagen",
+      "sentenceZh": "一直停在野营公园的房车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p13",
+      "german": "Legt mal das Gepäck in den Wohnwagen. (mit Maik und Nadine)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Legt mal das Gepäck in den Wohnwagen. (mit Maik und Nadine)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p14",
+      "german": "Mach doch mal den Sonnenschirm auf. (mit Maik)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mach doch mal den Sonnenschirm auf. (mit Maik)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p15",
+      "german": "Gieß mal die Blumen. (mit Maik)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Gieß mal die Blumen. (mit Maik)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p16",
+      "german": "Stellt bitte die Liegestühle auf. (mit Maik und Nadine)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Stellt bitte die Liegestühle auf. (mit Maik und Nadine)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p17",
+      "german": "Seid bitte nicht so laut. (mit Maik und Nadine)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Seid bitte nicht so laut. (mit Maik und Nadine)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p18",
+      "german": "Ihr seid so laut.",
+      "zh": "调整后",
+      "sentenceDe": "Ihr seid so laut.",
+      "sentenceZh": "调整后",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p19",
+      "german": "Hol bitte den Grill raus. (mit Maik)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hol bitte den Grill raus. (mit Maik)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p20",
+      "german": "Lies nicht schon wieder Comic-Hefte. (mit Maik)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Lies nicht schon wieder Comic-Hefte. (mit Maik)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p21",
+      "german": "Hängt doch die Regenjacken ins Vorzelt. (mit Maik und Nadine)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hängt doch die Regenjacken ins Vorzelt. (mit Maik und Nadine)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p22",
+      "german": "machst / Mach das.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "machst / Mach das.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p23",
+      "german": "macht / Macht das.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "macht / Macht das.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p24",
+      "german": "spielst mit / Spiel mit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "spielst mit / Spiel mit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p25",
+      "german": "spielt mit / Spielt mit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "spielt mit / Spielt mit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p26",
+      "german": "fährst / Fahr kein Auto mehr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "fährst / Fahr kein Auto mehr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p27",
+      "german": "fahrt / Fahrt kein Auto mehr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "fahrt / Fahrt kein Auto mehr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p28",
+      "german": "nimmst / Nimm ein Glas Wasser.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "nimmst / Nimm ein Glas Wasser.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p29",
+      "german": "nehmt / Nehmt ein Glas Wasser.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "nehmt / Nehmt ein Glas Wasser.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p30",
+      "german": "siehst mit / Sieh mal her.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "siehst mit / Sieh mal her.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p31",
+      "german": "seht mit / Seht nicht so viel fern.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "seht mit / Seht nicht so viel fern.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p32",
+      "german": "arbeitest / Arbeite fleißig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "arbeitest / Arbeite fleißig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p33",
+      "german": "arbeitet / Arbeitet fleißig!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "arbeitet / Arbeitet fleißig!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p34",
+      "german": "lächelst / Lächle bitte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "lächelst / Lächle bitte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p35",
+      "german": "lächelt / Lächelt bitte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "lächelt / Lächelt bitte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p36",
+      "german": "hast / Hab keine Angst.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "hast / Hab keine Angst.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p37",
+      "german": "habt / Habt keine Angst.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "habt / Habt keine Angst.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p38",
+      "german": "haben / Haben Sie keine Angst.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "haben / Haben Sie keine Angst.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p39",
+      "german": "bist / Sei nicht so laut.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "bist / Sei nicht so laut.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p40",
+      "german": "seid / Seid leise bitte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "seid / Seid leise bitte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p41",
+      "german": "sind / Seien Sie leise bitte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sind / Seien Sie leise bitte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-5-p42",
+      "german": "bitte, mal, doch mal, doch bitte mal",
+      "zh": "都是为了使语气更亲切，委婉。",
+      "sentenceDe": "bitte, mal, doch mal, doch bitte mal",
+      "sentenceZh": "都是为了使语气更亲切，委婉。",
+      "pos": "phrase"
+    }
+  ]
+}

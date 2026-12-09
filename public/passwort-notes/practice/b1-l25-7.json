@@ -1,0 +1,917 @@
+{
+  "lessonId": "b1-l25-7",
+  "unitId": "pd-b1-l25-7",
+  "items": [
+    {
+      "id": "pd-b1-l25-7-v1",
+      "german": "die Spalte",
+      "zh": "栏，直行",
+      "sentenceDe": "die Spalte",
+      "sentenceZh": "栏，直行",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v2",
+      "german": "der Urmensch",
+      "zh": "原始人",
+      "sentenceDe": "der Urmensch",
+      "sentenceZh": "原始人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v3",
+      "german": "das Geschmeide",
+      "zh": "首饰",
+      "sentenceDe": "das Geschmeide",
+      "sentenceZh": "首饰",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v4",
+      "german": "der Kamm",
+      "zh": "梳子",
+      "sentenceDe": "der Kamm",
+      "sentenceZh": "梳子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v5",
+      "german": "die Melodie",
+      "zh": "旋律",
+      "sentenceDe": "die Melodie",
+      "sentenceZh": "旋律",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v6",
+      "german": "das Weh",
+      "zh": "痛苦；疼痛",
+      "sentenceDe": "das Weh",
+      "sentenceZh": "痛苦；疼痛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v7",
+      "german": "das Felsenriff",
+      "zh": "(海边的悬崖) 礁石",
+      "sentenceDe": "das Felsenriff",
+      "sentenceZh": "(海边的悬崖) 礁石",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v8",
+      "german": "der Vortrag",
+      "zh": "报告",
+      "sentenceDe": "der Vortrag",
+      "sentenceZh": "报告",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v9",
+      "german": "das Bankgeheimnis",
+      "zh": "银行保密原则",
+      "sentenceDe": "das Bankgeheimnis",
+      "sentenceZh": "银行保密原则",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v10",
+      "german": "die Sauberkeit",
+      "zh": "干净，清洁",
+      "sentenceDe": "die Sauberkeit",
+      "sentenceZh": "干净，清洁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v11",
+      "german": "die Pünktlichkeit",
+      "zh": "准时，守时",
+      "sentenceDe": "die Pünktlichkeit",
+      "sentenceZh": "准时，守时",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v12",
+      "german": "der Punkt",
+      "zh": "整点",
+      "sentenceDe": "der Punkt",
+      "sentenceZh": "整点",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v13",
+      "german": "der Wert",
+      "zh": "价值",
+      "sentenceDe": "der Wert",
+      "sentenceZh": "价值",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v14",
+      "german": "der Sprecher",
+      "zh": "讲话者，朗读者",
+      "sentenceDe": "der Sprecher",
+      "sentenceZh": "讲话者，朗读者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v15",
+      "german": "das Nahrungsmittel",
+      "zh": "食品",
+      "sentenceDe": "das Nahrungsmittel",
+      "sentenceZh": "食品",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v16",
+      "german": "die Lebensmittel",
+      "zh": "食品",
+      "sentenceDe": "die Lebensmittel",
+      "sentenceZh": "食品",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v17",
+      "german": "die Rockgruppe",
+      "zh": "摇滚乐队",
+      "sentenceDe": "die Rockgruppe",
+      "sentenceZh": "摇滚乐队",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v18",
+      "german": "die Besteigung",
+      "zh": "攀登，登上",
+      "sentenceDe": "die Besteigung",
+      "sentenceZh": "攀登，登上",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v19",
+      "german": "steigen",
+      "zh": "攀登",
+      "sentenceDe": "steigen",
+      "sentenceZh": "攀登",
+      "pos": "vi"
+    },
+    {
+      "id": "pd-b1-l25-7-v20",
+      "german": "besteigen",
+      "zh": "攀登",
+      "sentenceDe": "besteigen",
+      "sentenceZh": "攀登",
+      "pos": "vt"
+    },
+    {
+      "id": "pd-b1-l25-7-v21",
+      "german": "die Bergrettung",
+      "zh": "山地营救",
+      "sentenceDe": "die Bergrettung",
+      "sentenceZh": "山地营救",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v22",
+      "german": "Feierabend machen",
+      "zh": "下班",
+      "sentenceDe": "Feierabend machen",
+      "sentenceZh": "下班"
+    },
+    {
+      "id": "pd-b1-l25-7-v23",
+      "german": "die Hörszene",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Hörszene",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-v24",
+      "german": "die Szene",
+      "zh": "情景",
+      "sentenceDe": "die Szene",
+      "sentenceZh": "情景",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-p1",
+      "german": "uralt",
+      "zh": "古老的 Dies ist ein Märchen aus uralten Zeiten. 这是来自于古老时代的一个童话故事。",
+      "sentenceDe": "uralt",
+      "sentenceZh": "古老的 Dies ist ein Märchen aus uralten Zeiten. 这是来自于古老时代的一个童话故事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p2",
+      "german": "Ur [前缀]",
+      "zh": "非常非常的老",
+      "sentenceDe": "Ur [前缀]",
+      "sentenceZh": "非常非常的老",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p3",
+      "german": "Urgroßeltern",
+      "zh": "曾祖父母",
+      "sentenceDe": "Urgroßeltern",
+      "sentenceZh": "曾祖父母",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p4",
+      "german": "dunkeln (天色)",
+      "zh": "变暗 (dunkel werden) Die Luft ist kühl und es dunkelt. 空气很凉爽，天色慢慢的暗了下来。",
+      "sentenceDe": "dunkeln (天色)",
+      "sentenceZh": "变暗 (dunkel werden) Die Luft ist kühl und es dunkelt. 空气很凉爽，天色慢慢的暗了下来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p5",
+      "german": "dunkeln = dunkel",
+      "zh": "(暗的，昏暗的) + n",
+      "sentenceDe": "dunkeln = dunkel",
+      "sentenceZh": "(暗的，昏暗的) + n",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p6",
+      "german": "[小贴士] dunkeln",
+      "zh": "的主语只能是形式主语 es.",
+      "sentenceDe": "[小贴士] dunkeln",
+      "sentenceZh": "的主语只能是形式主语 es.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p7",
+      "german": "funkeln",
+      "zh": "闪耀，闪烁 Der Gipfel des Berges funkelt im Abendsonnenschein. 山的山峰在暮光中闪烁。",
+      "sentenceDe": "funkeln",
+      "sentenceZh": "闪耀，闪烁 Der Gipfel des Berges funkelt im Abendsonnenschein. 山的山峰在暮光中闪烁。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p8",
+      "german": "Abendsonnenschein (暮光) = der Abend (晚上) + der Sonnenschein (阳光)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Abendsonnenschein (暮光) = der Abend (晚上) + der Sonnenschein (阳光)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p9",
+      "german": "Geschmeide",
+      "zh": "这一说法渐旧，现在我们一般用 der Schmuck。",
+      "sentenceDe": "Geschmeide",
+      "sentenceZh": "这一说法渐旧，现在我们一般用 der Schmuck。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p10",
+      "german": "blitzen",
+      "zh": "闪闪发光 Sie trägt ein goldenes Geschmeide, das in der Sonne blitzt. 她戴着金色的首饰，金色的首饰在太阳的照耀下闪闪发光。",
+      "sentenceDe": "blitzen",
+      "sentenceZh": "闪闪发光 Sie trägt ein goldenes Geschmeide, das in der Sonne blitzt. 她戴着金色的首饰，金色的首饰在太阳的照耀下闪闪发光。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p11",
+      "german": "Es blitzt.",
+      "zh": "天在闪电。",
+      "sentenceDe": "Es blitzt.",
+      "sentenceZh": "天在闪电。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p12",
+      "german": "kämmen",
+      "zh": "梳头",
+      "sentenceDe": "kämmen",
+      "sentenceZh": "梳头",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p13",
+      "german": "gewaltig",
+      "zh": "强大的 Dieses wundersame Lied hat eine gewaltige Kraft. 这首美丽的歌曲有着强大的力量。",
+      "sentenceDe": "gewaltig",
+      "sentenceZh": "强大的 Dieses wundersame Lied hat eine gewaltige Kraft. 这首美丽的歌曲有着强大的力量。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p14",
+      "german": "gewaltig = die Gewalt (暴力) + ig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "gewaltig = die Gewalt (暴力) + ig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p15",
+      "german": "etwas geht jdm. nicht aus dem Sinn",
+      "zh": "某人不能忘却某事 Das Lied geht mir nicht aus dem Sinn, wegen seiner schönen Melodei. 因为它优美的旋律，所以我无法忘怀这首歌曲。",
+      "sentenceDe": "etwas geht jdm. nicht aus dem Sinn",
+      "sentenceZh": "某人不能忘却某事 Das Lied geht mir nicht aus dem Sinn, wegen seiner schönen Melodei. 因为它优美的旋律，所以我无法忘怀这首歌曲。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p16",
+      "german": "ergreifen",
+      "zh": "攫住，感动",
+      "sentenceDe": "ergreifen",
+      "sentenceZh": "攫住，感动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p17",
+      "german": "Felsenriff = der Felsen (岩石) + das Riff (海边的礁石)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Felsenriff = der Felsen (岩石) + das Riff (海边的礁石)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p18",
+      "german": "hinauf",
+      "zh": "向上 Den Schiffer im kleinen Schiffe ergreift es mit wildem Weh; er schaut nicht die Felsenriffe, er schaut nur hinauf in die Höh. 这首歌以它巨大的痛苦抓住了小船里的船员，被歌声吸引住的船员不再看两岸的礁石和岩石，他只会往上也就是歌声传来的方向望去。",
+      "sentenceDe": "hinauf",
+      "sentenceZh": "向上 Den Schiffer im kleinen Schiffe ergreift es mit wildem Weh; er schaut nicht die Felsenriffe, er schaut nur hinauf in die Höh. 这首歌以它巨大的痛苦抓住了小船里的船员，被歌声吸引住的船员不再看两岸的礁石和岩石，他只会往上也就是歌声传来的方向望去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p19",
+      "german": "Den Schiffer (船员)",
+      "zh": "是四格宾语，可从 den 看出。",
+      "sentenceDe": "Den Schiffer (船员)",
+      "sentenceZh": "是四格宾语，可从 den 看出。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p20",
+      "german": "Es",
+      "zh": "指前面那首歌曲。",
+      "sentenceDe": "Es",
+      "sentenceZh": "指前面那首歌曲。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p21",
+      "german": "verschlingen",
+      "zh": "吞没，吞下",
+      "sentenceDe": "verschlingen",
+      "sentenceZh": "吞没，吞下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p22",
+      "german": "vor/tragen",
+      "zh": "吟咏，朗诵 Tragen Sie das Gedicht laut vor! 请您把这首诗大声朗诵出来！",
+      "sentenceDe": "vor/tragen",
+      "sentenceZh": "吟咏，朗诵 Tragen Sie das Gedicht laut vor! 请您把这首诗大声朗诵出来！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p23",
+      "german": "sonst noch",
+      "zh": "除此之外 Was wissen Sie sonst noch über der Schweiz? 您还了解哪些关于瑞士的信息呢？",
+      "sentenceDe": "sonst noch",
+      "sentenceZh": "除此之外 Was wissen Sie sonst noch über der Schweiz? 您还了解哪些关于瑞士的信息呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p24",
+      "german": "sonst",
+      "zh": "此外 其他，一般和 noch 连用",
+      "sentenceDe": "sonst",
+      "sentenceZh": "此外 其他，一般和 noch 连用",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p25",
+      "german": "Haben Sie sonst noch Fragen?",
+      "zh": "此外还有什么问题吗？",
+      "sentenceDe": "Haben Sie sonst noch Fragen?",
+      "sentenceZh": "此外还有什么问题吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p26",
+      "german": "(Möchten Sie) Sonst noch etwas?",
+      "zh": "您此外还有什么想要的吗？",
+      "sentenceDe": "(Möchten Sie) Sonst noch etwas?",
+      "sentenceZh": "您此外还有什么想要的吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p27",
+      "german": "über",
+      "zh": "关于",
+      "sentenceDe": "über",
+      "sentenceZh": "关于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p28",
+      "german": "Bankgeheimnis = die Bank (银行) + das Geheimnis (秘密)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bankgeheimnis = die Bank (银行) + das Geheimnis (秘密)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p29",
+      "german": "bekannt für etwas",
+      "zh": "以 … 闻名",
+      "sentenceDe": "bekannt für etwas",
+      "sentenceZh": "以 … 闻名",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p30",
+      "german": "Sauberkeit = sauber (干净的) + keit",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sauberkeit = sauber (干净的) + keit",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p31",
+      "german": "Pünktlichkeit = pünktlich (准时的) + keit",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Pünktlichkeit = pünktlich (准时的) + keit",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p32",
+      "german": "werden … erzogen: erziehen",
+      "zh": "的被动态",
+      "sentenceDe": "werden … erzogen: erziehen",
+      "sentenceZh": "的被动态",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p33",
+      "german": "erziehen",
+      "zh": "一般指家庭教育",
+      "sentenceDe": "erziehen",
+      "sentenceZh": "一般指家庭教育",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p34",
+      "german": "Jemanden zu etwas erziehen",
+      "zh": "把某人教育成 ...",
+      "sentenceDe": "Jemanden zu etwas erziehen",
+      "sentenceZh": "把某人教育成 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p35",
+      "german": "hörenswert",
+      "zh": "值得听的",
+      "sentenceDe": "hörenswert",
+      "sentenceZh": "值得听的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p36",
+      "german": "Verb + s + wert",
+      "zh": "表示值得做前面这个动词的动作",
+      "sentenceDe": "Verb + s + wert",
+      "sentenceZh": "表示值得做前面这个动词的动作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p37",
+      "german": "Hörenswertes aus dem Kanton Bern",
+      "zh": "来自伯尔尼州值得一听的东西",
+      "sentenceDe": "Hörenswertes aus dem Kanton Bern",
+      "sentenceZh": "来自伯尔尼州值得一听的东西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p38",
+      "german": "sprechen",
+      "zh": "讲话，朗诵",
+      "sentenceDe": "sprechen",
+      "sentenceZh": "讲话，朗诵",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p39",
+      "german": "sich (A) nach etwas (D) erkundigen Er erkundigt sich (danach), wo er den Zytglogge-Turm sehen kann.",
+      "zh": "他在打听，他在哪里可以看到 Zytglogge 的钟楼。",
+      "sentenceDe": "sich (A) nach etwas (D) erkundigen Er erkundigt sich (danach), wo er den Zytglogge-Turm sehen kann.",
+      "sentenceZh": "他在打听，他在哪里可以看到 Zytglogge 的钟楼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p40",
+      "german": "erkundigen",
+      "zh": "是真反身动词，必须与反身代词 sich 连用，nach 后面跟要打听的信息",
+      "sentenceDe": "erkundigen",
+      "sentenceZh": "是真反身动词，必须与反身代词 sich 连用，nach 后面跟要打听的信息",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p41",
+      "german": "sich nach dem Preis erkundigen",
+      "zh": "打听价格",
+      "sentenceDe": "sich nach dem Preis erkundigen",
+      "sentenceZh": "打听价格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p42",
+      "german": "Zytglogge-Turm",
+      "zh": "伯尔尼市最古老的建筑",
+      "sentenceDe": "Zytglogge-Turm",
+      "sentenceZh": "伯尔尼市最古老的建筑",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p43",
+      "german": "sich (A) über etwas (A) informieren",
+      "zh": "打听",
+      "sentenceDe": "sich (A) über etwas (A) informieren",
+      "sentenceZh": "打听",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p44",
+      "german": "sich über den Preis informieren",
+      "zh": "打听价格",
+      "sentenceDe": "sich über den Preis informieren",
+      "sentenceZh": "打听价格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p45",
+      "german": "schlank",
+      "zh": "苗条的 Emmentaler Käse macht leider nicht schlank. Emmental 这个地方产的奶酪可不会让你保持苗条。",
+      "sentenceDe": "schlank",
+      "sentenceZh": "苗条的 Emmentaler Käse macht leider nicht schlank. Emmental 这个地方产的奶酪可不会让你保持苗条。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p46",
+      "german": "Ich bin schlank.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin schlank.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p47",
+      "german": "Ich habe eine schlanke Figur.",
+      "zh": "我很苗条。",
+      "sentenceDe": "Ich habe eine schlanke Figur.",
+      "sentenceZh": "我很苗条。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p48",
+      "german": "entschlossen sein",
+      "zh": "下定决心的 Sie ist entschlossen, auf jeden Fall ins Konzert der Rockgruppe zu gehen. 她下定决心，无论如何都要去参加那支摇滚乐团的演唱会。",
+      "sentenceDe": "entschlossen sein",
+      "sentenceZh": "下定决心的 Sie ist entschlossen, auf jeden Fall ins Konzert der Rockgruppe zu gehen. 她下定决心，无论如何都要去参加那支摇滚乐团的演唱会。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p49",
+      "german": "sich (A) entschließen",
+      "zh": "决定",
+      "sentenceDe": "sich (A) entschließen",
+      "sentenceZh": "决定",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p50",
+      "german": "entschlossen",
+      "zh": "是第二分词，作形容词用，与 sein 搭配。",
+      "sentenceDe": "entschlossen",
+      "sentenceZh": "是第二分词，作形容词用，与 sein 搭配。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p51",
+      "german": "auf jeden Fall",
+      "zh": "无论如何都",
+      "sentenceDe": "auf jeden Fall",
+      "sentenceZh": "无论如何都",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p52",
+      "german": "kompliziert",
+      "zh": "复杂的 Der Sprecher erzählt von einer komplizierten Aktion. 那个说话的人正在讲述一个复杂的事件。",
+      "sentenceDe": "kompliziert",
+      "sentenceZh": "复杂的 Der Sprecher erzählt von einer komplizierten Aktion. 那个说话的人正在讲述一个复杂的事件。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p53",
+      "german": "von etwas (D) erzählen",
+      "zh": "讲述关于 …",
+      "sentenceDe": "von etwas (D) erzählen",
+      "sentenceZh": "讲述关于 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p54",
+      "german": "abenteuerlich",
+      "zh": "惊险的，冒险的 Manchmal ist es in den Bergen sehr abenteuerlich. 有时在山里也是非常冒险的。",
+      "sentenceDe": "abenteuerlich",
+      "sentenceZh": "惊险的，冒险的 Manchmal ist es in den Bergen sehr abenteuerlich. 有时在山里也是非常冒险的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p55",
+      "german": "abenteuerlich = das Abenteuer",
+      "zh": "(冒险 历险) + lich",
+      "sentenceDe": "abenteuerlich = das Abenteuer",
+      "sentenceZh": "(冒险 历险) + lich",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p56",
+      "german": "auf etwas (A) steigen",
+      "zh": "登上，爬上",
+      "sentenceDe": "auf etwas (A) steigen",
+      "sentenceZh": "登上，爬上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p57",
+      "german": "auf einen Berg/einen Turm steigen",
+      "zh": "爬一座山/一座塔楼",
+      "sentenceDe": "auf einen Berg/einen Turm steigen",
+      "sentenceZh": "爬一座山/一座塔楼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p58",
+      "german": "einen Berg/einen Turm besteigen",
+      "zh": "爬一座山/一座塔楼",
+      "sentenceDe": "einen Berg/einen Turm besteigen",
+      "sentenceZh": "爬一座山/一座塔楼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p59",
+      "german": "Bergrettung = der Berg (山) + die Rettung",
+      "zh": "(拯救，救援)",
+      "sentenceDe": "Bergrettung = der Berg (山) + die Rettung",
+      "sentenceZh": "(拯救，救援)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p60",
+      "german": "retten",
+      "zh": "救",
+      "sentenceDe": "retten",
+      "sentenceZh": "救",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p61",
+      "german": "auf/fordern",
+      "zh": "要求 Er fordert seine Kollegen auf, endlich Feierabend zu machen. 他要求他的同事赶紧下班。",
+      "sentenceDe": "auf/fordern",
+      "sentenceZh": "要求 Er fordert seine Kollegen auf, endlich Feierabend zu machen. 他要求他的同事赶紧下班。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p62",
+      "german": "jemanden zu etwas (D) auf/fordern",
+      "zh": "要求某人做某事",
+      "sentenceDe": "jemanden zu etwas (D) auf/fordern",
+      "sentenceZh": "要求某人做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-v25",
+      "german": "der Gipfel",
+      "zh": "山顶",
+      "sentenceDe": "der Gipfel",
+      "sentenceZh": "山顶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-7-p63",
+      "german": "Ein Märchen aus uralten Zeiten, das kommt mir nicht aus dem Sinn.",
+      "zh": "一个古代的童话，我总是不能忘怀 (总是萦绕我心头)。",
+      "sentenceDe": "Ein Märchen aus uralten Zeiten, das kommt mir nicht aus dem Sinn.",
+      "sentenceZh": "一个古代的童话，我总是不能忘怀 (总是萦绕我心头)。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p64",
+      "german": "etwas kommt jdm. nicht aus dem Sinn",
+      "zh": "某人无法忘却某事",
+      "sentenceDe": "etwas kommt jdm. nicht aus dem Sinn",
+      "sentenceZh": "某人无法忘却某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p65",
+      "german": "Die Luft ist kühl und es dunkelt, und ruhig fließt der Rhein.",
+      "zh": "天色晚，空气清冷，莱茵河静静的流。",
+      "sentenceDe": "Die Luft ist kühl und es dunkelt, und ruhig fließt der Rhein.",
+      "sentenceZh": "天色晚，空气清冷，莱茵河静静的流。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p66",
+      "german": "kühl",
+      "zh": "凉爽的",
+      "sentenceDe": "kühl",
+      "sentenceZh": "凉爽的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p67",
+      "german": "Der Gipfel des Berges funkelt im Abendsonnenschein.",
+      "zh": "而落日的光辉则照耀着山头。",
+      "sentenceDe": "Der Gipfel des Berges funkelt im Abendsonnenschein.",
+      "sentenceZh": "而落日的光辉则照耀着山头。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p68",
+      "german": "Die schönste Jungfrau sitzet dort oben wunderbar.",
+      "zh": "最美丽的少女坐在上边，神采焕发。",
+      "sentenceDe": "Die schönste Jungfrau sitzet dort oben wunderbar.",
+      "sentenceZh": "最美丽的少女坐在上边，神采焕发。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p69",
+      "german": "Die schönste Jungfrau (最高级)",
+      "zh": "最美丽的少女",
+      "sentenceDe": "Die schönste Jungfrau (最高级)",
+      "sentenceZh": "最美丽的少女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p70",
+      "german": "Das hat eine wundersame, gewaltige Melodei.",
+      "zh": "而这歌曲的旋律有着迷人的魔力。",
+      "sentenceDe": "Das hat eine wundersame, gewaltige Melodei.",
+      "sentenceZh": "而这歌曲的旋律有着迷人的魔力。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p71",
+      "german": "wundersam",
+      "zh": "太棒了，这里指旋律非常优美。",
+      "sentenceDe": "wundersam",
+      "sentenceZh": "太棒了，这里指旋律非常优美。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p72",
+      "german": "gewaltig",
+      "zh": "形容该旋律的魔力强大。",
+      "sentenceDe": "gewaltig",
+      "sentenceZh": "形容该旋律的魔力强大。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p73",
+      "german": "Den Schiffer im kleinen Schiffe ergreift es mit wildem Weh",
+      "zh": "这首歌以巨大的痛苦抓住了船员。",
+      "sentenceDe": "Den Schiffer im kleinen Schiffe ergreift es mit wildem Weh",
+      "sentenceZh": "这首歌以巨大的痛苦抓住了船员。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p74",
+      "german": "Den Schiffer im kleinen Schiffe",
+      "zh": "第四格，是 ergreifen 的宾语。",
+      "sentenceDe": "Den Schiffer im kleinen Schiffe",
+      "sentenceZh": "第四格，是 ergreifen 的宾语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p75",
+      "german": "Es",
+      "zh": "主语，指代 Lorelei 唱的那首歌曲。",
+      "sentenceDe": "Es",
+      "sentenceZh": "主语，指代 Lorelei 唱的那首歌曲。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p76",
+      "german": "Ich glaube, die Wellen verschlingen am Ende Schiffer und Kahn.",
+      "zh": "我知道，最后波浪吞没了船夫和小船。",
+      "sentenceDe": "Ich glaube, die Wellen verschlingen am Ende Schiffer und Kahn.",
+      "sentenceZh": "我知道，最后波浪吞没了船夫和小船。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p77",
+      "german": "verschlingen",
+      "zh": "吞没",
+      "sentenceDe": "verschlingen",
+      "sentenceZh": "吞没",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p78",
+      "german": "Ihr müsst nur auf eines achten",
+      "zh": "你们只要注意一点",
+      "sentenceDe": "Ihr müsst nur auf eines achten",
+      "sentenceZh": "你们只要注意一点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p79",
+      "german": "auf etwas (A) achten",
+      "zh": "注意某事",
+      "sentenceDe": "auf etwas (A) achten",
+      "sentenceZh": "注意某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p80",
+      "german": "Jedes Mal, wenn ich „Kuckuck“ rufe, ist es für alle Herbergsgäste Zeit, ihre Sanduhren umzudrehen.",
+      "zh": "每当我喊 “Kuckuck” 的时候，所有旅店里的客人都要把他们的沙漏掉一个个儿。",
+      "sentenceDe": "Jedes Mal, wenn ich „Kuckuck“ rufe, ist es für alle Herbergsgäste Zeit, ihre Sanduhren umzudrehen.",
+      "sentenceZh": "每当我喊 “Kuckuck” 的时候，所有旅店里的客人都要把他们的沙漏掉一个个儿。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p81",
+      "german": "Kuckuck",
+      "zh": "布谷鸟，也指布谷鸟的叫声",
+      "sentenceDe": "Kuckuck",
+      "sentenceZh": "布谷鸟，也指布谷鸟的叫声",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p82",
+      "german": "umdrehen",
+      "zh": "转动，调换",
+      "sentenceDe": "umdrehen",
+      "sentenceZh": "转动，调换",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p83",
+      "german": "umdrehen = um",
+      "zh": "(掉头，转圈) + drehen (转)",
+      "sentenceDe": "umdrehen = um",
+      "sentenceZh": "(掉头，转圈) + drehen (转)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p84",
+      "german": "Herbergsgäste",
+      "zh": "旅店里的客人",
+      "sentenceDe": "Herbergsgäste",
+      "sentenceZh": "旅店里的客人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p85",
+      "german": "e Jugendherberge, -n",
+      "zh": "青年旅社",
+      "sentenceDe": "e Jugendherberge, -n",
+      "sentenceZh": "青年旅社",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p86",
+      "german": "e Herberge, -n",
+      "zh": "简易的旅馆旅社",
+      "sentenceDe": "e Herberge, -n",
+      "sentenceZh": "简易的旅馆旅社",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p87",
+      "german": "r Gast, Gäste",
+      "zh": "客人",
+      "sentenceDe": "r Gast, Gäste",
+      "sentenceZh": "客人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p88",
+      "german": "Ich nehm Eure Schuhe mit zum Putzen.",
+      "zh": "我把你们的鞋子一起拿走去擦一下。",
+      "sentenceDe": "Ich nehm Eure Schuhe mit zum Putzen.",
+      "sentenceZh": "我把你们的鞋子一起拿走去擦一下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-7-p89",
+      "german": "putzen",
+      "zh": "擦洗，擦",
+      "sentenceDe": "putzen",
+      "sentenceZh": "擦洗，擦",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "lessonId": "a1-l3-5",
+  "unitId": "pd-a1-l3-5",
+  "items": [
+    {
+      "id": "pd-a1-l3-5-p1",
+      "german": "offiziell",
+      "zh": "官方的；Angabe 说明；Zeitangabe 时间说明",
+      "sentenceDe": "offiziell",
+      "sentenceZh": "官方的；Angabe 说明；Zeitangabe 时间说明",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p2",
+      "german": "Das Casting fängt um zehn Uhr an.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Casting fängt um zehn Uhr an.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p3",
+      "german": "Das Casting fängt um zehn Uhr dreißig an.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Casting fängt um zehn Uhr dreißig an.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p4",
+      "german": "um",
+      "zh": "小时 (24小时制) Uhr 分钟",
+      "sentenceDe": "um",
+      "sentenceZh": "小时 (24小时制) Uhr 分钟",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p5",
+      "german": "Das Casting fängt um zehn Uhr an.",
+      "zh": "海选10点钟开始。",
+      "sentenceDe": "Das Casting fängt um zehn Uhr an.",
+      "sentenceZh": "海选10点钟开始。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p6",
+      "german": "Wann fängt das Casting an?",
+      "zh": "海选几点钟开始？",
+      "sentenceDe": "Wann fängt das Casting an?",
+      "sentenceZh": "海选几点钟开始？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p7",
+      "german": "Frau Braun ist um elf Uhr dran.",
+      "zh": "在11点轮到 Braun 女士。",
+      "sentenceDe": "Frau Braun ist um elf Uhr dran.",
+      "sentenceZh": "在11点轮到 Braun 女士。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p8",
+      "german": "Wann ist Frau Braun dran?",
+      "zh": "什么时候轮到 Braun 女士呢？",
+      "sentenceDe": "Wann ist Frau Braun dran?",
+      "sentenceZh": "什么时候轮到 Braun 女士呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p9",
+      "german": "Wir gehen um neunzehn Uhr dreißig ins Kino.",
+      "zh": "我们19点30分去看电影。",
+      "sentenceDe": "Wir gehen um neunzehn Uhr dreißig ins Kino.",
+      "sentenceZh": "我们19点30分去看电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p10",
+      "german": "Wann geht Ihr ins Kino?",
+      "zh": "你们什么时候去看电影呢？",
+      "sentenceDe": "Wann geht Ihr ins Kino?",
+      "sentenceZh": "你们什么时候去看电影呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p11",
+      "german": "Vergleich",
+      "zh": "比较",
+      "sentenceDe": "Vergleich",
+      "sentenceZh": "比较",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p12",
+      "german": "Wie viel Uhr ist es?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie viel Uhr ist es?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p13",
+      "german": "Es ist zehn Uhr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es ist zehn Uhr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p14",
+      "german": "Wie spät ist es?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie spät ist es?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p15",
+      "german": "Wann lernst du Deutsch?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wann lernst du Deutsch?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p16",
+      "german": "Ich lerne um 20 Uhr Deutsch. / Ich lerne am Abend Deutsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich lerne um 20 Uhr Deutsch. / Ich lerne am Abend Deutsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p17",
+      "german": "Um wie viel Uhr lernst du Deutsch?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Um wie viel Uhr lernst du Deutsch?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p18",
+      "german": "Ich lerne um 20 Uhr Deutsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich lerne um 20 Uhr Deutsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p19",
+      "german": "Ich möchte ein Buch. (我想要一本书) möchte",
+      "zh": "+ 宾语 实义动词",
+      "sentenceDe": "Ich möchte ein Buch. (我想要一本书) möchte",
+      "sentenceZh": "+ 宾语 实义动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p20",
+      "german": "Ich möchte ein Buch schreiben. (我想要写一本书) möchte",
+      "zh": "+ 动词不定式 情态动词",
+      "sentenceDe": "Ich möchte ein Buch schreiben. (我想要写一本书) möchte",
+      "sentenceZh": "+ 动词不定式 情态动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p21",
+      "german": "möchte",
+      "zh": "作情态动词，加动词不定式 (动词原形)，动词原形放在词尾。",
+      "sentenceDe": "möchte",
+      "sentenceZh": "作情态动词，加动词不定式 (动词原形)，动词原形放在词尾。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p22",
+      "german": "Ich möchte ein Buch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich möchte ein Buch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p23",
+      "german": "Ich möchte ein Buch schreiben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich möchte ein Buch schreiben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p24",
+      "german": "möchte",
+      "zh": "作为实义动词和情态动词的区别，体现在动词变位的不同上。因此一定要掌握区分 möchte 作为实义动词和情态动词的方法。",
+      "sentenceDe": "möchte",
+      "sentenceZh": "作为实义动词和情态动词的区别，体现在动词变位的不同上。因此一定要掌握区分 möchte 作为实义动词和情态动词的方法。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p25",
+      "german": "ich möchte Ich möchte Deutsch lernen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ich möchte Ich möchte Deutsch lernen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p26",
+      "german": "er/sie/er möchte Mein Sohn möchte Deutsch lernen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er/sie/er möchte Mein Sohn möchte Deutsch lernen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p27",
+      "german": "du möchtest Möchtest du Deutsch lernen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "du möchtest Möchtest du Deutsch lernen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p28",
+      "german": "Ihr möchtet Was möchtet ihr lernen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ihr möchtet Was möchtet ihr lernen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p29",
+      "german": "wir/Sie/sie möchten Wir möchten auch Deutsch lernen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wir/Sie/sie möchten Wir möchten auch Deutsch lernen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p30",
+      "german": "möchte",
+      "zh": "作为变位动词，放在第二位；lernen 放在句尾；宾语成分 Deutsch 放在两者中间。",
+      "sentenceDe": "möchte",
+      "sentenceZh": "作为变位动词，放在第二位；lernen 放在句尾；宾语成分 Deutsch 放在两者中间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p31",
+      "german": "Wann möchtet ihr Urlaub machen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wann möchtet ihr Urlaub machen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p32",
+      "german": "Möchtest du die Show mitmachen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Möchtest du die Show mitmachen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p33",
+      "german": "Ich sehe jeden Tag fern",
+      "zh": "我每天都看电视",
+      "sentenceDe": "Ich sehe jeden Tag fern",
+      "sentenceZh": "我每天都看电视",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p34",
+      "german": "Mainka",
+      "zh": "女士很乐意参加",
+      "sentenceDe": "Mainka",
+      "sentenceZh": "女士很乐意参加",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p35",
+      "german": "Der Produzent fragt weiter",
+      "zh": "制片人继续问道",
+      "sentenceDe": "Der Produzent fragt weiter",
+      "sentenceZh": "制片人继续问道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p36",
+      "german": "Wann findet das Casting statt?",
+      "zh": "海选什么时候开始？",
+      "sentenceDe": "Wann findet das Casting statt?",
+      "sentenceZh": "海选什么时候开始？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p37",
+      "german": "Füllen Sie das Formular aus",
+      "zh": "请您填写下这个表格",
+      "sentenceDe": "Füllen Sie das Formular aus",
+      "sentenceZh": "请您填写下这个表格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p38",
+      "german": "Fängt das Casting um 10 Uhr an?",
+      "zh": "海选在10点钟开始吗？",
+      "sentenceDe": "Fängt das Casting um 10 Uhr an?",
+      "sentenceZh": "海选在10点钟开始吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-5-p39",
+      "german": "Spielst du mit?",
+      "zh": "你也一起玩吗？",
+      "sentenceDe": "Spielst du mit?",
+      "sentenceZh": "你也一起玩吗？",
+      "pos": "phrase"
+    }
+  ]
+}

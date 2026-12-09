@@ -1,0 +1,262 @@
+{
+  "lessonId": "a2-l14-2",
+  "unitId": "pd-a2-l14-2",
+  "items": [
+    {
+      "id": "pd-a2-l14-2-v1",
+      "german": "die Überfahrt",
+      "zh": "摆渡，横渡",
+      "sentenceDe": "die Überfahrt",
+      "sentenceZh": "摆渡，横渡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-2-v2",
+      "german": "der Hals",
+      "zh": "脖子，颈项",
+      "sentenceDe": "der Hals",
+      "sentenceZh": "脖子，颈项",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-2-v3",
+      "german": "der Rücken",
+      "zh": "背",
+      "sentenceDe": "der Rücken",
+      "sentenceZh": "背",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-2-v4",
+      "german": "die Rückseite",
+      "zh": "背面，反面",
+      "sentenceDe": "die Rückseite",
+      "sentenceZh": "背面，反面",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-2-v5",
+      "german": "der Rucksack",
+      "zh": "背包",
+      "sentenceDe": "der Rucksack",
+      "sentenceZh": "背包",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-2-v6",
+      "german": "blau",
+      "zh": "蓝色的",
+      "sentenceDe": "blau",
+      "sentenceZh": "蓝色的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l14-2-v7",
+      "german": "das Schiff",
+      "zh": "轮船",
+      "sentenceDe": "das Schiff",
+      "sentenceZh": "轮船",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-2-p1",
+      "german": "Er ist jetzt blau. (betrunken)",
+      "zh": "他现在已经喝醉了。",
+      "sentenceDe": "Er ist jetzt blau. (betrunken)",
+      "sentenceZh": "他现在已经喝醉了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p2",
+      "german": "Boot",
+      "zh": "和 Schiff 的区别",
+      "sentenceDe": "Boot",
+      "sentenceZh": "和 Schiff 的区别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p3",
+      "german": "Schiff",
+      "zh": "大的船 (游轮，轮船)",
+      "sentenceDe": "Schiff",
+      "sentenceZh": "大的船 (游轮，轮船)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-v8",
+      "german": "böhmisch",
+      "zh": "波西米亚的，令人费解的",
+      "sentenceDe": "böhmisch",
+      "sentenceZh": "波西米亚的，令人费解的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l14-2-v9",
+      "german": "wirken",
+      "zh": "看起来",
+      "sentenceDe": "wirken",
+      "sentenceZh": "看起来",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-2-p4",
+      "german": "Ja, kommen Sie ruhig ein bisschen näher her.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, kommen Sie ruhig ein bisschen näher her.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p5",
+      "german": "ruhig",
+      "zh": "尽管",
+      "sentenceDe": "ruhig",
+      "sentenceZh": "尽管",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p6",
+      "german": "Sie sehen hier, meine Damen und Herren, ein bedeutendes Bild der deutschen Spätromanatik.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie sehen hier, meine Damen und Herren, ein bedeutendes Bild der deutschen Spätromanatik.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p7",
+      "german": "bedeutend",
+      "zh": "非常重要的，起重要作用的",
+      "sentenceDe": "bedeutend",
+      "sentenceZh": "非常重要的，起重要作用的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p8",
+      "german": "bedeutend = wichtig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "bedeutend = wichtig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p9",
+      "german": "Die Idee zu diesem Bild hier kam dem Künstler auf einer Wanderung durch das böhmische Mittelgebirge.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Idee zu diesem Bild hier kam dem Künstler auf einer Wanderung durch das böhmische Mittelgebirge.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p10",
+      "german": "Das sind für mich böhmische Dörfer.",
+      "zh": "我对此一窍不通。",
+      "sentenceDe": "Das sind für mich böhmische Dörfer.",
+      "sentenceZh": "我对此一窍不通。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p11",
+      "german": "Was sieht man denn hier? Was wirkt dieses Bild auf Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was sieht man denn hier? Was wirkt dieses Bild auf Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p12",
+      "german": "Gute Frage! Was wollte der Maler des Bildes hier zeigen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Gute Frage! Was wollte der Maler des Bildes hier zeigen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p13",
+      "german": "Das ist ein ...",
+      "zh": "第一格句型",
+      "sentenceDe": "Das ist ein ...",
+      "sentenceZh": "第一格句型",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p14",
+      "german": "Man sieht hier ...",
+      "zh": "第四格句型",
+      "sentenceDe": "Man sieht hier ...",
+      "sentenceZh": "第四格句型",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p15",
+      "german": "dunkel: Das ist eine dunkle Straße.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "dunkel: Das ist eine dunkle Straße.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p16",
+      "german": "sensibel: Er ist ein sensibler Mensch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sensibel: Er ist ein sensibler Mensch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p17",
+      "german": "Der Turm ist hoch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Turm ist hoch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p18",
+      "german": "Das ist ein hoher Turm.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist ein hoher Turm.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-v10",
+      "german": "der Kölner",
+      "zh": "科隆大教堂",
+      "sentenceDe": "der Kölner",
+      "sentenceZh": "科隆大教堂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-2-p19",
+      "german": "Berliner Pfannkuchen",
+      "zh": "柏林油煎饼",
+      "sentenceDe": "Berliner Pfannkuchen",
+      "sentenceZh": "柏林油煎饼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p20",
+      "german": "Das ist eine prima Idee.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist eine prima Idee.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p21",
+      "german": "Die rosa/lila Blume ist hübsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die rosa/lila Blume ist hübsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-2-p22",
+      "german": "Das ist eine super Idee.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist eine super Idee.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

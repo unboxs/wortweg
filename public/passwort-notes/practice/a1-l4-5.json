@@ -1,0 +1,526 @@
+{
+  "lessonId": "a1-l4-5",
+  "unitId": "pd-a1-l4-5",
+  "items": [
+    {
+      "id": "pd-a1-l4-5-p1",
+      "german": "Ich möchte etwas essen, vielleicht ein Stück Kuchen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich möchte etwas essen, vielleicht ein Stück Kuchen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p2",
+      "german": "Stück",
+      "zh": "是 Kuchen 的量词，表示 \"块\"。",
+      "sentenceDe": "Stück",
+      "sentenceZh": "是 Kuchen 的量词，表示 \"块\"。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p3",
+      "german": "Ach ja, und eine Tasse Kaffee nehme ich auch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ach ja, und eine Tasse Kaffee nehme ich auch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p4",
+      "german": "Kaffee",
+      "zh": "和 Bier 等词语，在使用的时候可以省略量词。",
+      "sentenceDe": "Kaffee",
+      "sentenceZh": "和 Bier 等词语，在使用的时候可以省略量词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p5",
+      "german": "Ich möchte einen Kaffee.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich möchte einen Kaffee.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p6",
+      "german": "Ich möchte ein Bier.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich möchte ein Bier.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p7",
+      "german": "Ich hätte gern ein Glass Apfelsaft.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich hätte gern ein Glass Apfelsaft.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p8",
+      "german": "Glas",
+      "zh": "指玻璃杯，这里做量词。",
+      "sentenceDe": "Glas",
+      "sentenceZh": "指玻璃杯，这里做量词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p9",
+      "german": "Ach ja, und dann nehmen wir noch eine Flasche Mineralwasser.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ach ja, und dann nehmen wir noch eine Flasche Mineralwasser.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p10",
+      "german": "Flasche",
+      "zh": "这里做量词，表示 \"瓶\"。",
+      "sentenceDe": "Flasche",
+      "sentenceZh": "这里做量词，表示 \"瓶\"。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p11",
+      "german": "Ich möchte eine Tasse Tee.",
+      "zh": "我要一杯茶。",
+      "sentenceDe": "Ich möchte eine Tasse Tee.",
+      "sentenceZh": "我要一杯茶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p12",
+      "german": "Ich möchte zwei Tassen Tee.",
+      "zh": "我要两杯茶。",
+      "sentenceDe": "Ich möchte zwei Tassen Tee.",
+      "sentenceZh": "我要两杯茶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p13",
+      "german": "Wir hätten gern eine Flasche Mineralwasser.",
+      "zh": "我们想要一瓶矿泉水。",
+      "sentenceDe": "Wir hätten gern eine Flasche Mineralwasser.",
+      "sentenceZh": "我们想要一瓶矿泉水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p14",
+      "german": "Wir hätten gern drei Flaschen Mineralwasser.",
+      "zh": "我们想要三瓶矿泉水。",
+      "sentenceDe": "Wir hätten gern drei Flaschen Mineralwasser.",
+      "sentenceZh": "我们想要三瓶矿泉水。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p15",
+      "german": "Ich möchte ein Stück Kuchen essen",
+      "zh": "我想吃一块蛋糕。",
+      "sentenceDe": "Ich möchte ein Stück Kuchen essen",
+      "sentenceZh": "我想吃一块蛋糕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p16",
+      "german": "Ich möchte zwei Stück Kuchen essen",
+      "zh": "我想吃两块蛋糕。",
+      "sentenceDe": "Ich möchte zwei Stück Kuchen essen",
+      "sentenceZh": "我想吃两块蛋糕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p17",
+      "german": "Der Mann trinkt ein Glas Wein.",
+      "zh": "那位男士在喝一杯葡萄酒。",
+      "sentenceDe": "Der Mann trinkt ein Glas Wein.",
+      "sentenceZh": "那位男士在喝一杯葡萄酒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p18",
+      "german": "Der Mann trinkt vier Glas Wein.",
+      "zh": "那位男士喝了四杯葡萄酒。",
+      "sentenceDe": "Der Mann trinkt vier Glas Wein.",
+      "sentenceZh": "那位男士喝了四杯葡萄酒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p19",
+      "german": "Wir möchten eine Flasche (量词) Mineralwasser und zwei Gläser (名词).",
+      "zh": "我们需要一瓶矿泉水和两个杯子。",
+      "sentenceDe": "Wir möchten eine Flasche (量词) Mineralwasser und zwei Gläser (名词).",
+      "sentenceZh": "我们需要一瓶矿泉水和两个杯子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p20",
+      "german": "Glas",
+      "zh": "这里作为名词，表示 \"玻璃杯\"，因为前面的数量词为复数，所以 Glas 这里应该变为复数 Gläser。",
+      "sentenceDe": "Glas",
+      "sentenceZh": "这里作为名词，表示 \"玻璃杯\"，因为前面的数量词为复数，所以 Glas 这里应该变为复数 Gläser。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p21",
+      "german": "Wir möchten eine Kanne (量词) Tee und zwei Tassen (名词).",
+      "zh": "我们想要一壶茶和两个杯子。",
+      "sentenceDe": "Wir möchten eine Kanne (量词) Tee und zwei Tassen (名词).",
+      "sentenceZh": "我们想要一壶茶和两个杯子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p22",
+      "german": "Das Casting fängt an.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Casting fängt an.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p23",
+      "german": "Wir laden die Familie Troll ein.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir laden die Familie Troll ein.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p24",
+      "german": "Das Kind schläft.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Kind schläft.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p25",
+      "german": "Ich spreche Chinesisch und Thomas spricht Deutsch.",
+      "zh": "我说中文，托马斯说德语。",
+      "sentenceDe": "Ich spreche Chinesisch und Thomas spricht Deutsch.",
+      "sentenceZh": "我说中文，托马斯说德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p26",
+      "german": "Sprichst du Deutsch?",
+      "zh": "你也说德语吗？",
+      "sentenceDe": "Sprichst du Deutsch?",
+      "sentenceZh": "你也说德语吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p27",
+      "german": "Ich nehme einen Kaffee. Was nimmst du?",
+      "zh": "我来杯咖啡，你要什么？",
+      "sentenceDe": "Ich nehme einen Kaffee. Was nimmst du?",
+      "sentenceZh": "我来杯咖啡，你要什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p28",
+      "german": "Das Kind nimmt ein Stück Kuchen.",
+      "zh": "这个孩子需要一块蛋糕。",
+      "sentenceDe": "Das Kind nimmt ein Stück Kuchen.",
+      "sentenceZh": "这个孩子需要一块蛋糕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p29",
+      "german": "essen",
+      "zh": "的动词变位 isst 和动词 ist 的发音相同，在听力课文里，需要借助上下文区分。",
+      "sentenceDe": "essen",
+      "sentenceZh": "的动词变位 isst 和动词 ist 的发音相同，在听力课文里，需要借助上下文区分。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p30",
+      "german": "Wir essen gern Schokoladenkuchen. Was esst ihr gern.",
+      "zh": "我们喜欢吃巧克力蛋糕，你们喜欢吃什么呢？",
+      "sentenceDe": "Wir essen gern Schokoladenkuchen. Was esst ihr gern.",
+      "sentenceZh": "我们喜欢吃巧克力蛋糕，你们喜欢吃什么呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p31",
+      "german": "Mein Sohn isst gern Obstkuchen. Isst du auch gern Obstkuchen?",
+      "zh": "我儿子喜欢吃水果蛋糕，你也喜欢吃水果蛋糕吗？",
+      "sentenceDe": "Mein Sohn isst gern Obstkuchen. Isst du auch gern Obstkuchen?",
+      "sentenceZh": "我儿子喜欢吃水果蛋糕，你也喜欢吃水果蛋糕吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p32",
+      "german": "essen",
+      "zh": "的词干 iss 以 s 结尾，所以第二人称单数时只需加 t, 变位后的形式与第三人称单数相同。",
+      "sentenceDe": "essen",
+      "sentenceZh": "的词干 iss 以 s 结尾，所以第二人称单数时只需加 t, 变位后的形式与第三人称单数相同。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p33",
+      "german": "ie",
+      "zh": "> 换音",
+      "sentenceDe": "ie",
+      "sentenceZh": "> 换音",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p34",
+      "german": "Ich sehe selten fern, aber meine Eltern sehen oft fern.",
+      "zh": "我很少看电视，但是我的父母经常看电视。",
+      "sentenceDe": "Ich sehe selten fern, aber meine Eltern sehen oft fern.",
+      "sentenceZh": "我很少看电视，但是我的父母经常看电视。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p35",
+      "german": "Siehst du gern die Show \"Meine Familie und ich\" ?",
+      "zh": "你喜欢看 \"我和我家\" 的节目吗？",
+      "sentenceDe": "Siehst du gern die Show \"Meine Familie und ich\" ?",
+      "sentenceZh": "你喜欢看 \"我和我家\" 的节目吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p36",
+      "german": "ie",
+      "zh": "> 换音",
+      "sentenceDe": "ie",
+      "sentenceZh": "> 换音",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p37",
+      "german": "Lesen Sie den Text.",
+      "zh": "请您读课文。",
+      "sentenceDe": "Lesen Sie den Text.",
+      "sentenceZh": "请您读课文。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p38",
+      "german": "Das Kind liest ein Buch.",
+      "zh": "这个小朋友在看一本书。",
+      "sentenceDe": "Das Kind liest ein Buch.",
+      "sentenceZh": "这个小朋友在看一本书。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p39",
+      "german": "Was liest du?",
+      "zh": "你在看什么呢？",
+      "sentenceDe": "Was liest du?",
+      "sentenceZh": "你在看什么呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p40",
+      "german": "lesen",
+      "zh": "的词干 lies 以 s 结尾，所以第二人称单数时只需加 t, 变位后的形式与第三人称单数相同。",
+      "sentenceDe": "lesen",
+      "sentenceZh": "的词干 lies 以 s 结尾，所以第二人称单数时只需加 t, 变位后的形式与第三人称单数相同。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p41",
+      "german": "du, er/sie/es",
+      "zh": "这几个人称的不规则动词变位形式是特殊的",
+      "sentenceDe": "du, er/sie/es",
+      "sentenceZh": "这几个人称的不规则动词变位形式是特殊的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p42",
+      "german": "du",
+      "zh": "的变位形式：换音之后词干 + st (如果词尾已经以 s 结尾，那么只要加 t)",
+      "sentenceDe": "du",
+      "sentenceZh": "的变位形式：换音之后词干 + st (如果词尾已经以 s 结尾，那么只要加 t)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p43",
+      "german": "er/sie/es",
+      "zh": "的变位形式：换音之后词干 + t",
+      "sentenceDe": "er/sie/es",
+      "sentenceZh": "的变位形式：换音之后词干 + t",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p44",
+      "german": "Die Speisekarte, bitte.",
+      "zh": "请把菜单拿给我好吗？",
+      "sentenceDe": "Die Speisekarte, bitte.",
+      "sentenceZh": "请把菜单拿给我好吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p45",
+      "german": "Entschuldigung! Wir möchten gern bestellen.",
+      "zh": "不好意思，我们想点单。",
+      "sentenceDe": "Entschuldigung! Wir möchten gern bestellen.",
+      "sentenceZh": "不好意思，我们想点单。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p46",
+      "german": "Ich möchte... = Ich hätte gern...",
+      "zh": "我要...",
+      "sentenceDe": "Ich möchte... = Ich hätte gern...",
+      "sentenceZh": "我要...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p47",
+      "german": "Ich nehme...",
+      "zh": "我要一个...",
+      "sentenceDe": "Ich nehme...",
+      "sentenceZh": "我要一个...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p48",
+      "german": "Ich esse...",
+      "zh": "我吃...",
+      "sentenceDe": "Ich esse...",
+      "sentenceZh": "我吃...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p49",
+      "german": "Ich trinkt...",
+      "zh": "我喝...",
+      "sentenceDe": "Ich trinkt...",
+      "sentenceZh": "我喝...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p50",
+      "german": "Sie möchten bestellen?",
+      "zh": "您想要上菜吗？",
+      "sentenceDe": "Sie möchten bestellen?",
+      "sentenceZh": "您想要上菜吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p51",
+      "german": "Bitte schön, was nehmen Sie?",
+      "zh": "请说，您想要点什么呢？",
+      "sentenceDe": "Bitte schön, was nehmen Sie?",
+      "sentenceZh": "请说，您想要点什么呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p52",
+      "german": "Was möchten Sie essen/trinken bestellen?",
+      "zh": "您想吃/喝点什么？",
+      "sentenceDe": "Was möchten Sie essen/trinken bestellen?",
+      "sentenceZh": "您想吃/喝点什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p53",
+      "german": "Noch etwas?",
+      "zh": "还有什么吗？/ 要来点别的吗？",
+      "sentenceDe": "Noch etwas?",
+      "sentenceZh": "还有什么吗？/ 要来点别的吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p54",
+      "german": "Ist das alles?",
+      "zh": "就这些吗？",
+      "sentenceDe": "Ist das alles?",
+      "sentenceZh": "就这些吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p55",
+      "german": "Zahlen, bitte.",
+      "zh": "买单",
+      "sentenceDe": "Zahlen, bitte.",
+      "sentenceZh": "买单",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p56",
+      "german": "Die Rechnung, bitte.",
+      "zh": "请把账单拿来。(我要买单)",
+      "sentenceDe": "Die Rechnung, bitte.",
+      "sentenceZh": "请把账单拿来。(我要买单)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p57",
+      "german": "Können wir bitte bezahlen?",
+      "zh": "我们可以买单吗？",
+      "sentenceDe": "Können wir bitte bezahlen?",
+      "sentenceZh": "我们可以买单吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p58",
+      "german": "Ja, natürlich.",
+      "zh": "当然。",
+      "sentenceDe": "Ja, natürlich.",
+      "sentenceZh": "当然。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p59",
+      "german": "(Zahlen Sie) zusammen odr getrennt?",
+      "zh": "你们是一起付还是分开付呢？",
+      "sentenceDe": "(Zahlen Sie) zusammen odr getrennt?",
+      "sentenceZh": "你们是一起付还是分开付呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p60",
+      "german": "Zusammen / Getrennt, bitte.",
+      "zh": "一起/分开。",
+      "sentenceDe": "Zusammen / Getrennt, bitte.",
+      "sentenceZh": "一起/分开。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p61",
+      "german": "Das macht...",
+      "zh": "这些共计...欧",
+      "sentenceDe": "Das macht...",
+      "sentenceZh": "这些共计...欧",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p62",
+      "german": "Hier sind...",
+      "zh": "这里是...欧",
+      "sentenceDe": "Hier sind...",
+      "sentenceZh": "这里是...欧",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p63",
+      "german": "Machen Sie.../Stimmt so.",
+      "zh": "请你收.../不用找了，就这样吧。",
+      "sentenceDe": "Machen Sie.../Stimmt so.",
+      "sentenceZh": "请你收.../不用找了，就这样吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p64",
+      "german": "Vielen Dank!",
+      "zh": "谢谢！",
+      "sentenceDe": "Vielen Dank!",
+      "sentenceZh": "谢谢！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-5-p65",
+      "german": "(Und...zurück) Auf Wiedersehen!",
+      "zh": "(找您...欧) 再见！",
+      "sentenceDe": "(Und...zurück) Auf Wiedersehen!",
+      "sentenceZh": "(找您...欧) 再见！",
+      "pos": "phrase"
+    }
+  ]
+}

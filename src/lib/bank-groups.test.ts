@@ -1,5 +1,7 @@
-import { describe, expect, it } from 'vitest'
-import { BANK } from '../data/bank'
+import { describe, expect, it, beforeAll } from 'vitest'
+import { BANK, resetWordBankForTests } from '../data/bank'
+import { loadWordBankFromFile } from '../data/bank/loadWordBankFromFile'
+import { join } from 'node:path'
 import {
   bankGroupIdFor,
   defaultGroupExpanded,
@@ -7,6 +9,12 @@ import {
   filterGroupedBank,
   groupBankCategories,
 } from './bank-groups'
+
+
+beforeAll(async () => {
+  resetWordBankForTests()
+  await loadWordBankFromFile(join(process.cwd(), 'public/data/word-bank.json'))
+})
 
 describe('bank-groups', () => {
   it('assigns intro / theme / jiaocai membership', () => {

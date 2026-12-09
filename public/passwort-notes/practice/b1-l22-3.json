@@ -1,0 +1,525 @@
+{
+  "lessonId": "b1-l22-3",
+  "unitId": "pd-b1-l22-3",
+  "items": [
+    {
+      "id": "pd-b1-l22-3-p1",
+      "german": "Ich bin dafür.",
+      "zh": "我赞成。",
+      "sentenceDe": "Ich bin dafür.",
+      "sentenceZh": "我赞成。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p2",
+      "german": "da",
+      "zh": "代副词指代对方观点",
+      "sentenceDe": "da",
+      "sentenceZh": "代副词指代对方观点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p3",
+      "german": "Ganz bestimmt!",
+      "zh": "没错。",
+      "sentenceDe": "Ganz bestimmt!",
+      "sentenceZh": "没错。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p4",
+      "german": "Sicher.",
+      "zh": "那是一定的。",
+      "sentenceDe": "Sicher.",
+      "sentenceZh": "那是一定的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p5",
+      "german": "Da haben Sie natürlich Recht.",
+      "zh": "在这点上您说的有道理。",
+      "sentenceDe": "Da haben Sie natürlich Recht.",
+      "sentenceZh": "在这点上您说的有道理。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p6",
+      "german": "Recht haben",
+      "zh": "对的，有道理",
+      "sentenceDe": "Recht haben",
+      "sentenceZh": "对的，有道理",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p7",
+      "german": "Einverstanden.",
+      "zh": "我同意。",
+      "sentenceDe": "Einverstanden.",
+      "sentenceZh": "我同意。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p8",
+      "german": "Da muss ich Ihnen zustimmen.",
+      "zh": "在这点上我必须得支持您。",
+      "sentenceDe": "Da muss ich Ihnen zustimmen.",
+      "sentenceZh": "在这点上我必须得支持您。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p9",
+      "german": "jm zu/stimmen vi.",
+      "zh": "赞成，赞同",
+      "sentenceDe": "jm zu/stimmen vi.",
+      "sentenceZh": "赞成，赞同",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p10",
+      "german": "Das ist leider richtig.",
+      "zh": "可惜这个是对的。",
+      "sentenceDe": "Das ist leider richtig.",
+      "sentenceZh": "可惜这个是对的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p11",
+      "german": "Ich bin dagegen.",
+      "zh": "我反对。",
+      "sentenceDe": "Ich bin dagegen.",
+      "sentenceZh": "我反对。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p12",
+      "german": "Davon halte ich nicht so viel.",
+      "zh": "我觉得这个不怎么样/没什么道理。",
+      "sentenceDe": "Davon halte ich nicht so viel.",
+      "sentenceZh": "我觉得这个不怎么样/没什么道理。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p13",
+      "german": "etwas (A)/nichts von etwas (D) halten",
+      "zh": "（笔记短语）",
+      "sentenceDe": "etwas (A)/nichts von etwas (D) halten",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p14",
+      "german": "Es wäre schön, wenn Sie Recht hätten, aber …",
+      "zh": "哎呀，我其实挺希望您是对的，但是 … 第二虚拟式表示与事实不符",
+      "sentenceDe": "Es wäre schön, wenn Sie Recht hätten, aber …",
+      "sentenceZh": "哎呀，我其实挺希望您是对的，但是 … 第二虚拟式表示与事实不符",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p15",
+      "german": "… finde ich überhaupt nicht gut.",
+      "zh": "我觉得 … 一点都不好。",
+      "sentenceDe": "… finde ich überhaupt nicht gut.",
+      "sentenceZh": "我觉得 … 一点都不好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p16",
+      "german": "Naturmedizin finde ich überhaupt nicht gut.",
+      "zh": "我觉得天然药物一点都不好。",
+      "sentenceDe": "Naturmedizin finde ich überhaupt nicht gut.",
+      "sentenceZh": "我觉得天然药物一点都不好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p17",
+      "german": "Aber ich glaube, das ist nicht das Richtige für mich.",
+      "zh": "不过我觉得，这对我来说不是最合适的。",
+      "sentenceDe": "Aber ich glaube, das ist nicht das Richtige für mich.",
+      "sentenceZh": "不过我觉得，这对我来说不是最合适的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p18",
+      "german": "Da bin ich ganz anderer Meinung.",
+      "zh": "在这点上我的观点完全不同。",
+      "sentenceDe": "Da bin ich ganz anderer Meinung.",
+      "sentenceZh": "在这点上我的观点完全不同。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p19",
+      "german": "anderer Meinung",
+      "zh": "二格",
+      "sentenceDe": "anderer Meinung",
+      "sentenceZh": "二格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p20",
+      "german": "Sicher, das kann schon sein, aber …",
+      "zh": "当然，您说的当然有可能，但是 …",
+      "sentenceDe": "Sicher, das kann schon sein, aber …",
+      "sentenceZh": "当然，您说的当然有可能，但是 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p21",
+      "german": "Das ist doch Unsinn.",
+      "zh": "这简直是胡说八道了。",
+      "sentenceDe": "Das ist doch Unsinn.",
+      "sentenceZh": "这简直是胡说八道了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p22",
+      "german": "…, weil …",
+      "zh": "引导表原因的从句",
+      "sentenceDe": "…, weil …",
+      "sentenceZh": "引导表原因的从句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p23",
+      "german": "Für mich ist es wichtig, dass …",
+      "zh": "对我来说重要的是 …",
+      "sentenceDe": "Für mich ist es wichtig, dass …",
+      "sentenceZh": "对我来说重要的是 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p24",
+      "german": "Aus diesem Grund .../Deshalb .../Deswegen …",
+      "zh": "出于这种理由 …",
+      "sentenceDe": "Aus diesem Grund .../Deshalb .../Deswegen …",
+      "sentenceZh": "出于这种理由 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p25",
+      "german": "Und dann gibt es noch ein ganz wichtiges Argument für …",
+      "zh": "此外还有一个非常重要的论据来支持 …",
+      "sentenceDe": "Und dann gibt es noch ein ganz wichtiges Argument für …",
+      "sentenceZh": "此外还有一个非常重要的论据来支持 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p26",
+      "german": "Warum …?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Warum …?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p27",
+      "german": "Warum sind Sie dagegen?",
+      "zh": "您为什么反对？",
+      "sentenceDe": "Warum sind Sie dagegen?",
+      "sentenceZh": "您为什么反对？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p28",
+      "german": "Aus welchem Grund glauben Sie das?",
+      "zh": "您是出于哪个理由这样想？",
+      "sentenceDe": "Aus welchem Grund glauben Sie das?",
+      "sentenceZh": "您是出于哪个理由这样想？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-v1",
+      "german": "der Bergbauer",
+      "zh": "山民",
+      "sentenceDe": "der Bergbauer",
+      "sentenceZh": "山民",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v2",
+      "german": "der Bauer",
+      "zh": "阳性弱变化",
+      "sentenceDe": "der Bauer",
+      "sentenceZh": "阳性弱变化",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v3",
+      "german": "die Handarbeit",
+      "zh": "手工劳作",
+      "sentenceDe": "die Handarbeit",
+      "sentenceZh": "手工劳作",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v4",
+      "german": "die Höhe",
+      "zh": "高度",
+      "sentenceDe": "die Höhe",
+      "sentenceZh": "高度",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v5",
+      "german": "die Konkurrenz",
+      "zh": "竞争",
+      "sentenceDe": "die Konkurrenz",
+      "sentenceZh": "竞争",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v6",
+      "german": "der Konkurrent",
+      "zh": "竞争对手",
+      "sentenceDe": "der Konkurrent",
+      "sentenceZh": "竞争对手",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v7",
+      "german": "die Leistung",
+      "zh": "成绩，贡献",
+      "sentenceDe": "die Leistung",
+      "sentenceZh": "成绩，贡献",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v8",
+      "german": "der Traktor",
+      "zh": "拖拉机",
+      "sentenceDe": "der Traktor",
+      "sentenceZh": "拖拉机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v9",
+      "german": "die Bäume",
+      "zh": "砍伐树木",
+      "sentenceDe": "die Bäume",
+      "sentenceZh": "砍伐树木",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v10",
+      "german": "das Vieh",
+      "zh": "家畜",
+      "sentenceDe": "das Vieh",
+      "sentenceZh": "家畜",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v11",
+      "german": "die Arbeitsbedingung",
+      "zh": "工作条件",
+      "sentenceDe": "die Arbeitsbedingung",
+      "sentenceZh": "工作条件",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v12",
+      "german": "die Arbeitbedingung",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Arbeitbedingung",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v13",
+      "german": "der Feierabend",
+      "zh": "下班",
+      "sentenceDe": "der Feierabend",
+      "sentenceZh": "下班",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v14",
+      "german": "Feierabend haben",
+      "zh": "下班",
+      "sentenceDe": "Feierabend haben",
+      "sentenceZh": "下班"
+    },
+    {
+      "id": "pd-b1-l22-3-v15",
+      "german": "das Arbeitslosengeld",
+      "zh": "失业金",
+      "sentenceDe": "das Arbeitslosengeld",
+      "sentenceZh": "失业金",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-v16",
+      "german": "der Urlaubsantrag",
+      "zh": "休假申请",
+      "sentenceDe": "der Urlaubsantrag",
+      "sentenceZh": "休假申请",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-3-p29",
+      "german": "es leicht/schwer haben",
+      "zh": "过得很轻松/艰难 Bergbauern haben es heute nicht leicht. 山民今天的生活一点都不轻松。",
+      "sentenceDe": "es leicht/schwer haben",
+      "sentenceZh": "过得很轻松/艰难 Bergbauern haben es heute nicht leicht. 山民今天的生活一点都不轻松。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p30",
+      "german": "Bergbauern haben es heute schwer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bergbauern haben es heute schwer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p31",
+      "german": "es gut haben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "es gut haben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p32",
+      "german": "Du hast es gut.",
+      "zh": "你过得倒是挺好的。",
+      "sentenceDe": "Du hast es gut.",
+      "sentenceZh": "你过得倒是挺好的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p33",
+      "german": "hoch",
+      "zh": "形容词",
+      "sentenceDe": "hoch",
+      "sentenceZh": "形容词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p34",
+      "german": "Ist Herr Keiser mit den sozialen Leistungen zufrieden? Keiser",
+      "zh": "先生对于社会福利感到满意吗？",
+      "sentenceDe": "Ist Herr Keiser mit den sozialen Leistungen zufrieden? Keiser",
+      "sentenceZh": "先生对于社会福利感到满意吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p35",
+      "german": "die soziale Leistungen",
+      "zh": "社会福利，社会救济",
+      "sentenceDe": "die soziale Leistungen",
+      "sentenceZh": "社会福利，社会救济",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p36",
+      "german": "zu Zeiten + Gen.",
+      "zh": "在 … 时期 Zu Zeiten meines Großvaters waren die Arbeiten noch viel mühsamer als heute. 我爷爷那个年代的工作要比现在的辛苦的多。",
+      "sentenceDe": "zu Zeiten + Gen.",
+      "sentenceZh": "在 … 时期 Zu Zeiten meines Großvaters waren die Arbeiten noch viel mühsamer als heute. 我爷爷那个年代的工作要比现在的辛苦的多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p37",
+      "german": "fällen",
+      "zh": "砍伐 Bäume mussten noch mit der Axt gefällt werden. 当时树木还必须用斧头来砍伐。",
+      "sentenceDe": "fällen",
+      "sentenceZh": "砍伐 Bäume mussten noch mit der Axt gefällt werden. 当时树木还必须用斧头来砍伐。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p38",
+      "german": "fallen vi.",
+      "zh": "掉落",
+      "sentenceDe": "fallen vi.",
+      "sentenceZh": "掉落",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p39",
+      "german": "fällen vt.",
+      "zh": "砍伐",
+      "sentenceDe": "fällen vt.",
+      "sentenceZh": "砍伐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p40",
+      "german": "der/die Bekannte, -n",
+      "zh": "熟人 Mit manchen guten Bekannten sprechen wir noch heute Romanisch. 和有些很熟的人我们现在还说罗马语呢。",
+      "sentenceDe": "der/die Bekannte, -n",
+      "sentenceZh": "熟人 Mit manchen guten Bekannten sprechen wir noch heute Romanisch. 和有些很熟的人我们现在还说罗马语呢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p41",
+      "german": "ab/ziehen",
+      "zh": "扣除 Jeden Monat werden mir die Steuer und hohe Beiträge für meine soziale Absicherung vom Gehalt abgezogen. 每个月我的工资都会被扣去税金以及大笔的保险金。",
+      "sentenceDe": "ab/ziehen",
+      "sentenceZh": "扣除 Jeden Monat werden mir die Steuer und hohe Beiträge für meine soziale Absicherung vom Gehalt abgezogen. 每个月我的工资都会被扣去税金以及大笔的保险金。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p42",
+      "german": "regelmäßig",
+      "zh": "有规律的，固定的 Ich habe keinen regelmäßigen Feierabend. 我没有规律的下班时间。",
+      "sentenceDe": "regelmäßig",
+      "sentenceZh": "有规律的，固定的 Ich habe keinen regelmäßigen Feierabend. 我没有规律的下班时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p43",
+      "german": "regelmäßig = die Regel (规则) + mäßig (按照)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "regelmäßig = die Regel (规则) + mäßig (按照)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p44",
+      "german": "entlassen",
+      "zh": "解雇 Als Angestellter kann man entlassen werden. 作为雇员我们可是会被炒鱿鱼的。",
+      "sentenceDe": "entlassen",
+      "sentenceZh": "解雇 Als Angestellter kann man entlassen werden. 作为雇员我们可是会被炒鱿鱼的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p45",
+      "german": "brauchen",
+      "zh": "+ 否定词 + 带 zu 的不定式",
+      "sentenceDe": "brauchen",
+      "sentenceZh": "+ 否定词 + 带 zu 的不定式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p46",
+      "german": "einen Antrag auf etwas (A) stellen",
+      "zh": "申请某事",
+      "sentenceDe": "einen Antrag auf etwas (A) stellen",
+      "sentenceZh": "申请某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p47",
+      "german": "auf",
+      "zh": "作为介词可以表示对未来的期待",
+      "sentenceDe": "auf",
+      "sentenceZh": "作为介词可以表示对未来的期待",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p48",
+      "german": "Zu Zeiten meines Großvaters allerdings waren die Arbeiten noch viel mühsamer als heute.",
+      "zh": "但是我爷爷那个时代的工作和今天相比要辛苦的多的多。",
+      "sentenceDe": "Zu Zeiten meines Großvaters allerdings waren die Arbeiten noch viel mühsamer als heute.",
+      "sentenceZh": "但是我爷爷那个时代的工作和今天相比要辛苦的多的多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-3-p49",
+      "german": "allerdings",
+      "zh": "表转折：但是，然而",
+      "sentenceDe": "allerdings",
+      "sentenceZh": "表转折：但是，然而",
+      "pos": "phrase"
+    }
+  ]
+}

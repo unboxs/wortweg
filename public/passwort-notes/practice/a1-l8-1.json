@@ -1,0 +1,597 @@
+{
+  "lessonId": "a1-l8-1",
+  "unitId": "pd-a1-l8-1",
+  "items": [
+    {
+      "id": "pd-a1-l8-1-v1",
+      "german": "das Projekt",
+      "zh": "项目，方案",
+      "sentenceDe": "das Projekt",
+      "sentenceZh": "项目，方案",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v2",
+      "german": "der Teilnehmer",
+      "zh": "参加者",
+      "sentenceDe": "der Teilnehmer",
+      "sentenceZh": "参加者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v3",
+      "german": "die Kursleiterin",
+      "zh": "学习班女老师",
+      "sentenceDe": "die Kursleiterin",
+      "sentenceZh": "学习班女老师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v4",
+      "german": "der Leiter",
+      "zh": "男领导",
+      "sentenceDe": "der Leiter",
+      "sentenceZh": "男领导",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v5",
+      "german": "Informationen sammeln",
+      "zh": "收集信息",
+      "sentenceDe": "Informationen sammeln",
+      "sentenceZh": "收集信息"
+    },
+    {
+      "id": "pd-a1-l8-1-v6",
+      "german": "das Ergebnis",
+      "zh": "结果；结论",
+      "sentenceDe": "das Ergebnis",
+      "sentenceZh": "结果；结论",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v7",
+      "german": "das Thema",
+      "zh": "主题，题目",
+      "sentenceDe": "das Thema",
+      "sentenceZh": "主题，题目",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v8",
+      "german": "die Gruppe",
+      "zh": "小组",
+      "sentenceDe": "die Gruppe",
+      "sentenceZh": "小组",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v9",
+      "german": "die Wand",
+      "zh": "墙，墙壁",
+      "sentenceDe": "die Wand",
+      "sentenceZh": "墙，墙壁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v10",
+      "german": "die Wandzeitung",
+      "zh": "墙报，壁报",
+      "sentenceDe": "die Wandzeitung",
+      "sentenceZh": "墙报，壁报",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v11",
+      "german": "der Maler",
+      "zh": "画家",
+      "sentenceDe": "der Maler",
+      "sentenceZh": "画家",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v12",
+      "german": "der Zeichner",
+      "zh": "绘画者",
+      "sentenceDe": "der Zeichner",
+      "sentenceZh": "绘画者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v13",
+      "german": "die Bratwurst",
+      "zh": "煎香肠",
+      "sentenceDe": "die Bratwurst",
+      "sentenceZh": "煎香肠",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v14",
+      "german": "das Würstschen",
+      "zh": "小香肠",
+      "sentenceDe": "das Würstschen",
+      "sentenceZh": "小香肠",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v15",
+      "german": "die Partei",
+      "zh": "党，党派",
+      "sentenceDe": "die Partei",
+      "sentenceZh": "党，党派",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v16",
+      "german": "die Party",
+      "zh": "派对",
+      "sentenceDe": "die Party",
+      "sentenceZh": "派对",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v17",
+      "german": "die Kommunistische",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Kommunistische",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v18",
+      "german": "der Reichsparteitag",
+      "zh": "全国党代表大会",
+      "sentenceDe": "der Reichsparteitag",
+      "sentenceZh": "全国党代表大会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v19",
+      "german": "der Hauptbahnhof",
+      "zh": "火车总站",
+      "sentenceDe": "der Hauptbahnhof",
+      "sentenceZh": "火车总站",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v20",
+      "german": "das Hauptproblem",
+      "zh": "主要问题",
+      "sentenceDe": "das Hauptproblem",
+      "sentenceZh": "主要问题",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v21",
+      "german": "das Handwerk",
+      "zh": "手工业",
+      "sentenceDe": "das Handwerk",
+      "sentenceZh": "手工业",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v22",
+      "german": "das Atelier",
+      "zh": ") 时装店，工作室",
+      "sentenceDe": "das Atelier",
+      "sentenceZh": ") 时装店，工作室",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-v23",
+      "german": "die Mode",
+      "zh": "流行式样，时髦",
+      "sentenceDe": "die Mode",
+      "sentenceZh": "流行式样，时髦",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-1-p1",
+      "german": "ein Projekt machen",
+      "zh": "做一个项目",
+      "sentenceDe": "ein Projekt machen",
+      "sentenceZh": "做一个项目",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p2",
+      "german": "teil/nehmen",
+      "zh": "动词：参加 -> 词干： teilnehm",
+      "sentenceDe": "teil/nehmen",
+      "sentenceZh": "动词：参加 -> 词干： teilnehm",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p3",
+      "german": "Teilnehmer = teilnehm + er",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Teilnehmer = teilnehm + er",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p4",
+      "german": "kennen lernen",
+      "zh": "结识，认识 Gestern habe ich einen Mann kennen gelernt. 昨天我认识了一位先生。",
+      "sentenceDe": "kennen lernen",
+      "sentenceZh": "结识，认识 Gestern habe ich einen Mann kennen gelernt. 昨天我认识了一位先生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p5",
+      "german": "kennen lernen = get to know (Eng.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "kennen lernen = get to know (Eng.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p6",
+      "german": "lernen (= gehen)",
+      "zh": "+ 动词原形，例： spazieren gehen, einkaufen gehen",
+      "sentenceDe": "lernen (= gehen)",
+      "sentenceZh": "+ 动词原形，例： spazieren gehen, einkaufen gehen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p7",
+      "german": "kennen (认识) = know (Eng.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "kennen (认识) = know (Eng.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p8",
+      "german": "hat kennen gelernt",
+      "zh": "过去分词",
+      "sentenceDe": "hat kennen gelernt",
+      "sentenceZh": "过去分词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p9",
+      "german": "kennen lernen",
+      "zh": "表瞬间的动作：用完成时 Jetzt kenne ich ihn. 现在我就认识他了。",
+      "sentenceDe": "kennen lernen",
+      "sentenceZh": "表瞬间的动作：用完成时 Jetzt kenne ich ihn. 现在我就认识他了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p10",
+      "german": "kennen",
+      "zh": "表状态：用现在时",
+      "sentenceDe": "kennen",
+      "sentenceZh": "表状态：用现在时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p11",
+      "german": "lernen",
+      "zh": "+ 动词原形，举例",
+      "sentenceDe": "lernen",
+      "sentenceZh": "+ 动词原形，举例",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p12",
+      "german": "singen lernen",
+      "zh": "学唱歌",
+      "sentenceDe": "singen lernen",
+      "sentenceZh": "学唱歌",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p13",
+      "german": "fahren lernen",
+      "zh": "学开车",
+      "sentenceDe": "fahren lernen",
+      "sentenceZh": "学开车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p14",
+      "german": "Kursleiterin = Kurs (课程) + Leiterin (领导)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kursleiterin = Kurs (课程) + Leiterin (领导)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p15",
+      "german": "über",
+      "zh": "关于，(相当于 about (Eng.)) ein Film über Deutschland 关于德国的电影",
+      "sentenceDe": "über",
+      "sentenceZh": "关于，(相当于 about (Eng.)) ein Film über Deutschland 关于德国的电影",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p16",
+      "german": "sammeln",
+      "zh": "收集 Die Kursteilnehmer sammeln Informationen über Nürnberg. 课程的参与者都在收集关于纽伦堡的信息。",
+      "sentenceDe": "sammeln",
+      "sentenceZh": "收集 Die Kursteilnehmer sammeln Informationen über Nürnberg. 课程的参与者都在收集关于纽伦堡的信息。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p17",
+      "german": "später",
+      "zh": "此后，过后 Später bringen sie die Informationen in den Kurs. 之后他们会把信息再次带回到课堂上来。",
+      "sentenceDe": "später",
+      "sentenceZh": "此后，过后 Später bringen sie die Informationen in den Kurs. 之后他们会把信息再次带回到课堂上来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p18",
+      "german": "spät",
+      "zh": "晚的，迟的 (相当于 late) / später 相当于 later",
+      "sentenceDe": "spät",
+      "sentenceZh": "晚的，迟的 (相当于 late) / später 相当于 later",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p19",
+      "german": "Bis Morgen!",
+      "zh": "明天见！",
+      "sentenceDe": "Bis Morgen!",
+      "sentenceZh": "明天见！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p20",
+      "german": "Bis später!",
+      "zh": "回见！",
+      "sentenceDe": "Bis später!",
+      "sentenceZh": "回见！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p21",
+      "german": "vor/stellen",
+      "zh": "介绍",
+      "sentenceDe": "vor/stellen",
+      "sentenceZh": "介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p22",
+      "german": "interviewen",
+      "zh": "采访，访问 Die Kursteilnehmer interviewen die Leute. 课程的参与者在对人们进行采访。",
+      "sentenceDe": "interviewen",
+      "sentenceZh": "采访，访问 Die Kursteilnehmer interviewen die Leute. 课程的参与者在对人们进行采访。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p23",
+      "german": "hat interviewt",
+      "zh": "过去分词",
+      "sentenceDe": "hat interviewt",
+      "sentenceZh": "过去分词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p24",
+      "german": "wählen",
+      "zh": "选择 Wählen Sie ein Projektthema. 请您选择一个项目主题。",
+      "sentenceDe": "wählen",
+      "sentenceZh": "选择 Wählen Sie ein Projektthema. 请您选择一个项目主题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p25",
+      "german": "in Gruppen (字面)",
+      "zh": "在小组里；以小组的形式",
+      "sentenceDe": "in Gruppen (字面)",
+      "sentenceZh": "在小组里；以小组的形式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p26",
+      "german": "zu (einem Thema)",
+      "zh": "针对一个主题 Schreiben Sie Texte zu Ihrem Thema. 请您针对您的主题写相关的文章。",
+      "sentenceDe": "zu (einem Thema)",
+      "sentenceZh": "针对一个主题 Schreiben Sie Texte zu Ihrem Thema. 请您针对您的主题写相关的文章。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p27",
+      "german": "zu (此处为)",
+      "zh": "关于",
+      "sentenceDe": "zu (此处为)",
+      "sentenceZh": "关于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p28",
+      "german": "zu einem Thema",
+      "zh": "为固定搭配！",
+      "sentenceDe": "zu einem Thema",
+      "sentenceZh": "为固定搭配！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p29",
+      "german": "Wand",
+      "zh": "室内的墙",
+      "sentenceDe": "Wand",
+      "sentenceZh": "室内的墙",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p30",
+      "german": "Wandzeitung = Wand (墙) + Zeitung (报纸)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wandzeitung = Wand (墙) + Zeitung (报纸)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p31",
+      "german": "typisch",
+      "zh": "典型的 Was ist typisch für Nürnberg? 对于纽伦堡来说什么是典型的呢？",
+      "sentenceDe": "typisch",
+      "sentenceZh": "典型的 Was ist typisch für Nürnberg? 对于纽伦堡来说什么是典型的呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p32",
+      "german": "malen",
+      "zh": "动词：画画",
+      "sentenceDe": "malen",
+      "sentenceZh": "动词：画画",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p33",
+      "german": "zeichnen",
+      "zh": "动词：绘画",
+      "sentenceDe": "zeichnen",
+      "sentenceZh": "动词：绘画",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p34",
+      "german": "malen",
+      "zh": "和 zeichnen 的区别",
+      "sentenceDe": "malen",
+      "sentenceZh": "和 zeichnen 的区别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p35",
+      "german": "zeichnen",
+      "zh": "硬的笔作画 (用铅笔，钢笔作画)",
+      "sentenceDe": "zeichnen",
+      "sentenceZh": "硬的笔作画 (用铅笔，钢笔作画)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p36",
+      "german": "braten",
+      "zh": "各种用油的烹饪手段：煎，炸，炒",
+      "sentenceDe": "braten",
+      "sentenceZh": "各种用油的烹饪手段：煎，炸，炒",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p37",
+      "german": "Wurst",
+      "zh": "香肠",
+      "sentenceDe": "Wurst",
+      "sentenceZh": "香肠",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p38",
+      "german": "chen",
+      "zh": "后缀：小... (以此结尾的单词都是中性，复数保持不变)",
+      "sentenceDe": "chen",
+      "sentenceZh": "后缀：小... (以此结尾的单词都是中性，复数保持不变)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p39",
+      "german": "probieren",
+      "zh": "品尝，尝 Probieren Sie mal (den Wein)! 您快试一试 (葡萄酒)！ / Probieren Sie mal das T-Shirt. 请您试一试这件T恤。",
+      "sentenceDe": "probieren",
+      "sentenceZh": "品尝，尝 Probieren Sie mal (den Wein)! 您快试一试 (葡萄酒)！ / Probieren Sie mal das T-Shirt. 请您试一试这件T恤。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p40",
+      "german": "hat probiert",
+      "zh": "过去分词",
+      "sentenceDe": "hat probiert",
+      "sentenceZh": "过去分词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p41",
+      "german": "dunkel",
+      "zh": "黑暗的，暗淡的 Es ist dunkel. 天晚了，好暗呀。",
+      "sentenceDe": "dunkel",
+      "sentenceZh": "黑暗的，暗淡的 Es ist dunkel. 天晚了，好暗呀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p42",
+      "german": "Deutschland hat eine dunkle Vergangenheit.",
+      "zh": "德国拥有黑暗的过去。",
+      "sentenceDe": "Deutschland hat eine dunkle Vergangenheit.",
+      "sentenceZh": "德国拥有黑暗的过去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p43",
+      "german": "Reich",
+      "zh": "王国，帝国",
+      "sentenceDe": "Reich",
+      "sentenceZh": "王国，帝国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p44",
+      "german": "Reichsparteitag",
+      "zh": "第三帝国时期的党代表大会",
+      "sentenceDe": "Reichsparteitag",
+      "sentenceZh": "第三帝国时期的党代表大会",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p45",
+      "german": "Haupt",
+      "zh": "总，主要 Der Brunnen auf dem Hauptmarkt ist sehr alt. 位于中心的喷泉历史已经非常悠久了。",
+      "sentenceDe": "Haupt",
+      "sentenceZh": "总，主要 Der Brunnen auf dem Hauptmarkt ist sehr alt. 位于中心的喷泉历史已经非常悠久了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p46",
+      "german": "Markt",
+      "zh": "市场； Hauptmarkt 中心市场",
+      "sentenceDe": "Markt",
+      "sentenceZh": "市场； Hauptmarkt 中心市场",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p47",
+      "german": "Hand",
+      "zh": "手； Werk (相当于 work)； die Tradition, -en 传统",
+      "sentenceDe": "Hand",
+      "sentenceZh": "手； Werk (相当于 work)； die Tradition, -en 传统",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p48",
+      "german": "modern",
+      "zh": "现代的，摩登的 Nürnberg ist aber auch eine moderne Stadt. 纽伦堡也是一座现代的城市。",
+      "sentenceDe": "modern",
+      "sentenceZh": "现代的，摩登的 Nürnberg ist aber auch eine moderne Stadt. 纽伦堡也是一座现代的城市。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p49",
+      "german": "Nürnberg kennen lernen",
+      "zh": "了解纽伦堡",
+      "sentenceDe": "Nürnberg kennen lernen",
+      "sentenceZh": "了解纽伦堡",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p50",
+      "german": "Ich möchte Nürnberg kennen.",
+      "zh": "(错误！) 了解纽伦堡是一个动态的动作，一定要用 kennen lernen。例： Ich möchte Deutschland kennen lernen. 我想了解德国。",
+      "sentenceDe": "Ich möchte Nürnberg kennen.",
+      "sentenceZh": "(错误！) 了解纽伦堡是一个动态的动作，一定要用 kennen lernen。例： Ich möchte Deutschland kennen lernen. 我想了解德国。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-1-p51",
+      "german": "ein Projekt über Nürnberg planen",
+      "zh": "策划了一个关于纽伦堡的项目",
+      "sentenceDe": "ein Projekt über Nürnberg planen",
+      "sentenceZh": "策划了一个关于纽伦堡的项目",
+      "pos": "phrase"
+    }
+  ]
+}

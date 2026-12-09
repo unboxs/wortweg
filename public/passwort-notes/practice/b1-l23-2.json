@@ -1,0 +1,518 @@
+{
+  "lessonId": "b1-l23-2",
+  "unitId": "pd-b1-l23-2",
+  "items": [
+    {
+      "id": "pd-b1-l23-2-v1",
+      "german": "die Tradition",
+      "zh": "传统",
+      "sentenceDe": "die Tradition",
+      "sentenceZh": "传统",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v2",
+      "german": "das Volksfest",
+      "zh": "民族节日",
+      "sentenceDe": "das Volksfest",
+      "sentenceZh": "民族节日",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v3",
+      "german": "die Volksmusik",
+      "zh": "民族音乐",
+      "sentenceDe": "die Volksmusik",
+      "sentenceZh": "民族音乐",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v4",
+      "german": "der Volkstanz",
+      "zh": "民族舞蹈",
+      "sentenceDe": "der Volkstanz",
+      "sentenceZh": "民族舞蹈",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v5",
+      "german": "der Vergnügungspark",
+      "zh": "移动乐园",
+      "sentenceDe": "der Vergnügungspark",
+      "sentenceZh": "移动乐园",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v6",
+      "german": "der Trachtenumzug",
+      "zh": "民族服饰游行",
+      "sentenceDe": "der Trachtenumzug",
+      "sentenceZh": "民族服饰游行",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v7",
+      "german": "der Reigen",
+      "zh": "圆舞，围圈跳舞",
+      "sentenceDe": "der Reigen",
+      "sentenceZh": "圆舞，围圈跳舞",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-p1",
+      "german": "Berühmt ist das große Volksfest “Villacher Kirchtag”, das mit einem feierlichen Gottesdienst eingeleitet wird.",
+      "zh": "其中著名的是由节庆的宗教仪式拉开帷幕的盛大民族节日 Villach 的教堂纪念日。",
+      "sentenceDe": "Berühmt ist das große Volksfest “Villacher Kirchtag”, das mit einem feierlichen Gottesdienst eingeleitet wird.",
+      "sentenceZh": "其中著名的是由节庆的宗教仪式拉开帷幕的盛大民族节日 Villach 的教堂纪念日。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p2",
+      "german": "Dann folgen eine Woche lang Veranstaltungen mit Volksmusik und Volkstanz, es gibt einen Vergnügungspark und als Höhepunkt einen festlichen Trachtenumzug.",
+      "zh": "紧接着是为期一周的民族音乐和民族舞蹈的活动，现场还有一个移动乐园，整个活动的最高潮是充满节日气氛的民族服饰游行。",
+      "sentenceDe": "Dann folgen eine Woche lang Veranstaltungen mit Volksmusik und Volkstanz, es gibt einen Vergnügungspark und als Höhepunkt einen festlichen Trachtenumzug.",
+      "sentenceZh": "紧接着是为期一周的民族音乐和民族舞蹈的活动，现场还有一个移动乐园，整个活动的最高潮是充满节日气氛的民族服饰游行。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p3",
+      "german": "In manchen Orten gibt es Kärtner, deren Muttersprache Slowenisch ist.",
+      "zh": "在有些地方甚至有克恩顿州人，他们的母语是斯洛文尼亚语。",
+      "sentenceDe": "In manchen Orten gibt es Kärtner, deren Muttersprache Slowenisch ist.",
+      "sentenceZh": "在有些地方甚至有克恩顿州人，他们的母语是斯洛文尼亚语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p4",
+      "german": "Außer der Landeshauptstadt Klagenfurt liegt an seinem Ufer der Ort Velden, eines der beliebtesten Urlaubsziele Kärntens.",
+      "zh": "除了克恩顿州的州府 Klagenfurt，Velden 也位于维尔特湖的湖畔，它是克恩顿州最受欢迎的旅游胜地之一。",
+      "sentenceDe": "Außer der Landeshauptstadt Klagenfurt liegt an seinem Ufer der Ort Velden, eines der beliebtesten Urlaubsziele Kärntens.",
+      "sentenceZh": "除了克恩顿州的州府 Klagenfurt，Velden 也位于维尔特湖的湖畔，它是克恩顿州最受欢迎的旅游胜地之一。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p5",
+      "german": "außer",
+      "zh": "除了",
+      "sentenceDe": "außer",
+      "sentenceZh": "除了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p6",
+      "german": "am Ufer",
+      "zh": "在岸边",
+      "sentenceDe": "am Ufer",
+      "sentenceZh": "在岸边",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p7",
+      "german": "einer/ein(e)s/eine der + Pl. ...",
+      "zh": "之一",
+      "sentenceDe": "einer/ein(e)s/eine der + Pl. ...",
+      "sentenceZh": "之一",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p8",
+      "german": "Tagsüber sind den Sport- und Freizeitmöglichkeiten keine Grenzen gesetzt, am Abend heißt es “sehen und gesehen werden” entlang der Spaßmeile mit Bars, Restaurants und Diskotheken.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Tagsüber sind den Sport- und Freizeitmöglichkeiten keine Grenzen gesetzt, am Abend heißt es “sehen und gesehen werden” entlang der Spaßmeile mit Bars, Restaurants und Diskotheken.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p9",
+      "german": "die Spaßmeile = der Spaß (乐趣) + die Meile (英里)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die Spaßmeile = der Spaß (乐趣) + die Meile (英里)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p10",
+      "german": "Danke, dass Sie so zahlreich erschienen sind, darüber freuen wir uns von Herzen.",
+      "zh": "非常感谢，能有这么多人参加我们的活动，对此我们衷心地感到高兴。",
+      "sentenceDe": "Danke, dass Sie so zahlreich erschienen sind, darüber freuen wir uns von Herzen.",
+      "sentenceZh": "非常感谢，能有这么多人参加我们的活动，对此我们衷心地感到高兴。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p11",
+      "german": "erscheinen",
+      "zh": "动词变位",
+      "sentenceDe": "erscheinen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p12",
+      "german": "er erscheint, erschien, ist erschienen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er erscheint, erschien, ist erschienen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p13",
+      "german": "zahlreich",
+      "zh": "大量的",
+      "sentenceDe": "zahlreich",
+      "sentenceZh": "大量的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p14",
+      "german": "sich über etwas (A) freuen",
+      "zh": "对某事感到高兴",
+      "sentenceDe": "sich über etwas (A) freuen",
+      "sentenceZh": "对某事感到高兴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p15",
+      "german": "Mein ganz besonderer Dank gilt aber allen Helferinnen und Helfern, die unser wunderbares Volksfest erst möglich machen.",
+      "zh": "特别要感谢的是所有帮助我们举办这次活动的人。因为如果没有他们的帮助我们这次盛大完美的民族节日是不可能举办的。",
+      "sentenceDe": "Mein ganz besonderer Dank gilt aber allen Helferinnen und Helfern, die unser wunderbares Volksfest erst möglich machen.",
+      "sentenceZh": "特别要感谢的是所有帮助我们举办这次活动的人。因为如果没有他们的帮助我们这次盛大完美的民族节日是不可能举办的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p16",
+      "german": "gelten: er gilt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "gelten: er gilt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p17",
+      "german": "jm gelten",
+      "zh": "针对 … / 涉及 …",
+      "sentenceDe": "jm gelten",
+      "sentenceZh": "针对 … / 涉及 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p18",
+      "german": "etwas möglich machen",
+      "zh": "使 … 成为可能",
+      "sentenceDe": "etwas möglich machen",
+      "sentenceZh": "使 … 成为可能",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p19",
+      "german": "Viele Atrraktionen und Vergnügungen erwarten Sie in der kommenden Woche, und an Essen und Trinken wird es sicherlich nicht fehlen.",
+      "zh": "在接下来的一周您将会看到无比精彩的节目以及各种娱乐活动。此外我们也为大家准备了丰富的美食。",
+      "sentenceDe": "Viele Atrraktionen und Vergnügungen erwarten Sie in der kommenden Woche, und an Essen und Trinken wird es sicherlich nicht fehlen.",
+      "sentenceZh": "在接下来的一周您将会看到无比精彩的节目以及各种娱乐活动。此外我们也为大家准备了丰富的美食。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p20",
+      "german": "es fehlt an etwas (D)",
+      "zh": "缺少 …",
+      "sentenceDe": "es fehlt an etwas (D)",
+      "sentenceZh": "缺少 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p21",
+      "german": "Ich darf Ihnen zunächst sagen, was heute alles geboten ist.",
+      "zh": "请允许我首先向大家介绍一下，今天有哪些活动。",
+      "sentenceDe": "Ich darf Ihnen zunächst sagen, was heute alles geboten ist.",
+      "sentenceZh": "请允许我首先向大家介绍一下，今天有哪些活动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p22",
+      "german": "bieten",
+      "zh": "动词变位",
+      "sentenceDe": "bieten",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p23",
+      "german": "er bietet, bot, hat geboten",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er bietet, bot, hat geboten",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p24",
+      "german": "Den musikalischen Reigen eröffnen wir um 16.30 Uhr mit einem Konzert der Volksmusikkapelle “Kelag” hier auf dem Rathausplatz.",
+      "zh": "下午四点半就在市政厅广场我们将以民族乐队 Kelag 的音乐会拉开舞会的序幕。",
+      "sentenceDe": "Den musikalischen Reigen eröffnen wir um 16.30 Uhr mit einem Konzert der Volksmusikkapelle “Kelag” hier auf dem Rathausplatz.",
+      "sentenceZh": "下午四点半就在市政厅广场我们将以民族乐队 Kelag 的音乐会拉开舞会的序幕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p25",
+      "german": "eröffnen",
+      "zh": "开幕",
+      "sentenceDe": "eröffnen",
+      "sentenceZh": "开幕",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p26",
+      "german": "Ebenfalls direkt hier, hinter mir sozusagen, wird dann unsere beliebte Trachtenmodenschau stattfinden, die Sie auf keinen Fall versäumen sollten.",
+      "zh": "同样也在这里，可以说就在我的身后，我们最受欢迎的民族服饰表演也将在这里举办，这个表演是无论如何都不应该错过的。",
+      "sentenceDe": "Ebenfalls direkt hier, hinter mir sozusagen, wird dann unsere beliebte Trachtenmodenschau stattfinden, die Sie auf keinen Fall versäumen sollten.",
+      "sentenceZh": "同样也在这里，可以说就在我的身后，我们最受欢迎的民族服饰表演也将在这里举办，这个表演是无论如何都不应该错过的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p27",
+      "german": "auf keinen Fall",
+      "zh": "无论如何都不",
+      "sentenceDe": "auf keinen Fall",
+      "sentenceZh": "无论如何都不",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p28",
+      "german": "versäumen",
+      "zh": "错过",
+      "sentenceDe": "versäumen",
+      "sentenceZh": "错过",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p29",
+      "german": "Natürlich dürfen die Tanzveranstaltungen nicht fehlen, aber zunächst sind Sie, verehrtes Publikum, selbst zum Tanzen eingeladen.",
+      "zh": "当然舞蹈活动是不可或缺的，不过首先我们邀请您，尊敬的客人们，能够亲自参加舞蹈活动。",
+      "sentenceDe": "Natürlich dürfen die Tanzveranstaltungen nicht fehlen, aber zunächst sind Sie, verehrtes Publikum, selbst zum Tanzen eingeladen.",
+      "sentenceZh": "当然舞蹈活动是不可或缺的，不过首先我们邀请您，尊敬的客人们，能够亲自参加舞蹈活动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p30",
+      "german": "sind eingeladen",
+      "zh": "状态被动态",
+      "sentenceDe": "sind eingeladen",
+      "sentenceZh": "状态被动态",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p31",
+      "german": "Ab 18 Uhr 30 können Sie sich auf den Tanzböden in der Innenstadt zu Kärntner Live-Musik drehen.",
+      "zh": "晚上六点半之后您可以移步到市中心的舞池，那里有克恩顿州的现场音乐等着大家。",
+      "sentenceDe": "Ab 18 Uhr 30 können Sie sich auf den Tanzböden in der Innenstadt zu Kärntner Live-Musik drehen.",
+      "sentenceZh": "晚上六点半之后您可以移步到市中心的舞池，那里有克恩顿州的现场音乐等着大家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p32",
+      "german": "sich drehen",
+      "zh": "转动",
+      "sentenceDe": "sich drehen",
+      "sentenceZh": "转动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p33",
+      "german": "Ach, beinahe hätte ich es vergessen: Hunger und Durst brauchen Sie wahrhaftig nicht zu leiden: Schon jetzt stehen auf dem Kirchenplatz die Stände mit regionalen Spezialitäten für Sie bereit.",
+      "zh": "啊，我差点忘了还有一点，饮食方面的供应大家完全不需要操心。教堂广场上的摊位已经为大家准备好这个地区特有的美食。",
+      "sentenceDe": "Ach, beinahe hätte ich es vergessen: Hunger und Durst brauchen Sie wahrhaftig nicht zu leiden: Schon jetzt stehen auf dem Kirchenplatz die Stände mit regionalen Spezialitäten für Sie bereit.",
+      "sentenceZh": "啊，我差点忘了还有一点，饮食方面的供应大家完全不需要操心。教堂广场上的摊位已经为大家准备好这个地区特有的美食。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p34",
+      "german": "wahrhaftig = wirklich",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wahrhaftig = wirklich",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p35",
+      "german": "etwas steht für jn bereit …",
+      "zh": "已为某人准备好了",
+      "sentenceDe": "etwas steht für jn bereit …",
+      "sentenceZh": "已为某人准备好了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p36",
+      "german": "regionale Spezialitäten",
+      "zh": "地区美食",
+      "sentenceDe": "regionale Spezialitäten",
+      "sentenceZh": "地区美食",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-v8",
+      "german": "der Gasthof",
+      "zh": "(乡村) 旅店",
+      "sentenceDe": "der Gasthof",
+      "sentenceZh": "(乡村) 旅店",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v9",
+      "german": "die Ortstafel",
+      "zh": "地方布告牌",
+      "sentenceDe": "die Ortstafel",
+      "sentenceZh": "地方布告牌",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v10",
+      "german": "das Amt",
+      "zh": "(政府部门的) 局，处，所等",
+      "sentenceDe": "das Amt",
+      "sentenceZh": "(政府部门的) 局，处，所等",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v11",
+      "german": "das Arbeitsamt",
+      "zh": "劳动局",
+      "sentenceDe": "das Arbeitsamt",
+      "sentenceZh": "劳动局",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v12",
+      "german": "der Höhenrücken",
+      "zh": "山脊",
+      "sentenceDe": "der Höhenrücken",
+      "sentenceZh": "山脊",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v13",
+      "german": "das Mittelalter",
+      "zh": "中世纪",
+      "sentenceDe": "das Mittelalter",
+      "sentenceZh": "中世纪",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v14",
+      "german": "das Altertum",
+      "zh": "古代",
+      "sentenceDe": "das Altertum",
+      "sentenceZh": "古代",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v15",
+      "german": "die Neuzeit",
+      "zh": "近代",
+      "sentenceDe": "die Neuzeit",
+      "sentenceZh": "近代",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-v16",
+      "german": "rein",
+      "zh": "> 纯粹",
+      "sentenceDe": "rein",
+      "sentenceZh": "> 纯粹",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-b1-l23-2-v17",
+      "german": "die Amtssprache",
+      "zh": "官方语言",
+      "sentenceDe": "die Amtssprache",
+      "sentenceZh": "官方语言",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-2-p37",
+      "german": "erziehen (家庭)",
+      "zh": "教育 Sie hat ihre Kinder zweisprachig erzogen. 她对她的孩子进行双语教育。",
+      "sentenceDe": "erziehen (家庭)",
+      "sentenceZh": "教育 Sie hat ihre Kinder zweisprachig erzogen. 她对她的孩子进行双语教育。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p38",
+      "german": "haben … sprechen müssen",
+      "zh": "情态动词的完成时",
+      "sentenceDe": "haben … sprechen müssen",
+      "sentenceZh": "情态动词的完成时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p39",
+      "german": "oberhalb + G.",
+      "zh": "在 … 上面 Der Ort liegt oberhalb des Rosentals. 这个地方就位于玫瑰谷的上方。",
+      "sentenceDe": "oberhalb + G.",
+      "sentenceZh": "在 … 上面 Der Ort liegt oberhalb des Rosentals. 这个地方就位于玫瑰谷的上方。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p40",
+      "german": "innerhalb, außerhalb",
+      "zh": "（笔记短语）",
+      "sentenceDe": "innerhalb, außerhalb",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p41",
+      "german": "sich befinden",
+      "zh": "位于 ...",
+      "sentenceDe": "sich befinden",
+      "sentenceZh": "位于 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p42",
+      "german": "dorthin",
+      "zh": "到那里去 Die Slawen brachten die slowenische Sprache dorthin. 斯拉夫人把斯洛文尼亚的语言带到了那里。",
+      "sentenceDe": "dorthin",
+      "sentenceZh": "到那里去 Die Slawen brachten die slowenische Sprache dorthin. 斯拉夫人把斯洛文尼亚的语言带到了那里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p43",
+      "german": "dort",
+      "zh": "静态 在那里",
+      "sentenceDe": "dort",
+      "sentenceZh": "静态 在那里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p44",
+      "german": "dorthin",
+      "zh": "动态 去那里 Gehen Sie dorthin! 您去那儿！",
+      "sentenceDe": "dorthin",
+      "sentenceZh": "动态 去那里 Gehen Sie dorthin! 您去那儿！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p45",
+      "german": "im Mittelalter",
+      "zh": "在中世纪",
+      "sentenceDe": "im Mittelalter",
+      "sentenceZh": "在中世纪",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p46",
+      "german": "Adj.",
+      "zh": "> 纯的",
+      "sentenceDe": "Adj.",
+      "sentenceZh": "> 纯的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-2-p47",
+      "german": "reines Gold",
+      "zh": "纯金；reines Wasser 纯净的水；reine Stimme 纯净的声音",
+      "sentenceDe": "reines Gold",
+      "sentenceZh": "纯金；reines Wasser 纯净的水；reine Stimme 纯净的声音",
+      "pos": "phrase"
+    }
+  ]
+}

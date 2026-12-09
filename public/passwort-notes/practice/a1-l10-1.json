@@ -1,0 +1,621 @@
+{
+  "lessonId": "a1-l10-1",
+  "unitId": "pd-a1-l10-1",
+  "items": [
+    {
+      "id": "pd-a1-l10-1-v1",
+      "german": "das Haus",
+      "zh": "一幢房子 (=",
+      "sentenceDe": "das Haus",
+      "sentenceZh": "一幢房子 (=",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v2",
+      "german": "die Wohnung",
+      "zh": "一套房子",
+      "sentenceDe": "die Wohnung",
+      "sentenceZh": "一套房子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v3",
+      "german": "das Erdgeschoss",
+      "zh": "底楼",
+      "sentenceDe": "das Erdgeschoss",
+      "sentenceZh": "底楼",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v4",
+      "german": "das Dachgeschoss",
+      "zh": "顶层，顶楼",
+      "sentenceDe": "das Dachgeschoss",
+      "sentenceZh": "顶层，顶楼",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v5",
+      "german": "das Dach",
+      "zh": "屋顶",
+      "sentenceDe": "das Dach",
+      "sentenceZh": "屋顶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v6",
+      "german": "der Stock",
+      "zh": "楼层",
+      "sentenceDe": "der Stock",
+      "sentenceZh": "楼层",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v7",
+      "german": "die Stockwerke",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Stockwerke",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v8",
+      "german": "der Stock",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Stock",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v9",
+      "german": "das Stockwerk",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Stockwerk",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v10",
+      "german": "der Balkon",
+      "zh": "阳台",
+      "sentenceDe": "der Balkon",
+      "sentenceZh": "阳台",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v11",
+      "german": "die Treppe",
+      "zh": "楼梯",
+      "sentenceDe": "die Treppe",
+      "sentenceZh": "楼梯",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v12",
+      "german": "die Stufe",
+      "zh": "以及楼梯，一级台阶",
+      "sentenceDe": "die Stufe",
+      "sentenceZh": "以及楼梯，一级台阶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v13",
+      "german": "das Treppenhaus",
+      "zh": "楼梯间",
+      "sentenceDe": "das Treppenhaus",
+      "sentenceZh": "楼梯间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v14",
+      "german": "der Hof",
+      "zh": "院子",
+      "sentenceDe": "der Hof",
+      "sentenceZh": "院子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v15",
+      "german": "der Garten",
+      "zh": "(房子前的) 花园",
+      "sentenceDe": "der Garten",
+      "sentenceZh": "(房子前的) 花园",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v16",
+      "german": "der Hof",
+      "zh": "(房子后面/房子之间的) 花园",
+      "sentenceDe": "der Hof",
+      "sentenceZh": "(房子后面/房子之间的) 花园",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v17",
+      "german": "die Garage",
+      "zh": ") 车库",
+      "sentenceDe": "die Garage",
+      "sentenceZh": ") 车库",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-p1",
+      "german": "im Erdgeschoss",
+      "zh": "在底楼",
+      "sentenceDe": "im Erdgeschoss",
+      "sentenceZh": "在底楼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p2",
+      "german": "im Dachgeschoss",
+      "zh": "在顶楼",
+      "sentenceDe": "im Dachgeschoss",
+      "sentenceZh": "在顶楼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p3",
+      "german": "Stock",
+      "zh": "本身没有复数形式，复数借用 das Stockwerk 的复数",
+      "sentenceDe": "Stock",
+      "sentenceZh": "本身没有复数形式，复数借用 das Stockwerk 的复数",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p4",
+      "german": "die 4-Zimmer-Wohnung, -en",
+      "zh": "四个房间的住房",
+      "sentenceDe": "die 4-Zimmer-Wohnung, -en",
+      "sentenceZh": "四个房间的住房",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p5",
+      "german": "die 2 Zimmer-Wohnung",
+      "zh": "二室一厅的住房",
+      "sentenceDe": "die 2 Zimmer-Wohnung",
+      "sentenceZh": "二室一厅的住房",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p6",
+      "german": "die 3 Zimmer-Wohnung",
+      "zh": "三室一厅的住房",
+      "sentenceDe": "die 3 Zimmer-Wohnung",
+      "sentenceZh": "三室一厅的住房",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p7",
+      "german": "auf den Balkon gehen",
+      "zh": "去阳台上",
+      "sentenceDe": "auf den Balkon gehen",
+      "sentenceZh": "去阳台上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p8",
+      "german": "auf dem Hof / im Hof",
+      "zh": "在院子里",
+      "sentenceDe": "auf dem Hof / im Hof",
+      "sentenceZh": "在院子里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-v18",
+      "german": "das Zimmer",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Zimmer",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v19",
+      "german": "das Wohnzimmer",
+      "zh": "客厅， 起居室",
+      "sentenceDe": "das Wohnzimmer",
+      "sentenceZh": "客厅， 起居室",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v20",
+      "german": "das Esszimmer",
+      "zh": "餐厅",
+      "sentenceDe": "das Esszimmer",
+      "sentenceZh": "餐厅",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v21",
+      "german": "das Schlafzimmer",
+      "zh": "卧室",
+      "sentenceDe": "das Schlafzimmer",
+      "sentenceZh": "卧室",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v22",
+      "german": "das Kinderzimmer",
+      "zh": "儿童房",
+      "sentenceDe": "das Kinderzimmer",
+      "sentenceZh": "儿童房",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v23",
+      "german": "das Badezimmer",
+      "zh": "浴室",
+      "sentenceDe": "das Badezimmer",
+      "sentenceZh": "浴室",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v24",
+      "german": "die Küche",
+      "zh": "厨房",
+      "sentenceDe": "die Küche",
+      "sentenceZh": "厨房",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v25",
+      "german": "der Frührentner",
+      "zh": "提前退休者",
+      "sentenceDe": "der Frührentner",
+      "sentenceZh": "提前退休者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v26",
+      "german": "der Hausmeister",
+      "zh": "房屋管理员",
+      "sentenceDe": "der Hausmeister",
+      "sentenceZh": "房屋管理员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v27",
+      "german": "die Küchenzeile",
+      "zh": "公寓房中有做饭设备的一面墙。",
+      "sentenceDe": "die Küchenzeile",
+      "sentenceZh": "公寓房中有做饭设备的一面墙。",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v28",
+      "german": "der Austausch-Student",
+      "zh": "交换的留学生",
+      "sentenceDe": "der Austausch-Student",
+      "sentenceZh": "交换的留学生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v29",
+      "german": "die Elektrotechnik",
+      "zh": "电子技术",
+      "sentenceDe": "die Elektrotechnik",
+      "sentenceZh": "电子技术",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v30",
+      "german": "der Zahntechniker",
+      "zh": "(制造) 假牙 (的) 技工",
+      "sentenceDe": "der Zahntechniker",
+      "sentenceZh": "(制造) 假牙 (的) 技工",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v31",
+      "german": "die Marketingassistentin",
+      "zh": "营销助理",
+      "sentenceDe": "die Marketingassistentin",
+      "sentenceZh": "营销助理",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v32",
+      "german": "die Wohnungemeinschaft",
+      "zh": "居住集体",
+      "sentenceDe": "die Wohnungemeinschaft",
+      "sentenceZh": "居住集体",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v33",
+      "german": "Überstunden machen",
+      "zh": "加班",
+      "sentenceDe": "Überstunden machen",
+      "sentenceZh": "加班"
+    },
+    {
+      "id": "pd-a1-l10-1-v34",
+      "german": "der Bergmann",
+      "zh": "矿工",
+      "sentenceDe": "der Bergmann",
+      "sentenceZh": "矿工",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v35",
+      "german": "der Kaufmann",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Kaufmann",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v36",
+      "german": "der Weihnachtsmann",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Weihnachtsmann",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-v37",
+      "german": "die Prüfung",
+      "zh": "考试",
+      "sentenceDe": "die Prüfung",
+      "sentenceZh": "考试",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-1-p9",
+      "german": "Zimmer = room (英语)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zimmer = room (英语)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p10",
+      "german": "im Zimmer",
+      "zh": "在房间里",
+      "sentenceDe": "im Zimmer",
+      "sentenceZh": "在房间里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p11",
+      "german": "essen",
+      "zh": "(动词： 吃) -> ess",
+      "sentenceDe": "essen",
+      "sentenceZh": "(动词： 吃) -> ess",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p12",
+      "german": "schlafen",
+      "zh": "(动词： 睡觉) -> schlaf",
+      "sentenceDe": "schlafen",
+      "sentenceZh": "(动词： 睡觉) -> schlaf",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p13",
+      "german": "baden",
+      "zh": "洗澡，游泳",
+      "sentenceDe": "baden",
+      "sentenceZh": "洗澡，游泳",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p14",
+      "german": "in der Küche",
+      "zh": "在厨房",
+      "sentenceDe": "in der Küche",
+      "sentenceZh": "在厨房",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p15",
+      "german": "Frührentner = früh (早的) + der Rentner (退休的人)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frührentner = früh (早的) + der Rentner (退休的人)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p16",
+      "german": "nebenbei",
+      "zh": "此外， 兼职地 Er arbeitet nebenbei als Hausmeister. 他兼职做 Hausmeister。",
+      "sentenceDe": "nebenbei",
+      "sentenceZh": "此外， 兼职地 Er arbeitet nebenbei als Hausmeister. 他兼职做 Hausmeister。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p17",
+      "german": "neben",
+      "zh": "在...的旁边",
+      "sentenceDe": "neben",
+      "sentenceZh": "在...的旁边",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p18",
+      "german": "Hausmeister = das Haus (房子) + der Meister",
+      "zh": "(大师， 师傅)",
+      "sentenceDe": "Hausmeister = das Haus (房子) + der Meister",
+      "sentenceZh": "(大师， 师傅)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p19",
+      "german": "ein/tragen",
+      "zh": "填入 Bitte tragen Sie die richtigen Wörter ein. 请您填入正确的单词。",
+      "sentenceDe": "ein/tragen",
+      "sentenceZh": "填入 Bitte tragen Sie die richtigen Wörter ein. 请您填入正确的单词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p20",
+      "german": "ein",
+      "zh": "有进去的意思",
+      "sentenceDe": "ein",
+      "sentenceZh": "有进去的意思",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p21",
+      "german": "tragen",
+      "zh": "的变位： er trägt ein, hat eingetragen",
+      "sentenceDe": "tragen",
+      "sentenceZh": "的变位： er trägt ein, hat eingetragen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p22",
+      "german": "Küchenzeile = die Küche (厨房) + die Zeile",
+      "zh": "(行/排/列)",
+      "sentenceDe": "Küchenzeile = die Küche (厨房) + die Zeile",
+      "sentenceZh": "(行/排/列)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p23",
+      "german": "die erste Zeile",
+      "zh": "第一行",
+      "sentenceDe": "die erste Zeile",
+      "sentenceZh": "第一行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p24",
+      "german": "Singapur (Stadtstaat)",
+      "zh": "新加坡 Tao Gui kommt aus Singapur. Tao Gui 是新加坡人。",
+      "sentenceDe": "Singapur (Stadtstaat)",
+      "sentenceZh": "新加坡 Tao Gui kommt aus Singapur. Tao Gui 是新加坡人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p25",
+      "german": "Stadtstaat (城市国家) = die Stadt (城市) + der Staat (国家)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Stadtstaat (城市国家) = die Stadt (城市) + der Staat (国家)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p26",
+      "german": "Elektrotechnik = Elektro-(电子的) + die Technik (技术)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Elektrotechnik = Elektro-(电子的) + die Technik (技术)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p27",
+      "german": "Zahtechniker = der Zahn (牙齿) + die Techniker (技术)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zahtechniker = der Zahn (牙齿) + die Techniker (技术)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p28",
+      "german": "der/die Angestellte, -n",
+      "zh": "职员 Federica arbeitet als Telekom-Angestellte. Federica 是一名电信职员。",
+      "sentenceDe": "der/die Angestellte, -n",
+      "sentenceZh": "职员 Federica arbeitet als Telekom-Angestellte. Federica 是一名电信职员。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p29",
+      "german": "Angestellt",
+      "zh": "形容词作名词： der Angestellte (男) 职员, die Angestellte (女) 职员",
+      "sentenceDe": "Angestellt",
+      "sentenceZh": "形容词作名词： der Angestellte (男) 职员, die Angestellte (女) 职员",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p30",
+      "german": "an/stellen",
+      "zh": "雇佣； angestellt 被雇佣的",
+      "sentenceDe": "an/stellen",
+      "sentenceZh": "雇佣； angestellt 被雇佣的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p31",
+      "german": "Marketingassistentin = das Marketing (市场营销) + die Assistentin (女助理)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Marketingassistentin = das Marketing (市场营销) + die Assistentin (女助理)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p32",
+      "german": "Wohngemeinschaft",
+      "zh": "简称： WG",
+      "sentenceDe": "Wohngemeinschaft",
+      "sentenceZh": "简称： WG",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p33",
+      "german": "etwas (ein bisschen)",
+      "zh": "一点儿， 稍许 Darf es etwas mehr ein? 多一点可以吗？（售货员用语）",
+      "sentenceDe": "etwas (ein bisschen)",
+      "sentenceZh": "一点儿， 稍许 Darf es etwas mehr ein? 多一点可以吗？（售货员用语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p34",
+      "german": "etwas",
+      "zh": "> 修饰比较级 mehr 的程度",
+      "sentenceDe": "etwas",
+      "sentenceZh": "> 修饰比较级 mehr 的程度",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p35",
+      "german": "viel mehr",
+      "zh": "多的多",
+      "sentenceDe": "viel mehr",
+      "sentenceZh": "多的多",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p36",
+      "german": "etwas/ein bisschen mehr",
+      "zh": "多一些",
+      "sentenceDe": "etwas/ein bisschen mehr",
+      "sentenceZh": "多一些",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p37",
+      "german": "pro",
+      "zh": "每一， 每个 Pro Woche arbeite ich mehr als 40 Stunden. 每周我工作都超过40小时。",
+      "sentenceDe": "pro",
+      "sentenceZh": "每一， 每个 Pro Woche arbeite ich mehr als 40 Stunden. 每周我工作都超过40小时。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p38",
+      "german": "Das Essen kostet pro Person",
+      "zh": "200. 吃饭每人两百块钱。",
+      "sentenceDe": "Das Essen kostet pro Person",
+      "sentenceZh": "200. 吃饭每人两百块钱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p39",
+      "german": "Überstunden = übers- (超过) + die Stunde (小时)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Überstunden = übers- (超过) + die Stunde (小时)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-1-p40",
+      "german": "eine Prüfung machen / schreiben",
+      "zh": "参加考试",
+      "sentenceDe": "eine Prüfung machen / schreiben",
+      "sentenceZh": "参加考试",
+      "pos": "phrase"
+    }
+  ]
+}

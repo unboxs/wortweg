@@ -1,0 +1,382 @@
+{
+  "lessonId": "a2-l11-2",
+  "unitId": "pd-a2-l11-2",
+  "items": [
+    {
+      "id": "pd-a2-l11-2-v1",
+      "german": "die Einrichtung",
+      "zh": "布置装饰",
+      "sentenceDe": "die Einrichtung",
+      "sentenceZh": "布置装饰",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v2",
+      "german": "der Gegenstand",
+      "zh": "东西，物品",
+      "sentenceDe": "der Gegenstand",
+      "sentenceZh": "东西，物品",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v3",
+      "german": "der Einrichtungsgegenstand",
+      "zh": "用于布置的物品",
+      "sentenceDe": "der Einrichtungsgegenstand",
+      "sentenceZh": "用于布置的物品",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v4",
+      "german": "der Herd",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Herd",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v5",
+      "german": "die Spüle",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Spüle",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v6",
+      "german": "der Kochtopf",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Kochtopf",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v7",
+      "german": "die Spülmaschine",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Spülmaschine",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v8",
+      "german": "der Mülleimer",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Mülleimer",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v9",
+      "german": "der Kühlschrank",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Kühlschrank",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v10",
+      "german": "der Schrank",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Schrank",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v11",
+      "german": "der Schreibtisch",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Schreibtisch",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v12",
+      "german": "der Stuhl",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Stuhl",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v13",
+      "german": "das Regal",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Regal",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v14",
+      "german": "das Bücherregal",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Bücherregal",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v15",
+      "german": "die Lampe",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Lampe",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v16",
+      "german": "das Sofa",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Sofa",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v17",
+      "german": "der Staubsauger",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Staubsauger",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v18",
+      "german": "der Teppich",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Teppich",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v19",
+      "german": "das Waschbecken",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Waschbecken",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v20",
+      "german": "die Badewanne",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Badewanne",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v21",
+      "german": "der Spiegel",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Spiegel",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v22",
+      "german": "der Trockner",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Trockner",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v23",
+      "german": "trocken",
+      "zh": "干的",
+      "sentenceDe": "trocken",
+      "sentenceZh": "干的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l11-2-v24",
+      "german": "die Waschmaschine",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Waschmaschine",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v25",
+      "german": "ausruhen",
+      "zh": "休息",
+      "sentenceDe": "ausruhen",
+      "sentenceZh": "休息",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l11-2-v26",
+      "german": "die Anzeige",
+      "zh": "广告",
+      "sentenceDe": "die Anzeige",
+      "sentenceZh": "广告",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v27",
+      "german": "die Kleinanzeige",
+      "zh": "小广告",
+      "sentenceDe": "die Kleinanzeige",
+      "sentenceZh": "小广告",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v28",
+      "german": "die Werbung",
+      "zh": "电视广告",
+      "sentenceDe": "die Werbung",
+      "sentenceZh": "电视广告",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-v29",
+      "german": "kostenlos",
+      "zh": "免费的",
+      "sentenceDe": "kostenlos",
+      "sentenceZh": "免费的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l11-2-v30",
+      "german": "die Email-Adresse",
+      "zh": "电子邮件地址",
+      "sentenceDe": "die Email-Adresse",
+      "sentenceZh": "电子邮件地址",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-2-p1",
+      "german": "eingerichtet sein",
+      "zh": "（笔记短语）",
+      "sentenceDe": "eingerichtet sein",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p2",
+      "german": "Sabines Zimmer ist gut eingerichtet. Sabine",
+      "zh": "的房间布置得很好。",
+      "sentenceDe": "Sabines Zimmer ist gut eingerichtet. Sabine",
+      "sentenceZh": "的房间布置得很好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p3",
+      "german": "Auf dieser Zeichnung sehen Sie viele Einrichtungsgegenstände.",
+      "zh": "在图片上您可以看到许多关于布置摆设的东西。",
+      "sentenceDe": "Auf dieser Zeichnung sehen Sie viele Einrichtungsgegenstände.",
+      "sentenceZh": "在图片上您可以看到许多关于布置摆设的东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p4",
+      "german": "Ohne Kochtöpfe kann ich nicht kochen.",
+      "zh": "如果没有锅子的话，我们没有办法煮东西。",
+      "sentenceDe": "Ohne Kochtöpfe kann ich nicht kochen.",
+      "sentenceZh": "如果没有锅子的话，我们没有办法煮东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p5",
+      "german": "Meine Spülmaschine hilft mir sehr.",
+      "zh": "我的洗碗机对于我的帮助很大。",
+      "sentenceDe": "Meine Spülmaschine hilft mir sehr.",
+      "sentenceZh": "我的洗碗机对于我的帮助很大。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p6",
+      "german": "Im Wohnzimmer von Magda steht ein Sofa. Magda",
+      "zh": "他家的起居室有一张沙发。",
+      "sentenceDe": "Im Wohnzimmer von Magda steht ein Sofa. Magda",
+      "sentenceZh": "他家的起居室有一张沙发。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p7",
+      "german": "m. Staub",
+      "zh": "尘埃 / saugen v. 吸",
+      "sentenceDe": "m. Staub",
+      "sentenceZh": "尘埃 / saugen v. 吸",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p8",
+      "german": "Spüle",
+      "zh": "一般是厨房间里洗蔬菜，洗碗的水槽。 Waschbecken 一般是指在洗手间浴室的洗手台。",
+      "sentenceDe": "Spüle",
+      "sentenceZh": "一般是厨房间里洗蔬菜，洗碗的水槽。 Waschbecken 一般是指在洗手间浴室的洗手台。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p9",
+      "german": "Ohne Waschmaschine möchte ich nicht waschen.",
+      "zh": "没有洗衣机的话，我就不想去洗衣服了。",
+      "sentenceDe": "Ohne Waschmaschine möchte ich nicht waschen.",
+      "sentenceZh": "没有洗衣机的话，我就不想去洗衣服了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p10",
+      "german": "ausruhen",
+      "zh": "是及物动词，反身动词 (sich 有时可省略)",
+      "sentenceDe": "ausruhen",
+      "sentenceZh": "是及物动词，反身动词 (sich 有时可省略)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p11",
+      "german": "ich ruhe mich aus.",
+      "zh": "也可以说",
+      "sentenceDe": "ich ruhe mich aus.",
+      "sentenceZh": "也可以说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p12",
+      "german": "höchstens adv.",
+      "zh": "最多 Eine gebrauchte Waschmaschine darf höchstens 100 Euro kosten. 一个二手的洗衣机不应该超过100欧。",
+      "sentenceDe": "höchstens adv.",
+      "sentenceZh": "最多 Eine gebrauchte Waschmaschine darf höchstens 100 Euro kosten. 一个二手的洗衣机不应该超过100欧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p13",
+      "german": "mindestens adv.",
+      "zh": "至少 Eine neue Spülmaschine kostet mindestens 200 Euro. 一个新的洗碗机最起码要200欧。",
+      "sentenceDe": "mindestens adv.",
+      "sentenceZh": "至少 Eine neue Spülmaschine kostet mindestens 200 Euro. 一个新的洗碗机最起码要200欧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p14",
+      "german": "Anzeige",
+      "zh": "和 Kleinanzeige 都表示报纸上的广告，Werbung 表示电视里的广告。",
+      "sentenceDe": "Anzeige",
+      "sentenceZh": "和 Kleinanzeige 都表示报纸上的广告，Werbung 表示电视里的广告。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p15",
+      "german": "gebührenfrei",
+      "zh": "免费的 (一般指学费) In vielen Bundesländern kann man gebührenfrei studieren. 在德国许多州都是免学费的。",
+      "sentenceDe": "gebührenfrei",
+      "sentenceZh": "免费的 (一般指学费) In vielen Bundesländern kann man gebührenfrei studieren. 在德国许多州都是免学费的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p16",
+      "german": "jeweils",
+      "zh": "每次",
+      "sentenceDe": "jeweils",
+      "sentenceZh": "每次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-2-p17",
+      "german": "jeweils = jedes Mal",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jeweils = jedes Mal",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

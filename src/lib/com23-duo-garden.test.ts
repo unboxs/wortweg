@@ -7,8 +7,8 @@ import { shouldOfferVerbQuest } from '../data/courses/a1-path/buildPasswortUnit'
 const root = join(import.meta.dirname, '../..')
 
 describe('COM-23 Duo + Passwort spine', () => {
-  it('a1-path spine is Passwort Lektion 1–3', () => {
-    expect(A1_COURSE.title).toBe('A1 走遍德国')
+  it('a1-path spine is Passwort Lektion 1–30', () => {
+    expect(A1_COURSE.title).toBe('走遍德国')
     expect(A1_COURSE.units).toContain('pd-a1-l1-3')
     expect(A1_COURSE.units).toContain('a1-01-greetings')
     expect(A1_COURSE.units).toContain('a1-practice-translate')

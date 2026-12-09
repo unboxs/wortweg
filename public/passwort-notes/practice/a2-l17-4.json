@@ -1,0 +1,685 @@
+{
+  "lessonId": "a2-l17-4",
+  "unitId": "pd-a2-l17-4",
+  "items": [
+    {
+      "id": "pd-a2-l17-4-v1",
+      "german": "Familienrat halten",
+      "zh": "召开家庭会议",
+      "sentenceDe": "Familienrat halten",
+      "sentenceZh": "召开家庭会议"
+    },
+    {
+      "id": "pd-a2-l17-4-v2",
+      "german": "das Altpapier",
+      "zh": "废纸",
+      "sentenceDe": "das Altpapier",
+      "sentenceZh": "废纸",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-4-v3",
+      "german": "der Container",
+      "zh": ") 集装箱",
+      "sentenceDe": "der Container",
+      "sentenceZh": ") 集装箱",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-4-v4",
+      "german": "die Hausaufgabe",
+      "zh": "(学生) 家庭作业",
+      "sentenceDe": "die Hausaufgabe",
+      "sentenceZh": "(学生) 家庭作业",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-4-v5",
+      "german": "die Nase",
+      "zh": "对...感到非常厌烦",
+      "sentenceDe": "die Nase",
+      "sentenceZh": "对...感到非常厌烦",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-4-v6",
+      "german": "die Zeitverschwendung",
+      "zh": "浪费",
+      "sentenceDe": "die Zeitverschwendung",
+      "sentenceZh": "浪费",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-4-p1",
+      "german": "tagen",
+      "zh": "开会 (不及物动词) Der Familienrat hat gestern wieder getagt. 昨天又开了一次家庭会议。",
+      "sentenceDe": "tagen",
+      "sentenceZh": "开会 (不及物动词) Der Familienrat hat gestern wieder getagt. 昨天又开了一次家庭会议。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p2",
+      "german": "Ein Kongress tagt.",
+      "zh": "国会召开。",
+      "sentenceDe": "Ein Kongress tagt.",
+      "sentenceZh": "国会召开。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p3",
+      "german": "Das Parlament tagt.",
+      "zh": "议会召开。",
+      "sentenceDe": "Das Parlament tagt.",
+      "sentenceZh": "议会召开。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p4",
+      "german": "Eine Sitzung tagt.",
+      "zh": "会议召开。",
+      "sentenceDe": "Eine Sitzung tagt.",
+      "sentenceZh": "会议召开。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p5",
+      "german": "sich streiten",
+      "zh": "争吵 Melanie und Matthias streiten sich oft. Melanie 和 Matthias 经常吵架。",
+      "sentenceDe": "sich streiten",
+      "sentenceZh": "争吵 Melanie und Matthias streiten sich oft. Melanie 和 Matthias 经常吵架。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p6",
+      "german": "streitet, hat gestritten",
+      "zh": "动词变位",
+      "sentenceDe": "streitet, hat gestritten",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p7",
+      "german": "sich mit jm streiten",
+      "zh": "和谁吵架",
+      "sentenceDe": "sich mit jm streiten",
+      "sentenceZh": "和谁吵架",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p8",
+      "german": "sich um etw. (A) streiten",
+      "zh": "为了...吵架",
+      "sentenceDe": "sich um etw. (A) streiten",
+      "sentenceZh": "为了...吵架",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p9",
+      "german": "wegen etw. (G) streiten",
+      "zh": "因为...吵架",
+      "sentenceDe": "wegen etw. (G) streiten",
+      "sentenceZh": "因为...吵架",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p10",
+      "german": "Meine Mutter hat sich oft wegen einiger Kleinigkeiten mit meinem Vater gestritten.",
+      "zh": "我妈妈总是因为一些小事跟我爸爸吵架。",
+      "sentenceDe": "Meine Mutter hat sich oft wegen einiger Kleinigkeiten mit meinem Vater gestritten.",
+      "sentenceZh": "我妈妈总是因为一些小事跟我爸爸吵架。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p11",
+      "german": "sich beschweren",
+      "zh": "诉苦 Jmds. Gemüt oder Seele schwer machen 让某人的情绪，甚至灵魂都加重了。",
+      "sentenceDe": "sich beschweren",
+      "sentenceZh": "诉苦 Jmds. Gemüt oder Seele schwer machen 让某人的情绪，甚至灵魂都加重了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p12",
+      "german": "beschweren",
+      "zh": "心情沉重，烦恼加重",
+      "sentenceDe": "beschweren",
+      "sentenceZh": "心情沉重，烦恼加重",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p13",
+      "german": "Ich will dich, dein Herz, und sogar dein Leben beschweren.",
+      "zh": "我希望你，你的心，甚至你的人生都沉重不堪。",
+      "sentenceDe": "Ich will dich, dein Herz, und sogar dein Leben beschweren.",
+      "sentenceZh": "我希望你，你的心，甚至你的人生都沉重不堪。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p14",
+      "german": "sich beschweren",
+      "zh": "诉苦，提某人的意见",
+      "sentenceDe": "sich beschweren",
+      "sentenceZh": "诉苦，提某人的意见",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p15",
+      "german": "sich bei etw. (D) über etw. (A) beschweren",
+      "zh": "跟谁抱怨某人",
+      "sentenceDe": "sich bei etw. (D) über etw. (A) beschweren",
+      "sentenceZh": "跟谁抱怨某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p16",
+      "german": "Melanie beschwert sich bei ihrer Mutter über ihren Bruder. Melanie",
+      "zh": "跟妈妈抱怨哥哥。",
+      "sentenceDe": "Melanie beschwert sich bei ihrer Mutter über ihren Bruder. Melanie",
+      "sentenceZh": "跟妈妈抱怨哥哥。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p17",
+      "german": "Altpapier = alt (老的) + Papier (纸)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Altpapier = alt (老的) + Papier (纸)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p18",
+      "german": "erledigen",
+      "zh": "办好，完成 Er soll heute noch ein paar Dinge erledigen. 他今天还需要做完一些事。",
+      "sentenceDe": "erledigen",
+      "sentenceZh": "办好，完成 Er soll heute noch ein paar Dinge erledigen. 他今天还需要做完一些事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p19",
+      "german": "erledigen = fertig machen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "erledigen = fertig machen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p20",
+      "german": "Erledigt!",
+      "zh": "搞定了！",
+      "sentenceDe": "Erledigt!",
+      "sentenceZh": "搞定了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p21",
+      "german": "Hausaufgabe = das Haus",
+      "zh": "(家，房子) + die Aufgabe (作业，任务)",
+      "sentenceDe": "Hausaufgabe = das Haus",
+      "sentenceZh": "(家，房子) + die Aufgabe (作业，任务)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p22",
+      "german": "mitteilen (可分动词)",
+      "zh": "告知 Melanie teilt ihrer Mutter die Bitte ihres Bruders mit. Melanie 告诉妈妈哥哥的要求。",
+      "sentenceDe": "mitteilen (可分动词)",
+      "sentenceZh": "告知 Melanie teilt ihrer Mutter die Bitte ihres Bruders mit. Melanie 告诉妈妈哥哥的要求。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p23",
+      "german": "jm. etw. (A) mitteilen",
+      "zh": "告诉某人某事",
+      "sentenceDe": "jm. etw. (A) mitteilen",
+      "sentenceZh": "告诉某人某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p24",
+      "german": "Er teilte mir telefonisch mit, dass er schon schriftlich bei der Firma gekündigt hat.",
+      "zh": "他打电话跟我说，他已经正式提交了辞呈。",
+      "sentenceDe": "Er teilte mir telefonisch mit, dass er schon schriftlich bei der Firma gekündigt hat.",
+      "sentenceZh": "他打电话跟我说，他已经正式提交了辞呈。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p25",
+      "german": "abbrechen",
+      "zh": "中断 Matthias will die Ausbildung abbrechen. Matthias 想要放弃培训。",
+      "sentenceDe": "abbrechen",
+      "sentenceZh": "中断 Matthias will die Ausbildung abbrechen. Matthias 想要放弃培训。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p26",
+      "german": "ein Studium abbrechen",
+      "zh": "中断学业",
+      "sentenceDe": "ein Studium abbrechen",
+      "sentenceZh": "中断学业",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p27",
+      "german": "eine Veranstaltung abbrechen",
+      "zh": "中断一场活动",
+      "sentenceDe": "eine Veranstaltung abbrechen",
+      "sentenceZh": "中断一场活动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p28",
+      "german": "eine Beziehung abbrechen",
+      "zh": "中断一段关系",
+      "sentenceDe": "eine Beziehung abbrechen",
+      "sentenceZh": "中断一段关系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p29",
+      "german": "mögen",
+      "zh": "喜欢 Ich mag diese Ausbilder nicht. 我不喜欢这个培训官。",
+      "sentenceDe": "mögen",
+      "sentenceZh": "喜欢 Ich mag diese Ausbilder nicht. 我不喜欢这个培训官。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p30",
+      "german": "Ich mag.",
+      "zh": "我喜欢。",
+      "sentenceDe": "Ich mag.",
+      "sentenceZh": "我喜欢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p31",
+      "german": "wochenlang",
+      "zh": "数星期之久的 Wochenlang müssen wir Wirtschaft lernen. 我们还要学好几个礼拜经济。",
+      "sentenceDe": "wochenlang",
+      "sentenceZh": "数星期之久的 Wochenlang müssen wir Wirtschaft lernen. 我们还要学好几个礼拜经济。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p32",
+      "german": "jahrelang",
+      "zh": "数年之久的",
+      "sentenceDe": "jahrelang",
+      "sentenceZh": "数年之久的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p33",
+      "german": "tagelang",
+      "zh": "数日之久的",
+      "sentenceDe": "tagelang",
+      "sentenceZh": "数日之久的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p34",
+      "german": "stundenlang",
+      "zh": "数小时之久的",
+      "sentenceDe": "stundenlang",
+      "sentenceZh": "数小时之久的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p35",
+      "german": "rein",
+      "zh": "纯粹的 Das ist doch reine Zeitverschwendung. 这完全是浪费时间！",
+      "sentenceDe": "rein",
+      "sentenceZh": "纯粹的 Das ist doch reine Zeitverschwendung. 这完全是浪费时间！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p36",
+      "german": "kriegen (口语)",
+      "zh": "得到；搞到 Papa hast dir geholfen, die Lehrstelle zu kriegen. 爸爸帮你搞到这个培训岗位。",
+      "sentenceDe": "kriegen (口语)",
+      "sentenceZh": "得到；搞到 Papa hast dir geholfen, die Lehrstelle zu kriegen. 爸爸帮你搞到这个培训岗位。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p37",
+      "german": "kriegen = bekommen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "kriegen = bekommen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p38",
+      "german": "weiter/reden",
+      "zh": "继续谈 Wir können weiterreden, wenn du weißt, was du willst. 等你知道自己想要什么的时候，我们可以继续谈。",
+      "sentenceDe": "weiter/reden",
+      "sentenceZh": "继续谈 Wir können weiterreden, wenn du weißt, was du willst. 等你知道自己想要什么的时候，我们可以继续谈。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p39",
+      "german": "weiter",
+      "zh": "进一步，继续的",
+      "sentenceDe": "weiter",
+      "sentenceZh": "进一步，继续的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p40",
+      "german": "weiter/machen",
+      "zh": "继续做",
+      "sentenceDe": "weiter/machen",
+      "sentenceZh": "继续做",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p41",
+      "german": "weiter/studieren",
+      "zh": "继续研究 (有读研究生的意思)",
+      "sentenceDe": "weiter/studieren",
+      "sentenceZh": "继续研究 (有读研究生的意思)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p42",
+      "german": "weiter/sprechen",
+      "zh": "继续说",
+      "sentenceDe": "weiter/sprechen",
+      "sentenceZh": "继续说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p43",
+      "german": "reden",
+      "zh": "交谈，讨论 Über dieses Thema müssen wir noch einmal reden. 这个主题我们后续还要谈论。",
+      "sentenceDe": "reden",
+      "sentenceZh": "交谈，讨论 Über dieses Thema müssen wir noch einmal reden. 这个主题我们后续还要谈论。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p44",
+      "german": "über etw. (A) reden",
+      "zh": "谈论某事",
+      "sentenceDe": "über etw. (A) reden",
+      "sentenceZh": "谈论某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p45",
+      "german": "Frag Mama mal, ob sie mir für heute ‘ne Entschuldigung schreiben kann.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frag Mama mal, ob sie mir für heute ‘ne Entschuldigung schreiben kann.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p46",
+      "german": "eine Entschuldigung schreiben",
+      "zh": "写假条",
+      "sentenceDe": "eine Entschuldigung schreiben",
+      "sentenceZh": "写假条",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p47",
+      "german": "Ich mag diese Ausbilder nicht, die immer alles besser wissen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich mag diese Ausbilder nicht, die immer alles besser wissen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p48",
+      "german": "alles besser wissen",
+      "zh": "表示知道的东西比别人多。但通常用做贬义，表示某人爱显摆。",
+      "sentenceDe": "alles besser wissen",
+      "sentenceZh": "表示知道的东西比别人多。但通常用做贬义，表示某人爱显摆。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p49",
+      "german": "der Besserwisse",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der Besserwisse",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p50",
+      "german": "Ich mag diese langweilige Berufsschule nicht, und am allerwenigsten mag ich diesen Blockunterricht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich mag diese langweilige Berufsschule nicht, und am allerwenigsten mag ich diesen Blockunterricht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p51",
+      "german": "Blockunterricht",
+      "zh": "系列课程",
+      "sentenceDe": "Blockunterricht",
+      "sentenceZh": "系列课程",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p52",
+      "german": "am allerwenigsten",
+      "zh": "最少的",
+      "sentenceDe": "am allerwenigsten",
+      "sentenceZh": "最少的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p53",
+      "german": "Die Mama hat Recht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Mama hat Recht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p54",
+      "german": "Recht haben",
+      "zh": "表示对的",
+      "sentenceDe": "Recht haben",
+      "sentenceZh": "表示对的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p55",
+      "german": "Du hast Recht.",
+      "zh": "你说的对。",
+      "sentenceDe": "Du hast Recht.",
+      "sentenceZh": "你说的对。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p56",
+      "german": "Ich mag joggen.",
+      "zh": "我喜欢跑步。(表达喜爱)",
+      "sentenceDe": "Ich mag joggen.",
+      "sentenceZh": "我喜欢跑步。(表达喜爱)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p57",
+      "german": "Ich möchte joggen.",
+      "zh": "我想要跑步。(可能吃撑了要动动)",
+      "sentenceDe": "Ich möchte joggen.",
+      "sentenceZh": "我想要跑步。(可能吃撑了要动动)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p58",
+      "german": "Ich muss joggen.",
+      "zh": "我必须跑步。(可能一直都吃太撑了，再不跑步不行了)",
+      "sentenceDe": "Ich muss joggen.",
+      "sentenceZh": "我必须跑步。(可能一直都吃太撑了，再不跑步不行了)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p59",
+      "german": "Ich soll joggen.",
+      "zh": "我要跑步。(可能一直都吃太撑了，医生说你该跑步了)",
+      "sentenceDe": "Ich soll joggen.",
+      "sentenceZh": "我要跑步。(可能一直都吃太撑了，医生说你该跑步了)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p60",
+      "german": "Mama, du sollst unserem Rockstar Matthias eine Enschuldigung schreiben.",
+      "zh": "妈妈，你应该给咱们的摇滚巨星 Matthias 写一张请假条。",
+      "sentenceDe": "Mama, du sollst unserem Rockstar Matthias eine Enschuldigung schreiben.",
+      "sentenceZh": "妈妈，你应该给咱们的摇滚巨星 Matthias 写一张请假条。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p61",
+      "german": "müssen",
+      "zh": "和 sollen 的区别",
+      "sentenceDe": "müssen",
+      "sentenceZh": "和 sollen 的区别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p62",
+      "german": "sollen",
+      "zh": "表示别人委托我，要求我，于是我应该做。",
+      "sentenceDe": "sollen",
+      "sentenceZh": "表示别人委托我，要求我，于是我应该做。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p63",
+      "german": "Ich soll im Bett liegen.",
+      "zh": "我要卧床休息。(医生建议的)",
+      "sentenceDe": "Ich soll im Bett liegen.",
+      "sentenceZh": "我要卧床休息。(医生建议的)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p64",
+      "german": "Ich muss im Bett liegen.",
+      "zh": "我必须卧床休息。(病入膏肓)",
+      "sentenceDe": "Ich muss im Bett liegen.",
+      "sentenceZh": "我必须卧床休息。(病入膏肓)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p65",
+      "german": "Ich soll morgen nach Shanghai fliegen.",
+      "zh": "我明天要飞上海。(领导要求)",
+      "sentenceDe": "Ich soll morgen nach Shanghai fliegen.",
+      "sentenceZh": "我明天要飞上海。(领导要求)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p66",
+      "german": "Ich muss morgen nach Shanghai fliegen.",
+      "zh": "我明天必须飞上海。(有事非去不可)",
+      "sentenceDe": "Ich muss morgen nach Shanghai fliegen.",
+      "sentenceZh": "我明天必须飞上海。(有事非去不可)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p67",
+      "german": "Ich soll morgen um 8 Uhr im Büro sein.",
+      "zh": "我明早8点要到办公室。(他人命令)",
+      "sentenceDe": "Ich soll morgen um 8 Uhr im Büro sein.",
+      "sentenceZh": "我明早8点要到办公室。(他人命令)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p68",
+      "german": "Ich muss morgen um 8 Uhr im Büro sein.",
+      "zh": "我明早8点必须到办公室。(否则误事)",
+      "sentenceDe": "Ich muss morgen um 8 Uhr im Büro sein.",
+      "sentenceZh": "我明早8点必须到办公室。(否则误事)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p69",
+      "german": "mögen = etwas gern haben",
+      "zh": "表示喜欢，喜爱",
+      "sentenceDe": "mögen = etwas gern haben",
+      "sentenceZh": "表示喜欢，喜爱",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p70",
+      "german": "mögen = etwas gut finden",
+      "zh": "觉得某样东西很不错",
+      "sentenceDe": "mögen = etwas gut finden",
+      "sentenceZh": "觉得某样东西很不错",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p71",
+      "german": "Sie mag die Altstadt von Stuttgart.",
+      "zh": "她喜欢斯图加特的老城。",
+      "sentenceDe": "Sie mag die Altstadt von Stuttgart.",
+      "sentenceZh": "她喜欢斯图加特的老城。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p72",
+      "german": "Mögen Sie klassische Musik?",
+      "zh": "您喜欢听古典音乐吗？",
+      "sentenceDe": "Mögen Sie klassische Musik?",
+      "sentenceZh": "您喜欢听古典音乐吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p73",
+      "german": "Ich mag dieses Bild nicht.",
+      "zh": "我不喜欢这张照片。",
+      "sentenceDe": "Ich mag dieses Bild nicht.",
+      "sentenceZh": "我不喜欢这张照片。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p74",
+      "german": "Er mag keine Katzen.",
+      "zh": "他不喜欢猫。",
+      "sentenceDe": "Er mag keine Katzen.",
+      "sentenceZh": "他不喜欢猫。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p75",
+      "german": "mögen",
+      "zh": "表达喜欢的时候 (= gern/am liebsten)，可以加各种肯定否定程度副词，比如 sehr gern, besonders gern 等等。",
+      "sentenceDe": "mögen",
+      "sentenceZh": "表达喜欢的时候 (= gern/am liebsten)，可以加各种肯定否定程度副词，比如 sehr gern, besonders gern 等等。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p76",
+      "german": "Ich mag schwimmen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich mag schwimmen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p77",
+      "german": "Ich schwimme gern.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich schwimme gern.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p78",
+      "german": "Ich mag nicht spazieren gehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich mag nicht spazieren gehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-4-p79",
+      "german": "Ich gehe nicht gern spazieren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich gehe nicht gern spazieren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

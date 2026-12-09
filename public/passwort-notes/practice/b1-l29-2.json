@@ -1,0 +1,334 @@
+{
+  "lessonId": "b1-l29-2",
+  "unitId": "pd-b1-l29-2",
+  "items": [
+    {
+      "id": "pd-b1-l29-2-v1",
+      "german": "die Redaktion",
+      "zh": "编辑部",
+      "sentenceDe": "die Redaktion",
+      "sentenceZh": "编辑部",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-2-v2",
+      "german": "der Redakteur",
+      "zh": "编辑",
+      "sentenceDe": "der Redakteur",
+      "sentenceZh": "编辑",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-2-v3",
+      "german": "der Dreck",
+      "zh": "脏东西",
+      "sentenceDe": "der Dreck",
+      "sentenceZh": "脏东西",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-2-v4",
+      "german": "der Weinanbau",
+      "zh": "葡萄种植",
+      "sentenceDe": "der Weinanbau",
+      "sentenceZh": "葡萄种植",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-2-v5",
+      "german": "das Gewächs",
+      "zh": "植物，农产品",
+      "sentenceDe": "das Gewächs",
+      "sentenceZh": "植物，农产品",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-2-v6",
+      "german": "das Dach",
+      "zh": "屋顶，房顶",
+      "sentenceDe": "das Dach",
+      "sentenceZh": "屋顶，房顶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-2-v7",
+      "german": "die Führung",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Führung",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-2-v8",
+      "german": "die Verlängerung",
+      "zh": "延长",
+      "sentenceDe": "die Verlängerung",
+      "sentenceZh": "延长",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-2-v9",
+      "german": "der Medienkonsum",
+      "zh": "传媒消费",
+      "sentenceDe": "der Medienkonsum",
+      "sentenceZh": "传媒消费",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-2-p1",
+      "german": "an/steigen",
+      "zh": "增长，上升 Ab dem Nachmittag steigt die Medienkurve steil an. 从下午开始，媒体曲线有了显著的增长。",
+      "sentenceDe": "an/steigen",
+      "sentenceZh": "增长，上升 Ab dem Nachmittag steigt die Medienkurve steil an. 从下午开始，媒体曲线有了显著的增长。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p2",
+      "german": "stieg an, ist angestiegen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "stieg an, ist angestiegen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p3",
+      "german": "auf jn/etw (A) bauen",
+      "zh": "依赖，信任 Die Redaktion möchte, dass \"logo\" für die Kinder eine Instanz ist, auf die sie bauen. 编辑部希望 logo 可以成为孩子们能够信任的权威机构。",
+      "sentenceDe": "auf jn/etw (A) bauen",
+      "sentenceZh": "依赖，信任 Die Redaktion möchte, dass \"logo\" für die Kinder eine Instanz ist, auf die sie bauen. 编辑部希望 logo 可以成为孩子们能够信任的权威机构。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p4",
+      "german": "sich (A) auf jemanden/etw (A) verlassen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sich (A) auf jemanden/etw (A) verlassen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p5",
+      "german": "Die Redaktion möchte, dass \"logo\" für die Kinder eine Instanz ist, auf die sie sich verlassen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Redaktion möchte, dass \"logo\" für die Kinder eine Instanz ist, auf die sie sich verlassen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p6",
+      "german": "thematisieren",
+      "zh": "把 … 作为题目 Die Dinge, die sie ärgern, können sie in dieser Sendung thematisieren. 他们可以把那些惹他们生气，让他们不爽的事情都作为这个节目的主题。",
+      "sentenceDe": "thematisieren",
+      "sentenceZh": "把 … 作为题目 Die Dinge, die sie ärgern, können sie in dieser Sendung thematisieren. 他们可以把那些惹他们生气，让他们不爽的事情都作为这个节目的主题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p7",
+      "german": "etw (A) zum Thema machen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "etw (A) zum Thema machen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p8",
+      "german": "verdreckt",
+      "zh": "弄脏的",
+      "sentenceDe": "verdreckt",
+      "sentenceZh": "弄脏的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p9",
+      "german": "verdrecken",
+      "zh": "把 … 弄脏",
+      "sentenceDe": "verdrecken",
+      "sentenceZh": "把 … 弄脏",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p10",
+      "german": "zusammen/bringen",
+      "zh": "介绍，使结识",
+      "sentenceDe": "zusammen/bringen",
+      "sentenceZh": "介绍，使结识",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p11",
+      "german": "einen Kommentar ab/geben",
+      "zh": "发表评论 Die Tiere geben zum Schluss der Sendung ihren Kommentar ab. 在节目的最后，动物们也发表了它们的评论。",
+      "sentenceDe": "einen Kommentar ab/geben",
+      "sentenceZh": "发表评论 Die Tiere geben zum Schluss der Sendung ihren Kommentar ab. 在节目的最后，动物们也发表了它们的评论。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p12",
+      "german": "an/bauen",
+      "zh": "种植，种植经济类作物",
+      "sentenceDe": "an/bauen",
+      "sentenceZh": "种植，种植经济类作物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p13",
+      "german": "gut",
+      "zh": "足足 Dieses Haus wurde gut vor 100 Jahren gebaut. 这座房子建造了足足一百多年。",
+      "sentenceDe": "gut",
+      "sentenceZh": "足足 Dieses Haus wurde gut vor 100 Jahren gebaut. 这座房子建造了足足一百多年。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p14",
+      "german": "knapp",
+      "zh": "不到",
+      "sentenceDe": "knapp",
+      "sentenceZh": "不到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p15",
+      "german": "kultivieren",
+      "zh": "种植，栽培 Gut 200 Jahre ist es her, dass die Römer das südliche Gewächs kultiviert haben. 罗马人种植这种南方的植物已经是200多年前的事情了。",
+      "sentenceDe": "kultivieren",
+      "sentenceZh": "种植，栽培 Gut 200 Jahre ist es her, dass die Römer das südliche Gewächs kultiviert haben. 罗马人种植这种南方的植物已经是200多年前的事情了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p16",
+      "german": "populär",
+      "zh": "流行的，受人欢迎的 Die Römer machten den Wein populär. 是罗马人使得葡萄酒流行起来。",
+      "sentenceDe": "populär",
+      "sentenceZh": "流行的，受人欢迎的 Die Römer machten den Wein populär. 是罗马人使得葡萄酒流行起来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p17",
+      "german": "auf … Weise",
+      "zh": "以 … 的方式 Sie lernen etwas auf angenehme Weise. 他们会以比较愉悦的方式学到东西。",
+      "sentenceDe": "auf … Weise",
+      "sentenceZh": "以 … 的方式 Sie lernen etwas auf angenehme Weise. 他们会以比较愉悦的方式学到东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p18",
+      "german": "auf diese Art und Weise",
+      "zh": "（笔记短语）",
+      "sentenceDe": "auf diese Art und Weise",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p19",
+      "german": "ab/runden",
+      "zh": "使完善",
+      "sentenceDe": "ab/runden",
+      "sentenceZh": "使完善",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p20",
+      "german": "überdacht",
+      "zh": "有顶的 Eine Fahrt mit dem überdachten Pferdewagen rundet das erlebnisreiche Wochenende ab. 乘坐一次有顶马车会让这个经历丰富的周末，更加的完美。",
+      "sentenceDe": "überdacht",
+      "sentenceZh": "有顶的 Eine Fahrt mit dem überdachten Pferdewagen rundet das erlebnisreiche Wochenende ab. 乘坐一次有顶马车会让这个经历丰富的周末，更加的完美。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p21",
+      "german": "führen",
+      "zh": "带领，引导 Wer führt uns denn in die Stadt? 谁带我们去城里玩呢？",
+      "sentenceDe": "führen",
+      "sentenceZh": "带领，引导 Wer führt uns denn in die Stadt? 谁带我们去城里玩呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p22",
+      "german": "auf Anfrage",
+      "zh": "鉴于询价 Auf Anfrage können Sie eine Verlängerungsnacht reservieren. 根据您的询价，您可以预定延长住宿时间。",
+      "sentenceDe": "auf Anfrage",
+      "sentenceZh": "鉴于询价 Auf Anfrage können Sie eine Verlängerungsnacht reservieren. 根据您的询价，您可以预定延长住宿时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p23",
+      "german": "steigt = ansteigen/zunehmen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "steigt = ansteigen/zunehmen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-v10",
+      "german": "das Telefon",
+      "zh": "打开手机",
+      "sentenceDe": "das Telefon",
+      "sentenceZh": "打开手机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-2-p24",
+      "german": "66% der 10- bis 14-Jährigen haben eines, bei den Kleineren auch schon knapp jeder Fünfte.",
+      "zh": "10到14岁的孩子们中，66%以上已经拥有一部手机，10岁以下的孩子，手机拥有率大约在五分之一不到一些。",
+      "sentenceDe": "66% der 10- bis 14-Jährigen haben eines, bei den Kleineren auch schon knapp jeder Fünfte.",
+      "sentenceZh": "10到14岁的孩子们中，66%以上已经拥有一部手机，10岁以下的孩子，手机拥有率大约在五分之一不到一些。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p25",
+      "german": "jeder Fünfte",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jeder Fünfte",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p26",
+      "german": "Zwei Drittel glauben übrigens, dass es erlaubt ist, das Telefon in der Schule eingeschaltet zu haben.",
+      "zh": "此外，有三分之二的同学认为在学校里打开手机是被允许的。",
+      "sentenceDe": "Zwei Drittel glauben übrigens, dass es erlaubt ist, das Telefon in der Schule eingeschaltet zu haben.",
+      "sentenceZh": "此外，有三分之二的同学认为在学校里打开手机是被允许的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p27",
+      "german": "zwei Drittel",
+      "zh": "三分之二",
+      "sentenceDe": "zwei Drittel",
+      "sentenceZh": "三分之二",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p28",
+      "german": "Von Beginn an auch mit vielen erwachsenen Fans, die sich bei der Redaktion dafür bedankten, dass man bei diesen Nachrichten endlich mal was verstehe.",
+      "zh": "这个节目也拥有很多成年粉丝，他们感谢编辑部，因为终于有他们也可以听懂的新闻了。",
+      "sentenceDe": "Von Beginn an auch mit vielen erwachsenen Fans, die sich bei der Redaktion dafür bedankten, dass man bei diesen Nachrichten endlich mal was verstehe.",
+      "sentenceZh": "这个节目也拥有很多成年粉丝，他们感谢编辑部，因为终于有他们也可以听懂的新闻了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p29",
+      "german": "sich bei jemandem für etwas bedanken",
+      "zh": "因为 ... 感激某人",
+      "sentenceDe": "sich bei jemandem für etwas bedanken",
+      "sentenceZh": "因为 ... 感激某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p30",
+      "german": "Für die Kinder war und ist \"logo!\" eine Instanz, auf die sie bauen.",
+      "zh": "对于孩子们来说，logo 是他们可以信赖的权威。",
+      "sentenceDe": "Für die Kinder war und ist \"logo!\" eine Instanz, auf die sie bauen.",
+      "sentenceZh": "对于孩子们来说，logo 是他们可以信赖的权威。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-2-p31",
+      "german": "auf etwas bauen",
+      "zh": "信赖，依靠",
+      "sentenceDe": "auf etwas bauen",
+      "sentenceZh": "信赖，依靠",
+      "pos": "phrase"
+    }
+  ]
+}

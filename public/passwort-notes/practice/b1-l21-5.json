@@ -1,0 +1,382 @@
+{
+  "lessonId": "b1-l21-5",
+  "unitId": "pd-b1-l21-5",
+  "items": [
+    {
+      "id": "pd-b1-l21-5-v1",
+      "german": "seitdem",
+      "zh": "从此以后",
+      "sentenceDe": "seitdem",
+      "sentenceZh": "从此以后",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-b1-l21-5-p1",
+      "german": "Der Münchner Oberbürgermeister sticht das erste Fass Bier an und eröffnet so das Oktoberfest.",
+      "zh": "慕尼黑的市长打开了第一桶啤酒，并以此宣布慕尼黑啤酒节开幕。",
+      "sentenceDe": "Der Münchner Oberbürgermeister sticht das erste Fass Bier an und eröffnet so das Oktoberfest.",
+      "sentenceZh": "慕尼黑的市长打开了第一桶啤酒，并以此宣布慕尼黑啤酒节开幕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p2",
+      "german": "öffnen",
+      "zh": "+ 具体的事物，如：Fenster (窗) / Tür (门) / Buch (书本) / Auge (眼睛)",
+      "sentenceDe": "öffnen",
+      "sentenceZh": "+ 具体的事物，如：Fenster (窗) / Tür (门) / Buch (书本) / Auge (眼睛)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p3",
+      "german": "eröffnen (抽象意义)",
+      "zh": "如：开设，开立",
+      "sentenceDe": "eröffnen (抽象意义)",
+      "sentenceZh": "如：开设，开立",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p4",
+      "german": "Das erste Oktoberfest fand 1810 anlässlich der Hochzeit von König Ludwig I. mit Prinzessin Therese von Sachsen-Hildburghausen statt und wird seitdem jeden Herbst wiederholt.",
+      "zh": "首次10月啤酒节是于1810年为了庆祝 Ludwig 一世和 Sachsen-Hildburghausen 的 Therese 公主的婚礼而举办的，而且从此以后每年的秋天人们会再次举办这个活动。",
+      "sentenceDe": "Das erste Oktoberfest fand 1810 anlässlich der Hochzeit von König Ludwig I. mit Prinzessin Therese von Sachsen-Hildburghausen statt und wird seitdem jeden Herbst wiederholt.",
+      "sentenceZh": "首次10月啤酒节是于1810年为了庆祝 Ludwig 一世和 Sachsen-Hildburghausen 的 Therese 公主的婚礼而举办的，而且从此以后每年的秋天人们会再次举办这个活动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p5",
+      "german": "statt/finden",
+      "zh": "举办，进行",
+      "sentenceDe": "statt/finden",
+      "sentenceZh": "举办，进行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p6",
+      "german": "seit",
+      "zh": "和 seitdem 要求现在时",
+      "sentenceDe": "seit",
+      "sentenceZh": "和 seitdem 要求现在时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p7",
+      "german": "Es gilt als das größte Volksfest der Welt, denn jährlich werden zwischen sechs und sieben Millionen Besucher erwartet, darunter mehr als eine Million ausländische Gäste.",
+      "zh": "10月啤酒节被看成为世界上最大的民族节日，因为每年人们可以预计有600到700万的游客来到这里，在这六，七百万的游客中，还有超过100万的外国游客。",
+      "sentenceDe": "Es gilt als das größte Volksfest der Welt, denn jährlich werden zwischen sechs und sieben Millionen Besucher erwartet, darunter mehr als eine Million ausländische Gäste.",
+      "sentenceZh": "10月啤酒节被看成为世界上最大的民族节日，因为每年人们可以预计有600到700万的游客来到这里，在这六，七百万的游客中，还有超过100万的外国游客。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p8",
+      "german": "es = das Oktoberfest",
+      "zh": "（笔记短语）",
+      "sentenceDe": "es = das Oktoberfest",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p9",
+      "german": "mehr als … = über …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mehr als … = über …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p10",
+      "german": "aus dem Ausland kommen",
+      "zh": "从国外来的",
+      "sentenceDe": "aus dem Ausland kommen",
+      "sentenceZh": "从国外来的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p11",
+      "german": "Dazu werden ca. 500 000 Brathendl, 200 000 Würstl und 90 ganze Ochsen verzehrt.",
+      "zh": "除了要喝掉700万升的啤酒之外人们还要吃掉50万只烤鸡，20万根烤香肠以及90头牛。",
+      "sentenceDe": "Dazu werden ca. 500 000 Brathendl, 200 000 Würstl und 90 ganze Ochsen verzehrt.",
+      "sentenceZh": "除了要喝掉700万升的啤酒之外人们还要吃掉50万只烤鸡，20万根烤香肠以及90头牛。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p12",
+      "german": "verzehren",
+      "zh": "指：除了吃的之外还有喝的东西 (表示菜肴丰盛)",
+      "sentenceDe": "verzehren",
+      "sentenceZh": "指：除了吃的之外还有喝的东西 (表示菜肴丰盛)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p13",
+      "german": "Auch finanziell schlägt das Oktoberfest alle Rekorde",
+      "zh": "包括在经济方面，10月啤酒节也打破了所有的记录",
+      "sentenceDe": "Auch finanziell schlägt das Oktoberfest alle Rekorde",
+      "sentenceZh": "包括在经济方面，10月啤酒节也打破了所有的记录",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p14",
+      "german": "alle Rekorde schlagen",
+      "zh": "打破所有的记录",
+      "sentenceDe": "alle Rekorde schlagen",
+      "sentenceZh": "打破所有的记录",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p15",
+      "german": "Das Oktoberfest hat allerdings auch seine Schattenseiten.",
+      "zh": "然而10月啤酒节也有它不好的一面。",
+      "sentenceDe": "Das Oktoberfest hat allerdings auch seine Schattenseiten.",
+      "sentenceZh": "然而10月啤酒节也有它不好的一面。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p16",
+      "german": "allerdings",
+      "zh": "表示转折",
+      "sentenceDe": "allerdings",
+      "sentenceZh": "表示转折",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p17",
+      "german": "Am ersten Oktobersonntag ist dann der ganze Rummel vorbei und die Zelte werden wieder abgebaut. Bis zur nächsten “Wiesn” …",
+      "zh": "到了10月份的第一个星期天所有的喧哗和热闹都过去了，那些巨大的啤酒帐篷也会被再次拆除，下一次啤酒节再见吧...",
+      "sentenceDe": "Am ersten Oktobersonntag ist dann der ganze Rummel vorbei und die Zelte werden wieder abgebaut. Bis zur nächsten “Wiesn” …",
+      "sentenceZh": "到了10月份的第一个星期天所有的喧哗和热闹都过去了，那些巨大的啤酒帐篷也会被再次拆除，下一次啤酒节再见吧...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p18",
+      "german": "auf/bauen",
+      "zh": "往上建造",
+      "sentenceDe": "auf/bauen",
+      "sentenceZh": "往上建造",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p19",
+      "german": "ab/bauen",
+      "zh": "往下拆除",
+      "sentenceDe": "ab/bauen",
+      "sentenceZh": "往下拆除",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p20",
+      "german": "Bis zu nächsten Mal",
+      "zh": "下次再见",
+      "sentenceDe": "Bis zu nächsten Mal",
+      "sentenceZh": "下次再见",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p21",
+      "german": "Das erste Oktoberfest wird jeden Herbst wiederholt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das erste Oktoberfest wird jeden Herbst wiederholt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p22",
+      "german": "Jährlich werden zwischen sechs und sieben Millionen Besucher erwartet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jährlich werden zwischen sechs und sieben Millionen Besucher erwartet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p23",
+      "german": "Um Punkt 12 Uhr wird vom Münchner Oberbürgermeister das erste Fass Bier angestochen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Um Punkt 12 Uhr wird vom Münchner Oberbürgermeister das erste Fass Bier angestochen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p24",
+      "german": "Etwa sieben Millionen Liter Bier werden getrunken.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Etwa sieben Millionen Liter Bier werden getrunken.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p25",
+      "german": "Dazu werden ca. 500 000 Brathendl verzehrt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dazu werden ca. 500 000 Brathendl verzehrt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p26",
+      "german": "Allein auf der “Wiesn” werden jährlich etwa 500 Mio. € ausgegeben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Allein auf der “Wiesn” werden jährlich etwa 500 Mio. € ausgegeben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p27",
+      "german": "Bis zu 1000 Personen werden jedes Jahr ins Krankenhaus eingeliefert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bis zu 1000 Personen werden jedes Jahr ins Krankenhaus eingeliefert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p28",
+      "german": "Die Zelte werden wieder abgebaut.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Zelte werden wieder abgebaut.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p29",
+      "german": "werden",
+      "zh": "的不同人称的变位需要牢记",
+      "sentenceDe": "werden",
+      "sentenceZh": "的不同人称的变位需要牢记",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p30",
+      "german": "wir/Sie/sie (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wir/Sie/sie (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p31",
+      "german": "Der Mechaniker repariert den Wagen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Mechaniker repariert den Wagen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p32",
+      "german": "Jedes Jahr liefert man viele Besucher ins Krankenhaus ein.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jedes Jahr liefert man viele Besucher ins Krankenhaus ein.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p33",
+      "german": "Meine Freunde schenken mir ein Buch zum Geburtstag.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine Freunde schenken mir ein Buch zum Geburtstag.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p34",
+      "german": "Am Wochenende arbeitet man nicht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Am Wochenende arbeitet man nicht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p35",
+      "german": "Man wartet lange auf den Bus.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man wartet lange auf den Bus.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p36",
+      "german": "Der Wagen wird von dem Mechaniker repariert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Wagen wird von dem Mechaniker repariert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p37",
+      "german": "Viele Besucher werden jedes Jahr ins Krankenhaus eingeliefert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Viele Besucher werden jedes Jahr ins Krankenhaus eingeliefert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p38",
+      "german": "Ein Buch wird mir von meinen Freunden zum Geburtstag geschenkt. / Mir wird von meinen Freunden ein Buch zum Geburtstag geschenkt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ein Buch wird mir von meinen Freunden zum Geburtstag geschenkt. / Mir wird von meinen Freunden ein Buch zum Geburtstag geschenkt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p39",
+      "german": "Es wird am Wochenende nicht gearbeitet. / Am Wochenende wird nicht gearbeitet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es wird am Wochenende nicht gearbeitet. / Am Wochenende wird nicht gearbeitet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p40",
+      "german": "Es wird lange auf den Bus gewartet. / Auf den Bus wird lange gewartet. / Lange wird auf den Bus gewartet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es wird lange auf den Bus gewartet. / Auf den Bus wird lange gewartet. / Lange wird auf den Bus gewartet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p41",
+      "german": "Der Mechaniker repariert den Wagen.",
+      "zh": "那个机械师正在修理那辆车。",
+      "sentenceDe": "Der Mechaniker repariert den Wagen.",
+      "sentenceZh": "那个机械师正在修理那辆车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p42",
+      "german": "man",
+      "zh": "是代词，man 没有对应的三四格形式。man 是不定代词，在被动态中可以忽略。",
+      "sentenceDe": "man",
+      "sentenceZh": "是代词，man 没有对应的三四格形式。man 是不定代词，在被动态中可以忽略。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p43",
+      "german": "Mir wird von meinen Freunden ein Buch zum Geburtstag geschenkt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mir wird von meinen Freunden ein Buch zum Geburtstag geschenkt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p44",
+      "german": "Am Wochenende wird nicht gearbeitet.",
+      "zh": "(这句中不可以出现 es)",
+      "sentenceDe": "Am Wochenende wird nicht gearbeitet.",
+      "sentenceZh": "(这句中不可以出现 es)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p45",
+      "german": "Auf den Bus wird lange gewartet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Auf den Bus wird lange gewartet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-5-p46",
+      "german": "Lange wird auf den Bus gewartet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Lange wird auf den Bus gewartet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

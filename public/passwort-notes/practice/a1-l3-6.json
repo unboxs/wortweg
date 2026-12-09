@@ -1,0 +1,54 @@
+{
+  "lessonId": "a1-l3-6",
+  "unitId": "pd-a1-l3-6",
+  "items": [
+    {
+      "id": "pd-a1-l3-6-p1",
+      "german": "Wer ist um zehn Uhr dran?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wer ist um zehn Uhr dran?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-6-p2",
+      "german": "statt/finden",
+      "zh": "变位动词放在第二位，可分前缀放在句末。对于可分动词，框架则是由可分动词独立构成的。",
+      "sentenceDe": "statt/finden",
+      "sentenceZh": "变位动词放在第二位，可分前缀放在句末。对于可分动词，框架则是由可分动词独立构成的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-6-p3",
+      "german": "mein (我的), dein (你的), Ihr",
+      "zh": "(您的/您们的)",
+      "sentenceDe": "mein (我的), dein (你的), Ihr",
+      "sentenceZh": "(您的/您们的)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-6-p4",
+      "german": "Ihr",
+      "zh": "表示您 (们) 的首字母一定要大写！",
+      "sentenceDe": "Ihr",
+      "sentenceZh": "表示您 (们) 的首字母一定要大写！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-6-p5",
+      "german": "ihr",
+      "zh": "和 sein 的中文翻译与其德语意思不能完全划等号！德语中代词的使用与其自然属性没有关系，而是与其语法属性 (词性) 息息相关",
+      "sentenceDe": "ihr",
+      "sentenceZh": "和 sein 的中文翻译与其德语意思不能完全划等号！德语中代词的使用与其自然属性没有关系，而是与其语法属性 (词性) 息息相关",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-6-v1",
+      "german": "das Kind",
+      "zh": "(孩子) 为中性",
+      "sentenceDe": "das Kind",
+      "sentenceZh": "(孩子) 为中性",
+      "pos": "noun"
+    }
+  ]
+}

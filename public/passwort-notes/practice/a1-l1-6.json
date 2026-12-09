@@ -1,0 +1,100 @@
+{
+  "lessonId": "a1-l1-6",
+  "unitId": "pd-a1-l1-6",
+  "items": [
+    {
+      "id": "pd-a1-l1-6-v1",
+      "german": "Karten spielen",
+      "zh": "打牌",
+      "sentenceDe": "Karten spielen",
+      "sentenceZh": "打牌"
+    },
+    {
+      "id": "pd-a1-l1-6-v2",
+      "german": "Urlaub machen",
+      "zh": "度假",
+      "sentenceDe": "Urlaub machen",
+      "sentenceZh": "度假"
+    },
+    {
+      "id": "pd-a1-l1-6-p1",
+      "german": "nach Italien fahren",
+      "zh": "坐车去意大利",
+      "sentenceDe": "nach Italien fahren",
+      "sentenceZh": "坐车去意大利",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p2",
+      "german": "Aus Australien",
+      "zh": "介词放在名词/名字后面，修饰该名词/名词",
+      "sentenceDe": "Aus Australien",
+      "sentenceZh": "介词放在名词/名字后面，修饰该名词/名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p3",
+      "german": "Heute fährt er nach Köln, morgen vielleicht nach Leipzig, nach Frankfurt oder nach Hannover.",
+      "zh": "中的 heute...morgen... 表示列举，并不一定指今明两天",
+      "sentenceDe": "Heute fährt er nach Köln, morgen vielleicht nach Leipzig, nach Frankfurt oder nach Hannover.",
+      "sentenceZh": "中的 heute...morgen... 表示列举，并不一定指今明两天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p4",
+      "german": "ein bisschen Deutsch verstehen.",
+      "zh": "懂一些德语",
+      "sentenceDe": "ein bisschen Deutsch verstehen.",
+      "sentenceZh": "懂一些德语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p5",
+      "german": "Anna wohnt in Bremen. Sie fährt nach Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Anna wohnt in Bremen. Sie fährt nach Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p6",
+      "german": "Anna und Thomas wohnen in Bremen. Sie fahren nach Süddeutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Anna und Thomas wohnen in Bremen. Sie fahren nach Süddeutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p7",
+      "german": "Person",
+      "zh": "第一人称",
+      "sentenceDe": "Person",
+      "sentenceZh": "第一人称",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p8",
+      "german": "Ich arbeite in Shanghai. / Er arbeitet auch in Shanghai.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich arbeite in Shanghai. / Er arbeitet auch in Shanghai.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p9",
+      "german": "Wie heißen Sie? / Wie heißt du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie heißen Sie? / Wie heißt du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-6-p10",
+      "german": "wir/Sie/sie",
+      "zh": "动词原形",
+      "sentenceDe": "wir/Sie/sie",
+      "sentenceZh": "动词原形",
+      "pos": "phrase"
+    }
+  ]
+}

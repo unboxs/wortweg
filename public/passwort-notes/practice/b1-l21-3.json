@@ -1,0 +1,294 @@
+{
+  "lessonId": "b1-l21-3",
+  "unitId": "pd-b1-l21-3",
+  "items": [
+    {
+      "id": "pd-b1-l21-3-p1",
+      "german": "Adj. + er",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Adj. + er",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p2",
+      "german": "München ist interessanter als Berlin.",
+      "zh": "慕尼黑比柏林有趣。",
+      "sentenceDe": "München ist interessanter als Berlin.",
+      "sentenceZh": "慕尼黑比柏林有趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p3",
+      "german": "Adj.",
+      "zh": "+ 变音 + er",
+      "sentenceDe": "Adj.",
+      "sentenceZh": "+ 变音 + er",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p4",
+      "german": "Das Kulturangebot in München ist größer als in Berlin.",
+      "zh": "慕尼黑提供的文化活动要比柏林来的多。",
+      "sentenceDe": "Das Kulturangebot in München ist größer als in Berlin.",
+      "sentenceZh": "慕尼黑提供的文化活动要比柏林来的多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p5",
+      "german": "In München ist alles teurer als in Berlin.",
+      "zh": "慕尼黑什么东西都要比柏林来的贵。",
+      "sentenceDe": "In München ist alles teurer als in Berlin.",
+      "sentenceZh": "慕尼黑什么东西都要比柏林来的贵。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p6",
+      "german": "Die Einkaufsmöglichkeiten in Berlin sind besser als in München.",
+      "zh": "在柏林购物机会要比在慕尼黑来的好。",
+      "sentenceDe": "Die Einkaufsmöglichkeiten in Berlin sind besser als in München.",
+      "sentenceZh": "在柏林购物机会要比在慕尼黑来的好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p7",
+      "german": "München ist interessanter als Berlin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "München ist interessanter als Berlin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p8",
+      "german": "Das Kulturangebot in München ist größer als in Berlin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Kulturangebot in München ist größer als in Berlin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p9",
+      "german": "In München ist alles teurer als in Berlin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In München ist alles teurer als in Berlin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p10",
+      "german": "Die Einkaufsmöglichkeiten in Berlin sind besser als in München.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Einkaufsmöglichkeiten in Berlin sind besser als in München.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p11",
+      "german": "München ist eine interessantere Stadt als Berlin.",
+      "zh": "慕尼黑是一座比柏林更有趣的城市。",
+      "sentenceDe": "München ist eine interessantere Stadt als Berlin.",
+      "sentenceZh": "慕尼黑是一座比柏林更有趣的城市。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p12",
+      "german": "München hat ein größeres Kulturangebot als Berlin.",
+      "zh": "慕尼黑有比柏林更多的文化活动。",
+      "sentenceDe": "München hat ein größeres Kulturangebot als Berlin.",
+      "sentenceZh": "慕尼黑有比柏林更多的文化活动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p13",
+      "german": "In München ist eine teurere Stadt als Berlin.",
+      "zh": "慕尼黑是一座比柏林更昂贵的城市。",
+      "sentenceDe": "In München ist eine teurere Stadt als Berlin.",
+      "sentenceZh": "慕尼黑是一座比柏林更昂贵的城市。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p14",
+      "german": "Berlin bietet bessere Einkaufsmöglichkeiten als München.",
+      "zh": "柏林提供比慕尼黑更好的购物机会。",
+      "sentenceDe": "Berlin bietet bessere Einkaufsmöglichkeiten als München.",
+      "sentenceZh": "柏林提供比慕尼黑更好的购物机会。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p15",
+      "german": "In München gibt es mehr Biergärten als in Berlin.",
+      "zh": "在慕尼黑有比在柏林更多的啤酒花园。",
+      "sentenceDe": "In München gibt es mehr Biergärten als in Berlin.",
+      "sentenceZh": "在慕尼黑有比在柏林更多的啤酒花园。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p16",
+      "german": "In München gibt es weniger Hochhäuser als in Berlin.",
+      "zh": "慕尼黑的高楼大厦没有柏林的多。",
+      "sentenceDe": "In München gibt es weniger Hochhäuser als in Berlin.",
+      "sentenceZh": "慕尼黑的高楼大厦没有柏林的多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-v1",
+      "german": "am",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "am",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l21-3-p17",
+      "german": "Die Münchner trinken Bier am schnellsten. (做状语)",
+      "zh": "慕尼黑人喝啤酒喝的最快了。",
+      "sentenceDe": "Die Münchner trinken Bier am schnellsten. (做状语)",
+      "sentenceZh": "慕尼黑人喝啤酒喝的最快了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p18",
+      "german": "Das Bier in München ist am frischesten. (做表语)",
+      "zh": "慕尼黑的啤酒最新鲜了。",
+      "sentenceDe": "Das Bier in München ist am frischesten. (做表语)",
+      "sentenceZh": "慕尼黑的啤酒最新鲜了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-v2",
+      "german": "am",
+      "zh": "+ 变音 +",
+      "sentenceDe": "am",
+      "sentenceZh": "+ 变音 +",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l21-3-p19",
+      "german": "Die Mieten in München sind am höchsten. (做表语)",
+      "zh": "慕尼黑的房租最高了。",
+      "sentenceDe": "Die Mieten in München sind am höchsten. (做表语)",
+      "sentenceZh": "慕尼黑的房租最高了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p20",
+      "german": "teuer, hoch, dunkel",
+      "zh": "最高级，不需要去掉倒数第二个字母。",
+      "sentenceDe": "teuer, hoch, dunkel",
+      "sentenceZh": "最高级，不需要去掉倒数第二个字母。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p21",
+      "german": "Die Einkaufsmöglichkeiten in Berlin sind am besten.",
+      "zh": "柏林的购物机会最棒了。",
+      "sentenceDe": "Die Einkaufsmöglichkeiten in Berlin sind am besten.",
+      "sentenceZh": "柏林的购物机会最棒了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p22",
+      "german": "Das Bier in München ist am frischesten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Bier in München ist am frischesten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p23",
+      "german": "Die Mieten in München sind am höchsten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Mieten in München sind am höchsten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p24",
+      "german": "Die Einkaufsmöglichkeiten in Berlin sind am besten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Einkaufsmöglichkeiten in Berlin sind am besten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p25",
+      "german": "Das Bier in München ist das frischeste Bier in der Welt.",
+      "zh": "慕尼黑的啤酒是世界上最新鲜的啤酒。",
+      "sentenceDe": "Das Bier in München ist das frischeste Bier in der Welt.",
+      "sentenceZh": "慕尼黑的啤酒是世界上最新鲜的啤酒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p26",
+      "german": "Die Mieten in München sind die höchsten Mieten.",
+      "zh": "慕尼黑的房租是最贵的。",
+      "sentenceDe": "Die Mieten in München sind die höchsten Mieten.",
+      "sentenceZh": "慕尼黑的房租是最贵的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p27",
+      "german": "In Berlin hat man die besten Einkaufsmöglichkeiten.",
+      "zh": "在柏林人们能拥有最好的购物机会。",
+      "sentenceDe": "In Berlin hat man die besten Einkaufsmöglichkeiten.",
+      "sentenceZh": "在柏林人们能拥有最好的购物机会。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p28",
+      "german": "Du bist mein bester Freund.",
+      "zh": "你是我最好的朋友。",
+      "sentenceDe": "Du bist mein bester Freund.",
+      "sentenceZh": "你是我最好的朋友。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p29",
+      "german": "Liebe Evelyn, liber Hans",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Liebe Evelyn, liber Hans",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p30",
+      "german": "liebe … / lieber",
+      "zh": "后面要加逗号，正文首字母 (名词除外) 小写。",
+      "sentenceDe": "liebe … / lieber",
+      "sentenceZh": "后面要加逗号，正文首字母 (名词除外) 小写。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p31",
+      "german": "jetzt bin ich endlich wieder zu Hause in München, der schönsten Stadt Deutschlands!",
+      "zh": "我现在终于又回到慕尼黑家里了，又回到了德国最美丽的城市。",
+      "sentenceDe": "jetzt bin ich endlich wieder zu Hause in München, der schönsten Stadt Deutschlands!",
+      "sentenceZh": "我现在终于又回到慕尼黑家里了，又回到了德国最美丽的城市。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p32",
+      "german": "der schönsten Stadt Deutschlands",
+      "zh": "是 München 的同位语，为第三格。",
+      "sentenceDe": "der schönsten Stadt Deutschlands",
+      "sentenceZh": "是 München 的同位语，为第三格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p33",
+      "german": "Das Deutsche Museum für die Geschichte der Technik ist eines der interessantesten Museen, das ich kenne, viel interessanter als euer Pergamon-Museum mit all den alten Steinen.",
+      "zh": "我们这里用于展示技术发展史的德意志博物馆是我了解的最有趣的博物馆之一，要比你们那里呈现那些古老石头的 Pergamon 博物馆要有趣的多了。",
+      "sentenceDe": "Das Deutsche Museum für die Geschichte der Technik ist eines der interessantesten Museen, das ich kenne, viel interessanter als euer Pergamon-Museum mit all den alten Steinen.",
+      "sentenceZh": "我们这里用于展示技术发展史的德意志博物馆是我了解的最有趣的博物馆之一，要比你们那里呈现那些古老石头的 Pergamon 博物馆要有趣的多了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-3-p34",
+      "german": "eines der interessantesten Museen",
+      "zh": "最有趣的博物馆之一",
+      "sentenceDe": "eines der interessantesten Museen",
+      "sentenceZh": "最有趣的博物馆之一",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "lessonId": "a1-l6-1",
+  "unitId": "pd-a1-l6-1",
+  "items": [
+    {
+      "id": "pd-a1-l6-1-v1",
+      "german": "der Ortstermin",
+      "zh": "在当地的约会",
+      "sentenceDe": "der Ortstermin",
+      "sentenceZh": "在当地的约会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-v2",
+      "german": "der Ort",
+      "zh": "地点 +",
+      "sentenceDe": "der Ort",
+      "sentenceZh": "地点 +",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-v3",
+      "german": "das Abitur (Abi)",
+      "zh": "文理中学毕业考",
+      "sentenceDe": "das Abitur (Abi)",
+      "sentenceZh": "文理中学毕业考",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-v4",
+      "german": "Abitur machen",
+      "zh": "考文理中学毕业考",
+      "sentenceDe": "Abitur machen",
+      "sentenceZh": "考文理中学毕业考"
+    },
+    {
+      "id": "pd-a1-l6-1-v5",
+      "german": "die Einladung",
+      "zh": "邀请，请帖",
+      "sentenceDe": "die Einladung",
+      "sentenceZh": "邀请，请帖",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-v6",
+      "german": "die Klasse",
+      "zh": "班级",
+      "sentenceDe": "die Klasse",
+      "sentenceZh": "班级",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-v7",
+      "german": "das Klassentreffen",
+      "zh": "同学聚会",
+      "sentenceDe": "das Klassentreffen",
+      "sentenceZh": "同学聚会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-v8",
+      "german": "der Juli",
+      "zh": "七月",
+      "sentenceDe": "der Juli",
+      "sentenceZh": "七月",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-v9",
+      "german": "der Treffpunkt",
+      "zh": "集合地点",
+      "sentenceDe": "der Treffpunkt",
+      "sentenceZh": "集合地点",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-v10",
+      "german": "die Kaffeepause",
+      "zh": "咖啡时间",
+      "sentenceDe": "die Kaffeepause",
+      "sentenceZh": "咖啡时间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-v11",
+      "german": "die Feier",
+      "zh": "庆祝活动",
+      "sentenceDe": "die Feier",
+      "sentenceZh": "庆祝活动",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-v12",
+      "german": "die Hochschulaufnahmeprüfung",
+      "zh": "高校入学考试",
+      "sentenceDe": "die Hochschulaufnahmeprüfung",
+      "sentenceZh": "高校入学考试",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-1-p1",
+      "german": "ein / laden",
+      "zh": "邀请",
+      "sentenceDe": "ein / laden",
+      "sentenceZh": "邀请",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p2",
+      "german": "Schüler",
+      "zh": "指中小学生",
+      "sentenceDe": "Schüler",
+      "sentenceZh": "指中小学生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p3",
+      "german": "Klasse",
+      "zh": "班级 + n + treffen 遇见",
+      "sentenceDe": "Klasse",
+      "sentenceZh": "班级 + n + treffen 遇见",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p4",
+      "german": "treff (en) (见面) + Punkt (点)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "treff (en) (见面) + Punkt (点)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p5",
+      "german": "Kaffeepause = Das ist eine Pause für Kaffee.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kaffeepause = Das ist eine Pause für Kaffee.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p6",
+      "german": "Um 16 Uhr ist Kaffeepause.",
+      "zh": "16点是休息喝咖啡的时间。",
+      "sentenceDe": "Um 16 Uhr ist Kaffeepause.",
+      "sentenceZh": "16点是休息喝咖啡的时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p7",
+      "german": "die Feier; das Spiel",
+      "zh": "例外",
+      "sentenceDe": "die Feier; das Spiel",
+      "sentenceZh": "例外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p8",
+      "german": "zurück / liegen (某事)",
+      "zh": "已过去...(时间) Das Abitur liegt 10 Jahre zurück. 文理中学考试已经过去十年了。",
+      "sentenceDe": "zurück / liegen (某事)",
+      "sentenceZh": "已过去...(时间) Das Abitur liegt 10 Jahre zurück. 文理中学考试已经过去十年了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p9",
+      "german": "liegen",
+      "zh": "平趟，位于",
+      "sentenceDe": "liegen",
+      "sentenceZh": "平趟，位于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p10",
+      "german": "übrig bleiben",
+      "zh": "剩余，剩下",
+      "sentenceDe": "übrig bleiben",
+      "sentenceZh": "剩余，剩下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p11",
+      "german": "jung bleiben, gesund bleiben",
+      "zh": "保持年轻，保持健康。",
+      "sentenceDe": "jung bleiben, gesund bleiben",
+      "sentenceZh": "保持年轻，保持健康。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p12",
+      "german": "Ein Bild bleibt übrig. Man braucht er nicht.",
+      "zh": "一幅图是多余的，我们不需要它。",
+      "sentenceDe": "Ein Bild bleibt übrig. Man braucht er nicht.",
+      "sentenceZh": "一幅图是多余的，我们不需要它。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-1-p13",
+      "german": "telefonieren",
+      "zh": "打电话 Max telefoniert mit Inge. Max 在和 Inge 打电话。",
+      "sentenceDe": "telefonieren",
+      "sentenceZh": "打电话 Max telefoniert mit Inge. Max 在和 Inge 打电话。",
+      "pos": "phrase"
+    }
+  ]
+}

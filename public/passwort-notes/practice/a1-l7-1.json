@@ -1,0 +1,366 @@
+{
+  "lessonId": "a1-l7-1",
+  "unitId": "pd-a1-l7-1",
+  "items": [
+    {
+      "id": "pd-a1-l7-1-v1",
+      "german": "der Hotelprospekt",
+      "zh": "旅馆介绍",
+      "sentenceDe": "der Hotelprospekt",
+      "sentenceZh": "旅馆介绍",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v2",
+      "german": "das Einzelzimmer",
+      "zh": "单人房，单人间",
+      "sentenceDe": "das Einzelzimmer",
+      "sentenceZh": "单人房，单人间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v3",
+      "german": "das Einzelkind",
+      "zh": "独生子女",
+      "sentenceDe": "das Einzelkind",
+      "sentenceZh": "独生子女",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v4",
+      "german": "das Doppelzimmer",
+      "zh": "双人房，双人间",
+      "sentenceDe": "das Doppelzimmer",
+      "sentenceZh": "双人房，双人间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v5",
+      "german": "die Dusche",
+      "zh": "淋浴，淋浴设备",
+      "sentenceDe": "die Dusche",
+      "sentenceZh": "淋浴，淋浴设备",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v6",
+      "german": "das Bad",
+      "zh": "浴室，洗澡间",
+      "sentenceDe": "das Bad",
+      "sentenceZh": "浴室，洗澡间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v7",
+      "german": "die Dusche",
+      "zh": "的动词是",
+      "sentenceDe": "die Dusche",
+      "sentenceZh": "的动词是",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v8",
+      "german": "der Biergarten",
+      "zh": "露天啤酒馆",
+      "sentenceDe": "der Biergarten",
+      "sentenceZh": "露天啤酒馆",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v9",
+      "german": "das Zimmermädchen",
+      "zh": "(旅馆中的) 女服务员，女侍者",
+      "sentenceDe": "das Zimmermädchen",
+      "sentenceZh": "(旅馆中的) 女服务员，女侍者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v10",
+      "german": "der Ober",
+      "zh": "(餐馆，酒馆的) 服务员",
+      "sentenceDe": "der Ober",
+      "sentenceZh": "(餐馆，酒馆的) 服务员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v11",
+      "german": "der Gast",
+      "zh": "客人，顾客",
+      "sentenceDe": "der Gast",
+      "sentenceZh": "客人，顾客",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v12",
+      "german": "der Besitzer",
+      "zh": "(此处为) 店主",
+      "sentenceDe": "der Besitzer",
+      "sentenceZh": "(此处为) 店主",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v13",
+      "german": "der Hotelbesitzer",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Hotelbesitzer",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v14",
+      "german": "die Führung",
+      "zh": "(带讲解，展示的) 导游 (过程)",
+      "sentenceDe": "die Führung",
+      "sentenceZh": "(带讲解，展示的) 导游 (过程)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v15",
+      "german": "das Konzert",
+      "zh": "音乐会",
+      "sentenceDe": "das Konzert",
+      "sentenceZh": "音乐会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-v16",
+      "german": "die Karte",
+      "zh": ") 入场券，票",
+      "sentenceDe": "die Karte",
+      "sentenceZh": ") 入场券，票",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-1-p1",
+      "german": "Reiseprospekt",
+      "zh": "旅游产品介绍",
+      "sentenceDe": "Reiseprospekt",
+      "sentenceZh": "旅游产品介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p2",
+      "german": "einzel",
+      "zh": "一个的，单独的",
+      "sentenceDe": "einzel",
+      "sentenceZh": "一个的，单独的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p3",
+      "german": "Ich bin Einzelkind, ich habe keine Geschwister.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin Einzelkind, ich habe keine Geschwister.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p4",
+      "german": "doppel + das Bett = das Doppelbett",
+      "zh": "双人床",
+      "sentenceDe": "doppel + das Bett = das Doppelbett",
+      "sentenceZh": "双人床",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p5",
+      "german": "duschen",
+      "zh": "洗一个淋浴",
+      "sentenceDe": "duschen",
+      "sentenceZh": "洗一个淋浴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p6",
+      "german": "Ich möchte duschen.",
+      "zh": "我想要洗个淋浴。",
+      "sentenceDe": "Ich möchte duschen.",
+      "sentenceZh": "我想要洗个淋浴。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p7",
+      "german": "Bad",
+      "zh": "和 Dusche 的区别",
+      "sentenceDe": "Bad",
+      "sentenceZh": "和 Dusche 的区别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p8",
+      "german": "kosten",
+      "zh": "话费，价格为 Ein Einzelzimmer kostet 53 Euro. 一个单人间要53欧。",
+      "sentenceDe": "kosten",
+      "sentenceZh": "话费，价格为 Ein Einzelzimmer kostet 53 Euro. 一个单人间要53欧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p9",
+      "german": "Zimmermädchen",
+      "zh": "是打扫酒店房间的服务员",
+      "sentenceDe": "Zimmermädchen",
+      "sentenceZh": "是打扫酒店房间的服务员",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p10",
+      "german": "Ober",
+      "zh": "是餐馆，饭店，酒店里上菜的服务员",
+      "sentenceDe": "Ober",
+      "sentenceZh": "是餐馆，饭店，酒店里上菜的服务员",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p11",
+      "german": "empfangen",
+      "zh": "接待，迎接 Der Ober empfängt die Gäste. 服务员子迎接客人。",
+      "sentenceDe": "empfangen",
+      "sentenceZh": "接待，迎接 Der Ober empfängt die Gäste. 服务员子迎接客人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p12",
+      "german": "er empfängt / hat empfangen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er empfängt / hat empfangen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p13",
+      "german": "empfängen",
+      "zh": "+ 物：收到",
+      "sentenceDe": "empfängen",
+      "sentenceZh": "+ 物：收到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p14",
+      "german": "Gäste",
+      "zh": "可以用于：在家里招待的客人，饭店，酒店，乘坐交通工具。不是所有顾客都用 Gäste, 去商店买东西不能用 Gäste。",
+      "sentenceDe": "Gäste",
+      "sentenceZh": "可以用于：在家里招待的客人，饭店，酒店，乘坐交通工具。不是所有顾客都用 Gäste, 去商店买东西不能用 Gäste。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p15",
+      "german": "besitzen",
+      "zh": "拥有，四格宾语一般是比较贵重的物品，拥有某些能力。",
+      "sentenceDe": "besitzen",
+      "sentenceZh": "拥有，四格宾语一般是比较贵重的物品，拥有某些能力。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p16",
+      "german": "Ich besitze ein Haus.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich besitze ein Haus.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p17",
+      "german": "haben",
+      "zh": "也表示拥有：Ich habe ein Buch.",
+      "sentenceDe": "haben",
+      "sentenceZh": "也表示拥有：Ich habe ein Buch.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p18",
+      "german": "Wer ist der Hotelbesitzer?",
+      "zh": "谁是旅店老板？",
+      "sentenceDe": "Wer ist der Hotelbesitzer?",
+      "sentenceZh": "谁是旅店老板？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p19",
+      "german": "informieren",
+      "zh": "告诉，通知 Der Chef informiert die neuen Gäste. 酒店老板正在告知新客人。",
+      "sentenceDe": "informieren",
+      "sentenceZh": "告诉，通知 Der Chef informiert die neuen Gäste. 酒店老板正在告知新客人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p20",
+      "german": "erreichen",
+      "zh": "到达 Wie erreiche ich den Bahnhof? 我怎么才能到达火车站呢？",
+      "sentenceDe": "erreichen",
+      "sentenceZh": "到达 Wie erreiche ich den Bahnhof? 我怎么才能到达火车站呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p21",
+      "german": "Wann erreichen wir Shanghai?",
+      "zh": "我们什么时候才能到达上海呢？",
+      "sentenceDe": "Wann erreichen wir Shanghai?",
+      "sentenceZh": "我们什么时候才能到达上海呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p22",
+      "german": "Können wir den Zug erreichen?",
+      "zh": "我们还能赶上火车吗？",
+      "sentenceDe": "Können wir den Zug erreichen?",
+      "sentenceZh": "我们还能赶上火车吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p23",
+      "german": "Wie kann ich den Chef erreichen?",
+      "zh": "我怎么才能联络上老板呢？",
+      "sentenceDe": "Wie kann ich den Chef erreichen?",
+      "sentenceZh": "我怎么才能联络上老板呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p24",
+      "german": "führen = lead",
+      "zh": "带领，领导，引领",
+      "sentenceDe": "führen = lead",
+      "sentenceZh": "带领，领导，引领",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p25",
+      "german": "Stadtführung (有人带领的)",
+      "zh": "观光，讲解过程",
+      "sentenceDe": "Stadtführung (有人带领的)",
+      "sentenceZh": "观光，讲解过程",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p26",
+      "german": "ins Konzert gehen",
+      "zh": "去听音乐会",
+      "sentenceDe": "ins Konzert gehen",
+      "sentenceZh": "去听音乐会",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p27",
+      "german": "Eintrittskarte (入场券) = Eintritt (进入) + s + Karte (卡片)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Eintrittskarte (入场券) = Eintritt (进入) + s + Karte (卡片)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p28",
+      "german": "willkommen",
+      "zh": "受欢迎的 Gäste sind sehr willkommen. 客人非常的受欢迎。",
+      "sentenceDe": "willkommen",
+      "sentenceZh": "受欢迎的 Gäste sind sehr willkommen. 客人非常的受欢迎。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-1-p29",
+      "german": "Herzlich willkommen!",
+      "zh": "热烈欢迎！",
+      "sentenceDe": "Herzlich willkommen!",
+      "sentenceZh": "热烈欢迎！",
+      "pos": "phrase"
+    }
+  ]
+}

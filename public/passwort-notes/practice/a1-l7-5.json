@@ -1,0 +1,221 @@
+{
+  "lessonId": "a1-l7-5",
+  "unitId": "pd-a1-l7-5",
+  "items": [
+    {
+      "id": "pd-a1-l7-5-v1",
+      "german": "der Speisesaal",
+      "zh": "餐厅",
+      "sentenceDe": "der Speisesaal",
+      "sentenceZh": "餐厅",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-v2",
+      "german": "die Speise",
+      "zh": "一道菜 +",
+      "sentenceDe": "die Speise",
+      "sentenceZh": "一道菜 +",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-v3",
+      "german": "der Hut",
+      "zh": "帽子",
+      "sentenceDe": "der Hut",
+      "sentenceZh": "帽子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-v4",
+      "german": "die Sonnenbrille",
+      "zh": "墨镜",
+      "sentenceDe": "die Sonnenbrille",
+      "sentenceZh": "墨镜",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-v5",
+      "german": "die Sonne",
+      "zh": "阳光，太阳 +",
+      "sentenceDe": "die Sonne",
+      "sentenceZh": "阳光，太阳 +",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-v6",
+      "german": "das Paar",
+      "zh": "夫妇",
+      "sentenceDe": "das Paar",
+      "sentenceZh": "夫妇",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-v7",
+      "german": "das Musikinstrument",
+      "zh": "乐器",
+      "sentenceDe": "das Musikinstrument",
+      "sentenceZh": "乐器",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-v8",
+      "german": "die Musik",
+      "zh": "音乐 +",
+      "sentenceDe": "die Musik",
+      "sentenceZh": "音乐 +",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-v9",
+      "german": "Musikinstrumente spielen",
+      "zh": "演奏乐器",
+      "sentenceDe": "Musikinstrumente spielen",
+      "sentenceZh": "演奏乐器"
+    },
+    {
+      "id": "pd-a1-l7-5-v10",
+      "german": "das Flugzeug",
+      "zh": "飞机",
+      "sentenceDe": "das Flugzeug",
+      "sentenceZh": "飞机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-v11",
+      "german": "das Spielzeug",
+      "zh": "玩具",
+      "sentenceDe": "das Spielzeug",
+      "sentenceZh": "玩具",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-v12",
+      "german": "das Fahrzeug",
+      "zh": "交通工具",
+      "sentenceDe": "das Fahrzeug",
+      "sentenceZh": "交通工具",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-5-p1",
+      "german": "aufschreiben",
+      "zh": "写下，记下 Schreiben Sie die Nummer auf. 请您将数字写下来。",
+      "sentenceDe": "aufschreiben",
+      "sentenceZh": "写下，记下 Schreiben Sie die Nummer auf. 请您将数字写下来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p2",
+      "german": "auf",
+      "zh": "在...表面，上面",
+      "sentenceDe": "auf",
+      "sentenceZh": "在...表面，上面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p3",
+      "german": "aufgeschieben haben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "aufgeschieben haben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p4",
+      "german": "einen Hut tragen",
+      "zh": "戴了一顶帽子",
+      "sentenceDe": "einen Hut tragen",
+      "sentenceZh": "戴了一顶帽子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p5",
+      "german": "tragen",
+      "zh": "穿 (衣服)， 戴 (饰品)",
+      "sentenceDe": "tragen",
+      "sentenceZh": "穿 (衣服)， 戴 (饰品)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p6",
+      "german": "Die Frau mit dem Hund trägt einen Hut.",
+      "zh": "那位带了一条小狗的女士戴了一顶帽子。",
+      "sentenceDe": "Die Frau mit dem Hund trägt einen Hut.",
+      "sentenceZh": "那位带了一条小狗的女士戴了一顶帽子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p7",
+      "german": "Anna und Peter sind ein Paar. Anna",
+      "zh": "和 Peter 是一对。",
+      "sentenceDe": "Anna und Peter sind ein Paar. Anna",
+      "sentenceZh": "和 Peter 是一对。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p8",
+      "german": "womit",
+      "zh": "用什么 Womit fahren Sie in dem Urlaub? 您坐什么去度假呢？Mit dem Zug. 坐火车。",
+      "sentenceDe": "womit",
+      "sentenceZh": "用什么 Womit fahren Sie in dem Urlaub? 您坐什么去度假呢？Mit dem Zug. 坐火车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p9",
+      "german": "zeug",
+      "zh": "工具，可与名词复合",
+      "sentenceDe": "zeug",
+      "sentenceZh": "工具，可与名词复合",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p10",
+      "german": "bei bestimmten Artikeln",
+      "zh": "定冠词的第三格",
+      "sentenceDe": "bei bestimmten Artikeln",
+      "sentenceZh": "定冠词的第三格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p11",
+      "german": "m n f pl.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "m n f pl.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p12",
+      "german": "bei unbestimmten Artikeln",
+      "zh": "不定冠词的第三格",
+      "sentenceDe": "bei unbestimmten Artikeln",
+      "sentenceZh": "不定冠词的第三格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p13",
+      "german": "bei possessiven Pronomen",
+      "zh": "物主代词的第三格",
+      "sentenceDe": "bei possessiven Pronomen",
+      "sentenceZh": "物主代词的第三格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p14",
+      "german": "Womit bist du nach Hause gefahren?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Womit bist du nach Hause gefahren?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-5-p15",
+      "german": "mit 6 Jahren",
+      "zh": "固定搭配，在6岁的时候。",
+      "sentenceDe": "mit 6 Jahren",
+      "sentenceZh": "固定搭配，在6岁的时候。",
+      "pos": "phrase"
+    }
+  ]
+}

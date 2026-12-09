@@ -1,0 +1,550 @@
+{
+  "lessonId": "a2-l17-5",
+  "unitId": "pd-a2-l17-5",
+  "items": [
+    {
+      "id": "pd-a2-l17-5-v1",
+      "german": "die Weinlese",
+      "zh": "采摘葡萄",
+      "sentenceDe": "die Weinlese",
+      "sentenceZh": "采摘葡萄",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v2",
+      "german": "die Lese",
+      "zh": "采摘，专指采摘葡萄",
+      "sentenceDe": "die Lese",
+      "sentenceZh": "采摘，专指采摘葡萄",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v3",
+      "german": "die Traube",
+      "zh": "葡萄",
+      "sentenceDe": "die Traube",
+      "sentenceZh": "葡萄",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v4",
+      "german": "die Besenwirtschaft",
+      "zh": "小酒馆",
+      "sentenceDe": "die Besenwirtschaft",
+      "sentenceZh": "小酒馆",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v5",
+      "german": "die Untat",
+      "zh": "罪行，犯罪行为",
+      "sentenceDe": "die Untat",
+      "sentenceZh": "罪行，犯罪行为",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v6",
+      "german": "die Sorte",
+      "zh": "种类，品种；人的性格，某一种性格类型的人",
+      "sentenceDe": "die Sorte",
+      "sentenceZh": "种类，品种；人的性格，某一种性格类型的人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v7",
+      "german": "das Lokal",
+      "zh": "表示地方，场所，也可以指小酒馆",
+      "sentenceDe": "das Lokal",
+      "sentenceZh": "表示地方，场所，也可以指小酒馆",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v8",
+      "german": "der Lauch",
+      "zh": "葱",
+      "sentenceDe": "der Lauch",
+      "sentenceZh": "葱",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v9",
+      "german": "das Hackfleisch",
+      "zh": "(劈开，剁细) + das Fleisch (肉)",
+      "sentenceDe": "das Hackfleisch",
+      "sentenceZh": "(劈开，剁细) + das Fleisch (肉)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v10",
+      "german": "der Karfreitag",
+      "zh": "指的是耶稣受难日",
+      "sentenceDe": "der Karfreitag",
+      "sentenceZh": "指的是耶稣受难日",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v11",
+      "german": "die Kleider",
+      "zh": "洗衣服，把衣服弄干净",
+      "sentenceDe": "die Kleider",
+      "sentenceZh": "洗衣服，把衣服弄干净",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-p1",
+      "german": "Es ist Herbst, die Zeit der Weinlese.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es ist Herbst, die Zeit der Weinlese.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p2",
+      "german": "Der Herbst ist die Zeit der Weinlese.",
+      "zh": "秋天是采摘葡萄的季节。",
+      "sentenceDe": "Der Herbst ist die Zeit der Weinlese.",
+      "sentenceZh": "秋天是采摘葡萄的季节。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p3",
+      "german": "Klaus Strecker hat zusammen mit seinen Geschwistern einen kleinen Weinberg in Stuttgart-Uhlbach.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Klaus Strecker hat zusammen mit seinen Geschwistern einen kleinen Weinberg in Stuttgart-Uhlbach.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p4",
+      "german": "zusammen mit j-m",
+      "zh": "表示和某人一起，共同",
+      "sentenceDe": "zusammen mit j-m",
+      "sentenceZh": "表示和某人一起，共同",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p5",
+      "german": "Melanie freut sich, dass sie sich mit einem Biologen über Tiere unterhalten kann und fragt Patrick Löcher in den Bauch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Melanie freut sich, dass sie sich mit einem Biologen über Tiere unterhalten kann und fragt Patrick Löcher in den Bauch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p6",
+      "german": "j-m Löcher in den Bauch fragen",
+      "zh": "无休无止地问",
+      "sentenceDe": "j-m Löcher in den Bauch fragen",
+      "sentenceZh": "无休无止地问",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p7",
+      "german": "Matthias ist deshalb schon ganz sauer, weil er endlich einen echten Iren nach echter irischer Folkmusik fragen will…",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Matthias ist deshalb schon ganz sauer, weil er endlich einen echten Iren nach echter irischer Folkmusik fragen will…",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p8",
+      "german": "sauer",
+      "zh": "表示生气的，不满的",
+      "sentenceDe": "sauer",
+      "sentenceZh": "表示生气的，不满的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p9",
+      "german": "j-n nach etwas (D) fragen",
+      "zh": "关于某事询问某人",
+      "sentenceDe": "j-n nach etwas (D) fragen",
+      "sentenceZh": "关于某事询问某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p10",
+      "german": "Schließlich sind alle Trauben zur Winzergenossenschaft gebracht!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Schließlich sind alle Trauben zur Winzergenossenschaft gebracht!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p11",
+      "german": "Winzergenossenschaft (葡萄农合作社) = der Winzer",
+      "zh": "(-, 葡萄农) + Genossenschaft (-en, 合作社)",
+      "sentenceDe": "Winzergenossenschaft (葡萄农合作社) = der Winzer",
+      "sentenceZh": "(-, 葡萄农) + Genossenschaft (-en, 合作社)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p12",
+      "german": "Jetzt gehen alle zusammen in eine Besenwirtschaft, wo sie etwas essen und trinken und sich ein bissen erholen können.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jetzt gehen alle zusammen in eine Besenwirtschaft, wo sie etwas essen und trinken und sich ein bissen erholen können.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p13",
+      "german": "sich erholen",
+      "zh": "表示休息",
+      "sentenceDe": "sich erholen",
+      "sentenceZh": "表示休息",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p14",
+      "german": "Ich muss mich erst einmal erholen.",
+      "zh": "我必须要休息一下。",
+      "sentenceDe": "Ich muss mich erst einmal erholen.",
+      "sentenceZh": "我必须要休息一下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p15",
+      "german": "Er hat sich im Urlaub gut erholt.",
+      "zh": "他在度假的时候休息的很好。",
+      "sentenceDe": "Er hat sich im Urlaub gut erholt.",
+      "sentenceZh": "他在度假的时候休息的很好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p16",
+      "german": "Sie wollen etwas über Biologie wissen? Fragen Sie einen Biologen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie wollen etwas über Biologie wissen? Fragen Sie einen Biologen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p17",
+      "german": "über etwas wissen",
+      "zh": "知道某事，了解某方面事情",
+      "sentenceDe": "über etwas wissen",
+      "sentenceZh": "知道某事，了解某方面事情",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p18",
+      "german": "Sie möchten etwas über deutschsprachige Unis erfahren? Sprechen Sie mit den Studenten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie möchten etwas über deutschsprachige Unis erfahren? Sprechen Sie mit den Studenten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p19",
+      "german": "über etwas erfahren",
+      "zh": "表示获得某方面的知识，了解到某方面的信息",
+      "sentenceDe": "über etwas erfahren",
+      "sentenceZh": "表示获得某方面的知识，了解到某方面的信息",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p20",
+      "german": "Vor langer Zeit sollte ein Bäcker in Urach für seine Untaten sterben. Aber dann entschied der Graf: “Back mir ein Brot, durch das drei Mal die Sonne scheint und ich schenke dir ein Leben.” Und so erfand der Bäcker die erste Brezel der Welt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Vor langer Zeit sollte ein Bäcker in Urach für seine Untaten sterben. Aber dann entschied der Graf: “Back mir ein Brot, durch das drei Mal die Sonne scheint und ich schenke dir ein Leben.” Und so erfand der Bäcker die erste Brezel der Welt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p21",
+      "german": "eine abscheuliche Untat",
+      "zh": "令人厌恶的罪行",
+      "sentenceDe": "eine abscheuliche Untat",
+      "sentenceZh": "令人厌恶的罪行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p22",
+      "german": "Den roten Trollinger baut man nur in Schwaben an, und hier ist er auch die beliebteste Sorte. Übrigens: Der Name der Traube kommt von der Region Tirol.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Den roten Trollinger baut man nur in Schwaben an, und hier ist er auch die beliebteste Sorte. Übrigens: Der Name der Traube kommt von der Region Tirol.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p23",
+      "german": "an/bauen",
+      "zh": "及物动词，表示种植，栽培",
+      "sentenceDe": "an/bauen",
+      "sentenceZh": "及物动词，表示种植，栽培",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p24",
+      "german": "Gemüse anbauen",
+      "zh": "种蔬菜；Tabak anbauen 种烟草",
+      "sentenceDe": "Gemüse anbauen",
+      "sentenceZh": "种蔬菜；Tabak anbauen 种烟草",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p25",
+      "german": "Er ist eine seltsame Sorte. = Er ist ein seltsamer Mensch.",
+      "zh": "他是一个奇怪的人。",
+      "sentenceDe": "Er ist eine seltsame Sorte. = Er ist ein seltsamer Mensch.",
+      "sentenceZh": "他是一个奇怪的人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p26",
+      "german": "ein Mädchen von der netten Sorte = ein nettes Mädchen",
+      "zh": "温柔可爱的小姑娘",
+      "sentenceDe": "ein Mädchen von der netten Sorte = ein nettes Mädchen",
+      "sentenceZh": "温柔可爱的小姑娘",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p27",
+      "german": "Vier Monate im Jahr darf ein Weinbauer auf seinem Hof Tische und Stühle aufstellen und seinen eigenen Wein ausschenken. Ein solches Lokal heißt in Schwaben Besenwirtschaft. Natürlich kann man dort auch Apfelsaft und andere Getränke trinken. Zu essen gibt es aber nur ganz einfache Gerichte wie Sauerkraut, Kartoffelsalat und Bratwürste.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Vier Monate im Jahr darf ein Weinbauer auf seinem Hof Tische und Stühle aufstellen und seinen eigenen Wein ausschenken. Ein solches Lokal heißt in Schwaben Besenwirtschaft. Natürlich kann man dort auch Apfelsaft und andere Getränke trinken. Zu essen gibt es aber nur ganz einfache Gerichte wie Sauerkraut, Kartoffelsalat und Bratwürste.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p28",
+      "german": "vier Monate im Jahr",
+      "zh": "表示一年中有四个月",
+      "sentenceDe": "vier Monate im Jahr",
+      "sentenceZh": "表示一年中有四个月",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p29",
+      "german": "aus/schenken = Getränke verkaufen",
+      "zh": "卖饮料",
+      "sentenceDe": "aus/schenken = Getränke verkaufen",
+      "sentenceZh": "卖饮料",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p30",
+      "german": "Lauch, Petersilie, Spinat und eine besondere Art Hackfleisch - das sind die wichtigsten Zutaten für Maultaschen. Früher waren sie eine typische Karfreitagsspeise; heute gelten sie als schwäbisches Fastfood und angeblich kann man sie inzwischen in Berlin, Wien New York und sogar Tokio kaufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Lauch, Petersilie, Spinat und eine besondere Art Hackfleisch - das sind die wichtigsten Zutaten für Maultaschen. Früher waren sie eine typische Karfreitagsspeise; heute gelten sie als schwäbisches Fastfood und angeblich kann man sie inzwischen in Berlin, Wien New York und sogar Tokio kaufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p31",
+      "german": "eine besondere Art Hackfleisch",
+      "zh": "一种特别处理过的肉末",
+      "sentenceDe": "eine besondere Art Hackfleisch",
+      "sentenceZh": "一种特别处理过的肉末",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p32",
+      "german": "gelten … als",
+      "zh": "表示被看作，被算作...被认为是...",
+      "sentenceDe": "gelten … als",
+      "sentenceZh": "表示被看作，被算作...被认为是...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p33",
+      "german": "Jemand oder etwas gilt als etwas",
+      "zh": "(形容词/名词)",
+      "sentenceDe": "Jemand oder etwas gilt als etwas",
+      "sentenceZh": "(形容词/名词)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p34",
+      "german": "Diese Straße gilt als gefährlich.",
+      "zh": "这条街被认为是危险的。",
+      "sentenceDe": "Diese Straße gilt als gefährlich.",
+      "sentenceZh": "这条街被认为是危险的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p35",
+      "german": "Er gilt als großer Künstler.",
+      "zh": "他被认为是伟大的艺术家。",
+      "sentenceDe": "Er gilt als großer Künstler.",
+      "sentenceZh": "他被认为是伟大的艺术家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p36",
+      "german": "angeblich",
+      "zh": "表示据说",
+      "sentenceDe": "angeblich",
+      "sentenceZh": "表示据说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p37",
+      "german": "Sie gilt als typisch schwäbisch: die Kehrwoche. In festgelegten Abständen muss jeder hausbewohner das Treppenhaus und die Straße reinigen. Schon Graf Eberhard im Bart verlangte in seiner Stadtordnung von 1492, dass jeder einmal in der Woche bei sich sauber machen sollte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie gilt als typisch schwäbisch: die Kehrwoche. In festgelegten Abständen muss jeder hausbewohner das Treppenhaus und die Straße reinigen. Schon Graf Eberhard im Bart verlangte in seiner Stadtordnung von 1492, dass jeder einmal in der Woche bei sich sauber machen sollte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p38",
+      "german": "reinigen",
+      "zh": "表示打扫，使...干净",
+      "sentenceDe": "reinigen",
+      "sentenceZh": "表示打扫，使...干净",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p39",
+      "german": "sich von Kopf bis Fuß reinigen",
+      "zh": "把自己从头到脚农干净",
+      "sentenceDe": "sich von Kopf bis Fuß reinigen",
+      "sentenceZh": "把自己从头到脚农干净",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p40",
+      "german": "Das Verb “verlangen” verlangt ein Akkusativ-Objekt.",
+      "zh": "动词 verlangen 要求四格宾语。",
+      "sentenceDe": "Das Verb “verlangen” verlangt ein Akkusativ-Objekt.",
+      "sentenceZh": "动词 verlangen 要求四格宾语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p41",
+      "german": "Auf den steilen Bergen rund um Stuttgart hat man früher Obstgärten und Weinberge angelegt. Um die Wege vom Tal nach ober abzukürzen, hat man dazwischen steile Treppen gebaut, auf Schwäbisch Stäffele genannt. 450 soll es davon in der Stadt geben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Auf den steilen Bergen rund um Stuttgart hat man früher Obstgärten und Weinberge angelegt. Um die Wege vom Tal nach ober abzukürzen, hat man dazwischen steile Treppen gebaut, auf Schwäbisch Stäffele genannt. 450 soll es davon in der Stadt geben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p42",
+      "german": "auf den steilen Bergen",
+      "zh": "在陡峭的山上",
+      "sentenceDe": "auf den steilen Bergen",
+      "sentenceZh": "在陡峭的山上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p43",
+      "german": "rund um",
+      "zh": "表示在...周围",
+      "sentenceDe": "rund um",
+      "sentenceZh": "表示在...周围",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p44",
+      "german": "an/legen",
+      "zh": "意思是开辟，建设",
+      "sentenceDe": "an/legen",
+      "sentenceZh": "意思是开辟，建设",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p45",
+      "german": "um...zu",
+      "zh": "是一个表示目的的不定式，为了做...",
+      "sentenceDe": "um...zu",
+      "sentenceZh": "是一个表示目的的不定式，为了做...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p46",
+      "german": "Das Tal, die Täler",
+      "zh": "山谷",
+      "sentenceDe": "Das Tal, die Täler",
+      "sentenceZh": "山谷",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p47",
+      "german": "ab/kürzen",
+      "zh": "缩短",
+      "sentenceDe": "ab/kürzen",
+      "sentenceZh": "缩短",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p48",
+      "german": "… kommt mit Patrick, einem Kollegen aus Irland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "… kommt mit Patrick, einem Kollegen aus Irland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p49",
+      "german": "… hat den Biologiestudenten Patrick dort kennen gelernt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "… hat den Biologiestudenten Patrick dort kennen gelernt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p50",
+      "german": "… dass sie sich mit einem Biologen über Tiere unterhalten kann …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "… dass sie sich mit einem Biologen über Tiere unterhalten kann …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p51",
+      "german": "… weil er endlich einen echten Iren nach echter irischer Folkmusik fragen will …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "… weil er endlich einen echten Iren nach echter irischer Folkmusik fragen will …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-p52",
+      "german": "das Herz",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Herz",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-5-v12",
+      "german": "der Kollege",
+      "zh": "同事",
+      "sentenceDe": "der Kollege",
+      "sentenceZh": "同事",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v13",
+      "german": "der Ire",
+      "zh": "爱尔兰人",
+      "sentenceDe": "der Ire",
+      "sentenceZh": "爱尔兰人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v14",
+      "german": "der Affe",
+      "zh": "猴子",
+      "sentenceDe": "der Affe",
+      "sentenceZh": "猴子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v15",
+      "german": "der Bauer",
+      "zh": "农民",
+      "sentenceDe": "der Bauer",
+      "sentenceZh": "农民",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-5-v16",
+      "german": "der Student",
+      "zh": "学生",
+      "sentenceDe": "der Student",
+      "sentenceZh": "学生",
+      "pos": "noun"
+    }
+  ]
+}

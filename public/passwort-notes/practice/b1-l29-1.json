@@ -1,0 +1,462 @@
+{
+  "lessonId": "b1-l29-1",
+  "unitId": "pd-b1-l29-1",
+  "items": [
+    {
+      "id": "pd-b1-l29-1-v1",
+      "german": "der Brief",
+      "zh": "信件",
+      "sentenceDe": "der Brief",
+      "sentenceZh": "信件",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v2",
+      "german": "das Internet",
+      "zh": "网络",
+      "sentenceDe": "das Internet",
+      "sentenceZh": "网络",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v3",
+      "german": "das Radio",
+      "zh": "收音机",
+      "sentenceDe": "das Radio",
+      "sentenceZh": "收音机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v4",
+      "german": "das Fax",
+      "zh": "传真",
+      "sentenceDe": "das Fax",
+      "sentenceZh": "传真",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v5",
+      "german": "der Computer",
+      "zh": "电脑",
+      "sentenceDe": "der Computer",
+      "sentenceZh": "电脑",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v6",
+      "german": "der Fernseher",
+      "zh": "电视机",
+      "sentenceDe": "der Fernseher",
+      "sentenceZh": "电视机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v7",
+      "german": "die E-Mail",
+      "zh": "邮件",
+      "sentenceDe": "die E-Mail",
+      "sentenceZh": "邮件",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v8",
+      "german": "der Laptop",
+      "zh": "笔记本",
+      "sentenceDe": "der Laptop",
+      "sentenceZh": "笔记本",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v9",
+      "german": "der DVD-Player",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der DVD-Player",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v10",
+      "german": "das Telefon",
+      "zh": "电话",
+      "sentenceDe": "das Telefon",
+      "sentenceZh": "电话",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v11",
+      "german": "die Diskette",
+      "zh": "软盘",
+      "sentenceDe": "die Diskette",
+      "sentenceZh": "软盘",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v12",
+      "german": "das Handy",
+      "zh": "手机",
+      "sentenceDe": "das Handy",
+      "sentenceZh": "手机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v13",
+      "german": "die DVD",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die DVD",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v14",
+      "german": "das Festnetz",
+      "zh": "固定电话网络",
+      "sentenceDe": "das Festnetz",
+      "sentenceZh": "固定电话网络",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v15",
+      "german": "die CD-Rom",
+      "zh": "只读光盘",
+      "sentenceDe": "die CD-Rom",
+      "sentenceZh": "只读光盘",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v16",
+      "german": "der Player",
+      "zh": "播放器",
+      "sentenceDe": "der Player",
+      "sentenceZh": "播放器",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v17",
+      "german": "der Archäologe",
+      "zh": "考古学家 (阳性弱变化名词)",
+      "sentenceDe": "der Archäologe",
+      "sentenceZh": "考古学家 (阳性弱变化名词)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v18",
+      "german": "der Parteistratege",
+      "zh": "党派战略家",
+      "sentenceDe": "der Parteistratege",
+      "sentenceZh": "党派战略家",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v19",
+      "german": "die Aufmerksamkeit",
+      "zh": "注意，关注",
+      "sentenceDe": "die Aufmerksamkeit",
+      "sentenceZh": "注意，关注",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v20",
+      "german": "das Foto-Handy",
+      "zh": "有照相功能的手机",
+      "sentenceDe": "das Foto-Handy",
+      "sentenceZh": "有照相功能的手机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v21",
+      "german": "die Klingel",
+      "zh": "铃声",
+      "sentenceDe": "die Klingel",
+      "sentenceZh": "铃声",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v22",
+      "german": "das Ziel",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Ziel",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v23",
+      "german": "der Konsum",
+      "zh": "消费",
+      "sentenceDe": "der Konsum",
+      "sentenceZh": "消费",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v24",
+      "german": "der Verbraucher",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Verbraucher",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-v25",
+      "german": "das Netzwerk",
+      "zh": "网络",
+      "sentenceDe": "das Netzwerk",
+      "sentenceZh": "网络",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-1-p1",
+      "german": "einen Brief lesen/schreiben",
+      "zh": "读信，写信",
+      "sentenceDe": "einen Brief lesen/schreiben",
+      "sentenceZh": "读信，写信",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p2",
+      "german": "mit jm telefonieren",
+      "zh": "和某人通电话",
+      "sentenceDe": "mit jm telefonieren",
+      "sentenceZh": "和某人通电话",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p3",
+      "german": "im Internet surfen",
+      "zh": "上网 ＝ im Netz",
+      "sentenceDe": "im Internet surfen",
+      "sentenceZh": "上网 ＝ im Netz",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p4",
+      "german": "in Kürze",
+      "zh": "简短地 Erzählen Sie in Kürze etwas über Mainz. 请您简单地介绍一些关于美因茨的情况。",
+      "sentenceDe": "in Kürze",
+      "sentenceZh": "简短地 Erzählen Sie in Kürze etwas über Mainz. 请您简单地介绍一些关于美因茨的情况。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p5",
+      "german": "kurz",
+      "zh": "形容词",
+      "sentenceDe": "kurz",
+      "sentenceZh": "形容词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p6",
+      "german": "aus/graben",
+      "zh": "发掘 Das größte römische Bühnentheater nördlich der Alpen wird ausgegraben. 人们正在挖掘位于阿尔卑斯山北面最大的罗马剧场。",
+      "sentenceDe": "aus/graben",
+      "sentenceZh": "发掘 Das größte römische Bühnentheater nördlich der Alpen wird ausgegraben. 人们正在挖掘位于阿尔卑斯山北面最大的罗马剧场。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p7",
+      "german": "er gräbt aus, grub aus, hat ausgegraben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er gräbt aus, grub aus, hat ausgegraben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p8",
+      "german": "nördlich",
+      "zh": "介词，+ 二格，表示在 ... 的北面",
+      "sentenceDe": "nördlich",
+      "sentenceZh": "介词，+ 二格，表示在 ... 的北面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p9",
+      "german": "lebensfroh",
+      "zh": "对生活充满乐趣的 Das Andenken an die lebensfrohen \"Verwandten\" ist uns wichtig. 缅怀那些热爱生活的先祖，对我们来说是很重要的。",
+      "sentenceDe": "lebensfroh",
+      "sentenceZh": "对生活充满乐趣的 Das Andenken an die lebensfrohen \"Verwandten\" ist uns wichtig. 缅怀那些热爱生活的先祖，对我们来说是很重要的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p10",
+      "german": "lebenslustig ＝ Freude am Leben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "lebenslustig ＝ Freude am Leben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p11",
+      "german": "adj. aufmerksam",
+      "zh": "（笔记短语）",
+      "sentenceDe": "adj. aufmerksam",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p12",
+      "german": "hinzu/fügen",
+      "zh": "添加补充 Der Oberbürgermeister fügt hinzu: \"Die Medienstadt Mainz ist um eine Facette reicher”. 市长补充说：传媒之都美因茨变得更加的丰富多彩了。",
+      "sentenceDe": "hinzu/fügen",
+      "sentenceZh": "添加补充 Der Oberbürgermeister fügt hinzu: \"Die Medienstadt Mainz ist um eine Facette reicher”. 市长补充说：传媒之都美因茨变得更加的丰富多彩了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p13",
+      "german": "um",
+      "zh": "增加了/减少了",
+      "sentenceDe": "um",
+      "sentenceZh": "增加了/减少了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p14",
+      "german": "reich",
+      "zh": "富裕的，富有的 Deutschland ist ein reiches Land. 德国是一个富裕的国家。",
+      "sentenceDe": "reich",
+      "sentenceZh": "富裕的，富有的 Deutschland ist ein reiches Land. 德国是一个富裕的国家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p15",
+      "german": "ideenreich",
+      "zh": "富有见解的, ideenarm 思想贫乏",
+      "sentenceDe": "ideenreich",
+      "sentenceZh": "富有见解的, ideenarm 思想贫乏",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p16",
+      "german": "klingeln",
+      "zh": "响",
+      "sentenceDe": "klingeln",
+      "sentenceZh": "响",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p17",
+      "german": "Das Telefon klingelt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Telefon klingelt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p18",
+      "german": "Es klingelt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es klingelt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p19",
+      "german": "gezielt",
+      "zh": "目标明确的 Immer gezielter werden Kinder als Konsum- und Marketingmaschinen genutzt. 人们越来越多的故意将孩子作为消费机器和营销工具。",
+      "sentenceDe": "gezielt",
+      "sentenceZh": "目标明确的 Immer gezielter werden Kinder als Konsum- und Marketingmaschinen genutzt. 人们越来越多的故意将孩子作为消费机器和营销工具。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p20",
+      "german": "konsumieren, der Konsument, -en",
+      "zh": "（笔记短语）",
+      "sentenceDe": "konsumieren, der Konsument, -en",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p21",
+      "german": "SMSen (ugs.)",
+      "zh": "发短信",
+      "sentenceDe": "SMSen (ugs.)",
+      "sentenceZh": "发短信",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p22",
+      "german": "SMSt, hat geSMSt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "SMSt, hat geSMSt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p23",
+      "german": "erlaubt sein",
+      "zh": "允许，许可 Es ist nicht erlaubt zu SMSen oder mit dem Festnetz zu telefonieren. 发送短信，或者用固定电话网络通话，都是未经许可的。",
+      "sentenceDe": "erlaubt sein",
+      "sentenceZh": "允许，许可 Es ist nicht erlaubt zu SMSen oder mit dem Festnetz zu telefonieren. 发送短信，或者用固定电话网络通话，都是未经许可的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p24",
+      "german": "jm etw (A) erlauben",
+      "zh": "允许某人做某事",
+      "sentenceDe": "jm etw (A) erlauben",
+      "sentenceZh": "允许某人做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p25",
+      "german": "verboten sein",
+      "zh": "被禁止的",
+      "sentenceDe": "verboten sein",
+      "sentenceZh": "被禁止的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p26",
+      "german": "Mainz als Geburtsstadt von Johannes Gutenberg könnte sich als älteste Medienstadt der Welt bezeichnen.",
+      "zh": "作为 Johannes Gutenberg 出生地的美因茨，真的可以自称是这个世界上最古老的传媒之都了。",
+      "sentenceDe": "Mainz als Geburtsstadt von Johannes Gutenberg könnte sich als älteste Medienstadt der Welt bezeichnen.",
+      "sentenceZh": "作为 Johannes Gutenberg 出生地的美因茨，真的可以自称是这个世界上最古老的传媒之都了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p27",
+      "german": "etwas als … bezeichnen",
+      "zh": "把 … 称作为 …",
+      "sentenceDe": "etwas als … bezeichnen",
+      "sentenceZh": "把 … 称作为 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p28",
+      "german": "Dieser Frage gingen 16 Jugendliche nach, die sich an ihrer Schule im Rahmen der Projekttage zu diesem Thema gemeldet haben.",
+      "zh": "而这一问题，恰好是我们16位同学所研究的主题，这16同学都报名参加了他们学校组织的传媒之都的项目活动。",
+      "sentenceDe": "Dieser Frage gingen 16 Jugendliche nach, die sich an ihrer Schule im Rahmen der Projekttage zu diesem Thema gemeldet haben.",
+      "sentenceZh": "而这一问题，恰好是我们16位同学所研究的主题，这16同学都报名参加了他们学校组织的传媒之都的项目活动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p29",
+      "german": "etwas (D) nachgehen",
+      "zh": "研究某事",
+      "sentenceDe": "etwas (D) nachgehen",
+      "sentenceZh": "研究某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p30",
+      "german": "im Rahmen + G.",
+      "zh": "在某事的框架内",
+      "sentenceDe": "im Rahmen + G.",
+      "sentenceZh": "在某事的框架内",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p31",
+      "german": "Es ist eines der großen Unternehmen im Rhein-Main-Gebiet mit 3600 Mitarbeitern.",
+      "zh": "德国电视二台拥有3600名员工，是莱茵－美因地区最大的企业之一。",
+      "sentenceDe": "Es ist eines der großen Unternehmen im Rhein-Main-Gebiet mit 3600 Mitarbeitern.",
+      "sentenceZh": "德国电视二台拥有3600名员工，是莱茵－美因地区最大的企业之一。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-1-p32",
+      "german": "eines",
+      "zh": "也可简称为 eins",
+      "sentenceDe": "eines",
+      "sentenceZh": "也可简称为 eins",
+      "pos": "phrase"
+    }
+  ]
+}

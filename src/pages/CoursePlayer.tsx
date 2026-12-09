@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import QuestBridgeBanner from '../components/QuestBridgeBanner'
+import PasswortNoteReader from '../components/PasswortNoteReader'
 import { shouldOfferVerbQuest } from '../data/courses/a1-path/buildPasswortUnit'
 import { BookOpen, Check, ListOrdered, Star, Turtle, Volume2, X } from 'lucide-react'
-import { A1_COURSE, unitById } from '../data/courses/a1-path'
+import { unitById, courseOfUnit } from '../data/courses/catalog'
 import type { CourseItem, CourseStep, CourseUnit } from '../data/courses/types'
 import { IpaLine } from '../components/IpaLine'
 import { ShadowRead } from '../components/ShadowRead'
@@ -197,6 +198,9 @@ function finishAndSave(unitId: string) {
 
 function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
   const nav = useNavigate()
+  const course = courseOfUnit(unit.id)
+  const courseUnitCount = course?.units.length ?? 0
+  const courseTitle = course?.title ?? '走遍德国'
   const [phase, setPhase] = useState<'cover' | 'activity' | 'recap'>('cover')
   const [runStars, setRunStars] = useState(5)
   const progress = loadCourseProgress()
@@ -277,7 +281,7 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
         </button>
         <div className="min-w-0 text-center">
           <div className="truncate text-sm font-semibold">{unit.title}</div>
-          <div className="text-[11px] text-zinc-400">课程 · {A1_COURSE.title}</div>
+          <div className="text-[11px] text-zinc-400">课程 · {courseTitle}</div>
         </div>
         <span className="w-8" />
       </header>
@@ -293,7 +297,7 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
             {unitGrammarFocusFor(unit) !== unit.tip ? (
               <p className="mt-2 text-xs leading-relaxed text-duo-dark/80">{unitGrammarFocusFor(unit)}</p>
             ) : null}
-            <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {A1_COURSE.units.length} 课</p>
+            <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {courseUnitCount} 课</p>
             <button
               type="button"
               className="btn btn-gold mt-8 self-center px-8"
@@ -762,7 +766,14 @@ function CourseSentenceActivity({
 
 function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   const nav = useNavigate()
-  const items = unit.items ?? []
+  const course = courseOfUnit(unit.id)
+  const courseUnitCount = course?.units.length ?? 0
+  const courseTitle = course?.title ?? '走遍德国'
+  const [liveItems, setLiveItems] = useState<CourseItem[]>(() => unit.items ?? [])
+  const [practiceLoading, setPracticeLoading] = useState(Boolean(unit.practiceRemote && unit.noteLessonId))
+  const [practiceLoadError, setPracticeLoadError] = useState<string | null>(null)
+  const unitWithItems = useMemo(() => ({ ...unit, items: liveItems }), [unit, liveItems])
+  const items = liveItems
   const initialProgress = loadCourseProgress()
   const completedAlready = isUnitCompleted(initialProgress, unit.id)
   const saved = !completedAlready ? wordsInProgressFor(initialProgress, unit.id) : null
@@ -780,8 +791,46 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
   const [listenMissIds, setListenMissIds] = useState<string[]>([])
   const [runStars, setRunStars] = useState(5)
   const [practice, setPractice] = useState<CoursePracticeItem[]>(
-    () => restoredPractice && restoredPractice.length > 0 ? restoredPractice : buildUnitPractice(unit),
+    () => restoredPractice && restoredPractice.length > 0 ? restoredPractice : buildUnitPractice(unitWithItems),
   )
+
+  useEffect(() => {
+    let cancelled = false
+    if (!(unit.practiceRemote && unit.noteLessonId)) {
+      setLiveItems(unit.items ?? [])
+      setPracticeLoading(false)
+      setPracticeLoadError(null)
+      return () => {
+        cancelled = true
+      }
+    }
+    setPracticeLoading(true)
+    setPracticeLoadError(null)
+    fetch(`/passwort-notes/practice/${encodeURIComponent(unit.noteLessonId)}.json`, { cache: 'no-cache' })
+      .then(async (res) => {
+        if (!res.ok) throw new Error(`练习词条加载失败（${res.status}）`)
+        const data = (await res.json()) as { items?: CourseItem[] }
+        return Array.isArray(data.items) ? data.items : []
+      })
+      .then((remoteItems) => {
+        if (cancelled) return
+        setLiveItems(remoteItems)
+        setPracticeLoading(false)
+        const hydrated = { ...unit, items: remoteItems }
+        if (!(restoredPractice && restoredPractice.length > 0)) {
+          setPractice(buildUnitPractice(hydrated))
+        }
+      })
+      .catch((err: unknown) => {
+        if (cancelled) return
+        setPracticeLoadError(err instanceof Error ? err.message : '练习词条加载失败')
+        setPracticeLoading(false)
+      })
+    return () => {
+      cancelled = true
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [unit.id, unit.practiceRemote, unit.noteLessonId])
   const { speak, speakLesson, stop, speechUi } = useSpeech()
   const slowRate = useStore((s) => s.settings.slowRate)
   const autoSpeak = useStore((s) => s.settings.autoSpeak)
@@ -1006,7 +1055,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
         </button>
         <div className="min-w-0 text-center">
           <div className="truncate text-sm font-semibold text-zinc-700 dark:text-zinc-200">{unit.title}</div>
-          <div className="text-[11px] text-zinc-400">课程 · {A1_COURSE.title}</div>
+          <div className="text-[11px] text-zinc-400">课程 · {courseTitle}</div>
         </div>
         <span className="w-8" />
       </header>
@@ -1028,10 +1077,15 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
               const cast = coverCastLine(charactersFromSpeakers(speakers))
               return cast ? <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">{cast}</p> : null
             })()}
-            <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {A1_COURSE.units.length} 课 · {(unit.items ?? []).length} 个词</p>
+            <p className="mt-2 text-xs text-zinc-400">第 {unit.order} / {courseUnitCount} 课 · {items.length} 个词{practiceLoading ? '（加载中）' : ''}</p>
+            {practiceLoadError ? (
+              <p className="mt-2 text-xs text-rose-600">{practiceLoadError}</p>
+            ) : null}
+            {unit.noteLessonId ? <PasswortNoteReader lessonId={unit.noteLessonId} /> : null}
             <button
               type="button"
               className="btn btn-gold mt-8 self-center px-8"
+              disabled={practiceLoading || (Boolean(unit.practiceRemote) && items.length === 0)}
               onClick={() =>
                 startLesson(
                   completedAlready
@@ -1042,7 +1096,7 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
                 )
               }
             >
-              {completedAlready ? '再学一次' : saved ? '接着学' : '开始'}
+              {completedAlready ? '再学一次' : saved ? '接着学' : '开始练习'}
             </button>
           </section>
         )}

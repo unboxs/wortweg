@@ -1,0 +1,404 @@
+{
+  "lessonId": "a1-l6-5",
+  "unitId": "pd-a1-l6-5",
+  "items": [
+    {
+      "id": "pd-a1-l6-5-v1",
+      "german": "der Jahrgang",
+      "zh": "(出生) 年份",
+      "sentenceDe": "der Jahrgang",
+      "sentenceZh": "(出生) 年份",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-5-v2",
+      "german": "die Jahreszahl",
+      "zh": "年份数字",
+      "sentenceDe": "die Jahreszahl",
+      "sentenceZh": "年份数字",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-5-v3",
+      "german": "der Lebenslauf",
+      "zh": "简历",
+      "sentenceDe": "der Lebenslauf",
+      "sentenceZh": "简历",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-5-v4",
+      "german": "das Leben",
+      "zh": "(进程，过程)",
+      "sentenceDe": "das Leben",
+      "sentenceZh": "(进程，过程)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-5-v5",
+      "german": "Germanistik studieren",
+      "zh": "学习日耳曼语言文学",
+      "sentenceDe": "Germanistik studieren",
+      "sentenceZh": "学习日耳曼语言文学"
+    },
+    {
+      "id": "pd-a1-l6-5-v6",
+      "german": "das Studium",
+      "zh": "大学学习",
+      "sentenceDe": "das Studium",
+      "sentenceZh": "大学学习",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-5-v7",
+      "german": "die Musikhochschule",
+      "zh": "音乐学院",
+      "sentenceDe": "die Musikhochschule",
+      "sentenceZh": "音乐学院",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-5-v8",
+      "german": "der Gitarrist",
+      "zh": "吉他演奏者",
+      "sentenceDe": "der Gitarrist",
+      "sentenceZh": "吉他演奏者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-5-v9",
+      "german": "Gitarre spielen",
+      "zh": "弹吉他",
+      "sentenceDe": "Gitarre spielen",
+      "sentenceZh": "弹吉他"
+    },
+    {
+      "id": "pd-a1-l6-5-v10",
+      "german": "die Grundschule",
+      "zh": "小学",
+      "sentenceDe": "die Grundschule",
+      "sentenceZh": "小学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-5-v11",
+      "german": "der Traummann",
+      "zh": "白马王子",
+      "sentenceDe": "der Traummann",
+      "sentenceZh": "白马王子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-5-v12",
+      "german": "die Traumfrau",
+      "zh": "理想女神",
+      "sentenceDe": "die Traumfrau",
+      "sentenceZh": "理想女神",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-5-p1",
+      "german": "Jahrgang \"19 hundert",
+      "zh": "72\" 也等于1972年出生的所有人。",
+      "sentenceDe": "Jahrgang \"19 hundert",
+      "sentenceZh": "72\" 也等于1972年出生的所有人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p2",
+      "german": "Ich bin Jahrgang 19xx.",
+      "zh": "我是19几几年出生的。",
+      "sentenceDe": "Ich bin Jahrgang 19xx.",
+      "sentenceZh": "我是19几几年出生的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p3",
+      "german": "Jahr + es + zahl: es",
+      "zh": "是接续音，连接两个单词组成复合词。",
+      "sentenceDe": "Jahr + es + zahl: es",
+      "sentenceZh": "是接续音，连接两个单词组成复合词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p4",
+      "german": "studieren (在大学)",
+      "zh": "学习",
+      "sentenceDe": "studieren (在大学)",
+      "sentenceZh": "学习",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p5",
+      "german": "study",
+      "zh": "对比 studieren 推出：部分以 -y 结尾的英语动词，德语中以 -ieren 结尾。",
+      "sentenceDe": "study",
+      "sentenceZh": "对比 studieren 推出：部分以 -y 结尾的英语动词，德语中以 -ieren 结尾。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p6",
+      "german": "studieren",
+      "zh": "专业学习，研究性学习；宾语必须是大学里的专业。",
+      "sentenceDe": "studieren",
+      "sentenceZh": "专业学习，研究性学习；宾语必须是大学里的专业。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p7",
+      "german": "Er hat Musik studiert.",
+      "zh": "他学习了音乐。",
+      "sentenceDe": "Er hat Musik studiert.",
+      "sentenceZh": "他学习了音乐。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p8",
+      "german": "Studium machen = studieren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Studium machen = studieren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p9",
+      "german": "Er hat in Leipzig studiert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hat in Leipzig studiert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p10",
+      "german": "heiraten (er heiratet; hat geheiratet)",
+      "zh": "结婚 1998 hat er Claudia geheiratet. 1998年他和 Claudia 结婚了。/ 他娶了 Claudia。",
+      "sentenceDe": "heiraten (er heiratet; hat geheiratet)",
+      "sentenceZh": "结婚 1998 hat er Claudia geheiratet. 1998年他和 Claudia 结婚了。/ 他娶了 Claudia。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p11",
+      "german": "inh heiraten",
+      "zh": "嫁给他",
+      "sentenceDe": "inh heiraten",
+      "sentenceZh": "嫁给他",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p12",
+      "german": "sie heiraten",
+      "zh": "娶她",
+      "sentenceDe": "sie heiraten",
+      "sentenceZh": "娶她",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p13",
+      "german": "arbeitslos",
+      "zh": "失业的 Er hatte ein Jahr keine Arbeit. Er war arbeitslos. 有一年他没有工作。他是失业的。",
+      "sentenceDe": "arbeitslos",
+      "sentenceZh": "失业的 Er hatte ein Jahr keine Arbeit. Er war arbeitslos. 有一年他没有工作。他是失业的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p14",
+      "german": "los",
+      "zh": "后缀，表示没有，缺乏，多贬义",
+      "sentenceDe": "los",
+      "sentenceZh": "后缀，表示没有，缺乏，多贬义",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p15",
+      "german": "schlafen",
+      "zh": "动词，睡觉 -Schlaf 名词，睡眠 -schlaflos 形容词，失眠的，无眠的",
+      "sentenceDe": "schlafen",
+      "sentenceZh": "动词，睡觉 -Schlaf 名词，睡眠 -schlaflos 形容词，失眠的，无眠的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p16",
+      "german": "an der Hochschule studieren",
+      "zh": "在某高校念书",
+      "sentenceDe": "an der Hochschule studieren",
+      "sentenceZh": "在某高校念书",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p17",
+      "german": "an der Universität studieren",
+      "zh": "在综合大学读书",
+      "sentenceDe": "an der Universität studieren",
+      "sentenceZh": "在综合大学读书",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p18",
+      "german": "niemand",
+      "zh": "没有人 Niemand kann das Lied singen. 没有人会唱这首歌。",
+      "sentenceDe": "niemand",
+      "sentenceZh": "没有人 Niemand kann das Lied singen. 没有人会唱这首歌。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p19",
+      "german": "Das ist mein Traumauto, mein Traumhaus, mein Traumberuf.",
+      "zh": "这是我理想的车子，房子和职业。",
+      "sentenceDe": "Das ist mein Traumauto, mein Traumhaus, mein Traumberuf.",
+      "sentenceZh": "这是我理想的车子，房子和职业。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p20",
+      "german": "2013: zweitausenddreizehn",
+      "zh": "（笔记短语）",
+      "sentenceDe": "2013: zweitausenddreizehn",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p21",
+      "german": "2008: zweitausendacht",
+      "zh": "（笔记短语）",
+      "sentenceDe": "2008: zweitausendacht",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p22",
+      "german": "1057: eintausendsiebenundfünfzig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1057: eintausendsiebenundfünfzig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p23",
+      "german": "836: achthundertsechsunddreißig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "836: achthundertsechsunddreißig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p24",
+      "german": "1100 - 1999 anders ausgesprochen: immer mit hundert",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1100 - 1999 anders ausgesprochen: immer mit hundert",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p25",
+      "german": "1999: neunzehn hundert neunundneunzig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1999: neunzehn hundert neunundneunzig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p26",
+      "german": "1949: neunzehn hundert neunundvierzig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1949: neunzehn hundert neunundvierzig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p27",
+      "german": "1821: achtzehn hundert einundzwanzig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1821: achtzehn hundert einundzwanzig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p28",
+      "german": "1512: fünfzehn hundert zwölf",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1512: fünfzehn hundert zwölf",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p29",
+      "german": "1130: elf hundert dreißig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1130: elf hundert dreißig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p30",
+      "german": "Wie spät ist es?",
+      "zh": "什么时候...",
+      "sentenceDe": "Wie spät ist es?",
+      "sentenceZh": "什么时候...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p31",
+      "german": "Wann lernst du Deutsch?",
+      "zh": "在几点...?",
+      "sentenceDe": "Wann lernst du Deutsch?",
+      "sentenceZh": "在几点...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p32",
+      "german": "Wie viel Uhr ist es?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie viel Uhr ist es?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p33",
+      "german": "Es ist zehn Uhr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es ist zehn Uhr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p34",
+      "german": "Um wie viel Uhr lernst du Deutsch?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Um wie viel Uhr lernst du Deutsch?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p35",
+      "german": "Ich lerne um 20 Uhr Deutsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich lerne um 20 Uhr Deutsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p36",
+      "german": "Viertel",
+      "zh": "15分钟，一刻钟",
+      "sentenceDe": "Viertel",
+      "sentenceZh": "15分钟，一刻钟",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p37",
+      "german": "00 Uhr morgens um 8",
+      "zh": "（笔记短语）",
+      "sentenceDe": "00 Uhr morgens um 8",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-5-p38",
+      "german": "00 Uhr abends um 8",
+      "zh": "（笔记短语）",
+      "sentenceDe": "00 Uhr abends um 8",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

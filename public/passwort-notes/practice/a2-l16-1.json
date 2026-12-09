@@ -1,0 +1,486 @@
+{
+  "lessonId": "a2-l16-1",
+  "unitId": "pd-a2-l16-1",
+  "items": [
+    {
+      "id": "pd-a2-l16-1-v1",
+      "german": "die Entschuldigung",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Entschuldigung",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-1-v2",
+      "german": "die Sache",
+      "zh": "事情，情况",
+      "sentenceDe": "die Sache",
+      "sentenceZh": "事情，情况",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-1-v3",
+      "german": "die Pension",
+      "zh": "小旅馆",
+      "sentenceDe": "die Pension",
+      "sentenceZh": "小旅馆",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-1-p1",
+      "german": "beruflich",
+      "zh": "职业的，业务的 Was macht Susanne beruflich? Susanne 是做什么工作的？",
+      "sentenceDe": "beruflich",
+      "sentenceZh": "职业的，业务的 Was macht Susanne beruflich? Susanne 是做什么工作的？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p2",
+      "german": "etwas beruflich machen",
+      "zh": "做 … 职业",
+      "sentenceDe": "etwas beruflich machen",
+      "sentenceZh": "做 … 职业",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p3",
+      "german": "Was sind Sie von Beruf?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was sind Sie von Beruf?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p4",
+      "german": "Was machen Sie beruflich?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was machen Sie beruflich?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p5",
+      "german": "entschuldigen",
+      "zh": "原谅 Entschuldige bitte dass ich dir erst jetzt schreibe. 请原谅我现在才给你写信。",
+      "sentenceDe": "entschuldigen",
+      "sentenceZh": "原谅 Entschuldige bitte dass ich dir erst jetzt schreibe. 请原谅我现在才给你写信。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p6",
+      "german": "Entschuldigung, ich komme zu spät.",
+      "zh": "对不起，我迟到了。",
+      "sentenceDe": "Entschuldigung, ich komme zu spät.",
+      "sentenceZh": "对不起，我迟到了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p7",
+      "german": "Entschuldigen Sie bitte, dass ich zu spät komme.",
+      "zh": "对不起，我迟到了。",
+      "sentenceDe": "Entschuldigen Sie bitte, dass ich zu spät komme.",
+      "sentenceZh": "对不起，我迟到了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p8",
+      "german": "Entschuldigen Sie bitte meine Verspätung!",
+      "zh": "对不起，我迟到了。",
+      "sentenceDe": "Entschuldigen Sie bitte meine Verspätung!",
+      "sentenceZh": "对不起，我迟到了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p9",
+      "german": "viel zu tun haben",
+      "zh": "有很多事情要做 Ich hatte so viel zu tun, dass ich mich noch nicht bei dir melden konnte. 我要做的事情太多了，以至于一直没能联络你。",
+      "sentenceDe": "viel zu tun haben",
+      "sentenceZh": "有很多事情要做 Ich hatte so viel zu tun, dass ich mich noch nicht bei dir melden konnte. 我要做的事情太多了，以至于一直没能联络你。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p10",
+      "german": "Ich habe nun sehr viel zu tun.",
+      "zh": "我现在很忙。",
+      "sentenceDe": "Ich habe nun sehr viel zu tun.",
+      "sentenceZh": "我现在很忙。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p11",
+      "german": "laufen",
+      "zh": "进行，进展",
+      "sentenceDe": "laufen",
+      "sentenceZh": "进行，进展",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p12",
+      "german": "er/sie/es läuft, ist gelaufen",
+      "zh": "动词变位",
+      "sentenceDe": "er/sie/es läuft, ist gelaufen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p13",
+      "german": "Ärger (nur Sg.) haben (mit + Dativ)",
+      "zh": "生气，不快 Ich hatte sofort Ärger mit meinem Chef, weil er ziemlich anspruchsvoll ist. 我很快就对我的老板非常不满意，因为他太苛刻了。",
+      "sentenceDe": "Ärger (nur Sg.) haben (mit + Dativ)",
+      "sentenceZh": "生气，不快 Ich hatte sofort Ärger mit meinem Chef, weil er ziemlich anspruchsvoll ist. 我很快就对我的老板非常不满意，因为他太苛刻了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p14",
+      "german": "anspruchsvoll",
+      "zh": "要求高的，苛求的",
+      "sentenceDe": "anspruchsvoll",
+      "sentenceZh": "要求高的，苛求的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p15",
+      "german": "sich verstehen",
+      "zh": "互相了解的，合得来的 Wir verstehen uns nicht besonders gut, wie du dir bestimmt vorstellen kannst. 我们不是很合得来，你肯定可以想象得到。",
+      "sentenceDe": "sich verstehen",
+      "sentenceZh": "互相了解的，合得来的 Wir verstehen uns nicht besonders gut, wie du dir bestimmt vorstellen kannst. 我们不是很合得来，你肯定可以想象得到。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p16",
+      "german": "Wir verstehen uns sehr gut.",
+      "zh": "我们相处得很好。",
+      "sentenceDe": "Wir verstehen uns sehr gut.",
+      "sentenceZh": "我们相处得很好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p17",
+      "german": "Darf ich Ihnen mich mal mal vorstellen?",
+      "zh": "可以允许我向您介绍一下我自己吗？",
+      "sentenceDe": "Darf ich Ihnen mich mal mal vorstellen?",
+      "sentenceZh": "可以允许我向您介绍一下我自己吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p18",
+      "german": "jm (D) + sich / etw. (A) + vorstellen",
+      "zh": "向 … 介绍",
+      "sentenceDe": "jm (D) + sich / etw. (A) + vorstellen",
+      "sentenceZh": "向 … 介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p19",
+      "german": "sich (D) + etw. (A) + vorstellen",
+      "zh": "想象，设想",
+      "sentenceDe": "sich (D) + etw. (A) + vorstellen",
+      "sentenceZh": "想象，设想",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p20",
+      "german": "Ich stelle mir vor, dass das gar nicht so einfach ist.",
+      "zh": "我想了一下，这事儿绝对没那么简单。",
+      "sentenceDe": "Ich stelle mir vor, dass das gar nicht so einfach ist.",
+      "sentenceZh": "我想了一下，这事儿绝对没那么简单。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p21",
+      "german": "Kannst du dir meine Überraschung vorstellen?",
+      "zh": "你能想象得到我有多惊讶么？",
+      "sentenceDe": "Kannst du dir meine Überraschung vorstellen?",
+      "sentenceZh": "你能想象得到我有多惊讶么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p22",
+      "german": "untergebracht sein",
+      "zh": "安顿着，住宿",
+      "sentenceDe": "untergebracht sein",
+      "sentenceZh": "安顿着，住宿",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p23",
+      "german": "sich Mühe (f, -n) geben",
+      "zh": "花力气，费力 Zum Glück geben sich alle Leute Mühe, Hochdeutsch mit mir zu sprechen. 幸运的是，大部分人都愿意辛苦一点，跟我说标准德语。",
+      "sentenceDe": "sich Mühe (f, -n) geben",
+      "sentenceZh": "花力气，费力 Zum Glück geben sich alle Leute Mühe, Hochdeutsch mit mir zu sprechen. 幸运的是，大部分人都愿意辛苦一点，跟我说标准德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p24",
+      "german": "liegen lassen",
+      "zh": "遗忘，忘记带走 Vor lauter Aufregung (f, -n) habe ich meine Geldbörse (f, -n) im Cafe liegen lassen. 因为太过兴奋，我把钱包落在咖啡馆里了。",
+      "sentenceDe": "liegen lassen",
+      "sentenceZh": "遗忘，忘记带走 Vor lauter Aufregung (f, -n) habe ich meine Geldbörse (f, -n) im Cafe liegen lassen. 因为太过兴奋，我把钱包落在咖啡馆里了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p25",
+      "german": "Es freut mich, Sie kennenzulernen.",
+      "zh": "很高兴认识您。",
+      "sentenceDe": "Es freut mich, Sie kennenzulernen.",
+      "sentenceZh": "很高兴认识您。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-v4",
+      "german": "der Russe",
+      "zh": "俄罗斯人",
+      "sentenceDe": "der Russe",
+      "sentenceZh": "俄罗斯人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-1-p26",
+      "german": "Ich bin zwar nun schon über zwei Wochen in Zürich, aber ich hatte so viel zu tun, dass ich mich noch nicht bei dir melden konnte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin zwar nun schon über zwei Wochen in Zürich, aber ich hatte so viel zu tun, dass ich mich noch nicht bei dir melden konnte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p27",
+      "german": "über",
+      "zh": "+ 时间: 超过 … 时间长",
+      "sentenceDe": "über",
+      "sentenceZh": "+ 时间: 超过 … 时间长",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p28",
+      "german": "zwar … aber …",
+      "zh": "虽然 … 但是",
+      "sentenceDe": "zwar … aber …",
+      "sentenceZh": "虽然 … 但是",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p29",
+      "german": "aber",
+      "zh": "在句子中不占位",
+      "sentenceDe": "aber",
+      "sentenceZh": "在句子中不占位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p30",
+      "german": "Meine neue Arbeit ist interessant und macht Spaß, aber ich bin von morgens bis abends in der Bank und habe kaum Zeit für mich. Das ist ganz schön anstrengend!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine neue Arbeit ist interessant und macht Spaß, aber ich bin von morgens bis abends in der Bank und habe kaum Zeit für mich. Das ist ganz schön anstrengend!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p31",
+      "german": "und",
+      "zh": "连接两个相同主语的句子。",
+      "sentenceDe": "und",
+      "sentenceZh": "连接两个相同主语的句子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p32",
+      "german": "Meine neue Arbeit ist interessant und macht Spaß = Meine neue Arbeit ist interessant. + Meine neue Arbeit macht Spaß.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine neue Arbeit ist interessant und macht Spaß = Meine neue Arbeit ist interessant. + Meine neue Arbeit macht Spaß.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p33",
+      "german": "von morgens bis abends",
+      "zh": "从早到晚",
+      "sentenceDe": "von morgens bis abends",
+      "sentenceZh": "从早到晚",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p34",
+      "german": "Zeit für jn. / etw",
+      "zh": "做某事 / 为某人留下时间",
+      "sentenceDe": "Zeit für jn. / etw",
+      "sentenceZh": "做某事 / 为某人留下时间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p35",
+      "german": "Und sofort hatte ich Ärger mit meinem Chef! Der ist ziemlich anspruchsvoll.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Und sofort hatte ich Ärger mit meinem Chef! Der ist ziemlich anspruchsvoll.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p36",
+      "german": "der = mein Chef",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der = mein Chef",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p37",
+      "german": "Wir verstehen uns nicht besonders gut, wie du dir vorstellen kannst.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir verstehen uns nicht besonders gut, wie du dir vorstellen kannst.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p38",
+      "german": "Du kannst dir vorstellen.",
+      "zh": "你可以想象一下。",
+      "sentenceDe": "Du kannst dir vorstellen.",
+      "sentenceZh": "你可以想象一下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p39",
+      "german": "wie …",
+      "zh": "和 … 一样",
+      "sentenceDe": "wie …",
+      "sentenceZh": "和 … 一样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p40",
+      "german": "Dafür sind meine Kollegen sehr nett, besonders Jeanette, meine Lieblingskollegin. Vielleicht machen wir zwei auch privat etwas.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dafür sind meine Kollegen sehr nett, besonders Jeanette, meine Lieblingskollegin. Vielleicht machen wir zwei auch privat etwas.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p41",
+      "german": "ziemlich, besonders, sehr, vielleicht",
+      "zh": "多用小词会使得文章更生动。",
+      "sentenceDe": "ziemlich, besonders, sehr, vielleicht",
+      "sentenceZh": "多用小词会使得文章更生动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p42",
+      "german": "Jedenfalls habe ich mich mit einem Russen unterhalten, der total nett und auch ganz schön attraktiv war. Ich habe ihm meine Handynummer gegeben, vielleicht ruft er ja mal an …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jedenfalls habe ich mich mit einem Russen unterhalten, der total nett und auch ganz schön attraktiv war. Ich habe ihm meine Handynummer gegeben, vielleicht ruft er ja mal an …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p43",
+      "german": "der = der Russe",
+      "zh": "(在句中为第三格 einem Russen)",
+      "sentenceDe": "der = der Russe",
+      "sentenceZh": "(在句中为第三格 einem Russen)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p44",
+      "german": "Mein Gott, typisch Susanne!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Gott, typisch Susanne!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p45",
+      "german": "typisch",
+      "zh": "典型的，有特点的",
+      "sentenceDe": "typisch",
+      "sentenceZh": "典型的，有特点的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p46",
+      "german": "Typisch Anna, sie kommt wieder zu spät.",
+      "zh": "真像安娜的作风啊，她又迟到了。",
+      "sentenceDe": "Typisch Anna, sie kommt wieder zu spät.",
+      "sentenceZh": "真像安娜的作风啊，她又迟到了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p47",
+      "german": "Anfang Juni habe ich ein paar Tage frei, da domme ich nach Hause. Bist du dann auch in Regensburg? Ich freue mich schon auf dich und die anderen Freunde dort! Grüß bitte alle ganz herzlich von mir. Und wann kommst du mich denn mal besuchen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Anfang Juni habe ich ein paar Tage frei, da domme ich nach Hause. Bist du dann auch in Regensburg? Ich freue mich schon auf dich und die anderen Freunde dort! Grüß bitte alle ganz herzlich von mir. Und wann kommst du mich denn mal besuchen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p48",
+      "german": "Anfang",
+      "zh": "+ 时间: 时间段的开始阶段",
+      "sentenceDe": "Anfang",
+      "sentenceZh": "+ 时间: 时间段的开始阶段",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p49",
+      "german": "Ich freue mich schon auf …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich freue mich schon auf …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p50",
+      "german": "Grüß bitte alle ganz herzlich von mir.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Grüß bitte alle ganz herzlich von mir.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p51",
+      "german": "Jan war nie gut in Fremdsprachen, aber er muss gut Englisch sprechen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jan war nie gut in Fremdsprachen, aber er muss gut Englisch sprechen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p52",
+      "german": "Attila empfiehlt ein UNO-Praktikum, denn man lernt unglaublich viel.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Attila empfiehlt ein UNO-Praktikum, denn man lernt unglaublich viel.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p53",
+      "german": "Kriszitina macht auch ein Praktikum (,) und (sie) ist sehr zufrieden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kriszitina macht auch ein Praktikum (,) und (sie) ist sehr zufrieden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p54",
+      "german": "Nicht Attila hat die Stelle gesucht, sondern Krisztina hatte die Idee.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nicht Attila hat die Stelle gesucht, sondern Krisztina hatte die Idee.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p55",
+      "german": "Du brauchst ein Stipendium (,) oder die Eltern geben dir Geld.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Du brauchst ein Stipendium (,) oder die Eltern geben dir Geld.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-1-p56",
+      "german": "und",
+      "zh": "和 oder 主句逗号可以省略。",
+      "sentenceDe": "und",
+      "sentenceZh": "和 oder 主句逗号可以省略。",
+      "pos": "phrase"
+    }
+  ]
+}

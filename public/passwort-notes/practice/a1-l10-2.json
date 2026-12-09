@@ -1,0 +1,374 @@
+{
+  "lessonId": "a1-l10-2",
+  "unitId": "pd-a1-l10-2",
+  "items": [
+    {
+      "id": "pd-a1-l10-2-v1",
+      "german": "die Bildunterschrift",
+      "zh": "图片的文字说明",
+      "sentenceDe": "die Bildunterschrift",
+      "sentenceZh": "图片的文字说明",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-2-v2",
+      "german": "die Unterschrift",
+      "zh": "签字，签名",
+      "sentenceDe": "die Unterschrift",
+      "sentenceZh": "签字，签名",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-2-v3",
+      "german": "die Überschrift",
+      "zh": "标题",
+      "sentenceDe": "die Überschrift",
+      "sentenceZh": "标题",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-2-v4",
+      "german": "die Sauna",
+      "zh": "芬兰式蒸气浴，桑拿浴",
+      "sentenceDe": "die Sauna",
+      "sentenceZh": "芬兰式蒸气浴，桑拿浴",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-2-v5",
+      "german": "das Tageslicht",
+      "zh": "日光，自然光",
+      "sentenceDe": "das Tageslicht",
+      "sentenceZh": "日光，自然光",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-2-v6",
+      "german": "das Zentrum",
+      "zh": "中心",
+      "sentenceDe": "das Zentrum",
+      "sentenceZh": "中心",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-2-v7",
+      "german": "der Körper",
+      "zh": "身体",
+      "sentenceDe": "der Körper",
+      "sentenceZh": "身体",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-2-p1",
+      "german": "Bildunterschrift = das Bild (图片) + unter",
+      "zh": "(在...下面) + die Schrift (文字)",
+      "sentenceDe": "Bildunterschrift = das Bild (图片) + unter",
+      "sentenceZh": "(在...下面) + die Schrift (文字)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p2",
+      "german": "Deine Schrift ist sehr schön.",
+      "zh": "你的字写的真漂亮。",
+      "sentenceDe": "Deine Schrift ist sehr schön.",
+      "sentenceZh": "你的字写的真漂亮。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p3",
+      "german": "gehören (zu)",
+      "zh": "属于 Das Auto gehört mir. 这辆车是我的。",
+      "sentenceDe": "gehören (zu)",
+      "sentenceZh": "属于 Das Auto gehört mir. 这辆车是我的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p4",
+      "german": "Das Auto gehört zu den besten Autos.",
+      "zh": "这辆车是最好的车之一。",
+      "sentenceDe": "Das Auto gehört zu den besten Autos.",
+      "sentenceZh": "这辆车是最好的车之一。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p5",
+      "german": "die besten Autos",
+      "zh": "三格 -> den besten Autos",
+      "sentenceDe": "die besten Autos",
+      "sentenceZh": "三格 -> den besten Autos",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p6",
+      "german": "Die Garage gehört mir.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Garage gehört mir.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p7",
+      "german": "Die Garage gehört zum Haus.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Garage gehört zum Haus.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p8",
+      "german": "Welche Bildunterschrift gehört zu welchem Foto?",
+      "zh": "哪个文字说明和哪一幅照片相匹配呢？",
+      "sentenceDe": "Welche Bildunterschrift gehört zu welchem Foto?",
+      "sentenceZh": "哪个文字说明和哪一幅照片相匹配呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p9",
+      "german": "in die Sauna gehen",
+      "zh": "洗桑拿",
+      "sentenceDe": "in die Sauna gehen",
+      "sentenceZh": "洗桑拿",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p10",
+      "german": "lang",
+      "zh": "指具体的长度",
+      "sentenceDe": "lang",
+      "sentenceZh": "指具体的长度",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p11",
+      "german": "lange",
+      "zh": "指时间上很久",
+      "sentenceDe": "lange",
+      "sentenceZh": "指时间上很久",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p12",
+      "german": "eine Woche lang",
+      "zh": "一星期那么久",
+      "sentenceDe": "eine Woche lang",
+      "sentenceZh": "一星期那么久",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p13",
+      "german": "fünf Tage lang",
+      "zh": "五天那么久",
+      "sentenceDe": "fünf Tage lang",
+      "sentenceZh": "五天那么久",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p14",
+      "german": "eine ganze Woche lang",
+      "zh": "整整一个星期",
+      "sentenceDe": "eine ganze Woche lang",
+      "sentenceZh": "整整一个星期",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p15",
+      "german": "Stadtzentrum",
+      "zh": "市中心",
+      "sentenceDe": "Stadtzentrum",
+      "sentenceZh": "市中心",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p16",
+      "german": "ins Zentrum gehen",
+      "zh": "去中心",
+      "sentenceDe": "ins Zentrum gehen",
+      "sentenceZh": "去中心",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p17",
+      "german": "im Zentrum sein",
+      "zh": "在中心",
+      "sentenceDe": "im Zentrum sein",
+      "sentenceZh": "在中心",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p18",
+      "german": "außerdem",
+      "zh": "此外，还有 Man kann hier Sport machen und es gibt außerdem ein Solarium. 人们可以在这里做运动，此外还有一个日光浴室。",
+      "sentenceDe": "außerdem",
+      "sentenceZh": "此外，还有 Man kann hier Sport machen und es gibt außerdem ein Solarium. 人们可以在这里做运动，此外还有一个日光浴室。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p19",
+      "german": "körperlich",
+      "zh": "身体的 Die Arbeit war körperlich zu anstrengend. 当时的这项工作对于身体的负荷是非常大的。",
+      "sentenceDe": "körperlich",
+      "sentenceZh": "身体的 Die Arbeit war körperlich zu anstrengend. 当时的这项工作对于身体的负荷是非常大的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p20",
+      "german": "anstrengend",
+      "zh": "第一分词作形容词：让人疲惫的",
+      "sentenceDe": "anstrengend",
+      "sentenceZh": "第一分词作形容词：让人疲惫的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p21",
+      "german": "montags, dienstags usw.",
+      "zh": "每星期一，每星期二... Kinder dürfen dienstags und donnerstags mitkommen. 周二和周四孩子们可以一起来。",
+      "sentenceDe": "montags, dienstags usw.",
+      "sentenceZh": "每星期一，每星期二... Kinder dürfen dienstags und donnerstags mitkommen. 周二和周四孩子们可以一起来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p22",
+      "german": "mittwochs",
+      "zh": "每周三， donnerstags 每周四， freitags 每周五， samstags 每周六， sonntags 每周日",
+      "sentenceDe": "mittwochs",
+      "sentenceZh": "每周三， donnerstags 每周四， freitags 每周五， samstags 每周六， sonntags 每周日",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p23",
+      "german": "an/bieten",
+      "zh": "提供 Von 16 bis 18 Uhr bietet das Zentrum ein Programm für Kinder an. 下午四点到六点之间这个中心会为孩子们提供特定的节目。",
+      "sentenceDe": "an/bieten",
+      "sentenceZh": "提供 Von 16 bis 18 Uhr bietet das Zentrum ein Programm für Kinder an. 下午四点到六点之间这个中心会为孩子们提供特定的节目。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p24",
+      "german": "Prost!",
+      "zh": "干杯！ Prost, Herr Grabowski. 干杯，Grabowski 先生。",
+      "sentenceDe": "Prost!",
+      "sentenceZh": "干杯！ Prost, Herr Grabowski. 干杯，Grabowski 先生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p25",
+      "german": "Zum Wohl!",
+      "zh": "祝您健康！ (祝酒用语)",
+      "sentenceDe": "Zum Wohl!",
+      "sentenceZh": "祝您健康！ (祝酒用语)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p26",
+      "german": "Wohl",
+      "zh": "身体健康，生活安逸",
+      "sentenceDe": "Wohl",
+      "sentenceZh": "身体健康，生活安逸",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p27",
+      "german": "Also, zum Wohl, Frau Schmittel.",
+      "zh": "好的，干杯， Schmittel 女士。",
+      "sentenceDe": "Also, zum Wohl, Frau Schmittel.",
+      "sentenceZh": "好的，干杯， Schmittel 女士。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p28",
+      "german": "einmal, zweimal usw.",
+      "zh": "一次，两次 Einmal pro Woche gehe ich schwimmen. 我每周去游一次泳。",
+      "sentenceDe": "einmal, zweimal usw.",
+      "sentenceZh": "一次，两次 Einmal pro Woche gehe ich schwimmen. 我每周去游一次泳。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p29",
+      "german": "einmal = (口语) mal",
+      "zh": "（笔记短语）",
+      "sentenceDe": "einmal = (口语) mal",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p30",
+      "german": "Ich komme zwei- bis dreimal pro Woche ins Fitness-Studio.",
+      "zh": "我一周健身两到三次。",
+      "sentenceDe": "Ich komme zwei- bis dreimal pro Woche ins Fitness-Studio.",
+      "sentenceZh": "我一周健身两到三次。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p31",
+      "german": "jemand",
+      "zh": "某人 Sie treffen jemanden aus Ihrem Sprachkurs. 您遇见了某个您语言班的人。",
+      "sentenceDe": "jemand",
+      "sentenceZh": "某人 Sie treffen jemanden aus Ihrem Sprachkurs. 您遇见了某个您语言班的人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p32",
+      "german": "Ich gehe mit jemandem ins Kino.",
+      "zh": "我和某人去看电影。",
+      "sentenceDe": "Ich gehe mit jemandem ins Kino.",
+      "sentenceZh": "我和某人去看电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p33",
+      "german": "jemand",
+      "zh": "默认阳性",
+      "sentenceDe": "jemand",
+      "sentenceZh": "默认阳性",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p34",
+      "german": "So ein-...!",
+      "zh": "何等...! So eine Überraschung! 好惊讶！好惊喜啊！",
+      "sentenceDe": "So ein-...!",
+      "sentenceZh": "何等...! So eine Überraschung! 好惊讶！好惊喜啊！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p35",
+      "german": "So ein Zufall!",
+      "zh": "好巧啊！",
+      "sentenceDe": "So ein Zufall!",
+      "sentenceZh": "好巧啊！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p36",
+      "german": "So ein Theater!",
+      "zh": "好混乱啊！",
+      "sentenceDe": "So ein Theater!",
+      "sentenceZh": "好混乱啊！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p37",
+      "german": "ewig",
+      "zh": "长久的 Ich habe Sie ja schon ewig nicht mehr gesehen! 好久都没有碰到您了！",
+      "sentenceDe": "ewig",
+      "sentenceZh": "长久的 Ich habe Sie ja schon ewig nicht mehr gesehen! 好久都没有碰到您了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p38",
+      "german": "ewig = sehr lange / für immer",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ewig = sehr lange / für immer",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-2-p39",
+      "german": "Wie geht es dir/Ihnen?",
+      "zh": "你/您好吗？",
+      "sentenceDe": "Wie geht es dir/Ihnen?",
+      "sentenceZh": "你/您好吗？",
+      "pos": "phrase"
+    }
+  ]
+}

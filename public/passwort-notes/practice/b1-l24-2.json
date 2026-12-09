@@ -1,0 +1,790 @@
+{
+  "lessonId": "b1-l24-2",
+  "unitId": "pd-b1-l24-2",
+  "items": [
+    {
+      "id": "pd-b1-l24-2-v1",
+      "german": "das Lebenlang",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Lebenlang",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v2",
+      "german": "der Neuanfang",
+      "zh": "新的开始",
+      "sentenceDe": "der Neuanfang",
+      "sentenceZh": "新的开始",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v3",
+      "german": "das Seminar",
+      "zh": "(专题) 研究班",
+      "sentenceDe": "das Seminar",
+      "sentenceZh": "(专题) 研究班",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v4",
+      "german": "die Vorlesung",
+      "zh": "大课",
+      "sentenceDe": "die Vorlesung",
+      "sentenceZh": "大课",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v5",
+      "german": "der Seminarbetrieb",
+      "zh": "讨论课活动",
+      "sentenceDe": "der Seminarbetrieb",
+      "sentenceZh": "讨论课活动",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v6",
+      "german": "die Kritik",
+      "zh": "批评",
+      "sentenceDe": "die Kritik",
+      "sentenceZh": "批评",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v7",
+      "german": "die Sonderrolle",
+      "zh": "特殊身份",
+      "sentenceDe": "die Sonderrolle",
+      "sentenceZh": "特殊身份",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v8",
+      "german": "der Campus",
+      "zh": "校园",
+      "sentenceDe": "der Campus",
+      "sentenceZh": "校园",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v9",
+      "german": "das Studium",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Studium",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v10",
+      "german": "die Schwangerschaft",
+      "zh": "怀孕",
+      "sentenceDe": "die Schwangerschaft",
+      "sentenceZh": "怀孕",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v11",
+      "german": "der Pflegefall",
+      "zh": "需要护理的病人",
+      "sentenceDe": "der Pflegefall",
+      "sentenceZh": "需要护理的病人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v12",
+      "german": "die Psychologie",
+      "zh": "心理学",
+      "sentenceDe": "die Psychologie",
+      "sentenceZh": "心理学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v13",
+      "german": "die Reaktion",
+      "zh": "反应",
+      "sentenceDe": "die Reaktion",
+      "sentenceZh": "反应",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v14",
+      "german": "der Mut",
+      "zh": "勇气",
+      "sentenceDe": "der Mut",
+      "sentenceZh": "勇气",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v15",
+      "german": "der Studienabschluss",
+      "zh": "大学毕业",
+      "sentenceDe": "der Studienabschluss",
+      "sentenceZh": "大学毕业",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v16",
+      "german": "der Abschluss",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Abschluss",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v17",
+      "german": "das Studium",
+      "zh": "毕业",
+      "sentenceDe": "das Studium",
+      "sentenceZh": "毕业",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v18",
+      "german": "das Rentenalter",
+      "zh": "退休年龄",
+      "sentenceDe": "das Rentenalter",
+      "sentenceZh": "退休年龄",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v19",
+      "german": "die Freundlichkeit",
+      "zh": "友好",
+      "sentenceDe": "die Freundlichkeit",
+      "sentenceZh": "友好",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v20",
+      "german": "die Hilfsbereitschaft",
+      "zh": "乐于助人",
+      "sentenceDe": "die Hilfsbereitschaft",
+      "sentenceZh": "乐于助人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v21",
+      "german": "der Egoismus",
+      "zh": "自私，利己",
+      "sentenceDe": "der Egoismus",
+      "sentenceZh": "自私，利己",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v22",
+      "german": "der Egoist",
+      "zh": "利己主义者",
+      "sentenceDe": "der Egoist",
+      "sentenceZh": "利己主义者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v23",
+      "german": "die Langsamkeit",
+      "zh": "缓慢",
+      "sentenceDe": "die Langsamkeit",
+      "sentenceZh": "缓慢",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-v24",
+      "german": "die Ergänzung",
+      "zh": "补充",
+      "sentenceDe": "die Ergänzung",
+      "sentenceZh": "补充",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-2-p1",
+      "german": "lebenslang",
+      "zh": "毕生的 Ihre Biografie ist durch lebenslanges Lernen gekennzeichnet. 她的一生是学习的一生。/ 她的一生都打上了终生学习的印记。",
+      "sentenceDe": "lebenslang",
+      "sentenceZh": "毕生的 Ihre Biografie ist durch lebenslanges Lernen gekennzeichnet. 她的一生是学习的一生。/ 她的一生都打上了终生学习的印记。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p2",
+      "german": "einen Neuanfang machen",
+      "zh": "新的开始",
+      "sentenceDe": "einen Neuanfang machen",
+      "sentenceZh": "新的开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p3",
+      "german": "auffallen",
+      "zh": "引人注目",
+      "sentenceDe": "auffallen",
+      "sentenceZh": "引人注目",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p4",
+      "german": "kritisch",
+      "zh": "批判性的 Frau Hamm stellt häufig kritische Fragen. Hamm 女士经常会提出批判性的问题。",
+      "sentenceDe": "kritisch",
+      "sentenceZh": "批判性的 Frau Hamm stellt häufig kritische Fragen. Hamm 女士经常会提出批判性的问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p5",
+      "german": "trotz + G.",
+      "zh": "尽管",
+      "sentenceDe": "trotz + G.",
+      "sentenceZh": "尽管",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p6",
+      "german": "auf dem Campus",
+      "zh": "在校园",
+      "sentenceDe": "auf dem Campus",
+      "sentenceZh": "在校园",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p7",
+      "german": "scheinen + zu + Inf.",
+      "zh": "好像，似乎 Manche jungen Stundenten scheinen ihre Nähe zu suchen und zu genießen. 某些年轻的学生貌似非常喜欢亲近她并且享受她的感觉。",
+      "sentenceDe": "scheinen + zu + Inf.",
+      "sentenceZh": "好像，似乎 Manche jungen Stundenten scheinen ihre Nähe zu suchen und zu genießen. 某些年轻的学生貌似非常喜欢亲近她并且享受她的感觉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p8",
+      "german": "Er scheint viel Geld zu haben.",
+      "zh": "他看起来好像很有钱。",
+      "sentenceDe": "Er scheint viel Geld zu haben.",
+      "sentenceZh": "他看起来好像很有钱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p9",
+      "german": "Er scheint Deutsch sprechen zu können.",
+      "zh": "他貌似会说德语。",
+      "sentenceDe": "Er scheint Deutsch sprechen zu können.",
+      "sentenceZh": "他貌似会说德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p10",
+      "german": "erwünscht",
+      "zh": "预期的 Das erwünschte Medizinstudium konnte sie jedoch nicht machen. 但是她却不能读她原来想读的医学专业。",
+      "sentenceDe": "erwünscht",
+      "sentenceZh": "预期的 Das erwünschte Medizinstudium konnte sie jedoch nicht machen. 但是她却不能读她原来想读的医学专业。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p11",
+      "german": "erwünschen vt.",
+      "zh": "想要",
+      "sentenceDe": "erwünschen vt.",
+      "sentenceZh": "想要",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p12",
+      "german": "die wenigsten",
+      "zh": "极少的 Nur die wenigsten konnten ihre Wünsche realisieren. 只有极少数人当时可以实现他们的愿望。",
+      "sentenceDe": "die wenigsten",
+      "sentenceZh": "极少的 Nur die wenigsten konnten ihre Wünsche realisieren. 只有极少数人当时可以实现他们的愿望。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p13",
+      "german": "Wünsche realisieren/erfüllen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wünsche realisieren/erfüllen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p14",
+      "german": "Ich möchte meinen Wunsch realisieren/erfüllen.",
+      "zh": "我想实现我的愿望。",
+      "sentenceDe": "Ich möchte meinen Wunsch realisieren/erfüllen.",
+      "sentenceZh": "我想实现我的愿望。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p15",
+      "german": "schwanger adj.",
+      "zh": "怀孕的",
+      "sentenceDe": "schwanger adj.",
+      "sentenceZh": "怀孕的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p16",
+      "german": "Sie ist schwanger.",
+      "zh": "她怀孕了。",
+      "sentenceDe": "Sie ist schwanger.",
+      "sentenceZh": "她怀孕了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p17",
+      "german": "mehrere = einige",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mehrere = einige",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p18",
+      "german": "sich (D) etwas (A) vor/nehmen",
+      "zh": "决心做 Für die Ferien habe ich mir schon eine Reise vorgenommen. 假期我已经打算去旅行了。",
+      "sentenceDe": "sich (D) etwas (A) vor/nehmen",
+      "sentenceZh": "决心做 Für die Ferien habe ich mir schon eine Reise vorgenommen. 假期我已经打算去旅行了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p19",
+      "german": "planen oder beschließen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "planen oder beschließen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p20",
+      "german": "Als ich in Rente gegangen bin, habe ich mir vorgenommen, ein bisschen mehr an mich zu denken.",
+      "zh": "当我退休的时候，我打定主意要多为自己考虑下了。",
+      "sentenceDe": "Als ich in Rente gegangen bin, habe ich mir vorgenommen, ein bisschen mehr an mich zu denken.",
+      "sentenceZh": "当我退休的时候，我打定主意要多为自己考虑下了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p21",
+      "german": "in Rente gehen",
+      "zh": "退休",
+      "sentenceDe": "in Rente gehen",
+      "sentenceZh": "退休",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p22",
+      "german": "an (A) denken",
+      "zh": "想，考虑",
+      "sentenceDe": "an (A) denken",
+      "sentenceZh": "想，考虑",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p23",
+      "german": "Ich habe mir vorgenommen, Deutsch zu lernen.",
+      "zh": "我打算学德语。",
+      "sentenceDe": "Ich habe mir vorgenommen, Deutsch zu lernen.",
+      "sentenceZh": "我打算学德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p24",
+      "german": "aus etwas (D) wird etwas (N)",
+      "zh": "从 … 变为 …",
+      "sentenceDe": "aus etwas (D) wird etwas (N)",
+      "sentenceZh": "从 … 变为 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p25",
+      "german": "Aus dem Kind wird ein Star.",
+      "zh": "这个孩子以后会成为明星。",
+      "sentenceDe": "Aus dem Kind wird ein Star.",
+      "sentenceZh": "这个孩子以后会成为明星。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p26",
+      "german": "Leider wurde aber auch daraus nichts.",
+      "zh": "可惜最后也没有什么结果。",
+      "sentenceDe": "Leider wurde aber auch daraus nichts.",
+      "sentenceZh": "可惜最后也没有什么结果。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p27",
+      "german": "jemand, der so krank oder schwach ist, dass er ohne Pflege nicht leben kann.",
+      "zh": "病的很严重或很虚弱以至于没有护理不能生存的人",
+      "sentenceDe": "jemand, der so krank oder schwach ist, dass er ohne Pflege nicht leben kann.",
+      "sentenceZh": "病的很严重或很虚弱以至于没有护理不能生存的人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p28",
+      "german": "praktisch (adv.)",
+      "zh": "实际上 Man konnte sie praktisch nie allein lassen. 事实上，她身边再也离不了人了。",
+      "sentenceDe": "praktisch (adv.)",
+      "sentenceZh": "实际上 Man konnte sie praktisch nie allein lassen. 事实上，她身边再也离不了人了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p29",
+      "german": "jn allein lassen",
+      "zh": "留下某人一个人",
+      "sentenceDe": "jn allein lassen",
+      "sentenceZh": "留下某人一个人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p30",
+      "german": "praktisch (adj.)",
+      "zh": "实用的",
+      "sentenceDe": "praktisch (adj.)",
+      "sentenceZh": "实用的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p31",
+      "german": "Die U-Bahn ist sehr praktisch.",
+      "zh": "地铁很便捷。",
+      "sentenceDe": "Die U-Bahn ist sehr praktisch.",
+      "sentenceZh": "地铁很便捷。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p32",
+      "german": "verwirklichen",
+      "zh": "实现 Und so konnte Brigitte Hamm erst mit 73 ihren Traum verwirklichen. Brigitte Hamm 直到73岁高龄才终于能够实现她的梦想。",
+      "sentenceDe": "verwirklichen",
+      "sentenceZh": "实现 Und so konnte Brigitte Hamm erst mit 73 ihren Traum verwirklichen. Brigitte Hamm 直到73岁高龄才终于能够实现她的梦想。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p33",
+      "german": "wirklich (adj.)",
+      "zh": "真的",
+      "sentenceDe": "wirklich (adj.)",
+      "sentenceZh": "真的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p34",
+      "german": "einen Traum verwirklichen/realisieren/erfüllen",
+      "zh": "实现梦想",
+      "sentenceDe": "einen Traum verwirklichen/realisieren/erfüllen",
+      "sentenceZh": "实现梦想",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p35",
+      "german": "sich (A) ein/schreiben (für ein Studium)",
+      "zh": "进行 (大学) 入学注册 Sie hat sich für ein Studium eingeschrieben. 她在某大学完成了入学注册。",
+      "sentenceDe": "sich (A) ein/schreiben (für ein Studium)",
+      "sentenceZh": "进行 (大学) 入学注册 Sie hat sich für ein Studium eingeschrieben. 她在某大学完成了入学注册。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p36",
+      "german": "Sie hat sich für einen Kurs eingeschrieben.",
+      "zh": "她报名注册了一个课程。",
+      "sentenceDe": "Sie hat sich für einen Kurs eingeschrieben.",
+      "sentenceZh": "她报名注册了一个课程。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p37",
+      "german": "Sie hat sich an der Universität eingeschrieben.",
+      "zh": "她在大学完成注册。",
+      "sentenceDe": "Sie hat sich an der Universität eingeschrieben.",
+      "sentenceZh": "她在大学完成注册。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p38",
+      "german": "letztendlich",
+      "zh": "最后 Letztendlich habe ich mir aber nicht für Medizin eingeschrieben. 不过最后我没有注册医学专业。",
+      "sentenceDe": "letztendlich",
+      "sentenceZh": "最后 Letztendlich habe ich mir aber nicht für Medizin eingeschrieben. 不过最后我没有注册医学专业。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p39",
+      "german": "lächeln",
+      "zh": "微笑 Während des Gesprächs lächelt sie oft. 在谈话过程中她经常微笑。",
+      "sentenceDe": "lächeln",
+      "sentenceZh": "微笑 Während des Gesprächs lächelt sie oft. 在谈话过程中她经常微笑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p40",
+      "german": "lachen (有声音的)",
+      "zh": "笑",
+      "sentenceDe": "lachen (有声音的)",
+      "sentenceZh": "笑",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p41",
+      "german": "während + G.",
+      "zh": "在 … 期间",
+      "sentenceDe": "während + G.",
+      "sentenceZh": "在 … 期间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p42",
+      "german": "spinnen",
+      "zh": "胡说八道 Du spinnst wohl! 你有病吧！",
+      "sentenceDe": "spinnen",
+      "sentenceZh": "胡说八道 Du spinnst wohl! 你有病吧！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p43",
+      "german": "tut oder sagt verrückte Dinge",
+      "zh": "（笔记短语）",
+      "sentenceDe": "tut oder sagt verrückte Dinge",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p44",
+      "german": "auf etwas (A) reagieren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "auf etwas (A) reagieren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p45",
+      "german": "jm./sich (D) etwas (A) an/tun",
+      "zh": "使遭受 Das wirst du mir doch nicht antun. 你不会这样对待我吧？",
+      "sentenceDe": "jm./sich (D) etwas (A) an/tun",
+      "sentenceZh": "使遭受 Das wirst du mir doch nicht antun. 你不会这样对待我吧？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p46",
+      "german": "jemandem Leid an/tun",
+      "zh": "使某人遭受痛苦",
+      "sentenceDe": "jemandem Leid an/tun",
+      "sentenceZh": "使某人遭受痛苦",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p47",
+      "german": "In deinem Alter tust du dir so etwas an?",
+      "zh": "在你这样一把年纪你还这样对待自己？",
+      "sentenceDe": "In deinem Alter tust du dir so etwas an?",
+      "sentenceZh": "在你这样一把年纪你还这样对待自己？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p48",
+      "german": "ermutigen",
+      "zh": "鼓励 Nur Tochter Roswitha ermutigte sie. 只有女儿 Roswitha 鼓励她。",
+      "sentenceDe": "ermutigen",
+      "sentenceZh": "鼓励 Nur Tochter Roswitha ermutigte sie. 只有女儿 Roswitha 鼓励她。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p49",
+      "german": "jn zu etwas (D) ermutigen/motivieren",
+      "zh": "鼓励某人做某事",
+      "sentenceDe": "jn zu etwas (D) ermutigen/motivieren",
+      "sentenceZh": "鼓励某人做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p50",
+      "german": "mutig adj.",
+      "zh": "有勇气的",
+      "sentenceDe": "mutig adj.",
+      "sentenceZh": "有勇气的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p51",
+      "german": "ab/halten",
+      "zh": "妨碍；举办，举行 Lass dich bloß nicht davon abhalten, das wird dir sicher gut tun. 千万不要放弃这么做，这对你一定有好处。",
+      "sentenceDe": "ab/halten",
+      "sentenceZh": "妨碍；举办，举行 Lass dich bloß nicht davon abhalten, das wird dir sicher gut tun. 千万不要放弃这么做，这对你一定有好处。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p52",
+      "german": "jemanden von etwas abhalten",
+      "zh": "阻碍某人",
+      "sentenceDe": "jemanden von etwas abhalten",
+      "sentenceZh": "阻碍某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p53",
+      "german": "jemanden von der Arbeit abhalten",
+      "zh": "不让某人工作",
+      "sentenceDe": "jemanden von der Arbeit abhalten",
+      "sentenceZh": "不让某人工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p54",
+      "german": "beweisen",
+      "zh": "证明 Sich selbst und ihrer Familie will Brigitte Hamm beweisen, dass si es trotz ihres Alters schafft, einen Studienabschluss zu bekommen. Brigitte Hamm 想要证明给家人和自己看，尽管她年事已高，但她还是可以顺利毕业拿到学位的。",
+      "sentenceDe": "beweisen",
+      "sentenceZh": "证明 Sich selbst und ihrer Familie will Brigitte Hamm beweisen, dass si es trotz ihres Alters schafft, einen Studienabschluss zu bekommen. Brigitte Hamm 想要证明给家人和自己看，尽管她年事已高，但她还是可以顺利毕业拿到学位的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p55",
+      "german": "jm etwas (A) beweisen = nach/weisen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jm etwas (A) beweisen = nach/weisen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p56",
+      "german": "einen Studienabschluss bekommen",
+      "zh": "得到学位，毕业",
+      "sentenceDe": "einen Studienabschluss bekommen",
+      "sentenceZh": "得到学位，毕业",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p57",
+      "german": "etwas (N) fällt jm schwer/leicht",
+      "zh": "觉得 … 难/容易 Das Lernen fällt ihr nämlich nicht sehr schwer. 因为她觉得学习并不是非常难。",
+      "sentenceDe": "etwas (N) fällt jm schwer/leicht",
+      "sentenceZh": "觉得 … 难/容易 Das Lernen fällt ihr nämlich nicht sehr schwer. 因为她觉得学习并不是非常难。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p58",
+      "german": "brauchen (+ Zeitangabe)",
+      "zh": "需要 Für diese Arbeit brauche ich noch zwei Tage. 这个工作我还需要两天。",
+      "sentenceDe": "brauchen (+ Zeitangabe)",
+      "sentenceZh": "需要 Für diese Arbeit brauche ich noch zwei Tage. 这个工作我还需要两天。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p59",
+      "german": "optimal",
+      "zh": "最佳化的 Vielleicht braucht sie etwas länger als junge Leute, aber für die Prüfung fühlt sie sich optimal vorbereitet. 也许她比年轻人需要更久的时间，但是对于考试来说，她觉得自己已经准备得最好了。",
+      "sentenceDe": "optimal",
+      "sentenceZh": "最佳化的 Vielleicht braucht sie etwas länger als junge Leute, aber für die Prüfung fühlt sie sich optimal vorbereitet. 也许她比年轻人需要更久的时间，但是对于考试来说，她觉得自己已经准备得最好了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p60",
+      "german": "die optimale Lösung",
+      "zh": "最佳答案",
+      "sentenceDe": "die optimale Lösung",
+      "sentenceZh": "最佳答案",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p61",
+      "german": "sich fühlen",
+      "zh": "自我感觉",
+      "sentenceDe": "sich fühlen",
+      "sentenceZh": "自我感觉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p62",
+      "german": "im Rentenalter",
+      "zh": "在退休年龄",
+      "sentenceDe": "im Rentenalter",
+      "sentenceZh": "在退休年龄",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p63",
+      "german": "ein Kind bekommen",
+      "zh": "生孩子 Nach dem Krieg heiratete Frau Hamm und bekam Kinder. 战后 Hamm 女士结婚并生了几个孩子。",
+      "sentenceDe": "ein Kind bekommen",
+      "sentenceZh": "生孩子 Nach dem Krieg heiratete Frau Hamm und bekam Kinder. 战后 Hamm 女士结婚并生了几个孩子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p64",
+      "german": "Sie erwartet ein Kind. = Sie ist schwanger",
+      "zh": "她正怀着孩子",
+      "sentenceDe": "Sie erwartet ein Kind. = Sie ist schwanger",
+      "sentenceZh": "她正怀着孩子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p65",
+      "german": "jeweilig",
+      "zh": "各自的 Notieren Sie die Nummber neben dem jeweiligen Begriff. 请您在每个概念旁写下相应的数字。",
+      "sentenceDe": "jeweilig",
+      "sentenceZh": "各自的 Notieren Sie die Nummber neben dem jeweiligen Begriff. 请您在每个概念旁写下相应的数字。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p66",
+      "german": "jeweils adv.",
+      "zh": "每，每一",
+      "sentenceDe": "jeweils adv.",
+      "sentenceZh": "每，每一",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p67",
+      "german": "Er lernt jeweils nur zehn Minuten.",
+      "zh": "他每次只学10分钟。",
+      "sentenceDe": "Er lernt jeweils nur zehn Minuten.",
+      "sentenceZh": "他每次只学10分钟。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p68",
+      "german": "freundlich",
+      "zh": "有好的",
+      "sentenceDe": "freundlich",
+      "sentenceZh": "有好的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p69",
+      "german": "hilfsbereit adj.",
+      "zh": "乐于助人的",
+      "sentenceDe": "hilfsbereit adj.",
+      "sentenceZh": "乐于助人的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p70",
+      "german": "egoistisch adj.",
+      "zh": "自私的",
+      "sentenceDe": "egoistisch adj.",
+      "sentenceZh": "自私的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p71",
+      "german": "Wenn man egoistisch ist, dann denkt man immer an sich selbst.",
+      "zh": "如果一个人自私的话，那么他总是想到自己。",
+      "sentenceDe": "Wenn man egoistisch ist, dann denkt man immer an sich selbst.",
+      "sentenceZh": "如果一个人自私的话，那么他总是想到自己。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p72",
+      "german": "langsam adj.",
+      "zh": "缓慢",
+      "sentenceDe": "langsam adj.",
+      "sentenceZh": "缓慢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p73",
+      "german": "stören vt.",
+      "zh": "妨碍，干扰",
+      "sentenceDe": "stören vt.",
+      "sentenceZh": "妨碍，干扰",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-2-p74",
+      "german": "ergänzen vt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ergänzen vt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

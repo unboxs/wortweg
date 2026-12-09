@@ -1,0 +1,492 @@
+{
+  "lessonId": "b1-l22-4",
+  "unitId": "pd-b1-l22-4",
+  "items": [
+    {
+      "id": "pd-b1-l22-4-p1",
+      "german": "Heute werden schwere Lasten mit dem Traktor transportiert.",
+      "zh": "现在沉重的货物都是用拖拉机来运输的。",
+      "sentenceDe": "Heute werden schwere Lasten mit dem Traktor transportiert.",
+      "sentenceZh": "现在沉重的货物都是用拖拉机来运输的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p2",
+      "german": "Heute können schwere Lasten mit dem Traktor transportiert werden.",
+      "zh": "现在沉重的货物都可以用拖拉机来运送。",
+      "sentenceDe": "Heute können schwere Lasten mit dem Traktor transportiert werden.",
+      "sentenceZh": "现在沉重的货物都可以用拖拉机来运送。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p3",
+      "german": "Heute müssen schwere Lasten mit dem Traktor transportiert werden.",
+      "zh": "现在沉重的货物都必须用拖拉机来运送。",
+      "sentenceDe": "Heute müssen schwere Lasten mit dem Traktor transportiert werden.",
+      "sentenceZh": "现在沉重的货物都必须用拖拉机来运送。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p4",
+      "german": "Früher wurde alles auf dem Rücken ins Tal getragen.",
+      "zh": "以前所有的一切都是靠人背进山谷的。",
+      "sentenceDe": "Früher wurde alles auf dem Rücken ins Tal getragen.",
+      "sentenceZh": "以前所有的一切都是靠人背进山谷的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p5",
+      "german": "Früher musste alles auf dem Rücken ins Tal getragen werden.",
+      "zh": "以前所有的一切都不得不由人背进山谷。",
+      "sentenceDe": "Früher musste alles auf dem Rücken ins Tal getragen werden.",
+      "sentenceZh": "以前所有的一切都不得不由人背进山谷。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-v1",
+      "german": "das Gehalt",
+      "zh": "薪水，工资",
+      "sentenceDe": "das Gehalt",
+      "sentenceZh": "薪水，工资",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-4-v2",
+      "german": "das Arbeitslosengeld",
+      "zh": "失业金",
+      "sentenceDe": "das Arbeitslosengeld",
+      "sentenceZh": "失业金",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-4-p6",
+      "german": "Jeden Monat werden mir die Steuer und hohe Beiträge für meine soziale Absicherung vom Gehalt abgezogen.",
+      "zh": "每个月我的工资里都会被扣除税金和高昂的社保金。",
+      "sentenceDe": "Jeden Monat werden mir die Steuer und hohe Beiträge für meine soziale Absicherung vom Gehalt abgezogen.",
+      "sentenceZh": "每个月我的工资里都会被扣除税金和高昂的社保金。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p7",
+      "german": "Wenn man will, kann man auch Teilzeit arbeiten.",
+      "zh": "如果你希望你还可以部分时间工作。 Teilzeit arbeiten 部分时间工作",
+      "sentenceDe": "Wenn man will, kann man auch Teilzeit arbeiten.",
+      "sentenceZh": "如果你希望你还可以部分时间工作。 Teilzeit arbeiten 部分时间工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p8",
+      "german": "ganztags arbeiten",
+      "zh": "全日制工作",
+      "sentenceDe": "ganztags arbeiten",
+      "sentenceZh": "全日制工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p9",
+      "german": "Wenn man entlassen wird, bekommt man wenigstens Arbeitslosengeld.",
+      "zh": "被解雇的时候，至少能拿到失业金。",
+      "sentenceDe": "Wenn man entlassen wird, bekommt man wenigstens Arbeitslosengeld.",
+      "sentenceZh": "被解雇的时候，至少能拿到失业金。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p10",
+      "german": "entlassen werden",
+      "zh": "被解雇",
+      "sentenceDe": "entlassen werden",
+      "sentenceZh": "被解雇",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p11",
+      "german": "Wenn im Sommer das Wetter gut ist, muss man von früh morgens bis spät abends schuften, und bei schlechten Wetter oder im Winter gibt’s oft nichts zu tun.",
+      "zh": "夏天如果天气好，必须从早到晚累死累活地工作，可要是碰到天气不好或者是冬天就没什么好做的事情了。",
+      "sentenceDe": "Wenn im Sommer das Wetter gut ist, muss man von früh morgens bis spät abends schuften, und bei schlechten Wetter oder im Winter gibt’s oft nichts zu tun.",
+      "sentenceZh": "夏天如果天气好，必须从早到晚累死累活地工作，可要是碰到天气不好或者是冬天就没什么好做的事情了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p12",
+      "german": "schuften",
+      "zh": "辛苦地工作",
+      "sentenceDe": "schuften",
+      "sentenceZh": "辛苦地工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p13",
+      "german": "Außerdem hat mein Vater keinen Urlaub und auch kein Wochenende. Darauf möchte ich nicht verzichten.",
+      "zh": "此外我的父亲没有假期没有周末。而假期和周末是我不想放弃的。",
+      "sentenceDe": "Außerdem hat mein Vater keinen Urlaub und auch kein Wochenende. Darauf möchte ich nicht verzichten.",
+      "sentenceZh": "此外我的父亲没有假期没有周末。而假期和周末是我不想放弃的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p14",
+      "german": "auf + etwas (A) verzichten",
+      "zh": "放弃某事",
+      "sentenceDe": "auf + etwas (A) verzichten",
+      "sentenceZh": "放弃某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p15",
+      "german": "Klar, man kan nicht einfach am Wochenende wegfahren, aber dafür kann man sich doch die Zeit frei einteilen.",
+      "zh": "没错，周末你是不能随意安排了，但是其他的时间你可以自由的安排。",
+      "sentenceDe": "Klar, man kan nicht einfach am Wochenende wegfahren, aber dafür kann man sich doch die Zeit frei einteilen.",
+      "sentenceZh": "没错，周末你是不能随意安排了，但是其他的时间你可以自由的安排。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p16",
+      "german": "sich (D) die Zeit ein/teilen",
+      "zh": "分配安排时间",
+      "sentenceDe": "sich (D) die Zeit ein/teilen",
+      "sentenceZh": "分配安排时间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p17",
+      "german": "Ich kann mir die Zeit nicht gut einteilen.",
+      "zh": "我不能很好的安排时间。",
+      "sentenceDe": "Ich kann mir die Zeit nicht gut einteilen.",
+      "sentenceZh": "我不能很好的安排时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p18",
+      "german": "Also, das kann ich mir nicht mehr vorstellen.",
+      "zh": "这样子的生活我是没有办法想象的。",
+      "sentenceDe": "Also, das kann ich mir nicht mehr vorstellen.",
+      "sentenceZh": "这样子的生活我是没有办法想象的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p19",
+      "german": "sich etwas (A) vor/stellen",
+      "zh": "设想，想象",
+      "sentenceDe": "sich etwas (A) vor/stellen",
+      "sentenceZh": "设想，想象",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p20",
+      "german": "Ja, das ist auch das Einzige, was mir manchmal fehlt.",
+      "zh": "对的，这一点就是我现在唯一有的时候会想念的东西。",
+      "sentenceDe": "Ja, das ist auch das Einzige, was mir manchmal fehlt.",
+      "sentenceZh": "对的，这一点就是我现在唯一有的时候会想念的东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p21",
+      "german": "etwas fehlt jm.",
+      "zh": "缺少，想念",
+      "sentenceDe": "etwas fehlt jm.",
+      "sentenceZh": "缺少，想念",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p22",
+      "german": "Was ich aber toll hier finde, ist das Betriebsklima in der Gemeindeverwaltung.",
+      "zh": "在这儿，我觉得我们村委会的工作气氛非常的棒。",
+      "sentenceDe": "Was ich aber toll hier finde, ist das Betriebsklima in der Gemeindeverwaltung.",
+      "sentenceZh": "在这儿，我觉得我们村委会的工作气氛非常的棒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p23",
+      "german": "Verwaltung",
+      "zh": "管理，行政",
+      "sentenceDe": "Verwaltung",
+      "sentenceZh": "管理，行政",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p24",
+      "german": "Davon kann ein Landwirt nur träumen!",
+      "zh": "有保障的定期收入对于农场主来说只能是梦想了！",
+      "sentenceDe": "Davon kann ein Landwirt nur träumen!",
+      "sentenceZh": "有保障的定期收入对于农场主来说只能是梦想了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p25",
+      "german": "von etwas (D) träumen",
+      "zh": "梦见某物/梦想某事",
+      "sentenceDe": "von etwas (D) träumen",
+      "sentenceZh": "梦见某物/梦想某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p26",
+      "german": "Für alles ist gesorgt.",
+      "zh": "这一切都是有保障的。",
+      "sentenceDe": "Für alles ist gesorgt.",
+      "sentenceZh": "这一切都是有保障的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p27",
+      "german": "für etwas (A) sorgen",
+      "zh": "负责照料",
+      "sentenceDe": "für etwas (A) sorgen",
+      "sentenceZh": "负责照料",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-v3",
+      "german": "der Tourismus",
+      "zh": "旅游业",
+      "sentenceDe": "der Tourismus",
+      "sentenceZh": "旅游业",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-4-v4",
+      "german": "der Vortrag",
+      "zh": "报告，讲演",
+      "sentenceDe": "der Vortrag",
+      "sentenceZh": "报告，讲演",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-4-v5",
+      "german": "das Ortszentrum",
+      "zh": "地区中心",
+      "sentenceDe": "das Ortszentrum",
+      "sentenceZh": "地区中心",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-4-v6",
+      "german": "das Problem",
+      "zh": "问题",
+      "sentenceDe": "das Problem",
+      "sentenceZh": "问题",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-4-v7",
+      "german": "das Snowboard",
+      "zh": "雪地滑板",
+      "sentenceDe": "das Snowboard",
+      "sentenceZh": "雪地滑板",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-4-v8",
+      "german": "Ski fahren",
+      "zh": "滑雪",
+      "sentenceDe": "Ski fahren",
+      "sentenceZh": "滑雪"
+    },
+    {
+      "id": "pd-b1-l22-4-v9",
+      "german": "Snowboard fahren",
+      "zh": "用雪地滑板来滑雪",
+      "sentenceDe": "Snowboard fahren",
+      "sentenceZh": "用雪地滑板来滑雪"
+    },
+    {
+      "id": "pd-b1-l22-4-p28",
+      "german": "sprechen über etwas (A)",
+      "zh": "讲述谈论某方面的事情",
+      "sentenceDe": "sprechen über etwas (A)",
+      "sentenceZh": "讲述谈论某方面的事情",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p29",
+      "german": "es geht um + etwas (A)",
+      "zh": "主题是，涉及的内容是",
+      "sentenceDe": "es geht um + etwas (A)",
+      "sentenceZh": "主题是，涉及的内容是",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p30",
+      "german": "halten (此处为)",
+      "zh": "作 Sie hält einen Vortrag. 她做一场报告。",
+      "sentenceDe": "halten (此处为)",
+      "sentenceZh": "作 Sie hält einen Vortrag. 她做一场报告。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p31",
+      "german": "einen Vortrag halten",
+      "zh": "作报告",
+      "sentenceDe": "einen Vortrag halten",
+      "sentenceZh": "作报告",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p32",
+      "german": "(sich) verändern",
+      "zh": "改变 Wie hat der Tourismus den Ort verändert? 旅游业让这个地方发生了哪些变化呢？",
+      "sentenceDe": "(sich) verändern",
+      "sentenceZh": "改变 Wie hat der Tourismus den Ort verändert? 旅游业让这个地方发生了哪些变化呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p33",
+      "german": "wünschenswert",
+      "zh": "值得向往的 Finden Sie es wünschenswert, dass immer mehr Touristen kommen? 您觉得有越来越多的游客来到这里，这一点值得向往吗？",
+      "sentenceDe": "wünschenswert",
+      "sentenceZh": "值得向往的 Finden Sie es wünschenswert, dass immer mehr Touristen kommen? 您觉得有越来越多的游客来到这里，这一点值得向往吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p34",
+      "german": "sehenswert",
+      "zh": "值得一看的",
+      "sentenceDe": "sehenswert",
+      "sentenceZh": "值得一看的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p35",
+      "german": "halten (für)",
+      "zh": "认为 Welche Veränderungen halten Sie für wünschenswert, welche für problematisch? 哪些变化您觉得是值得向往的？哪些又是觉得有问题的呢？",
+      "sentenceDe": "halten (für)",
+      "sentenceZh": "认为 Welche Veränderungen halten Sie für wünschenswert, welche für problematisch? 哪些变化您觉得是值得向往的？哪些又是觉得有问题的呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p36",
+      "german": "Ich finde den Film interessant. Ich halte den Film für interessant.",
+      "zh": "我觉得这部电影很有趣。",
+      "sentenceDe": "Ich finde den Film interessant. Ich halte den Film für interessant.",
+      "sentenceZh": "我觉得这部电影很有趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p37",
+      "german": "problematisch",
+      "zh": "有问题的",
+      "sentenceDe": "problematisch",
+      "sentenceZh": "有问题的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p38",
+      "german": "unabhängig",
+      "zh": "独立的",
+      "sentenceDe": "unabhängig",
+      "sentenceZh": "独立的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p39",
+      "german": "weder...noch",
+      "zh": "既没有...也没有 In der Hochsaison habe ich weder Wochenende noch Freizeit. 旺季的时候我既没有周末也没有业余时间。",
+      "sentenceDe": "weder...noch",
+      "sentenceZh": "既没有...也没有 In der Hochsaison habe ich weder Wochenende noch Freizeit. 旺季的时候我既没有周末也没有业余时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p40",
+      "german": "Das Kind will weder essen noch trinken.",
+      "zh": "这个孩子既不想吃东西，也不想喝东西。",
+      "sentenceDe": "Das Kind will weder essen noch trinken.",
+      "sentenceZh": "这个孩子既不想吃东西，也不想喝东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p41",
+      "german": "Ich habe dafür weder Zeit noch Geld.",
+      "zh": "我既没有时间也没有钱来做这件事情。",
+      "sentenceDe": "Ich habe dafür weder Zeit noch Geld.",
+      "sentenceZh": "我既没有时间也没有钱来做这件事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p42",
+      "german": "(das Jahr) hindurch",
+      "zh": "一年到头 Unsere Arbeitszeiten sind das Jahr hindurch sehr unregelmäßig. 这整整的一年，从头到尾我们的工作时间都是非常不规律的。",
+      "sentenceDe": "(das Jahr) hindurch",
+      "sentenceZh": "一年到头 Unsere Arbeitszeiten sind das Jahr hindurch sehr unregelmäßig. 这整整的一年，从头到尾我们的工作时间都是非常不规律的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p43",
+      "german": "Den ganzen Tag hindurch habe ich nichts gegessen.",
+      "zh": "今天整整一天我什么都没有吃。",
+      "sentenceDe": "Den ganzen Tag hindurch habe ich nichts gegessen.",
+      "sentenceZh": "今天整整一天我什么都没有吃。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p44",
+      "german": "nicht nur…, sondern auch",
+      "zh": "不仅...，而且... Unsere Gäste kommen nicht nur aus Europa, sondern auch aus Übersee. 我们的顾客不仅来自欧洲，还来自海外。",
+      "sentenceDe": "nicht nur…, sondern auch",
+      "sentenceZh": "不仅...，而且... Unsere Gäste kommen nicht nur aus Europa, sondern auch aus Übersee. 我们的顾客不仅来自欧洲，还来自海外。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p45",
+      "german": "Ich spreche nicht nur Englisch, sondern auch Deutsch.",
+      "zh": "我既会说英语，又会说德语。",
+      "sentenceDe": "Ich spreche nicht nur Englisch, sondern auch Deutsch.",
+      "sentenceZh": "我既会说英语，又会说德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p46",
+      "german": "jüngere Leute",
+      "zh": "比较年轻的人",
+      "sentenceDe": "jüngere Leute",
+      "sentenceZh": "比较年轻的人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p47",
+      "german": "entweder...oder (此处为)",
+      "zh": "不是...就是 Entweder man ist ein flexibler Typ oder man hat keine Chance. 要么你是一个比较灵活的类型，要么你就没有任何的机会。",
+      "sentenceDe": "entweder...oder (此处为)",
+      "sentenceZh": "不是...就是 Entweder man ist ein flexibler Typ oder man hat keine Chance. 要么你是一个比较灵活的类型，要么你就没有任何的机会。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p48",
+      "german": "(gut/schlecht) gelaunt (sein",
+      "zh": ") 情绪好/坏 In der Tourismusbranche sollte man möglichst immer gut gelaunt sein. 在旅游业我们应该尽可能地保持一直愉快的心情。",
+      "sentenceDe": "(gut/schlecht) gelaunt (sein",
+      "sentenceZh": ") 情绪好/坏 In der Tourismusbranche sollte man möglichst immer gut gelaunt sein. 在旅游业我们应该尽可能地保持一直愉快的心情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p49",
+      "german": "Ich bin gut gelaunt.",
+      "zh": "我今天心情很不错。",
+      "sentenceDe": "Ich bin gut gelaunt.",
+      "sentenceZh": "我今天心情很不错。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p50",
+      "german": "Ich bin schlecht gelaunt.",
+      "zh": "我今天心情很糟糕。",
+      "sentenceDe": "Ich bin schlecht gelaunt.",
+      "sentenceZh": "我今天心情很糟糕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p51",
+      "german": "mit/nehmen",
+      "zh": "带走",
+      "sentenceDe": "mit/nehmen",
+      "sentenceZh": "带走",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-4-p52",
+      "german": "wieder/kommen",
+      "zh": "再来 Erinnerungen mitnehmen und im nächsten Jahr wiederkommen. 带走回忆，在明年的时候再重新回到这里。",
+      "sentenceDe": "wieder/kommen",
+      "sentenceZh": "再来 Erinnerungen mitnehmen und im nächsten Jahr wiederkommen. 带走回忆，在明年的时候再重新回到这里。",
+      "pos": "phrase"
+    }
+  ]
+}

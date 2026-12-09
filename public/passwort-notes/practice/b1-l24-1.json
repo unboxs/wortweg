@@ -1,0 +1,781 @@
+{
+  "lessonId": "b1-l24-1",
+  "unitId": "pd-b1-l24-1",
+  "items": [
+    {
+      "id": "pd-b1-l24-1-v1",
+      "german": "das Zitat",
+      "zh": "引言，引文",
+      "sentenceDe": "das Zitat",
+      "sentenceZh": "引言，引文",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v2",
+      "german": "die Vermutung",
+      "zh": "猜测",
+      "sentenceDe": "die Vermutung",
+      "sentenceZh": "猜测",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v3",
+      "german": "die Schicht",
+      "zh": "层，阶层；班次",
+      "sentenceDe": "die Schicht",
+      "sentenceZh": "层，阶层；班次",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v4",
+      "german": "die Nachtschicht",
+      "zh": "夜班",
+      "sentenceDe": "die Nachtschicht",
+      "sentenceZh": "夜班",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v5",
+      "german": "die Astrologie",
+      "zh": "占星术",
+      "sentenceDe": "die Astrologie",
+      "sentenceZh": "占星术",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v6",
+      "german": "die Astronomie",
+      "zh": "天文学",
+      "sentenceDe": "die Astronomie",
+      "sentenceZh": "天文学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v7",
+      "german": "das Stadion",
+      "zh": "体育场",
+      "sentenceDe": "das Stadion",
+      "sentenceZh": "体育场",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v8",
+      "german": "die Sendereihe",
+      "zh": "系列节目",
+      "sentenceDe": "die Sendereihe",
+      "sentenceZh": "系列节目",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v9",
+      "german": "die Sendung",
+      "zh": "节目",
+      "sentenceDe": "die Sendung",
+      "sentenceZh": "节目",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v10",
+      "german": "Träume leben",
+      "zh": "追求梦想，带着梦想生活",
+      "sentenceDe": "Träume leben",
+      "sentenceZh": "追求梦想，带着梦想生活"
+    },
+    {
+      "id": "pd-b1-l24-1-v11",
+      "german": "das Porträt",
+      "zh": "肖像",
+      "sentenceDe": "das Porträt",
+      "sentenceZh": "肖像",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v12",
+      "german": "das Leid",
+      "zh": "痛苦",
+      "sentenceDe": "das Leid",
+      "sentenceZh": "痛苦",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v13",
+      "german": "die Neugier",
+      "zh": "好奇",
+      "sentenceDe": "die Neugier",
+      "sentenceZh": "好奇",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-p1",
+      "german": "vermuten",
+      "zh": "猜测 Was vermuten Sie? Welches Zitat passt zu welcher Person? 哪句话是谁说的，您如何判断？",
+      "sentenceDe": "vermuten",
+      "sentenceZh": "猜测 Was vermuten Sie? Welches Zitat passt zu welcher Person? 哪句话是谁说的，您如何判断？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p2",
+      "german": "Meine Vermutung ist richtig.",
+      "zh": "我的猜测是对的。",
+      "sentenceDe": "Meine Vermutung ist richtig.",
+      "sentenceZh": "我的猜测是对的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p3",
+      "german": "motivieren",
+      "zh": "激发 … 的积极性 Wir versuchen, die Menschen zum Lesen zu motivieren. 我们试着去鼓励大家都去阅读。",
+      "sentenceDe": "motivieren",
+      "sentenceZh": "激发 … 的积极性 Wir versuchen, die Menschen zum Lesen zu motivieren. 我们试着去鼓励大家都去阅读。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p4",
+      "german": "jn. zu etwas (D) motivieren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jn. zu etwas (D) motivieren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p5",
+      "german": "versuchen + zu + inf.",
+      "zh": "尝试做某事",
+      "sentenceDe": "versuchen + zu + inf.",
+      "sentenceZh": "尝试做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p6",
+      "german": "Wie finden Sie Astrologie?",
+      "zh": "句型转换",
+      "sentenceDe": "Wie finden Sie Astrologie?",
+      "sentenceZh": "句型转换",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p7",
+      "german": "den Unterschied zwischen etwas (D) kennen",
+      "zh": "了解，知道某物之间的差异",
+      "sentenceDe": "den Unterschied zwischen etwas (D) kennen",
+      "sentenceZh": "了解，知道某物之间的差异",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p8",
+      "german": "FC = Fußball Club",
+      "zh": "足球俱乐部",
+      "sentenceDe": "FC = Fußball Club",
+      "sentenceZh": "足球俱乐部",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p9",
+      "german": "eine glückliches Leben leben",
+      "zh": "过着幸福的生活",
+      "sentenceDe": "eine glückliches Leben leben",
+      "sentenceZh": "过着幸福的生活",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p10",
+      "german": "ein glückliches Leben führen",
+      "zh": "过着幸福的生活",
+      "sentenceDe": "ein glückliches Leben führen",
+      "sentenceZh": "过着幸福的生活",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p11",
+      "german": "hautnah",
+      "zh": "直接的 Bei sieser Sendung können Zuschauer einige Jenaer Bürger hautnah erleben. 在这个节目中观众可以近距离地感受几名 Jena 市民的生活。",
+      "sentenceDe": "hautnah",
+      "sentenceZh": "直接的 Bei sieser Sendung können Zuschauer einige Jenaer Bürger hautnah erleben. 在这个节目中观众可以近距离地感受几名 Jena 市民的生活。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p12",
+      "german": "hautnah = die Haut (皮肤) + nah (近的)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "hautnah = die Haut (皮肤) + nah (近的)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p13",
+      "german": "treu",
+      "zh": "忠诚的 Er hat einen treuen Hund. 他有一条忠诚的狗。",
+      "sentenceDe": "treu",
+      "sentenceZh": "忠诚的 Er hat einen treuen Hund. 他有一条忠诚的狗。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p14",
+      "german": "jm. treu bleiben/sein",
+      "zh": "对某人忠诚",
+      "sentenceDe": "jm. treu bleiben/sein",
+      "sentenceZh": "对某人忠诚",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p15",
+      "german": "Ich bin dir treu.",
+      "zh": "我对你很忠诚。",
+      "sentenceDe": "Ich bin dir treu.",
+      "sentenceZh": "我对你很忠诚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p16",
+      "german": "sich treu bleiben",
+      "zh": "坚定不移 Wir suchen Menschen, die sich verändern und sich dabei treu bleiben. 我们寻找着那些发生着改变，但又初衷不改的人们。",
+      "sentenceDe": "sich treu bleiben",
+      "sentenceZh": "坚定不移 Wir suchen Menschen, die sich verändern und sich dabei treu bleiben. 我们寻找着那些发生着改变，但又初衷不改的人们。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p17",
+      "german": "porträtieren",
+      "zh": "给 … 画像 Wir porträtieren Mensche, deren Entwicklung spannend ist oder die in Lebenssituationen sind, die uns berühren. 我们将展现那些经历不同寻常，生活境遇感人肺腑的人的生活。",
+      "sentenceDe": "porträtieren",
+      "sentenceZh": "给 … 画像 Wir porträtieren Mensche, deren Entwicklung spannend ist oder die in Lebenssituationen sind, die uns berühren. 我们将展现那些经历不同寻常，生活境遇感人肺腑的人的生活。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p18",
+      "german": "spannend",
+      "zh": "紧张的，引人入胜的，引起人兴趣的",
+      "sentenceDe": "spannend",
+      "sentenceZh": "紧张的，引人入胜的，引起人兴趣的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p19",
+      "german": "berühren",
+      "zh": "触碰，感动",
+      "sentenceDe": "berühren",
+      "sentenceZh": "触碰，感动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p20",
+      "german": "Bitte nicht berühren.",
+      "zh": "请勿触摸。",
+      "sentenceDe": "Bitte nicht berühren.",
+      "sentenceZh": "请勿触摸。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p21",
+      "german": "Das Lied hat mich berührt.",
+      "zh": "这首歌感动了我。",
+      "sentenceDe": "Das Lied hat mich berührt.",
+      "sentenceZh": "这首歌感动了我。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p22",
+      "german": "Leiden des jungen Werthes",
+      "zh": "少年维特的烦恼",
+      "sentenceDe": "Leiden des jungen Werthes",
+      "sentenceZh": "少年维特的烦恼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p23",
+      "german": "teil/haben",
+      "zh": "分享 Wir möchten, dass die Menschen uns ihr Leid erzählen und uns auch an ihrem Glück teilhaben lassen. 我们希望人们可以告诉我们他们的痛苦，并且让我们分享他们的幸福。",
+      "sentenceDe": "teil/haben",
+      "sentenceZh": "分享 Wir möchten, dass die Menschen uns ihr Leid erzählen und uns auch an ihrem Glück teilhaben lassen. 我们希望人们可以告诉我们他们的痛苦，并且让我们分享他们的幸福。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p24",
+      "german": "an etwas (D) teil/haben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "an etwas (D) teil/haben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p25",
+      "german": "an Glück teil/haben",
+      "zh": "分享幸福",
+      "sentenceDe": "an Glück teil/haben",
+      "sentenceZh": "分享幸福",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p26",
+      "german": "neugierig",
+      "zh": "好奇的 Sind Sie jetzt neugierig geworden? 您现在好奇了吗？",
+      "sentenceDe": "neugierig",
+      "sentenceZh": "好奇的 Sind Sie jetzt neugierig geworden? 您现在好奇了吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-v14",
+      "german": "das Kartenlegen",
+      "zh": "纸牌占卜",
+      "sentenceDe": "das Kartenlegen",
+      "sentenceZh": "纸牌占卜",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v15",
+      "german": "die Bibliothek",
+      "zh": "参观图书馆",
+      "sentenceDe": "die Bibliothek",
+      "sentenceZh": "参观图书馆",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-v16",
+      "german": "das Gleiche",
+      "zh": "> (形容词做名词) 同样的事情",
+      "sentenceDe": "das Gleiche",
+      "sentenceZh": "> (形容词做名词) 同样的事情",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-1-p27",
+      "german": "Durch besondere Aktionen versuchen wir, eine möglichst breite Bevölkerungsschicht zum Lesen zu motivieren.",
+      "zh": "我们尝试通过特别的活动来吸引尽可能多的人进行阅读。",
+      "sentenceDe": "Durch besondere Aktionen versuchen wir, eine möglichst breite Bevölkerungsschicht zum Lesen zu motivieren.",
+      "sentenceZh": "我们尝试通过特别的活动来吸引尽可能多的人进行阅读。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p28",
+      "german": "jn. zu etwas (D) motivieren",
+      "zh": "激励，鼓励某人做某事",
+      "sentenceDe": "jn. zu etwas (D) motivieren",
+      "sentenceZh": "激励，鼓励某人做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p29",
+      "german": "Kennen Sie den Unterschied zwischen Astrologie und Astronomie?",
+      "zh": "您了解天文学和占星术之间的差异吗？",
+      "sentenceDe": "Kennen Sie den Unterschied zwischen Astrologie und Astronomie?",
+      "sentenceZh": "您了解天文学和占星术之间的差异吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p30",
+      "german": "Als ich in Rente gegangen bin, wollte ich endlich ein Studium beginnen.",
+      "zh": "当我退休的时候，我终于想要去上大学了。",
+      "sentenceDe": "Als ich in Rente gegangen bin, wollte ich endlich ein Studium beginnen.",
+      "sentenceZh": "当我退休的时候，我终于想要去上大学了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p31",
+      "german": "in Rente gehen",
+      "zh": "退休",
+      "sentenceDe": "in Rente gehen",
+      "sentenceZh": "退休",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p32",
+      "german": "Wenn der FC Carl Zeiss spielt, bin ich natürlich im Stadion.",
+      "zh": "每当 Carl Zeiss 队有比赛的时候，我肯定会亲临现场到体育馆观看比赛。",
+      "sentenceDe": "Wenn der FC Carl Zeiss spielt, bin ich natürlich im Stadion.",
+      "sentenceZh": "每当 Carl Zeiss 队有比赛的时候，我肯定会亲临现场到体育馆观看比赛。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p33",
+      "german": "als",
+      "zh": "表示过去一次性的事情",
+      "sentenceDe": "als",
+      "sentenceZh": "表示过去一次性的事情",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p34",
+      "german": "die ihren eigenen Weg gehen.",
+      "zh": "寻找那些走自己的路的人们。",
+      "sentenceDe": "die ihren eigenen Weg gehen.",
+      "sentenceZh": "寻找那些走自己的路的人们。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p35",
+      "german": "meinen eigenen Weg gehen",
+      "zh": "走我自己的路",
+      "sentenceDe": "meinen eigenen Weg gehen",
+      "sentenceZh": "走我自己的路",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p36",
+      "german": "Meine große Liebe habe ich schon mit neun Jahren entdeckt und bin ihr bis heute treu geblieben.",
+      "zh": "我九岁的时候发现了我人生的最爱并且直到今天我都对她忠贞不渝。",
+      "sentenceDe": "Meine große Liebe habe ich schon mit neun Jahren entdeckt und bin ihr bis heute treu geblieben.",
+      "sentenceZh": "我九岁的时候发现了我人生的最爱并且直到今天我都对她忠贞不渝。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p37",
+      "german": "Das war bei einem Schulausflug: Wir haben die Anna-Amalia-Bibliothek in Weimar besucht, das ist die schönste Bibliothek Deutschlands.",
+      "zh": "那是小学组织的一次郊游活动：那个时候我们参观了魏玛的 Anna-Amalia 图书馆，那个可真是德国最漂亮的图书馆呀。",
+      "sentenceDe": "Das war bei einem Schulausflug: Wir haben die Anna-Amalia-Bibliothek in Weimar besucht, das ist die schönste Bibliothek Deutschlands.",
+      "sentenceZh": "那是小学组织的一次郊游活动：那个时候我们参观了魏玛的 Anna-Amalia 图书馆，那个可真是德国最漂亮的图书馆呀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p38",
+      "german": "die schönste Bibliothek Deutschlands",
+      "zh": "> 最高级做定语",
+      "sentenceDe": "die schönste Bibliothek Deutschlands",
+      "sentenceZh": "> 最高级做定语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p39",
+      "german": "Ich war fasziniert von dem Raum, von den Büchern und, wie soll ich das sagen, … von der Atmosphäre.",
+      "zh": "当时我真的是被那些图书馆，被那些书籍，怎么说呢，被那个氛围所迷住了。",
+      "sentenceDe": "Ich war fasziniert von dem Raum, von den Büchern und, wie soll ich das sagen, … von der Atmosphäre.",
+      "sentenceZh": "当时我真的是被那些图书馆，被那些书籍，怎么说呢，被那个氛围所迷住了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p40",
+      "german": "fasziniert",
+      "zh": "> 第二分词：表示被迷住的状态",
+      "sentenceDe": "fasziniert",
+      "sentenceZh": "> 第二分词：表示被迷住的状态",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p41",
+      "german": "Ich war fasziniert von …",
+      "zh": "我被 … 所迷住了",
+      "sentenceDe": "Ich war fasziniert von …",
+      "sentenceZh": "我被 … 所迷住了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p42",
+      "german": "Ich kann das bis heute nicht genau erklären, wie und warum es kommt, dass ein Neunjähriger plötzlich seine Begeisterung für Bücher entdeckt und ab da davon träumt Bücher zu seinem Lebensinhalt zu machen.",
+      "zh": "我直到今天都解释不了，为什么怎么会这样，怎么突然一个九岁的小男孩就对书本产生了狂热的爱好，并且从此以后都梦想着可以把书本变成他生活的主要内容。",
+      "sentenceDe": "Ich kann das bis heute nicht genau erklären, wie und warum es kommt, dass ein Neunjähriger plötzlich seine Begeisterung für Bücher entdeckt und ab da davon träumt Bücher zu seinem Lebensinhalt zu machen.",
+      "sentenceZh": "我直到今天都解释不了，为什么怎么会这样，怎么突然一个九岁的小男孩就对书本产生了狂热的爱好，并且从此以后都梦想着可以把书本变成他生活的主要内容。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p43",
+      "german": "Begeisterung für Bücher entdecken",
+      "zh": "发现对书籍的狂热",
+      "sentenceDe": "Begeisterung für Bücher entdecken",
+      "sentenceZh": "发现对书籍的狂热",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p44",
+      "german": "Liebe entdecken",
+      "zh": "发现挚爱",
+      "sentenceDe": "Liebe entdecken",
+      "sentenceZh": "发现挚爱",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p45",
+      "german": "träumen von etwas (D)",
+      "zh": "梦见某人某物，梦想",
+      "sentenceDe": "träumen von etwas (D)",
+      "sentenceZh": "梦见某人某物，梦想",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p46",
+      "german": "Heute bin ich Bibliothekar von Beruf.",
+      "zh": "现在我担任图书管理员的工作。",
+      "sentenceDe": "Heute bin ich Bibliothekar von Beruf.",
+      "sentenceZh": "现在我担任图书管理员的工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p47",
+      "german": "Bibliothekar",
+      "zh": "图书管理员",
+      "sentenceDe": "Bibliothekar",
+      "sentenceZh": "图书管理员",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p48",
+      "german": "Ich bin hier vor allem für literarische Neuerscheinungen zuständig.",
+      "zh": "我在这里主要负责最新出版的文学作品。",
+      "sentenceDe": "Ich bin hier vor allem für literarische Neuerscheinungen zuständig.",
+      "sentenceZh": "我在这里主要负责最新出版的文学作品。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p49",
+      "german": "für etwas (A) zuständig sein",
+      "zh": "主管，负责某事",
+      "sentenceDe": "für etwas (A) zuständig sein",
+      "sentenceZh": "主管，负责某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p50",
+      "german": "Besonders wichtig ist es für mich, dass Bücher in unserer Gesellschaft eine Zukunft haben und nicht von anderen Medien verdrängt werden.",
+      "zh": "对我来说非常重要的一点是，在我们的社会书籍拥有它的未来，而不是被其他的媒体所替代。",
+      "sentenceDe": "Besonders wichtig ist es für mich, dass Bücher in unserer Gesellschaft eine Zukunft haben und nicht von anderen Medien verdrängt werden.",
+      "sentenceZh": "对我来说非常重要的一点是，在我们的社会书籍拥有它的未来，而不是被其他的媒体所替代。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p51",
+      "german": "eine Zukunft haben",
+      "zh": "拥有未来",
+      "sentenceDe": "eine Zukunft haben",
+      "sentenceZh": "拥有未来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p52",
+      "german": "eine schöne Zukunft haben",
+      "zh": "拥有美好的未来",
+      "sentenceDe": "eine schöne Zukunft haben",
+      "sentenceZh": "拥有美好的未来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p53",
+      "german": "verdrängen",
+      "zh": "排挤",
+      "sentenceDe": "verdrängen",
+      "sentenceZh": "排挤",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p54",
+      "german": "Peter hat Hans verdrängt. Peter",
+      "zh": "代替了 Hans 的工作。",
+      "sentenceDe": "Peter hat Hans verdrängt. Peter",
+      "sentenceZh": "代替了 Hans 的工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p55",
+      "german": "Deshalb suche ich nach Möglichkeiten und plane Aktionen, um eine möglichst breite Bevölkerungsschicht zum Lesen zu motivieren.",
+      "zh": "所以我一直寻找各种可能性并且安排各种活动，就是为了鼓励和吸引尽可能多的人来阅读。",
+      "sentenceDe": "Deshalb suche ich nach Möglichkeiten und plane Aktionen, um eine möglichst breite Bevölkerungsschicht zum Lesen zu motivieren.",
+      "sentenceZh": "所以我一直寻找各种可能性并且安排各种活动，就是为了鼓励和吸引尽可能多的人来阅读。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p56",
+      "german": "Hallo. Ich bin Laura Taubald, 30 Jahre alt, verheiratet und ich erwarte ein Baby.",
+      "zh": "大家好。我是 Laura Taubald，30岁，已婚，马上就要做母亲了。",
+      "sentenceDe": "Hallo. Ich bin Laura Taubald, 30 Jahre alt, verheiratet und ich erwarte ein Baby.",
+      "sentenceZh": "大家好。我是 Laura Taubald，30岁，已婚，马上就要做母亲了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p57",
+      "german": "ein Baby erwarten",
+      "zh": "表示已经怀孕",
+      "sentenceDe": "ein Baby erwarten",
+      "sentenceZh": "表示已经怀孕",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p58",
+      "german": "An und zu habe ich mir das Programm angeschaut.",
+      "zh": "那是偶尔我也会看看天文馆的节目。",
+      "sentenceDe": "An und zu habe ich mir das Programm angeschaut.",
+      "sentenceZh": "那是偶尔我也会看看天文馆的节目。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p59",
+      "german": "ab und zu = manchmal",
+      "zh": "偶尔，有时",
+      "sentenceDe": "ab und zu = manchmal",
+      "sentenceZh": "偶尔，有时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p60",
+      "german": "sich etwas (A) an/schauen",
+      "zh": "仔细看，观看",
+      "sentenceDe": "sich etwas (A) an/schauen",
+      "sentenceZh": "仔细看，观看",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p61",
+      "german": "Damals habe ich meine Faszination für die Sterne entdeckt.",
+      "zh": "就是在那个时候我发现了自己对于星星的兴趣。",
+      "sentenceDe": "Damals habe ich meine Faszination für die Sterne entdeckt.",
+      "sentenceZh": "就是在那个时候我发现了自己对于星星的兴趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p62",
+      "german": "Faszination für A entdecken",
+      "zh": "发现了对于什么着迷",
+      "sentenceDe": "Faszination für A entdecken",
+      "sentenceZh": "发现了对于什么着迷",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p63",
+      "german": "Ich habe angefangen mich damit zu beschäftigen: aber nicht mit Astronomie, sondern mit der Bedeutung der Sterne.",
+      "zh": "然后我就开始研究起星星来了：当然不是研究天文学，而是研究星星的含义。",
+      "sentenceDe": "Ich habe angefangen mich damit zu beschäftigen: aber nicht mit Astronomie, sondern mit der Bedeutung der Sterne.",
+      "sentenceZh": "然后我就开始研究起星星来了：当然不是研究天文学，而是研究星星的含义。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p64",
+      "german": "sich mit etwas (D) beschäftigen",
+      "zh": "从事什么，研究什么",
+      "sentenceDe": "sich mit etwas (D) beschäftigen",
+      "sentenceZh": "从事什么，研究什么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p65",
+      "german": "Welchen Einfluss aben Sterne und ihre Konstellationen auf uns Menschen?",
+      "zh": "那些星座以及星座的位置，对于我们人类来说有什么影响呢？",
+      "sentenceDe": "Welchen Einfluss aben Sterne und ihre Konstellationen auf uns Menschen?",
+      "sentenceZh": "那些星座以及星座的位置，对于我们人类来说有什么影响呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p66",
+      "german": "Einfluss auf jn. haben",
+      "zh": "对某人有影响",
+      "sentenceDe": "Einfluss auf jn. haben",
+      "sentenceZh": "对某人有影响",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p67",
+      "german": "Ich habe gelernt, wie man Horoskope erstellt und interpretiert.",
+      "zh": "然后我学会了如何进行占星，并对其进行解释。",
+      "sentenceDe": "Ich habe gelernt, wie man Horoskope erstellt und interpretiert.",
+      "sentenceZh": "然后我学会了如何进行占星，并对其进行解释。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p68",
+      "german": "interpretieren",
+      "zh": "> 和 erklären 意思相近",
+      "sentenceDe": "interpretieren",
+      "sentenceZh": "> 和 erklären 意思相近",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p69",
+      "german": "Ich wohne noch mit meinen beiden Geschwistern bei meinen Eltern, möcht aber mit meiner Freundin Selina zusammenziehen, sobald wir eine Wohnung finden.",
+      "zh": "我现在虽然还想和我的两个兄弟姐妹一起住在我的父母那儿，但是只要我们找到房子，我还是想和我的女朋友 Selina 搬到一块儿去。",
+      "sentenceDe": "Ich wohne noch mit meinen beiden Geschwistern bei meinen Eltern, möcht aber mit meiner Freundin Selina zusammenziehen, sobald wir eine Wohnung finden.",
+      "sentenceZh": "我现在虽然还想和我的两个兄弟姐妹一起住在我的父母那儿，但是只要我们找到房子，我还是想和我的女朋友 Selina 搬到一块儿去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p70",
+      "german": "sobald",
+      "zh": "连词：表示只要从句的条件满足，主句里的动作就会发生。",
+      "sentenceDe": "sobald",
+      "sentenceZh": "连词：表示只要从句的条件满足，主句里的动作就会发生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p71",
+      "german": "Ich war einer der besten beim FC Carl Zeiss Jena.",
+      "zh": "我曾经是卡尔·蔡司队最棒的一名球员。",
+      "sentenceDe": "Ich war einer der besten beim FC Carl Zeiss Jena.",
+      "sentenceZh": "我曾经是卡尔·蔡司队最棒的一名球员。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p72",
+      "german": "einer der besten",
+      "zh": "最棒的球员中的一个 (der besten 为第二格)",
+      "sentenceDe": "einer der besten",
+      "sentenceZh": "最棒的球员中的一个 (der besten 为第二格)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p73",
+      "german": "einer",
+      "zh": "> 指代男性",
+      "sentenceDe": "einer",
+      "sentenceZh": "> 指代男性",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p74",
+      "german": "Da ich aber ohne Sport gar nicht leben könnte, habe ich etwas Neues für mich entdeckt",
+      "zh": "可是因为如果没有运动我就活不下去所以我为自己找了一些新的运动",
+      "sentenceDe": "Da ich aber ohne Sport gar nicht leben könnte, habe ich etwas Neues für mich entdeckt",
+      "sentenceZh": "可是因为如果没有运动我就活不下去所以我为自己找了一些新的运动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p75",
+      "german": "etwas Neues",
+      "zh": "> 一些新的运动",
+      "sentenceDe": "etwas Neues",
+      "sentenceZh": "> 一些新的运动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p76",
+      "german": "Was ich in meiner Jugend nicht tun konnte, kann ich nur endlich im Alter machen.",
+      "zh": "在我童年时代做不了的事情，我终于可以在老年完成。",
+      "sentenceDe": "Was ich in meiner Jugend nicht tun konnte, kann ich nur endlich im Alter machen.",
+      "sentenceZh": "在我童年时代做不了的事情，我终于可以在老年完成。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p77",
+      "german": "in meiner Jugend",
+      "zh": "在我童年时代",
+      "sentenceDe": "in meiner Jugend",
+      "sentenceZh": "在我童年时代",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p78",
+      "german": "im Alter",
+      "zh": "在老年",
+      "sentenceDe": "im Alter",
+      "sentenceZh": "在老年",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p79",
+      "german": "Und ich kann es jedem in meinem Alter nur empfehlen, das Gleiche zu tun.",
+      "zh": "我只能推荐和我同龄的每一个人都来做一样的事情。",
+      "sentenceDe": "Und ich kann es jedem in meinem Alter nur empfehlen, das Gleiche zu tun.",
+      "sentenceZh": "我只能推荐和我同龄的每一个人都来做一样的事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p80",
+      "german": "empfehlen",
+      "zh": "推荐",
+      "sentenceDe": "empfehlen",
+      "sentenceZh": "推荐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-1-p81",
+      "german": "empfehlen jm. etwas (A)",
+      "zh": "推荐某人做某事",
+      "sentenceDe": "empfehlen jm. etwas (A)",
+      "sentenceZh": "推荐某人做某事",
+      "pos": "phrase"
+    }
+  ]
+}

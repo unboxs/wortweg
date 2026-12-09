@@ -1,0 +1,133 @@
+{
+  "lessonId": "a1-l1-5",
+  "unitId": "pd-a1-l1-5",
+  "items": [
+    {
+      "id": "pd-a1-l1-5-p1",
+      "german": "Wo ist der Zug?... Woher kommt er?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo ist der Zug?... Woher kommt er?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-5-v1",
+      "german": "die Situation",
+      "zh": "情景",
+      "sentenceDe": "die Situation",
+      "sentenceZh": "情景",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l1-5-v2",
+      "german": "richtig",
+      "zh": "正确的",
+      "sentenceDe": "richtig",
+      "sentenceZh": "正确的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a1-l1-5-v3",
+      "german": "falsch",
+      "zh": "错误的",
+      "sentenceDe": "falsch",
+      "sentenceZh": "错误的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a1-l1-5-v4",
+      "german": "spielen",
+      "zh": "玩",
+      "sentenceDe": "spielen",
+      "sentenceZh": "玩",
+      "pos": "vt"
+    },
+    {
+      "id": "pd-a1-l1-5-v5",
+      "german": "der Urlaub",
+      "zh": "假期",
+      "sentenceDe": "der Urlaub",
+      "sentenceZh": "假期",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l1-5-v6",
+      "german": "machen",
+      "zh": "做",
+      "sentenceDe": "machen",
+      "sentenceZh": "做",
+      "pos": "vt"
+    },
+    {
+      "id": "pd-a1-l1-5-v7",
+      "german": "Urlaub machen",
+      "zh": "= 度假，休假",
+      "sentenceDe": "Urlaub machen",
+      "sentenceZh": "= 度假，休假"
+    },
+    {
+      "id": "pd-a1-l1-5-v8",
+      "german": "das Artikel",
+      "zh": "这个",
+      "sentenceDe": "das Artikel",
+      "sentenceZh": "这个",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l1-5-p2",
+      "german": "nicht Partikel",
+      "zh": "不，没有",
+      "sentenceDe": "nicht Partikel",
+      "sentenceZh": "不，没有",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-5-p3",
+      "german": "nicht",
+      "zh": "是非常重要，常用的否定词。",
+      "sentenceDe": "nicht",
+      "sentenceZh": "是非常重要，常用的否定词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-5-p4",
+      "german": "Ich komme aus Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich komme aus Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-5-p5",
+      "german": "Ich komme nicht aus Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich komme nicht aus Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-5-p6",
+      "german": "das",
+      "zh": "冠词，所有中性名词都用 das 表示；也有“这个”的意思，Das ist... 常用于介绍某样事物。",
+      "sentenceDe": "das",
+      "sentenceZh": "冠词，所有中性名词都用 das 表示；也有“这个”的意思，Das ist... 常用于介绍某样事物。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-5-p7",
+      "german": "viele",
+      "zh": "相当于 many, viel 相当于 much。后者除了可以修饰 不可数名词 外，还可以修饰 动词。",
+      "sentenceDe": "viele",
+      "sentenceZh": "相当于 many, viel 相当于 much。后者除了可以修饰 不可数名词 外，还可以修饰 动词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-5-p8",
+      "german": "Person",
+      "zh": "第一人称",
+      "sentenceDe": "Person",
+      "sentenceZh": "第一人称",
+      "pos": "phrase"
+    }
+  ]
+}

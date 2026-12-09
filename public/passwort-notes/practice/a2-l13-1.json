@@ -1,0 +1,621 @@
+{
+  "lessonId": "a2-l13-1",
+  "unitId": "pd-a2-l13-1",
+  "items": [
+    {
+      "id": "pd-a2-l13-1-v1",
+      "german": "der Sinn",
+      "zh": "思想，意识",
+      "sentenceDe": "der Sinn",
+      "sentenceZh": "思想，意识",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v2",
+      "german": "der Bundespräsident",
+      "zh": "(德国) 联邦总统",
+      "sentenceDe": "der Bundespräsident",
+      "sentenceZh": "(德国) 联邦总统",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v3",
+      "german": "das Turnier",
+      "zh": "比赛，竞赛",
+      "sentenceDe": "das Turnier",
+      "sentenceZh": "比赛，竞赛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v4",
+      "german": "der Wettbewerb",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Wettbewerb",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v5",
+      "german": "das Spiel",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Spiel",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v6",
+      "german": "der Ballon",
+      "zh": "气球",
+      "sentenceDe": "der Ballon",
+      "sentenceZh": "气球",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v7",
+      "german": "Deutschland von oben",
+      "zh": "鸟瞰德国",
+      "sentenceDe": "Deutschland von oben",
+      "sentenceZh": "鸟瞰德国"
+    },
+    {
+      "id": "pd-a2-l13-1-v8",
+      "german": "die Lust",
+      "zh": "兴趣，兴致",
+      "sentenceDe": "die Lust",
+      "sentenceZh": "兴趣，兴致",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v9",
+      "german": "das Tier",
+      "zh": "动物",
+      "sentenceDe": "das Tier",
+      "sentenceZh": "动物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v10",
+      "german": "der Hamster",
+      "zh": "仓鼠",
+      "sentenceDe": "der Hamster",
+      "sentenceZh": "仓鼠",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v11",
+      "german": "die Spinne",
+      "zh": "蜘蛛",
+      "sentenceDe": "die Spinne",
+      "sentenceZh": "蜘蛛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v12",
+      "german": "das Meerschweinchen",
+      "zh": "豚鼠",
+      "sentenceDe": "das Meerschweinchen",
+      "sentenceZh": "豚鼠",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v13",
+      "german": "das Kaninchen",
+      "zh": "家兔",
+      "sentenceDe": "das Kaninchen",
+      "sentenceZh": "家兔",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v14",
+      "german": "der Merkzettel",
+      "zh": "提醒便条",
+      "sentenceDe": "der Merkzettel",
+      "sentenceZh": "提醒便条",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-p1",
+      "german": "Die fünf Sinne des Menschen sind: Sehen, Hören, Riechen, Schmecken, Tasten.",
+      "zh": "人的5种知觉是视觉，听觉，嗅觉，味觉，触觉。",
+      "sentenceDe": "Die fünf Sinne des Menschen sind: Sehen, Hören, Riechen, Schmecken, Tasten.",
+      "sentenceZh": "人的5种知觉是视觉，听觉，嗅觉，味觉，触觉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p2",
+      "german": "in den Sinn kommen (某人)",
+      "zh": "想起... Wenn ich an Aachen denke, kommt mir Karl der Große in den Sinn. 当我想起亚琛的时候，总会想起卡尔大帝。",
+      "sentenceDe": "in den Sinn kommen (某人)",
+      "sentenceZh": "想起... Wenn ich an Aachen denke, kommt mir Karl der Große in den Sinn. 当我想起亚琛的时候，总会想起卡尔大帝。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p3",
+      "german": "Bundespräsident",
+      "zh": "和 Bundeskanzler",
+      "sentenceDe": "Bundespräsident",
+      "sentenceZh": "和 Bundeskanzler",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p4",
+      "german": "Bundeskanzler",
+      "zh": "政府直接首脑，决定国家方针",
+      "sentenceDe": "Bundeskanzler",
+      "sentenceZh": "政府直接首脑，决定国家方针",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p5",
+      "german": "statt/finden",
+      "zh": "举行，举办 (此主语为比赛本身)",
+      "sentenceDe": "statt/finden",
+      "sentenceZh": "举行，举办 (此主语为比赛本身)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p6",
+      "german": "veranstalten",
+      "zh": "举行，举办 (主语为人或者主办方)",
+      "sentenceDe": "veranstalten",
+      "sentenceZh": "举行，举办 (主语为人或者主办方)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p7",
+      "german": "Die Regierung veranstaltet jedes Jahr ein Reitturnier.",
+      "zh": "政府每年都举办骑马比赛。",
+      "sentenceDe": "Die Regierung veranstaltet jedes Jahr ein Reitturnier.",
+      "sentenceZh": "政府每年都举办骑马比赛。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p8",
+      "german": "sowohl...als auch…",
+      "zh": "不仅，而且 Es liegt sowohl in Deutschland als auch in den Niederlanden. 不仅在德国有，在荷兰也有。",
+      "sentenceDe": "sowohl...als auch…",
+      "sentenceZh": "不仅，而且 Es liegt sowohl in Deutschland als auch in den Niederlanden. 不仅在德国有，在荷兰也有。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p9",
+      "german": "fliegen",
+      "zh": "+ 方向补足语 (über + A)",
+      "sentenceDe": "fliegen",
+      "sentenceZh": "+ 方向补足语 (über + A)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p10",
+      "german": "über",
+      "zh": "在某物上方 (无接触)",
+      "sentenceDe": "über",
+      "sentenceZh": "在某物上方 (无接触)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p11",
+      "german": "auf",
+      "zh": "紧贴在某物上方",
+      "sentenceDe": "auf",
+      "sentenceZh": "紧贴在某物上方",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p12",
+      "german": "von oben",
+      "zh": "从上面 Von oben sieht alles viel kleiner aus. 从上往下看很多东西都变小了。",
+      "sentenceDe": "von oben",
+      "sentenceZh": "从上面 Von oben sieht alles viel kleiner aus. 从上往下看很多东西都变小了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-v15",
+      "german": "schaffen",
+      "zh": "成功，完成",
+      "sentenceDe": "schaffen",
+      "sentenceZh": "成功，完成",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-1-v16",
+      "german": "der Durchbruch",
+      "zh": "突破，出现",
+      "sentenceDe": "der Durchbruch",
+      "sentenceZh": "突破，出现",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v17",
+      "german": "beliebt",
+      "zh": "受欢迎的",
+      "sentenceDe": "beliebt",
+      "sentenceZh": "受欢迎的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-1-v18",
+      "german": "gestehen",
+      "zh": "承认",
+      "sentenceDe": "gestehen",
+      "sentenceZh": "承认",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-1-v19",
+      "german": "herstellen",
+      "zh": "生产 (=",
+      "sentenceDe": "herstellen",
+      "sentenceZh": "生产 (=",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-1-v20",
+      "german": "stimmen",
+      "zh": "对的",
+      "sentenceDe": "stimmen",
+      "sentenceZh": "对的",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-1-v21",
+      "german": "faszinierend",
+      "zh": "吸引人的",
+      "sentenceDe": "faszinierend",
+      "sentenceZh": "吸引人的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-1-v22",
+      "german": "die Elite",
+      "zh": "精英",
+      "sentenceDe": "die Elite",
+      "sentenceZh": "精英",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-1-v23",
+      "german": "entsprechend",
+      "zh": "根据，依据",
+      "sentenceDe": "entsprechend",
+      "sentenceZh": "根据，依据",
+      "pos": "präp"
+    },
+    {
+      "id": "pd-a2-l13-1-p13",
+      "german": "1994 schaffte das Traditionsunternehmen Herry Lambertz den Durchbruch vom eher regionalen Anbieter klassischer Aachener Printen zum nationalen Gebäckkonzern.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1994 schaffte das Traditionsunternehmen Herry Lambertz den Durchbruch vom eher regionalen Anbieter klassischer Aachener Printen zum nationalen Gebäckkonzern.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p14",
+      "german": "Du schaffst es!",
+      "zh": "你行的！",
+      "sentenceDe": "Du schaffst es!",
+      "sentenceZh": "你行的！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p15",
+      "german": "Er hat die Prüfung geschafft.",
+      "zh": "他成功地通过了考试。",
+      "sentenceDe": "Er hat die Prüfung geschafft.",
+      "sentenceZh": "他成功地通过了考试。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p16",
+      "german": "Durchbruch von … zu",
+      "zh": "从...到...的转变/突破",
+      "sentenceDe": "Durchbruch von … zu",
+      "sentenceZh": "从...到...的转变/突破",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p17",
+      "german": "Eine neue Idee kommt zum Durchbruch.",
+      "zh": "一个全新的想法出现了。",
+      "sentenceDe": "Eine neue Idee kommt zum Durchbruch.",
+      "sentenceZh": "一个全新的想法出现了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p18",
+      "german": "Die traditionellen Lambertz-Produkte Printen und Dominos sind bei jedermann bekannt und beliebt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die traditionellen Lambertz-Produkte Printen und Dominos sind bei jedermann bekannt und beliebt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p19",
+      "german": "Er ist ein beliebter Schriftsteller.",
+      "zh": "他是一个非常受欢迎的作家。",
+      "sentenceDe": "Er ist ein beliebter Schriftsteller.",
+      "sentenceZh": "他是一个非常受欢迎的作家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p20",
+      "german": "bei jm. beliebt sein",
+      "zh": "受...欢迎",
+      "sentenceDe": "bei jm. beliebt sein",
+      "sentenceZh": "受...欢迎",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p21",
+      "german": "Chinesisches Essen ist heute bei ausländischen Freunden auch sehr beliebt.",
+      "zh": "现在中国菜在外国朋友那里也非常的受欢迎。",
+      "sentenceDe": "Chinesisches Essen ist heute bei ausländischen Freunden auch sehr beliebt.",
+      "sentenceZh": "现在中国菜在外国朋友那里也非常的受欢迎。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p22",
+      "german": "Sogar Altbundespräsident Richard von Weizsäcker gestand: “Wenn ich an Aachen denke, kommen mir Karl der Große, Pferde und Lambertz in den Sinn!”",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sogar Altbundespräsident Richard von Weizsäcker gestand: “Wenn ich an Aachen denke, kommen mir Karl der Große, Pferde und Lambertz in den Sinn!”",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p23",
+      "german": "Hat der Verbrecher gestanden?",
+      "zh": "罪犯已经认罪了吗？",
+      "sentenceDe": "Hat der Verbrecher gestanden?",
+      "sentenceZh": "罪犯已经认罪了吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p24",
+      "german": "in den Sinn kommen = einfallen",
+      "zh": "突然想起",
+      "sentenceDe": "in den Sinn kommen = einfallen",
+      "sentenceZh": "突然想起",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p25",
+      "german": "Wenn ich an Paris denke, fällt mir der Eifelturm zuerst ein.",
+      "zh": "当我想到巴黎的时候，第一个映入我脑海的就是埃菲尔铁塔。",
+      "sentenceDe": "Wenn ich an Paris denke, fällt mir der Eifelturm zuerst ein.",
+      "sentenceZh": "当我想到巴黎的时候，第一个映入我脑海的就是埃菲尔铁塔。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p26",
+      "german": "Heute werden in insgesamt 7 Produktionsstätten mit ca. 3, 200 Mitarbeitern süße Spezialitäten für die Lambertz-Gruppe hergestellt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Heute werden in insgesamt 7 Produktionsstätten mit ca. 3, 200 Mitarbeitern süße Spezialitäten für die Lambertz-Gruppe hergestellt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p27",
+      "german": "Süße Spezialitäten werden hergestellt.",
+      "zh": "句子主干",
+      "sentenceDe": "Süße Spezialitäten werden hergestellt.",
+      "sentenceZh": "句子主干",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p28",
+      "german": "Ist das nicht traumhaft?",
+      "zh": "这难道不美妙吗？",
+      "sentenceDe": "Ist das nicht traumhaft?",
+      "sentenceZh": "这难道不美妙吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p29",
+      "german": "traumhaft",
+      "zh": "梦幻般的",
+      "sentenceDe": "traumhaft",
+      "sentenceZh": "梦幻般的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p30",
+      "german": "fantastisch, wunderbar, super",
+      "zh": "（笔记短语）",
+      "sentenceDe": "fantastisch, wunderbar, super",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p31",
+      "german": "Da vergisst man den Alltag da unten, stimmt es?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Da vergisst man den Alltag da unten, stimmt es?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p32",
+      "german": "v. Stimmt so! (付小费时)",
+      "zh": "请留着。",
+      "sentenceDe": "v. Stimmt so! (付小费时)",
+      "sentenceZh": "请留着。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p33",
+      "german": "Aber ein bisschen unheimlich ist es schon, so hoch oben in der Luft.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aber ein bisschen unheimlich ist es schon, so hoch oben in der Luft.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p34",
+      "german": "unheimlich = schrecklich",
+      "zh": "可怕的",
+      "sentenceDe": "unheimlich = schrecklich",
+      "sentenceZh": "可怕的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p35",
+      "german": "Für mich ist das Ballonfahren einfach das Größe, überhaupt das Fliegen, das hat mich schon immer fasziniert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Für mich ist das Ballonfahren einfach das Größe, überhaupt das Fliegen, das hat mich schon immer fasziniert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p36",
+      "german": "faszinieren, vt.",
+      "zh": "吸引",
+      "sentenceDe": "faszinieren, vt.",
+      "sentenceZh": "吸引",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p37",
+      "german": "jn. faszinieren",
+      "zh": "吸引某人",
+      "sentenceDe": "jn. faszinieren",
+      "sentenceZh": "吸引某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p38",
+      "german": "Der Film fasziniert viele Zuschauer.",
+      "zh": "这个电影吸引了很多的观众。",
+      "sentenceDe": "Der Film fasziniert viele Zuschauer.",
+      "sentenceZh": "这个电影吸引了很多的观众。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p39",
+      "german": "fasziniert sein",
+      "zh": "受到...吸引",
+      "sentenceDe": "fasziniert sein",
+      "sentenceZh": "受到...吸引",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p40",
+      "german": "Ich bin fasziniert vom Ballonfahren.",
+      "zh": "我被热气球的飞行迷住了。",
+      "sentenceDe": "Ich bin fasziniert vom Ballonfahren.",
+      "sentenceZh": "我被热气球的飞行迷住了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p41",
+      "german": "Das ist ein faszinierendes Lächeln.",
+      "zh": "这是一个非常迷人的微笑。",
+      "sentenceDe": "Das ist ein faszinierendes Lächeln.",
+      "sentenceZh": "这是一个非常迷人的微笑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p42",
+      "german": "Zeitungsrascheln. Hör doch mal, Karl!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zeitungsrascheln. Hör doch mal, Karl!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p43",
+      "german": "rascheln, vi.",
+      "zh": "刷刷作响",
+      "sentenceDe": "rascheln, vi.",
+      "sentenceZh": "刷刷作响",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p44",
+      "german": "Stolz präsentierte der Manager des grenzüberschreitenden Gewerbegebiets der Presse ein ansiedlungswilliges Unternehmen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Stolz präsentierte der Manager des grenzüberschreitenden Gewerbegebiets der Presse ein ansiedlungswilliges Unternehmen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p45",
+      "german": "stolz auf etw. (A) sein",
+      "zh": "自豪",
+      "sentenceDe": "stolz auf etw. (A) sein",
+      "sentenceZh": "自豪",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p46",
+      "german": "Seine Mutter ist stolz auf ihn.",
+      "zh": "他的母亲对他感到非常的自豪。",
+      "sentenceDe": "Seine Mutter ist stolz auf ihn.",
+      "sentenceZh": "他的母亲对他感到非常的自豪。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p47",
+      "german": "Ich bin stolz darauf, dass ich hier an dieser Uni studiert habe.",
+      "zh": "我对于在这个大学学习感到非常的自豪。",
+      "sentenceDe": "Ich bin stolz darauf, dass ich hier an dieser Uni studiert habe.",
+      "sentenceZh": "我对于在这个大学学习感到非常的自豪。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p48",
+      "german": "Beim “Weltfest des Pferdesports-CHIO Aachen” vom 25. bis 30. Juni wird die komplette Weltelite an den Start gehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Beim “Weltfest des Pferdesports-CHIO Aachen” vom 25. bis 30. Juni wird die komplette Weltelite an den Start gehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p49",
+      "german": "So können sich die Zuschauer nicht allein auf Topsportler aus 21 Nationen freuen, sondern auch auf Toppferde wie Farbenfroh, Rusty oder Goliath.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "So können sich die Zuschauer nicht allein auf Topsportler aus 21 Nationen freuen, sondern auch auf Toppferde wie Farbenfroh, Rusty oder Goliath.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p50",
+      "german": "sich freuen auf etw. (A)",
+      "zh": "感到高兴",
+      "sentenceDe": "sich freuen auf etw. (A)",
+      "sentenceZh": "感到高兴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p51",
+      "german": "Ich freue mich auf die Reise nach Deutschland.",
+      "zh": "我对于自己将要去德国旅行感到非常的高兴。",
+      "sentenceDe": "Ich freue mich auf die Reise nach Deutschland.",
+      "sentenceZh": "我对于自己将要去德国旅行感到非常的高兴。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p52",
+      "german": "Entsprechend der sportlichen Qualität entwickelt sich auch die Nachfrage bei den Eintrittskarten für die Turnierwoche.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Entsprechend der sportlichen Qualität entwickelt sich auch die Nachfrage bei den Eintrittskarten für die Turnierwoche.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p53",
+      "german": "etw. (D.) entsprechen",
+      "zh": "符合",
+      "sentenceDe": "etw. (D.) entsprechen",
+      "sentenceZh": "符合",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-1-p54",
+      "german": "Das entspricht den Tatsachen.",
+      "zh": "这个情况与事实相符。",
+      "sentenceDe": "Das entspricht den Tatsachen.",
+      "sentenceZh": "这个情况与事实相符。",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,39 +1,15 @@
-// 内置词库聚合。A1/A2 在前（新手第一眼），B1–B2 主题随后，教材词表（dychb.pdf）殿后。
-import a1 from './a1'
-import a2 from './a2'
-import alltag from './alltag'
-import arbeit from './arbeit'
-import reisen from './reisen'
-import gefuehle from './gefuehle'
-import meinung from './meinung'
-import abstrakt from './abstrakt'
-import bildung from './bildung'
-import gesundheit from './gesundheit'
-import wirtschaft from './wirtschaft'
-import umwelt from './umwelt'
-import zeit from './zeit'
-import verben from './verben'
-import wendungen from './wendungen'
-import { JIAOCAI } from './jiaocai'
-import type { BankCategory } from '../../types'
-
-export const BANK: BankCategory[] = [
-  a1,
-  a2,
-  alltag,
-  arbeit,
-  reisen,
-  gefuehle,
-  meinung,
-  abstrakt,
-  bildung,
-  gesundheit,
-  wirtschaft,
-  umwelt,
-  zeit,
-  verben,
-  wendungen,
-  ...JIAOCAI,
-]
-
-export const BANK_TOTAL = BANK.reduce((s, c) => s + c.entries.length, 0)
+/**
+ * 运行时词库：浏览器从 /data/word-bank.json 加载。
+ * TS 模块（./a1.ts 等）仅作为 scripts/build-word-bank.mjs 的生成源。
+ */
+export {
+  BANK,
+  BANK_TOTAL,
+  bankStatus,
+  bankError,
+  ensureWordBank,
+  getBank,
+  resetWordBankForTests,
+  setWordBank,
+} from './runtime'
+export type { WordBankFile, WordBankCategory, WordBankEntry } from './runtime'

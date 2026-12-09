@@ -1,0 +1,470 @@
+{
+  "lessonId": "a2-l14-4",
+  "unitId": "pd-a2-l14-4",
+  "items": [
+    {
+      "id": "pd-a2-l14-4-v1",
+      "german": "weh/tun",
+      "zh": "疼",
+      "sentenceDe": "weh/tun",
+      "sentenceZh": "疼",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-4-v2",
+      "german": "die Diagnose",
+      "zh": "诊断",
+      "sentenceDe": "die Diagnose",
+      "sentenceZh": "诊断",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-4-v3",
+      "german": "verschreiben",
+      "zh": "开 (处方)",
+      "sentenceDe": "verschreiben",
+      "sentenceZh": "开 (处方)",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-4-v4",
+      "german": "unter/suchen",
+      "zh": "检查",
+      "sentenceDe": "unter/suchen",
+      "sentenceZh": "检查",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-4-v5",
+      "german": "das Rezept",
+      "zh": "药方，处方",
+      "sentenceDe": "das Rezept",
+      "sentenceZh": "药方，处方",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-4-v6",
+      "german": "fehlen",
+      "zh": "(此处为) 不舒服，生病",
+      "sentenceDe": "fehlen",
+      "sentenceZh": "(此处为) 不舒服，生病",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-4-v7",
+      "german": "krank/schreiben",
+      "zh": "给 … 开病假 (单)",
+      "sentenceDe": "krank/schreiben",
+      "sentenceZh": "给 … 开病假 (单)",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-4-v8",
+      "german": "der Ratschlag",
+      "zh": "劝告建议",
+      "sentenceDe": "der Ratschlag",
+      "sentenceZh": "劝告建议",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-4-v9",
+      "german": "die Gesundheit",
+      "zh": "健康",
+      "sentenceDe": "die Gesundheit",
+      "sentenceZh": "健康",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-4-v10",
+      "german": "das Aspirin",
+      "zh": "阿司匹林",
+      "sentenceDe": "das Aspirin",
+      "sentenceZh": "阿司匹林",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-4-v11",
+      "german": "die Diät",
+      "zh": "特种饮食",
+      "sentenceDe": "die Diät",
+      "sentenceZh": "特种饮食",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-4-v12",
+      "german": "an/rufen",
+      "zh": "打电话",
+      "sentenceDe": "an/rufen",
+      "sentenceZh": "打电话",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-4-v13",
+      "german": "über/nehmen",
+      "zh": "承担，接受",
+      "sentenceDe": "über/nehmen",
+      "sentenceZh": "承担，接受",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-4-v14",
+      "german": "der Arzt",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Arzt",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-4-v15",
+      "german": "der Kranke",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Kranke",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-4-p1",
+      "german": "(sich etwas) brechen",
+      "zh": "折断 Mein Bruder hat sich das Bein gebrochen. 我的兄弟把腿弄断了。",
+      "sentenceDe": "(sich etwas) brechen",
+      "sentenceZh": "折断 Mein Bruder hat sich das Bein gebrochen. 我的兄弟把腿弄断了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p2",
+      "german": "bricht, hat gebrochen",
+      "zh": "动词变位",
+      "sentenceDe": "bricht, hat gebrochen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p3",
+      "german": "tut weh, hat wehgetan",
+      "zh": "动词变位",
+      "sentenceDe": "tut weh, hat wehgetan",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p4",
+      "german": "verschreibt, hat verschrieben",
+      "zh": "动词变位",
+      "sentenceDe": "verschreibt, hat verschrieben",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p5",
+      "german": "ein Rezept schreiben",
+      "zh": "开处方",
+      "sentenceDe": "ein Rezept schreiben",
+      "sentenceZh": "开处方",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p6",
+      "german": "etwas (药物) verschreiben",
+      "zh": "开某种药",
+      "sentenceDe": "etwas (药物) verschreiben",
+      "sentenceZh": "开某种药",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p7",
+      "german": "jn. (A) krankschreiben",
+      "zh": "给某人开病假单",
+      "sentenceDe": "jn. (A) krankschreiben",
+      "sentenceZh": "给某人开病假单",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p8",
+      "german": "einen Ratschglag geben",
+      "zh": "给出建议",
+      "sentenceDe": "einen Ratschglag geben",
+      "sentenceZh": "给出建议",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p9",
+      "german": "achten (auf + A) v.",
+      "zh": "重视，注意 Wir sollen mehr auf unsere Gesundheit achten. 我们应该更加注意我们的身体健康。",
+      "sentenceDe": "achten (auf + A) v.",
+      "sentenceZh": "重视，注意 Wir sollen mehr auf unsere Gesundheit achten. 我们应该更加注意我们的身体健康。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p10",
+      "german": "ab und zu",
+      "zh": "有时，偶尔 Ab und zu dürfen Sie auch etwas Süßes essen. 偶尔你也可以吃一些甜食。",
+      "sentenceDe": "ab und zu",
+      "sentenceZh": "有时，偶尔 Ab und zu dürfen Sie auch etwas Süßes essen. 偶尔你也可以吃一些甜食。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p11",
+      "german": "was (etwas)",
+      "zh": "一些 Gestern habe ich was Leckeres gegessen. 昨天我吃了一些比较可口的食物。",
+      "sentenceDe": "was (etwas)",
+      "sentenceZh": "一些 Gestern habe ich was Leckeres gegessen. 昨天我吃了一些比较可口的食物。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p12",
+      "german": "was Leckeres = etwas Leckeres",
+      "zh": "（笔记短语）",
+      "sentenceDe": "was Leckeres = etwas Leckeres",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p13",
+      "german": "Gesundheit!",
+      "zh": "祝你健康！",
+      "sentenceDe": "Gesundheit!",
+      "sentenceZh": "祝你健康！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p14",
+      "german": "ein Aspirin nehmen",
+      "zh": "吃一片阿司匹林",
+      "sentenceDe": "ein Aspirin nehmen",
+      "sentenceZh": "吃一片阿司匹林",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p15",
+      "german": "eine Diät machen",
+      "zh": "吃特种饮食",
+      "sentenceDe": "eine Diät machen",
+      "sentenceZh": "吃特种饮食",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p16",
+      "german": "Was fehlt Ihnen?",
+      "zh": "你哪里不舒服？",
+      "sentenceDe": "Was fehlt Ihnen?",
+      "sentenceZh": "你哪里不舒服？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p17",
+      "german": "Wie geht es Ihnen?",
+      "zh": "你觉得怎么样？",
+      "sentenceDe": "Wie geht es Ihnen?",
+      "sentenceZh": "你觉得怎么样？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p18",
+      "german": "Wo haben Sie Schmerzen?",
+      "zh": "你哪里感到疼痛？",
+      "sentenceDe": "Wo haben Sie Schmerzen?",
+      "sentenceZh": "你哪里感到疼痛？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p19",
+      "german": "Mein Hals/Bein tut weh.",
+      "zh": "我的脖子/我的腿有点痛。",
+      "sentenceDe": "Mein Hals/Bein tut weh.",
+      "sentenceZh": "我的脖子/我的腿有点痛。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p20",
+      "german": "Ich habe Kopfschmerzen/Bauchschmerzen. (Schmerzen haben",
+      "zh": "疼痛)",
+      "sentenceDe": "Ich habe Kopfschmerzen/Bauchschmerzen. (Schmerzen haben",
+      "sentenceZh": "疼痛)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p21",
+      "german": "Ich habe Schnupfen (流鼻涕)/Husten (咳嗽)/Fieber (发烧).",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe Schnupfen (流鼻涕)/Husten (咳嗽)/Fieber (发烧).",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p22",
+      "german": "Ich bin erkältet.",
+      "zh": "我感冒了。",
+      "sentenceDe": "Ich bin erkältet.",
+      "sentenceZh": "我感冒了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p23",
+      "german": "Es geht mir gut/schlecht/besser.",
+      "zh": "我感觉挺好的/我不太好/我感觉好多了。",
+      "sentenceDe": "Es geht mir gut/schlecht/besser.",
+      "sentenceZh": "我感觉挺好的/我不太好/我感觉好多了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p24",
+      "german": "Ich fühle mich müde/krank.",
+      "zh": "我感到有点累/我感觉我生病了。",
+      "sentenceDe": "Ich fühle mich müde/krank.",
+      "sentenceZh": "我感到有点累/我感觉我生病了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-v16",
+      "german": "die Größe",
+      "zh": "尺码，大小；名人",
+      "sentenceDe": "die Größe",
+      "sentenceZh": "尺码，大小；名人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-4-p25",
+      "german": "Also, bei Ihnen ist alles so weit in Ordnung, Frau Graf.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Also, bei Ihnen ist alles so weit in Ordnung, Frau Graf.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p26",
+      "german": "in Ordnung sein",
+      "zh": "一切正常",
+      "sentenceDe": "in Ordnung sein",
+      "sentenceZh": "一切正常",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p27",
+      "german": "Aber Sie sollten gesünder leben und auf Ihr Gewicht achten",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aber Sie sollten gesünder leben und auf Ihr Gewicht achten",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p28",
+      "german": "sollten",
+      "zh": "第二虚拟式 (语气更委婉)",
+      "sentenceDe": "sollten",
+      "sentenceZh": "第二虚拟式 (语气更委婉)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p29",
+      "german": "75 Kilo ist ein bisschen zu viel bei Ihrer Größe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "75 Kilo ist ein bisschen zu viel bei Ihrer Größe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p30",
+      "german": "Sie trägt Größe",
+      "zh": "38. 她穿的尺码是38号。",
+      "sentenceDe": "Sie trägt Größe",
+      "sentenceZh": "38. 她穿的尺码是38号。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p31",
+      "german": "Er ist von mittlerer Größe.",
+      "zh": "他中等身材。",
+      "sentenceDe": "Er ist von mittlerer Größe.",
+      "sentenceZh": "他中等身材。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p32",
+      "german": "Sie ist eine Größe auf diesem Gebiet.",
+      "zh": "在这个领域她是一个重要人物。",
+      "sentenceDe": "Sie ist eine Größe auf diesem Gebiet.",
+      "sentenceZh": "在这个领域她是一个重要人物。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p33",
+      "german": "Kaffee sollten Sie weniger trinken, höchstens eine Tasse pro Tag.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kaffee sollten Sie weniger trinken, höchstens eine Tasse pro Tag.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p34",
+      "german": "sollten",
+      "zh": "建议",
+      "sentenceDe": "sollten",
+      "sentenceZh": "建议",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p35",
+      "german": "treiben Sie ein bisschen Sport, gehen Sie spazieren oder ab und zu schwimmen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "treiben Sie ein bisschen Sport, gehen Sie spazieren oder ab und zu schwimmen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p36",
+      "german": "Sport treiben",
+      "zh": "做体育锻炼",
+      "sentenceDe": "Sport treiben",
+      "sentenceZh": "做体育锻炼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p37",
+      "german": "spazieren gehen",
+      "zh": "散步",
+      "sentenceDe": "spazieren gehen",
+      "sentenceZh": "散步",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p38",
+      "german": "ab und zu",
+      "zh": "有时的 (= manchmal)",
+      "sentenceDe": "ab und zu",
+      "sentenceZh": "有时的 (= manchmal)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p39",
+      "german": "Der Arzt sagt, dass du mehr Gemüse essen sollst.",
+      "zh": "医生说，你应该多吃一些蔬菜。",
+      "sentenceDe": "Der Arzt sagt, dass du mehr Gemüse essen sollst.",
+      "sentenceZh": "医生说，你应该多吃一些蔬菜。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p40",
+      "german": "Man soll die Lebensweise des anderen anerkennen.",
+      "zh": "人们应该尊重别人的生活方式。",
+      "sentenceDe": "Man soll die Lebensweise des anderen anerkennen.",
+      "sentenceZh": "人们应该尊重别人的生活方式。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p41",
+      "german": "Er soll krank sein.",
+      "zh": "听说他病了。",
+      "sentenceDe": "Er soll krank sein.",
+      "sentenceZh": "听说他病了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-4-p42",
+      "german": "Du solltest dir den Film ansehen.",
+      "zh": "你应该去看一下这部电影。",
+      "sentenceDe": "Du solltest dir den Film ansehen.",
+      "sentenceZh": "你应该去看一下这部电影。",
+      "pos": "phrase"
+    }
+  ]
+}

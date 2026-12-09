@@ -1,0 +1,1030 @@
+{
+  "id": "a1-l8-3",
+  "level": "A1",
+  "lektion": 8,
+  "teil": 3,
+  "title": "Lektion 8-3 Wegbeschreibung und Farben",
+  "topic": "Wegbeschreibung und Farben",
+  "excerpt": "问路",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 8"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 8"
+  ],
+  "date": "2013-10-27",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%208/2013/10/27/lektion-8-3.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l8-3-s01",
+      "order": 1,
+      "heading": "重点句型",
+      "level": "h2",
+      "heading_path": [
+        "重点句型"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l8-3-s02",
+      "order": 2,
+      "heading": "Wegbeschreibung 描述路线",
+      "level": "h3",
+      "heading_path": [
+        "重点句型",
+        "Wegbeschreibung 描述路线"
+      ],
+      "kind": "phrases",
+      "body_text": "beschreiben 描述； der Weg 路，路线",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "beschreiben 描述； der Weg 路，路线"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "beschreiben",
+          "zh": "描述； der Weg 路，路线",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l8-3-s03",
+      "order": 3,
+      "heading": "Nach dem Weg fragen: 如何问路",
+      "level": "h4",
+      "heading_path": [
+        "重点句型",
+        "Wegbeschreibung 描述路线",
+        "Nach dem Weg fragen: 如何问路"
+      ],
+      "kind": "phrases",
+      "body_text": "不好意思，请问？ | = Excuse me!\nEntschuldigung? | \nVerzeihung! | \nEntschuldigen Sie! | \nVerzeihen Sie! | \nBitte, ... | ",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "不好意思，请问？",
+              "= Excuse me!"
+            ],
+            [
+              "Entschuldigung?",
+              ""
+            ],
+            [
+              "Verzeihung!",
+              ""
+            ],
+            [
+              "Entschuldigen Sie!",
+              ""
+            ],
+            [
+              "Verzeihen Sie!",
+              ""
+            ],
+            [
+              "Bitte, ...",
+              ""
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 2,
+          "has_spans": true,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "不好意思，请问？",
+                "= Excuse me!"
+              ],
+              [
+                "Entschuldigung?",
+                ""
+              ],
+              [
+                "Verzeihung!",
+                ""
+              ],
+              [
+                "Entschuldigen Sie!",
+                ""
+              ],
+              [
+                "Verzeihen Sie!",
+                ""
+              ],
+              [
+                "Bitte, ...",
+                ""
+              ]
+            ],
+            "n_rows": 6,
+            "n_cols": 2,
+            "has_spans": true,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "= Excuse me!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Entschuldigen Sie!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Verzeihen Sie!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Bitte, ...",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l8-3-s04",
+      "order": 4,
+      "heading": "举例： 火车总站在哪儿？",
+      "level": "h4",
+      "heading_path": [
+        "重点句型",
+        "Wegbeschreibung 描述路线",
+        "举例： 火车总站在哪儿？"
+      ],
+      "kind": "mixed",
+      "body_text": "Wo ist der Hauptbahnhof? | 火车总站在哪？ | \nWo liegt der Hauptbahnhof? | 火车总站位于哪里？ | liegen (人) 平躺， (建筑物/设施) 位于 / liegen 不适合 \"高，尖\" 的建筑物\nWo finde ich den Hauptbahnhof? | 我在哪里可以找到火车总站呢？ | \nGibt es hier einen Bahnhof? | 这里有没有一个火车站呢？ | \nWie komme ich zum Hauptbahnhof? | 我怎么可以去到火车总站呢？ | \nIch suche den Hauptbahnhof. | 我正在寻找火车总站。 | \nKennen Sie den Hauptbahnhof? | 您认识火车总站吗？ | ",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Wo ist der Hauptbahnhof?",
+              "火车总站在哪？",
+              ""
+            ],
+            [
+              "Wo liegt der Hauptbahnhof?",
+              "火车总站位于哪里？",
+              "liegen (人) 平躺， (建筑物/设施) 位于 / liegen 不适合 \"高，尖\" 的建筑物"
+            ],
+            [
+              "Wo finde ich den Hauptbahnhof?",
+              "我在哪里可以找到火车总站呢？",
+              ""
+            ],
+            [
+              "Gibt es hier einen Bahnhof?",
+              "这里有没有一个火车站呢？",
+              ""
+            ],
+            [
+              "Wie komme ich zum Hauptbahnhof?",
+              "我怎么可以去到火车总站呢？",
+              ""
+            ],
+            [
+              "Ich suche den Hauptbahnhof.",
+              "我正在寻找火车总站。",
+              ""
+            ],
+            [
+              "Kennen Sie den Hauptbahnhof?",
+              "您认识火车总站吗？",
+              ""
+            ]
+          ],
+          "n_rows": 7,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Wo ist der Hauptbahnhof?",
+                "火车总站在哪？",
+                ""
+              ],
+              [
+                "Wo liegt der Hauptbahnhof?",
+                "火车总站位于哪里？",
+                "liegen (人) 平躺， (建筑物/设施) 位于 / liegen 不适合 \"高，尖\" 的建筑物"
+              ],
+              [
+                "Wo finde ich den Hauptbahnhof?",
+                "我在哪里可以找到火车总站呢？",
+                ""
+              ],
+              [
+                "Gibt es hier einen Bahnhof?",
+                "这里有没有一个火车站呢？",
+                ""
+              ],
+              [
+                "Wie komme ich zum Hauptbahnhof?",
+                "我怎么可以去到火车总站呢？",
+                ""
+              ],
+              [
+                "Ich suche den Hauptbahnhof.",
+                "我正在寻找火车总站。",
+                ""
+              ],
+              [
+                "Kennen Sie den Hauptbahnhof?",
+                "您认识火车总站吗？",
+                ""
+              ]
+            ],
+            "n_rows": 7,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wo ist der Hauptbahnhof?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo liegt der Hauptbahnhof?",
+          "kind": "sentence"
+        },
+        {
+          "de": "liegen (人)",
+          "zh": "平躺， (建筑物/设施) 位于 / liegen 不适合 \"高，尖\" 的建筑物",
+          "kind": "phrase"
+        },
+        {
+          "de": "Wo finde ich den Hauptbahnhof?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Gibt es hier einen Bahnhof?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie komme ich zum Hauptbahnhof?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich suche den Hauptbahnhof.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kennen Sie den Hauptbahnhof?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l8-3-s05",
+      "order": 5,
+      "heading": "Antworten: 回答",
+      "level": "h4",
+      "heading_path": [
+        "重点句型",
+        "Wegbeschreibung 描述路线",
+        "Antworten: 回答"
+      ],
+      "kind": "mixed",
+      "body_text": "Tut mir Leid, ich bin auch nicht von hier. | 对不起，我也不是这里人。\nTut mir Leid, ich bin auch fremd hier. | \nDer Hauptbahnhof ist/liegt ... | 火车总站位于...\n | ... auf dem Platz. 广场上\n | ... in der Berliner Straße. 在柏林大街上\n | ... auf der linken Seite. 马路左边\n | ... an der Ecke. 拐角上\n | ... hier. 这儿\n | ... dort. 那儿\nGehen Sie ... | 请您...\n | ... immer geradeaus. 一直直走\n | ... an der Kreuzung rechts/links. 在十字路口右转/左转\n | ... an der nächsten Kreuzung links. 在下个十字路口左转\n | ... an der ersten Kreuzung links. 在第一个路口左转\n | ... an der zweiten Kreuzung links. 在第二个路口左转\n | ... an der dritten Kreuzung links. 在第三个路口左转\n | ... an der Ampel links. 在红绿灯左转\n | ... die zweite Straße links. 在第二条街左转",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Tut mir Leid, ich bin auch nicht von hier.",
+              "对不起，我也不是这里人。"
+            ],
+            [
+              "Tut mir Leid, ich bin auch fremd hier.",
+              ""
+            ],
+            [
+              "Der Hauptbahnhof ist/liegt ...",
+              "火车总站位于..."
+            ],
+            [
+              "",
+              "... auf dem Platz. 广场上"
+            ],
+            [
+              "",
+              "... in der Berliner Straße. 在柏林大街上"
+            ],
+            [
+              "",
+              "... auf der linken Seite. 马路左边"
+            ],
+            [
+              "",
+              "... an der Ecke. 拐角上"
+            ],
+            [
+              "",
+              "... hier. 这儿"
+            ],
+            [
+              "",
+              "... dort. 那儿"
+            ],
+            [
+              "Gehen Sie ...",
+              "请您..."
+            ],
+            [
+              "",
+              "... immer geradeaus. 一直直走"
+            ],
+            [
+              "",
+              "... an der Kreuzung rechts/links. 在十字路口右转/左转"
+            ],
+            [
+              "",
+              "... an der nächsten Kreuzung links. 在下个十字路口左转"
+            ],
+            [
+              "",
+              "... an der ersten Kreuzung links. 在第一个路口左转"
+            ],
+            [
+              "",
+              "... an der zweiten Kreuzung links. 在第二个路口左转"
+            ],
+            [
+              "",
+              "... an der dritten Kreuzung links. 在第三个路口左转"
+            ],
+            [
+              "",
+              "... an der Ampel links. 在红绿灯左转"
+            ],
+            [
+              "",
+              "... die zweite Straße links. 在第二条街左转"
+            ]
+          ],
+          "n_rows": 18,
+          "n_cols": 2,
+          "has_spans": true,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Tut mir Leid, ich bin auch nicht von hier.",
+                "对不起，我也不是这里人。"
+              ],
+              [
+                "Tut mir Leid, ich bin auch fremd hier.",
+                ""
+              ],
+              [
+                "Der Hauptbahnhof ist/liegt ...",
+                "火车总站位于..."
+              ],
+              [
+                "",
+                "... auf dem Platz. 广场上"
+              ],
+              [
+                "",
+                "... in der Berliner Straße. 在柏林大街上"
+              ],
+              [
+                "",
+                "... auf der linken Seite. 马路左边"
+              ],
+              [
+                "",
+                "... an der Ecke. 拐角上"
+              ],
+              [
+                "",
+                "... hier. 这儿"
+              ],
+              [
+                "",
+                "... dort. 那儿"
+              ],
+              [
+                "Gehen Sie ...",
+                "请您..."
+              ],
+              [
+                "",
+                "... immer geradeaus. 一直直走"
+              ],
+              [
+                "",
+                "... an der Kreuzung rechts/links. 在十字路口右转/左转"
+              ],
+              [
+                "",
+                "... an der nächsten Kreuzung links. 在下个十字路口左转"
+              ],
+              [
+                "",
+                "... an der ersten Kreuzung links. 在第一个路口左转"
+              ],
+              [
+                "",
+                "... an der zweiten Kreuzung links. 在第二个路口左转"
+              ],
+              [
+                "",
+                "... an der dritten Kreuzung links. 在第三个路口左转"
+              ],
+              [
+                "",
+                "... an der Ampel links. 在红绿灯左转"
+              ],
+              [
+                "",
+                "... die zweite Straße links. 在第二条街左转"
+              ]
+            ],
+            "n_rows": 18,
+            "n_cols": 2,
+            "has_spans": true,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Tut mir Leid, ich bin auch nicht von hier.",
+          "zh": "对不起，我也不是这里人。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Tut mir Leid, ich bin auch fremd hier.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Der Hauptbahnhof ist/liegt ...",
+          "zh": "火车总站位于...",
+          "kind": "sentence"
+        },
+        {
+          "de": "... auf dem Platz.",
+          "zh": "广场上",
+          "kind": "sentence"
+        },
+        {
+          "de": "... in der Berliner Straße.",
+          "zh": "在柏林大街上",
+          "kind": "sentence"
+        },
+        {
+          "de": "... auf der linken Seite.",
+          "zh": "马路左边",
+          "kind": "sentence"
+        },
+        {
+          "de": "... an der Ecke.",
+          "zh": "拐角上",
+          "kind": "sentence"
+        },
+        {
+          "de": "... hier.",
+          "zh": "这儿",
+          "kind": "sentence"
+        },
+        {
+          "de": "... dort.",
+          "zh": "那儿",
+          "kind": "sentence"
+        },
+        {
+          "de": "Gehen Sie ...",
+          "zh": "请您...",
+          "kind": "sentence"
+        },
+        {
+          "de": "... immer geradeaus.",
+          "zh": "一直直走",
+          "kind": "sentence"
+        },
+        {
+          "de": "... an der Kreuzung rechts/links.",
+          "zh": "在十字路口右转/左转",
+          "kind": "sentence"
+        },
+        {
+          "de": "... an der nächsten Kreuzung links.",
+          "zh": "在下个十字路口左转",
+          "kind": "sentence"
+        },
+        {
+          "de": "... an der ersten Kreuzung links.",
+          "zh": "在第一个路口左转",
+          "kind": "sentence"
+        },
+        {
+          "de": "... an der zweiten Kreuzung links.",
+          "zh": "在第二个路口左转",
+          "kind": "sentence"
+        },
+        {
+          "de": "... an der dritten Kreuzung links.",
+          "zh": "在第三个路口左转",
+          "kind": "sentence"
+        },
+        {
+          "de": "... an der Ampel links.",
+          "zh": "在红绿灯左转",
+          "kind": "sentence"
+        },
+        {
+          "de": "... die zweite Straße links.",
+          "zh": "在第二条街左转",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l8-3-s06",
+      "order": 6,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l8-3-s07",
+      "order": 7,
+      "heading": "Kleidungsstücke 衣服",
+      "level": "h3",
+      "heading_path": [
+        "词汇讲解",
+        "Kleidungsstücke 衣服"
+      ],
+      "kind": "vocab",
+      "body_text": "die Kleidung (Sg.) | 衣服总称\nKleidungsstücke (Pl.) | 衣服\ndas Hemd, -en | 男士衬衫\ndas T-Shirt, -s | T恤\nder Pullover, - | 套衫\nder Rock, Röcke | 半身裙 (Rock 也可指摇滚)\ndas Kleid, -er | 连衣裙\nder Mantel, Mäntel | 大衣\nder Schuh, -e | 鞋子\nder Sportschuh | 运动鞋\ndie Jacke, -n | 夹克\ndie Hose, -n | 裤子 (一条裤子： eine Hose)\ndie Bluse, -n | 女士衬衫",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "die Kleidung (Sg.)",
+              "衣服总称"
+            ],
+            [
+              "Kleidungsstücke (Pl.)",
+              "衣服"
+            ],
+            [
+              "das Hemd, -en",
+              "男士衬衫"
+            ],
+            [
+              "das T-Shirt, -s",
+              "T恤"
+            ],
+            [
+              "der Pullover, -",
+              "套衫"
+            ],
+            [
+              "der Rock, Röcke",
+              "半身裙 (Rock 也可指摇滚)"
+            ],
+            [
+              "das Kleid, -er",
+              "连衣裙"
+            ],
+            [
+              "der Mantel, Mäntel",
+              "大衣"
+            ],
+            [
+              "der Schuh, -e",
+              "鞋子"
+            ],
+            [
+              "der Sportschuh",
+              "运动鞋"
+            ],
+            [
+              "die Jacke, -n",
+              "夹克"
+            ],
+            [
+              "die Hose, -n",
+              "裤子 (一条裤子： eine Hose)"
+            ],
+            [
+              "die Bluse, -n",
+              "女士衬衫"
+            ]
+          ],
+          "n_rows": 13,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "die Kleidung (Sg.)",
+                "衣服总称"
+              ],
+              [
+                "Kleidungsstücke (Pl.)",
+                "衣服"
+              ],
+              [
+                "das Hemd, -en",
+                "男士衬衫"
+              ],
+              [
+                "das T-Shirt, -s",
+                "T恤"
+              ],
+              [
+                "der Pullover, -",
+                "套衫"
+              ],
+              [
+                "der Rock, Röcke",
+                "半身裙 (Rock 也可指摇滚)"
+              ],
+              [
+                "das Kleid, -er",
+                "连衣裙"
+              ],
+              [
+                "der Mantel, Mäntel",
+                "大衣"
+              ],
+              [
+                "der Schuh, -e",
+                "鞋子"
+              ],
+              [
+                "der Sportschuh",
+                "运动鞋"
+              ],
+              [
+                "die Jacke, -n",
+                "夹克"
+              ],
+              [
+                "die Hose, -n",
+                "裤子 (一条裤子： eine Hose)"
+              ],
+              [
+                "die Bluse, -n",
+                "女士衬衫"
+              ]
+            ],
+            "n_rows": 13,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "die Kleidung (Sg.)",
+          "zh": "衣服总称",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kleidungsstücke (Pl.)",
+          "zh": "衣服",
+          "kind": "sentence"
+        },
+        {
+          "de": "das Hemd, -en",
+          "zh": "男士衬衫",
+          "kind": "phrase"
+        },
+        {
+          "de": "der Pullover",
+          "zh": "套衫",
+          "kind": "phrase"
+        },
+        {
+          "de": "das Kleid, -er",
+          "zh": "连衣裙",
+          "kind": "phrase"
+        },
+        {
+          "de": "der Mantel, Mäntel",
+          "zh": "大衣",
+          "kind": "phrase"
+        },
+        {
+          "de": "der Schuh, -e",
+          "zh": "鞋子",
+          "kind": "phrase"
+        },
+        {
+          "de": "der Sportschuh",
+          "zh": "运动鞋",
+          "kind": "phrase"
+        },
+        {
+          "de": "die Jacke, -n",
+          "zh": "夹克",
+          "kind": "phrase"
+        },
+        {
+          "de": "eine Hose)",
+          "zh": "裤子 (一条裤子",
+          "kind": "phrase"
+        },
+        {
+          "de": "die Bluse, -n",
+          "zh": "女士衬衫",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "T-Shirt",
+          "article": "das",
+          "plural": "-s",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Rock",
+          "article": "der",
+          "plural": "Röcke",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Hose",
+          "article": "die",
+          "plural": "-n",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l8-3-s08",
+      "order": 8,
+      "heading": "Die Farben 颜色",
+      "level": "h3",
+      "heading_path": [
+        "词汇讲解",
+        "Die Farben 颜色"
+      ],
+      "kind": "vocab",
+      "body_text": "gelb | 黄色\nblau | 蓝色\ngrün | 绿色\nrot | 红色\nbraun | 棕色/咖啡色\ngrau | 灰色\nweiß | 白色\nschwarz | 黑色\n[note] hell + 颜色 = 浅...色\n[note] dunkel + 颜色 = 深...色\n[note] hellblau 浅蓝, dunkelblau 深蓝\n[note] Vergleich (对比):\n[note] 大写名词： Hier gibt es das Kleid auch in Gelb.\n[note] 小写形容词： Nachts sind alle Katzen grau.",
+      "notes_zh": "hell + 颜色 = 浅...色\ndunkel + 颜色 = 深...色\nhellblau 浅蓝, dunkelblau 深蓝\nVergleich (对比):\n大写名词： Hier gibt es das Kleid auch in Gelb.\n小写形容词： Nachts sind alle Katzen grau.",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "gelb",
+              "黄色"
+            ],
+            [
+              "blau",
+              "蓝色"
+            ],
+            [
+              "grün",
+              "绿色"
+            ],
+            [
+              "rot",
+              "红色"
+            ],
+            [
+              "braun",
+              "棕色/咖啡色"
+            ],
+            [
+              "grau",
+              "灰色"
+            ],
+            [
+              "weiß",
+              "白色"
+            ],
+            [
+              "schwarz",
+              "黑色"
+            ]
+          ],
+          "n_rows": 8,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "gelb",
+                "黄色"
+              ],
+              [
+                "blau",
+                "蓝色"
+              ],
+              [
+                "grün",
+                "绿色"
+              ],
+              [
+                "rot",
+                "红色"
+              ],
+              [
+                "braun",
+                "棕色/咖啡色"
+              ],
+              [
+                "grau",
+                "灰色"
+              ],
+              [
+                "weiß",
+                "白色"
+              ],
+              [
+                "schwarz",
+                "黑色"
+              ]
+            ],
+            "n_rows": 8,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "hell + 颜色 = 浅...色"
+            },
+            {
+              "type": "paragraph",
+              "text": "dunkel + 颜色 = 深...色"
+            },
+            {
+              "type": "paragraph",
+              "text": "hellblau 浅蓝, dunkelblau 深蓝"
+            },
+            {
+              "type": "paragraph",
+              "text": "Vergleich (对比):"
+            },
+            {
+              "type": "paragraph",
+              "text": "大写名词： Hier gibt es das Kleid auch in Gelb."
+            },
+            {
+              "type": "paragraph",
+              "text": "小写形容词： Nachts sind alle Katzen grau."
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "gelb",
+          "zh": "黄色",
+          "kind": "word"
+        },
+        {
+          "de": "blau",
+          "zh": "蓝色",
+          "kind": "word"
+        },
+        {
+          "de": "grün",
+          "zh": "绿色",
+          "kind": "word"
+        },
+        {
+          "de": "rot",
+          "zh": "红色",
+          "kind": "word"
+        },
+        {
+          "de": "braun",
+          "zh": "棕色/咖啡色",
+          "kind": "word"
+        },
+        {
+          "de": "grau",
+          "zh": "灰色",
+          "kind": "word"
+        },
+        {
+          "de": "weiß",
+          "zh": "白色",
+          "kind": "word"
+        },
+        {
+          "de": "schwarz",
+          "zh": "黑色",
+          "kind": "word"
+        },
+        {
+          "de": "hell",
+          "zh": "+ 颜色 = 浅...色",
+          "kind": "word"
+        },
+        {
+          "de": "dunkel",
+          "zh": "+ 颜色 = 深...色",
+          "kind": "word"
+        },
+        {
+          "de": "hellblau",
+          "zh": "浅蓝, dunkelblau 深蓝",
+          "kind": "word"
+        },
+        {
+          "de": "Vergleich (对比)",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

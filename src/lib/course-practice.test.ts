@@ -157,21 +157,24 @@ const LOCKED_SNAPSHOT: Record<
 describe('course schema locked snapshot', () => {
   it('loads Passwort spine course title and forty-seven units', () => {
     expect(A1_COURSE.id).toBe('a1-path')
-    expect(A1_COURSE.title).toBe('A1 走遍德国')
+    expect(A1_COURSE.title).toBe('走遍德国')
     expect(A1_COURSE.description).toContain('走遍德国')
-    expect(A1_COURSE.units).toHaveLength(47)
+    expect(A1_COURSE.units).toHaveLength(209)
     expect(A1_COURSE.units[0]).toBe('pd-a1-l1-1')
     expect(A1_COURSE.units).toContain('pd-a1-l1-3')
     expect(A1_COURSE.units).toContain('a1-01-greetings')
-    expect(A1_COURSE.sections).toHaveLength(7)
+    expect(A1_COURSE.sections).toHaveLength(34)
   })
 
-  it('Passwort words units are schema-valid garden exports', () => {
-    const words = A1_UNITS.filter((u) => u.kind === 'words' && u.id.startsWith('pd-a1-'))
-    expect(words).toHaveLength(22)
+  it('Passwort words units are remote-note spine + thematic units stay local', () => {
+    const words = A1_UNITS.filter((u) => u.kind === 'words' && u.id.startsWith('pd-'))
+    expect(words).toHaveLength(184)
+    expect(words.every((u) => u.practiceRemote && u.noteLessonId)).toBe(true)
+    expect(A1_UNITS.some((u) => u.id === 'pd-a2-l11-1')).toBe(true)
+    expect(A1_UNITS.some((u) => u.id === 'pd-b1-l21-1')).toBe(true)
     const thematic = A1_UNITS.filter((u) => u.kind === 'words' && /^a1-\d{2}-/.test(u.id))
     expect(thematic).toHaveLength(12)
-    for (const unit of words) {
+    for (const unit of thematic) {
       expect(unit.items!.length).toBeGreaterThanOrEqual(6)
       expect(unit.items!.length).toBeLessThanOrEqual(20)
       for (const item of unit.items!) {
@@ -180,13 +183,12 @@ describe('course schema locked snapshot', () => {
         expect(item.sentenceDe.length).toBeGreaterThan(0)
         expect(item.sentenceZh.length).toBeGreaterThan(0)
       }
-      const file = JSON.parse(
-        readFileSync(join(root, `src/data/courses/a1-path/units/${unit.id}.json`), 'utf8')
-      )
-      expect(file.id).toBe(unit.id)
-      expect(file.kind).toBe('words')
     }
     expect(A1_UNITS.find((u) => u.id === 'pd-a1-l1-3')!.title).toMatch(/Welt/)
+    const practice = JSON.parse(
+      readFileSync(join(root, 'public/passwort-notes/practice/a1-l1-3.json'), 'utf8'),
+    )
+    expect(practice.items.length).toBeGreaterThan(0)
   })
 
   it('keeps locked Chinese for scene/skill/practice units', () => {
@@ -209,16 +211,19 @@ describe('course schema locked snapshot', () => {
     expect(A1_UNITS.find((u) => u.id === 'a1-practice-review')!.title).toBeTruthy()
   })
 
-  it('keeps case-sensitive pronouns where present in Passwort units', () => {
-    const unit = A1_UNITS.find((u) => u.id === 'pd-a1-l3-8')!
-    const texts = (unit.items ?? []).map((i) => i.german)
-    expect(texts.some((g) => g === 'ihr' || g.includes('ihr'))).toBe(true)
+  it('keeps case-sensitive pronouns where present in Passwort practice JSON', () => {
+    const practice = JSON.parse(
+      readFileSync(join(root, 'public/passwort-notes/practice/a1-l3-8.json'), 'utf8'),
+    )
+    const texts = (practice.items ?? []).map((i: { german: string }) => i.german)
+    expect(texts.some((g: string) => g === 'ihr' || g.includes('ihr'))).toBe(true)
   })
+
 })
 
 describe('course practice from locked sentences only', () => {
   it('builds prompts using only locked German from unlocked pool', () => {
-    for (const unit of A1_UNITS.filter((u) => u.kind === 'words')) {
+    for (const unit of A1_UNITS.filter((u) => u.kind === 'words' && !u.practiceRemote)) {
       const practice = buildUnitPractice(unit)
       const articleCount = practice.filter((ex) => ex.kind === 'article').length
       const itemCount = unit.items!.length
@@ -235,7 +240,7 @@ describe('course practice from locked sentences only', () => {
 
   it('gives each word 1 comprehension + 1 production and no scored speak', () => {
     for (let n = 0; n < 5; n++) {
-      for (const unit of A1_UNITS.filter((u) => u.kind === 'words')) {
+      for (const unit of A1_UNITS.filter((u) => u.kind === 'words' && !u.practiceRemote)) {
         const practice = buildUnitPractice(unit)
         expect(practice.some((ex) => ex.kind === 'speak')).toBe(false)
         for (const item of unit.items!) {

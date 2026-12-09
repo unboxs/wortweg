@@ -1,0 +1,438 @@
+{
+  "lessonId": "a1-l7-3",
+  "unitId": "pd-a1-l7-3",
+  "items": [
+    {
+      "id": "pd-a1-l7-3-v1",
+      "german": "der Wetterbericht",
+      "zh": "天气预报",
+      "sentenceDe": "der Wetterbericht",
+      "sentenceZh": "天气预报",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-v2",
+      "german": "die Temperatur",
+      "zh": "温度，气温",
+      "sentenceDe": "die Temperatur",
+      "sentenceZh": "温度，气温",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-p1",
+      "german": "Wie ist das Wetter?",
+      "zh": "天气怎么样？",
+      "sentenceDe": "Wie ist das Wetter?",
+      "sentenceZh": "天气怎么样？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p2",
+      "german": "Das Wetter ist schön.",
+      "zh": "天气真不错。",
+      "sentenceDe": "Das Wetter ist schön.",
+      "sentenceZh": "天气真不错。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p3",
+      "german": "der Wetterbericht = das Wetter + der Bericht",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der Wetterbericht = das Wetter + der Bericht",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p4",
+      "german": "Hören Sie den Wetterbericht im Radio.",
+      "zh": "请听电台里的天气预报。",
+      "sentenceDe": "Hören Sie den Wetterbericht im Radio.",
+      "sentenceZh": "请听电台里的天气预报。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p5",
+      "german": "den Wetterbericht im Fernsehen sehen",
+      "zh": "看电视里的天气预报",
+      "sentenceDe": "den Wetterbericht im Fernsehen sehen",
+      "sentenceZh": "看电视里的天气预报",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-v3",
+      "german": "die Sonne",
+      "zh": "太阳，阳光",
+      "sentenceDe": "die Sonne",
+      "sentenceZh": "太阳，阳光",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-v4",
+      "german": "die Sonnen",
+      "zh": "恒星",
+      "sentenceDe": "die Sonnen",
+      "sentenceZh": "恒星",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-p6",
+      "german": "scheinen, hat geschienen",
+      "zh": "闪耀 Die Sonne scheint. 阳光闪耀。",
+      "sentenceDe": "scheinen, hat geschienen",
+      "sentenceZh": "闪耀 Die Sonne scheint. 阳光闪耀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p7",
+      "german": "sonnig",
+      "zh": "阳光充足的 ein sonniger Tag 阳光充足的一天",
+      "sentenceDe": "sonnig",
+      "sentenceZh": "阳光充足的 ein sonniger Tag 阳光充足的一天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p8",
+      "german": "warm",
+      "zh": "温暖的，暖和的 Es wird warm. 天气暖和了。Es ist warm. 今天真暖和。",
+      "sentenceDe": "warm",
+      "sentenceZh": "温暖的，暖和的 Es wird warm. 天气暖和了。Es ist warm. 今天真暖和。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-v5",
+      "german": "der Regen",
+      "zh": "雨 (不可数)",
+      "sentenceDe": "der Regen",
+      "sentenceZh": "雨 (不可数)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-v6",
+      "german": "der Regenschirm",
+      "zh": "雨伞",
+      "sentenceDe": "der Regenschirm",
+      "sentenceZh": "雨伞",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-v7",
+      "german": "der Schirm",
+      "zh": "保护，屏障",
+      "sentenceDe": "der Schirm",
+      "sentenceZh": "保护，屏障",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-v8",
+      "german": "der Bildschirm",
+      "zh": "屏幕",
+      "sentenceDe": "der Bildschirm",
+      "sentenceZh": "屏幕",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-p9",
+      "german": "regnen",
+      "zh": "下雨 Es regnet. 下雨了。",
+      "sentenceDe": "regnen",
+      "sentenceZh": "下雨 Es regnet. 下雨了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p10",
+      "german": "Es hat geregnet.",
+      "zh": "下过雨了。",
+      "sentenceDe": "Es hat geregnet.",
+      "sentenceZh": "下过雨了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p11",
+      "german": "Es gibt Regen.",
+      "zh": "要下雨。",
+      "sentenceDe": "Es gibt Regen.",
+      "sentenceZh": "要下雨。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p12",
+      "german": "regnerisch",
+      "zh": "下雨的，多雨的",
+      "sentenceDe": "regnerisch",
+      "sentenceZh": "下雨的，多雨的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-v9",
+      "german": "die Wolke",
+      "zh": "云朵",
+      "sentenceDe": "die Wolke",
+      "sentenceZh": "云朵",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-v10",
+      "german": "der Himmel",
+      "zh": "天空",
+      "sentenceDe": "der Himmel",
+      "sentenceZh": "天空",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-p13",
+      "german": "im Himmel",
+      "zh": "在天堂里",
+      "sentenceDe": "im Himmel",
+      "sentenceZh": "在天堂里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p14",
+      "german": "wolkig",
+      "zh": "多云的",
+      "sentenceDe": "wolkig",
+      "sentenceZh": "多云的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p15",
+      "german": "bewölkt",
+      "zh": "多云的 Es ist bewölkt. 今天多云。",
+      "sentenceDe": "bewölkt",
+      "sentenceZh": "多云的 Es ist bewölkt. 今天多云。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-v11",
+      "german": "der Wind",
+      "zh": "风",
+      "sentenceDe": "der Wind",
+      "sentenceZh": "风",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-p16",
+      "german": "windig",
+      "zh": "有风的，多风的 Es ist windig. 风很大。",
+      "sentenceDe": "windig",
+      "sentenceZh": "有风的，多风的 Es ist windig. 风很大。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-v12",
+      "german": "das Grad",
+      "zh": "度",
+      "sentenceDe": "das Grad",
+      "sentenceZh": "度",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-p17",
+      "german": "Die Temperatur beträgt 25 Grad.",
+      "zh": "气温在25度。",
+      "sentenceDe": "Die Temperatur beträgt 25 Grad.",
+      "sentenceZh": "气温在25度。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p18",
+      "german": "betragen, beträgt, hat betragen",
+      "zh": "计，为",
+      "sentenceDe": "betragen, beträgt, hat betragen",
+      "sentenceZh": "计，为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p19",
+      "german": "Das Eis kostet 1 Euro.",
+      "zh": "冰淇淋1欧元。",
+      "sentenceDe": "Das Eis kostet 1 Euro.",
+      "sentenceZh": "冰淇淋1欧元。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p20",
+      "german": "Der Preis beträgt 1 Euro.",
+      "zh": "价格是1欧元。",
+      "sentenceDe": "Der Preis beträgt 1 Euro.",
+      "sentenceZh": "价格是1欧元。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p21",
+      "german": "Die Temperatur steigt.",
+      "zh": "气温上升了。",
+      "sentenceDe": "Die Temperatur steigt.",
+      "sentenceZh": "气温上升了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p22",
+      "german": "Wie ist das Wetter bei Ihnen?",
+      "zh": "您那天气怎么样？",
+      "sentenceDe": "Wie ist das Wetter bei Ihnen?",
+      "sentenceZh": "您那天气怎么样？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p23",
+      "german": "Ihnen",
+      "zh": "是第三格",
+      "sentenceDe": "Ihnen",
+      "sentenceZh": "是第三格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p24",
+      "german": "bei",
+      "zh": "+ 第三格",
+      "sentenceDe": "bei",
+      "sentenceZh": "+ 第三格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p25",
+      "german": "Die Temperaturen liegen bei 18 Grad.",
+      "zh": "气温在18摄氏度。",
+      "sentenceDe": "Die Temperaturen liegen bei 18 Grad.",
+      "sentenceZh": "气温在18摄氏度。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p26",
+      "german": "liegen",
+      "zh": "(位于，不及物) + bei = betragen",
+      "sentenceDe": "liegen",
+      "sentenceZh": "(位于，不及物) + bei = betragen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p27",
+      "german": "Bei München hören sie den Wetterbericht für Salzburg.",
+      "zh": "在慕尼黑附近，他们收听率萨尔茨堡的天气预报。",
+      "sentenceDe": "Bei München hören sie den Wetterbericht für Salzburg.",
+      "sentenceZh": "在慕尼黑附近，他们收听率萨尔茨堡的天气预报。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p28",
+      "german": "bei",
+      "zh": "+ 地点：在某个地方的附近，周边",
+      "sentenceDe": "bei",
+      "sentenceZh": "+ 地点：在某个地方的附近，周边",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p29",
+      "german": "Endlich kommen sie in Salzburg an.",
+      "zh": "终于他们到达了萨尔茨堡。",
+      "sentenceDe": "Endlich kommen sie in Salzburg an.",
+      "sentenceZh": "终于他们到达了萨尔茨堡。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p30",
+      "german": "an/kommen",
+      "zh": "不及物 + in + 地点",
+      "sentenceDe": "an/kommen",
+      "sentenceZh": "不及物 + in + 地点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-v13",
+      "german": "die Stunde",
+      "zh": "小时",
+      "sentenceDe": "die Stunde",
+      "sentenceZh": "小时",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-v14",
+      "german": "die Autofahrt",
+      "zh": "乘汽车旅行。",
+      "sentenceDe": "die Autofahrt",
+      "sentenceZh": "乘汽车旅行。",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-3-p31",
+      "german": "Uhr",
+      "zh": "表示的是时点，如：10点 -> 10 Uhr",
+      "sentenceDe": "Uhr",
+      "sentenceZh": "表示的是时点，如：10点 -> 10 Uhr",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p32",
+      "german": "Stunde",
+      "zh": "表示的是小时，如：4个小时 -> 4 Stunden",
+      "sentenceDe": "Stunde",
+      "sentenceZh": "表示的是小时，如：4个小时 -> 4 Stunden",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p33",
+      "german": "Ich habe zwei Stunden Deutschunterricht.",
+      "zh": "我有两节德语课。(Stunde 这里做量词)",
+      "sentenceDe": "Ich habe zwei Stunden Deutschunterricht.",
+      "sentenceZh": "我有两节德语课。(Stunde 这里做量词)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p34",
+      "german": "mit dem Auto fahren",
+      "zh": "乘汽车旅行",
+      "sentenceDe": "mit dem Auto fahren",
+      "sentenceZh": "乘汽车旅行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p35",
+      "german": "verlieren, hat verloren",
+      "zh": "丢失 Er hat den Stadtplan verloren. 他丢了地图。/ Er hat seine Arbeit verloren. 他失业了。",
+      "sentenceDe": "verlieren, hat verloren",
+      "sentenceZh": "丢失 Er hat den Stadtplan verloren. 他丢了地图。/ Er hat seine Arbeit verloren. 他失业了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p36",
+      "german": "Verben mit Präfix: be-, ge-, ver-, ent-, er-, zer",
+      "zh": "由不可分前缀组成的动词，重音放在第二个音节上。",
+      "sentenceDe": "Verben mit Präfix: be-, ge-, ver-, ent-, er-, zer",
+      "sentenceZh": "由不可分前缀组成的动词，重音放在第二个音节上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p37",
+      "german": "bei regelmäßigen Verben",
+      "zh": "规则动词",
+      "sentenceDe": "bei regelmäßigen Verben",
+      "sentenceZh": "规则动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p38",
+      "german": "bei unregelmäßigen Verben",
+      "zh": "不规则动词",
+      "sentenceDe": "bei unregelmäßigen Verben",
+      "sentenceZh": "不规则动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p39",
+      "german": "wieder",
+      "zh": "和 unter 既可以作非重读前缀也可以作可分前缀。",
+      "sentenceDe": "wieder",
+      "sentenceZh": "和 unter 既可以作非重读前缀也可以作可分前缀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-3-p40",
+      "german": "vor/bereiten hat vorbereitet",
+      "zh": "（笔记短语）",
+      "sentenceDe": "vor/bereiten hat vorbereitet",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

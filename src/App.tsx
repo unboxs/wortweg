@@ -18,6 +18,7 @@ import ScenePlayer from './pages/ScenePlayer'
 import CoursePlayer from './pages/CoursePlayer'
 import CourseSession from './pages/CourseSession'
 import VerbQuest from './pages/VerbQuest'
+import { ensureWordBank } from './data/bank'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -33,6 +34,12 @@ export default function App() {
   const setSettings = useStore((s) => s.setSettings)
   // 打开 App 即记录今天（包括直接进入学习/课程等无侧栏页面）
   useState(() => recordAppOpen())
+  useEffect(() => {
+    void ensureWordBank().catch(() => {
+      /* 词库错误在背单词页展示 */
+    })
+  }, [])
+
   useEffect(() => {
     // COM-31: 迁移无效/缺失主题 → dark（已存 dark/light 保持）
     const normalized = normalizeTheme(theme)

@@ -1,0 +1,390 @@
+{
+  "lessonId": "a1-l5-2",
+  "unitId": "pd-a1-l5-2",
+  "items": [
+    {
+      "id": "pd-a1-l5-2-p1",
+      "german": "zuerst",
+      "zh": "和 danach",
+      "sentenceDe": "zuerst",
+      "sentenceZh": "和 danach",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p2",
+      "german": "Zuerst geht er in die Touristen-Information. Danach geht er in ein Cafe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zuerst geht er in die Touristen-Information. Danach geht er in ein Cafe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p3",
+      "german": "zuerst...danach...",
+      "zh": "首先...接着...；也可以用 zuerst...dann... 首先，接着，这几个副词需占位，后接句子应该倒装。",
+      "sentenceDe": "zuerst...danach...",
+      "sentenceZh": "首先...接着...；也可以用 zuerst...dann... 首先，接着，这几个副词需占位，后接句子应该倒装。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-v1",
+      "german": "die S-Bahn",
+      "zh": "乘坐轻轨",
+      "sentenceDe": "die S-Bahn",
+      "sentenceZh": "乘坐轻轨",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-2-p4",
+      "german": "Danach nimmt Martin die S-Bahn und fährt ins zentrum, in die Fußgängerzone.",
+      "zh": "然后 Martin 乘坐轻轨来到市中心，到了步行街。",
+      "sentenceDe": "Danach nimmt Martin die S-Bahn und fährt ins zentrum, in die Fußgängerzone.",
+      "sentenceZh": "然后 Martin 乘坐轻轨来到市中心，到了步行街。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p5",
+      "german": "nehmen",
+      "zh": "乘坐",
+      "sentenceDe": "nehmen",
+      "sentenceZh": "乘坐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p6",
+      "german": "einen Bus nehmen",
+      "zh": "乘坐公共汽车",
+      "sentenceDe": "einen Bus nehmen",
+      "sentenceZh": "乘坐公共汽车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p7",
+      "german": "ein Taxi nehmen",
+      "zh": "乘坐计程车",
+      "sentenceDe": "ein Taxi nehmen",
+      "sentenceZh": "乘坐计程车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p8",
+      "german": "auf",
+      "zh": "和 in 这两个介词既可以加第三格，有可以加第四格。",
+      "sentenceDe": "auf",
+      "sentenceZh": "和 in 这两个介词既可以加第三格，有可以加第四格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p9",
+      "german": "in die Touristen-Information",
+      "zh": "去信息中心",
+      "sentenceDe": "in die Touristen-Information",
+      "sentenceZh": "去信息中心",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p10",
+      "german": "auf den Kirchturm",
+      "zh": "看教堂的塔楼",
+      "sentenceDe": "auf den Kirchturm",
+      "sentenceZh": "看教堂的塔楼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p11",
+      "german": "in ein Cafe",
+      "zh": "去一家咖啡馆",
+      "sentenceDe": "in ein Cafe",
+      "sentenceZh": "去一家咖啡馆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p12",
+      "german": "auf die Stadt",
+      "zh": "看城市",
+      "sentenceDe": "auf die Stadt",
+      "sentenceZh": "看城市",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p13",
+      "german": "in ein Restaurant",
+      "zh": "去一家饭店",
+      "sentenceDe": "in ein Restaurant",
+      "sentenceZh": "去一家饭店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p14",
+      "german": "auf den Hafen",
+      "zh": "看港口",
+      "sentenceDe": "auf den Hafen",
+      "sentenceZh": "看港口",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p15",
+      "german": "ins Zentrum",
+      "zh": "去市中心",
+      "sentenceDe": "ins Zentrum",
+      "sentenceZh": "去市中心",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p16",
+      "german": "auf die Elbe",
+      "zh": "看易北河",
+      "sentenceDe": "auf die Elbe",
+      "sentenceZh": "看易北河",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p17",
+      "german": "in die Fußgängerzone",
+      "zh": "去步行街",
+      "sentenceDe": "in die Fußgängerzone",
+      "sentenceZh": "去步行街",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p18",
+      "german": "auf Häuser",
+      "zh": "看房屋",
+      "sentenceDe": "auf Häuser",
+      "sentenceZh": "看房屋",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p19",
+      "german": "in einen Schreibwarenladen",
+      "zh": "去一家文具店",
+      "sentenceDe": "in einen Schreibwarenladen",
+      "sentenceZh": "去一家文具店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p20",
+      "german": "ins Hotel",
+      "zh": "去宾馆",
+      "sentenceDe": "ins Hotel",
+      "sentenceZh": "去宾馆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p21",
+      "german": "auf den \"Fischmarkt\"",
+      "zh": "去水产市场",
+      "sentenceDe": "auf den \"Fischmarkt\"",
+      "sentenceZh": "去水产市场",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p22",
+      "german": "Wohin geht Martin Miller? Martin Miller",
+      "zh": "去哪儿？",
+      "sentenceDe": "Wohin geht Martin Miller? Martin Miller",
+      "sentenceZh": "去哪儿？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p23",
+      "german": "Wohin schaut er?",
+      "zh": "他在往哪儿看？",
+      "sentenceDe": "Wohin schaut er?",
+      "sentenceZh": "他在往哪儿看？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p24",
+      "german": "Er geht...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er geht...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p25",
+      "german": "Er schaut...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er schaut...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p26",
+      "german": "in",
+      "zh": "可以表示静态的 \"在...里\", 用第三格；也可以表示动态的 \"到...里面去\", 用第四格。",
+      "sentenceDe": "in",
+      "sentenceZh": "可以表示静态的 \"在...里\", 用第三格；也可以表示动态的 \"到...里面去\", 用第四格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p27",
+      "german": "auf",
+      "zh": "可以表示静态的 \"在...上\", 用第三格；也可以表示动态的 \"到...上面\", 用第四格。",
+      "sentenceDe": "auf",
+      "sentenceZh": "可以表示静态的 \"在...上\", 用第三格；也可以表示动态的 \"到...上面\", 用第四格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p28",
+      "german": "bestimmter Artikel",
+      "zh": "定冠词",
+      "sentenceDe": "bestimmter Artikel",
+      "sentenceZh": "定冠词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p29",
+      "german": "in den Supermarkt gehen",
+      "zh": "去那家超市",
+      "sentenceDe": "in den Supermarkt gehen",
+      "sentenceZh": "去那家超市",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p30",
+      "german": "in das Restaurant gehen",
+      "zh": "去那家饭店",
+      "sentenceDe": "in das Restaurant gehen",
+      "sentenceZh": "去那家饭店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p31",
+      "german": "in die Fußgängerzone gehen",
+      "zh": "去那个步行街",
+      "sentenceDe": "in die Fußgängerzone gehen",
+      "sentenceZh": "去那个步行街",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p32",
+      "german": "in die Geschäfte gehen",
+      "zh": "去那些商店",
+      "sentenceDe": "in die Geschäfte gehen",
+      "sentenceZh": "去那些商店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p33",
+      "german": "unbestimmter Artikel",
+      "zh": "不定冠词",
+      "sentenceDe": "unbestimmter Artikel",
+      "sentenceZh": "不定冠词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p34",
+      "german": "in einen Supermarkt gehen",
+      "zh": "去一家超市",
+      "sentenceDe": "in einen Supermarkt gehen",
+      "sentenceZh": "去一家超市",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p35",
+      "german": "in ein Restaurant gehen",
+      "zh": "去一家饭店",
+      "sentenceDe": "in ein Restaurant gehen",
+      "sentenceZh": "去一家饭店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p36",
+      "german": "in eine Fußgängerzone gehen",
+      "zh": "去一个步行街",
+      "sentenceDe": "in eine Fußgängerzone gehen",
+      "sentenceZh": "去一个步行街",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p37",
+      "german": "in / Geschäfte gehen",
+      "zh": "去商店",
+      "sentenceDe": "in / Geschäfte gehen",
+      "sentenceZh": "去商店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p38",
+      "german": "bestimmter Artikel",
+      "zh": "定冠词",
+      "sentenceDe": "bestimmter Artikel",
+      "sentenceZh": "定冠词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p39",
+      "german": "auf den Markt gehen",
+      "zh": "去市场",
+      "sentenceDe": "auf den Markt gehen",
+      "sentenceZh": "去市场",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p40",
+      "german": "auf das Münster schauen",
+      "zh": "望向大教堂",
+      "sentenceDe": "auf das Münster schauen",
+      "sentenceZh": "望向大教堂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p41",
+      "german": "auf die Stadt schauen",
+      "zh": "俯瞰城市",
+      "sentenceDe": "auf die Stadt schauen",
+      "sentenceZh": "俯瞰城市",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p42",
+      "german": "auf die Straßen schauen",
+      "zh": "俯瞰街道",
+      "sentenceDe": "auf die Straßen schauen",
+      "sentenceZh": "俯瞰街道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p43",
+      "german": "unbestimmter Artikel",
+      "zh": "不定冠词",
+      "sentenceDe": "unbestimmter Artikel",
+      "sentenceZh": "不定冠词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p44",
+      "german": "auf einen Markt gehen",
+      "zh": "去一个市场",
+      "sentenceDe": "auf einen Markt gehen",
+      "sentenceZh": "去一个市场",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p45",
+      "german": "auf ein Münster schauen",
+      "zh": "望向一座大教堂",
+      "sentenceDe": "auf ein Münster schauen",
+      "sentenceZh": "望向一座大教堂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p46",
+      "german": "auf eine Stadt schauen",
+      "zh": "俯瞰一座城市",
+      "sentenceDe": "auf eine Stadt schauen",
+      "sentenceZh": "俯瞰一座城市",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-2-p47",
+      "german": "auf / Straßen schauen",
+      "zh": "俯瞰街道",
+      "sentenceDe": "auf / Straßen schauen",
+      "sentenceZh": "俯瞰街道",
+      "pos": "phrase"
+    }
+  ]
+}

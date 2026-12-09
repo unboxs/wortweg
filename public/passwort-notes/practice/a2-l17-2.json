@@ -1,0 +1,270 @@
+{
+  "lessonId": "a2-l17-2",
+  "unitId": "pd-a2-l17-2",
+  "items": [
+    {
+      "id": "pd-a2-l17-2-v1",
+      "german": "das Haushaltsgerät",
+      "zh": "家用电器",
+      "sentenceDe": "das Haushaltsgerät",
+      "sentenceZh": "家用电器",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-2-v2",
+      "german": "unangenehm",
+      "zh": "令人不快的",
+      "sentenceDe": "unangenehm",
+      "sentenceZh": "令人不快的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l17-2-v3",
+      "german": "das System",
+      "zh": "系统",
+      "sentenceDe": "das System",
+      "sentenceZh": "系统",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-2-v4",
+      "german": "das Navigationssystem",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Navigationssystem",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-2-v5",
+      "german": "der Apparat",
+      "zh": "器械，装置",
+      "sentenceDe": "der Apparat",
+      "sentenceZh": "器械，装置",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-2-v6",
+      "german": "die Installation",
+      "zh": "安装",
+      "sentenceDe": "die Installation",
+      "sentenceZh": "安装",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-2-v7",
+      "german": "die Reparatur",
+      "zh": "修理",
+      "sentenceDe": "die Reparatur",
+      "sentenceZh": "修理",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-2-v8",
+      "german": "die Glühbirne",
+      "zh": "白炽灯泡",
+      "sentenceDe": "die Glühbirne",
+      "sentenceZh": "白炽灯泡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-2-v9",
+      "german": "die Birne",
+      "zh": "梨子",
+      "sentenceDe": "die Birne",
+      "sentenceZh": "梨子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-2-v10",
+      "german": "der Unternehmer",
+      "zh": "企业家",
+      "sentenceDe": "der Unternehmer",
+      "sentenceZh": "企业家",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-2-v11",
+      "german": "der Besitz",
+      "zh": "占有，拥有",
+      "sentenceDe": "der Besitz",
+      "sentenceZh": "占有，拥有",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-2-p1",
+      "german": "künstlich",
+      "zh": "人造的，人工的 Roboter sind künstliche Arbeiter, die für Menschen unangenehme Arbeiten machen. 机器人是人造的劳动力，它们可以替人类做不愿意做的工作。",
+      "sentenceDe": "künstlich",
+      "sentenceZh": "人造的，人工的 Roboter sind künstliche Arbeiter, die für Menschen unangenehme Arbeiten machen. 机器人是人造的劳动力，它们可以替人类做不愿意做的工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p2",
+      "german": "die Kunst",
+      "zh": "名词",
+      "sentenceDe": "die Kunst",
+      "sentenceZh": "名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p3",
+      "german": "unangenehme Arbeiten",
+      "zh": "无法完成的工作，比如进行高空作业，深海作业等等。",
+      "sentenceDe": "unangenehme Arbeiten",
+      "sentenceZh": "无法完成的工作，比如进行高空作业，深海作业等等。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p4",
+      "german": "übergeben",
+      "zh": "把...交给... (不可分动词) Man übergibt viele unangenehme Arbeiten heute Robotern. 如今很多人类不愿做的工作都交给了机器人。",
+      "sentenceDe": "übergeben",
+      "sentenceZh": "把...交给... (不可分动词) Man übergibt viele unangenehme Arbeiten heute Robotern. 如今很多人类不愿做的工作都交给了机器人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p5",
+      "german": "jm. etwas (A) übergeben",
+      "zh": "把某物交给某人",
+      "sentenceDe": "jm. etwas (A) übergeben",
+      "sentenceZh": "把某物交给某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p6",
+      "german": "Meine Freundin hat mir einen Brief von einem Unbekannten übergeben.",
+      "zh": "我朋友转交了一封陌生人的来信给我。",
+      "sentenceDe": "Meine Freundin hat mir einen Brief von einem Unbekannten übergeben.",
+      "sentenceZh": "我朋友转交了一封陌生人的来信给我。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p7",
+      "german": "Gerät",
+      "zh": "指所有可以运作移动的机械设备",
+      "sentenceDe": "Gerät",
+      "sentenceZh": "指所有可以运作移动的机械设备",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p8",
+      "german": "Apparat",
+      "zh": "比较多指高科技设备",
+      "sentenceDe": "Apparat",
+      "sentenceZh": "比较多指高科技设备",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p9",
+      "german": "installieren (安装)",
+      "zh": "动词",
+      "sentenceDe": "installieren (安装)",
+      "sentenceZh": "动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p10",
+      "german": "reparieren (修理)",
+      "zh": "动词",
+      "sentenceDe": "reparieren (修理)",
+      "sentenceZh": "动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p11",
+      "german": "von Anfang an",
+      "zh": "从一开始",
+      "sentenceDe": "von Anfang an",
+      "sentenceZh": "从一开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p12",
+      "german": "im Besitz sein",
+      "zh": "拥有",
+      "sentenceDe": "im Besitz sein",
+      "sentenceZh": "拥有",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p13",
+      "german": "im Besitz von etwas (D)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Besitz von etwas (D)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p14",
+      "german": "Eine Waschmaschine ist eine Maschine, die Wäsche automatisch wäscht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Eine Waschmaschine ist eine Maschine, die Wäsche automatisch wäscht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p15",
+      "german": "Eine Klimaanlage ist ein Apparat, der für die richtige Temperatur in Gebäuden sorgt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Eine Klimaanlage ist ein Apparat, der für die richtige Temperatur in Gebäuden sorgt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p16",
+      "german": "Eine Zündkerze ist ein Teil im Auto, das für den Start des Motors nötig ist.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Eine Zündkerze ist ein Teil im Auto, das für den Start des Motors nötig ist.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p17",
+      "german": "m f n Pl.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "m f n Pl.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p18",
+      "german": "Robert Bosch, geboren am 23. September 1861 an Albeck bei Ulm, beginnt seine unglaubliche Karriere mit einer Lehre als Mechaniker (bis 1879).",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Robert Bosch, geboren am 23. September 1861 an Albeck bei Ulm, beginnt seine unglaubliche Karriere mit einer Lehre als Mechaniker (bis 1879).",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p19",
+      "german": "Heinrich Heine, geboren 1797 in Düsseldorf, gestorben 1856 in Paris, war ein deutscher Dichter.",
+      "zh": "海因里希海涅，1797年出生于杜塞尔多夫，1856年卒于巴黎，是一位德国诗人。",
+      "sentenceDe": "Heinrich Heine, geboren 1797 in Düsseldorf, gestorben 1856 in Paris, war ein deutscher Dichter.",
+      "sentenceZh": "海因里希海涅，1797年出生于杜塞尔多夫，1856年卒于巴黎，是一位德国诗人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p20",
+      "german": "Die Firma besteht zunächst aus Robert Bosch selbst, einem Handwerker und einem Lehrling und beschäftigt sich mit der Installation und Reparatur von Telefonen und anderen elektrischen Geräten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Firma besteht zunächst aus Robert Bosch selbst, einem Handwerker und einem Lehrling und beschäftigt sich mit der Installation und Reparatur von Telefonen und anderen elektrischen Geräten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p21",
+      "german": "aus etwas (D) / jm bestehen",
+      "zh": "由某物/某人组成",
+      "sentenceDe": "aus etwas (D) / jm bestehen",
+      "sentenceZh": "由某物/某人组成",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-2-p22",
+      "german": "sich beschäftigen mit etwas (D)",
+      "zh": "忙于某事",
+      "sentenceDe": "sich beschäftigen mit etwas (D)",
+      "sentenceZh": "忙于某事",
+      "pos": "phrase"
+    }
+  ]
+}

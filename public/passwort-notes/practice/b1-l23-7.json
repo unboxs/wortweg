@@ -1,0 +1,374 @@
+{
+  "lessonId": "b1-l23-7",
+  "unitId": "pd-b1-l23-7",
+  "items": [
+    {
+      "id": "pd-b1-l23-7-p1",
+      "german": "Brauch, von der Sitte gefordertes, sozial bestimmtes, bei gewissen Anlässen geübtes traditionelles Verhalten, z.B. Ernte-, Hochzeitsbräuche, Fasnacht.",
+      "zh": "风俗指的是由习俗所要求的，由社会所确定的，在特定的情景中经常进行的传统行为，比如：收货习俗，婚庆习俗，狂欢节。",
+      "sentenceDe": "Brauch, von der Sitte gefordertes, sozial bestimmtes, bei gewissen Anlässen geübtes traditionelles Verhalten, z.B. Ernte-, Hochzeitsbräuche, Fasnacht.",
+      "sentenceZh": "风俗指的是由习俗所要求的，由社会所确定的，在特定的情景中经常进行的传统行为，比如：收货习俗，婚庆习俗，狂欢节。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p2",
+      "german": "gefordert",
+      "zh": "第二分词作形容词，被要求的",
+      "sentenceDe": "gefordert",
+      "sentenceZh": "第二分词作形容词，被要求的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p3",
+      "german": "fordern",
+      "zh": "要求",
+      "sentenceDe": "fordern",
+      "sentenceZh": "要求",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p4",
+      "german": "bestimmt",
+      "zh": "第二分词作形容词，被确定的",
+      "sentenceDe": "bestimmt",
+      "sentenceZh": "第二分词作形容词，被确定的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p5",
+      "german": "bestimmen",
+      "zh": "确定",
+      "sentenceDe": "bestimmen",
+      "sentenceZh": "确定",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p6",
+      "german": "geübt",
+      "zh": "通过经常练习所习惯的或者熟练的",
+      "sentenceDe": "geübt",
+      "sentenceZh": "通过经常练习所习惯的或者熟练的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p7",
+      "german": "Erntebräuche, die verschiedenen Erntebräuche orientieren sich v.a. am Beginn und Ende der Ernte.",
+      "zh": "收获习俗，不同的收获风俗首先遵循的都是庄稼收割的开始和结束。",
+      "sentenceDe": "Erntebräuche, die verschiedenen Erntebräuche orientieren sich v.a. am Beginn und Ende der Ernte.",
+      "sentenceZh": "收获习俗，不同的收获风俗首先遵循的都是庄稼收割的开始和结束。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p8",
+      "german": "Erntebräuche hielten sich bis zum Ende des 19. Jahrhunderts in der dörflichen Arbeitswelt, sind jedoch heute, mit Ausnahme des Erntedankfestes, durch die Umstrukturierung der Landwirtschaft fast völlig verschwunden.",
+      "zh": "在农村的劳作中收获风俗一直保持到19世纪末，可是现在通过农业结构的改变收获风俗除了收获感恩节之外几乎全部消失了。",
+      "sentenceDe": "Erntebräuche hielten sich bis zum Ende des 19. Jahrhunderts in der dörflichen Arbeitswelt, sind jedoch heute, mit Ausnahme des Erntedankfestes, durch die Umstrukturierung der Landwirtschaft fast völlig verschwunden.",
+      "sentenceZh": "在农村的劳作中收获风俗一直保持到19世纪末，可是现在通过农业结构的改变收获风俗除了收获感恩节之外几乎全部消失了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p9",
+      "german": "sich halten",
+      "zh": "保留，保持",
+      "sentenceDe": "sich halten",
+      "sentenceZh": "保留，保持",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p10",
+      "german": "bis zu",
+      "zh": "+ 名词 直到 …",
+      "sentenceDe": "bis zu",
+      "sentenceZh": "+ 名词 直到 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p11",
+      "german": "verschwinden",
+      "zh": "消失",
+      "sentenceDe": "verschwinden",
+      "sentenceZh": "消失",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p12",
+      "german": "Jahrmarkt, in Verbindung mit Volksfesten einmal oder mehrmals im Jahr abgehaltener Krammarkt.",
+      "zh": "年市指的是和民族节日相关联每年举办一次或多次的旧货市场。",
+      "sentenceDe": "Jahrmarkt, in Verbindung mit Volksfesten einmal oder mehrmals im Jahr abgehaltener Krammarkt.",
+      "sentenceZh": "年市指的是和民族节日相关联每年举办一次或多次的旧货市场。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p13",
+      "german": "ab/halten",
+      "zh": "举行",
+      "sentenceDe": "ab/halten",
+      "sentenceZh": "举行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p14",
+      "german": "Nahm schon früh (heute überwiegend) Formen weltlicher Volksfeste an und wurde zumeist in den Herbst (Zeit nach der Ernte) verlegt.",
+      "zh": "教堂纪念日很早就呈现出民间世俗民族节日的形式，教堂纪念日活动一般会被放在秋天举行。",
+      "sentenceDe": "Nahm schon früh (heute überwiegend) Formen weltlicher Volksfeste an und wurde zumeist in den Herbst (Zeit nach der Ernte) verlegt.",
+      "sentenceZh": "教堂纪念日很早就呈现出民间世俗民族节日的形式，教堂纪念日活动一般会被放在秋天举行。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p15",
+      "german": "an/nehmen",
+      "zh": "呈现出",
+      "sentenceDe": "an/nehmen",
+      "sentenceZh": "呈现出",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p16",
+      "german": "heute überwiegend",
+      "zh": "现在主要是",
+      "sentenceDe": "heute überwiegend",
+      "sentenceZh": "现在主要是",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p17",
+      "german": "Schutzpatron, in der katholischen Kirche Engel oder Heiliger, der als Beschützer einer Kirche, eines Standes oder einer Berufsgruppe, einer Stadt oder eines Landes oder einer Person verehrt wird.",
+      "zh": "守护圣徒是指天主教教堂中被奉为某个教堂，某个阶层，某个职业团体，某个城市，某个国家甚至是某个个人保护神的天使或者圣徒。",
+      "sentenceDe": "Schutzpatron, in der katholischen Kirche Engel oder Heiliger, der als Beschützer einer Kirche, eines Standes oder einer Berufsgruppe, einer Stadt oder eines Landes oder einer Person verehrt wird.",
+      "sentenceZh": "守护圣徒是指天主教教堂中被奉为某个教堂，某个阶层，某个职业团体，某个城市，某个国家甚至是某个个人保护神的天使或者圣徒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p18",
+      "german": "als + etwas (A) verehrt werden",
+      "zh": "被奉为",
+      "sentenceDe": "als + etwas (A) verehrt werden",
+      "sentenceZh": "被奉为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p19",
+      "german": "Viele ursprünglich kirchliche Feste entwickelten sich im Mittelalter, verbunden mit Jahrmärkten, u.a. zu weltlichen Volksfesten (z.B. Kirmes).",
+      "zh": "很多原本是宗教来源的节日在中世纪由于和年市以及其他一些活动联系在一起最后发展成为民间世俗的民族活动 (比如：教堂纪念日)",
+      "sentenceDe": "Viele ursprünglich kirchliche Feste entwickelten sich im Mittelalter, verbunden mit Jahrmärkten, u.a. zu weltlichen Volksfesten (z.B. Kirmes).",
+      "sentenceZh": "很多原本是宗教来源的节日在中世纪由于和年市以及其他一些活动联系在一起最后发展成为民间世俗的民族活动 (比如：教堂纪念日)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p20",
+      "german": "sich zu etwas (D) entwickeln",
+      "zh": "发展成为什么",
+      "sentenceDe": "sich zu etwas (D) entwickeln",
+      "sentenceZh": "发展成为什么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p21",
+      "german": "Eine wichtige Rolle bei der Entstehung dieser weltlichen Festen spielten auch Ernte-bräuche.",
+      "zh": "对于这些民间世俗节日的产生，收获风俗也起了非常大的作用。",
+      "sentenceDe": "Eine wichtige Rolle bei der Entstehung dieser weltlichen Festen spielten auch Ernte-bräuche.",
+      "sentenceZh": "对于这些民间世俗节日的产生，收获风俗也起了非常大的作用。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p22",
+      "german": "eine wichtige Rolle spielen",
+      "zh": "起重大作用",
+      "sentenceDe": "eine wichtige Rolle spielen",
+      "sentenceZh": "起重大作用",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p23",
+      "german": "Da trat plötzlich ein Männchen mit einem Fass unter dem Arm herein.",
+      "zh": "突然一个胳膊下面夹着一个圆桶的小矮人走了进来。",
+      "sentenceDe": "Da trat plötzlich ein Männchen mit einem Fass unter dem Arm herein.",
+      "sentenceZh": "突然一个胳膊下面夹着一个圆桶的小矮人走了进来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p24",
+      "german": "herein/treten",
+      "zh": "走进来",
+      "sentenceDe": "herein/treten",
+      "sentenceZh": "走进来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p25",
+      "german": "Aus dem Fass des Männchens floss Wasser und immer mehr Wasser und es hörte gar nicht mehr auf zu fleißen.",
+      "zh": "而从这个小矮人的圆桶里越来越多的水，源源不断地流出来。",
+      "sentenceDe": "Aus dem Fass des Männchens floss Wasser und immer mehr Wasser und es hörte gar nicht mehr auf zu fleißen.",
+      "sentenceZh": "而从这个小矮人的圆桶里越来越多的水，源源不断地流出来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p26",
+      "german": "auf/hören + zu inf.",
+      "zh": "停止做某事",
+      "sentenceDe": "auf/hören + zu inf.",
+      "sentenceZh": "停止做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p27",
+      "german": "Die Stadt verschwand im Wasser und heute befindet sich an dieser Stelle der Wörthersee.",
+      "zh": "这个城市就这样消失在水中，今天在那个位置就是现在的韦尔特湖。",
+      "sentenceDe": "Die Stadt verschwand im Wasser und heute befindet sich an dieser Stelle der Wörthersee.",
+      "sentenceZh": "这个城市就这样消失在水中，今天在那个位置就是现在的韦尔特湖。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p28",
+      "german": "sich befinden",
+      "zh": "位于，存在",
+      "sentenceDe": "sich befinden",
+      "sentenceZh": "位于，存在",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-v1",
+      "german": "die Pilgerfahrt",
+      "zh": "朝圣之行",
+      "sentenceDe": "die Pilgerfahrt",
+      "sentenceZh": "朝圣之行",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-7-v2",
+      "german": "der Vorabend",
+      "zh": "前夕，前夜",
+      "sentenceDe": "der Vorabend",
+      "sentenceZh": "前夕，前夜",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-7-v3",
+      "german": "der Blitz",
+      "zh": "闪电",
+      "sentenceDe": "der Blitz",
+      "sentenceZh": "闪电",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-7-v4",
+      "german": "der Donner",
+      "zh": "雷",
+      "sentenceDe": "der Donner",
+      "sentenceZh": "雷",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-7-p29",
+      "german": "nach … pilgern",
+      "zh": "去 … 朝圣",
+      "sentenceDe": "nach … pilgern",
+      "sentenceZh": "去 … 朝圣",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p30",
+      "german": "nach Mekka pilgern",
+      "zh": "去麦加朝圣",
+      "sentenceDe": "nach Mekka pilgern",
+      "sentenceZh": "去麦加朝圣",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p31",
+      "german": "Kerzen an/zünden",
+      "zh": "点燃蜡烛",
+      "sentenceDe": "Kerzen an/zünden",
+      "sentenceZh": "点燃蜡烛",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p32",
+      "german": "sich amüsieren",
+      "zh": "娱乐",
+      "sentenceDe": "sich amüsieren",
+      "sentenceZh": "娱乐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p33",
+      "german": "schimpfen",
+      "zh": "骂",
+      "sentenceDe": "schimpfen",
+      "sentenceZh": "骂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p34",
+      "german": "mit jm./auf jn. schimpfen",
+      "zh": "骂某人",
+      "sentenceDe": "mit jm./auf jn. schimpfen",
+      "sentenceZh": "骂某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p35",
+      "german": "bestrafen",
+      "zh": "处罚 Die Menschen sollten wegen ihres Verhaltens bestraft werden. 那些人应该为他们的行为收到惩罚。",
+      "sentenceDe": "bestrafen",
+      "sentenceZh": "处罚 Die Menschen sollten wegen ihres Verhaltens bestraft werden. 那些人应该为他们的行为收到惩罚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p36",
+      "german": "jn. für etwas (A)/wegen etwas (G) bestrafen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jn. für etwas (A)/wegen etwas (G) bestrafen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p37",
+      "german": "blitzen",
+      "zh": "闪电",
+      "sentenceDe": "blitzen",
+      "sentenceZh": "闪电",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p38",
+      "german": "Es blitzt.",
+      "zh": "闪电了。",
+      "sentenceDe": "Es blitzt.",
+      "sentenceZh": "闪电了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p39",
+      "german": "Es regnet.",
+      "zh": "下雨了。",
+      "sentenceDe": "Es regnet.",
+      "sentenceZh": "下雨了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p40",
+      "german": "Es donnert.",
+      "zh": "打雷了。",
+      "sentenceDe": "Es donnert.",
+      "sentenceZh": "打雷了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p41",
+      "german": "ertrinken",
+      "zh": "淹死 Schließlich mussten alle ertrinken. 最后所有的人都不得不淹死了。",
+      "sentenceDe": "ertrinken",
+      "sentenceZh": "淹死 Schließlich mussten alle ertrinken. 最后所有的人都不得不淹死了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-7-p42",
+      "german": "ertrank, ist ertrunken",
+      "zh": "动词变位",
+      "sentenceDe": "ertrank, ist ertrunken",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "lessonId": "a2-l20-5",
+  "unitId": "pd-a2-l20-5",
+  "items": [
+    {
+      "id": "pd-a2-l20-5-v1",
+      "german": "das Jahrzehnt",
+      "zh": "十年",
+      "sentenceDe": "das Jahrzehnt",
+      "sentenceZh": "十年",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-5-v2",
+      "german": "die Gewerkschaft",
+      "zh": "工会",
+      "sentenceDe": "die Gewerkschaft",
+      "sentenceZh": "工会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-5-v3",
+      "german": "der Sozialdemokrat",
+      "zh": "社会民主党党员，社会民主党 =",
+      "sentenceDe": "der Sozialdemokrat",
+      "sentenceZh": "社会民主党党员，社会民主党 =",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-5-v4",
+      "german": "die Propaganda",
+      "zh": "宣传",
+      "sentenceDe": "die Propaganda",
+      "sentenceZh": "宣传",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-5-v5",
+      "german": "die Selbstständigkeit",
+      "zh": "独立",
+      "sentenceDe": "die Selbstständigkeit",
+      "sentenceZh": "独立",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-5-v6",
+      "german": "das Reihenhaus",
+      "zh": "连排氏住宅",
+      "sentenceDe": "das Reihenhaus",
+      "sentenceZh": "连排氏住宅",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-5-p1",
+      "german": "Hilde Meier war ihr Leben lang politisch aktiv.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hilde Meier war ihr Leben lang politisch aktiv.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p2",
+      "german": "ihr Leben lang",
+      "zh": "作时间状语，表示她的一生",
+      "sentenceDe": "ihr Leben lang",
+      "sentenceZh": "作时间状语，表示她的一生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p3",
+      "german": "Der Mann von Hilde Meier ist seit Jahrzehnten in der Gewerkschaft eingagiert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Mann von Hilde Meier ist seit Jahrzehnten in der Gewerkschaft eingagiert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p4",
+      "german": "engagiert sein (此处为)",
+      "zh": "热心于 … 的",
+      "sentenceDe": "engagiert sein (此处为)",
+      "sentenceZh": "热心于 … 的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p5",
+      "german": "Frau Meier, wir gratulieren Ihnen ganz herzlich zu Ihrem Geburtstag! Wir sind sehr beeindruckt, wie aktiv Sie in Ihrem hohen Alter noch sind. Sie sind eigentlich so alt wie das Saarland …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frau Meier, wir gratulieren Ihnen ganz herzlich zu Ihrem Geburtstag! Wir sind sehr beeindruckt, wie aktiv Sie in Ihrem hohen Alter noch sind. Sie sind eigentlich so alt wie das Saarland …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p6",
+      "german": "jm zum Geburtstag gratulieren",
+      "zh": "祝某人生日快乐",
+      "sentenceDe": "jm zum Geburtstag gratulieren",
+      "sentenceZh": "祝某人生日快乐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p7",
+      "german": "beeindruckt sein",
+      "zh": "使 (某人) 印象深刻",
+      "sentenceDe": "beeindruckt sein",
+      "sentenceZh": "使 (某人) 印象深刻",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p8",
+      "german": "Das Buch hat mich sehr beeindruckt.",
+      "zh": "这本书给我留下了很深的印象。",
+      "sentenceDe": "Das Buch hat mich sehr beeindruckt.",
+      "sentenceZh": "这本书给我留下了很深的印象。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p9",
+      "german": "Stimmt, ich bin 1920 in Saarbrücken geboren. Mit 15 habe ich meine Lehre als Köchin angefangen, in einer Kantine, im Bergbau. Mein Vater und meine Brüder waren aktiv in der Gewerkschaft und bei den Sozialdemokraten, und ich fand das natürlich auch gut.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Stimmt, ich bin 1920 in Saarbrücken geboren. Mit 15 habe ich meine Lehre als Köchin angefangen, in einer Kantine, im Bergbau. Mein Vater und meine Brüder waren aktiv in der Gewerkschaft und bei den Sozialdemokraten, und ich fand das natürlich auch gut.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p10",
+      "german": "im Jahr 1920 = 1920",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Jahr 1920 = 1920",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p11",
+      "german": "etwas (A) an/fangen",
+      "zh": "开始某事",
+      "sentenceDe": "etwas (A) an/fangen",
+      "sentenceZh": "开始某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p12",
+      "german": "Er war Sozialdemokrat wie mein Bruder.",
+      "zh": "他和我的兄弟一样曾经是社会民主党党员。",
+      "sentenceDe": "Er war Sozialdemokrat wie mein Bruder.",
+      "sentenceZh": "他和我的兄弟一样曾经是社会民主党党员。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p13",
+      "german": "Wir waren sehr dagegen, dass das Saarland zu Hitler-Deutschland kommt, aber die Nazipropaganda war so schlimm, dass bei der Volksabstimmung 1935 dann 90,7% für Deutschland gestimmt haben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir waren sehr dagegen, dass das Saarland zu Hitler-Deutschland kommt, aber die Nazipropaganda war so schlimm, dass bei der Volksabstimmung 1935 dann 90,7% für Deutschland gestimmt haben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p14",
+      "german": "dafür sein",
+      "zh": "赞同",
+      "sentenceDe": "dafür sein",
+      "sentenceZh": "赞同",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p15",
+      "german": "dagegen sein",
+      "zh": "反对",
+      "sentenceDe": "dagegen sein",
+      "sentenceZh": "反对",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p16",
+      "german": "Ich bin dagegen, das …",
+      "zh": "我反对 …",
+      "sentenceDe": "Ich bin dagegen, das …",
+      "sentenceZh": "我反对 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p17",
+      "german": "Die Nazi haben damals sehr viel Propaganda gemacht.",
+      "zh": "那个时候纳粹做了很多宣传。",
+      "sentenceDe": "Die Nazi haben damals sehr viel Propaganda gemacht.",
+      "sentenceZh": "那个时候纳粹做了很多宣传。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p18",
+      "german": "schlimm",
+      "zh": "糟糕的，品质恶劣的",
+      "sentenceDe": "schlimm",
+      "sentenceZh": "糟糕的，品质恶劣的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p19",
+      "german": "so, dass …",
+      "zh": "太 … 以至于 …",
+      "sentenceDe": "so, dass …",
+      "sentenceZh": "太 … 以至于 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p20",
+      "german": "Da wurde es für uns sehr gefährlich, und ein Teil meiner Familie ist dann nach Frankreich rüber. Ungefähr 8000 Leute sind damals ins Ausland gegangen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Da wurde es für uns sehr gefährlich, und ein Teil meiner Familie ist dann nach Frankreich rüber. Ungefähr 8000 Leute sind damals ins Ausland gegangen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p21",
+      "german": "rüber = herüber",
+      "zh": "过来",
+      "sentenceDe": "rüber = herüber",
+      "sentenceZh": "过来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p22",
+      "german": "hinüber",
+      "zh": "过去",
+      "sentenceDe": "hinüber",
+      "sentenceZh": "过去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p23",
+      "german": "ins Ausland gehen",
+      "zh": "出国",
+      "sentenceDe": "ins Ausland gehen",
+      "sentenceZh": "出国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p24",
+      "german": "Ja, mit meiner Mutter, obwohl es sehr schwierige Zeiten für uns waren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, mit meiner Mutter, obwohl es sehr schwierige Zeiten für uns waren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p25",
+      "german": "Heinz war Büroangestellter und hat mein jahrzehntelanges Engagement in der Gewerkschaft und in der Arbeitbewegung immer etwas kritisch gesehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Heinz war Büroangestellter und hat mein jahrzehntelanges Engagement in der Gewerkschaft und in der Arbeitbewegung immer etwas kritisch gesehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p26",
+      "german": "jahrzehtenlang",
+      "zh": "几十年的",
+      "sentenceDe": "jahrzehtenlang",
+      "sentenceZh": "几十年的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p27",
+      "german": "Meine jahrzehntelange politische Arbeit hat ihm nicht immer gefallen.",
+      "zh": "我从事了几十年之久的政治工作并不讨他喜欢。",
+      "sentenceDe": "Meine jahrzehntelange politische Arbeit hat ihm nicht immer gefallen.",
+      "sentenceZh": "我从事了几十年之久的政治工作并不讨他喜欢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p28",
+      "german": "gefallen jm",
+      "zh": "让某人喜欢",
+      "sentenceDe": "gefallen jm",
+      "sentenceZh": "让某人喜欢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p29",
+      "german": "kritisch",
+      "zh": "批判的，批评的",
+      "sentenceDe": "kritisch",
+      "sentenceZh": "批判的，批评的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p30",
+      "german": "kritischer Kommentar",
+      "zh": "批评性的评语",
+      "sentenceDe": "kritischer Kommentar",
+      "sentenceZh": "批评性的评语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p31",
+      "german": "jn/etwas (A) kritisch sehen",
+      "zh": "批判地看某人/某事",
+      "sentenceDe": "jn/etwas (A) kritisch sehen",
+      "sentenceZh": "批判地看某人/某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p32",
+      "german": "Musste Ihr Mann denn nicht als Soldat in den Krieg?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Musste Ihr Mann denn nicht als Soldat in den Krieg?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p33",
+      "german": "in den Krieg",
+      "zh": "参加到战争当中去",
+      "sentenceDe": "in den Krieg",
+      "sentenceZh": "参加到战争当中去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p34",
+      "german": "Und seit 1952 habe ich mich auch wieder politisch engagiert. Mein Mann und ich, wir haben 1955 beide für ein selbstständiges Saarland mit enger Verbindung zu Frankreich gestimmt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Und seit 1952 habe ich mich auch wieder politisch engagiert. Mein Mann und ich, wir haben 1955 beide für ein selbstständiges Saarland mit enger Verbindung zu Frankreich gestimmt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p35",
+      "german": "stimmen für/gegen",
+      "zh": "投票支持/反对",
+      "sentenceDe": "stimmen für/gegen",
+      "sentenceZh": "投票支持/反对",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p36",
+      "german": "Aber bei der Volksabstimmung waren 67,7% der Bevölkerung gegen die saarländische Selbstständigkeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aber bei der Volksabstimmung waren 67,7% der Bevölkerung gegen die saarländische Selbstständigkeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p37",
+      "german": "Der größte Teil der Bevölkerung des Saarlands war gegen die Selbstständigkeit.",
+      "zh": "大多数的萨尔居民是反对萨尔独立的。",
+      "sentenceDe": "Der größte Teil der Bevölkerung des Saarlands war gegen die Selbstständigkeit.",
+      "sentenceZh": "大多数的萨尔居民是反对萨尔独立的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p38",
+      "german": "Das ist auch das Jahr, in dem mein Mann und ich unser Reihenhäuschen kaufen konnten und endlich einen eigenen Garten hatten …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist auch das Jahr, in dem mein Mann und ich unser Reihenhäuschen kaufen konnten und endlich einen eigenen Garten hatten …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p39",
+      "german": "Ich brauche zum Hören einen Kopfhörer.",
+      "zh": "<- 这里的 brauchen 表示 es ist nötig, …",
+      "sentenceDe": "Ich brauche zum Hören einen Kopfhörer.",
+      "sentenceZh": "<- 这里的 brauchen 表示 es ist nötig, …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p40",
+      "german": "Herr Rivoir braucht eine Krankenversicherung.",
+      "zh": "<- 这里的 brauchen 表示 es ist nötig, …",
+      "sentenceDe": "Herr Rivoir braucht eine Krankenversicherung.",
+      "sentenceZh": "<- 这里的 brauchen 表示 es ist nötig, …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p41",
+      "german": "Das Zug braucht 4 Stunden bis zu meiner Heimat.",
+      "zh": "火车回家需要四个小时。<- 这里的 brauchen 表示 es ist nötig/aufwenden müssen",
+      "sentenceDe": "Das Zug braucht 4 Stunden bis zu meiner Heimat.",
+      "sentenceZh": "火车回家需要四个小时。<- 这里的 brauchen 表示 es ist nötig/aufwenden müssen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p42",
+      "german": "Das braucht er oft.",
+      "zh": "他经常要使用。<- 这里的 brauchen 表示 gebrauchen, benutzen, 使用，运用。",
+      "sentenceDe": "Das braucht er oft.",
+      "sentenceZh": "他经常要使用。<- 这里的 brauchen 表示 gebrauchen, benutzen, 使用，运用。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p43",
+      "german": "Sie brauchen nicht alles zu verstehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie brauchen nicht alles zu verstehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p44",
+      "german": "Ich brauche nicht zu kommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich brauche nicht zu kommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p45",
+      "german": "Brauchen Sie heute nicht zu arbeiten?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Brauchen Sie heute nicht zu arbeiten?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p46",
+      "german": "Ich brauche heute nicht zu arbeiten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich brauche heute nicht zu arbeiten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p47",
+      "german": "Sie brauchen nicht alles zu verstehen.",
+      "zh": "您不需要了解所有的内容。/ 您不需要弄明白所有的东西。",
+      "sentenceDe": "Sie brauchen nicht alles zu verstehen.",
+      "sentenceZh": "您不需要了解所有的内容。/ 您不需要弄明白所有的东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p48",
+      "german": "Heute brauche ich zum Glück nicht zu arbeiten.",
+      "zh": "还好今天我不用上班。",
+      "sentenceDe": "Heute brauche ich zum Glück nicht zu arbeiten.",
+      "sentenceZh": "还好今天我不用上班。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p49",
+      "german": "nicht brauchen = man muss es nicht tun.",
+      "zh": "(我们不用做，不需要)",
+      "sentenceDe": "nicht brauchen = man muss es nicht tun.",
+      "sentenceZh": "(我们不用做，不需要)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p50",
+      "german": "Ich brauche heute zu arbeiten. (错误)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich brauche heute zu arbeiten. (错误)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-5-p51",
+      "german": "Ich muss heute arbeiten. (正确)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich muss heute arbeiten. (正确)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

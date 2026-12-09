@@ -31,7 +31,7 @@ import {
 } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
 import { normalizeDe } from '../lib/goldlist'
-import { BANK } from '../data/bank'
+import { useWordBank } from '../hooks/useWordBank'
 import BankCategoryGroups from '../components/BankCategoryGroups'
 import { SpeakButtons } from '../components/ui'
 import type { BankEntry } from '../types'
@@ -158,6 +158,7 @@ function useIsDesktop() {
 // ─── 从内置词库挑选 ─────────────────────────────────────────────────────
 
 function BankPicker({ from }: { from: string | null }) {
+  const { categories: BANK, status: bankStatus, error: bankError } = useWordBank()
   const nav = useNavigate()
   const createList = useStore((s) => s.createList)
   const lists = useStore((s) => s.lists)

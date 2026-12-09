@@ -1,11 +1,18 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { describe, expect, it } from 'vitest'
-import { BANK } from '../data/bank'
+import { describe, expect, it, beforeAll } from 'vitest'
+import { BANK, resetWordBankForTests } from '../data/bank'
+import { loadWordBankFromFile } from '../data/bank/loadWordBankFromFile'
 import { bankLearnedKey, loadBankLearned, markBankLearned } from './bank-learned'
 import { buildBankRound } from './bank-vocab-round'
 
 const root = join(import.meta.dirname, '../..')
+
+
+beforeAll(async () => {
+  resetWordBankForTests()
+  await loadWordBankFromFile(join(process.cwd(), 'public/data/word-bank.json'))
+})
 
 describe('COM-28 背单词 tab + bank round', () => {
   it('Study home tabs include 背单词 with BookA icon between 课程 and Anki', () => {

@@ -1,0 +1,270 @@
+{
+  "lessonId": "a1-l1-3",
+  "unitId": "pd-a1-l1-3",
+  "items": [
+    {
+      "id": "pd-a1-l1-3-v1",
+      "german": "die Schweiz",
+      "zh": "瑞士",
+      "sentenceDe": "die Schweiz",
+      "sentenceZh": "瑞士",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l1-3-p1",
+      "german": "Afrika",
+      "zh": "非洲",
+      "sentenceDe": "Afrika",
+      "sentenceZh": "非洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p2",
+      "german": "Amerika",
+      "zh": "美洲",
+      "sentenceDe": "Amerika",
+      "sentenceZh": "美洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p3",
+      "german": "Asien",
+      "zh": "亚洲",
+      "sentenceDe": "Asien",
+      "sentenceZh": "亚洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p4",
+      "german": "Australien",
+      "zh": "大洋洲",
+      "sentenceDe": "Australien",
+      "sentenceZh": "大洋洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p5",
+      "german": "Europa",
+      "zh": "欧洲",
+      "sentenceDe": "Europa",
+      "sentenceZh": "欧洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p6",
+      "german": "Antarktis",
+      "zh": "南极洲",
+      "sentenceDe": "Antarktis",
+      "sentenceZh": "南极洲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p7",
+      "german": "Argentinien",
+      "zh": "阿根廷",
+      "sentenceDe": "Argentinien",
+      "sentenceZh": "阿根廷",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p8",
+      "german": "Belgien",
+      "zh": "比利时",
+      "sentenceDe": "Belgien",
+      "sentenceZh": "比利时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p9",
+      "german": "China",
+      "zh": "中国",
+      "sentenceDe": "China",
+      "sentenceZh": "中国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p10",
+      "german": "Dänemark",
+      "zh": "丹麦",
+      "sentenceDe": "Dänemark",
+      "sentenceZh": "丹麦",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p11",
+      "german": "Deutschland",
+      "zh": "德国",
+      "sentenceDe": "Deutschland",
+      "sentenceZh": "德国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p12",
+      "german": "Ekuador",
+      "zh": "厄瓜多尔",
+      "sentenceDe": "Ekuador",
+      "sentenceZh": "厄瓜多尔",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p13",
+      "german": "Frankreich",
+      "zh": "法国",
+      "sentenceDe": "Frankreich",
+      "sentenceZh": "法国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p14",
+      "german": "Großbritannien",
+      "zh": "大不列颠",
+      "sentenceDe": "Großbritannien",
+      "sentenceZh": "大不列颠",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p15",
+      "german": "Honduras",
+      "zh": "洪都拉斯",
+      "sentenceDe": "Honduras",
+      "sentenceZh": "洪都拉斯",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p16",
+      "german": "Indien",
+      "zh": "印度",
+      "sentenceDe": "Indien",
+      "sentenceZh": "印度",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p17",
+      "german": "Japan",
+      "zh": "日本",
+      "sentenceDe": "Japan",
+      "sentenceZh": "日本",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p18",
+      "german": "Kenia",
+      "zh": "肯尼亚",
+      "sentenceDe": "Kenia",
+      "sentenceZh": "肯尼亚",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p19",
+      "german": "Luxemburg",
+      "zh": "卢森堡",
+      "sentenceDe": "Luxemburg",
+      "sentenceZh": "卢森堡",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p20",
+      "german": "Marokko",
+      "zh": "摩洛哥",
+      "sentenceDe": "Marokko",
+      "sentenceZh": "摩洛哥",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p21",
+      "german": "Norwegen",
+      "zh": "挪威",
+      "sentenceDe": "Norwegen",
+      "sentenceZh": "挪威",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p22",
+      "german": "Oman",
+      "zh": "阿曼",
+      "sentenceDe": "Oman",
+      "sentenceZh": "阿曼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p23",
+      "german": "Österreich",
+      "zh": "奥地利",
+      "sentenceDe": "Österreich",
+      "sentenceZh": "奥地利",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p24",
+      "german": "Polen",
+      "zh": "波兰",
+      "sentenceDe": "Polen",
+      "sentenceZh": "波兰",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p25",
+      "german": "Russland",
+      "zh": "俄罗斯",
+      "sentenceDe": "Russland",
+      "sentenceZh": "俄罗斯",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p26",
+      "german": "Spanien",
+      "zh": "西班牙",
+      "sentenceDe": "Spanien",
+      "sentenceZh": "西班牙",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p27",
+      "german": "Tunesien",
+      "zh": "突尼斯",
+      "sentenceDe": "Tunesien",
+      "sentenceZh": "突尼斯",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p28",
+      "german": "Ungarn",
+      "zh": "匈牙利",
+      "sentenceDe": "Ungarn",
+      "sentenceZh": "匈牙利",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p29",
+      "german": "Vietnam",
+      "zh": "越南",
+      "sentenceDe": "Vietnam",
+      "sentenceZh": "越南",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p30",
+      "german": "Zypern",
+      "zh": "塞浦路斯",
+      "sentenceDe": "Zypern",
+      "sentenceZh": "塞浦路斯",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p31",
+      "german": "Eine Weltkarte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Eine Weltkarte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-3-p32",
+      "german": "Hier ist Europa.",
+      "zh": "这儿是欧洲",
+      "sentenceDe": "Hier ist Europa.",
+      "sentenceZh": "这儿是欧洲",
+      "pos": "phrase"
+    }
+  ]
+}

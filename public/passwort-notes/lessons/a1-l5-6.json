@@ -1,0 +1,880 @@
+{
+  "id": "a1-l5-6",
+  "level": "A1",
+  "lektion": 5,
+  "teil": 6,
+  "title": "Lektion 5-6 haben & sein & es gibt",
+  "topic": "haben & sein & es gibt",
+  "excerpt": "含有否定词的疑问句",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 5"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 5"
+  ],
+  "date": "2013-08-18",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%205/2013/08/18/lektion-5-6.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l5-6-s01",
+      "order": 1,
+      "heading": "Ja, nein oder doch?",
+      "level": "h2",
+      "heading_path": [
+        "Ja, nein oder doch?"
+      ],
+      "kind": "mixed",
+      "body_text": " | 肯定回答 | 否定回答\nAuf nicht verneinte Fragen: | ja | nein\n对于没有否定词的问题 |  | \nAuf verneinte Fragen: | doch | nein\n对于有否定词的问题 |  | \nBeispiele (例句):\n没有否定词的问题： | Kommen Sie aus China? | 您是中国人吗？\n肯定回答： | Ja, ich komme aus China. | 是的，我来自中国。\n否定回答： | Nein, ich komme nicht aus China. Ich komme aus Deutschland. | 不，我不是中国人。我来自德国。\n有否定词的问题： | Kommen Sie nicht aus China? | 您不是中国人吗？\n肯定回答： | Doch, ich komme aus China. | 没有，我是中国人。\n否定回答： | Nein, ich komme nicht aus China. | 对的，我不是中国人。\n[note] - 在德语里回答否定的疑问句，应该从事实出发，而不是从对方的出发点出发。\n[note] - 有疑问词的否定句不是反问句。反问句提出的不是一个问题，而是强调一个事实。带有疑问词的疑问句，需要对方用 doch 或者是 nein 回答。\nBeispiele aus dem Text (课文里的例子):\n没有否定词的问题：\n1. | Martin Miller: Waren Sie schon einmal hier? | 您曾经来过这儿吗？\n | Erna König: Ja, schon oft. | 是的，我经常来。\n2. | Martin Miller: War denn früher alles gut? Frau König? | 难道过去一切都是好的吗？König 女士？\n | Erna König: Nein, natürlich nicht. Aber man hatte mehr Zeit. | 不，当然不是过去什么都是好的，只是过去人们有更多的时间而已。\n[note] 如果 König 女士认为过去什么都很好的话，应该回答：Ja, natürlich war alles früher gut.\n有否定词的问题：\n3. | Martin Miller: Ist das nicht gut? | 这难道不好吗？\n | Erna König: Doch, aber früher gab es dort immer Zeit für Gespräch. | 好是好的，但是从前有时间可以聊聊天。\n4. | Martin Miller: Sind Sie nicht aus Deutschland? | 您不是德国人吗？\n | Erna König: Nein, ich komme aus Australien. | 对的，我不是德国人，我是澳大利亚人。",
+      "notes_zh": "在德语里回答否定的疑问句，应该从事实出发，而不是从对方的出发点出发。\n有疑问词的否定句不是反问句。反问句提出的不是一个问题，而是强调一个事实。带有疑问词的疑问句，需要对方用 doch 或者是 nein 回答。\n如果 König 女士认为过去什么都很好的话，应该回答：Ja, natürlich war alles früher gut.",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "肯定回答",
+              "否定回答"
+            ],
+            [
+              "Auf nicht verneinte Fragen:",
+              "ja",
+              "nein"
+            ],
+            [
+              "对于没有否定词的问题",
+              "",
+              ""
+            ],
+            [
+              "Auf verneinte Fragen:",
+              "doch",
+              "nein"
+            ],
+            [
+              "对于有否定词的问题",
+              "",
+              ""
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "没有否定词的问题：",
+              "Kommen Sie aus China?",
+              "您是中国人吗？"
+            ],
+            [
+              "肯定回答：",
+              "Ja, ich komme aus China.",
+              "是的，我来自中国。"
+            ],
+            [
+              "否定回答：",
+              "Nein, ich komme nicht aus China. Ich komme aus Deutschland.",
+              "不，我不是中国人。我来自德国。"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "有否定词的问题：",
+              "Kommen Sie nicht aus China?",
+              "您不是中国人吗？"
+            ],
+            [
+              "肯定回答：",
+              "Doch, ich komme aus China.",
+              "没有，我是中国人。"
+            ],
+            [
+              "否定回答：",
+              "Nein, ich komme nicht aus China.",
+              "对的，我不是中国人。"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "1.",
+              "Martin Miller: Waren Sie schon einmal hier?",
+              "您曾经来过这儿吗？"
+            ],
+            [
+              "",
+              "Erna König: Ja, schon oft.",
+              "是的，我经常来。"
+            ],
+            [
+              "2.",
+              "Martin Miller: War denn früher alles gut? Frau König?",
+              "难道过去一切都是好的吗？König 女士？"
+            ],
+            [
+              "",
+              "Erna König: Nein, natürlich nicht. Aber man hatte mehr Zeit.",
+              "不，当然不是过去什么都是好的，只是过去人们有更多的时间而已。"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "3.",
+              "Martin Miller: Ist das nicht gut?",
+              "这难道不好吗？"
+            ],
+            [
+              "",
+              "Erna König: Doch, aber früher gab es dort immer Zeit für Gespräch.",
+              "好是好的，但是从前有时间可以聊聊天。"
+            ],
+            [
+              "4.",
+              "Martin Miller: Sind Sie nicht aus Deutschland?",
+              "您不是德国人吗？"
+            ],
+            [
+              "",
+              "Erna König: Nein, ich komme aus Australien.",
+              "对的，我不是德国人，我是澳大利亚人。"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "肯定回答",
+                "否定回答"
+              ],
+              [
+                "Auf nicht verneinte Fragen:",
+                "ja",
+                "nein"
+              ],
+              [
+                "对于没有否定词的问题",
+                "",
+                ""
+              ],
+              [
+                "Auf verneinte Fragen:",
+                "doch",
+                "nein"
+              ],
+              [
+                "对于有否定词的问题",
+                "",
+                ""
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele (例句):"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "没有否定词的问题：",
+                "Kommen Sie aus China?",
+                "您是中国人吗？"
+              ],
+              [
+                "肯定回答：",
+                "Ja, ich komme aus China.",
+                "是的，我来自中国。"
+              ],
+              [
+                "否定回答：",
+                "Nein, ich komme nicht aus China. Ich komme aus Deutschland.",
+                "不，我不是中国人。我来自德国。"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "有否定词的问题：",
+                "Kommen Sie nicht aus China?",
+                "您不是中国人吗？"
+              ],
+              [
+                "肯定回答：",
+                "Doch, ich komme aus China.",
+                "没有，我是中国人。"
+              ],
+              [
+                "否定回答：",
+                "Nein, ich komme nicht aus China.",
+                "对的，我不是中国人。"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "在德语里回答否定的疑问句，应该从事实出发，而不是从对方的出发点出发。",
+                  "children": []
+                },
+                {
+                  "text": "有疑问词的否定句不是反问句。反问句提出的不是一个问题，而是强调一个事实。带有疑问词的疑问句，需要对方用 doch 或者是 nein 回答。",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele aus dem Text (课文里的例子):"
+        },
+        {
+          "type": "paragraph",
+          "text": "没有否定词的问题："
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "1.",
+                "Martin Miller: Waren Sie schon einmal hier?",
+                "您曾经来过这儿吗？"
+              ],
+              [
+                "",
+                "Erna König: Ja, schon oft.",
+                "是的，我经常来。"
+              ],
+              [
+                "2.",
+                "Martin Miller: War denn früher alles gut? Frau König?",
+                "难道过去一切都是好的吗？König 女士？"
+              ],
+              [
+                "",
+                "Erna König: Nein, natürlich nicht. Aber man hatte mehr Zeit.",
+                "不，当然不是过去什么都是好的，只是过去人们有更多的时间而已。"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "如果 König 女士认为过去什么都很好的话，应该回答：Ja, natürlich war alles früher gut."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "有否定词的问题："
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "3.",
+                "Martin Miller: Ist das nicht gut?",
+                "这难道不好吗？"
+              ],
+              [
+                "",
+                "Erna König: Doch, aber früher gab es dort immer Zeit für Gespräch.",
+                "好是好的，但是从前有时间可以聊聊天。"
+              ],
+              [
+                "4.",
+                "Martin Miller: Sind Sie nicht aus Deutschland?",
+                "您不是德国人吗？"
+              ],
+              [
+                "",
+                "Erna König: Nein, ich komme aus Australien.",
+                "对的，我不是德国人，我是澳大利亚人。"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Auf nicht verneinte Fragen",
+          "zh": "对于没有否定词的问题",
+          "kind": "phrase"
+        },
+        {
+          "de": "Auf verneinte Fragen",
+          "zh": "对于有否定词的问题",
+          "kind": "phrase"
+        },
+        {
+          "de": "Kommen Sie aus China?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ja, ich komme aus China.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Nein, ich komme nicht aus China. Ich komme aus Deutschland.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kommen Sie nicht aus China?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Doch, ich komme aus China.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Nein, ich komme nicht aus China.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Martin Miller: Waren Sie schon einmal hier?",
+          "zh": "您曾经来过这儿吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Erna König: Ja, schon oft.",
+          "zh": "是的，我经常来。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Martin Miller: War denn früher alles gut? Frau König?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Erna König: Nein, natürlich nicht. Aber man hatte mehr Zeit.",
+          "zh": "不，当然不是过去什么都是好的，只是过去人们有更多的时间而已。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Martin Miller: Ist das nicht gut?",
+          "zh": "这难道不好吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Erna König: Doch, aber früher gab es dort immer Zeit für Gespräch.",
+          "zh": "好是好的，但是从前有时间可以聊聊天。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Martin Miller: Sind Sie nicht aus Deutschland?",
+          "zh": "您不是德国人吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Erna König: Nein, ich komme aus Australien.",
+          "zh": "对的，我不是德国人，我是澳大利亚人。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l5-6-s02",
+      "order": 2,
+      "heading": "Zusammenfassung (总结)：",
+      "level": "h3",
+      "heading_path": [
+        "Ja, nein oder doch?",
+        "Zusammenfassung (总结)："
+      ],
+      "kind": "phrases",
+      "body_text": "[note] - 否定回答：不管疑问句里有没有否定词，都用 nein 回答。\n[note]   - - Haben Sie heute Unterricht? 您今天有课吗？\n[note]   - - Nein, ich habe keinen Unterricht. 不，我没有课。\n[note]   - - Haben Sie heute keinen Unterricht? 您今天没有课吗？\n[note]   - - Nein, ich have keinen Unterricht. 对的，我没有课。\n[note] - 肯定回答：疑问句里没有否定词，用 ja 回答，疑问句里有否定词，用 doch 回答。\n[note]   - - Haben Sie heute Unterricht? 您今天有课吗？\n[note]   - - Ja, ich habe Unterricht. 是的，我有课。\n[note]   - - Haben Sie heute keinen Unterricht? 您今天没有课吗？\n[note]   - - Doch, ich habe Unterricht. 不，我今天有课的。",
+      "notes_zh": "否定回答：不管疑问句里有没有否定词，都用 nein 回答。\n- Haben Sie heute Unterricht? 您今天有课吗？\n- Nein, ich habe keinen Unterricht. 不，我没有课。\n- Haben Sie heute keinen Unterricht? 您今天没有课吗？\n- Nein, ich have keinen Unterricht. 对的，我没有课。\n肯定回答：疑问句里没有否定词，用 ja 回答，疑问句里有否定词，用 doch 回答。\n- Haben Sie heute Unterricht? 您今天有课吗？\n- Ja, ich habe Unterricht. 是的，我有课。\n- Haben Sie heute keinen Unterricht? 您今天没有课吗？\n- Doch, ich habe Unterricht. 不，我今天有课的。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "否定回答：不管疑问句里有没有否定词，都用 nein 回答。",
+                  "children": [
+                    {
+                      "text": "- Haben Sie heute Unterricht? 您今天有课吗？",
+                      "children": []
+                    },
+                    {
+                      "text": "- Nein, ich habe keinen Unterricht. 不，我没有课。",
+                      "children": []
+                    },
+                    {
+                      "text": "- Haben Sie heute keinen Unterricht? 您今天没有课吗？",
+                      "children": []
+                    },
+                    {
+                      "text": "- Nein, ich have keinen Unterricht. 对的，我没有课。",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "text": "肯定回答：疑问句里没有否定词，用 ja 回答，疑问句里有否定词，用 doch 回答。",
+                  "children": [
+                    {
+                      "text": "- Haben Sie heute Unterricht? 您今天有课吗？",
+                      "children": []
+                    },
+                    {
+                      "text": "- Ja, ich habe Unterricht. 是的，我有课。",
+                      "children": []
+                    },
+                    {
+                      "text": "- Haben Sie heute keinen Unterricht? 您今天没有课吗？",
+                      "children": []
+                    },
+                    {
+                      "text": "- Doch, ich habe Unterricht. 不，我今天有课的。",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Haben Sie heute Unterricht?",
+          "zh": "您今天有课吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Nein, ich habe keinen Unterricht.",
+          "zh": "不，我没有课。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Haben Sie heute keinen Unterricht?",
+          "zh": "您今天没有课吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Nein, ich have keinen Unterricht.",
+          "zh": "对的，我没有课。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ja, ich habe Unterricht.",
+          "zh": "是的，我有课。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Doch, ich habe Unterricht.",
+          "zh": "不，我今天有课的。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l5-6-s03",
+      "order": 3,
+      "heading": "重点词汇",
+      "level": "h2",
+      "heading_path": [
+        "重点词汇"
+      ],
+      "kind": "vocab",
+      "body_text": "1. der Tipp, -s 建议 Vielen Dank für deinen Tipp. 谢谢你的建议。\n[note] vielen Dank 非常感谢\n[note] für + A 为了\n2. waschen 洗 Zuerst wäscht er den Aal. 首先他先洗了鳗鱼。\n[note] waschen 是不规则动词，在第二人称单数和第三人称单数时，a 要变音为 ä。\n[note] -> er wäscht du wäschst\n[note] das Auto waschen 洗了那辆车\n3. schneiden 剪；切 Das Messer schneidet sehr gut. 这把刀切起来很好。(schneiden 这里是不及物动词)\n[note] schneiden 的词干的最后一个字母是 d, 所以第三人称单数变位的时候加 et。\n[note] Die Mutter schneidet die Wurst. 妈妈正在切香肠。(这里的 schneiden 是及物动词)\n4. legen 平放 Ich lege das Buch auf den Tisch. 我把这本书放在桌子上。\n[note] auf... 到某物的表面上，或者在某物的表面上。\n[note] Er legt den Aal ins Wasser. 他把鳗鱼放进水里。(这里鳗鱼是进入到水里，而不是在水的表面，所以这里用 in 而不用 auf。)\n5. kochen 烹饪，烧菜 Clemens kocht eine Brühe. Clemens 正在煮一个汤。\n[note] kochen 广义：做饭，如 Ich koche gern. 我很喜欢做饭。\n[note] 狭义：用水煮，如 Eier kochen 白煮蛋\n[note] kochen 作为不及物动词：开了，沸腾，如 Das Wasser kocht. 水开了。\n6. schälen 削...的皮 Clemens schält die Karotte. Clemens 给萝卜削皮。\n[note] die Äpfel schälen 削苹果\n[note] die Kartoffeln schälen 给土豆削皮\n7. die Suppe, -n 汤 Dann gibt er alles in die Suppe. 接下来他把所有的一切都放进汤里。\n[note] eine Suppe essen 喝汤\n8. der Schluss (nur Sg.) 结束 Machen wir für heute Schluss. 今天就做到这里。\n[note] schließen 关上，关闭 Schluss machen 结束\n9. zum Schluss 最后 Zum Schluss kommt der Aal in die Suppe. 最后要把鳗鱼放进汤里。\n[note] zuerst 首先 dann/danach 然后，接着 zum Schluss 最后\n10. die Zubereitung, -en 烹饪，烧菜 Die Zubereitung ist ganz leicht. 这道菜的烹饪方法非常的简单。\n[note] zu/bereiten 烹饪，烧菜 (及物动词)\n[note] 这个单词和 kochen 的意思一样，但是表达更为正式。",
+      "notes_zh": "vielen Dank 非常感谢\nfür + A 为了\nwaschen 是不规则动词，在第二人称单数和第三人称单数时，a 要变音为 ä。\n-> er wäscht du wäschst\ndas Auto waschen 洗了那辆车\nschneiden 的词干的最后一个字母是 d, 所以第三人称单数变位的时候加 et。\nDie Mutter schneidet die Wurst. 妈妈正在切香肠。(这里的 schneiden 是及物动词)\nauf... 到某物的表面上，或者在某物的表面上。\nEr legt den Aal ins Wasser. 他把鳗鱼放进水里。(这里鳗鱼是进入到水里，而不是在水的表面，所以这里用 in 而不用 auf。)\nkochen 广义：做饭，如 Ich koche gern. 我很喜欢做饭。\n狭义：用水煮，如 Eier kochen 白煮蛋\nkochen 作为不及物动词：开了，沸腾，如 Das Wasser kocht. 水开了。\ndie Äpfel schälen 削苹果\ndie Kartoffeln schälen 给土豆削皮\neine Suppe essen 喝汤\nschließen 关上，关闭 Schluss machen 结束\nzuerst 首先 dann/danach 然后，接着 zum Schluss 最后\nzu/bereiten 烹饪，烧菜 (及物动词)\n这个单词和 kochen 的意思一样，但是表达更为正式。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. der Tipp, -s 建议 Vielen Dank für deinen Tipp. 谢谢你的建议。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "vielen Dank 非常感谢"
+            },
+            {
+              "type": "paragraph",
+              "text": "für + A 为了"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. waschen 洗 Zuerst wäscht er den Aal. 首先他先洗了鳗鱼。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "waschen 是不规则动词，在第二人称单数和第三人称单数时，a 要变音为 ä。"
+            },
+            {
+              "type": "paragraph",
+              "text": "-> er wäscht du wäschst"
+            },
+            {
+              "type": "paragraph",
+              "text": "das Auto waschen 洗了那辆车"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. schneiden 剪；切 Das Messer schneidet sehr gut. 这把刀切起来很好。(schneiden 这里是不及物动词)"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "schneiden 的词干的最后一个字母是 d, 所以第三人称单数变位的时候加 et。"
+            },
+            {
+              "type": "paragraph",
+              "text": "Die Mutter schneidet die Wurst. 妈妈正在切香肠。(这里的 schneiden 是及物动词)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. legen 平放 Ich lege das Buch auf den Tisch. 我把这本书放在桌子上。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "auf... 到某物的表面上，或者在某物的表面上。"
+            },
+            {
+              "type": "paragraph",
+              "text": "Er legt den Aal ins Wasser. 他把鳗鱼放进水里。(这里鳗鱼是进入到水里，而不是在水的表面，所以这里用 in 而不用 auf。)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "5. kochen 烹饪，烧菜 Clemens kocht eine Brühe. Clemens 正在煮一个汤。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "kochen 广义：做饭，如 Ich koche gern. 我很喜欢做饭。"
+            },
+            {
+              "type": "paragraph",
+              "text": "狭义：用水煮，如 Eier kochen 白煮蛋"
+            },
+            {
+              "type": "paragraph",
+              "text": "kochen 作为不及物动词：开了，沸腾，如 Das Wasser kocht. 水开了。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "6. schälen 削...的皮 Clemens schält die Karotte. Clemens 给萝卜削皮。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "die Äpfel schälen 削苹果"
+            },
+            {
+              "type": "paragraph",
+              "text": "die Kartoffeln schälen 给土豆削皮"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "7. die Suppe, -n 汤 Dann gibt er alles in die Suppe. 接下来他把所有的一切都放进汤里。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "eine Suppe essen 喝汤"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "8. der Schluss (nur Sg.) 结束 Machen wir für heute Schluss. 今天就做到这里。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "schließen 关上，关闭 Schluss machen 结束"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "9. zum Schluss 最后 Zum Schluss kommt der Aal in die Suppe. 最后要把鳗鱼放进汤里。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "zuerst 首先 dann/danach 然后，接着 zum Schluss 最后"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "10. die Zubereitung, -en 烹饪，烧菜 Die Zubereitung ist ganz leicht. 这道菜的烹饪方法非常的简单。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "zu/bereiten 烹饪，烧菜 (及物动词)"
+            },
+            {
+              "type": "paragraph",
+              "text": "这个单词和 kochen 的意思一样，但是表达更为正式。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "vielen Dank",
+          "zh": "非常感谢",
+          "kind": "phrase"
+        },
+        {
+          "de": "waschen",
+          "zh": "洗 Zuerst wäscht er den Aal. 首先他先洗了鳗鱼。",
+          "kind": "word"
+        },
+        {
+          "de": "waschen",
+          "zh": "是不规则动词，在第二人称单数和第三人称单数时，a 要变音为 ä。",
+          "kind": "word"
+        },
+        {
+          "de": "schneiden",
+          "zh": "剪；切 Das Messer schneidet sehr gut. 这把刀切起来很好。(schneiden 这里是不及物动词)",
+          "kind": "word"
+        },
+        {
+          "de": "schneiden",
+          "zh": "的词干的最后一个字母是 d, 所以第三人称单数变位的时候加 et。",
+          "kind": "word"
+        },
+        {
+          "de": "Die Mutter schneidet die Wurst.",
+          "zh": "妈妈正在切香肠。(这里的 schneiden 是及物动词)",
+          "kind": "sentence"
+        },
+        {
+          "de": "legen",
+          "zh": "平放 Ich lege das Buch auf den Tisch. 我把这本书放在桌子上。",
+          "kind": "word"
+        },
+        {
+          "de": "auf...",
+          "zh": "到某物的表面上，或者在某物的表面上。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Er legt den Aal ins Wasser.",
+          "zh": "他把鳗鱼放进水里。(这里鳗鱼是进入到水里，而不是在水的表面，所以这里用 in 而不用 auf。)",
+          "kind": "sentence"
+        },
+        {
+          "de": "kochen",
+          "zh": "烹饪，烧菜 Clemens kocht eine Brühe. Clemens 正在煮一个汤。",
+          "kind": "word"
+        },
+        {
+          "de": "kochen",
+          "zh": "广义：做饭，如 Ich koche gern. 我很喜欢做饭。",
+          "kind": "word"
+        },
+        {
+          "de": "kochen",
+          "zh": "作为不及物动词：开了，沸腾，如 Das Wasser kocht. 水开了。",
+          "kind": "word"
+        },
+        {
+          "de": "schälen",
+          "zh": "削...的皮 Clemens schält die Karotte. Clemens 给萝卜削皮。",
+          "kind": "word"
+        },
+        {
+          "de": "eine Suppe essen",
+          "zh": "喝汤",
+          "kind": "phrase"
+        },
+        {
+          "de": "schließen",
+          "zh": "关上，关闭 Schluss machen 结束",
+          "kind": "word"
+        },
+        {
+          "de": "zum Schluss",
+          "zh": "最后 Zum Schluss kommt der Aal in die Suppe. 最后要把鳗鱼放进汤里。",
+          "kind": "phrase"
+        },
+        {
+          "de": "zuerst",
+          "zh": "首先 dann/danach 然后，接着 zum Schluss 最后",
+          "kind": "word"
+        },
+        {
+          "de": "zu/bereiten",
+          "zh": "烹饪，烧菜 (及物动词)",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Tipp",
+          "article": "der",
+          "plural": "-s",
+          "zh": "建议",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Auto",
+          "article": "das",
+          "zh": "洗了那辆车",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Äpfel",
+          "article": "die",
+          "zh": "削苹果",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Kartoffeln",
+          "article": "die",
+          "zh": "给土豆削皮",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Suppe",
+          "article": "die",
+          "plural": "-n",
+          "zh": "汤",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Schluss",
+          "article": "der",
+          "zh": "结束",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Zubereitung",
+          "article": "die",
+          "plural": "-en",
+          "zh": "烹饪，烧菜",
+          "pos": "noun"
+        }
+      ]
+    }
+  ]
+}

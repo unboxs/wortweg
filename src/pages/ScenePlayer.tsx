@@ -25,7 +25,7 @@ import { unlockMobileSpeech } from '../lib/tts'
 import CharacterAvatar from '../components/CharacterAvatar'
 import { characterForSpeaker, coverCastLine, charactersFromSpeakers, displayNameForResolve } from '../data/characters'
 import { addError, completeUnit, loadCourseProgress, nextUnitId, saveCourseProgress, isUnitUnlocked } from '../lib/course-progress'
-import { unitById } from '../data/courses/a1-path'
+import { unitById } from '../data/courses/catalog'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import CourseListen from '../components/CourseListen'
 

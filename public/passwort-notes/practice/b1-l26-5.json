@@ -1,0 +1,708 @@
+{
+  "lessonId": "b1-l26-5",
+  "unitId": "pd-b1-l26-5",
+  "items": [
+    {
+      "id": "pd-b1-l26-5-v1",
+      "german": "der Bergsteiger",
+      "zh": "登山者",
+      "sentenceDe": "der Bergsteiger",
+      "sentenceZh": "登山者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v2",
+      "german": "der Fachausdruck",
+      "zh": "专业术语",
+      "sentenceDe": "der Fachausdruck",
+      "sentenceZh": "专业术语",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v3",
+      "german": "Sonntag früh",
+      "zh": "星期日早上",
+      "sentenceDe": "Sonntag früh",
+      "sentenceZh": "星期日早上"
+    },
+    {
+      "id": "pd-b1-l26-5-v4",
+      "german": "gefürchtet",
+      "zh": "可怕的",
+      "sentenceDe": "gefürchtet",
+      "sentenceZh": "可怕的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l26-5-v5",
+      "german": "der Sturz",
+      "zh": "骤变，突然恶化",
+      "sentenceDe": "der Sturz",
+      "sentenceZh": "骤变，突然恶化",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v6",
+      "german": "die Seilschaft",
+      "zh": "(登山) 结组",
+      "sentenceDe": "die Seilschaft",
+      "sentenceZh": "(登山) 结组",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v7",
+      "german": "die Todeswand",
+      "zh": "绝壁",
+      "sentenceDe": "die Todeswand",
+      "sentenceZh": "绝壁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v8",
+      "german": "die Tiefe",
+      "zh": "深处",
+      "sentenceDe": "die Tiefe",
+      "sentenceZh": "深处",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v9",
+      "german": "der Schneestaub",
+      "zh": "雪末，雪粉",
+      "sentenceDe": "der Schneestaub",
+      "sentenceZh": "雪末，雪粉",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v10",
+      "german": "der Abstieg",
+      "zh": "下山",
+      "sentenceDe": "der Abstieg",
+      "sentenceZh": "下山",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v11",
+      "german": "der Aufstieg",
+      "zh": "上山",
+      "sentenceDe": "der Aufstieg",
+      "sentenceZh": "上山",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v12",
+      "german": "das Pech",
+      "zh": "霉运，坏运气",
+      "sentenceDe": "das Pech",
+      "sentenceZh": "霉运，坏运气",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v13",
+      "german": "Pech haben",
+      "zh": "倒霉 <->",
+      "sentenceDe": "Pech haben",
+      "sentenceZh": "倒霉 <->"
+    },
+    {
+      "id": "pd-b1-l26-5-v14",
+      "german": "der Köper",
+      "zh": "身体",
+      "sentenceDe": "der Köper",
+      "sentenceZh": "身体",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v15",
+      "german": "die Rutschbahn",
+      "zh": "滑梯",
+      "sentenceDe": "die Rutschbahn",
+      "sentenceZh": "滑梯",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v16",
+      "german": "die Kanonade",
+      "zh": "连续炮击",
+      "sentenceDe": "die Kanonade",
+      "sentenceZh": "连续炮击",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v17",
+      "german": "die Kanone",
+      "zh": "大炮",
+      "sentenceDe": "die Kanone",
+      "sentenceZh": "大炮",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v18",
+      "german": "der Schwefel",
+      "zh": "硫磺",
+      "sentenceDe": "der Schwefel",
+      "sentenceZh": "硫磺",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v19",
+      "german": "die Anstrengung",
+      "zh": "劳累，劳顿",
+      "sentenceDe": "die Anstrengung",
+      "sentenceZh": "劳累，劳顿",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-v20",
+      "german": "die Katastrophenstimmung",
+      "zh": "灾难气氛",
+      "sentenceDe": "die Katastrophenstimmung",
+      "sentenceZh": "灾难气氛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-5-p1",
+      "german": "auf den Berg steigen",
+      "zh": "登山，爬山",
+      "sentenceDe": "auf den Berg steigen",
+      "sentenceZh": "登山，爬山",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p2",
+      "german": "besteigen",
+      "zh": "攀登，登上 Die Bergsteiger haben die Scheidegg erfolgreich bestiegen. 登山者们成功地攀登了 Schneidegg。",
+      "sentenceDe": "besteigen",
+      "sentenceZh": "攀登，登上 Die Bergsteiger haben die Scheidegg erfolgreich bestiegen. 登山者们成功地攀登了 Schneidegg。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p3",
+      "german": "steigen",
+      "zh": "不及物动词，ist auf dem Berg gestiegen",
+      "sentenceDe": "steigen",
+      "sentenceZh": "不及物动词，ist auf dem Berg gestiegen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p4",
+      "german": "besteigen",
+      "zh": "及物动词，den Berg besteigen/hat den Berg bestiegen",
+      "sentenceDe": "besteigen",
+      "sentenceZh": "及物动词，den Berg besteigen/hat den Berg bestiegen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p5",
+      "german": "Schneidegg",
+      "zh": "伯尔尼雪山上的险峻要道",
+      "sentenceDe": "Schneidegg",
+      "sentenceZh": "伯尔尼雪山上的险峻要道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p6",
+      "german": "früh",
+      "zh": "可指代早上，明早可用 morgen früh",
+      "sentenceDe": "früh",
+      "sentenceZh": "可指代早上，明早可用 morgen früh",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p7",
+      "german": "fürchten",
+      "zh": "害怕 Viele fürchten die Schwierigkeiten, die sie dort erwarten. 很多人害怕他们在那儿即将碰到的困难。",
+      "sentenceDe": "fürchten",
+      "sentenceZh": "害怕 Viele fürchten die Schwierigkeiten, die sie dort erwarten. 很多人害怕他们在那儿即将碰到的困难。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p8",
+      "german": "den Tod/die Polizei fürchten",
+      "zh": "怕死/警察",
+      "sentenceDe": "den Tod/die Polizei fürchten",
+      "sentenceZh": "怕死/警察",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p9",
+      "german": "furchtbar, schrecklich",
+      "zh": "近义词",
+      "sentenceDe": "furchtbar, schrecklich",
+      "sentenceZh": "近义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p10",
+      "german": "Man fürchtet die Polizei.",
+      "zh": "人们害怕警察。",
+      "sentenceDe": "Man fürchtet die Polizei.",
+      "sentenceZh": "人们害怕警察。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p11",
+      "german": "Die Polizei wird gefürchtet.",
+      "zh": "警察令人害怕。",
+      "sentenceDe": "Die Polizei wird gefürchtet.",
+      "sentenceZh": "警察令人害怕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p12",
+      "german": "＝die gefürchtete Polizei",
+      "zh": "可怕的警察",
+      "sentenceDe": "＝die gefürchtete Polizei",
+      "sentenceZh": "可怕的警察",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p13",
+      "german": "einsteigen",
+      "zh": "不及物动词，攀登 Die Münchner Bergsteiger waren in die 1800 Meter hohe Nordwand eingestiegen. 在那之前，慕尼黑的登山者们就已经攀登了高达1800米多北壁。",
+      "sentenceDe": "einsteigen",
+      "sentenceZh": "不及物动词，攀登 Die Münchner Bergsteiger waren in die 1800 Meter hohe Nordwand eingestiegen. 在那之前，慕尼黑的登山者们就已经攀登了高达1800米多北壁。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p14",
+      "german": "stieg ein, ist eingestiegen",
+      "zh": "动词变位",
+      "sentenceDe": "stieg ein, ist eingestiegen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p15",
+      "german": "waren eingestiegen",
+      "zh": "过去完成时，表示某个过去时间之前。",
+      "sentenceDe": "waren eingestiegen",
+      "sentenceZh": "过去完成时，表示某个过去时间之前。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p16",
+      "german": "einsteigen",
+      "zh": "上车",
+      "sentenceDe": "einsteigen",
+      "sentenceZh": "上车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p17",
+      "german": "Ich bin gerade in die U-Bahn eingestiegen.",
+      "zh": "我刚上地铁。",
+      "sentenceDe": "Ich bin gerade in die U-Bahn eingestiegen.",
+      "sentenceZh": "我刚上地铁。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p18",
+      "german": "verzweifelt",
+      "zh": "绝望的，走投无路的",
+      "sentenceDe": "verzweifelt",
+      "sentenceZh": "绝望的，走投无路的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p19",
+      "german": "verzweifeln",
+      "zh": "动词原形，绝望",
+      "sentenceDe": "verzweifeln",
+      "sentenceZh": "动词原形，绝望",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p20",
+      "german": "＝das plötzliche starke Sinken",
+      "zh": "（笔记短语）",
+      "sentenceDe": "＝das plötzliche starke Sinken",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p21",
+      "german": "Seil (绳索) ＋ Schaft (团体)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Seil (绳索) ＋ Schaft (团体)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p22",
+      "german": "durchsteigen",
+      "zh": "及物动词，攀越，爬过 Die Deutschen sind die dritte Seilschaft in diesem Jahr, die die Nordwand erfolgreich durchstiegen hat. 德国人是今年第三个成功攀越北壁的团队。",
+      "sentenceDe": "durchsteigen",
+      "sentenceZh": "及物动词，攀越，爬过 Die Deutschen sind die dritte Seilschaft in diesem Jahr, die die Nordwand erfolgreich durchstiegen hat. 德国人是今年第三个成功攀越北壁的团队。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p23",
+      "german": "durchstieg, hat durchstiegen",
+      "zh": "动词变位",
+      "sentenceDe": "durchstieg, hat durchstiegen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p24",
+      "german": "wird genannt",
+      "zh": "被动态， 被称作，被称为。",
+      "sentenceDe": "wird genannt",
+      "sentenceZh": "被动态， 被称作，被称为。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p25",
+      "german": "fegen",
+      "zh": "吹卷，吹刮 (heftig wehen) Ein starker Wind fegte Stein- und Eislawinen in die Tiefe. 大风夹杂着岩崩和雪崩席卷而下。",
+      "sentenceDe": "fegen",
+      "sentenceZh": "吹卷，吹刮 (heftig wehen) Ein starker Wind fegte Stein- und Eislawinen in die Tiefe. 大风夹杂着岩崩和雪崩席卷而下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p26",
+      "german": "wehen",
+      "zh": "吹，刮",
+      "sentenceDe": "wehen",
+      "sentenceZh": "吹，刮",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p27",
+      "german": "Der Wind weht.",
+      "zh": "风在吹。",
+      "sentenceDe": "Der Wind weht.",
+      "sentenceZh": "风在吹。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p28",
+      "german": "hoch, die Höhe",
+      "zh": "反义词",
+      "sentenceDe": "hoch, die Höhe",
+      "sentenceZh": "反义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p29",
+      "german": "＝der Schnee ＋ der Staub",
+      "zh": "（笔记短语）",
+      "sentenceDe": "＝der Schnee ＋ der Staub",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p30",
+      "german": "herunter/kommen",
+      "zh": "下来",
+      "sentenceDe": "herunter/kommen",
+      "sentenceZh": "下来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p31",
+      "german": "kam herunter, ist heruntergekommen",
+      "zh": "动词变位",
+      "sentenceDe": "kam herunter, ist heruntergekommen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p32",
+      "german": "ober",
+      "zh": "上面的，上部的",
+      "sentenceDe": "ober",
+      "sentenceZh": "上面的，上部的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p33",
+      "german": "ober- + der Köper = der Oberköper",
+      "zh": "上半身",
+      "sentenceDe": "ober- + der Köper = der Oberköper",
+      "sentenceZh": "上半身",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p34",
+      "german": "unter- + der Köper = der Unterköper",
+      "zh": "下半身",
+      "sentenceDe": "unter- + der Köper = der Unterköper",
+      "sentenceZh": "下半身",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p35",
+      "german": "aus/rutschen",
+      "zh": "滑倒",
+      "sentenceDe": "aus/rutschen",
+      "sentenceZh": "滑倒",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p36",
+      "german": "rutschte aus, ist ausgerutscht",
+      "zh": "动词变位",
+      "sentenceDe": "rutschte aus, ist ausgerutscht",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p37",
+      "german": "Einen guten Rutsch ins neue Jahr!",
+      "zh": "新年快乐! (祝您顺利滑进新的一年。)",
+      "sentenceDe": "Einen guten Rutsch ins neue Jahr!",
+      "sentenceZh": "新年快乐! (祝您顺利滑进新的一年。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p38",
+      "german": "hinunter/rutschen",
+      "zh": "向下滑去 Dort rutschte ich aus und rutschte etwa 80 Meter über ein Schnee-Eisfeld hinunter. 就在那个地方我滑倒了，而且我向下滑行了约80米，一直滑过了一个冰原。",
+      "sentenceDe": "hinunter/rutschen",
+      "sentenceZh": "向下滑去 Dort rutschte ich aus und rutschte etwa 80 Meter über ein Schnee-Eisfeld hinunter. 就在那个地方我滑倒了，而且我向下滑行了约80米，一直滑过了一个冰原。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p39",
+      "german": "her",
+      "zh": "到说话人处",
+      "sentenceDe": "her",
+      "sentenceZh": "到说话人处",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p40",
+      "german": "hin",
+      "zh": "从说话人处出发",
+      "sentenceDe": "hin",
+      "sentenceZh": "从说话人处出发",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p41",
+      "german": "rutschte hinunter, ist hinuntergerutscht",
+      "zh": "动词变位",
+      "sentenceDe": "rutschte hinunter, ist hinuntergerutscht",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p42",
+      "german": "los/brechen",
+      "zh": "突然爆发",
+      "sentenceDe": "los/brechen",
+      "sentenceZh": "突然爆发",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p43",
+      "german": "los",
+      "zh": "开始，出发；losfahren 出发",
+      "sentenceDe": "los",
+      "sentenceZh": "开始，出发；losfahren 出发",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p44",
+      "german": "plötzlich und intensiv anfangen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "plötzlich und intensiv anfangen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p45",
+      "german": "brach los, ist losgebrochen",
+      "zh": "动词变位",
+      "sentenceDe": "brach los, ist losgebrochen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p46",
+      "german": "sich lösen",
+      "zh": "脱离，脱落",
+      "sentenceDe": "sich lösen",
+      "sentenceZh": "脱离，脱落",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p47",
+      "german": "herab/donnern",
+      "zh": "发出隆隆声滚落下来 Eine gewaltige Steinlawine löste sich irgendwo über uns und donnerte herab. 在我们的头顶爆发了巨大的岩崩，巨大的岩石轰隆隆地滚落下来。",
+      "sentenceDe": "herab/donnern",
+      "sentenceZh": "发出隆隆声滚落下来 Eine gewaltige Steinlawine löste sich irgendwo über uns und donnerte herab. 在我们的头顶爆发了巨大的岩崩，巨大的岩石轰隆隆地滚落下来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p48",
+      "german": "ein klein wenig",
+      "zh": "一点点，一些 Wir drei stehen ein klein wenig geschützt. 我们三个人站的地方算是有一点儿遮掩。",
+      "sentenceDe": "ein klein wenig",
+      "sentenceZh": "一点点，一些 Wir drei stehen ein klein wenig geschützt. 我们三个人站的地方算是有一点儿遮掩。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p49",
+      "german": "geschützt",
+      "zh": "受到保护的",
+      "sentenceDe": "geschützt",
+      "sentenceZh": "受到保护的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p50",
+      "german": "zu/brüllen",
+      "zh": "向 … 吼叫 Wir brüllen Ernst zu: \"Durchhalten! Du schaffst es!” 我们朝着 Ernst 大声地吼道：“坚持住！你可以的！”",
+      "sentenceDe": "zu/brüllen",
+      "sentenceZh": "向 … 吼叫 Wir brüllen Ernst zu: \"Durchhalten! Du schaffst es!” 我们朝着 Ernst 大声地吼道：“坚持住！你可以的！”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p51",
+      "german": "durch/halten",
+      "zh": "坚持到底",
+      "sentenceDe": "durch/halten",
+      "sentenceZh": "坚持到底",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p52",
+      "german": "Mein Gott!",
+      "zh": "我的天啊！Mein Gott, er ist in großer Gefahr! 哦天啊，他处于巨大的危险之中！",
+      "sentenceDe": "Mein Gott!",
+      "sentenceZh": "我的天啊！Mein Gott, er ist in großer Gefahr! 哦天啊，他处于巨大的危险之中！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p53",
+      "german": "in Gefahr sein",
+      "zh": "处于危险之中",
+      "sentenceDe": "in Gefahr sein",
+      "sentenceZh": "处于危险之中",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p54",
+      "german": "stinken",
+      "zh": "发出臭味；+nach 像某物的气味",
+      "sentenceDe": "stinken",
+      "sentenceZh": "发出臭味；+nach 像某物的气味",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p55",
+      "german": "riechen",
+      "zh": "闻；也可 +nach",
+      "sentenceDe": "riechen",
+      "sentenceZh": "闻；也可 +nach",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p56",
+      "german": "poltern (落地)",
+      "zh": "发出砰砰声 Ewig hören wir es poltern. 时间好像停滞了一样，我们听到无尽的岩石落地的砰砰声。",
+      "sentenceDe": "poltern (落地)",
+      "sentenceZh": "发出砰砰声 Ewig hören wir es poltern. 时间好像停滞了一样，我们听到无尽的岩石落地的砰砰声。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p57",
+      "german": "Es poltert.",
+      "zh": "发出砰砰声。",
+      "sentenceDe": "Es poltert.",
+      "sentenceZh": "发出砰砰声。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p58",
+      "german": "Wir hören ein Kind singen.",
+      "zh": "我们听到小孩在唱歌。",
+      "sentenceDe": "Wir hören ein Kind singen.",
+      "sentenceZh": "我们听到小孩在唱歌。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p59",
+      "german": "hören",
+      "zh": "直接加动作动词。",
+      "sentenceDe": "hören",
+      "sentenceZh": "直接加动作动词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p60",
+      "german": "zerschmettern",
+      "zh": "击碎；打垮 Ernst hätte eigentlich zerschmettert irgendwo liegen müssen. Ernst 本该被大石头击垮躺在某处。(还好一切未发生。)",
+      "sentenceDe": "zerschmettern",
+      "sentenceZh": "击碎；打垮 Ernst hätte eigentlich zerschmettert irgendwo liegen müssen. Ernst 本该被大石头击垮躺在某处。(还好一切未发生。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p61",
+      "german": "sichern",
+      "zh": "保护，使 … 安全 Das Sichern ist beim Bergsteigen sehr wichtig. 在登山时，安全保障工作非常重要。",
+      "sentenceDe": "sichern",
+      "sentenceZh": "保护，使 … 安全 Das Sichern ist beim Bergsteigen sehr wichtig. 在登山时，安全保障工作非常重要。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p62",
+      "german": "sicher adj.",
+      "zh": "安全的",
+      "sentenceDe": "sicher adj.",
+      "sentenceZh": "安全的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p63",
+      "german": "anstrengen",
+      "zh": "让 … 很辛苦，使 … 很劳累",
+      "sentenceDe": "anstrengen",
+      "sentenceZh": "让 … 很辛苦，使 … 很劳累",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p64",
+      "german": "Die Arbeit strengt mich an.",
+      "zh": "这个工作太累人了。",
+      "sentenceDe": "Die Arbeit strengt mich an.",
+      "sentenceZh": "这个工作太累人了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p65",
+      "german": "Die Arbeit ist anstrengend.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Arbeit ist anstrengend.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p66",
+      "german": "so gut es geht",
+      "zh": "尽可能地 Ich beruhige ihn, so gut es geht. 我尽可能地安抚他。",
+      "sentenceDe": "so gut es geht",
+      "sentenceZh": "尽可能地 Ich beruhige ihn, so gut es geht. 我尽可能地安抚他。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p67",
+      "german": "Alles ist vorbei.",
+      "zh": "一切都已经过去了。",
+      "sentenceDe": "Alles ist vorbei.",
+      "sentenceZh": "一切都已经过去了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-5-p68",
+      "german": "Vorbei ist vorbei.",
+      "zh": "过去的就让它过去吧。",
+      "sentenceDe": "Vorbei ist vorbei.",
+      "sentenceZh": "过去的就让它过去吧。",
+      "pos": "phrase"
+    }
+  ]
+}

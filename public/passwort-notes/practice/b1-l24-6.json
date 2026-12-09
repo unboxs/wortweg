@@ -1,0 +1,709 @@
+{
+  "lessonId": "b1-l24-6",
+  "unitId": "pd-b1-l24-6",
+  "items": [
+    {
+      "id": "pd-b1-l24-6-v1",
+      "german": "das Florett",
+      "zh": "花剑",
+      "sentenceDe": "das Florett",
+      "sentenceZh": "花剑",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v2",
+      "german": "das Damenflorett",
+      "zh": "女子花剑",
+      "sentenceDe": "das Damenflorett",
+      "sentenceZh": "女子花剑",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v3",
+      "german": "der Anzug",
+      "zh": "(男士) 西装；(成套的) 衣服",
+      "sentenceDe": "der Anzug",
+      "sentenceZh": "(男士) 西装；(成套的) 衣服",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v4",
+      "german": "der Schlafanzug",
+      "zh": "睡衣",
+      "sentenceDe": "der Schlafanzug",
+      "sentenceZh": "睡衣",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v5",
+      "german": "der Athlet",
+      "zh": "(受过专业训练的) 运动员",
+      "sentenceDe": "der Athlet",
+      "sentenceZh": "(受过专业训练的) 运动员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v6",
+      "german": "der Weitsprung",
+      "zh": "跳远",
+      "sentenceDe": "der Weitsprung",
+      "sentenceZh": "跳远",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v7",
+      "german": "der Hochspring",
+      "zh": "跳高",
+      "sentenceDe": "der Hochspring",
+      "sentenceZh": "跳高",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v8",
+      "german": "der Wassersprung",
+      "zh": "跳水",
+      "sentenceDe": "der Wassersprung",
+      "sentenceZh": "跳水",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v9",
+      "german": "die Hürde",
+      "zh": "障碍；栏",
+      "sentenceDe": "die Hürde",
+      "sentenceZh": "障碍；栏",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v10",
+      "german": "die Staffel",
+      "zh": "接力",
+      "sentenceDe": "die Staffel",
+      "sentenceZh": "接力",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v11",
+      "german": "der Sprint",
+      "zh": "短跑",
+      "sentenceDe": "der Sprint",
+      "sentenceZh": "短跑",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v12",
+      "german": "die Silbermedaille",
+      "zh": "获得银牌",
+      "sentenceDe": "die Silbermedaille",
+      "sentenceZh": "获得银牌",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v13",
+      "german": "die Goldmedaille",
+      "zh": "金牌",
+      "sentenceDe": "die Goldmedaille",
+      "sentenceZh": "金牌",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v14",
+      "german": "der Aufstieg",
+      "zh": "(运动，比赛的) 升级",
+      "sentenceDe": "der Aufstieg",
+      "sentenceZh": "(运动，比赛的) 升级",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-p1",
+      "german": "JUNIORENWELTCUP IM DAMENFLORETT AM 16./17.11. IN BOCHUM",
+      "zh": "11月16-17日在波鸿举办的女子青年花剑世界杯。",
+      "sentenceDe": "JUNIORENWELTCUP IM DAMENFLORETT AM 16./17.11. IN BOCHUM",
+      "sentenceZh": "11月16-17日在波鸿举办的女子青年花剑世界杯。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p2",
+      "german": "71 deutsche Fechterinnen beteiligten sich am Samstag an der Qualifikation für das Weltcupturnier.",
+      "zh": "71名德国女子击剑运动员参加了于周六举办的世界杯预选赛。",
+      "sentenceDe": "71 deutsche Fechterinnen beteiligten sich am Samstag an der Qualifikation für das Weltcupturnier.",
+      "sentenceZh": "71名德国女子击剑运动员参加了于周六举办的世界杯预选赛。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p3",
+      "german": "Die aus Japan stammende Kampfsportart wurde um 1880 von dem Pädagogen Jigoro Kano entwickelt. Die Kämpfer tragen einen weißen Anzug, dessen Jacke von einem Gürtel zusammengehalten wird. Die Farbe des Gürtels zeigt den Grad des Kämfpers an.",
+      "zh": "这项来自日本的竞技运动是由教育学家 Jigoro Kano 在1880年前后发展起来的。参加这项竞技的运动员会身着白色的服装，运动服装的外套是由一根腰带系在一起，而这根腰带的颜色正好可以表明运动员的等级。",
+      "sentenceDe": "Die aus Japan stammende Kampfsportart wurde um 1880 von dem Pädagogen Jigoro Kano entwickelt. Die Kämpfer tragen einen weißen Anzug, dessen Jacke von einem Gürtel zusammengehalten wird. Die Farbe des Gürtels zeigt den Grad des Kämfpers an.",
+      "sentenceZh": "这项来自日本的竞技运动是由教育学家 Jigoro Kano 在1880年前后发展起来的。参加这项竞技的运动员会身着白色的服装，运动服装的外套是由一根腰带系在一起，而这根腰带的颜色正好可以表明运动员的等级。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p4",
+      "german": "stammend",
+      "zh": "是第一分词",
+      "sentenceDe": "stammend",
+      "sentenceZh": "是第一分词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p5",
+      "german": "stammen … aus = kommen … aus",
+      "zh": "来自",
+      "sentenceDe": "stammen … aus = kommen … aus",
+      "sentenceZh": "来自",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p6",
+      "german": "Die Kampfsportart stammt aus Japan.",
+      "zh": "这项竞技运动来自于日本。",
+      "sentenceDe": "Die Kampfsportart stammt aus Japan.",
+      "sentenceZh": "这项竞技运动来自于日本。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p7",
+      "german": "um",
+      "zh": "+ 时间，表示时间前后，大约",
+      "sentenceDe": "um",
+      "sentenceZh": "+ 时间，表示时间前后，大约",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p8",
+      "german": "dessen",
+      "zh": "指代 Anzug",
+      "sentenceDe": "dessen",
+      "sentenceZh": "指代 Anzug",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p9",
+      "german": "Herausragend bei den Deutschen Jugendmeisterschaften war TuS-Athlet Sascha Krauel als dreifacher Deutscher Meister. TuS",
+      "zh": "运动员在 Sascha Krauel 在德国青年冠军赛中以优异的表现获得三个德国冠军。",
+      "sentenceDe": "Herausragend bei den Deutschen Jugendmeisterschaften war TuS-Athlet Sascha Krauel als dreifacher Deutscher Meister. TuS",
+      "sentenceZh": "运动员在 Sascha Krauel 在德国青年冠军赛中以优异的表现获得三个德国冠军。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p10",
+      "german": "dreifach",
+      "zh": "三倍",
+      "sentenceDe": "dreifach",
+      "sentenceZh": "三倍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p11",
+      "german": "Im Weitsprung mit 6,23m, 100m Hürden in 13,25 Sek. und mit der 4x100-m-Staffel mit Gregor Kaiser, Konstantin Geißler und Benno Schmidt in 47,03 Sek.",
+      "zh": "在跳远项目中以6.23的成绩获得冠军，百米栏13.25的成绩，4x100米与 Gregor Kaiser，Konstantin Geißler 以及 Benno Schmidt 共同获得的金牌，成绩47.03。",
+      "sentenceDe": "Im Weitsprung mit 6,23m, 100m Hürden in 13,25 Sek. und mit der 4x100-m-Staffel mit Gregor Kaiser, Konstantin Geißler und Benno Schmidt in 47,03 Sek.",
+      "sentenceZh": "在跳远项目中以6.23的成绩获得冠军，百米栏13.25的成绩，4x100米与 Gregor Kaiser，Konstantin Geißler 以及 Benno Schmidt 共同获得的金牌，成绩47.03。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p12",
+      "german": "Der Ausnahmeathlet aus Thüringen holte außerdem noch die Silbermedaille im Sprint über 100 Meter.",
+      "zh": "此外这位来自图灵根的特殊运动员，还在100米短跑项目中获得银牌。",
+      "sentenceDe": "Der Ausnahmeathlet aus Thüringen holte außerdem noch die Silbermedaille im Sprint über 100 Meter.",
+      "sentenceZh": "此外这位来自图灵根的特殊运动员，还在100米短跑项目中获得银牌。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p13",
+      "german": "Der Ringkampfsport im Jugend- und Männer-bereich hat in Jena eine lange Tradition.",
+      "zh": "摔跤这项运动不管是在青年组还是在男子组，在耶拿都有悠久的传统。",
+      "sentenceDe": "Der Ringkampfsport im Jugend- und Männer-bereich hat in Jena eine lange Tradition.",
+      "sentenceZh": "摔跤这项运动不管是在青年组还是在男子组，在耶拿都有悠久的传统。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p14",
+      "german": "eine lange Tradition haben",
+      "zh": "拥有悠久的传统",
+      "sentenceDe": "eine lange Tradition haben",
+      "sentenceZh": "拥有悠久的传统",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p15",
+      "german": "Durch die enge Zusammenarbeit mit dem Sportgymnasium konnten in den letzen Jahren hervorragende Leistungen bei nationalen und internationalen Wettkämpfen erbracht werden.",
+      "zh": "通过和体育高中的紧密合作在过去的几年里不管是国内还是国外的大赛都可以获得优异的成绩。",
+      "sentenceDe": "Durch die enge Zusammenarbeit mit dem Sportgymnasium konnten in den letzen Jahren hervorragende Leistungen bei nationalen und internationalen Wettkämpfen erbracht werden.",
+      "sentenceZh": "通过和体育高中的紧密合作在过去的几年里不管是国内还是国外的大赛都可以获得优异的成绩。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p16",
+      "german": "Leistungen erbringen",
+      "zh": "获得成绩",
+      "sentenceDe": "Leistungen erbringen",
+      "sentenceZh": "获得成绩",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p17",
+      "german": "Mit dem Aufstieg in die Zweite Bundesliga feierten die Basketballer des TuS Jena ihren bislang größten Erfolg.",
+      "zh": "在顺利升上德乙之后耶拿体育体操协会的篮球运动员们庆祝他们迄今为止的最好成绩。",
+      "sentenceDe": "Mit dem Aufstieg in die Zweite Bundesliga feierten die Basketballer des TuS Jena ihren bislang größten Erfolg.",
+      "sentenceZh": "在顺利升上德乙之后耶拿体育体操协会的篮球运动员们庆祝他们迄今为止的最好成绩。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p18",
+      "german": "den Erfolg feiern",
+      "zh": "庆祝成功",
+      "sentenceDe": "den Erfolg feiern",
+      "sentenceZh": "庆祝成功",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p19",
+      "german": "Der hohe Einsatz in der Organisation, im Management und die großzügige Unterstützung von Sponsoren trugen entscheidend zu diesem Erfolg bei.",
+      "zh": "组织管理上的巨大投入已经赞助商的大力支持都对这一成功做出了决定性的贡献。",
+      "sentenceDe": "Der hohe Einsatz in der Organisation, im Management und die großzügige Unterstützung von Sponsoren trugen entscheidend zu diesem Erfolg bei.",
+      "sentenceZh": "组织管理上的巨大投入已经赞助商的大力支持都对这一成功做出了决定性的贡献。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p20",
+      "german": "entscheidend",
+      "zh": "决定性的",
+      "sentenceDe": "entscheidend",
+      "sentenceZh": "决定性的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p21",
+      "german": "Es hat sich gelohnt!",
+      "zh": "这些都是值得的。",
+      "sentenceDe": "Es hat sich gelohnt!",
+      "sentenceZh": "这些都是值得的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p22",
+      "german": "etwas lohnt sich …",
+      "zh": "是值得的",
+      "sentenceDe": "etwas lohnt sich …",
+      "sentenceZh": "是值得的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p23",
+      "german": "Außer dem Training an den Geräten bieten wir ein reichhaltiges und abwechslungsreiches Kursangebot an.",
+      "zh": "除了器械训练我们还向大家提供种类繁多的各种课程。",
+      "sentenceDe": "Außer dem Training an den Geräten bieten wir ein reichhaltiges und abwechslungsreiches Kursangebot an.",
+      "sentenceZh": "除了器械训练我们还向大家提供种类繁多的各种课程。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p24",
+      "german": "außer",
+      "zh": "除 … 以外",
+      "sentenceDe": "außer",
+      "sentenceZh": "除 … 以外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p25",
+      "german": "reichhaltig, abwechslungsreich",
+      "zh": "种类繁多",
+      "sentenceDe": "reichhaltig, abwechslungsreich",
+      "sentenceZh": "种类繁多",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p26",
+      "german": "In unserem neu eröffneten Kursraum (120 m2) könnt ihr euch bei den Kursen Thai Bo, Aerobic und Spinning fit halten oder machen und bei BBP (Bauch/Beine/Po) die eben genannten Körperpartien kräftigen und straffen.",
+      "zh": "在我们最新开设的面积达到120平米的健身教室，大家可以通过各种课程来保持健康或者获得健康；泰拳，踏板操，有氧运动，动感单车。",
+      "sentenceDe": "In unserem neu eröffneten Kursraum (120 m2) könnt ihr euch bei den Kursen Thai Bo, Aerobic und Spinning fit halten oder machen und bei BBP (Bauch/Beine/Po) die eben genannten Körperpartien kräftigen und straffen.",
+      "sentenceZh": "在我们最新开设的面积达到120平米的健身教室，大家可以通过各种课程来保持健康或者获得健康；泰拳，踏板操，有氧运动，动感单车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p27",
+      "german": "eröffnet",
+      "zh": "是第二分词",
+      "sentenceDe": "eröffnet",
+      "sentenceZh": "是第二分词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p28",
+      "german": "sich fit halten",
+      "zh": "保持健康",
+      "sentenceDe": "sich fit halten",
+      "sentenceZh": "保持健康",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p29",
+      "german": "kräftigen",
+      "zh": "使 … 有力",
+      "sentenceDe": "kräftigen",
+      "sentenceZh": "使 … 有力",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p30",
+      "german": "straffen",
+      "zh": "使 … 紧致",
+      "sentenceDe": "straffen",
+      "sentenceZh": "使 … 紧致",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p31",
+      "german": "Nähere Infos gibt’s bei unserem Fitnessteam unter der Telefon-Nr.",
+      "zh": "0 36 41/38 20 18. 若想获得进一步的信息可以拨打0 36 41/38 20 18向我们的健身团队咨询。",
+      "sentenceDe": "Nähere Infos gibt’s bei unserem Fitnessteam unter der Telefon-Nr.",
+      "sentenceZh": "0 36 41/38 20 18. 若想获得进一步的信息可以拨打0 36 41/38 20 18向我们的健身团队咨询。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p32",
+      "german": "nähere Infos",
+      "zh": "进一步信息",
+      "sentenceDe": "nähere Infos",
+      "sentenceZh": "进一步信息",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p33",
+      "german": "unter",
+      "zh": "+ 电话号码",
+      "sentenceDe": "unter",
+      "sentenceZh": "+ 电话号码",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p34",
+      "german": "Unter dieser Telefonnummer bin ich immer erreichbar.",
+      "zh": "拨打这个号码就能联系上我。",
+      "sentenceDe": "Unter dieser Telefonnummer bin ich immer erreichbar.",
+      "sentenceZh": "拨打这个号码就能联系上我。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p35",
+      "german": "Stefan sieht Fußballspiel öfter im Stadion als im Fernsehen. Stefan",
+      "zh": "在现场观看比赛比看电视比赛要频繁。",
+      "sentenceDe": "Stefan sieht Fußballspiel öfter im Stadion als im Fernsehen. Stefan",
+      "sentenceZh": "在现场观看比赛比看电视比赛要频繁。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p36",
+      "german": "im Stadion",
+      "zh": "在体育馆",
+      "sentenceDe": "im Stadion",
+      "sentenceZh": "在体育馆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p37",
+      "german": "Die meisten Fußballspiele guck ich mir aber eigentlich im Fernsehen an.",
+      "zh": "大多数的比赛我都是通过电视机观看的。",
+      "sentenceDe": "Die meisten Fußballspiele guck ich mir aber eigentlich im Fernsehen an.",
+      "sentenceZh": "大多数的比赛我都是通过电视机观看的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p38",
+      "german": "sich etwas ansehen",
+      "zh": "观看",
+      "sentenceDe": "sich etwas ansehen",
+      "sentenceZh": "观看",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p39",
+      "german": "Er ärgert sich über Sportler, die Doping nehmen.",
+      "zh": "他非常恼火那些用兴奋剂的运动员。",
+      "sentenceDe": "Er ärgert sich über Sportler, die Doping nehmen.",
+      "sentenceZh": "他非常恼火那些用兴奋剂的运动员。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p40",
+      "german": "Ich empfehle jedem, Mitglied in einem Sportclub zu werden, die einfachste Möglichkeit Freundschaften zu schließen.",
+      "zh": "我推荐每个人都去参加体育协会，都成为体育协会的成员。因为参加体育协会是建立友谊最便捷的途径。",
+      "sentenceDe": "Ich empfehle jedem, Mitglied in einem Sportclub zu werden, die einfachste Möglichkeit Freundschaften zu schließen.",
+      "sentenceZh": "我推荐每个人都去参加体育协会，都成为体育协会的成员。因为参加体育协会是建立友谊最便捷的途径。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p41",
+      "german": "Freundschaft schließen",
+      "zh": "建立友谊",
+      "sentenceDe": "Freundschaft schließen",
+      "sentenceZh": "建立友谊",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-v15",
+      "german": "Benzin tanken",
+      "zh": "加油",
+      "sentenceDe": "Benzin tanken",
+      "sentenceZh": "加油"
+    },
+    {
+      "id": "pd-b1-l24-6-v16",
+      "german": "der Trainer",
+      "zh": "教练",
+      "sentenceDe": "der Trainer",
+      "sentenceZh": "教练",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-v17",
+      "german": "das Training",
+      "zh": "训练",
+      "sentenceDe": "das Training",
+      "sentenceZh": "训练",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-6-p42",
+      "german": "tanken",
+      "zh": "加油 Er lässt sein Auto voll tanken. 他让人把他的车加满油。",
+      "sentenceDe": "tanken",
+      "sentenceZh": "加油 Er lässt sein Auto voll tanken. 他让人把他的车加满油。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p43",
+      "german": "steigen",
+      "zh": "上 (车) Ich habe die Männer in ihre Wagen steigen sehen. 我看见那些先生都上了他们各自的车。",
+      "sentenceDe": "steigen",
+      "sentenceZh": "上 (车) Ich habe die Männer in ihre Wagen steigen sehen. 我看见那些先生都上了他们各自的车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p44",
+      "german": "in einen Wagen/auf ein Fahrrad steigen",
+      "zh": "上车/上自行车",
+      "sentenceDe": "in einen Wagen/auf ein Fahrrad steigen",
+      "sentenceZh": "上车/上自行车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p45",
+      "german": "Wir gehen am Nachmittag schwimmen.",
+      "zh": "我们下午去游泳。",
+      "sentenceDe": "Wir gehen am Nachmittag schwimmen.",
+      "sentenceZh": "我们下午去游泳。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p46",
+      "german": "Wann kommst du essen?",
+      "zh": "你什么时候来吃饭？",
+      "sentenceDe": "Wann kommst du essen?",
+      "sentenceZh": "你什么时候来吃饭？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p47",
+      "german": "Die Mutter fährt einkaufen.",
+      "zh": "妈妈开车去买东西了。",
+      "sentenceDe": "Die Mutter fährt einkaufen.",
+      "sentenceZh": "妈妈开车去买东西了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p48",
+      "german": "Ein Spieler bleibt im Tor stehen.",
+      "zh": "一个球员保持站在球门里。",
+      "sentenceDe": "Ein Spieler bleibt im Tor stehen.",
+      "sentenceZh": "一个球员保持站在球门里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p49",
+      "german": "Wir gehen am Nachmittag schwimmen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir gehen am Nachmittag schwimmen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p50",
+      "german": "Wann kommst du essen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wann kommst du essen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p51",
+      "german": "Die Mutter fährt einkaufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Mutter fährt einkaufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p52",
+      "german": "Ein Spieler bleibt im Tor stehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ein Spieler bleibt im Tor stehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p53",
+      "german": "Ich lerne Auto fahren.",
+      "zh": "我学开车。",
+      "sentenceDe": "Ich lerne Auto fahren.",
+      "sentenceZh": "我学开车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p54",
+      "german": "Meine Mutter lehrt mich Deutsch sprechen.",
+      "zh": "我妈妈教我说德语。",
+      "sentenceDe": "Meine Mutter lehrt mich Deutsch sprechen.",
+      "sentenceZh": "我妈妈教我说德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p55",
+      "german": "mich",
+      "zh": "既是 lehren 的宾语又是 Deutsch sprechen 的逻辑主语。",
+      "sentenceDe": "mich",
+      "sentenceZh": "既是 lehren 的宾语又是 Deutsch sprechen 的逻辑主语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p56",
+      "german": "Ich lerne Auto fahren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich lerne Auto fahren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p57",
+      "german": "Meine Mutter lehrt mich Deutsch sprechen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine Mutter lehrt mich Deutsch sprechen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p58",
+      "german": "Ich helfe meiner Mutter kochen.",
+      "zh": "我帮妈妈做饭。",
+      "sentenceDe": "Ich helfe meiner Mutter kochen.",
+      "sentenceZh": "我帮妈妈做饭。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p59",
+      "german": "meiner Mutter",
+      "zh": "既是 helfen 的宾语，又是 kochen 的逻辑主语。",
+      "sentenceDe": "meiner Mutter",
+      "sentenceZh": "既是 helfen 的宾语，又是 kochen 的逻辑主语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p60",
+      "german": "Ich helfe meiner Mutter kochen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich helfe meiner Mutter kochen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p61",
+      "german": "Ich sehe eine Studentin tanzen.",
+      "zh": "我看见一个女生跳舞。",
+      "sentenceDe": "Ich sehe eine Studentin tanzen.",
+      "sentenceZh": "我看见一个女生跳舞。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p62",
+      "german": "Studentin",
+      "zh": "既是 sehen 的宾语又是 tanzen 的逻辑主语。",
+      "sentenceDe": "Studentin",
+      "sentenceZh": "既是 sehen 的宾语又是 tanzen 的逻辑主语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p63",
+      "german": "Wir hören ein Kind weinen.",
+      "zh": "我们听见一个孩子在哭。",
+      "sentenceDe": "Wir hören ein Kind weinen.",
+      "sentenceZh": "我们听见一个孩子在哭。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p64",
+      "german": "Kind",
+      "zh": "既是 hören 的宾语又是 weinen 的逻辑主语。",
+      "sentenceDe": "Kind",
+      "sentenceZh": "既是 hören 的宾语又是 weinen 的逻辑主语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p65",
+      "german": "Ich sehe eine Studentin tanzen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich sehe eine Studentin tanzen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p66",
+      "german": "Wir hören ein Kind weinen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir hören ein Kind weinen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p67",
+      "german": "sehen",
+      "zh": "和 hören 支配动词原形时的完成时且在从句中",
+      "sentenceDe": "sehen",
+      "sentenceZh": "和 hören 支配动词原形时的完成时且在从句中",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p68",
+      "german": "Ich habe eine Studentin tanzen sehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe eine Studentin tanzen sehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p69",
+      "german": "Wir haben ein Kind weinen hören.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir haben ein Kind weinen hören.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p70",
+      "german": "Die Lehrerin lässt uns den Text übersetzen.",
+      "zh": "老师让我们翻译这篇课文。",
+      "sentenceDe": "Die Lehrerin lässt uns den Text übersetzen.",
+      "sentenceZh": "老师让我们翻译这篇课文。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-6-p71",
+      "german": "Meine Mutter lässt mich am Abend ausgehen.",
+      "zh": "妈妈允许我晚上出去玩。",
+      "sentenceDe": "Meine Mutter lässt mich am Abend ausgehen.",
+      "sentenceZh": "妈妈允许我晚上出去玩。",
+      "pos": "phrase"
+    }
+  ]
+}

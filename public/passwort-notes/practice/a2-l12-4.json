@@ -1,0 +1,421 @@
+{
+  "lessonId": "a2-l12-4",
+  "unitId": "pd-a2-l12-4",
+  "items": [
+    {
+      "id": "pd-a2-l12-4-v1",
+      "german": "die Heimat",
+      "zh": "故乡，家乡",
+      "sentenceDe": "die Heimat",
+      "sentenceZh": "故乡，家乡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-4-v2",
+      "german": "die Heimatstadt",
+      "zh": "家乡 (城市)",
+      "sentenceDe": "die Heimatstadt",
+      "sentenceZh": "家乡 (城市)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-4-v3",
+      "german": "das Heimatland",
+      "zh": "家乡 (国家)",
+      "sentenceDe": "das Heimatland",
+      "sentenceZh": "家乡 (国家)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-4-v4",
+      "german": "die Rente",
+      "zh": "退休金",
+      "sentenceDe": "die Rente",
+      "sentenceZh": "退休金",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-4-v5",
+      "german": "der Rechtsanwalt",
+      "zh": "律师",
+      "sentenceDe": "der Rechtsanwalt",
+      "sentenceZh": "律师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-4-v6",
+      "german": "die Rechtsanwältin",
+      "zh": "女律师",
+      "sentenceDe": "die Rechtsanwältin",
+      "sentenceZh": "女律师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-4-v7",
+      "german": "eröffnen",
+      "zh": "开，开办 1990",
+      "sentenceDe": "eröffnen",
+      "sentenceZh": "开，开办 1990",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l12-4-v8",
+      "german": "Urlaub haben",
+      "zh": "度假，休假",
+      "sentenceDe": "Urlaub haben",
+      "sentenceZh": "度假，休假"
+    },
+    {
+      "id": "pd-a2-l12-4-p1",
+      "german": "auf der ganzen Welt",
+      "zh": "全世界 Manche Feste gibt es auf der ganzen Welt. 一些节日全世界都有。",
+      "sentenceDe": "auf der ganzen Welt",
+      "sentenceZh": "全世界 Manche Feste gibt es auf der ganzen Welt. 一些节日全世界都有。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p2",
+      "german": "Shanghai ist meine Heimatstadt und China ist mein Heimatland.",
+      "zh": "上海是我的家乡，中国是我的故乡 (祖国)。",
+      "sentenceDe": "Shanghai ist meine Heimatstadt und China ist mein Heimatland.",
+      "sentenceZh": "上海是我的家乡，中国是我的故乡 (祖国)。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p3",
+      "german": "es läuft",
+      "zh": "进行，进展 Ich bin zufrieden, es läuft ganz gut. 我非常满意，一切运作的都非常好。(口语)",
+      "sentenceDe": "es läuft",
+      "sentenceZh": "进行，进展 Ich bin zufrieden, es läuft ganz gut. 我非常满意，一切运作的都非常好。(口语)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p4",
+      "german": "in Rente gehen",
+      "zh": "退休",
+      "sentenceDe": "in Rente gehen",
+      "sentenceZh": "退休",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p5",
+      "german": "Mein Vater geht bald in Rente.",
+      "zh": "我爸爸马上就要退休了。",
+      "sentenceDe": "Mein Vater geht bald in Rente.",
+      "sentenceZh": "我爸爸马上就要退休了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p6",
+      "german": "in Rente sein",
+      "zh": "退休 (状态)",
+      "sentenceDe": "in Rente sein",
+      "sentenceZh": "退休 (状态)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p7",
+      "german": "Mein Vater ist schon seit 2 Jahren in Rente.",
+      "zh": "我的父亲已经退休两年了。",
+      "sentenceDe": "Mein Vater ist schon seit 2 Jahren in Rente.",
+      "sentenceZh": "我的父亲已经退休两年了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p8",
+      "german": "Ich habe eine Arbeit als Rechtsanwältin gefunden.",
+      "zh": "我在这里找到了一个女律师的工作。",
+      "sentenceDe": "Ich habe eine Arbeit als Rechtsanwältin gefunden.",
+      "sentenceZh": "我在这里找到了一个女律师的工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p9",
+      "german": "eröffnen = auf/machen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "eröffnen = auf/machen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p10",
+      "german": "sich freuen",
+      "zh": "感到高兴，愉快 Ich freue mich immer, wenn ich in die Türkei fahre. 当我去土耳其的时候，我总是非常的高兴愉快。",
+      "sentenceDe": "sich freuen",
+      "sentenceZh": "感到高兴，愉快 Ich freue mich immer, wenn ich in die Türkei fahre. 当我去土耳其的时候，我总是非常的高兴愉快。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p11",
+      "german": "ganz",
+      "zh": "十分地 Ich will wieder ganz in meinem Land zurückgehen. 我十分想再次回到我的故乡。",
+      "sentenceDe": "ganz",
+      "sentenceZh": "十分地 Ich will wieder ganz in meinem Land zurückgehen. 我十分想再次回到我的故乡。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p12",
+      "german": "aus der ganzen Welt",
+      "zh": "来自全世界",
+      "sentenceDe": "aus der ganzen Welt",
+      "sentenceZh": "来自全世界",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p13",
+      "german": "Da kommen Menschen aus der ganzen Welt.",
+      "zh": "那个时候人们就会从世界各地过来。",
+      "sentenceDe": "Da kommen Menschen aus der ganzen Welt.",
+      "sentenceZh": "那个时候人们就会从世界各地过来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p14",
+      "german": "aus ganz China",
+      "zh": "来自全中国",
+      "sentenceDe": "aus ganz China",
+      "sentenceZh": "来自全中国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p15",
+      "german": "Die Schüler hier kommen aus ganz China.",
+      "zh": "这里的学生来自全中国。",
+      "sentenceDe": "Die Schüler hier kommen aus ganz China.",
+      "sentenceZh": "这里的学生来自全中国。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-v9",
+      "german": "der Korrespondent",
+      "zh": "记者",
+      "sentenceDe": "der Korrespondent",
+      "sentenceZh": "记者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-4-p16",
+      "german": "Hören Sie nun unseren Korrespondenten Rainer Leyenfels direkt vom Karneval der Kulturen in Berlin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hören Sie nun unseren Korrespondenten Rainer Leyenfels direkt vom Karneval der Kulturen in Berlin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p17",
+      "german": "Korrespondent",
+      "zh": "> 阳性弱变化 (第四格加 en)",
+      "sentenceDe": "Korrespondent",
+      "sentenceZh": "> 阳性弱变化 (第四格加 en)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p18",
+      "german": "Ja, meine Damen und Herren, die Welt tanzt wieder auf den Straßen Kreuzbergs.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, meine Damen und Herren, die Welt tanzt wieder auf den Straßen Kreuzbergs.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p19",
+      "german": "meine Damen und Herren",
+      "zh": "我的女士们，先生们",
+      "sentenceDe": "meine Damen und Herren",
+      "sentenceZh": "我的女士们，先生们",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p20",
+      "german": "Ein Fest der Superlative. 113 Gruppen aus 70 Ländern ziehen an diesem Wochenende an Tausenden von Zuschauern vobei, mehr als 4000 Menschen sind es- in einer langen Karawane.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ein Fest der Superlative. 113 Gruppen aus 70 Ländern ziehen an diesem Wochenende an Tausenden von Zuschauern vobei, mehr als 4000 Menschen sind es- in einer langen Karawane.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p21",
+      "german": "anziehen vt.",
+      "zh": "吸引",
+      "sentenceDe": "anziehen vt.",
+      "sentenceZh": "吸引",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p22",
+      "german": "Die Ausstellung zieht viele Besucher an.",
+      "zh": "这个展览会吸引力非常多的观众。",
+      "sentenceDe": "Die Ausstellung zieht viele Besucher an.",
+      "sentenceZh": "这个展览会吸引力非常多的观众。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p23",
+      "german": "So kennen die Berliner ihn nun schon seit Jahren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "So kennen die Berliner ihn nun schon seit Jahren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p24",
+      "german": "ihn = der Karneval der Kulturen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ihn = der Karneval der Kulturen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p25",
+      "german": "seit Jahren",
+      "zh": "很多年以来",
+      "sentenceDe": "seit Jahren",
+      "sentenceZh": "很多年以来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p26",
+      "german": "Seit 1996 feiert man hier das größte, fröhlichste und lauteste Multi-Kulti-Fest Berlins.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Seit 1996 feiert man hier das größte, fröhlichste und lauteste Multi-Kulti-Fest Berlins.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p27",
+      "german": "Kulti = kulturell",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kulti = kulturell",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p28",
+      "german": "das Multi-Kulti-Fest = das multikulturelle Fest",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Multi-Kulti-Fest = das multikulturelle Fest",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p29",
+      "german": "größt, fröhlichst, lautest",
+      "zh": "> 最高级",
+      "sentenceDe": "größt, fröhlichst, lautest",
+      "sentenceZh": "> 最高级",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p30",
+      "german": "ganz einfach übrigens: mit Musik, Masken, Kostümen und Tanz.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ganz einfach übrigens: mit Musik, Masken, Kostümen und Tanz.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p31",
+      "german": "übrigens",
+      "zh": "顺便提一句",
+      "sentenceDe": "übrigens",
+      "sentenceZh": "顺便提一句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p32",
+      "german": "Ja, im Moment bin ich wirklich zufrieden, es läuft ganz gut.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, im Moment bin ich wirklich zufrieden, es läuft ganz gut.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p33",
+      "german": "im Moment = momentan, zurzeit",
+      "zh": "当前，眼下",
+      "sentenceDe": "im Moment = momentan, zurzeit",
+      "sentenceZh": "当前，眼下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p34",
+      "german": "Ja, momentan bin ich wirklich zufrieden, es läuft ganz gut.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, momentan bin ich wirklich zufrieden, es läuft ganz gut.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p35",
+      "german": "Ja, zurzeit bin ich wirklich zufrieden, es läuft ganz gut.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, zurzeit bin ich wirklich zufrieden, es läuft ganz gut.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p36",
+      "german": "Ruf mich an, wenn du Zeit hast.",
+      "zh": "如果你有时间的话，就给我打电话。",
+      "sentenceDe": "Ruf mich an, wenn du Zeit hast.",
+      "sentenceZh": "如果你有时间的话，就给我打电话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p37",
+      "german": "Ich gehe ins Bett, wenn ich müde bin.",
+      "zh": "我感觉累的时候，我就上床睡觉。",
+      "sentenceDe": "Ich gehe ins Bett, wenn ich müde bin.",
+      "sentenceZh": "我感觉累的时候，我就上床睡觉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p38",
+      "german": "Wenn ich müde bin, gehe ich ins Bett.",
+      "zh": "(当 wenn 从句放在句首)",
+      "sentenceDe": "Wenn ich müde bin, gehe ich ins Bett.",
+      "sentenceZh": "(当 wenn 从句放在句首)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p39",
+      "german": "wenn",
+      "zh": "省略之后，从句部分只能放在句首",
+      "sentenceDe": "wenn",
+      "sentenceZh": "省略之后，从句部分只能放在句首",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p40",
+      "german": "frei/haben",
+      "zh": "休息",
+      "sentenceDe": "frei/haben",
+      "sentenceZh": "休息",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p41",
+      "german": "Ich habe frei.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe frei.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p42",
+      "german": "Wenn ich freihabe, mache ich Sport.",
+      "zh": "当我休息时，我就运动。",
+      "sentenceDe": "Wenn ich freihabe, mache ich Sport.",
+      "sentenceZh": "当我休息时，我就运动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-4-p43",
+      "german": "Jedesmal wenn es an der Tür läutete, erschrak er furchtbar.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jedesmal wenn es an der Tür läutete, erschrak er furchtbar.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

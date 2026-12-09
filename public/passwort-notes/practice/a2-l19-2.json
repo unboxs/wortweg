@@ -1,0 +1,406 @@
+{
+  "lessonId": "a2-l19-2",
+  "unitId": "pd-a2-l19-2",
+  "items": [
+    {
+      "id": "pd-a2-l19-2-v1",
+      "german": "die Entstehungsgeschiechte",
+      "zh": "产生史，动词",
+      "sentenceDe": "die Entstehungsgeschiechte",
+      "sentenceZh": "产生史，动词",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-2-v2",
+      "german": "der Stall",
+      "zh": "圈，厩",
+      "sentenceDe": "der Stall",
+      "sentenceZh": "圈，厩",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-2-v3",
+      "german": "der Hügel",
+      "zh": "小山，丘陵",
+      "sentenceDe": "der Hügel",
+      "sentenceZh": "小山，丘陵",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-2-v4",
+      "german": "der Bürgermeister",
+      "zh": "乡长",
+      "sentenceDe": "der Bürgermeister",
+      "sentenceZh": "乡长",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-2-v5",
+      "german": "der Kiosk",
+      "zh": "报刊亭，售货亭",
+      "sentenceDe": "der Kiosk",
+      "sentenceZh": "报刊亭，售货亭",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-2-v6",
+      "german": "die Kehrseite",
+      "zh": "背面，阴暗面",
+      "sentenceDe": "die Kehrseite",
+      "sentenceZh": "背面，阴暗面",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-2-v7",
+      "german": "die Bedingung",
+      "zh": "条件",
+      "sentenceDe": "die Bedingung",
+      "sentenceZh": "条件",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-2-v8",
+      "german": "die Bedingungen",
+      "zh": "满足条件",
+      "sentenceDe": "die Bedingungen",
+      "sentenceZh": "满足条件",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-2-v9",
+      "german": "der Fremdenverkehr",
+      "zh": "旅游业",
+      "sentenceDe": "der Fremdenverkehr",
+      "sentenceZh": "旅游业",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-2-p1",
+      "german": "Ihre Enstehungsgeschichte ist dramatisch. In den großen Strumfluten (besonders 1362 und 1634) wurden die Inseln von Festland abgerissen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ihre Enstehungsgeschichte ist dramatisch. In den großen Strumfluten (besonders 1362 und 1634) wurden die Inseln von Festland abgerissen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p2",
+      "german": "dramatisch",
+      "zh": "戏剧的，剧本的；戏剧性的",
+      "sentenceDe": "dramatisch",
+      "sentenceZh": "戏剧的，剧本的；戏剧性的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p3",
+      "german": "dramatische Werke von Schiller",
+      "zh": "席勒的戏剧作品",
+      "sentenceDe": "dramatische Werke von Schiller",
+      "sentenceZh": "席勒的戏剧作品",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p4",
+      "german": "Im Jahr 1886 entstand das erste Auto.",
+      "zh": "1886年第一辆汽车产生了。",
+      "sentenceDe": "Im Jahr 1886 entstand das erste Auto.",
+      "sentenceZh": "1886年第一辆汽车产生了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p5",
+      "german": "Auf den Halligen kämpfen die Menschen bis heute gegen das Meer, denn die stürmische Nordsee überflutet im Winterhalbjahr bis zu vierzig Mal diese winzigen Inseln.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Auf den Halligen kämpfen die Menschen bis heute gegen das Meer, denn die stürmische Nordsee überflutet im Winterhalbjahr bis zu vierzig Mal diese winzigen Inseln.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p6",
+      "german": "gegen etwas (A) kämpfen",
+      "zh": "与某物抗争",
+      "sentenceDe": "gegen etwas (A) kämpfen",
+      "sentenceZh": "与某物抗争",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p7",
+      "german": "gegen den Hunger kämpfen",
+      "zh": "每天和饥饿抗争",
+      "sentenceDe": "gegen den Hunger kämpfen",
+      "sentenceZh": "每天和饥饿抗争",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p8",
+      "german": "stürmisch",
+      "zh": "有风暴的 -> der Sturm",
+      "sentenceDe": "stürmisch",
+      "sentenceZh": "有风暴的 -> der Sturm",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p9",
+      "german": "bis zu",
+      "zh": "+ 数字: 给出范围，数字是上限",
+      "sentenceDe": "bis zu",
+      "sentenceZh": "+ 数字: 给出范围，数字是上限",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p10",
+      "german": "bis zu 50 Mal Schläge",
+      "zh": "打五十下",
+      "sentenceDe": "bis zu 50 Mal Schläge",
+      "sentenceZh": "打五十下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p11",
+      "german": "überfluten",
+      "zh": "流出来，溢出来，泛滥",
+      "sentenceDe": "überfluten",
+      "sentenceZh": "流出来，溢出来，泛滥",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p12",
+      "german": "Deshalb stehen die Häuser und die Ställe für die Tiere auf künstlichen Hügeln, den so genannten Warften.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Deshalb stehen die Häuser und die Ställe für die Tiere auf künstlichen Hügeln, den so genannten Warften.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p13",
+      "german": "Auf der 278 Hektar großen Insel gibt es einen Bürgermeister, eine Schule und eine Kirche.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Auf der 278 Hektar großen Insel gibt es einen Bürgermeister, eine Schule und eine Kirche.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p14",
+      "german": "die 278 Hektar großen Insel",
+      "zh": "278公顷的小岛",
+      "sentenceDe": "die 278 Hektar großen Insel",
+      "sentenceZh": "278公顷的小岛",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p15",
+      "german": "ein 8 848 Meter Hoch Berg",
+      "zh": "一座高达8848米的山",
+      "sentenceDe": "ein 8 848 Meter Hoch Berg",
+      "sentenceZh": "一座高达8848米的山",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p16",
+      "german": "ein 440 000 Quadratmeter großer Platz",
+      "zh": "一个44万平方米大的广场",
+      "sentenceDe": "ein 440 000 Quadratmeter großer Platz",
+      "sentenceZh": "一个44万平方米大的广场",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p17",
+      "german": "Auf der “Knudswarft” stehen vier Bauernhöft, außerdem gibt es eine Poststelle, einen Kiosk und Gästezimmer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Auf der “Knudswarft” stehen vier Bauernhöft, außerdem gibt es eine Poststelle, einen Kiosk und Gästezimmer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p18",
+      "german": "Lebensmittel müssen die Inselbewohner beim Kaufmann auf dem Festland bestellen, der die Bestellungen mit dem Postschiff auf die Hallig liefert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Lebensmittel müssen die Inselbewohner beim Kaufmann auf dem Festland bestellen, der die Bestellungen mit dem Postschiff auf die Hallig liefert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p19",
+      "german": "bestellen",
+      "zh": "订购；点菜",
+      "sentenceDe": "bestellen",
+      "sentenceZh": "订购；点菜",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p20",
+      "german": "liefern",
+      "zh": "运送",
+      "sentenceDe": "liefern",
+      "sentenceZh": "运送",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p21",
+      "german": "In diesem Gebäude übernachtete 1825 der dänische König Friedrich VI., als ein Sturm ihn an der Weiterfahrt hinderte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In diesem Gebäude übernachtete 1825 der dänische König Friedrich VI., als ein Sturm ihn an der Weiterfahrt hinderte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p22",
+      "german": "übernachten",
+      "zh": "过夜，留宿",
+      "sentenceDe": "übernachten",
+      "sentenceZh": "过夜，留宿",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p23",
+      "german": "Gestern habe ich im Hotel übernachtet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Gestern habe ich im Hotel übernachtet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p24",
+      "german": "jn. an etwas (D) hindern",
+      "zh": "阻碍某人做某事",
+      "sentenceDe": "jn. an etwas (D) hindern",
+      "sentenceZh": "阻碍某人做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p25",
+      "german": "Der Lehrer hindert ihn am Weiterlesen.",
+      "zh": "老师阻止他继续读下去。",
+      "sentenceDe": "Der Lehrer hindert ihn am Weiterlesen.",
+      "sentenceZh": "老师阻止他继续读下去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p26",
+      "german": "Heute sind die Gäste von außerhalb wichtiger denn je für Hooge, die Landwirtschaft spielt nur noch eine Nebenrolle.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Heute sind die Gäste von außerhalb wichtiger denn je für Hooge, die Landwirtschaft spielt nur noch eine Nebenrolle.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p27",
+      "german": "von außerhalb",
+      "zh": "来自外面的",
+      "sentenceDe": "von außerhalb",
+      "sentenceZh": "来自外面的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p28",
+      "german": "Diesmal ist die Prüfung leichter denn je.",
+      "zh": "这次的考试比之前简单。",
+      "sentenceDe": "Diesmal ist die Prüfung leichter denn je.",
+      "sentenceZh": "这次的考试比之前简单。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p29",
+      "german": "eine Rolle spielen",
+      "zh": "占有一席之地，重要的",
+      "sentenceDe": "eine Rolle spielen",
+      "sentenceZh": "占有一席之地，重要的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p30",
+      "german": "Nebenrolle",
+      "zh": "次要的角色",
+      "sentenceDe": "Nebenrolle",
+      "sentenceZh": "次要的角色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p31",
+      "german": "wichtige/bedeutende Rolle spielen",
+      "zh": "占有重要的地位",
+      "sentenceDe": "wichtige/bedeutende Rolle spielen",
+      "sentenceZh": "占有重要的地位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p32",
+      "german": "kleine/unbedeutende Rolle spielen",
+      "zh": "起的作用微乎其微",
+      "sentenceDe": "kleine/unbedeutende Rolle spielen",
+      "sentenceZh": "起的作用微乎其微",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p33",
+      "german": "Besucher können sich hier den Wind um die Nase wehen und sich wunderbar erholen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Besucher können sich hier den Wind um die Nase wehen und sich wunderbar erholen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p34",
+      "german": "sich den Wind um die Nase wehen",
+      "zh": "感受不同的风俗",
+      "sentenceDe": "sich den Wind um die Nase wehen",
+      "sentenceZh": "感受不同的风俗",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p35",
+      "german": "Die Kehrseite des Lebens auf der kleinen Nordseeinsel: Die Bedingungen für Landwirtschaft sind hier ungünstig, vom Fremdenverkehr kann man nur in der kurzen Feriensaison leben und die Einwohnerzahlen gehen zurück.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Kehrseite des Lebens auf der kleinen Nordseeinsel: Die Bedingungen für Landwirtschaft sind hier ungünstig, vom Fremdenverkehr kann man nur in der kurzen Feriensaison leben und die Einwohnerzahlen gehen zurück.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p36",
+      "german": "Wie lauten die Bedingungen?",
+      "zh": "你们的条件是什么？",
+      "sentenceDe": "Wie lauten die Bedingungen?",
+      "sentenceZh": "你们的条件是什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p37",
+      "german": "Wir nehmen deshalb auch Feriengäste.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir nehmen deshalb auch Feriengäste.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p38",
+      "german": "Gast nehmen",
+      "zh": "接待客人",
+      "sentenceDe": "Gast nehmen",
+      "sentenceZh": "接待客人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p39",
+      "german": "Also, ich bleibe auf jeden Fall hier.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Also, ich bleibe auf jeden Fall hier.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p40",
+      "german": "auf jeden Fall",
+      "zh": "不管怎样",
+      "sentenceDe": "auf jeden Fall",
+      "sentenceZh": "不管怎样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-2-p41",
+      "german": "auf keinen Fall",
+      "zh": "绝不",
+      "sentenceDe": "auf keinen Fall",
+      "sentenceZh": "绝不",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+{
+  "id": "a2-l11-5",
+  "level": "A2",
+  "lektion": 11,
+  "teil": 5,
+  "title": "Lektion 11-5 du und ihr",
+  "topic": "du und ihr",
+  "excerpt": "命令式 - du und ihr",
+  "categories": [
+    "Passwort Deutsch",
+    "A2",
+    "Lektion 11"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A2",
+    "Passwort Deutsch A2 Lektion 11"
+  ],
+  "date": "2014-03-03",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a2/lektion%2011/2014/03/03/lektion-11-5.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a2-l11-5-s01",
+      "order": 1,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "phrases",
+      "body_text": "1. Die Wirschows sind Dauercamper. Was ist das? Viele Familien in Deutschland haben einen großen Wohnwagen mit Vorzelt. Er steht das ganze Jahr auf einem Campingplatz.\n[note] 扩展：\n[note] 1. Dauercamper 经常野营的人\n[note] 2. Vorzelt 房车前面的遮挡棚\n[note] 3. er = Wohnwagen\n[note] 4. 名词第四格直接作时间状语：das ganze Jahr (lang)\n2. So kann die Familie ihre Ferien und Wochenenden auf dem Land im Grünen verbringen und braucht kein Hotel.\n[note] 1. verbringen vt. 度过（Uhrlaub 假期，Ferien 假期，die Zeit 时间）\n[note] Ich verbringe die Zeit mit Lesen / Deutschlernen. 我看书 / 学德语来打发时间。\n[note] 2. auf dem Land 在乡下\n[note] 3. im Grünen 在野外\n3. Oft haben Dauerwohnwagen auch einen kleinen Garten.\n[note] Dauerwohnwagen 一直停在野营公园的房车",
+      "notes_zh": "扩展：\n1. Dauercamper 经常野营的人\n2. Vorzelt 房车前面的遮挡棚\n3. er = Wohnwagen\n4. 名词第四格直接作时间状语：das ganze Jahr (lang)\n1. verbringen vt. 度过（Uhrlaub 假期，Ferien 假期，die Zeit 时间）\nIch verbringe die Zeit mit Lesen / Deutschlernen. 我看书 / 学德语来打发时间。\n2. auf dem Land 在乡下\n3. im Grünen 在野外\nDauerwohnwagen 一直停在野营公园的房车",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Die Wirschows sind Dauercamper. Was ist das? Viele Familien in Deutschland haben einen großen Wohnwagen mit Vorzelt. Er steht das ganze Jahr auf einem Campingplatz."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "扩展："
+            },
+            {
+              "type": "paragraph",
+              "text": "1. Dauercamper 经常野营的人"
+            },
+            {
+              "type": "paragraph",
+              "text": "2. Vorzelt 房车前面的遮挡棚"
+            },
+            {
+              "type": "paragraph",
+              "text": "3. er = Wohnwagen"
+            },
+            {
+              "type": "paragraph",
+              "text": "4. 名词第四格直接作时间状语：das ganze Jahr (lang)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. So kann die Familie ihre Ferien und Wochenenden auf dem Land im Grünen verbringen und braucht kein Hotel."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "1. verbringen vt. 度过（Uhrlaub 假期，Ferien 假期，die Zeit 时间）"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ich verbringe die Zeit mit Lesen / Deutschlernen. 我看书 / 学德语来打发时间。"
+            },
+            {
+              "type": "paragraph",
+              "text": "2. auf dem Land 在乡下"
+            },
+            {
+              "type": "paragraph",
+              "text": "3. im Grünen 在野外"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Oft haben Dauerwohnwagen auch einen kleinen Garten."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dauerwohnwagen 一直停在野营公园的房车"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Die Wirschows sind Dauercamper. Was ist das? Viele Familien in Deutschland haben einen großen Wohnwagen mit Vorzelt. Er steht das ganze Jahr auf einem Campingplatz.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Dauercamper",
+          "zh": "经常野营的人",
+          "kind": "word"
+        },
+        {
+          "de": "Vorzelt",
+          "zh": "房车前面的遮挡棚",
+          "kind": "word"
+        },
+        {
+          "de": "er = Wohnwagen",
+          "kind": "phrase"
+        },
+        {
+          "de": "das ganze Jahr (lang)",
+          "zh": "名词第四格直接作时间状语",
+          "kind": "phrase"
+        },
+        {
+          "de": "So kann die Familie ihre Ferien und Wochenenden auf dem Land im Grünen verbringen und braucht kein Hotel.",
+          "kind": "sentence"
+        },
+        {
+          "de": "verbringen vt.",
+          "zh": "度过（Uhrlaub 假期，Ferien 假期，die Zeit 时间）",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich verbringe die Zeit mit Lesen / Deutschlernen.",
+          "zh": "我看书 / 学德语来打发时间。",
+          "kind": "sentence"
+        },
+        {
+          "de": "auf dem Land",
+          "zh": "在乡下",
+          "kind": "phrase"
+        },
+        {
+          "de": "im Grünen",
+          "zh": "在野外",
+          "kind": "phrase"
+        },
+        {
+          "de": "Oft haben Dauerwohnwagen auch einen kleinen Garten.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Dauerwohnwagen",
+          "zh": "一直停在野营公园的房车",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l11-5-s02",
+      "order": 2,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l11-5-s03",
+      "order": 3,
+      "heading": "命令式 - du und ihr",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "命令式 - du und ihr"
+      ],
+      "kind": "phrases",
+      "body_text": "1. Legt mal das Gepäck in den Wohnwagen. (mit Maik und Nadine)\n调整后：Ihr legt das Gepäck in den Wohnwagen.\n2. Mach doch mal den Sonnenschirm auf. (mit Maik)\n调整后：Du machst den Sonnenschirm auf.\n3. Gieß mal die Blumen. (mit Maik)\n调整后：Du gießt mal die Blumen.\n4. Stellt bitte die Liegestühle auf. (mit Maik und Nadine)\n调整后：Ihr stellt bitte die Liegestühle auf.\n5. Seid bitte nicht so laut. (mit Maik und Nadine)\n调整后：Ihr seid so laut.\n6. Hol bitte den Grill raus. (mit Maik)\n调整后：Du holst bitte den Grill raus.\n7. Lies nicht schon wieder Comic-Hefte. (mit Maik)\n调整后：Du liest schon wieder Comic-Hefte.\n8. Hängt doch die Regenjacken ins Vorzelt. (mit Maik und Nadine)\n调整后：Ihr hängt doch die Regenjacken ins Vorzelt.",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Legt mal das Gepäck in den Wohnwagen. (mit Maik und Nadine)"
+        },
+        {
+          "type": "paragraph",
+          "text": "调整后：Ihr legt das Gepäck in den Wohnwagen."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Mach doch mal den Sonnenschirm auf. (mit Maik)"
+        },
+        {
+          "type": "paragraph",
+          "text": "调整后：Du machst den Sonnenschirm auf."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Gieß mal die Blumen. (mit Maik)"
+        },
+        {
+          "type": "paragraph",
+          "text": "调整后：Du gießt mal die Blumen."
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Stellt bitte die Liegestühle auf. (mit Maik und Nadine)"
+        },
+        {
+          "type": "paragraph",
+          "text": "调整后：Ihr stellt bitte die Liegestühle auf."
+        },
+        {
+          "type": "paragraph",
+          "text": "5. Seid bitte nicht so laut. (mit Maik und Nadine)"
+        },
+        {
+          "type": "paragraph",
+          "text": "调整后：Ihr seid so laut."
+        },
+        {
+          "type": "paragraph",
+          "text": "6. Hol bitte den Grill raus. (mit Maik)"
+        },
+        {
+          "type": "paragraph",
+          "text": "调整后：Du holst bitte den Grill raus."
+        },
+        {
+          "type": "paragraph",
+          "text": "7. Lies nicht schon wieder Comic-Hefte. (mit Maik)"
+        },
+        {
+          "type": "paragraph",
+          "text": "调整后：Du liest schon wieder Comic-Hefte."
+        },
+        {
+          "type": "paragraph",
+          "text": "8. Hängt doch die Regenjacken ins Vorzelt. (mit Maik und Nadine)"
+        },
+        {
+          "type": "paragraph",
+          "text": "调整后：Ihr hängt doch die Regenjacken ins Vorzelt."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Legt mal das Gepäck in den Wohnwagen. (mit Maik und Nadine)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Mach doch mal den Sonnenschirm auf. (mit Maik)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Gieß mal die Blumen. (mit Maik)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Stellt bitte die Liegestühle auf. (mit Maik und Nadine)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Seid bitte nicht so laut. (mit Maik und Nadine)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ihr seid so laut.",
+          "zh": "调整后",
+          "kind": "phrase"
+        },
+        {
+          "de": "Hol bitte den Grill raus. (mit Maik)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Lies nicht schon wieder Comic-Hefte. (mit Maik)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Hängt doch die Regenjacken ins Vorzelt. (mit Maik und Nadine)",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l11-5-s04",
+      "order": 4,
+      "heading": "总结",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "命令式 - du und ihr",
+        "总结"
+      ],
+      "kind": "mixed",
+      "body_text": "1. 针对 du 和 ihr 的命令句中都不出现人称 du 和 ihr。\n2. 针对 ihr 的命令句动词变位和 ihr 本身一样，而 du 的命令句动词无词尾。\n | du | ihr\nmachen | machst / Mach das. | macht / Macht das.\nmit/spielen | spielst mit / Spiel mit. | spielt mit / Spielt mit.\n3. a -> ä 在命令句中不需要变元音，如 anfangen, schlafen, einladen, waschen usw.\n | du | ihr\nfahren | fährst / Fahr kein Auto mehr. | fahrt / Fahrt kein Auto mehr.\n4. e -> i/ie 在命令句中仍需要变元音，动词变位保留到词干。如 vergessen, sprechen, essen, lesen usw.\n | du | ihr\nnehmen | nimmst / Nimm ein Glas Wasser. | nehmt / Nehmt ein Glas Wasser.\nsehen | siehst mit / Sieh mal her. | seht mit / Seht nicht so viel fern.\n5. 动词词干以 t/d, ig, m, ffn 结尾的，针对 du 的命令句中加词尾 e。如 reden, besichtigen, atmen, öffnen 等。(Öffne die Tür. / Besichtige das Museum. )\n | du | ihr\narbeiten | arbeitest / Arbeite fleißig. | arbeitet / Arbeitet fleißig!\n6. 动词词干以 eln, ern 结尾的，针对 du 的命令句中也要加 e，同时去掉词干中的 e。(Lächele bitte.)\n | du | ihr\nlächeln | lächelst / Lächle bitte. | lächelt / Lächelt bitte.\n7. 特殊变位 - haben und sein\n | du | ihr | Sie\nhaben | hast / Hab keine Angst. | habt / Habt keine Angst. | haben / Haben Sie keine Angst.\nsein | bist / Sei nicht so laut. | seid / Seid leise bitte. | sind / Seien Sie leise bitte.\n8. bitte, mal, doch mal, doch bitte mal 都是为了使语气更亲切，委婉。\n9. 表示建议劝告，强烈命令时不加 bitte。z.B. Komm gut nach Hause. 回家路上走好。",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "du",
+              "ihr"
+            ],
+            [
+              "machen",
+              "machst / Mach das.",
+              "macht / Macht das."
+            ],
+            [
+              "mit/spielen",
+              "spielst mit / Spiel mit.",
+              "spielt mit / Spielt mit."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "du",
+              "ihr"
+            ],
+            [
+              "fahren",
+              "fährst / Fahr kein Auto mehr.",
+              "fahrt / Fahrt kein Auto mehr."
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "du",
+              "ihr"
+            ],
+            [
+              "nehmen",
+              "nimmst / Nimm ein Glas Wasser.",
+              "nehmt / Nehmt ein Glas Wasser."
+            ],
+            [
+              "sehen",
+              "siehst mit / Sieh mal her.",
+              "seht mit / Seht nicht so viel fern."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "du",
+              "ihr"
+            ],
+            [
+              "arbeiten",
+              "arbeitest / Arbeite fleißig.",
+              "arbeitet / Arbeitet fleißig!"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "du",
+              "ihr"
+            ],
+            [
+              "lächeln",
+              "lächelst / Lächle bitte.",
+              "lächelt / Lächelt bitte."
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "du",
+              "ihr",
+              "Sie"
+            ],
+            [
+              "haben",
+              "hast / Hab keine Angst.",
+              "habt / Habt keine Angst.",
+              "haben / Haben Sie keine Angst."
+            ],
+            [
+              "sein",
+              "bist / Sei nicht so laut.",
+              "seid / Seid leise bitte.",
+              "sind / Seien Sie leise bitte."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. 针对 du 和 ihr 的命令句中都不出现人称 du 和 ihr。"
+        },
+        {
+          "type": "paragraph",
+          "text": "2. 针对 ihr 的命令句动词变位和 ihr 本身一样，而 du 的命令句动词无词尾。"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "du",
+                "ihr"
+              ],
+              [
+                "machen",
+                "machst / Mach das.",
+                "macht / Macht das."
+              ],
+              [
+                "mit/spielen",
+                "spielst mit / Spiel mit.",
+                "spielt mit / Spielt mit."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "3. a -> ä 在命令句中不需要变元音，如 anfangen, schlafen, einladen, waschen usw."
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "du",
+                "ihr"
+              ],
+              [
+                "fahren",
+                "fährst / Fahr kein Auto mehr.",
+                "fahrt / Fahrt kein Auto mehr."
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "4. e -> i/ie 在命令句中仍需要变元音，动词变位保留到词干。如 vergessen, sprechen, essen, lesen usw."
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "du",
+                "ihr"
+              ],
+              [
+                "nehmen",
+                "nimmst / Nimm ein Glas Wasser.",
+                "nehmt / Nehmt ein Glas Wasser."
+              ],
+              [
+                "sehen",
+                "siehst mit / Sieh mal her.",
+                "seht mit / Seht nicht so viel fern."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "5. 动词词干以 t/d, ig, m, ffn 结尾的，针对 du 的命令句中加词尾 e。如 reden, besichtigen, atmen, öffnen 等。(Öffne die Tür. / Besichtige das Museum. )"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "du",
+                "ihr"
+              ],
+              [
+                "arbeiten",
+                "arbeitest / Arbeite fleißig.",
+                "arbeitet / Arbeitet fleißig!"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "6. 动词词干以 eln, ern 结尾的，针对 du 的命令句中也要加 e，同时去掉词干中的 e。(Lächele bitte.)"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "du",
+                "ihr"
+              ],
+              [
+                "lächeln",
+                "lächelst / Lächle bitte.",
+                "lächelt / Lächelt bitte."
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "7. 特殊变位 - haben und sein"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "du",
+                "ihr",
+                "Sie"
+              ],
+              [
+                "haben",
+                "hast / Hab keine Angst.",
+                "habt / Habt keine Angst.",
+                "haben / Haben Sie keine Angst."
+              ],
+              [
+                "sein",
+                "bist / Sei nicht so laut.",
+                "seid / Seid leise bitte.",
+                "sind / Seien Sie leise bitte."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "8. bitte, mal, doch mal, doch bitte mal 都是为了使语气更亲切，委婉。"
+        },
+        {
+          "type": "paragraph",
+          "text": "9. 表示建议劝告，强烈命令时不加 bitte。z.B. Komm gut nach Hause. 回家路上走好。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "machst / Mach das.",
+          "kind": "sentence"
+        },
+        {
+          "de": "macht / Macht das.",
+          "kind": "sentence"
+        },
+        {
+          "de": "spielst mit / Spiel mit.",
+          "kind": "sentence"
+        },
+        {
+          "de": "spielt mit / Spielt mit.",
+          "kind": "sentence"
+        },
+        {
+          "de": "fährst / Fahr kein Auto mehr.",
+          "kind": "sentence"
+        },
+        {
+          "de": "fahrt / Fahrt kein Auto mehr.",
+          "kind": "sentence"
+        },
+        {
+          "de": "nimmst / Nimm ein Glas Wasser.",
+          "kind": "sentence"
+        },
+        {
+          "de": "nehmt / Nehmt ein Glas Wasser.",
+          "kind": "sentence"
+        },
+        {
+          "de": "siehst mit / Sieh mal her.",
+          "kind": "sentence"
+        },
+        {
+          "de": "seht mit / Seht nicht so viel fern.",
+          "kind": "sentence"
+        },
+        {
+          "de": "arbeitest / Arbeite fleißig.",
+          "kind": "sentence"
+        },
+        {
+          "de": "arbeitet / Arbeitet fleißig!",
+          "kind": "sentence"
+        },
+        {
+          "de": "lächelst / Lächle bitte.",
+          "kind": "sentence"
+        },
+        {
+          "de": "lächelt / Lächelt bitte.",
+          "kind": "sentence"
+        },
+        {
+          "de": "hast / Hab keine Angst.",
+          "kind": "sentence"
+        },
+        {
+          "de": "habt / Habt keine Angst.",
+          "kind": "sentence"
+        },
+        {
+          "de": "haben / Haben Sie keine Angst.",
+          "kind": "sentence"
+        },
+        {
+          "de": "bist / Sei nicht so laut.",
+          "kind": "sentence"
+        },
+        {
+          "de": "seid / Seid leise bitte.",
+          "kind": "sentence"
+        },
+        {
+          "de": "sind / Seien Sie leise bitte.",
+          "kind": "sentence"
+        },
+        {
+          "de": "bitte, mal, doch mal, doch bitte mal",
+          "zh": "都是为了使语气更亲切，委婉。",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "lessonId": "a2-l20-4",
+  "unitId": "pd-a2-l20-4",
+  "items": [
+    {
+      "id": "pd-a2-l20-4-p1",
+      "german": "damit",
+      "zh": "引导目的从句，在句子中可以翻译为 “为了，以便”。",
+      "sentenceDe": "damit",
+      "sentenceZh": "引导目的从句，在句子中可以翻译为 “为了，以便”。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p2",
+      "german": "Geh früh ins Bett, damit du morgen nicht spät in die Schule gehst.",
+      "zh": "早点上床睡觉，这样你明天上学才不会迟到。",
+      "sentenceDe": "Geh früh ins Bett, damit du morgen nicht spät in die Schule gehst.",
+      "sentenceZh": "早点上床睡觉，这样你明天上学才不会迟到。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p3",
+      "german": "Wozu geben Sie mir eine Spitze?",
+      "zh": "您为什么给我打针？",
+      "sentenceDe": "Wozu geben Sie mir eine Spitze?",
+      "sentenceZh": "您为什么给我打针？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p4",
+      "german": "Damit Sie keine Schmerzen mehr spüren.",
+      "zh": "为了给你止痛。",
+      "sentenceDe": "Damit Sie keine Schmerzen mehr spüren.",
+      "sentenceZh": "为了给你止痛。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p5",
+      "german": "Ich gehe früh ins Bett, damit ich morgen nicht spät in die Schule gehe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich gehe früh ins Bett, damit ich morgen nicht spät in die Schule gehe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p6",
+      "german": "um … zu",
+      "zh": "引导的目的从句，其从句主语必须和主句主语相同，且从句中不出现主语。",
+      "sentenceDe": "um … zu",
+      "sentenceZh": "引导的目的从句，其从句主语必须和主句主语相同，且从句中不出现主语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p7",
+      "german": "Herr Rivoir hat eine Rentenversicherung, um im Alter eine Rente zu bekommen. Rivoir",
+      "zh": "先生买了养老保险，以便年纪大了以后可以获得养老金。",
+      "sentenceDe": "Herr Rivoir hat eine Rentenversicherung, um im Alter eine Rente zu bekommen. Rivoir",
+      "sentenceZh": "先生买了养老保险，以便年纪大了以后可以获得养老金。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p8",
+      "german": "Er bekommt im Alter eine Rente.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er bekommt im Alter eine Rente.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p9",
+      "german": "Ein Autofahrer braucht einen Schlüssel, um den Motor an- und auszumachen.",
+      "zh": "司机需要钥匙，以便于可以发动或者是停止汽车。",
+      "sentenceDe": "Ein Autofahrer braucht einen Schlüssel, um den Motor an- und auszumachen.",
+      "sentenceZh": "司机需要钥匙，以便于可以发动或者是停止汽车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p10",
+      "german": "Er macht den Motor an und aus.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er macht den Motor an und aus.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p11",
+      "german": "um … zu",
+      "zh": "引导目的从句，zu 后面所接动词，使用动词原形。",
+      "sentenceDe": "um … zu",
+      "sentenceZh": "引导目的从句，zu 后面所接动词，使用动词原形。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p12",
+      "german": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen.",
+      "zh": "为了赚更多的钱，我工作很努力。",
+      "sentenceDe": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen.",
+      "sentenceZh": "为了赚更多的钱，我工作很努力。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p13",
+      "german": "Ich arbeite sehr fleißig.",
+      "zh": "分解",
+      "sentenceDe": "Ich arbeite sehr fleißig.",
+      "sentenceZh": "分解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p14",
+      "german": "Ich verdine mehr Geld.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich verdine mehr Geld.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p15",
+      "german": "Ich lerne Deutsch, um in Deutschland einfacher zu leben.",
+      "zh": "为了在德国生活更简单，我学习德语。",
+      "sentenceDe": "Ich lerne Deutsch, um in Deutschland einfacher zu leben.",
+      "sentenceZh": "为了在德国生活更简单，我学习德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p16",
+      "german": "Ich lerne Deutsch.",
+      "zh": "分解",
+      "sentenceDe": "Ich lerne Deutsch.",
+      "sentenceZh": "分解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p17",
+      "german": "Ich lebe in Deutschland einfacher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich lebe in Deutschland einfacher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p18",
+      "german": "Ich habe die Klingel abgestellt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe die Klingel abgestellt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p19",
+      "german": "Ich werde nicht gestört.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich werde nicht gestört.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p20",
+      "german": "Ich habe die Klingel abgestellt, um nicht gestört zu werden.",
+      "zh": "为了不被打扰，我把闹铃关掉了。",
+      "sentenceDe": "Ich habe die Klingel abgestellt, um nicht gestört zu werden.",
+      "sentenceZh": "为了不被打扰，我把闹铃关掉了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p21",
+      "german": "Ich lerne Deutsch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich lerne Deutsch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p22",
+      "german": "Ich kann mit den Deutschen besser reden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich kann mit den Deutschen besser reden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p23",
+      "german": "Ich lerne Deutsch, um mit den Deutschen besser reden zu können.",
+      "zh": "为了跟德国人更好的交流，我学习德语。",
+      "sentenceDe": "Ich lerne Deutsch, um mit den Deutschen besser reden zu können.",
+      "sentenceZh": "为了跟德国人更好的交流，我学习德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p24",
+      "german": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p25",
+      "german": "Ich lerne Deutsch, um in Deutschland einfacher zu leben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich lerne Deutsch, um in Deutschland einfacher zu leben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p26",
+      "german": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen. (对划线部分提问)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen. (对划线部分提问)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p27",
+      "german": "Warum/Wozu arbeitest du sehr fleißig?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Warum/Wozu arbeitest du sehr fleißig?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p28",
+      "german": "Ich arbeite sehr fleißig, damit ich mehr Geld verdiene. (对划线部分提问)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich arbeite sehr fleißig, damit ich mehr Geld verdiene. (对划线部分提问)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p29",
+      "german": "Wozu arbeitest du sehr fleißig?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wozu arbeitest du sehr fleißig?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-v1",
+      "german": "die Rentenversicherung",
+      "zh": "养老保险",
+      "sentenceDe": "die Rentenversicherung",
+      "sentenceZh": "养老保险",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-4-v2",
+      "german": "der Schadensersatz",
+      "zh": "损失赔偿",
+      "sentenceDe": "der Schadensersatz",
+      "sentenceZh": "损失赔偿",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-4-v3",
+      "german": "der Rechtsstreit",
+      "zh": "诉讼，官司",
+      "sentenceDe": "der Rechtsstreit",
+      "sentenceZh": "诉讼，官司",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-4-v4",
+      "german": "die Anwaltskosten",
+      "zh": "律师费",
+      "sentenceDe": "die Anwaltskosten",
+      "sentenceZh": "律师费",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-4-v5",
+      "german": "die Gerichtskosten",
+      "zh": "诉讼费",
+      "sentenceDe": "die Gerichtskosten",
+      "sentenceZh": "诉讼费",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-4-v6",
+      "german": "der Krankenhausaufenthalt",
+      "zh": "住院 =",
+      "sentenceDe": "der Krankenhausaufenthalt",
+      "sentenceZh": "住院 =",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-4-p30",
+      "german": "Wozu hat Herr Rivoir eine Haftpflichtversicherung? Die braucht er, um keinen Schadensersatz zahlen zu müssen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wozu hat Herr Rivoir eine Haftpflichtversicherung? Die braucht er, um keinen Schadensersatz zahlen zu müssen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p31",
+      "german": "Er muss den Schadensersatz zahlen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er muss den Schadensersatz zahlen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p32",
+      "german": "Wozu hat Herr Rivior eine Rentenversicherung?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wozu hat Herr Rivior eine Rentenversicherung?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p33",
+      "german": "Die hat er, um im Alter, eine Rente zu bekommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die hat er, um im Alter, eine Rente zu bekommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p34",
+      "german": "im Alter",
+      "zh": "年纪大了的时候",
+      "sentenceDe": "im Alter",
+      "sentenceZh": "年纪大了的时候",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p35",
+      "german": "Wozu hat Herr Rivoir eine Rechtsschutzversicherung? Die hat er, um bei einem Rechtsstreit keine Anwalts- und Gerichtskosten zu haben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wozu hat Herr Rivoir eine Rechtsschutzversicherung? Die hat er, um bei einem Rechtsstreit keine Anwalts- und Gerichtskosten zu haben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p36",
+      "german": "Der Rechtsstreit kostete ihn viel Geld.",
+      "zh": "诉讼花费了他很多钱。",
+      "sentenceDe": "Der Rechtsstreit kostete ihn viel Geld.",
+      "sentenceZh": "诉讼花费了他很多钱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p37",
+      "german": "Wozu hat Herr Rivoir eine Krankenversicherung? Die braucht er, um Arztbesuche und Krankenhausaufenthalte nicht selbst bezahlen zu müssen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wozu hat Herr Rivoir eine Krankenversicherung? Die braucht er, um Arztbesuche und Krankenhausaufenthalte nicht selbst bezahlen zu müssen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p38",
+      "german": "Was kann ich für Sie tun?",
+      "zh": "我能为您做什么呢？",
+      "sentenceDe": "Was kann ich für Sie tun?",
+      "sentenceZh": "我能为您做什么呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p39",
+      "german": "Ich hätte ein paar Frage XXX",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich hätte ein paar Frage XXX",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p40",
+      "german": "Bin ich bei Ihnen richtig?",
+      "zh": "你是正确的人吗？",
+      "sentenceDe": "Bin ich bei Ihnen richtig?",
+      "sentenceZh": "你是正确的人吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p41",
+      "german": "Sind Sie dafuer zuständig, dass …",
+      "zh": "您是这块的负责人吗？",
+      "sentenceDe": "Sind Sie dafuer zuständig, dass …",
+      "sentenceZh": "您是这块的负责人吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p42",
+      "german": "Kleinen Moment, bitte. / Einen Moment / Augenblick bitte.",
+      "zh": "请稍等。",
+      "sentenceDe": "Kleinen Moment, bitte. / Einen Moment / Augenblick bitte.",
+      "sentenceZh": "请稍等。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p43",
+      "german": "Bleiben Sie bitte dran.",
+      "zh": "请不要离开。",
+      "sentenceDe": "Bleiben Sie bitte dran.",
+      "sentenceZh": "请不要离开。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p44",
+      "german": "Ich verbinde Sie mit der zuständigen Abteilung.",
+      "zh": "我帮您转接到负责的部门。",
+      "sentenceDe": "Ich verbinde Sie mit der zuständigen Abteilung.",
+      "sentenceZh": "我帮您转接到负责的部门。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p45",
+      "german": "Könnten Sie mich bitte verbinden?",
+      "zh": "您能帮我连线一下吗？",
+      "sentenceDe": "Könnten Sie mich bitte verbinden?",
+      "sentenceZh": "您能帮我连线一下吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p46",
+      "german": "Bleiben Sie dran, ich stelle Sie durch …",
+      "zh": "请别离开，我帮您接通。",
+      "sentenceDe": "Bleiben Sie dran, ich stelle Sie durch …",
+      "sentenceZh": "请别离开，我帮您接通。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p47",
+      "german": "… spricht gerade auf der anderen Leitung. XXX",
+      "zh": "正在接电话，正在另一条线路中。",
+      "sentenceDe": "… spricht gerade auf der anderen Leitung. XXX",
+      "sentenceZh": "正在接电话，正在另一条线路中。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p48",
+      "german": "Ich habe gestern schon mal angerufen.",
+      "zh": "我昨天已经打过一次电话了。",
+      "sentenceDe": "Ich habe gestern schon mal angerufen.",
+      "sentenceZh": "我昨天已经打过一次电话了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p49",
+      "german": "Kann er/sie mich heute noch zurückrufen?",
+      "zh": "他今天能给我回一个电话吗？",
+      "sentenceDe": "Kann er/sie mich heute noch zurückrufen?",
+      "sentenceZh": "他今天能给我回一个电话吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p50",
+      "german": "Ich würde gern mit … sprechen.",
+      "zh": "我想要跟 XXX 说话。",
+      "sentenceDe": "Ich würde gern mit … sprechen.",
+      "sentenceZh": "我想要跟 XXX 说话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p51",
+      "german": "Könnten Sie ihm/ihr vielleicht ausrichten, dass …",
+      "zh": "您能帮我转达给他/她某事 …",
+      "sentenceDe": "Könnten Sie ihm/ihr vielleicht ausrichten, dass …",
+      "sentenceZh": "您能帮我转达给他/她某事 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p52",
+      "german": "Wie war Ihr Name bitte (noch mal)?",
+      "zh": "您的名字是？",
+      "sentenceDe": "Wie war Ihr Name bitte (noch mal)?",
+      "sentenceZh": "您的名字是？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p53",
+      "german": "Kann ich Ihnen weiterhelfen?",
+      "zh": "我还能帮你什么吗？",
+      "sentenceDe": "Kann ich Ihnen weiterhelfen?",
+      "sentenceZh": "我还能帮你什么吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-4-p54",
+      "german": "Vielen Dank für Ihren Anruf. Auf Wiederhören.",
+      "zh": "非常感谢你的电话，我们下次再聊。",
+      "sentenceDe": "Vielen Dank für Ihren Anruf. Auf Wiederhören.",
+      "sentenceZh": "非常感谢你的电话，我们下次再聊。",
+      "pos": "phrase"
+    }
+  ]
+}

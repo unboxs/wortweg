@@ -1,0 +1,422 @@
+{
+  "lessonId": "a1-l10-5",
+  "unitId": "pd-a1-l10-5",
+  "items": [
+    {
+      "id": "pd-a1-l10-5-v1",
+      "german": "die Umfrage",
+      "zh": "民意调查",
+      "sentenceDe": "die Umfrage",
+      "sentenceZh": "民意调查",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-5-v2",
+      "german": "die Entfernung",
+      "zh": "距离， 路程",
+      "sentenceDe": "die Entfernung",
+      "sentenceZh": "距离， 路程",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-5-v3",
+      "german": "die Ausbildung",
+      "zh": "培训， 进修",
+      "sentenceDe": "die Ausbildung",
+      "sentenceZh": "培训， 进修",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-5-v4",
+      "german": "der Stahlarbeiter",
+      "zh": "炼钢工人",
+      "sentenceDe": "der Stahlarbeiter",
+      "sentenceZh": "炼钢工人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-5-v5",
+      "german": "der Kopfarbeiter",
+      "zh": "脑力劳动者",
+      "sentenceDe": "der Kopfarbeiter",
+      "sentenceZh": "脑力劳动者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-5-v6",
+      "german": "die Stahlfabrik",
+      "zh": "炼钢厂， 钢铁厂",
+      "sentenceDe": "die Stahlfabrik",
+      "sentenceZh": "炼钢厂， 钢铁厂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-5-v7",
+      "german": "die Tür",
+      "zh": "关门",
+      "sentenceDe": "die Tür",
+      "sentenceZh": "关门",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-5-v8",
+      "german": "das Buch",
+      "zh": "合上书本",
+      "sentenceDe": "das Buch",
+      "sentenceZh": "合上书本",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-5-v9",
+      "german": "der Wohnort",
+      "zh": "居住地",
+      "sentenceDe": "der Wohnort",
+      "sentenceZh": "居住地",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-5-p1",
+      "german": "eine Umfrage machen",
+      "zh": "做一个民意调查",
+      "sentenceDe": "eine Umfrage machen",
+      "sentenceZh": "做一个民意调查",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p2",
+      "german": "der/die Auszubildende, -n",
+      "zh": "接受培训者 Stefanie Fritsch ist Auszubildende in Herne. Stefanie Fritsch 是 Herne 一名培训生。",
+      "sentenceDe": "der/die Auszubildende, -n",
+      "sentenceZh": "接受培训者 Stefanie Fritsch ist Auszubildende in Herne. Stefanie Fritsch 是 Herne 一名培训生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p3",
+      "german": "aus/bilden",
+      "zh": "培训 (从事某个职业的知识/技能)",
+      "sentenceDe": "aus/bilden",
+      "sentenceZh": "培训 (从事某个职业的知识/技能)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p4",
+      "german": "der/die Azubi",
+      "zh": "缩写",
+      "sentenceDe": "der/die Azubi",
+      "sentenceZh": "缩写",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p5",
+      "german": "dass (连接从句的连词) Ich denke, dass es heute noch schön wird.",
+      "zh": "我想今天的天气还是会变好的吧。",
+      "sentenceDe": "dass (连接从句的连词) Ich denke, dass es heute noch schön wird.",
+      "sentenceZh": "我想今天的天气还是会变好的吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p6",
+      "german": "Ich denke, dass Deutsch schwer ist.",
+      "zh": "我觉得德语很难。",
+      "sentenceDe": "Ich denke, dass Deutsch schwer ist.",
+      "sentenceZh": "我觉得德语很难。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p7",
+      "german": "eine Ausbildung machen",
+      "zh": "进修， 培训",
+      "sentenceDe": "eine Ausbildung machen",
+      "sentenceZh": "进修， 培训",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p8",
+      "german": "meinen",
+      "zh": "认为 Ich meine, dass man hier sehr viel über die Vergangenheit lernen kann. 我认为， 人们在这可以学到很多关于过去的事情。",
+      "sentenceDe": "meinen",
+      "sentenceZh": "认为 Ich meine, dass man hier sehr viel über die Vergangenheit lernen kann. 我认为， 人们在这可以学到很多关于过去的事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p9",
+      "german": "ich meine = ich denke",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ich meine = ich denke",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p10",
+      "german": "viel über A lernen",
+      "zh": "学到很多关于...",
+      "sentenceDe": "viel über A lernen",
+      "sentenceZh": "学到很多关于...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p11",
+      "german": "weil",
+      "zh": "因为 Ich suche eine Wohnng, weil ich allein wohnen möchte. 我在找一套房子， 因为我想一个人住。",
+      "sentenceDe": "weil",
+      "sentenceZh": "因为 Ich suche eine Wohnng, weil ich allein wohnen möchte. 我在找一套房子， 因为我想一个人住。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p12",
+      "german": "Ich komme nicht, weil ich keine Zeit habe.",
+      "zh": "我不来了， 因为我没有时间。",
+      "sentenceDe": "Ich komme nicht, weil ich keine Zeit habe.",
+      "sentenceZh": "我不来了， 因为我没有时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p13",
+      "german": "Stahlarbeiter = Stahl (钢) + Arbeiter (工人)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Stahlarbeiter = Stahl (钢) + Arbeiter (工人)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p14",
+      "german": "Kopfarbeiter = Kopf (脑袋) + Arbeiter (工人)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kopfarbeiter = Kopf (脑袋) + Arbeiter (工人)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p15",
+      "german": "Stahlfabrik = Stahl (钢) + Fabrik (工厂)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Stahlfabrik = Stahl (钢) + Fabrik (工厂)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p16",
+      "german": "schließen",
+      "zh": "关闭 Jetzt bin ich arbeitslos, weil man die Stahlfabrik geschlossen hat. 现在我失业了， 因为人们关闭了钢铁厂。",
+      "sentenceDe": "schließen",
+      "sentenceZh": "关闭 Jetzt bin ich arbeitslos, weil man die Stahlfabrik geschlossen hat. 现在我失业了， 因为人们关闭了钢铁厂。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p17",
+      "german": "öffnen",
+      "zh": "反义词",
+      "sentenceDe": "öffnen",
+      "sentenceZh": "反义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p18",
+      "german": "schließen",
+      "zh": "的变位： er schließt, hat geschlossen",
+      "sentenceDe": "schließen",
+      "sentenceZh": "的变位： er schließt, hat geschlossen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p19",
+      "german": "den Laden schließen",
+      "zh": "商店打样",
+      "sentenceDe": "den Laden schließen",
+      "sentenceZh": "商店打样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p20",
+      "german": "eine Firma schließen",
+      "zh": "关闭一家公司",
+      "sentenceDe": "eine Firma schließen",
+      "sentenceZh": "关闭一家公司",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p21",
+      "german": "Wohnort = Wohn- (住) + Ort (地点)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wohnort = Wohn- (住) + Ort (地点)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p22",
+      "german": "Er sage: \"Der Verkehr in Shanghai ist sehr dicht.\"",
+      "zh": "他说， “上海的交通非常的密集。”",
+      "sentenceDe": "Er sage: \"Der Verkehr in Shanghai ist sehr dicht.\"",
+      "sentenceZh": "他说， “上海的交通非常的密集。”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p23",
+      "german": "Doppelpunkt",
+      "zh": "冒号",
+      "sentenceDe": "Doppelpunkt",
+      "sentenceZh": "冒号",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p24",
+      "german": "Anführungszeichen",
+      "zh": "引号",
+      "sentenceDe": "Anführungszeichen",
+      "sentenceZh": "引号",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p25",
+      "german": "Meine Eltern sagen: \"Man muss fleißig lernen.\"",
+      "zh": "我的父母说， “我们必须勤奋的学习。”",
+      "sentenceDe": "Meine Eltern sagen: \"Man muss fleißig lernen.\"",
+      "sentenceZh": "我的父母说， “我们必须勤奋的学习。”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p26",
+      "german": "Meine Eltern sagen, dass man fleißig lernen muss.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine Eltern sagen, dass man fleißig lernen muss.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p27",
+      "german": "Der Lehrer sagt zu uns, \"Ihr habt bei der Prüfung viele Fehler gemacht.\"",
+      "zh": "老师对我们说， “你们在考试的时候犯了很多的错误。”",
+      "sentenceDe": "Der Lehrer sagt zu uns, \"Ihr habt bei der Prüfung viele Fehler gemacht.\"",
+      "sentenceZh": "老师对我们说， “你们在考试的时候犯了很多的错误。”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p28",
+      "german": "Der Lehrer sagt zu uns, dass wir bei der Prüfung viele Fehler gemacht haben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Lehrer sagt zu uns, dass wir bei der Prüfung viele Fehler gemacht haben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p29",
+      "german": "Im Text steht, \"Die Deutschen kaufen meistens am Wochenende ein.\"",
+      "zh": "在课文里写着， “德国人大多数情况下是在周末采购。”",
+      "sentenceDe": "Im Text steht, \"Die Deutschen kaufen meistens am Wochenende ein.\"",
+      "sentenceZh": "在课文里写着， “德国人大多数情况下是在周末采购。”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p30",
+      "german": "Im Text steht, dass die Deutschen meistens am Wochenende einkaufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Im Text steht, dass die Deutschen meistens am Wochenende einkaufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p31",
+      "german": "Er kommt nicht, weil er gestern sehr spät ins Bett gegangen ist.",
+      "zh": "他今天不来， 是因为昨晚他非常晚才上床睡觉。",
+      "sentenceDe": "Er kommt nicht, weil er gestern sehr spät ins Bett gegangen ist.",
+      "sentenceZh": "他今天不来， 是因为昨晚他非常晚才上床睡觉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p32",
+      "german": "Es ist gestern sehr spät ins Bett gegangen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es ist gestern sehr spät ins Bett gegangen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p33",
+      "german": "Sie haben heute keine Zeit, weil sie einkaufen möchten.",
+      "zh": "他们今天没有时间， 因为他们今天想要去采购。",
+      "sentenceDe": "Sie haben heute keine Zeit, weil sie einkaufen möchten.",
+      "sentenceZh": "他们今天没有时间， 因为他们今天想要去采购。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p34",
+      "german": "Sie möchten einkaufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie möchten einkaufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p35",
+      "german": "Ich bin froh, weil ihr für mich das Zimmer aufräumt.",
+      "zh": "我很开心， 因为你们帮我收拾这个房间。",
+      "sentenceDe": "Ich bin froh, weil ihr für mich das Zimmer aufräumt.",
+      "sentenceZh": "我很开心， 因为你们帮我收拾这个房间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p36",
+      "german": "Ich räumt für mich das Zimmer auf.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich räumt für mich das Zimmer auf.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p37",
+      "german": "Ich denke, dass...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich denke, dass...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p38",
+      "german": "Ich meine, dass...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich meine, dass...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p39",
+      "german": "Ich glaube, dass...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich glaube, dass...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p40",
+      "german": "Mir gefällt es gut, dass...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mir gefällt es gut, dass...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p41",
+      "german": "Ich finde es gut, dass...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich finde es gut, dass...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p42",
+      "german": "Mir gefällt es nicht gut, dass...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mir gefällt es nicht gut, dass...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-5-p43",
+      "german": "Ich finde es nicht gut, dass...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich finde es nicht gut, dass...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

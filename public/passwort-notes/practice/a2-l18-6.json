@@ -1,0 +1,262 @@
+{
+  "lessonId": "a2-l18-6",
+  "unitId": "pd-a2-l18-6",
+  "items": [
+    {
+      "id": "pd-a2-l18-6-v1",
+      "german": "der Zugang",
+      "zh": "入口",
+      "sentenceDe": "der Zugang",
+      "sentenceZh": "入口",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-6-p1",
+      "german": "Es war einfach wunderschön!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es war einfach wunderschön!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p2",
+      "german": "einfach (形容词)",
+      "zh": "简单的，容易的；(小品词) 简直，干脆",
+      "sentenceDe": "einfach (形容词)",
+      "sentenceZh": "简单的，容易的；(小品词) 简直，干脆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p3",
+      "german": "Ich habe keine Lust.",
+      "zh": "我没有兴趣。",
+      "sentenceDe": "Ich habe keine Lust.",
+      "sentenceZh": "我没有兴趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p4",
+      "german": "Ich habe einfach keine Lust.",
+      "zh": "我根本没有兴趣。",
+      "sentenceDe": "Ich habe einfach keine Lust.",
+      "sentenceZh": "我根本没有兴趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p5",
+      "german": "wunderschön (好极了) = das Wunder (奇迹) + schön",
+      "zh": "(好的，漂亮的)",
+      "sentenceDe": "wunderschön (好极了) = das Wunder (奇迹) + schön",
+      "sentenceZh": "(好的，漂亮的)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p6",
+      "german": "wunderhübsch",
+      "zh": "特别帅",
+      "sentenceDe": "wunderhübsch",
+      "sentenceZh": "特别帅",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p7",
+      "german": "Mensch, gut, dass du kommst.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mensch, gut, dass du kommst.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p8",
+      "german": "Mensch",
+      "zh": "天呐",
+      "sentenceDe": "Mensch",
+      "sentenceZh": "天呐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p9",
+      "german": "Mensch, da hast du aber Glück gehabt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mensch, da hast du aber Glück gehabt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p10",
+      "german": "Oh, Mensch, ärgere dich nicht!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Oh, Mensch, ärgere dich nicht!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p11",
+      "german": "Ich verstehe immer nur Bahnhof!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich verstehe immer nur Bahnhof!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p12",
+      "german": "nur Bahnhof verstehen",
+      "zh": "什么也不懂",
+      "sentenceDe": "nur Bahnhof verstehen",
+      "sentenceZh": "什么也不懂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p13",
+      "german": "Entschuldingung, habe nur Bahnhof verstanden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Entschuldingung, habe nur Bahnhof verstanden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p14",
+      "german": "Das ist ja seltsam.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist ja seltsam.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p15",
+      "german": "seltsam",
+      "zh": "少见的",
+      "sentenceDe": "seltsam",
+      "sentenceZh": "少见的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p16",
+      "german": "So, da bin ich endlich! Na, wie läuf‘s? Wie war Ihr erster Arbeitstag bisher?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "So, da bin ich endlich! Na, wie läuf‘s? Wie war Ihr erster Arbeitstag bisher?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p17",
+      "german": "laufen",
+      "zh": "进展",
+      "sentenceDe": "laufen",
+      "sentenceZh": "进展",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p18",
+      "german": "Wie läuft’s?",
+      "zh": "进展如何？",
+      "sentenceDe": "Wie läuft’s?",
+      "sentenceZh": "进展如何？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p19",
+      "german": "Wie war …?",
+      "zh": "什么怎么样？",
+      "sentenceDe": "Wie war …?",
+      "sentenceZh": "什么怎么样？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p20",
+      "german": "Wie war das Deutschlernen bisher?",
+      "zh": "目前为止德语学习你觉得怎么样了呀？",
+      "sentenceDe": "Wie war das Deutschlernen bisher?",
+      "sentenceZh": "目前为止德语学习你觉得怎么样了呀？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p21",
+      "german": "Gut. Der Abteilungsleiter hat mich einen halben Tag lang durch die Firma geführt und vielen Leuten vorgestellt - ich habe schon jetzt weider alle Namen vergessen, fürchte ich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Gut. Der Abteilungsleiter hat mich einen halben Tag lang durch die Firma geführt und vielen Leuten vorgestellt - ich habe schon jetzt weider alle Namen vergessen, fürchte ich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p22",
+      "german": "einen halben Tag lang",
+      "zh": "四格时间补足语，半天的时间。",
+      "sentenceDe": "einen halben Tag lang",
+      "sentenceZh": "四格时间补足语，半天的时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p23",
+      "german": "A (jm) B (jn) vor/stellen",
+      "zh": "将B介绍给A",
+      "sentenceDe": "A (jm) B (jn) vor/stellen",
+      "sentenceZh": "将B介绍给A",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p24",
+      "german": "Ach, das kommt mit der Zeit, keine Angst. So, dann wollen wir mal … Zuerst mal brauchen wir ein neues Passwort mit mindestens 6 Buchstaben - könnten Sie bitte gleich eins eingeben?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ach, das kommt mit der Zeit, keine Angst. So, dann wollen wir mal … Zuerst mal brauchen wir ein neues Passwort mit mindestens 6 Buchstaben - könnten Sie bitte gleich eins eingeben?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p25",
+      "german": "Das kommt mit der Zeit.",
+      "zh": "时间会解决一切。",
+      "sentenceDe": "Das kommt mit der Zeit.",
+      "sentenceZh": "时间会解决一切。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p26",
+      "german": "Kann Liebe mit der Zeit kommen?",
+      "zh": "爱情会随着时间的脚步一起走过来么？",
+      "sentenceDe": "Kann Liebe mit der Zeit kommen?",
+      "sentenceZh": "爱情会随着时间的脚步一起走过来么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p27",
+      "german": "im Laufe der Zeit",
+      "zh": "随着时间的流逝",
+      "sentenceDe": "im Laufe der Zeit",
+      "sentenceZh": "随着时间的流逝",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p28",
+      "german": "So, danke, dann sperchern wir gleich mal Ihr Passwort - und jetzt sind wir schon drin. Hier sehen Sie alle Programme, mit denen wir arbeiten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "So, danke, dann sperchern wir gleich mal Ihr Passwort - und jetzt sind wir schon drin. Hier sehen Sie alle Programme, mit denen wir arbeiten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p29",
+      "german": "Noch nicht, aber gleich. Moment, ich habe ihn hier auf CD-ROM mitgebracht. Sehen Sie, hier legt man CD-ROMs ein und dann kann ich das Programm auf Ihren PC kopieren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Noch nicht, aber gleich. Moment, ich habe ihn hier auf CD-ROM mitgebracht. Sehen Sie, hier legt man CD-ROMs ein und dann kann ich das Programm auf Ihren PC kopieren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p30",
+      "german": "Noch nicht, aber gleich. (缩略语)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Noch nicht, aber gleich. (缩略语)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-6-p31",
+      "german": "Ja. Und so erhalten Sie Zugang zum Internet. Ein Doppelklick und die erste Seite, die sich automatisch öffnet, ist unsere Webseite.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja. Und so erhalten Sie Zugang zum Internet. Ein Doppelklick und die erste Seite, die sich automatisch öffnet, ist unsere Webseite.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

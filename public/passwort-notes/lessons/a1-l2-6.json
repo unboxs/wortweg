@@ -1,0 +1,1060 @@
+{
+  "id": "a1-l2-6",
+  "level": "A1",
+  "lektion": 2,
+  "teil": 6,
+  "title": "Lektion 2-6 Wie alt bist du?",
+  "topic": "Wie alt bist du?",
+  "excerpt": "数字 (一百到一百万)",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 2"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 2"
+  ],
+  "date": "2013-06-29",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%202/2013/06/29/lektion-2-6.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l2-6-s01",
+      "order": 1,
+      "heading": "数字 (一百到一百万): Zahlen von 100 bis 1 000 000",
+      "level": "h2",
+      "heading_path": [
+        "数字 (一百到一百万): Zahlen von 100 bis 1 000 000"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-6-s02",
+      "order": 2,
+      "heading": "基本数词",
+      "level": "h3",
+      "heading_path": [
+        "数字 (一百到一百万): Zahlen von 100 bis 1 000 000",
+        "基本数词"
+      ],
+      "kind": "table",
+      "body_text": "100 | (ein)hundert | 200 | zweihundert\n1000 | (ein)tausend | 5000 | fünftausend\n1 000 000 | eine Million | 11 000 000 | elf Millionen",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "100",
+              "(ein)hundert",
+              "200",
+              "zweihundert"
+            ],
+            [
+              "1000",
+              "(ein)tausend",
+              "5000",
+              "fünftausend"
+            ],
+            [
+              "1 000 000",
+              "eine Million",
+              "11 000 000",
+              "elf Millionen"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "100",
+                "(ein)hundert",
+                "200",
+                "zweihundert"
+              ],
+              [
+                "1000",
+                "(ein)tausend",
+                "5000",
+                "fünftausend"
+              ],
+              [
+                "1 000 000",
+                "eine Million",
+                "11 000 000",
+                "elf Millionen"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-6-s03",
+      "order": 3,
+      "heading": "Q&A",
+      "level": "h3",
+      "heading_path": [
+        "数字 (一百到一百万): Zahlen von 100 bis 1 000 000",
+        "Q&A"
+      ],
+      "kind": "phrases",
+      "body_text": "Q: 为什么 hundert 和 tausend 首字母小写, Million 的首字母大写？为什么一百写作 einhundert 连写, 而一百万写作 eine Million 分开写呢？\nA: 词类不同，hundert 和 tausend 是数词，首字母小写需要连写。Million 是阴性名词，故首字母大写，用不定冠词 eine, 复数时 +en, 即 200万 = zwei Millionen。\nQ: 什么时候念 eins, 什么时候念 ein?\nA: 如果 1 后面紧跟着其他成分时，念作 ein; 没有其他成分则念作 eins。\n例子：\n- 1 eins\n- 21 einundzwanzig\n- 100 einhundert\nQ: 为什么只有一百，一千，一百万的读法，那么万，百万，千万怎么说呢？\nA: 德语数字是三位一读，和英语一样。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Q: 为什么 hundert 和 tausend 首字母小写, Million 的首字母大写？为什么一百写作 einhundert 连写, 而一百万写作 eine Million 分开写呢？"
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 词类不同，hundert 和 tausend 是数词，首字母小写需要连写。Million 是阴性名词，故首字母大写，用不定冠词 eine, 复数时 +en, 即 200万 = zwei Millionen。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Q: 什么时候念 eins, 什么时候念 ein?"
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 如果 1 后面紧跟着其他成分时，念作 ein; 没有其他成分则念作 eins。"
+        },
+        {
+          "type": "paragraph",
+          "text": "例子："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "1 eins",
+              "children": []
+            },
+            {
+              "text": "21 einundzwanzig",
+              "children": []
+            },
+            {
+              "text": "100 einhundert",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Q: 为什么只有一百，一千，一百万的读法，那么万，百万，千万怎么说呢？"
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 德语数字是三位一读，和英语一样。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "1 eins",
+          "kind": "phrase"
+        },
+        {
+          "de": "21 einundzwanzig",
+          "kind": "phrase"
+        },
+        {
+          "de": "100 einhundert",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-6-s04",
+      "order": 4,
+      "heading": "三位数",
+      "level": "h3",
+      "heading_path": [
+        "数字 (一百到一百万): Zahlen von 100 bis 1 000 000",
+        "三位数"
+      ],
+      "kind": "table",
+      "body_text": "107 | hundertsieben\n139 | hundertneununddreißig\n460 | vierhundertsechzig\n[note] 三位数念法顺序：念百位，再念后两位。百位数中的十位上如果是 0 则不需要读，也不用念成 und。",
+      "notes_zh": "三位数念法顺序：念百位，再念后两位。百位数中的十位上如果是 0 则不需要读，也不用念成 und。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "107",
+              "hundertsieben"
+            ],
+            [
+              "139",
+              "hundertneununddreißig"
+            ],
+            [
+              "460",
+              "vierhundertsechzig"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "107",
+                "hundertsieben"
+              ],
+              [
+                "139",
+                "hundertneununddreißig"
+              ],
+              [
+                "460",
+                "vierhundertsechzig"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "三位数念法顺序：念百位，再念后两位。百位数中的十位上如果是 0 则不需要读，也不用念成 und。"
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-6-s05",
+      "order": 5,
+      "heading": "四位数",
+      "level": "h3",
+      "heading_path": [
+        "数字 (一百到一百万): Zahlen von 100 bis 1 000 000",
+        "四位数"
+      ],
+      "kind": "table",
+      "body_text": "1001 | tausendeins\n2083 | zweitausenddreiundachtzig\n3504 | dreitausendfünfhundertvier\n[note] 四位数念法顺序：几千，几百几十几。中间的 0 不需要念。",
+      "notes_zh": "四位数念法顺序：几千，几百几十几。中间的 0 不需要念。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "1001",
+              "tausendeins"
+            ],
+            [
+              "2083",
+              "zweitausenddreiundachtzig"
+            ],
+            [
+              "3504",
+              "dreitausendfünfhundertvier"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "1001",
+                "tausendeins"
+              ],
+              [
+                "2083",
+                "zweitausenddreiundachtzig"
+              ],
+              [
+                "3504",
+                "dreitausendfünfhundertvier"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "四位数念法顺序：几千，几百几十几。中间的 0 不需要念。"
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-6-s06",
+      "order": 6,
+      "heading": "五位数",
+      "level": "h3",
+      "heading_path": [
+        "数字 (一百到一百万): Zahlen von 100 bis 1 000 000",
+        "五位数"
+      ],
+      "kind": "table",
+      "body_text": "65 726 | fünfundsechzigtausendsiebenhundertsechsundzwanzig\n[note] 五位数念法顺序：几十千，几百几十几。 / 一般来说，大于12的数字通常用阿拉伯数字表示，不写德语。",
+      "notes_zh": "五位数念法顺序：几十千，几百几十几。 / 一般来说，大于12的数字通常用阿拉伯数字表示，不写德语。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "65 726",
+              "fünfundsechzigtausendsiebenhundertsechsundzwanzig"
+            ]
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "65 726",
+                "fünfundsechzigtausendsiebenhundertsechsundzwanzig"
+              ]
+            ],
+            "n_rows": 1,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "五位数念法顺序：几十千，几百几十几。 / 一般来说，大于12的数字通常用阿拉伯数字表示，不写德语。"
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-6-s07",
+      "order": 7,
+      "heading": "六位数",
+      "level": "h3",
+      "heading_path": [
+        "数字 (一百到一百万): Zahlen von 100 bis 1 000 000",
+        "六位数"
+      ],
+      "kind": "table",
+      "body_text": "801 497 | achthunderteintausendvierhundertsiebenundneunzig\n[note] 六位数念法顺序：几百几十千，几百几十几。",
+      "notes_zh": "六位数念法顺序：几百几十千，几百几十几。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "801 497",
+              "achthunderteintausendvierhundertsiebenundneunzig"
+            ]
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "801 497",
+                "achthunderteintausendvierhundertsiebenundneunzig"
+              ]
+            ],
+            "n_rows": 1,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "六位数念法顺序：几百几十千，几百几十几。"
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-6-s08",
+      "order": 8,
+      "heading": "七位数",
+      "level": "h3",
+      "heading_path": [
+        "数字 (一百到一百万): Zahlen von 100 bis 1 000 000",
+        "七位数"
+      ],
+      "kind": "table",
+      "body_text": "1 030 006 | eine Million dreißigtausendsechs\n7 590 312 | sieben Millionen fünfhundertneunzigtausenddreihundertzwölf\n[note] 七位数念法顺序：几百万，几百几十千，几百几十几。 / 同理推出： / 九位数念法顺序：几百几十万，几百几十千，几百几十几",
+      "notes_zh": "七位数念法顺序：几百万，几百几十千，几百几十几。 / 同理推出： / 九位数念法顺序：几百几十万，几百几十千，几百几十几",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "1 030 006",
+              "eine Million dreißigtausendsechs"
+            ],
+            [
+              "7 590 312",
+              "sieben Millionen fünfhundertneunzigtausenddreihundertzwölf"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "1 030 006",
+                "eine Million dreißigtausendsechs"
+              ],
+              [
+                "7 590 312",
+                "sieben Millionen fünfhundertneunzigtausenddreihundertzwölf"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "七位数念法顺序：几百万，几百几十千，几百几十几。 / 同理推出： / 九位数念法顺序：几百几十万，几百几十千，几百几十几"
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-6-s09",
+      "order": 9,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "mixed",
+      "body_text": "1. (...und jetzt noch ein Paar Zahlen.) Wie alt ist die Stadt Köln eigentlich? (现在还想问些数字) 科隆这座城市到底有多古老了呢？\n词汇：ein Paar 一些 eigentlich 原本 wie alt... 询问历史\n2. Okay. Vielen Dank für das Interview. 非常感谢 (接受我的) 采访。\nfür 为了\n3. Bitte, gern geshehen. 不用谢，乐意为您效劳。\n4. Wie alt? Wie viele? (询问年龄，数量等)\nWie alt...? / 多老 (询问年代，年龄) | Wie lang...? / 多长 (问长度)\nWie hoch...? / 多高 (问高度) | Wie viele...? / 多少 (可数) (问数量)\nWie groß...? / 多大，多高 (人) (问大小，身高) | Wie viel...? / 多少 (不可数) (问数量)\nBeispiele | \nWie alt bist du? / 你几岁？ | Ich bin 20 Jahre alt. / 我20岁。\nWie hoch ist der Berg? / 那座山多高？ | Der Berg ist 300 Meter hoch. / 那座山有300米高。\nWie groß ist Hans? / 汉斯多高？ | Es ist 1, 75 Meter groß. / 他有1米75。\nWie lang ist der Flus? / 这条河有多长？ | Der Fluss ist 100 Kilometer lang. / 这条河有100千米长。\nWie viele Kinder spielen Fußball? / 有多少小孩在踢足球？ | Drei Kinder spielen Fußball. / 有三个小孩在踢足球。\nWie viel verstehen Sie? / 您懂了多少？ | Ich verstehe alles. / 我全懂了。\n[note] 提问多用 wie + 形容词; 回答多用数字 + 量词 + 形容词。",
+      "notes_zh": "提问多用 wie + 形容词; 回答多用数字 + 量词 + 形容词。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Wie alt...? / 多老 (询问年代，年龄)",
+              "Wie lang...? / 多长 (问长度)"
+            ],
+            [
+              "Wie hoch...? / 多高 (问高度)",
+              "Wie viele...? / 多少 (可数) (问数量)"
+            ],
+            [
+              "Wie groß...? / 多大，多高 (人) (问大小，身高)",
+              "Wie viel...? / 多少 (不可数) (问数量)"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": [
+            "Beispiele",
+            ""
+          ],
+          "rows": [
+            [
+              "Beispiele",
+              ""
+            ],
+            [
+              "Wie alt bist du? / 你几岁？",
+              "Ich bin 20 Jahre alt. / 我20岁。"
+            ],
+            [
+              "Wie hoch ist der Berg? / 那座山多高？",
+              "Der Berg ist 300 Meter hoch. / 那座山有300米高。"
+            ],
+            [
+              "Wie groß ist Hans? / 汉斯多高？",
+              "Es ist 1, 75 Meter groß. / 他有1米75。"
+            ],
+            [
+              "Wie lang ist der Flus? / 这条河有多长？",
+              "Der Fluss ist 100 Kilometer lang. / 这条河有100千米长。"
+            ],
+            [
+              "Wie viele Kinder spielen Fußball? / 有多少小孩在踢足球？",
+              "Drei Kinder spielen Fußball. / 有三个小孩在踢足球。"
+            ],
+            [
+              "Wie viel verstehen Sie? / 您懂了多少？",
+              "Ich verstehe alles. / 我全懂了。"
+            ]
+          ],
+          "n_rows": 7,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. (...und jetzt noch ein Paar Zahlen.) Wie alt ist die Stadt Köln eigentlich? (现在还想问些数字) 科隆这座城市到底有多古老了呢？"
+        },
+        {
+          "type": "paragraph",
+          "text": "词汇：ein Paar 一些 eigentlich 原本 wie alt... 询问历史"
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Okay. Vielen Dank für das Interview. 非常感谢 (接受我的) 采访。"
+        },
+        {
+          "type": "paragraph",
+          "text": "für 为了"
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Bitte, gern geshehen. 不用谢，乐意为您效劳。"
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Wie alt? Wie viele? (询问年龄，数量等)"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Wie alt...? / 多老 (询问年代，年龄)",
+                "Wie lang...? / 多长 (问长度)"
+              ],
+              [
+                "Wie hoch...? / 多高 (问高度)",
+                "Wie viele...? / 多少 (可数) (问数量)"
+              ],
+              [
+                "Wie groß...? / 多大，多高 (人) (问大小，身高)",
+                "Wie viel...? / 多少 (不可数) (问数量)"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "Beispiele",
+              ""
+            ],
+            "rows": [
+              [
+                "Beispiele",
+                ""
+              ],
+              [
+                "Wie alt bist du? / 你几岁？",
+                "Ich bin 20 Jahre alt. / 我20岁。"
+              ],
+              [
+                "Wie hoch ist der Berg? / 那座山多高？",
+                "Der Berg ist 300 Meter hoch. / 那座山有300米高。"
+              ],
+              [
+                "Wie groß ist Hans? / 汉斯多高？",
+                "Es ist 1, 75 Meter groß. / 他有1米75。"
+              ],
+              [
+                "Wie lang ist der Flus? / 这条河有多长？",
+                "Der Fluss ist 100 Kilometer lang. / 这条河有100千米长。"
+              ],
+              [
+                "Wie viele Kinder spielen Fußball? / 有多少小孩在踢足球？",
+                "Drei Kinder spielen Fußball. / 有三个小孩在踢足球。"
+              ],
+              [
+                "Wie viel verstehen Sie? / 您懂了多少？",
+                "Ich verstehe alles. / 我全懂了。"
+              ]
+            ],
+            "n_rows": 7,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "提问多用 wie + 形容词; 回答多用数字 + 量词 + 形容词。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "(...und jetzt noch ein Paar Zahlen.) Wie alt ist die Stadt Köln eigentlich? (现在还想问些数字",
+          "zh": ") 科隆这座城市到底有多古老了呢？",
+          "kind": "phrase"
+        },
+        {
+          "de": "Okay. Vielen Dank für das Interview.",
+          "zh": "非常感谢 (接受我的) 采访。",
+          "kind": "sentence"
+        },
+        {
+          "de": "für",
+          "zh": "为了",
+          "kind": "word"
+        },
+        {
+          "de": "Bitte, gern geshehen.",
+          "zh": "不用谢，乐意为您效劳。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie alt? Wie viele?",
+          "zh": "(询问年龄，数量等)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie alt...?",
+          "zh": "多老 (询问年代，年龄)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie lang...?",
+          "zh": "多长 (问长度)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie hoch...?",
+          "zh": "多高 (问高度)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie viele...?",
+          "zh": "多少 (可数) (问数量)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie groß...?",
+          "zh": "多大，多高 (人) (问大小，身高)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie viel...?",
+          "zh": "多少 (不可数) (问数量)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie alt bist du?",
+          "zh": "你几岁？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin 20 Jahre alt.",
+          "zh": "我20岁。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie hoch ist der Berg?",
+          "zh": "那座山多高？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Der Berg ist 300 Meter hoch.",
+          "zh": "那座山有300米高。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie groß ist Hans?",
+          "zh": "汉斯多高？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Es ist 1, 75 Meter groß.",
+          "zh": "他有1米75。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie lang ist der Flus?",
+          "zh": "这条河有多长？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Der Fluss ist 100 Kilometer lang.",
+          "zh": "这条河有100千米长。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie viele Kinder spielen Fußball?",
+          "zh": "有多少小孩在踢足球？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Drei Kinder spielen Fußball.",
+          "zh": "有三个小孩在踢足球。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie viel verstehen Sie?",
+          "zh": "您懂了多少？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich verstehe alles.",
+          "zh": "我全懂了。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l2-6-s10",
+      "order": 10,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. das Papier (hier Sg.) 纸 Ich finde kein Papier. 我找不到纸。\n补充：Papier Pl. 表示文件\n2. der Kugelschreiber, - 圆珠笔\nKugel 圆珠 + schreiben 写 = Kugelschreiber\n3. der Radiergummi, -s 橡皮\nradieren 擦 + Gummi 橡皮, 橡胶 = Radiergummi\n4. die Grammatik, -en 语法\nGrammatik 作语法解释时，通常用单数; 复数表示语法书上...。\n5. die Seite, -n 页 Die Aufgabe ist auf Seite 30. 作业在第30页上。\n补充：auf 在...的上面 (用于平面上)",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. das Papier (hier Sg.) 纸 Ich finde kein Papier. 我找不到纸。"
+        },
+        {
+          "type": "paragraph",
+          "text": "补充：Papier Pl. 表示文件"
+        },
+        {
+          "type": "paragraph",
+          "text": "2. der Kugelschreiber, - 圆珠笔"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kugel 圆珠 + schreiben 写 = Kugelschreiber"
+        },
+        {
+          "type": "paragraph",
+          "text": "3. der Radiergummi, -s 橡皮"
+        },
+        {
+          "type": "paragraph",
+          "text": "radieren 擦 + Gummi 橡皮, 橡胶 = Radiergummi"
+        },
+        {
+          "type": "paragraph",
+          "text": "4. die Grammatik, -en 语法"
+        },
+        {
+          "type": "paragraph",
+          "text": "Grammatik 作语法解释时，通常用单数; 复数表示语法书上...。"
+        },
+        {
+          "type": "paragraph",
+          "text": "5. die Seite, -n 页 Die Aufgabe ist auf Seite 30. 作业在第30页上。"
+        },
+        {
+          "type": "paragraph",
+          "text": "补充：auf 在...的上面 (用于平面上)"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Papier Pl.",
+          "zh": "表示文件",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kugel",
+          "zh": "圆珠 + schreiben 写 = Kugelschreiber",
+          "kind": "word"
+        },
+        {
+          "de": "radieren",
+          "zh": "擦 + Gummi 橡皮, 橡胶 = Radiergummi",
+          "kind": "word"
+        },
+        {
+          "de": "Grammatik",
+          "zh": "作语法解释时，通常用单数; 复数表示语法书上...。",
+          "kind": "word"
+        },
+        {
+          "de": "auf",
+          "zh": "在...的上面 (用于平面上)",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Papier",
+          "article": "das",
+          "zh": "纸",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Kugelschreiber",
+          "article": "der",
+          "plural": "-",
+          "zh": "圆珠笔",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Radiergummi",
+          "article": "der",
+          "plural": "-s",
+          "zh": "橡皮",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Grammatik",
+          "article": "die",
+          "plural": "-en",
+          "zh": "语法",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Seite",
+          "article": "die",
+          "plural": "-n",
+          "zh": "页",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l2-6-s11",
+      "order": 11,
+      "heading": "课堂用语",
+      "level": "h2",
+      "heading_path": [
+        "课堂用语"
+      ],
+      "kind": "mixed",
+      "body_text": "Wie bitte? | 您说什么? 请再说一遍。\nBitte wiederholen Sie! | 不好意思, 请您重复。\nIch verstehe nicht, bitte langsam. | 我不明白, 请说得慢一点。\nEntshuldigung, ich habe eine Frage. | 对不起，我有一个问题。\nBitte noch einmal. | 请再来一次。\nich weiß nicht. | 我不知道。",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Wie bitte?",
+              "您说什么? 请再说一遍。"
+            ],
+            [
+              "Bitte wiederholen Sie!",
+              "不好意思, 请您重复。"
+            ],
+            [
+              "Ich verstehe nicht, bitte langsam.",
+              "我不明白, 请说得慢一点。"
+            ],
+            [
+              "Entshuldigung, ich habe eine Frage.",
+              "对不起，我有一个问题。"
+            ],
+            [
+              "Bitte noch einmal.",
+              "请再来一次。"
+            ],
+            [
+              "ich weiß nicht.",
+              "我不知道。"
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Wie bitte?",
+                "您说什么? 请再说一遍。"
+              ],
+              [
+                "Bitte wiederholen Sie!",
+                "不好意思, 请您重复。"
+              ],
+              [
+                "Ich verstehe nicht, bitte langsam.",
+                "我不明白, 请说得慢一点。"
+              ],
+              [
+                "Entshuldigung, ich habe eine Frage.",
+                "对不起，我有一个问题。"
+              ],
+              [
+                "Bitte noch einmal.",
+                "请再来一次。"
+              ],
+              [
+                "ich weiß nicht.",
+                "我不知道。"
+              ]
+            ],
+            "n_rows": 6,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie bitte?",
+          "zh": "您说什么? 请再说一遍。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Bitte wiederholen Sie!",
+          "zh": "不好意思, 请您重复。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich verstehe nicht, bitte langsam.",
+          "zh": "我不明白, 请说得慢一点。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Entshuldigung, ich habe eine Frage.",
+          "zh": "对不起，我有一个问题。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Bitte noch einmal.",
+          "zh": "请再来一次。",
+          "kind": "sentence"
+        },
+        {
+          "de": "ich weiß nicht.",
+          "zh": "我不知道。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

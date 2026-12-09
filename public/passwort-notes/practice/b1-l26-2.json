@@ -1,0 +1,667 @@
+{
+  "lessonId": "b1-l26-2",
+  "unitId": "pd-b1-l26-2",
+  "items": [
+    {
+      "id": "pd-b1-l26-2-v1",
+      "german": "die Nachricht",
+      "zh": "新闻",
+      "sentenceDe": "die Nachricht",
+      "sentenceZh": "新闻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-2-v2",
+      "german": "Nachrichten lesen",
+      "zh": "看报纸，读新闻",
+      "sentenceDe": "Nachrichten lesen",
+      "sentenceZh": "看报纸，读新闻"
+    },
+    {
+      "id": "pd-b1-l26-2-v3",
+      "german": "Nachrichten sehen",
+      "zh": "看新闻",
+      "sentenceDe": "Nachrichten sehen",
+      "sentenceZh": "看新闻"
+    },
+    {
+      "id": "pd-b1-l26-2-v4",
+      "german": "die Schlagzeile",
+      "zh": "大标题",
+      "sentenceDe": "die Schlagzeile",
+      "sentenceZh": "大标题",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-2-v5",
+      "german": "Schlagzeile machen",
+      "zh": "引起轰动；上头条",
+      "sentenceDe": "Schlagzeile machen",
+      "sentenceZh": "引起轰动；上头条"
+    },
+    {
+      "id": "pd-b1-l26-2-p1",
+      "german": "täglich",
+      "zh": "每天",
+      "sentenceDe": "täglich",
+      "sentenceZh": "每天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p2",
+      "german": "wöchentlich",
+      "zh": "每周",
+      "sentenceDe": "wöchentlich",
+      "sentenceZh": "每周",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p3",
+      "german": "monatlich",
+      "zh": "每月的",
+      "sentenceDe": "monatlich",
+      "sentenceZh": "每月的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p4",
+      "german": "Peter sagt, dass er gut Deutsch spreche.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Peter sagt, dass er gut Deutsch spreche.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p5",
+      "german": "Deshalb kommt Konjuntiv I oft hinter solchen Verben vor",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Deshalb kommt Konjuntiv I oft hinter solchen Verben vor",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p6",
+      "german": "sagen",
+      "zh": "说",
+      "sentenceDe": "sagen",
+      "sentenceZh": "说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p7",
+      "german": "antworten",
+      "zh": "回答",
+      "sentenceDe": "antworten",
+      "sentenceZh": "回答",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p8",
+      "german": "behaupten",
+      "zh": "号称",
+      "sentenceDe": "behaupten",
+      "sentenceZh": "号称",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p9",
+      "german": "berichten",
+      "zh": "报道",
+      "sentenceDe": "berichten",
+      "sentenceZh": "报道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p10",
+      "german": "erklären",
+      "zh": "解释",
+      "sentenceDe": "erklären",
+      "sentenceZh": "解释",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p11",
+      "german": "erzählen",
+      "zh": "叙述",
+      "sentenceDe": "erzählen",
+      "sentenceZh": "叙述",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p12",
+      "german": "betonen",
+      "zh": "强调",
+      "sentenceDe": "betonen",
+      "sentenceZh": "强调",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p13",
+      "german": "bitten",
+      "zh": "请求",
+      "sentenceDe": "bitten",
+      "sentenceZh": "请求",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p14",
+      "german": "vermuten",
+      "zh": "估计",
+      "sentenceDe": "vermuten",
+      "sentenceZh": "估计",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p15",
+      "german": "erwarten",
+      "zh": "期待",
+      "sentenceDe": "erwarten",
+      "sentenceZh": "期待",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p16",
+      "german": "hoffen",
+      "zh": "希望",
+      "sentenceDe": "hoffen",
+      "sentenceZh": "希望",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p17",
+      "german": "glauben, denken, meinen",
+      "zh": "认为",
+      "sentenceDe": "glauben, denken, meinen",
+      "sentenceZh": "认为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p18",
+      "german": "fragen",
+      "zh": "问",
+      "sentenceDe": "fragen",
+      "sentenceZh": "问",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p19",
+      "german": "eine Frage stellen",
+      "zh": "提问",
+      "sentenceDe": "eine Frage stellen",
+      "sentenceZh": "提问",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p20",
+      "german": "wissen wollen",
+      "zh": "想知道",
+      "sentenceDe": "wissen wollen",
+      "sentenceZh": "想知道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p21",
+      "german": "Regel",
+      "zh": "规则",
+      "sentenceDe": "Regel",
+      "sentenceZh": "规则",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p22",
+      "german": "Peter sagt: \"Ich bin krank.\"",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Peter sagt: \"Ich bin krank.\"",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p23",
+      "german": "Peter sagt: \"Ich war krank.\"",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Peter sagt: \"Ich war krank.\"",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p24",
+      "german": "Peter sagt: \"Ich bin krank gewesen.\"",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Peter sagt: \"Ich bin krank gewesen.\"",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p25",
+      "german": "Peter sagt: \"Ich wusste nichts davon.\"",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Peter sagt: \"Ich wusste nichts davon.\"",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p26",
+      "german": "Peter sagt: \"Ich habe nichts davon gewusst.\"",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Peter sagt: \"Ich habe nichts davon gewusst.\"",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p27",
+      "german": "Man muss noch auf Zeitangabe/Ortsangabe/Personalpronomen/Possessivpronomen aufpassen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man muss noch auf Zeitangabe/Ortsangabe/Personalpronomen/Possessivpronomen aufpassen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p28",
+      "german": "Meine Mutter sagt: \" Ich fahre morgen nach Beijing. \"",
+      "zh": "我妈妈说：＂我明天要坐车去北京。＂",
+      "sentenceDe": "Meine Mutter sagt: \" Ich fahre morgen nach Beijing. \"",
+      "sentenceZh": "我妈妈说：＂我明天要坐车去北京。＂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p29",
+      "german": "Meine Mutter sagt, dass sie am nächsten Tag nach Beijing fahre.",
+      "zh": "我妈妈说，她在第二天要去北京。",
+      "sentenceDe": "Meine Mutter sagt, dass sie am nächsten Tag nach Beijing fahre.",
+      "sentenceZh": "我妈妈说，她在第二天要去北京。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p30",
+      "german": "Lisa sagt: \"Mein Bruder kann sehr gut Chinesisch sprechen. \" Lisa",
+      "zh": "说：＂我兄弟的中文说的很好。＂",
+      "sentenceDe": "Lisa sagt: \"Mein Bruder kann sehr gut Chinesisch sprechen. \" Lisa",
+      "sentenceZh": "说：＂我兄弟的中文说的很好。＂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p31",
+      "german": "Lisa sagt, dass ihr Bruder sehr gut Chinesisch sprechen könne. Lisa",
+      "zh": "说：＂我兄弟的中文说的很好。＂",
+      "sentenceDe": "Lisa sagt, dass ihr Bruder sehr gut Chinesisch sprechen könne. Lisa",
+      "sentenceZh": "说：＂我兄弟的中文说的很好。＂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p32",
+      "german": "In der Zeitung steht: \" In den letzten Jahren wurde der Verkehr immer dichter. \"",
+      "zh": "报纸上登着：＂在过去的几年里交通越来越拥堵了。＂",
+      "sentenceDe": "In der Zeitung steht: \" In den letzten Jahren wurde der Verkehr immer dichter. \"",
+      "sentenceZh": "报纸上登着：＂在过去的几年里交通越来越拥堵了。＂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p33",
+      "german": "In der Zeitung steht, dass in den letzten Jahren der Verkehr immer dichter geworden sei.",
+      "zh": "报纸上登着：＂在过去的几年里交通越来越拥堵了。＂",
+      "sentenceDe": "In der Zeitung steht, dass in den letzten Jahren der Verkehr immer dichter geworden sei.",
+      "sentenceZh": "报纸上登着：＂在过去的几年里交通越来越拥堵了。＂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p34",
+      "german": "Die Kinder sagen: \" Wir spielten gestern hier Fußball. \"",
+      "zh": "孩子们说：＂我们昨天在这踢足球来着。＂",
+      "sentenceDe": "Die Kinder sagen: \" Wir spielten gestern hier Fußball. \"",
+      "sentenceZh": "孩子们说：＂我们昨天在这踢足球来着。＂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p35",
+      "german": "Die Kinder sagen, dass sie am vorigen Tag dort Fußball gespielt hätten.",
+      "zh": "孩子们说：＂我们昨天在这踢足球来着。＂",
+      "sentenceDe": "Die Kinder sagen, dass sie am vorigen Tag dort Fußball gespielt hätten.",
+      "sentenceZh": "孩子们说：＂我们昨天在这踢足球来着。＂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p36",
+      "german": "Meine Eltern fragen mich: ”Hast du deine Hausaufgaben gemacht?”",
+      "zh": "我父母问我说：＂你作业做完了吗？＂",
+      "sentenceDe": "Meine Eltern fragen mich: ”Hast du deine Hausaufgaben gemacht?”",
+      "sentenceZh": "我父母问我说：＂你作业做完了吗？＂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p37",
+      "german": "Meine Eltern fragen mich, ob ich meine Hausaufgaben gemacht hätte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine Eltern fragen mich, ob ich meine Hausaufgaben gemacht hätte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-v6",
+      "german": "der Reservist",
+      "zh": "预备役军人",
+      "sentenceDe": "der Reservist",
+      "sentenceZh": "预备役军人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-2-v7",
+      "german": "wehren",
+      "zh": "保护",
+      "sentenceDe": "wehren",
+      "sentenceZh": "保护",
+      "pos": "vt"
+    },
+    {
+      "id": "pd-b1-l26-2-p38",
+      "german": "Grüezi, wir kommen von der Berner Zeitung. Dürfen wir Ihnen eine Frage stellen?",
+      "zh": "你好，我们是伯尔尼报社的，能不能问您个问题呢？",
+      "sentenceDe": "Grüezi, wir kommen von der Berner Zeitung. Dürfen wir Ihnen eine Frage stellen?",
+      "sentenceZh": "你好，我们是伯尔尼报社的，能不能问您个问题呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p39",
+      "german": "jm eine Frage stellen",
+      "zh": "向某人提问",
+      "sentenceDe": "jm eine Frage stellen",
+      "sentenceZh": "向某人提问",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p40",
+      "german": "Dürfen wir eine Frage an Sie stellen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dürfen wir eine Frage an Sie stellen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p41",
+      "german": "Was verbinden Sie mit der Schweiz? Also, ich meine, was fällt Ihnen als Erstes ein, wenn Sie an Ihr Land denken?",
+      "zh": "您会把什么和瑞士联系起来呢? 呃，我的意思是，如果想到您的国家，您首先想到的是什么？",
+      "sentenceDe": "Was verbinden Sie mit der Schweiz? Also, ich meine, was fällt Ihnen als Erstes ein, wenn Sie an Ihr Land denken?",
+      "sentenceZh": "您会把什么和瑞士联系起来呢? 呃，我的意思是，如果想到您的国家，您首先想到的是什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p42",
+      "german": "etwas mit etwas verbinden",
+      "zh": "把 … 和 … 联系起来",
+      "sentenceDe": "etwas mit etwas verbinden",
+      "sentenceZh": "把 … 和 … 联系起来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p43",
+      "german": "als Erstes = zuerst",
+      "zh": "首先",
+      "sentenceDe": "als Erstes = zuerst",
+      "sentenceZh": "首先",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p44",
+      "german": "etwas fällt jm ein",
+      "zh": "某事出现在脑海里；想到",
+      "sentenceDe": "etwas fällt jm ein",
+      "sentenceZh": "某事出现在脑海里；想到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p45",
+      "german": "Wir kommen von der Berner Zeitung und wüssten gern, was Sie für typisch schweizerisch halten.",
+      "zh": "我们来自伯尔尼报社，我们很想要知道，您觉得什么是典型的瑞士呢？",
+      "sentenceDe": "Wir kommen von der Berner Zeitung und wüssten gern, was Sie für typisch schweizerisch halten.",
+      "sentenceZh": "我们来自伯尔尼报社，我们很想要知道，您觉得什么是典型的瑞士呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p46",
+      "german": "wüssten",
+      "zh": "第二虚拟式，表示客气礼貌",
+      "sentenceDe": "wüssten",
+      "sentenceZh": "第二虚拟式，表示客气礼貌",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p47",
+      "german": "etwas für etwas halten",
+      "zh": "觉得 … 怎么样",
+      "sentenceDe": "etwas für etwas halten",
+      "sentenceZh": "觉得 … 怎么样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p48",
+      "german": "Entschuldigen Sie bitte. Wir wollen herausfinden, was eigentlich für die Schweiz charakteristisch ist.",
+      "zh": "对不起打扰下。我们想知道对于瑞士来说到底什么才是典型的。",
+      "sentenceDe": "Entschuldigen Sie bitte. Wir wollen herausfinden, was eigentlich für die Schweiz charakteristisch ist.",
+      "sentenceZh": "对不起打扰下。我们想知道对于瑞士来说到底什么才是典型的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p49",
+      "german": "charakteristisch = typisch",
+      "zh": "典型的；支配介词 für",
+      "sentenceDe": "charakteristisch = typisch",
+      "sentenceZh": "典型的；支配介词 für",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p50",
+      "german": "Was meinen Sie?",
+      "zh": "您怎么看？",
+      "sentenceDe": "Was meinen Sie?",
+      "sentenceZh": "您怎么看？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p51",
+      "german": "Das ist für mich die Neutralität.",
+      "zh": "我觉得应该是它的中立吧。",
+      "sentenceDe": "Das ist für mich die Neutralität.",
+      "sentenceZh": "我觉得应该是它的中立吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p52",
+      "german": "Ja, und ich denke da an unser Militär und die vielen Reservisten.",
+      "zh": "我想到了我们的军队还有我们的预备役军人。",
+      "sentenceDe": "Ja, und ich denke da an unser Militär und die vielen Reservisten.",
+      "sentenceZh": "我想到了我们的军队还有我们的预备役军人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p53",
+      "german": "Wir können uns selber wehren.",
+      "zh": "我们可以自己保护自己。",
+      "sentenceDe": "Wir können uns selber wehren.",
+      "sentenceZh": "我们可以自己保护自己。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p54",
+      "german": "Schweizer von sich selbst überzeugt.",
+      "zh": "瑞士人对自己坚信不疑。",
+      "sentenceDe": "Schweizer von sich selbst überzeugt.",
+      "sentenceZh": "瑞士人对自己坚信不疑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p55",
+      "german": "jn von etwas überzeugen",
+      "zh": "说服某人相信某事",
+      "sentenceDe": "jn von etwas überzeugen",
+      "sentenceZh": "说服某人相信某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p56",
+      "german": "von etwas überzeugt sein",
+      "zh": "对某事深信不疑",
+      "sentenceDe": "von etwas überzeugt sein",
+      "sentenceZh": "对某事深信不疑",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p57",
+      "german": "Schweizer Schokolade sei die beste Schokolade der Welt, so ein weit verbreiteter Standpunkt unter den Schweizern.",
+      "zh": "在瑞士人中广为传播的一种观点是，瑞士巧克力是世界上最好的巧克力。",
+      "sentenceDe": "Schweizer Schokolade sei die beste Schokolade der Welt, so ein weit verbreiteter Standpunkt unter den Schweizern.",
+      "sentenceZh": "在瑞士人中广为传播的一种观点是，瑞士巧克力是世界上最好的巧克力。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p58",
+      "german": "so",
+      "zh": "+ 人名：表示某人的观点，某人如是说",
+      "sentenceDe": "so",
+      "sentenceZh": "+ 人名：表示某人的观点，某人如是说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p59",
+      "german": "Wir werden mit Deutschland weiter zusammenarbeiten.",
+      "zh": "我们将继续和德国深入合作.",
+      "sentenceDe": "Wir werden mit Deutschland weiter zusammenarbeiten.",
+      "sentenceZh": "我们将继续和德国深入合作.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p60",
+      "german": "Wir würden mit Deutschland weiter zusammenarbeiten, so der Präsident Xi.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir würden mit Deutschland weiter zusammenarbeiten, so der Präsident Xi.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p61",
+      "german": "verbreitet",
+      "zh": "第二分词做形容词",
+      "sentenceDe": "verbreitet",
+      "sentenceZh": "第二分词做形容词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p62",
+      "german": "unter den Schweizern",
+      "zh": "在瑞士人之间",
+      "sentenceDe": "unter den Schweizern",
+      "sentenceZh": "在瑞士人之间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p63",
+      "german": "Überhaupt seien die Schweizer bekannt für ihre Korrektheit und Sauberkeit, alles funktioniere bei ihnen bestens.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Überhaupt seien die Schweizer bekannt für ihre Korrektheit und Sauberkeit, alles funktioniere bei ihnen bestens.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p64",
+      "german": "bekannt für",
+      "zh": "以 … 闻名",
+      "sentenceDe": "bekannt für",
+      "sentenceZh": "以 … 闻名",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p65",
+      "german": "Viele der Befragten nennen die politische Neutralität eine Schweizer Eigenschaft.",
+      "zh": "有很多被访这也提到了，瑞士政治上的中立也是瑞士的特征。",
+      "sentenceDe": "Viele der Befragten nennen die politische Neutralität eine Schweizer Eigenschaft.",
+      "sentenceZh": "有很多被访这也提到了，瑞士政治上的中立也是瑞士的特征。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p66",
+      "german": "nennen",
+      "zh": "举例，提及",
+      "sentenceDe": "nennen",
+      "sentenceZh": "举例，提及",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p67",
+      "german": "Dass die Schweizer im Falle eines Angriffs sich selbst verteidigen könnten, weil jeder Mann eine Waffe besitze, behaupten dagegen nur wenige der Befrageten.",
+      "zh": "与之相反，被访者中少数人号称，瑞士人如果受到攻击完全可以自己保卫自己，因为每一个瑞士男公民都拥有武器。",
+      "sentenceDe": "Dass die Schweizer im Falle eines Angriffs sich selbst verteidigen könnten, weil jeder Mann eine Waffe besitze, behaupten dagegen nur wenige der Befrageten.",
+      "sentenceZh": "与之相反，被访者中少数人号称，瑞士人如果受到攻击完全可以自己保卫自己，因为每一个瑞士男公民都拥有武器。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p68",
+      "german": "dagegen",
+      "zh": "与之相反",
+      "sentenceDe": "dagegen",
+      "sentenceZh": "与之相反",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p69",
+      "german": "im Falle eines Angriffs",
+      "zh": "碰到被攻击的情况",
+      "sentenceDe": "im Falle eines Angriffs",
+      "sentenceZh": "碰到被攻击的情况",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p70",
+      "german": "sich verteidigen",
+      "zh": "自己保卫自己",
+      "sentenceDe": "sich verteidigen",
+      "sentenceZh": "自己保卫自己",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p71",
+      "german": "eine Waffe besitzen",
+      "zh": "拥有武器",
+      "sentenceDe": "eine Waffe besitzen",
+      "sentenceZh": "拥有武器",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p72",
+      "german": "Mehrfach gelobt wurde die Sprachenvielfalt; sie mache die Schweizer interessant, heißt es.",
+      "zh": "语言的多样性也被多次夸赞，因为语言多样性使得瑞士人更加有趣了。",
+      "sentenceDe": "Mehrfach gelobt wurde die Sprachenvielfalt; sie mache die Schweizer interessant, heißt es.",
+      "sentenceZh": "语言的多样性也被多次夸赞，因为语言多样性使得瑞士人更加有趣了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p73",
+      "german": "loben",
+      "zh": "表扬",
+      "sentenceDe": "loben",
+      "sentenceZh": "表扬",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p74",
+      "german": "es heißt = man sagt",
+      "zh": "据说",
+      "sentenceDe": "es heißt = man sagt",
+      "sentenceZh": "据说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p75",
+      "german": "Über eine Sache klagen allerdings viele.",
+      "zh": "但是还有很多人抱怨一件事。",
+      "sentenceDe": "Über eine Sache klagen allerdings viele.",
+      "sentenceZh": "但是还有很多人抱怨一件事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-2-p76",
+      "german": "über etwas klagen",
+      "zh": "抱怨",
+      "sentenceDe": "über etwas klagen",
+      "sentenceZh": "抱怨",
+      "pos": "phrase"
+    }
+  ]
+}

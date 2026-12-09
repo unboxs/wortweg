@@ -1,0 +1,294 @@
+{
+  "lessonId": "a1-l3-2",
+  "unitId": "pd-a1-l3-2",
+  "items": [
+    {
+      "id": "pd-a1-l3-2-p1",
+      "german": "Sie sind also eine Kandidatin für \"Meine Familie und ich\"?",
+      "zh": "您是 \"我和我家\" 节目组的一个候选人吧？",
+      "sentenceDe": "Sie sind also eine Kandidatin für \"Meine Familie und ich\"?",
+      "sentenceZh": "您是 \"我和我家\" 节目组的一个候选人吧？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p2",
+      "german": "Wie heißen Sie?",
+      "zh": "您叫什么名字？ Ich heiße...",
+      "sentenceDe": "Wie heißen Sie?",
+      "sentenceZh": "您叫什么名字？ Ich heiße...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p3",
+      "german": "Wie ist Ihr Name?",
+      "zh": "请问您的名字是？ Mein Name ist...",
+      "sentenceDe": "Wie ist Ihr Name?",
+      "sentenceZh": "请问您的名字是？ Mein Name ist...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p4",
+      "german": "Wie ist Ihr Familienname?",
+      "zh": "请问您贵姓？ Mein Familienname ist...",
+      "sentenceDe": "Wie ist Ihr Familienname?",
+      "sentenceZh": "请问您贵姓？ Mein Familienname ist...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p5",
+      "german": "Wie ist Ihr Vorname?",
+      "zh": "请问您的名是？ Mein Vorname ist...",
+      "sentenceDe": "Wie ist Ihr Vorname?",
+      "sentenceZh": "请问您的名是？ Mein Vorname ist...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p6",
+      "german": "Wie alt sind Sie?",
+      "zh": "请问您的年龄是？",
+      "sentenceDe": "Wie alt sind Sie?",
+      "sentenceZh": "请问您的年龄是？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p7",
+      "german": "Ich bin ... jahre alt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin ... jahre alt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p8",
+      "german": "Was sind Sie von Beruf?",
+      "zh": "请问您的职业是？",
+      "sentenceDe": "Was sind Sie von Beruf?",
+      "sentenceZh": "请问您的职业是？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p9",
+      "german": "Ich bin...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p10",
+      "german": "Wie ist Ihr Familienstand?",
+      "zh": "请问您的婚姻状况是？",
+      "sentenceDe": "Wie ist Ihr Familienstand?",
+      "sentenceZh": "请问您的婚姻状况是？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p11",
+      "german": "Sind Sie verheiratet?",
+      "zh": "请问您是否已婚？",
+      "sentenceDe": "Sind Sie verheiratet?",
+      "sentenceZh": "请问您是否已婚？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p12",
+      "german": "Ja./Nein.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja./Nein.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p13",
+      "german": "Haben Sie Kinder?",
+      "zh": "您有孩子吗？",
+      "sentenceDe": "Haben Sie Kinder?",
+      "sentenceZh": "您有孩子吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p14",
+      "german": "Wie alt sind Ihre Kinder?",
+      "zh": "您的孩子几岁？",
+      "sentenceDe": "Wie alt sind Ihre Kinder?",
+      "sentenceZh": "您的孩子几岁？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p15",
+      "german": "Sie sind ...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie sind ...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p16",
+      "german": "Wie heißt du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie heißt du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p17",
+      "german": "Wie ist dein Name?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie ist dein Name?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p18",
+      "german": "Wie ist dein Familienname?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie ist dein Familienname?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p19",
+      "german": "Wie ist dein Vorname?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie ist dein Vorname?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p20",
+      "german": "Wie alt bist du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie alt bist du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p21",
+      "german": "Was bist du von Beruf?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was bist du von Beruf?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p22",
+      "german": "Wie ist dein Familienstand?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie ist dein Familienstand?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p23",
+      "german": "Bist du verheiratet?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bist du verheiratet?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p24",
+      "german": "Hast du Kinder?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hast du Kinder?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p25",
+      "german": "Wie alt sind deine Kinder?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie alt sind deine Kinder?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p26",
+      "german": "Ich habe ein Foto.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe ein Foto.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p27",
+      "german": "Ich habe zwei Kinder.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe zwei Kinder.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p28",
+      "german": "Ich habe viele Bücher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe viele Bücher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p29",
+      "german": "Ich bin Irene Mainka.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin Irene Mainka.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p30",
+      "german": "Ich bin aus China.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin aus China.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p31",
+      "german": "Ich bin in Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin in Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p32",
+      "german": "Ich bin Krankenschwester.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin Krankenschwester.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p33",
+      "german": "Ich bin 34 Jahre alt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin 34 Jahre alt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p34",
+      "german": "Ich bin verheiratet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin verheiratet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p35",
+      "german": "Ich bin nicht groß.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin nicht groß.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p36",
+      "german": "kein",
+      "zh": "也适用这个规律",
+      "sentenceDe": "kein",
+      "sentenceZh": "也适用这个规律",
+      "pos": "phrase"
+    }
+  ]
+}

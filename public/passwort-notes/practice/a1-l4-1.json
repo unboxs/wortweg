@@ -1,0 +1,406 @@
+{
+  "lessonId": "a1-l4-1",
+  "unitId": "pd-a1-l4-1",
+  "items": [
+    {
+      "id": "pd-a1-l4-1-v1",
+      "german": "die Kellnerin",
+      "zh": "女服务员",
+      "sentenceDe": "die Kellnerin",
+      "sentenceZh": "女服务员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-1-v2",
+      "german": "der Kellner",
+      "zh": "(饭店或咖啡厅的) 服务员",
+      "sentenceDe": "der Kellner",
+      "sentenceZh": "(饭店或咖啡厅的) 服务员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-1-v3",
+      "german": "das Münster",
+      "zh": "大教堂",
+      "sentenceDe": "das Münster",
+      "sentenceZh": "大教堂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-1-v4",
+      "german": "die Kirche",
+      "zh": "教堂",
+      "sentenceDe": "die Kirche",
+      "sentenceZh": "教堂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-1-v5",
+      "german": "das Obst",
+      "zh": "水果",
+      "sentenceDe": "das Obst",
+      "sentenceZh": "水果",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-1-v6",
+      "german": "die Marktfrau",
+      "zh": "市场女贩",
+      "sentenceDe": "die Marktfrau",
+      "sentenceZh": "市场女贩",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-1-v7",
+      "german": "der Marktmann",
+      "zh": "市场男商贩",
+      "sentenceDe": "der Marktmann",
+      "sentenceZh": "市场男商贩",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-1-v8",
+      "german": "der Marktstand",
+      "zh": "货摊",
+      "sentenceDe": "der Marktstand",
+      "sentenceZh": "货摊",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-1-v9",
+      "german": "der Fotograf",
+      "zh": "摄影师",
+      "sentenceDe": "der Fotograf",
+      "sentenceZh": "摄影师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-1-p1",
+      "german": "Obst",
+      "zh": "的 O 发长音",
+      "sentenceDe": "Obst",
+      "sentenceZh": "的 O 发长音",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p2",
+      "german": "Stand",
+      "zh": "摊位，展位",
+      "sentenceDe": "Stand",
+      "sentenceZh": "摊位，展位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p3",
+      "german": "verbinden",
+      "zh": "连线，链接 Bitte verbinden Sie. 请连线。",
+      "sentenceDe": "verbinden",
+      "sentenceZh": "连线，链接 Bitte verbinden Sie. 请连线。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p4",
+      "german": "Moment bitte, ich verbinde.",
+      "zh": "请您稍等，我为您转接。",
+      "sentenceDe": "Moment bitte, ich verbinde.",
+      "sentenceZh": "请您稍等，我为您转接。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p5",
+      "german": "es gibt",
+      "zh": "有，存在 Es gibt dort ein Cafe und einen Markstand. 那里有一个咖啡馆和一个摊位。",
+      "sentenceDe": "es gibt",
+      "sentenceZh": "有，存在 Es gibt dort ein Cafe und einen Markstand. 那里有一个咖啡馆和一个摊位。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p6",
+      "german": "haben",
+      "zh": "和 es gibt 的区别",
+      "sentenceDe": "haben",
+      "sentenceZh": "和 es gibt 的区别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p7",
+      "german": "es gibt + A (第四格宾语), einen Markstand",
+      "zh": "是 ein Markstand 的四格宾语",
+      "sentenceDe": "es gibt + A (第四格宾语), einen Markstand",
+      "sentenceZh": "是 ein Markstand 的四格宾语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p8",
+      "german": "kaufen",
+      "zh": "买 Wir kaufen Obst und Gemüser. 我们买水果和蔬菜。",
+      "sentenceDe": "kaufen",
+      "sentenceZh": "买 Wir kaufen Obst und Gemüser. 我们买水果和蔬菜。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p9",
+      "german": "verkaufen",
+      "zh": "卖 Die Markfrau verkauft Obst und Gemüser. 这个市场女商贩在卖水果和蔬菜。",
+      "sentenceDe": "verkaufen",
+      "sentenceZh": "卖 Die Markfrau verkauft Obst und Gemüser. 这个市场女商贩在卖水果和蔬菜。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p10",
+      "german": "fotografieren",
+      "zh": "拍照 Ich fotografiere gern. 我喜欢拍照。",
+      "sentenceDe": "fotografieren",
+      "sentenceZh": "拍照 Ich fotografiere gern. 我喜欢拍照。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p11",
+      "german": "es gibt",
+      "zh": "+ 第四格宾语：Es gibt ein Cafe und einen Marktstand.",
+      "sentenceDe": "es gibt",
+      "sentenceZh": "+ 第四格宾语：Es gibt ein Cafe und einen Marktstand.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p12",
+      "german": "bringen",
+      "zh": "+ 第四格宾语：Die Kellnen bringt einen Kaffee.",
+      "sentenceDe": "bringen",
+      "sentenceZh": "+ 第四格宾语：Die Kellnen bringt einen Kaffee.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p13",
+      "german": "lesen",
+      "zh": "+ 第四格宾语：Ein Mann liest ein Buch.",
+      "sentenceDe": "lesen",
+      "sentenceZh": "+ 第四格宾语：Ein Mann liest ein Buch.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p14",
+      "german": "verkaufen",
+      "zh": "+ 第四格宾语：Die Marktfrau verkauft Obst und Gemüser.",
+      "sentenceDe": "verkaufen",
+      "sentenceZh": "+ 第四格宾语：Die Marktfrau verkauft Obst und Gemüser.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p15",
+      "german": "essen",
+      "zh": "+ 第四格宾语：Das Kind isst ein Eis.",
+      "sentenceDe": "essen",
+      "sentenceZh": "+ 第四格宾语：Das Kind isst ein Eis.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p16",
+      "german": "fotografieren",
+      "zh": "+ 第四格宾语：Marlene Steinmann fotografiert den Münsterplatz.",
+      "sentenceDe": "fotografieren",
+      "sentenceZh": "+ 第四格宾语：Marlene Steinmann fotografiert den Münsterplatz.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p17",
+      "german": "sein",
+      "zh": "+ 表语：表语是第一格 Das ist ein Markt. Nominativ (Nom./N.)",
+      "sentenceDe": "sein",
+      "sentenceZh": "+ 表语：表语是第一格 Das ist ein Markt. Nominativ (Nom./N.)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p18",
+      "german": "es gibt",
+      "zh": "+ 第四格宾语 Es gibt hier einen Markt. Akkusativ (Akk./A.)",
+      "sentenceDe": "es gibt",
+      "sentenceZh": "+ 第四格宾语 Es gibt hier einen Markt. Akkusativ (Akk./A.)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p19",
+      "german": "fotografieren",
+      "zh": "+ 第四格宾语 Frau Steinmann fotografiert dein Markt. Akkusativ (Akk./A.)",
+      "sentenceDe": "fotografieren",
+      "sentenceZh": "+ 第四格宾语 Frau Steinmann fotografiert dein Markt. Akkusativ (Akk./A.)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p20",
+      "german": "Das ist ein Marktstand.",
+      "zh": "这是一个摊位",
+      "sentenceDe": "Das ist ein Marktstand.",
+      "sentenceZh": "这是一个摊位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p21",
+      "german": "Es gibt einen Marktstand.",
+      "zh": "有一个摊位",
+      "sentenceDe": "Es gibt einen Marktstand.",
+      "sentenceZh": "有一个摊位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p22",
+      "german": "Das ist ein Cafe.",
+      "zh": "这是一家咖啡馆",
+      "sentenceDe": "Das ist ein Cafe.",
+      "sentenceZh": "这是一家咖啡馆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p23",
+      "german": "Es gibt ein Cafe.",
+      "zh": "有一个咖啡馆",
+      "sentenceDe": "Es gibt ein Cafe.",
+      "sentenceZh": "有一个咖啡馆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p24",
+      "german": "Das ist eine Kirche.",
+      "zh": "这是一座教堂",
+      "sentenceDe": "Das ist eine Kirche.",
+      "sentenceZh": "这是一座教堂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p25",
+      "german": "Es gibt eine Kirche.",
+      "zh": "有一座教堂",
+      "sentenceDe": "Es gibt eine Kirche.",
+      "sentenceZh": "有一座教堂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p26",
+      "german": "Das sind Restaurants.",
+      "zh": "这些是餐馆",
+      "sentenceDe": "Das sind Restaurants.",
+      "sentenceZh": "这些是餐馆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p27",
+      "german": "Es gibt Restaurants.",
+      "zh": "有很多餐馆",
+      "sentenceDe": "Es gibt Restaurants.",
+      "sentenceZh": "有很多餐馆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p28",
+      "german": "Was ist das?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was ist das?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p29",
+      "german": "Was gibt es hier?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was gibt es hier?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p30",
+      "german": "Regel (规律)",
+      "zh": "只有阳性名词单数形式发生变化。",
+      "sentenceDe": "Regel (规律)",
+      "sentenceZh": "只有阳性名词单数形式发生变化。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p31",
+      "german": "Das ist der Marktstand.",
+      "zh": "这就是那个摊位",
+      "sentenceDe": "Das ist der Marktstand.",
+      "sentenceZh": "这就是那个摊位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p32",
+      "german": "Sie fotografiert den Marktstand.",
+      "zh": "她在拍那个摊位",
+      "sentenceDe": "Sie fotografiert den Marktstand.",
+      "sentenceZh": "她在拍那个摊位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p33",
+      "german": "Das ist das Cafe.",
+      "zh": "这就是那个咖啡馆",
+      "sentenceDe": "Das ist das Cafe.",
+      "sentenceZh": "这就是那个咖啡馆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p34",
+      "german": "Sie fotografiert das Cafe.",
+      "zh": "她在拍那个咖啡馆",
+      "sentenceDe": "Sie fotografiert das Cafe.",
+      "sentenceZh": "她在拍那个咖啡馆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p35",
+      "german": "Das ist die Kirche.",
+      "zh": "这就是那个座教堂",
+      "sentenceDe": "Das ist die Kirche.",
+      "sentenceZh": "这就是那个座教堂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p36",
+      "german": "Sie fotografiert die Kirche.",
+      "zh": "她在拍那个教堂",
+      "sentenceDe": "Sie fotografiert die Kirche.",
+      "sentenceZh": "她在拍那个教堂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p37",
+      "german": "Das sind die Restaurants.",
+      "zh": "这就是那些饭店",
+      "sentenceDe": "Das sind die Restaurants.",
+      "sentenceZh": "这就是那些饭店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p38",
+      "german": "Sie fotografiert die Restaurants.",
+      "zh": "她在拍那些饭店",
+      "sentenceDe": "Sie fotografiert die Restaurants.",
+      "sentenceZh": "她在拍那些饭店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p39",
+      "german": "Was ist das?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was ist das?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p40",
+      "german": "Was fotografiert Frau Steinmann?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was fotografiert Frau Steinmann?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-1-p41",
+      "german": "Regel (规律)",
+      "zh": "只有阳性名词单数形式发生变化。",
+      "sentenceDe": "Regel (规律)",
+      "sentenceZh": "只有阳性名词单数形式发生变化。",
+      "pos": "phrase"
+    }
+  ]
+}
