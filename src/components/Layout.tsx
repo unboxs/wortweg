@@ -4,6 +4,7 @@ import { Flame, Headphones, LayoutDashboard, List as ListIcon, Monitor, Moon, Pl
 import { useEffect, useState } from 'react'
 import { useStore } from '../store'
 import { THEME_LABEL, nextTheme, normalizeTheme } from '../lib/theme-mode'
+import { BANK_LEARNED_CHANGED_EVENT } from '../lib/bank-learned'
 import {
   countDistinctLearnedWords,
   loadBankLearned,
@@ -54,10 +55,12 @@ function MobileHeaderStats() {
     const refresh = () => setBankLearned(loadBankLearned())
     window.addEventListener('focus', refresh)
     window.addEventListener('storage', refresh)
+    window.addEventListener(BANK_LEARNED_CHANGED_EVENT, refresh)
     document.addEventListener('visibilitychange', refresh)
     return () => {
       window.removeEventListener('focus', refresh)
       window.removeEventListener('storage', refresh)
+      window.removeEventListener(BANK_LEARNED_CHANGED_EVENT, refresh)
       document.removeEventListener('visibilitychange', refresh)
     }
   }, [])

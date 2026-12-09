@@ -2,6 +2,8 @@
 
 export const BANK_LEARNED_STORAGE_KEY = 'wortweg-bank-learned-v1'
 
+export const BANK_LEARNED_CHANGED_EVENT = 'wortweg-bank-learned-changed'
+
 export type BankLearnedKey = string
 
 /** Stable key: categoryId::german (trim). */
@@ -33,6 +35,9 @@ export function loadBankLearned(storage: Pick<Storage, 'getItem'> = localStorage
 export function saveBankLearned(keys: Iterable<BankLearnedKey>, storage: Pick<Storage, 'setItem'> = localStorage): void {
   const list = [...new Set(keys)]
   storage.setItem(BANK_LEARNED_STORAGE_KEY, JSON.stringify(list))
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new CustomEvent(BANK_LEARNED_CHANGED_EVENT))
+  }
 }
 
 export function markBankLearned(
@@ -42,6 +47,17 @@ export function markBankLearned(
   const next = loadBankLearned(storage)
   const add = Array.isArray(keys) ? keys : [keys]
   for (const k of add) next.add(k)
+  saveBankLearned(next, storage)
+  return next
+}
+
+export function unmarkBankLearned(
+  keys: BankLearnedKey | BankLearnedKey[],
+  storage: Pick<Storage, 'getItem' | 'setItem'> = localStorage,
+): Set<BankLearnedKey> {
+  const next = loadBankLearned(storage)
+  const remove = Array.isArray(keys) ? keys : [keys]
+  for (const k of remove) next.delete(k)
   saveBankLearned(next, storage)
   return next
 }

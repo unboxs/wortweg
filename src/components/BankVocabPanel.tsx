@@ -13,13 +13,19 @@ import {
   countLearnedInCategory,
   loadBankLearned,
   markBankLearned,
+  unmarkBankLearned,
   type BankLearnedKey,
 } from '../lib/bank-learned'
 import {
   keysLearnedFromStep,
+  type BankMatchStep,
   type BankRoundStep,
   type BankWordRef,
 } from '../lib/bank-vocab-round'
+import {
+  keysToMarkLearnedOnCorrect,
+  splitMatchWords,
+} from '../lib/bank-test-unknown'
 import {
   buildTestStepsForWords,
   mergeLearnMarks,
@@ -77,6 +83,9 @@ export default function BankVocabPanel() {
   const [roundNewLearned, setRoundNewLearned] = useState<BankLearnedKey[]>([])
   const [finished, setFinished] = useState(false)
   const [pickedLearned, setPickedLearned] = useState<Set<BankLearnedKey>>(() => new Set())
+
+  /** COM-34: keys that failed in the current test round. Reset only by startSession. */
+  const testFailedRef = useRef<Set<BankLearnedKey>>(new Set())
 
   const refreshLearned = () => setLearned(loadBankLearned())
 
@@ -197,6 +206,8 @@ export default function BankVocabPanel() {
     setPhase('summary')
     setView('summary')
     // Persist 学过 only for words that cleared as known
+    // COM-34: words judged 学会 by the learning/filter flow are no longer test-failed
+    for (const w of known) testFailedRef.current.delete(w.key)
     if (known.length) {
       const before = loadBankLearned()
       const keys = known.map((w) => w.key)
@@ -229,14 +240,58 @@ export default function BankVocabPanel() {
   const onStepCorrect = (step: BankRoundStep) => {
     recordStudy(1)
     setRoundCorrect((n) => n + 1)
-    const keys = keysLearnedFromStep(step, true)
-    const before = loadBankLearned()
-    const fresh = keys.filter((k) => !before.has(k))
+    const keys = keysToMarkLearnedOnCorrect(step, testFailedRef.current)
     if (keys.length) {
+      const before = loadBankLearned()
+      const fresh = keys.filter((k) => !before.has(k))
       const next = markBankLearned(keys)
       setLearned(next)
       if (fresh.length) setRoundNewLearned((prev) => [...new Set([...prev, ...fresh])])
     }
+  }
+
+  /** COM-34: 连线整组完成——连错过的按测试不会处理，没连错的标学过。 */
+  const handleMatchComplete = (step: BankMatchStep, mismatchedGermans: string[]) => {
+    recordStudy(1)
+    setRoundCorrect((n) => n + 1)
+    const { clean, mismatched } = splitMatchWords(step, mismatchedGermans)
+    for (const w of mismatched) testFailedRef.current.add(w.key)
+    if (mismatched.length) unmarkBankLearned(mismatched.map((w) => w.key))
+    const cleanKeys = clean.map((w) => w.key).filter((k) => !testFailedRef.current.has(k))
+    const before = loadBankLearned()
+    const fresh = cleanKeys.filter((k) => !before.has(k))
+    if (cleanKeys.length) markBankLearned(cleanKeys)
+    setLearned(loadBankLearned())
+    const mismatchedKeys = new Set(mismatched.map((w) => w.key))
+    setKnownWords((prev) => prev.filter((k) => !mismatchedKeys.has(k.key)))
+    setUnknownWords((prev) => {
+      const existing = new Set(prev.map((k) => k.key))
+      const toAdd = mismatched.filter((w) => !existing.has(w.key))
+      return toAdd.length ? [...prev, ...toAdd] : prev
+    })
+    setRoundNewLearned((prev) => {
+      const filtered = prev.filter((k) => !mismatchedKeys.has(k))
+      return fresh.length ? [...new Set([...filtered, ...fresh])] : filtered
+    })
+  }
+
+  /**
+   * COM-34: 记为「测试中不会」——移出已保存学过集合，加入本轮失败集，
+   * 从学会了移到还不会，并从本轮新学过列表移除。
+   */
+  const recordTestUnknownBatch = (words: BankWordRef[]) => {
+    if (words.length === 0) return
+    for (const w of words) testFailedRef.current.add(w.key)
+    const next = unmarkBankLearned(words.map((w) => w.key))
+    setLearned(next)
+    const keys = new Set(words.map((w) => w.key))
+    setKnownWords((prev) => prev.filter((k) => !keys.has(k.key)))
+    setUnknownWords((prev) => {
+      const existing = new Set(prev.map((k) => k.key))
+      const toAdd = words.filter((w) => !existing.has(w.key))
+      return toAdd.length ? [...prev, ...toAdd] : prev
+    })
+    setRoundNewLearned((prev) => prev.filter((k) => !keys.has(k)))
   }
 
   const advanceTest = () => {
@@ -254,9 +309,7 @@ export default function BankVocabPanel() {
    */
   const recordTestDontKnow = (step: BankRoundStep) => {
     if (step.kind === 'match') return
-    const w = step.word
-    setKnownWords((prev) => prev.filter((k) => k.key !== w.key))
-    setUnknownWords((prev) => (prev.some((k) => k.key === w.key) ? prev : [...prev, w]))
+    recordTestUnknownBatch([step.word])
   }
 
   const learnedEntries = useMemo(() => {
@@ -559,10 +612,18 @@ export default function BankVocabPanel() {
             onStepCorrect(step)
             advanceTest()
           }}
-          onWrongContinue={advanceTest}
-          onMatchComplete={(ok) => {
-            if (ok) onStepCorrect(step)
+          onWrongContinue={() => {
+            if (step.kind !== 'match') recordTestUnknownBatch([step.word])
             advanceTest()
+          }}
+          onMatchComplete={(_ok, mismatchedGermans) => {
+            if (step.kind === 'match') handleMatchComplete(step, mismatchedGermans)
+            advanceTest()
+          }}
+          onMatchMismatch={(german) => {
+            if (step.kind !== 'match') return
+            const word = step.words.find((w) => w.german === german)
+            if (word) recordTestUnknownBatch([word])
           }}
           onDontKnow={() => {
             recordTestDontKnow(step)
@@ -780,13 +841,16 @@ function BankRoundStepView({
   onCorrect,
   onWrongContinue,
   onMatchComplete,
+  onMatchMismatch,
   onDontKnow,
 }: {
   step: BankRoundStep
   play: (text: string, rate?: number) => void
   onCorrect: () => void
   onWrongContinue: () => void
-  onMatchComplete: (ok: boolean) => void
+  onMatchComplete: (ok: boolean, mismatchedGermans: string[]) => void
+  /** COM-34: 连线连错时立即记为本轮不会（不必等整组连完） */
+  onMatchMismatch?: (german: string) => void
   /** 「这个不会，记录」：记为本轮不会并立即下一题 */
   onDontKnow: () => void
 }) {
@@ -918,7 +982,13 @@ function BankRoundStepView({
   }, [stepKey, typed, status])
 
   if (step.kind === 'match') {
-    return <InlineMatchStep pairs={step.pairs} onDone={() => onMatchComplete(true)} />
+    return (
+      <InlineMatchStep
+        pairs={step.pairs}
+        onDone={(mismatched) => onMatchComplete(true, mismatched)}
+        onMismatch={onMatchMismatch}
+      />
+    )
   }
 
   const title =
@@ -1067,14 +1137,17 @@ function BankRoundStepView({
 function InlineMatchStep({
   pairs,
   onDone,
+  onMismatch,
 }: {
   pairs: { id: string; german: string; zh: string }[]
-  onDone: () => void
+  onDone: (mismatchedGermans: string[]) => void
+  onMismatch?: (german: string) => void
 }) {
   const [batch, setBatch] = useState<MatchRound | null>(null)
   const [locked, setLocked] = useState<Set<string>>(() => new Set())
   const [selWord, setSelWord] = useState<string | null>(null)
   const [wrongZh, setWrongZh] = useState<string | null>(null)
+  const mismatchedRef = useRef<Set<string>>(new Set())
 
   const pairsKey = pairs.map((p) => p.id).join('|')
   useEffect(() => {
@@ -1082,6 +1155,7 @@ function InlineMatchStep({
     setLocked(new Set())
     setSelWord(null)
     setWrongZh(null)
+    mismatchedRef.current = new Set()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pairsKey])
 
@@ -1140,8 +1214,13 @@ function InlineMatchStep({
                     const willComplete = locked.size + 1 === batch.pairs.length
                     setLocked((prev) => new Set(prev).add(word))
                     setSelWord(null)
-                    if (willComplete) window.setTimeout(onDone, 450)
+                    if (willComplete) {
+                      const mismatched = [...mismatchedRef.current]
+                      window.setTimeout(() => onDone(mismatched), 450)
+                    }
                   } else {
+                    mismatchedRef.current.add(selWord)
+                    onMismatch?.(selWord)
                     setWrongZh(zh)
                     window.setTimeout(() => setWrongZh(null), 550)
                     setSelWord(null)
