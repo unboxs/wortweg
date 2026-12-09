@@ -107,8 +107,9 @@ export default function CoursePath() {
     }
     const w = trail.clientWidth
     const h = trail.clientHeight
-    setSnakeSize({ w, h })
-    setSnakeD(snakePathThroughCenters(points))
+    const d = snakePathThroughCenters(points)
+    setSnakeSize(prev => (prev.w === w && prev.h === h ? prev : { w, h }))
+    setSnakeD(prev => (prev === d ? prev : d))
   }
 
   useLayoutEffect(() => {
