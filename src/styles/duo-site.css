@@ -344,12 +344,6 @@ html.dark .course-path-badge {
   color: var(--duo-green) !important;
   background: color-mix(in srgb, var(--duo-green) 20%, transparent) !important;
 }
-.course-path-sticky {
-  border-color: color-mix(in srgb, var(--duo-green) 35%, transparent) !important;
-}
-html.dark .course-path-sticky {
-  border-color: color-mix(in srgb, var(--duo-green) 28%, transparent) !important;
-}
 .listen-chapter-narrator {
   border-left-color: color-mix(in srgb, var(--duo-green) 55%, transparent) !important;
 }

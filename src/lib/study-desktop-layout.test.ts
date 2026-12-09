@@ -16,22 +16,22 @@ function trailUsedWidthPx(viewportWidth: number, remPx = 16): number {
 }
 
 describe('study/course desktop layout (t143u)', () => {
-  it('does not use 100vw / 100dvw for path wash or docked sticky', () => {
+  it('does not use 100vw / 100dvw for the path wash', () => {
     const pathRule = css.match(/\.course-path\s*\{[^}]*\}/)?.[0] ?? ''
-    const dockedRule = css.match(/\.course-path-sticky--docked\s*\{[^}]*\}/)?.[0] ?? ''
     expect(pathRule).toContain('width: 100%')
     expect(pathRule).not.toMatch(/100vw|100dvw|50vw/)
-    expect(dockedRule).toContain('width: 100%')
-    expect(dockedRule).not.toMatch(/100vw|100dvw|50vw/)
     expect(css).not.toMatch(/width:\s*100vw/)
     expect(css).not.toMatch(/width:\s*100dvw/)
   })
 
-  it('caps the path trail and top-bar / docked inners at 32rem', () => {
+  it('caps the path trail and top-bar inner at 32rem', () => {
     expect(css).toMatch(/\.course-path-trail\s*\{[\s\S]*?max-width:\s*32rem/)
     expect(css).toMatch(/\.study-home-topbar-inner\s*\{[\s\S]*?max-width:\s*32rem/)
-    expect(css).toMatch(/\.course-path-sticky--docked \.course-path-sticky-inner\s*\{[\s\S]*?max-width:\s*32rem/)
-    expect(pathComp).toContain('course-path-sticky-inner')
+    expect(css).toMatch(/\.course-path-summary\s*\{[\s\S]*?max-width:\s*32rem/)
+    expect(pathComp).toContain('course-path-summary')
+    expect(pathComp).toContain('course-path-bubble')
+    expect(pathComp).not.toContain('course-path-sticky')
+    expect(css).not.toMatch(/\.course-path-sticky[\s{]/)
   })
 
   it('at 1280 and 1920 the trail used width stays at 32rem, not the viewport', () => {

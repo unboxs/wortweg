@@ -518,11 +518,11 @@ export default function Study() {
         </header>
 
         <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          className={`mx-auto w-full flex-1 pb-8 pt-3 ${
-            homeTab === 'anki' ? 'max-w-lg space-y-4 px-4' : ''
-          }`}
+          initial={{ opacity: 0, ...(homeTab === 'course' ? {} : { y: 12 }) }}
+          animate={{ opacity: 1, ...(homeTab === 'course' ? {} : { y: 0 }) }}
+          className={`mx-auto w-full flex-1 pb-8 ${
+            homeTab === 'course' ? 'pt-0' : 'pt-3'
+          } ${homeTab === 'anki' ? 'max-w-lg space-y-4 px-4' : ''}`}
         >
           {homeTab === 'quest' ? (
             <div
