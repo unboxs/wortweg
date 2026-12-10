@@ -5,12 +5,14 @@
  * 2) 乱序（同批打乱）
  * 3) 不会的单词 · 正序
  * 4) 不会的单词 · 乱序
- * 5) 轮番测试：补词 → 连线 → 翻译 → 默写，每个词都轮到
+ * 5) 不会的单词 · 补字母/补词强化（letter-gap，COM-37）
+ * 6) 轮番测试：补词 → 连线 → 翻译 → 默写，每个词都轮到
  *
- * 学习四轮结束不写「已学过」；只有轮番测试答对才写（t180）。
+ * 学习四轮结束不写「已学过」；只有轮番测试答对才写（t180）。letter-gap 答对也不写。
  */
 import type { BankCategory } from '../types'
 import { bankLearnedKey, type BankLearnedKey } from './bank-learned'
+import { buildLetterGapSteps } from './bank-letter-gap'
 import {
   BANK_ROUND_SIZE,
   type BankRoundStep,
@@ -239,6 +241,18 @@ function buildMatchGroups(words: BankWordRef[]): BankWordRef[][] {
  * Steps are built in blocks: 补词 for all, 连线 groups for all,
  * 翻译 for all, 默写 for all.
  */
+/**
+ * COM-37: after the four learning passes, reinforce still-unknown words with
+ * letter/word gaps, then run the rotating tests. Empty unknown → same as today.
+ */
+export function buildPostLearnSteps(
+  sessionWords: BankWordRef[],
+  unknownAfterLearning: BankWordRef[],
+  rng: () => number = Math.random,
+): BankRoundStep[] {
+  return [...buildLetterGapSteps(unknownAfterLearning), ...buildTestStepsForWords(sessionWords, rng)]
+}
+
 export function buildTestStepsForWords(
   words: BankWordRef[],
   rng: () => number = Math.random,
