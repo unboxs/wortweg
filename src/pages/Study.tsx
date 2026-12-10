@@ -27,6 +27,7 @@ import { Gloss } from '../components/Gloss'
 import { TtsNotice } from '../components/TtsNotice'
 import { ShadowRead } from '../components/ShadowRead'
 import TeachCardSwiper from '../components/TeachCardSwiper'
+import AnkiLessonCard from '../components/AnkiLessonCard'
 import VerbQuest from './VerbQuest'
 import { CourseHomeCard } from '../components/CoursePath'
 import { isShadowDialogOpen } from '../lib/shadow-session'
@@ -326,6 +327,11 @@ export default function Study() {
       skipAutoRef.current = true
       idxRef.current = next
       startTransition(() => setIdx(next))
+      // Anki 通用外壳没有 swiper settle，按钮/键盘换卡在这里补读。
+      if (importedDeck && next >= 0 && next < pool.length) {
+        startTeachAutoplay(next)
+        queuePrefetch(next)
+      }
       return
     }
     startTeachAutoplay(next)
@@ -701,6 +707,119 @@ export default function Study() {
         </div>
       </div>
     )
+
+  // Anki 导入牌组教学：duo-lesson-shell + 普通 .card，无横向拖卡（COM-38）
+  if (importedDeck) {
+    return (
+      <div className="duo-lesson-shell p-safe bg-[var(--duo-bg)]">
+        <header className="duo-lesson-top flex items-center justify-between gap-3 px-4">
+          <button
+            type="button"
+            onClick={() => setMode(null)}
+            aria-label="关闭"
+            title="关闭"
+            className="btn btn-ghost flex h-8 w-8 shrink-0 items-center justify-center rounded-full p-0"
+          >
+            <X size={15} />
+          </button>
+          <div className="min-w-0 flex-1">
+            <div className="truncate text-sm font-semibold">{catName}</div>
+            <div className="text-xs tabular-nums text-zinc-500">第 {idx + 1} / 共 {pool.length}</div>
+          </div>
+          <div className="flex shrink-0 gap-1">
+            <button
+              type="button"
+              onClick={() => setSettings({ studyMode: 'teach' })}
+              className="chip border border-[#58cc02]/60 bg-duo-soft text-duo"
+            >
+              教学
+            </button>
+            <button
+              type="button"
+              onClick={() => setSettings({ studyMode: 'practice' })}
+              className="chip border border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400"
+            >
+              练习
+            </button>
+          </div>
+        </header>
+
+        <main className="duo-lesson-main flex flex-1 flex-col px-4">
+          <AnkiLessonCard card={card} loadImage />
+        </main>
+
+        <div className="duo-lesson-footer mt-auto flex flex-col gap-2 px-4">
+          <div className="flex gap-2">
+            {(() => {
+              const normal = capsuleChrome(speechUi, 'normal', card.audioName ? '牌组原声' : '常速朗读')
+              const slow = capsuleChrome(speechUi, 'slow', card.audioName ? '牌组原声慢放' : '慢速朗读')
+              return (
+                <>
+                  <button
+                    type="button"
+                    onPointerDown={() => primeDeckAudio()}
+                    onClick={() => void speakEntry(card)}
+                    className={`btn flex-1 ${normal.glow ? 'transport-playing' : ''}`}
+                    title={normal.ariaLabel}
+                    aria-label={normal.ariaLabel}
+                  >
+                    <Volume2 size={16} /> 常速
+                    {normal.badge ? <span className="teach-audio-badge" aria-hidden="true" /> : null}
+                  </button>
+                  <button
+                    type="button"
+                    onPointerDown={() => primeDeckAudio()}
+                    onClick={() => void speakEntry(card, settings.slowRate)}
+                    className={`btn flex-1 ${slow.glow ? 'transport-playing' : ''}`}
+                    title={slow.ariaLabel}
+                    aria-label={slow.ariaLabel}
+                  >
+                    <Turtle size={16} /> 慢速
+                    {slow.badge ? <span className="teach-audio-badge" aria-hidden="true" /> : null}
+                  </button>
+                </>
+              )
+            })()}
+            <ShadowRead
+              text={card.german}
+              sourceDeckId={card.sourceDeckId}
+              audioName={card.audioName}
+              sessionKey={sessionKey}
+              capsule
+              label="跟读"
+            />
+          </div>
+
+          <div className="flex gap-2">
+            <button
+              type="button"
+              className="btn btn-ghost flex-1"
+              disabled={idx <= 0}
+              onPointerDown={() => { primeDeckAudio(); unlockMobileSpeech() }}
+              onClick={() => { if (idxRef.current > 0) goToTeachCard(idxRef.current - 1) }}
+            >
+              上一张
+            </button>
+            <button
+              type="button"
+              className="btn btn-gold flex-1"
+              onPointerDown={() => { primeDeckAudio(); unlockMobileSpeech() }}
+              onClick={() => goToTeachCard(idxRef.current + 1 >= pool.length ? pool.length : idxRef.current + 1)}
+            >
+              下一张
+            </button>
+          </div>
+
+          <p className="shortcut-hint text-center text-[11px] text-zinc-400 dark:text-zinc-600">
+            {prefersFinePointer()
+              ? '按 ← / → 翻卡；'
+              : '← / → 翻卡；'}
+            <span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速。觉得记住了再切到「练习」。
+          </p>
+        </div>
+      </div>
+    )
+  }
 
   // 教学卡：10/80/10 外壳。顶栏放标题、退出、教学/练习；牌桌用 Swiper cards 做 3D 翻卡；
   // 底栏是三个较窄的等权胶囊。几分之几钉在扑克牌角落。
