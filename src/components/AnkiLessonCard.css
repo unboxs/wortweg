@@ -1,0 +1,7 @@
+/* Anki 卡牌图片：等比缩放、不裁剪，限制高度避免撑爆卡片 */
+.anki-lesson-image {
+  max-height: min(42vh, 22rem);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
