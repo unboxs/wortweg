@@ -48,6 +48,7 @@ import CourseListen from '../components/CourseListen'
 import TeachCardSwiper from '../components/TeachCardSwiper'
 import { decideTeachAutoplay } from '../lib/teach-autoplay'
 import { courseTeachAutoplayText } from '../lib/course-listen-ui'
+import { primeLetterAudio } from '../lib/letter-audio'
 import { courseRunStars } from '../lib/course-stars'
 import { courseCorrectDelayMs, courseVerdictCta } from '../lib/course-verdict'
 import {
@@ -303,6 +304,8 @@ function ActivityCourseFlow({ unit }: { unit: CourseUnit }) {
               className="btn btn-gold mt-8 self-center px-8"
               onClick={() => {
                 unlockMobileSpeech()
+                // COM-36: 在进入手势里同步解锁字母录音 <audio>，让首题自动逐字母朗读可在 iOS 出声。
+                primeLetterAudio()
                 setPhase('activity')
               }}
             >

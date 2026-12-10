@@ -832,13 +832,27 @@ function BankRoundStepView({
   const statusRef = useRef(status)
   statusRef.current = status
 
-  useEffect(() => {
+  // COM-35 follow-up: 在渲染期间（而非 useEffect 里）重置每题状态。
+  // React「prop 变化时调整 state」模式：stepKey 变化时同步重置，React 会在
+  // commit 前重新渲染，所以新题的输入框在提交的 DOM 里已是 enabled，
+  // React 的 autoFocus 在挂载时聚焦成功（iOS Safari 也接受这种发生在
+  // 用户手势调用栈内的同步 focus）。
+  const [prevStepKey, setPrevStepKey] = useState(stepKey)
+  if (prevStepKey !== stepKey) {
+    setPrevStepKey(stepKey)
     setStatus('idle')
     setTyped('')
     setChosen(null)
     setShake(false)
     doneRef.current = false
-    if (step.kind !== 'match' && step.kind !== 'translate-mc' && shouldAutofocusDrillInput()) {
+  }
+
+  useEffect(() => {
+    // COM-35: 补词/默写 在手机上也自动聚焦；其余题型保持原桌面端门控。
+    if (step.kind === 'cloze' || step.kind === 'dictation') {
+      // 状态已在渲染期间重置，autoFocus 在挂载时同步聚焦；0ms 定时器仅作兜底。
+      window.setTimeout(() => inputRef.current?.focus(), 0)
+    } else if (step.kind !== 'match' && step.kind !== 'translate-mc' && shouldAutofocusDrillInput()) {
       inputRef.current?.focus()
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -1032,6 +1046,8 @@ function BankRoundStepView({
           </p>
           <p className="mt-2 text-sm text-zinc-500">提示：{step.hint}</p>
           <input
+            key={stepKey}
+            autoFocus
             className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:border-white/10 dark:bg-zinc-900 ${
               status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
             } ${shake ? 'course-answer-shake' : ''}`}
@@ -1059,6 +1075,8 @@ function BankRoundStepView({
             <Volume2 size={16} /> 听单词
           </button>
           <input
+            key={stepKey}
+            autoFocus
             className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:border-white/10 dark:bg-zinc-900 ${
               status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
             } ${shake ? 'course-answer-shake' : ''}`}

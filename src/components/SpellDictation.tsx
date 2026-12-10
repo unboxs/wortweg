@@ -114,6 +114,15 @@ export default function SpellDictation({
     stopLetterAudio()
   }, [])
 
+  // COM-36: 首题进入即自动逐字母朗读（课程入口的进入手势里已 primeLetterAudio）。
+  // StrictMode 开发态会先卸载再挂载：卸载清理会停掉第一次播放，重挂载后再播一次即可，
+  // 不会在生产环境造成可闻的双播。
+  useEffect(() => {
+    if (alreadyPlaying) return
+    play(q.word)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
   // 答对短延迟自动下一题；答错不自动跳，等「下一题」
   useEffect(() => {
     if (result !== true) return
@@ -260,9 +269,6 @@ export default function SpellDictation({
           >
             <Turtle size={18} />
             {slow.badge && <span className="teach-audio-badge" aria-hidden />}
-          </button>
-          <button type="button" className="btn btn-ghost h-11 px-4" onClick={() => play(q.word)}>
-            重播
           </button>
         </div>
 
