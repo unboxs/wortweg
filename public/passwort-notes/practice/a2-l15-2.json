@@ -1,0 +1,438 @@
+{
+  "lessonId": "a2-l15-2",
+  "unitId": "pd-a2-l15-2",
+  "items": [
+    {
+      "id": "pd-a2-l15-2-v1",
+      "german": "das Praktikum",
+      "zh": "实习",
+      "sentenceDe": "das Praktikum",
+      "sentenceZh": "实习",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-2-v2",
+      "german": "der Praktikant",
+      "zh": "实习者",
+      "sentenceDe": "der Praktikant",
+      "sentenceZh": "实习者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-2-v3",
+      "german": "das Gefühl",
+      "zh": "感受，感觉",
+      "sentenceDe": "das Gefühl",
+      "sentenceZh": "感受，感觉",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-2-v4",
+      "german": "die Verbrechensverhütung",
+      "zh": "防止犯罪",
+      "sentenceDe": "die Verbrechensverhütung",
+      "sentenceZh": "防止犯罪",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-2-v5",
+      "german": "nennen",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "nennen",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l15-2-v6",
+      "german": "persönlich",
+      "zh": "个人的，私人的",
+      "sentenceDe": "persönlich",
+      "sentenceZh": "个人的，私人的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l15-2-p1",
+      "german": "ein Praktikum machen",
+      "zh": "进行实习",
+      "sentenceDe": "ein Praktikum machen",
+      "sentenceZh": "进行实习",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p2",
+      "german": "arbeiten als",
+      "zh": "作为 … 工作",
+      "sentenceDe": "arbeiten als",
+      "sentenceZh": "作为 … 工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p3",
+      "german": "bitten (um + A) v.",
+      "zh": "请求，恳求 Er hat ihn um Informationen gebeten. 他向他征询了一些信息。",
+      "sentenceDe": "bitten (um + A) v.",
+      "sentenceZh": "请求，恳求 Er hat ihn um Informationen gebeten. 他向他征询了一些信息。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p4",
+      "german": "bittet, hat gebeten",
+      "zh": "动词变位",
+      "sentenceDe": "bittet, hat gebeten",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p5",
+      "german": "bitten um …",
+      "zh": "请求 …",
+      "sentenceDe": "bitten um …",
+      "sentenceZh": "请求 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p6",
+      "german": "vor/schlagen",
+      "zh": "提议，建议 Ich schlage vor, dass du deine Bewerbung so schnell wie möglich abschickst. 我建议，你尽快把你的申请寄出。",
+      "sentenceDe": "vor/schlagen",
+      "sentenceZh": "提议，建议 Ich schlage vor, dass du deine Bewerbung so schnell wie möglich abschickst. 我建议，你尽快把你的申请寄出。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p7",
+      "german": "schlägt vor, hat vorgeschlagen",
+      "zh": "动词变位",
+      "sentenceDe": "schlägt vor, hat vorgeschlagen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p8",
+      "german": "ausschließlich",
+      "zh": "仅仅，只是 Hat die UNO ihren Sitz ausschließlich in New York? 联合国只在纽约有它的驻地吗？",
+      "sentenceDe": "ausschließlich",
+      "sentenceZh": "仅仅，只是 Hat die UNO ihren Sitz ausschließlich in New York? 联合国只在纽约有它的驻地吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p9",
+      "german": "schreiben + jm + etwas (A)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "schreiben + jm + etwas (A)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-v7",
+      "german": "die Stärke",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Stärke",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-2-v8",
+      "german": "die Schwäche",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Schwäche",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-2-p10",
+      "german": "Lieber Jan, du möchtest auch ein Praktikum bei der UNO machen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Lieber Jan, du möchtest auch ein Praktikum bei der UNO machen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p11",
+      "german": "Lieber Julia, / Lieber Paul",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Lieber Julia, / Lieber Paul",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p12",
+      "german": "Hallo Julia / Paul",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hallo Julia / Paul",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p13",
+      "german": "Sehr geehrte Frau Mayer, / Sehr geehrter Herr Schmidt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sehr geehrte Frau Mayer, / Sehr geehrter Herr Schmidt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p14",
+      "german": "Das kann ich dir wirklich empfehlen, denn man lernt unglaublich viel hier.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das kann ich dir wirklich empfehlen, denn man lernt unglaublich viel hier.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p15",
+      "german": "jm (D) etw (A) empfehlen",
+      "zh": "向某人推荐某物",
+      "sentenceDe": "jm (D) etw (A) empfehlen",
+      "sentenceZh": "向某人推荐某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p16",
+      "german": "Ich empfehle dir einen spannenden Film.",
+      "zh": "我向你推荐一个非常精彩的电影。",
+      "sentenceDe": "Ich empfehle dir einen spannenden Film.",
+      "sentenceZh": "我向你推荐一个非常精彩的电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p17",
+      "german": "Und wie sieht es mit deinen Sprachkenntnissen aus?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Und wie sieht es mit deinen Sprachkenntnissen aus?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p18",
+      "german": "aus/sehen",
+      "zh": "看起来",
+      "sentenceDe": "aus/sehen",
+      "sentenceZh": "看起来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p19",
+      "german": "Ich weiß, das war nie deine Stärke, aber du musst mindestens gut Englisch sprechen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich weiß, das war nie deine Stärke, aber du musst mindestens gut Englisch sprechen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p20",
+      "german": "Seine Stärke liegt im scharfen Denken.",
+      "zh": "他的优点是思维敏捷。",
+      "sentenceDe": "Seine Stärke liegt im scharfen Denken.",
+      "sentenceZh": "他的优点是思维敏捷。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p21",
+      "german": "liegen in …",
+      "zh": "在于 …",
+      "sentenceDe": "liegen in …",
+      "sentenceZh": "在于 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p22",
+      "german": "Du musst deine Schwäche überwinden.",
+      "zh": "你要克服自身的弱点。",
+      "sentenceDe": "Du musst deine Schwäche überwinden.",
+      "sentenceZh": "你要克服自身的弱点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p23",
+      "german": "überwinden",
+      "zh": "战胜，克服",
+      "sentenceDe": "überwinden",
+      "sentenceZh": "战胜，克服",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p24",
+      "german": "oder du schaust mal im Internet unter http: / www.unis.unvienna.org nach.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "oder du schaust mal im Internet unter http: / www.unis.unvienna.org nach.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p25",
+      "german": "nach/schauen = nach/sehen",
+      "zh": "查看",
+      "sentenceDe": "nach/schauen = nach/sehen",
+      "sentenceZh": "查看",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p26",
+      "german": "aber, denn, und, sondern, oder sind Konjunktionen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "aber, denn, und, sondern, oder sind Konjunktionen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p27",
+      "german": "Sie verbinden oft zwei Hauptsätze miteinander.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie verbinden oft zwei Hauptsätze miteinander.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p28",
+      "german": "Achtung: Die Wortstellung ändert sich nicht.",
+      "zh": "句中语序不发生变化。",
+      "sentenceDe": "Achtung: Die Wortstellung ändert sich nicht.",
+      "sentenceZh": "句中语序不发生变化。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p29",
+      "german": "Ich möchte morgen ins Kino gehen.",
+      "zh": "我明天想要去电影院。",
+      "sentenceDe": "Ich möchte morgen ins Kino gehen.",
+      "sentenceZh": "我明天想要去电影院。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p30",
+      "german": "Da läuft ein guter Film.",
+      "zh": "那里会放一部好的电影。",
+      "sentenceDe": "Da läuft ein guter Film.",
+      "sentenceZh": "那里会放一部好的电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p31",
+      "german": "Ich habe gehört.",
+      "zh": "我听到。",
+      "sentenceDe": "Ich habe gehört.",
+      "sentenceZh": "我听到。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p32",
+      "german": "Er ist krank.",
+      "zh": "他病了。",
+      "sentenceDe": "Er ist krank.",
+      "sentenceZh": "他病了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p33",
+      "german": "S1: Jan lernt nicht gern Sprachen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "S1: Jan lernt nicht gern Sprachen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p34",
+      "german": "S2: Er muss gut Englisch sprechen.（转折）",
+      "zh": "（笔记短语）",
+      "sentenceDe": "S2: Er muss gut Englisch sprechen.（转折）",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p35",
+      "german": "Jan lernt nicht gern Sprachen, aber es muss gut Englisch sprechen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jan lernt nicht gern Sprachen, aber es muss gut Englisch sprechen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p36",
+      "german": "S1: Ich möchte mit dir essen gehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "S1: Ich möchte mit dir essen gehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p37",
+      "german": "S2: Ich möchte mit dir einen Film sehen. （叠加）",
+      "zh": "（笔记短语）",
+      "sentenceDe": "S2: Ich möchte mit dir einen Film sehen. （叠加）",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p38",
+      "german": "Ich möchte mit dir essen gehen und einen Film sehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich möchte mit dir essen gehen und einen Film sehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p39",
+      "german": "S1: Möchtest du ins Kino gehen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "S1: Möchtest du ins Kino gehen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p40",
+      "german": "S2: Möchtest du lieber ins Theater gehen?（替代）",
+      "zh": "（笔记短语）",
+      "sentenceDe": "S2: Möchtest du lieber ins Theater gehen?（替代）",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p41",
+      "german": "Möchtest du ins Kino oder lieber ins Theater gehen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Möchtest du ins Kino oder lieber ins Theater gehen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p42",
+      "german": "S1: Er arbeitet nicht am Tag.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "S1: Er arbeitet nicht am Tag.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p43",
+      "german": "S2: Er arbeitet in der Nacht.（修正）",
+      "zh": "（笔记短语）",
+      "sentenceDe": "S2: Er arbeitet in der Nacht.（修正）",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p44",
+      "german": "Er arbeitet nicht am Tag, sondern in der Nacht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er arbeitet nicht am Tag, sondern in der Nacht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p45",
+      "german": "Ich komme nicht heute, sondern morgen zu ihm.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich komme nicht heute, sondern morgen zu ihm.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-2-p46",
+      "german": "Möchtest du einen Porsche oder einen Ferrari?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Möchtest du einen Porsche oder einen Ferrari?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

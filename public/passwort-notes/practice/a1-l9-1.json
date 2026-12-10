@@ -1,0 +1,390 @@
+{
+  "lessonId": "a1-l9-1",
+  "unitId": "pd-a1-l9-1",
+  "items": [
+    {
+      "id": "pd-a1-l9-1-v1",
+      "german": "das Dreiländereck",
+      "zh": "三国交汇处",
+      "sentenceDe": "das Dreiländereck",
+      "sentenceZh": "三国交汇处",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v2",
+      "german": "das Eck",
+      "zh": "角 (",
+      "sentenceDe": "das Eck",
+      "sentenceZh": "角 (",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v3",
+      "german": "die Landkarte",
+      "zh": "地图",
+      "sentenceDe": "die Landkarte",
+      "sentenceZh": "地图",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v4",
+      "german": "der Schwarzwald (Region)",
+      "zh": "黑森林",
+      "sentenceDe": "der Schwarzwald (Region)",
+      "sentenceZh": "黑森林",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v5",
+      "german": "der Wald",
+      "zh": "树林",
+      "sentenceDe": "der Wald",
+      "sentenceZh": "树林",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v6",
+      "german": "das Gebirge",
+      "zh": "山，山脉",
+      "sentenceDe": "das Gebirge",
+      "sentenceZh": "山，山脉",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v7",
+      "german": "der Berg",
+      "zh": "山",
+      "sentenceDe": "der Berg",
+      "sentenceZh": "山",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v8",
+      "german": "der Kanton",
+      "zh": "(瑞士的) 州",
+      "sentenceDe": "der Kanton",
+      "sentenceZh": "(瑞士的) 州",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v9",
+      "german": "das Bundesland",
+      "zh": "州 (德国)",
+      "sentenceDe": "das Bundesland",
+      "sentenceZh": "州 (德国)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v10",
+      "german": "die Geschichte",
+      "zh": "历史",
+      "sentenceDe": "die Geschichte",
+      "sentenceZh": "历史",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v11",
+      "german": "die Sprache",
+      "zh": "语言",
+      "sentenceDe": "die Sprache",
+      "sentenceZh": "语言",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v12",
+      "german": "der Grenzgänger",
+      "zh": "(住在边境而在邻国工作) 经常出入国境的人",
+      "sentenceDe": "der Grenzgänger",
+      "sentenceZh": "(住在边境而在邻国工作) 经常出入国境的人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v13",
+      "german": "der Pendler",
+      "zh": "居住生活在一个国家/城市，工作在另一个国家/城市的人。",
+      "sentenceDe": "der Pendler",
+      "sentenceZh": "居住生活在一个国家/城市，工作在另一个国家/城市的人。",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v14",
+      "german": "das Land",
+      "zh": "农村，乡下",
+      "sentenceDe": "das Land",
+      "sentenceZh": "农村，乡下",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v15",
+      "german": "die Menge",
+      "zh": "量，大量",
+      "sentenceDe": "die Menge",
+      "sentenceZh": "量，大量",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v16",
+      "german": "der Student",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Student",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v17",
+      "german": "das Kind",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Kind",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v18",
+      "german": "die Studentin",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Studentin",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-v19",
+      "german": "die Veranstaltung",
+      "zh": "活动",
+      "sentenceDe": "die Veranstaltung",
+      "sentenceZh": "活动",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-1-p1",
+      "german": "drei Länder",
+      "zh": "三国国家",
+      "sentenceDe": "drei Länder",
+      "sentenceZh": "三国国家",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p2",
+      "german": "Landkarte",
+      "zh": "> 国家地图 (包括地理，地貌)",
+      "sentenceDe": "Landkarte",
+      "sentenceZh": "> 国家地图 (包括地理，地貌)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p3",
+      "german": "Stadtplan",
+      "zh": "> 城市地图 (城市规划)",
+      "sentenceDe": "Stadtplan",
+      "sentenceZh": "> 城市地图 (城市规划)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p4",
+      "german": "schwarz",
+      "zh": "黑色的",
+      "sentenceDe": "schwarz",
+      "sentenceZh": "黑色的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p5",
+      "german": "In der Schweiz gibt es viele Kantone.",
+      "zh": "在瑞士有很多州。",
+      "sentenceDe": "In der Schweiz gibt es viele Kantone.",
+      "sentenceZh": "在瑞士有很多州。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p6",
+      "german": "mehrsprachig",
+      "zh": "有多种语言的 Die Schweiz ist mehrsprachig. 瑞士是多语的。",
+      "sentenceDe": "mehrsprachig",
+      "sentenceZh": "有多种语言的 Die Schweiz ist mehrsprachig. 瑞士是多语的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p7",
+      "german": "zweisprachig",
+      "zh": "双语的， fremdsprachig 外语的",
+      "sentenceDe": "zweisprachig",
+      "sentenceZh": "双语的， fremdsprachig 外语的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p8",
+      "german": "zu",
+      "zh": "向，往，到...去 Basel liegt an der Grenze zu Deutschland. 巴塞尔位于瑞士和德国的边界上。",
+      "sentenceDe": "zu",
+      "sentenceZh": "向，往，到...去 Basel liegt an der Grenze zu Deutschland. 巴塞尔位于瑞士和德国的边界上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p9",
+      "german": "an der Grenze",
+      "zh": "挨着边境线 (在边境线附近工作生活)",
+      "sentenceDe": "an der Grenze",
+      "sentenceZh": "挨着边境线 (在边境线附近工作生活)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p10",
+      "german": "pendeln, vi. (钟摆)",
+      "zh": "来回摆动，(某人) 来回奔波",
+      "sentenceDe": "pendeln, vi. (钟摆)",
+      "sentenceZh": "来回摆动，(某人) 来回奔波",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p11",
+      "german": "bestehen (aus)",
+      "zh": "由...组成 Die Schweiz besteht aus 26 Kantonen. 瑞士由26个州组成。",
+      "sentenceDe": "bestehen (aus)",
+      "sentenceZh": "由...组成 Die Schweiz besteht aus 26 Kantonen. 瑞士由26个州组成。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p12",
+      "german": "hat bestanden",
+      "zh": "（笔记短语）",
+      "sentenceDe": "hat bestanden",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p13",
+      "german": "die ganze Welt",
+      "zh": "全世界 In der ganzen Stadt fahren Autos. 在整个城市到处都有汽车行驶。",
+      "sentenceDe": "die ganze Welt",
+      "sentenceZh": "全世界 In der ganzen Stadt fahren Autos. 在整个城市到处都有汽车行驶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p14",
+      "german": "ganz",
+      "zh": "整个的",
+      "sentenceDe": "ganz",
+      "sentenceZh": "整个的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p15",
+      "german": "die ganze Familie",
+      "zh": "全家",
+      "sentenceDe": "die ganze Familie",
+      "sentenceZh": "全家",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p16",
+      "german": "die ganze Klasse",
+      "zh": "全班",
+      "sentenceDe": "die ganze Klasse",
+      "sentenceZh": "全班",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p17",
+      "german": "täglich",
+      "zh": "每天 Der Zug fährt täglich zweimal von Frankreich nach Deutschland. 火车一天两次从法国开往德国。",
+      "sentenceDe": "täglich",
+      "sentenceZh": "每天 Der Zug fährt täglich zweimal von Frankreich nach Deutschland. 火车一天两次从法国开往德国。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p18",
+      "german": "Der Zug fährt jeden Tag zweimal von Frankreich nach Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Zug fährt jeden Tag zweimal von Frankreich nach Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p19",
+      "german": "vom (= von dem)",
+      "zh": "从... Vom Marktplatz zur Bushaltestelle dauert es nur zwei Minuten. 从市场广场到车站只需要两分钟。",
+      "sentenceDe": "vom (= von dem)",
+      "sentenceZh": "从... Vom Marktplatz zur Bushaltestelle dauert es nur zwei Minuten. 从市场广场到车站只需要两分钟。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p20",
+      "german": "von der",
+      "zh": "不能合写！",
+      "sentenceDe": "von der",
+      "sentenceZh": "不能合写！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p21",
+      "german": "auf dem Land",
+      "zh": "在农村，乡下",
+      "sentenceDe": "auf dem Land",
+      "sentenceZh": "在农村，乡下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p22",
+      "german": "in der Stadt",
+      "zh": "在城市里",
+      "sentenceDe": "in der Stadt",
+      "sentenceZh": "在城市里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p23",
+      "german": "eine Menge = sehr viele",
+      "zh": "很多",
+      "sentenceDe": "eine Menge = sehr viele",
+      "sentenceZh": "很多",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p24",
+      "german": "jeder, jede, jedes (不定代词)",
+      "zh": "每一，每个 Ich gehe jeden Tag arbeiten. 我每天都去上班。 (德语里四格可以直接作为时间状语)",
+      "sentenceDe": "jeder, jede, jedes (不定代词)",
+      "sentenceZh": "每一，每个 Ich gehe jeden Tag arbeiten. 我每天都去上班。 (德语里四格可以直接作为时间状语)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p25",
+      "german": "jeder",
+      "zh": "词尾和 welch 一样，与定冠词 der, die, das 保持一致。",
+      "sentenceDe": "jeder",
+      "sentenceZh": "词尾和 welch 一样，与定冠词 der, die, das 保持一致。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p26",
+      "german": "jede Menge (ugs.)",
+      "zh": "大量 Hier gibt es jede Menge interessante Gebäude. 这里有很多有意思的建筑。",
+      "sentenceDe": "jede Menge (ugs.)",
+      "sentenceZh": "大量 Hier gibt es jede Menge interessante Gebäude. 这里有很多有意思的建筑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p27",
+      "german": "eine Menge",
+      "zh": "（笔记短语）",
+      "sentenceDe": "eine Menge",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p28",
+      "german": "veranstalten. vt.",
+      "zh": "举办，组织",
+      "sentenceDe": "veranstalten. vt.",
+      "sentenceZh": "举办，组织",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-1-p29",
+      "german": "immer mehr",
+      "zh": "越来越多",
+      "sentenceDe": "immer mehr",
+      "sentenceZh": "越来越多",
+      "pos": "phrase"
+    }
+  ]
+}

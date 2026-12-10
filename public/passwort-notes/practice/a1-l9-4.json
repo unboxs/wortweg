@@ -1,0 +1,486 @@
+{
+  "lessonId": "a1-l9-4",
+  "unitId": "pd-a1-l9-4",
+  "items": [
+    {
+      "id": "pd-a1-l9-4-v1",
+      "german": "die Kantine",
+      "zh": "(企业的) 食堂",
+      "sentenceDe": "die Kantine",
+      "sentenceZh": "(企业的) 食堂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-v2",
+      "german": "die Mensa",
+      "zh": "食堂",
+      "sentenceDe": "die Mensa",
+      "sentenceZh": "食堂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-v3",
+      "german": "der Monat",
+      "zh": "月，月份",
+      "sentenceDe": "der Monat",
+      "sentenceZh": "月，月份",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-v4",
+      "german": "der Arbeitsplatz",
+      "zh": "工作岗位，职位",
+      "sentenceDe": "der Arbeitsplatz",
+      "sentenceZh": "工作岗位，职位",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-v5",
+      "german": "die Zeit",
+      "zh": "度过时间",
+      "sentenceDe": "die Zeit",
+      "sentenceZh": "度过时间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-v6",
+      "german": "die Ferien",
+      "zh": "度过假期",
+      "sentenceDe": "die Ferien",
+      "sentenceZh": "度过假期",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-v7",
+      "german": "der Einwohner",
+      "zh": "居民",
+      "sentenceDe": "der Einwohner",
+      "sentenceZh": "居民",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-v8",
+      "german": "das Umland",
+      "zh": "(城市的) 周边地区",
+      "sentenceDe": "das Umland",
+      "sentenceZh": "(城市的) 周边地区",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-v9",
+      "german": "die Fahrt",
+      "zh": "的名词) 开车/坐车的行程",
+      "sentenceDe": "die Fahrt",
+      "sentenceZh": "的名词) 开车/坐车的行程",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-v10",
+      "german": "der Laborant",
+      "zh": "实验员，药剂师助理",
+      "sentenceDe": "der Laborant",
+      "sentenceZh": "实验员，药剂师助理",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-v11",
+      "german": "das Labor",
+      "zh": "实验室",
+      "sentenceDe": "das Labor",
+      "sentenceZh": "实验室",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-4-p1",
+      "german": "3 Monate (四格形式)",
+      "zh": "做时间状语",
+      "sentenceDe": "3 Monate (四格形式)",
+      "sentenceZh": "做时间状语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p2",
+      "german": "verdienen",
+      "zh": "挣得，赚得 In der Schweiz verdient man mehr Geld als in Deutschland. 在瑞士人们赚的钱比在德国赚得多。",
+      "sentenceDe": "verdienen",
+      "sentenceZh": "挣得，赚得 In der Schweiz verdient man mehr Geld als in Deutschland. 在瑞士人们赚的钱比在德国赚得多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p3",
+      "german": "100 Euro verdienen",
+      "zh": "赚了100欧",
+      "sentenceDe": "100 Euro verdienen",
+      "sentenceZh": "赚了100欧",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p4",
+      "german": "hat verdient",
+      "zh": "过去分词",
+      "sentenceDe": "hat verdient",
+      "sentenceZh": "过去分词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p5",
+      "german": "Ich habe 100 Euro verdient.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe 100 Euro verdient.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p6",
+      "german": "weniger",
+      "zh": "较少的 In Weil am Rhein gibt es weniger Arbeitsplätze als in Basel. 在莱茵河畔的 Weil 工作岗位要比巴塞尔少。",
+      "sentenceDe": "weniger",
+      "sentenceZh": "较少的 In Weil am Rhein gibt es weniger Arbeitsplätze als in Basel. 在莱茵河畔的 Weil 工作岗位要比巴塞尔少。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p7",
+      "german": "mehr",
+      "zh": "反义词",
+      "sentenceDe": "mehr",
+      "sentenceZh": "反义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p8",
+      "german": "verbringen",
+      "zh": "度过 Frau Bürgi verbringt ihre Wochenenden gern in Frankreich. Bürgi 女士喜欢在法国度过她的周末。",
+      "sentenceDe": "verbringen",
+      "sentenceZh": "度过 Frau Bürgi verbringt ihre Wochenenden gern in Frankreich. Bürgi 女士喜欢在法国度过她的周末。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p9",
+      "german": "hat verbracht",
+      "zh": "过去分词",
+      "sentenceDe": "hat verbracht",
+      "sentenceZh": "过去分词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p10",
+      "german": "rund ( = ungerfähr)",
+      "zh": "大约 Aber rund 160000 Menschen haben einen Arbeitsplatz in Basel. 但是约有16万的人在巴塞尔工作。",
+      "sentenceDe": "rund ( = ungerfähr)",
+      "sentenceZh": "大约 Aber rund 160000 Menschen haben einen Arbeitsplatz in Basel. 但是约有16万的人在巴塞尔工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p11",
+      "german": "einen Arbeitsplatz in Basel haben = arbeiten in Basel",
+      "zh": "（笔记短语）",
+      "sentenceDe": "einen Arbeitsplatz in Basel haben = arbeiten in Basel",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p12",
+      "german": "das heißt",
+      "zh": "这意味着 Das heißt: Viele Menschen kommen täglich zur Arbeit nach Basel. 这也就意味着： 很多人每天到巴塞尔上班。",
+      "sentenceDe": "das heißt",
+      "sentenceZh": "这意味着 Das heißt: Viele Menschen kommen täglich zur Arbeit nach Basel. 这也就意味着： 很多人每天到巴塞尔上班。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p13",
+      "german": "zur = zu der, nach",
+      "zh": "+ 国家名/城市名",
+      "sentenceDe": "zur = zu der, nach",
+      "sentenceZh": "+ 国家名/城市名",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p14",
+      "german": "das heißt = das bedeutet",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das heißt = das bedeutet",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p15",
+      "german": "das heißt = d.h. (缩写)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das heißt = d.h. (缩写)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p16",
+      "german": "aus + Dat.",
+      "zh": "来自 Beat kommt aus dem Ort Kilchberg. Beat 是 Kilchberg 人。/ Beat来自 Kilchberg 那个地方。",
+      "sentenceDe": "aus + Dat.",
+      "sentenceZh": "来自 Beat kommt aus dem Ort Kilchberg. Beat 是 Kilchberg 人。/ Beat来自 Kilchberg 那个地方。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p17",
+      "german": "aus",
+      "zh": "从空间/容器内部出来",
+      "sentenceDe": "aus",
+      "sentenceZh": "从空间/容器内部出来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p18",
+      "german": "um",
+      "zh": "围绕.../在...周边地区",
+      "sentenceDe": "um",
+      "sentenceZh": "围绕.../在...周边地区",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p19",
+      "german": "von + Dat.",
+      "zh": "从... Von der Firma nach Hause dauert die Fahrt sehr lange. 从公司坐车/开车回家需要很久。",
+      "sentenceDe": "von + Dat.",
+      "sentenceZh": "从... Von der Firma nach Hause dauert die Fahrt sehr lange. 从公司坐车/开车回家需要很久。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p20",
+      "german": "zu + Dat.",
+      "zh": "到...去 Wie komme ich zum Kaufhaus? 百货商场该怎么走？",
+      "sentenceDe": "zu + Dat.",
+      "sentenceZh": "到...去 Wie komme ich zum Kaufhaus? 百货商场该怎么走？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p21",
+      "german": "zu ( = to)",
+      "zh": "去...的方向",
+      "sentenceDe": "zu ( = to)",
+      "sentenceZh": "去...的方向",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p22",
+      "german": "über (lokal)",
+      "zh": "越过，经过 Herr Eberle fährt oft über die Grenze. Eberle 先生经常开车/坐车越过边境。",
+      "sentenceDe": "über (lokal)",
+      "sentenceZh": "越过，经过 Herr Eberle fährt oft über die Grenze. Eberle 先生经常开车/坐车越过边境。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p23",
+      "german": "über",
+      "zh": "从一个平面的一端到另外一端",
+      "sentenceDe": "über",
+      "sentenceZh": "从一个平面的一端到另外一端",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p24",
+      "german": "über die Straße gehen",
+      "zh": "过马路",
+      "sentenceDe": "über die Straße gehen",
+      "sentenceZh": "过马路",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p25",
+      "german": "bei + Dat.",
+      "zh": "在...地方 Bei den Pharmakonzernen arbeiten viele Menschen aus Deutschland und Frankreich. 有很多德国和法国人在制药康采恩工作。",
+      "sentenceDe": "bei + Dat.",
+      "sentenceZh": "在...地方 Bei den Pharmakonzernen arbeiten viele Menschen aus Deutschland und Frankreich. 有很多德国和法国人在制药康采恩工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p26",
+      "german": "bei der Firma arbeiten",
+      "zh": "在这家公司工作",
+      "sentenceDe": "bei der Firma arbeiten",
+      "sentenceZh": "在这家公司工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p27",
+      "german": "bei meiner Mutter wohnen",
+      "zh": "住在我母亲那里",
+      "sentenceDe": "bei meiner Mutter wohnen",
+      "sentenceZh": "住在我母亲那里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p28",
+      "german": "meistens",
+      "zh": "通常 Meistens fährt Herr Eberle mit dem Auto. 大多数情况下 Eberle 先生是开车的。",
+      "sentenceDe": "meistens",
+      "sentenceZh": "通常 Meistens fährt Herr Eberle mit dem Auto. 大多数情况下 Eberle 先生是开车的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p29",
+      "german": "oft (经常) < meistens < immer (总是)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "oft (经常) < meistens < immer (总是)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p30",
+      "german": "meistens = fast immer = in den meisten Fällen (情况)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "meistens = fast immer = in den meisten Fällen (情况)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p31",
+      "german": "ganz gut",
+      "zh": "还好 Morgens geht das auch ganz gut. 早上还蛮好的。",
+      "sentenceDe": "ganz gut",
+      "sentenceZh": "还好 Morgens geht das auch ganz gut. 早上还蛮好的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p32",
+      "german": "ganz gut = ziemlich gut",
+      "zh": "颇好",
+      "sentenceDe": "ganz gut = ziemlich gut",
+      "sentenceZh": "颇好",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p33",
+      "german": "aus, bei, von, zu",
+      "zh": "在任何情况下都加三格宾语， 不适用静三动四原则！",
+      "sentenceDe": "aus, bei, von, zu",
+      "sentenceZh": "在任何情况下都加三格宾语， 不适用静三动四原则！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p34",
+      "german": "Woher kommen Sie? / Woher kommst du?",
+      "zh": "您/你从哪里来？",
+      "sentenceDe": "Woher kommen Sie? / Woher kommst du?",
+      "sentenceZh": "您/你从哪里来？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p35",
+      "german": "Ich komme aus China.",
+      "zh": "我是中国人。",
+      "sentenceDe": "Ich komme aus China.",
+      "sentenceZh": "我是中国人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p36",
+      "german": "von",
+      "zh": "和 aus 的区别",
+      "sentenceDe": "von",
+      "sentenceZh": "和 aus 的区别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p37",
+      "german": "aus",
+      "zh": "> 先要在一个空间或者容器的里面",
+      "sentenceDe": "aus",
+      "sentenceZh": "> 先要在一个空间或者容器的里面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p38",
+      "german": "von",
+      "zh": "> 强调来的方向",
+      "sentenceDe": "von",
+      "sentenceZh": "> 强调来的方向",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p39",
+      "german": "Ich komme aus der Kantine.",
+      "zh": "从食堂里面出来。",
+      "sentenceDe": "Ich komme aus der Kantine.",
+      "sentenceZh": "从食堂里面出来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p40",
+      "german": "Ich komme von der Kantine.",
+      "zh": "从食堂的那个方向过来。",
+      "sentenceDe": "Ich komme von der Kantine.",
+      "sentenceZh": "从食堂的那个方向过来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p41",
+      "german": "bei",
+      "zh": "通常后面加某人/公司名称",
+      "sentenceDe": "bei",
+      "sentenceZh": "通常后面加某人/公司名称",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p42",
+      "german": "bei Anna wohnen / bei Thomas essen, bei Siemens / VW arbeiten",
+      "zh": "（笔记短语）",
+      "sentenceDe": "bei Anna wohnen / bei Thomas essen, bei Siemens / VW arbeiten",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p43",
+      "german": "ins Kino/Cafe/Restaurant gehen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ins Kino/Cafe/Restaurant gehen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p44",
+      "german": "Ich komme aus China.",
+      "zh": "我来自中国。 Jeden Tag pendeln viele aus dem Umland. 每天都有很多人从周边地区到这里来上班。",
+      "sentenceDe": "Ich komme aus China.",
+      "sentenceZh": "我来自中国。 Jeden Tag pendeln viele aus dem Umland. 每天都有很多人从周边地区到这里来上班。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p45",
+      "german": "Um 16 Uhr kommen die Kinder vom Unterricht zurück.",
+      "zh": "下午四点孩子们下课回来了。 Ich komme von Frau Euler. 我从 Euler 女士那边来。 Jeden Tag fahre ich von zu Hause nach Basel. 每天我都从家里开车/坐车去巴塞尔。",
+      "sentenceDe": "Um 16 Uhr kommen die Kinder vom Unterricht zurück.",
+      "sentenceZh": "下午四点孩子们下课回来了。 Ich komme von Frau Euler. 我从 Euler 女士那边来。 Jeden Tag fahre ich von zu Hause nach Basel. 每天我都从家里开车/坐车去巴塞尔。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p46",
+      "german": "Rund 160000 Menschen arbeiten in Basel.",
+      "zh": "大约有16万人在巴塞尔工作。 Aber sie wohnen nicht in der Stadt. 但是他们不住在城里。 Sie wohnen in Deutschland, aber arbeiten in der Schweiz. 他们在德国居住， 却在瑞士工作。",
+      "sentenceDe": "Rund 160000 Menschen arbeiten in Basel.",
+      "sentenceZh": "大约有16万人在巴塞尔工作。 Aber sie wohnen nicht in der Stadt. 但是他们不住在城里。 Sie wohnen in Deutschland, aber arbeiten in der Schweiz. 他们在德国居住， 却在瑞士工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p47",
+      "german": "Herr Eberle arbeitet bei einem Pharmakonzern. Eberle",
+      "zh": "先生在一家制药康采恩工作。 Ich wohne noch bei meinen Eltern. 我还住在我父母那里。",
+      "sentenceDe": "Herr Eberle arbeitet bei einem Pharmakonzern. Eberle",
+      "sentenceZh": "先生在一家制药康采恩工作。 Ich wohne noch bei meinen Eltern. 我还住在我父母那里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p48",
+      "german": "Aus Frankreich kommen auch viele in die Schweiz.",
+      "zh": "从法国也有很多人来到瑞士。 Viele Leute kommen täglich zur Arbeit nach Basel. 每天都有很多人到巴塞尔上班。",
+      "sentenceDe": "Aus Frankreich kommen auch viele in die Schweiz.",
+      "sentenceZh": "从法国也有很多人来到瑞士。 Viele Leute kommen täglich zur Arbeit nach Basel. 每天都有很多人到巴塞尔上班。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-4-p49",
+      "german": "Viele Leute kommen täglich zur Arbeit nach Basel.",
+      "zh": "每天都有很多人到巴塞尔上班。 Ich gehe immer um 7.30 Uhr zum Unterricht. 我总是7点半去上课。 Ich muss mal zum Zoll gehen. 我得去一下海关那里。",
+      "sentenceDe": "Viele Leute kommen täglich zur Arbeit nach Basel.",
+      "sentenceZh": "每天都有很多人到巴塞尔上班。 Ich gehe immer um 7.30 Uhr zum Unterricht. 我总是7点半去上课。 Ich muss mal zum Zoll gehen. 我得去一下海关那里。",
+      "pos": "phrase"
+    }
+  ]
+}

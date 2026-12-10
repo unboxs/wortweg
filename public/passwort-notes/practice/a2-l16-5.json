@@ -1,0 +1,414 @@
+{
+  "lessonId": "a2-l16-5",
+  "unitId": "pd-a2-l16-5",
+  "items": [
+    {
+      "id": "pd-a2-l16-5-p1",
+      "german": "Wir lernen Deutsch.",
+      "zh": "我们学德语。",
+      "sentenceDe": "Wir lernen Deutsch.",
+      "sentenceZh": "我们学德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p2",
+      "german": "Sie lernt auch Deutsch.",
+      "zh": "她也学德语。",
+      "sentenceDe": "Sie lernt auch Deutsch.",
+      "sentenceZh": "她也学德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p3",
+      "german": "Wir helfen neuem Lernpartner.",
+      "zh": "我们帮助新的学习搭档。",
+      "sentenceDe": "Wir helfen neuem Lernpartner.",
+      "sentenceZh": "我们帮助新的学习搭档。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p4",
+      "german": "Wir suchen neuen Lernpartner.",
+      "zh": "我们寻找新的学习搭档。",
+      "sentenceDe": "Wir suchen neuen Lernpartner.",
+      "sentenceZh": "我们寻找新的学习搭档。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-v1",
+      "german": "der Kollege",
+      "zh": "阳性弱变化名词",
+      "sentenceDe": "der Kollege",
+      "sentenceZh": "阳性弱变化名词",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-5-p5",
+      "german": "Hast du dich schon bei deiner Freundin für das tolle Geschenk bedankt?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hast du dich schon bei deiner Freundin für das tolle Geschenk bedankt?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p6",
+      "german": "sich bedanken bei + D für + A",
+      "zh": "为某事向某人表示谢意",
+      "sentenceDe": "sich bedanken bei + D für + A",
+      "sentenceZh": "为某事向某人表示谢意",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p7",
+      "german": "Spricht mal mit ihm über das Problem.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Spricht mal mit ihm über das Problem.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p8",
+      "german": "sprechen mit + D über + A",
+      "zh": "跟某人关于某事做讨论",
+      "sentenceDe": "sprechen mit + D über + A",
+      "sentenceZh": "跟某人关于某事做讨论",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p9",
+      "german": "mit dem Betreuer über die Bachelorarbeit sprechen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mit dem Betreuer über die Bachelorarbeit sprechen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p10",
+      "german": "Mit wem unterhältest du dich gern? sich unterhalten mit jm.",
+      "zh": "和某人讨论",
+      "sentenceDe": "Mit wem unterhältest du dich gern? sich unterhalten mit jm.",
+      "sentenceZh": "和某人讨论",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p11",
+      "german": "Über welches Thema unterhältest du dich am liebsten? sich unterhalten über A",
+      "zh": "谈论某事",
+      "sentenceDe": "Über welches Thema unterhältest du dich am liebsten? sich unterhalten über A",
+      "sentenceZh": "谈论某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p12",
+      "german": "Ich freue mich auf das Wochenende. sich freuen auf + A",
+      "zh": "期待某事",
+      "sentenceDe": "Ich freue mich auf das Wochenende. sich freuen auf + A",
+      "sentenceZh": "期待某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p13",
+      "german": "Ich freue mich über das Geschenk. sich freuen über + A",
+      "zh": "为某物感到高兴",
+      "sentenceDe": "Ich freue mich über das Geschenk. sich freuen über + A",
+      "sentenceZh": "为某物感到高兴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p14",
+      "german": "Ich freue mich sehr über die Verabredung. (错误)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich freue mich sehr über die Verabredung. (错误)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p15",
+      "german": "Ich freue mich sehr auf die Verabredung. (正确)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich freue mich sehr auf die Verabredung. (正确)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p16",
+      "german": "Ich habe die Uhrzeit vergessen. (deutscher Standard)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe die Uhrzeit vergessen. (deutscher Standard)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p17",
+      "german": "Ich habe auf die Uhrzeit vergessen. (österreichischer Standard)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe auf die Uhrzeit vergessen. (österreichischer Standard)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p18",
+      "german": "an, auf, in",
+      "zh": "可加三格也可加四格的介词",
+      "sentenceDe": "an, auf, in",
+      "sentenceZh": "可加三格也可加四格的介词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p19",
+      "german": "Susanne redet mit Jeanette über ihren Chef.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Susanne redet mit Jeanette über ihren Chef.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p20",
+      "german": "Über wen redet ihr denn? (Über Susannes Chef.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Über wen redet ihr denn? (Über Susannes Chef.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p21",
+      "german": "Mit wem redet Susanne? (Mit ihrem Kollegin Jeanette.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mit wem redet Susanne? (Mit ihrem Kollegin Jeanette.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p22",
+      "german": "Mein Chef war gestern unheimlich nervös. Ich habe mich sehr über ihn geärgert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Chef war gestern unheimlich nervös. Ich habe mich sehr über ihn geärgert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p23",
+      "german": "Viele Menschen kennen den Namen Nietsche, aber wenige haben Bilder von ihm gesehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Viele Menschen kennen den Namen Nietsche, aber wenige haben Bilder von ihm gesehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p24",
+      "german": "Ich habe jetzt Lust auf ein gutes Essen. (Lust auf + A haben)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe jetzt Lust auf ein gutes Essen. (Lust auf + A haben)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p25",
+      "german": "Fragen: Worauf hast du jetzt Lust?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Fragen: Worauf hast du jetzt Lust?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p26",
+      "german": "Wir reden lange über das Fußballspiel gestern. (über + A reden)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir reden lange über das Fußballspiel gestern. (über + A reden)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p27",
+      "german": "Fragen: Worüber redet ihr denn so lange?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Fragen: Worüber redet ihr denn so lange?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p28",
+      "german": "Um 8 Uhr fangen wir mit dem Essen an. (mit + D anfangen)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Um 8 Uhr fangen wir mit dem Essen an. (mit + D anfangen)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p29",
+      "german": "Fragen: Womit fangen wir um 8 Uhr an?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Fragen: Womit fangen wir um 8 Uhr an?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p30",
+      "german": "Am nächsten Wochenende machen wir ein großes Fest.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Am nächsten Wochenende machen wir ein großes Fest.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p31",
+      "german": "Dazu lade ich dich herzlich ein!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dazu lade ich dich herzlich ein!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p32",
+      "german": "Dazu lade ich dich herzlich ein! = Zu dem großen Fest lade ich dich herzlich ein!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dazu lade ich dich herzlich ein! = Zu dem großen Fest lade ich dich herzlich ein!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p33",
+      "german": "Matthias will seine Ausbildung abbrechen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Matthias will seine Ausbildung abbrechen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p34",
+      "german": "Darüber streitet er sich mit seinen Eltern.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Darüber streitet er sich mit seinen Eltern.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-v2",
+      "german": "die Schwäche",
+      "zh": "弱点；偏爱",
+      "sentenceDe": "die Schwäche",
+      "sentenceZh": "弱点；偏爱",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-5-v3",
+      "german": "die Zusammenarbeit",
+      "zh": "合作，协作",
+      "sentenceDe": "die Zusammenarbeit",
+      "sentenceZh": "合作，协作",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-5-v4",
+      "german": "die Pension",
+      "zh": "退休 (多指国家公务员)",
+      "sentenceDe": "die Pension",
+      "sentenceZh": "退休 (多指国家公务员)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-5-p35",
+      "german": "merken",
+      "zh": "察觉到 Ich bin die Neue, wie Sie sicher schon gemerkt haben. 我是新人，大家应该已经注意到了。",
+      "sentenceDe": "merken",
+      "sentenceZh": "察觉到 Ich bin die Neue, wie Sie sicher schon gemerkt haben. 我是新人，大家应该已经注意到了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p36",
+      "german": "etwas plötzlich merken",
+      "zh": "突然想起，突然想到",
+      "sentenceDe": "etwas plötzlich merken",
+      "sentenceZh": "突然想起，突然想到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p37",
+      "german": "Merkst du was?",
+      "zh": "你察觉到什么了吗？/ 你觉得有什么不对了吗？",
+      "sentenceDe": "Merkst du was?",
+      "sentenceZh": "你察觉到什么了吗？/ 你觉得有什么不对了吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p38",
+      "german": "sich merken",
+      "zh": "记住，记牢",
+      "sentenceDe": "sich merken",
+      "sentenceZh": "记住，记牢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p39",
+      "german": "Diese Telefonnummber kann man sich gut merken.",
+      "zh": "这电话号码真好记。",
+      "sentenceDe": "Diese Telefonnummber kann man sich gut merken.",
+      "sentenceZh": "这电话号码真好记。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p40",
+      "german": "schwach",
+      "zh": "虚弱的 -> stark 强壮的",
+      "sentenceDe": "schwach",
+      "sentenceZh": "虚弱的 -> stark 强壮的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p41",
+      "german": "Zusammenarbeit = zusammen (共同) + die Arbeit (工作)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zusammenarbeit = zusammen (共同) + die Arbeit (工作)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p42",
+      "german": "funktionieren (事情)",
+      "zh": "正在进行，(器械) 正在运作",
+      "sentenceDe": "funktionieren (事情)",
+      "sentenceZh": "正在进行，(器械) 正在运作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p43",
+      "german": "Der Computer funktioniert.",
+      "zh": "电脑正在运行。",
+      "sentenceDe": "Der Computer funktioniert.",
+      "sentenceZh": "电脑正在运行。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p44",
+      "german": "in Pension gehen",
+      "zh": "退休",
+      "sentenceDe": "in Pension gehen",
+      "sentenceZh": "退休",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p45",
+      "german": "Mach dir bitte darum keine Sorgen.",
+      "zh": "请不要为这事儿担心了。",
+      "sentenceDe": "Mach dir bitte darum keine Sorgen.",
+      "sentenceZh": "请不要为这事儿担心了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p46",
+      "german": "schwerhörig",
+      "zh": "重听的，耳背的 Susanne hat eine schwerhörige Großmutter. Susanne 有一个耳背的奶奶。",
+      "sentenceDe": "schwerhörig",
+      "sentenceZh": "重听的，耳背的 Susanne hat eine schwerhörige Großmutter. Susanne 有一个耳背的奶奶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-5-p47",
+      "german": "hören",
+      "zh": "(听，听到) -> hörig (听的，听到的)",
+      "sentenceDe": "hören",
+      "sentenceZh": "(听，听到) -> hörig (听的，听到的)",
+      "pos": "phrase"
+    }
+  ]
+}

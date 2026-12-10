@@ -1,0 +1,62 @@
+{
+  "lessonId": "a1-l2-1",
+  "unitId": "pd-a1-l2-1",
+  "items": [
+    {
+      "id": "pd-a1-l2-1-v1",
+      "german": "das Restaurant",
+      "zh": "饭店 (注意词尾",
+      "sentenceDe": "das Restaurant",
+      "sentenceZh": "饭店 (注意词尾",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-1-v2",
+      "german": "die Alpen",
+      "zh": "阿尔卑斯山 (只用复数)",
+      "sentenceDe": "die Alpen",
+      "sentenceZh": "阿尔卑斯山 (只用复数)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-1-p1",
+      "german": "von ...",
+      "zh": "的 Das ist der Computer von Peter / 从...来 (表方向)",
+      "sentenceDe": "von ...",
+      "sentenceZh": "的 Das ist der Computer von Peter / 从...来 (表方向)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-1-p2",
+      "german": "aus",
+      "zh": "强调从一个空间到外面去；von 指的是从某一个方向过来，不强调从里到外。",
+      "sentenceDe": "aus",
+      "sentenceZh": "强调从一个空间到外面去；von 指的是从某一个方向过来，不强调从里到外。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-1-p3",
+      "german": "Der Zug fährt aus Beijing. (火车从北京始发)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Zug fährt aus Beijing. (火车从北京始发)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-1-p4",
+      "german": "Der Zug fährt von Beijing.",
+      "zh": "(火车从北京的方向开来，可能途径北京)",
+      "sentenceDe": "Der Zug fährt von Beijing.",
+      "sentenceZh": "(火车从北京的方向开来，可能途径北京)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-1-p5",
+      "german": "von ... nach",
+      "zh": "从...到 Der Zug fährt von Beijing nach Shanghai.",
+      "sentenceDe": "von ... nach",
+      "sentenceZh": "从...到 Der Zug fährt von Beijing nach Shanghai.",
+      "pos": "phrase"
+    }
+  ]
+}

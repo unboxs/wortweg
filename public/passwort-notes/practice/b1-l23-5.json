@@ -1,0 +1,398 @@
+{
+  "lessonId": "b1-l23-5",
+  "unitId": "pd-b1-l23-5",
+  "items": [
+    {
+      "id": "pd-b1-l23-5-p1",
+      "german": "je",
+      "zh": "引导从句，desto/umso 引导主句",
+      "sentenceDe": "je",
+      "sentenceZh": "引导从句，desto/umso 引导主句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p2",
+      "german": "Je älter die Bürger sind, desto mehr Rechte und Pflichten haben sie.",
+      "zh": "公民年纪越长，他们所拥有的权利和义务就越多。",
+      "sentenceDe": "Je älter die Bürger sind, desto mehr Rechte und Pflichten haben sie.",
+      "sentenceZh": "公民年纪越长，他们所拥有的权利和义务就越多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p3",
+      "german": "je",
+      "zh": "和 desto/umso 一般位于句首，之后紧跟形容词或副词的比较级。",
+      "sentenceDe": "je",
+      "sentenceZh": "和 desto/umso 一般位于句首，之后紧跟形容词或副词的比较级。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p4",
+      "german": "desto",
+      "zh": "+ 定语 mehr 及其所修饰的名词作为整体占第一位。所以变位动词 haben 占第二位。",
+      "sentenceDe": "desto",
+      "sentenceZh": "+ 定语 mehr 及其所修饰的名词作为整体占第一位。所以变位动词 haben 占第二位。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p5",
+      "german": "Je stärker die Opposition ist, umso schwieriger ist das Regieren.",
+      "zh": "反对党越强，执政就越困难。",
+      "sentenceDe": "Je stärker die Opposition ist, umso schwieriger ist das Regieren.",
+      "sentenceZh": "反对党越强，执政就越困难。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p6",
+      "german": "Je besser ein Auto ist, desto schneller kann es laufen.",
+      "zh": "一辆车越好，它就跑得越快。",
+      "sentenceDe": "Je besser ein Auto ist, desto schneller kann es laufen.",
+      "sentenceZh": "一辆车越好，它就跑得越快。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p7",
+      "german": "Je interessanter ein Film ist, desto mehr Leute wollen es sehen.",
+      "zh": "一部电影越有趣，就有越多的人想要观看这部电影。",
+      "sentenceDe": "Je interessanter ein Film ist, desto mehr Leute wollen es sehen.",
+      "sentenceZh": "一部电影越有趣，就有越多的人想要观看这部电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p8",
+      "german": "Leute",
+      "zh": "主句中做主语",
+      "sentenceDe": "Leute",
+      "sentenceZh": "主句中做主语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p9",
+      "german": "mehr",
+      "zh": "是 Leute 的定语，作为整体不能分开",
+      "sentenceDe": "mehr",
+      "sentenceZh": "是 Leute 的定语，作为整体不能分开",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p10",
+      "german": "Je wärmer es wird, desto schönere Kleidung tragen die Frauen.",
+      "zh": "天气越热，女士们穿着的衣服越漂亮。",
+      "sentenceDe": "Je wärmer es wird, desto schönere Kleidung tragen die Frauen.",
+      "sentenceZh": "天气越热，女士们穿着的衣服越漂亮。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p11",
+      "german": "schöner",
+      "zh": "比较级做定语有词尾变化",
+      "sentenceDe": "schöner",
+      "sentenceZh": "比较级做定语有词尾变化",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p12",
+      "german": "mehr",
+      "zh": "和 weniger 永远没有词尾变化",
+      "sentenceDe": "mehr",
+      "sentenceZh": "和 weniger 永远没有词尾变化",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p13",
+      "german": "Je länger es in Shanghai lebt, umso besser gefällt es ihn hier.",
+      "zh": "他在上海生活的越久，他就越喜欢上海。",
+      "sentenceDe": "Je länger es in Shanghai lebt, umso besser gefällt es ihn hier.",
+      "sentenceZh": "他在上海生活的越久，他就越喜欢上海。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p14",
+      "german": "länger",
+      "zh": "在句中作状语",
+      "sentenceDe": "länger",
+      "sentenceZh": "在句中作状语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p15",
+      "german": "besser",
+      "zh": "修饰动词，表程度",
+      "sentenceDe": "besser",
+      "sentenceZh": "修饰动词，表程度",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p16",
+      "german": "Je fleißiger man lernt, auf eine umso bessere Note kann man sich freuen.",
+      "zh": "学习得越勤奋，就可以期待更好的分数。",
+      "sentenceDe": "Je fleißiger man lernt, auf eine umso bessere Note kann man sich freuen.",
+      "sentenceZh": "学习得越勤奋，就可以期待更好的分数。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p17",
+      "german": "sich auf etwas (A) freuen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sich auf etwas (A) freuen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p18",
+      "german": "eine besser + e",
+      "zh": "作定语修饰 Note",
+      "sentenceDe": "eine besser + e",
+      "sentenceZh": "作定语修饰 Note",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p19",
+      "german": "umso/desto",
+      "zh": "后应紧跟比较级，不能分开，umso eine bessere Note (错)",
+      "sentenceDe": "umso/desto",
+      "sentenceZh": "后应紧跟比较级，不能分开，umso eine bessere Note (错)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-v1",
+      "german": "die Durchsage",
+      "zh": "广播通知",
+      "sentenceDe": "die Durchsage",
+      "sentenceZh": "广播通知",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v2",
+      "german": "der Rosinenkuchen",
+      "zh": "葡萄干蛋糕",
+      "sentenceDe": "der Rosinenkuchen",
+      "sentenceZh": "葡萄干蛋糕",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v3",
+      "german": "die Kirchtagssuppe",
+      "zh": "教会大会时喝的汤",
+      "sentenceDe": "die Kirchtagssuppe",
+      "sentenceZh": "教会大会时喝的汤",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v4",
+      "german": "die Suppe",
+      "zh": "喝汤",
+      "sentenceDe": "die Suppe",
+      "sentenceZh": "喝汤",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v5",
+      "german": "die Ringelspielrunde",
+      "zh": "旋转木马游戏的一轮",
+      "sentenceDe": "die Ringelspielrunde",
+      "sentenceZh": "旋转木马游戏的一轮",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v6",
+      "german": "das Pony",
+      "zh": ") 小马",
+      "sentenceDe": "das Pony",
+      "sentenceZh": ") 小马",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v7",
+      "german": "die Einfahrt",
+      "zh": "入口",
+      "sentenceDe": "die Einfahrt",
+      "sentenceZh": "入口",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v8",
+      "german": "die Feuerwehr",
+      "zh": "消防队",
+      "sentenceDe": "die Feuerwehr",
+      "sentenceZh": "消防队",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v9",
+      "german": "die Bundeswehr",
+      "zh": "联邦国防军",
+      "sentenceDe": "die Bundeswehr",
+      "sentenceZh": "联邦国防军",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v10",
+      "german": "der Strafzettel",
+      "zh": "罚款单",
+      "sentenceDe": "der Strafzettel",
+      "sentenceZh": "罚款单",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v11",
+      "german": "das Strafgeld",
+      "zh": "罚金，罚款",
+      "sentenceDe": "das Strafgeld",
+      "sentenceZh": "罚金，罚款",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v12",
+      "german": "der Schein",
+      "zh": "纸币；证明，证书",
+      "sentenceDe": "der Schein",
+      "sentenceZh": "纸币；证明，证书",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-v13",
+      "german": "die Münze",
+      "zh": "硬币",
+      "sentenceDe": "die Münze",
+      "sentenceZh": "硬币",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-5-p20",
+      "german": "eine Durchsage machen",
+      "zh": "播报广播通知",
+      "sentenceDe": "eine Durchsage machen",
+      "sentenceZh": "播报广播通知",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p21",
+      "german": "Achtung! Achtung! Eine Durchsage!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Achtung! Achtung! Eine Durchsage!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p22",
+      "german": "Schokoladenkuchen",
+      "zh": "巧克力蛋糕",
+      "sentenceDe": "Schokoladenkuchen",
+      "sentenceZh": "巧克力蛋糕",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p23",
+      "german": "Obstkuchen",
+      "zh": "水果蛋糕",
+      "sentenceDe": "Obstkuchen",
+      "sentenceZh": "水果蛋糕",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p24",
+      "german": "Zum Fleisch soll man Rotwein trinken.",
+      "zh": "吃肉要配红酒。",
+      "sentenceDe": "Zum Fleisch soll man Rotwein trinken.",
+      "sentenceZh": "吃肉要配红酒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p25",
+      "german": "reiten vt.",
+      "zh": "及物动词直接加宾语；vi. 不及物支配介词 auf + D",
+      "sentenceDe": "reiten vt.",
+      "sentenceZh": "及物动词直接加宾语；vi. 不及物支配介词 auf + D",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p26",
+      "german": "verloren gehen (人)",
+      "zh": "走失；(物) 丢失 Das Kind ist verloren gegangen. 这个孩子走丢了。",
+      "sentenceDe": "verloren gehen (人)",
+      "sentenceZh": "走失；(物) 丢失 Das Kind ist verloren gegangen. 这个孩子走丢了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p27",
+      "german": "Wie heißt das Kind, das verloren gegangen ist?",
+      "zh": "那个走丢的小孩叫什么名字？",
+      "sentenceDe": "Wie heißt das Kind, das verloren gegangen ist?",
+      "sentenceZh": "那个走丢的小孩叫什么名字？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p28",
+      "german": "zusammen/gehören",
+      "zh": "相配 Dialoge auf dem Volksfest - was gehört zusammen? 民族节日上的对话，什么是相互匹配的？",
+      "sentenceDe": "zusammen/gehören",
+      "sentenceZh": "相配 Dialoge auf dem Volksfest - was gehört zusammen? 民族节日上的对话，什么是相互匹配的？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p29",
+      "german": "irgendwo",
+      "zh": "在任何一个地方 Kann man hier irgendwo etwas essen? 这附近有哪里可以吃东西的地方吗？",
+      "sentenceDe": "irgendwo",
+      "sentenceZh": "在任何一个地方 Kann man hier irgendwo etwas essen? 这附近有哪里可以吃东西的地方吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p30",
+      "german": "irgend",
+      "zh": "强调不确定性",
+      "sentenceDe": "irgend",
+      "sentenceZh": "强调不确定性",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p31",
+      "german": "irgendjemand",
+      "zh": "任何人 Kann mir irgendjemand 10 Euro wechseln? 有没有人可以帮我换10欧的零钱？",
+      "sentenceDe": "irgendjemand",
+      "sentenceZh": "任何人 Kann mir irgendjemand 10 Euro wechseln? 有没有人可以帮我换10欧的零钱？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p32",
+      "german": "tauschen (双方)",
+      "zh": "交换",
+      "sentenceDe": "tauschen (双方)",
+      "sentenceZh": "交换",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p33",
+      "german": "wechseln",
+      "zh": "更换",
+      "sentenceDe": "wechseln",
+      "sentenceZh": "更换",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p34",
+      "german": "Geld wechseln",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Geld wechseln",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p35",
+      "german": "los/gehen",
+      "zh": "出发；开始 Bestimmt geht der Umzug gleich los. 游行肯定马上就要开始了。",
+      "sentenceDe": "los/gehen",
+      "sentenceZh": "出发；开始 Bestimmt geht der Umzug gleich los. 游行肯定马上就要开始了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-5-p36",
+      "german": "Wir bitten um Ihre Aufmerksamkeit.",
+      "zh": "请各位游客注意了。",
+      "sentenceDe": "Wir bitten um Ihre Aufmerksamkeit.",
+      "sentenceZh": "请各位游客注意了。",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "lessonId": "a1-l5-4",
+  "unitId": "pd-a1-l5-4",
+  "items": [
+    {
+      "id": "pd-a1-l5-4-p1",
+      "german": "m n f Pl.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "m n f Pl.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p2",
+      "german": "sie (Sg.)/sie (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sie (Sg.)/sie (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p3",
+      "german": "mein Hund, mein Lied。",
+      "zh": "如果物主代词的后面是单数阳性和中性名词，物主代词不需要加词尾，例如",
+      "sentenceDe": "mein Hund, mein Lied。",
+      "sentenceZh": "如果物主代词的后面是单数阳性和中性名词，物主代词不需要加词尾，例如",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p4",
+      "german": "euer",
+      "zh": "后面要加词尾元音的时候，要把 euere 的第二个 e 去掉，例如：eure Familie, eure Eltern。",
+      "sentenceDe": "euer",
+      "sentenceZh": "后面要加词尾元音的时候，要把 euere 的第二个 e 去掉，例如：eure Familie, eure Eltern。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p5",
+      "german": "Morgens trinke ich zuerst meinen Kaffee.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Morgens trinke ich zuerst meinen Kaffee.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p6",
+      "german": "Dann mache ich mein Frühstück.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dann mache ich mein Frühstück.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p7",
+      "german": "Ich bringe meine Tochter in den Kindergarten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bringe meine Tochter in den Kindergarten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p8",
+      "german": "Dort treffe ich meine Freunde.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dort treffe ich meine Freunde.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p9",
+      "german": "Was ist das?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was ist das?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p10",
+      "german": "Was fotografieren Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was fotografieren Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p11",
+      "german": "Das ist ein Marktstand.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist ein Marktstand.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p12",
+      "german": "Ich fotografiere einen Marktstand.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich fotografiere einen Marktstand.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p13",
+      "german": "Das ist ein Cafe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist ein Cafe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p14",
+      "german": "Ich fotografiere ein Cafe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich fotografiere ein Cafe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p15",
+      "german": "Das ist eine Schule.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist eine Schule.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p16",
+      "german": "Das sind Restaurants.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind Restaurants.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p17",
+      "german": "Ich fotografiere Restaurants.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich fotografiere Restaurants.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p18",
+      "german": "Was ist das?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was ist das?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p19",
+      "german": "Was fotografieren Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was fotografieren Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p20",
+      "german": "Das ist mein Marktstand.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist mein Marktstand.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p21",
+      "german": "Ich fotografiere meinen Marktstand.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich fotografiere meinen Marktstand.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p22",
+      "german": "Das ist mein Cafe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist mein Cafe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p23",
+      "german": "Ich fotografiere mein Cafe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich fotografiere mein Cafe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p24",
+      "german": "Das ist meine Schule.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist meine Schule.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p25",
+      "german": "Das sind meine Restaurants.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das sind meine Restaurants.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p26",
+      "german": "Ich fotografiere meine Restaurants.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich fotografiere meine Restaurants.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p27",
+      "german": "m n f Pl.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "m n f Pl.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-4-p28",
+      "german": "sie (Sg.)/sie (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sie (Sg.)/sie (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

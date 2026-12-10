@@ -1,0 +1,390 @@
+{
+  "lessonId": "a2-l18-1",
+  "unitId": "pd-a2-l18-1",
+  "items": [
+    {
+      "id": "pd-a2-l18-1-v1",
+      "german": "die Abteilung",
+      "zh": "部门，科，处",
+      "sentenceDe": "die Abteilung",
+      "sentenceZh": "部门，科，处",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-1-v2",
+      "german": "das Marketing",
+      "zh": "营销",
+      "sentenceDe": "das Marketing",
+      "sentenceZh": "营销",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-1-v3",
+      "german": "die Funktion",
+      "zh": "功能，作用；这里指职位",
+      "sentenceDe": "die Funktion",
+      "sentenceZh": "功能，作用；这里指职位",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-1-v4",
+      "german": "die Aufgabe",
+      "zh": "任务",
+      "sentenceDe": "die Aufgabe",
+      "sentenceZh": "任务",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-1-v5",
+      "german": "die Personalreferentin",
+      "zh": "(女) 人事负责人",
+      "sentenceDe": "die Personalreferentin",
+      "sentenceZh": "(女) 人事负责人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-1-v6",
+      "german": "der Personalreferent",
+      "zh": "(男) 人事负责人",
+      "sentenceDe": "der Personalreferent",
+      "sentenceZh": "(男) 人事负责人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-1-p1",
+      "german": "Betriebszugehörigkeit: seit 1997",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Betriebszugehörigkeit: seit 1997",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p2",
+      "german": "Betriebszugehörigkeit = der Betrieb (die Betriebe",
+      "zh": "企业) + s + die Zugehörigkeit (从属)",
+      "sentenceDe": "Betriebszugehörigkeit = der Betrieb (die Betriebe",
+      "sentenceZh": "企业) + s + die Zugehörigkeit (从属)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p3",
+      "german": "Betriebszugehörigkeit",
+      "zh": "这里指的是入职时间",
+      "sentenceDe": "Betriebszugehörigkeit",
+      "sentenceZh": "这里指的是入职时间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p4",
+      "german": "Abteilung: Internationales Marketing",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Abteilung: Internationales Marketing",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p5",
+      "german": "Er hat in der Abteilung für internationales Marketing gearbeitet.",
+      "zh": "他在国际营销部工作。",
+      "sentenceDe": "Er hat in der Abteilung für internationales Marketing gearbeitet.",
+      "sentenceZh": "他在国际营销部工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p6",
+      "german": "die Abteilung für internationales Marketing internationale Marketingabteilung",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die Abteilung für internationales Marketing internationale Marketingabteilung",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p7",
+      "german": "Funktion: Vertriebsleiter",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Funktion: Vertriebsleiter",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p8",
+      "german": "der Vertriebsleiter (销售主管) = der Vertrieb (销售) + s + der Leiter (主管)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der Vertriebsleiter (销售主管) = der Vertrieb (销售) + s + der Leiter (主管)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p9",
+      "german": "Vertriebspartner",
+      "zh": "销售伙伴",
+      "sentenceDe": "Vertriebspartner",
+      "sentenceZh": "销售伙伴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p10",
+      "german": "Aufgaben: Beratung Vertriebspartner im Ausland",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aufgaben: Beratung Vertriebspartner im Ausland",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p11",
+      "german": "Zu seinen Aufgaben gehörte die Beratung der Vertriebspartner im Ausland.",
+      "zh": "他们的任务中包括协助国外销售伙伴。",
+      "sentenceDe": "Zu seinen Aufgaben gehörte die Beratung der Vertriebspartner im Ausland.",
+      "sentenceZh": "他们的任务中包括协助国外销售伙伴。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p12",
+      "german": "zu etwas (D) gehören",
+      "zh": "属于某一类，某物的一部分，某个机构群体中的一员",
+      "sentenceDe": "zu etwas (D) gehören",
+      "sentenceZh": "属于某一类，某物的一部分，某个机构群体中的一员",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p13",
+      "german": "Dieser Wein gehört zur Spitzenklasse.",
+      "zh": "这种红酒属于最顶级的酒。",
+      "sentenceDe": "Dieser Wein gehört zur Spitzenklasse.",
+      "sentenceZh": "这种红酒属于最顶级的酒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p14",
+      "german": "A gehört D",
+      "zh": "从属，属于",
+      "sentenceDe": "A gehört D",
+      "sentenceZh": "从属，属于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p15",
+      "german": "Das Auto gehört mir.",
+      "zh": "这辆车是我的。",
+      "sentenceDe": "Das Auto gehört mir.",
+      "sentenceZh": "这辆车是我的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p16",
+      "german": "Datenbanken",
+      "zh": "数据库 Die IT-Spezialisten kümmern sich um die Datenbanken. IT 专员负责维护数据库。",
+      "sentenceDe": "Datenbanken",
+      "sentenceZh": "数据库 Die IT-Spezialisten kümmern sich um die Datenbanken. IT 专员负责维护数据库。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p17",
+      "german": "sich um etwas (A) kümmern",
+      "zh": "关心，照料",
+      "sentenceDe": "sich um etwas (A) kümmern",
+      "sentenceZh": "关心，照料",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p18",
+      "german": "Postverteilung",
+      "zh": "分配信件 Mina ist verantwortlich für Postverteilung. MIna 负责分发信件。",
+      "sentenceDe": "Postverteilung",
+      "sentenceZh": "分配信件 Mina ist verantwortlich für Postverteilung. MIna 负责分发信件。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p19",
+      "german": "jemand ist verantwortlich für etwas (A)",
+      "zh": "某人对某事负责",
+      "sentenceDe": "jemand ist verantwortlich für etwas (A)",
+      "sentenceZh": "某人对某事负责",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p20",
+      "german": "Persinalreferentin",
+      "zh": "人事负责人 Sie arbeitet als Personlreferentin bei Minolta und ist außerdem zuständig für Personalfragen. 她在 Minolta 公司做人事主管，此外主要负责回答人事相关的问题。",
+      "sentenceDe": "Persinalreferentin",
+      "sentenceZh": "人事负责人 Sie arbeitet als Personlreferentin bei Minolta und ist außerdem zuständig für Personalfragen. 她在 Minolta 公司做人事主管，此外主要负责回答人事相关的问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p21",
+      "german": "bei irgendwo als … arbeiten",
+      "zh": "在哪里作为 … 工作",
+      "sentenceDe": "bei irgendwo als … arbeiten",
+      "sentenceZh": "在哪里作为 … 工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p22",
+      "german": "zuständig sein fur etwas (A)",
+      "zh": "主管某事",
+      "sentenceDe": "zuständig sein fur etwas (A)",
+      "sentenceZh": "主管某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p23",
+      "german": "Mein Name ist Mark Oldfield. Ich bin 37 Jahre alt und seit 1997 bei Minolta tätig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Name ist Mark Oldfield. Ich bin 37 Jahre alt und seit 1997 bei Minolta tätig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p24",
+      "german": "seit",
+      "zh": "+ 时间 + bei + 公司名称 + tätig sein 从什么时间开始在哪家公司工作",
+      "sentenceDe": "seit",
+      "sentenceZh": "+ 时间 + bei + 公司名称 + tätig sein 从什么时间开始在哪家公司工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p25",
+      "german": "Meine Aufgabe ist vor allem die Beratung unserer Vertriebspartner im Ausland in Fragen des Vertriebs und des Marketings; insbesondere bin ich für Griechenland, den Mittleren Osten und Afrika zuständig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine Aufgabe ist vor allem die Beratung unserer Vertriebspartner im Ausland in Fragen des Vertriebs und des Marketings; insbesondere bin ich für Griechenland, den Mittleren Osten und Afrika zuständig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p26",
+      "german": "vor allem",
+      "zh": "首先，主要是 (相当于 besonders)",
+      "sentenceDe": "vor allem",
+      "sentenceZh": "首先，主要是 (相当于 besonders)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p27",
+      "german": "insbesondere",
+      "zh": "副词，特别地，主要地",
+      "sentenceDe": "insbesondere",
+      "sentenceZh": "副词，特别地，主要地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p28",
+      "german": "Die Aufgabe ist vor allem …",
+      "zh": "主要任务是 …",
+      "sentenceDe": "Die Aufgabe ist vor allem …",
+      "sentenceZh": "主要任务是 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p29",
+      "german": "jemand ist für etwas (A) zuständig",
+      "zh": "某人主要负责什么",
+      "sentenceDe": "jemand ist für etwas (A) zuständig",
+      "sentenceZh": "某人主要负责什么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p30",
+      "german": "Ich bin zuständig für die Postverteilung. In unserer Abteilung kommt die Post für die ganze Firma an und wir verschicken auch die Post aus allen Abteilungen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin zuständig für die Postverteilung. In unserer Abteilung kommt die Post für die ganze Firma an und wir verschicken auch die Post aus allen Abteilungen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p31",
+      "german": "ein Brief oder ein Päckchen ist angekommen.",
+      "zh": "邮件，包裹到了。",
+      "sentenceDe": "ein Brief oder ein Päckchen ist angekommen.",
+      "sentenceZh": "邮件，包裹到了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p32",
+      "german": "Angefangen habe ich 2001 und mein Arbeitsplatz ist in der Personalabteilung. Mein Zuständigkeitsbereich ist das personalmarketing und -recruiting. Das heißt so, neue Stellen bei Minolta gehen alle bei uns hier über den Tisch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Angefangen habe ich 2001 und mein Arbeitsplatz ist in der Personalabteilung. Mein Zuständigkeitsbereich ist das personalmarketing und -recruiting. Das heißt so, neue Stellen bei Minolta gehen alle bei uns hier über den Tisch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p33",
+      "german": "über den Tisch",
+      "zh": "摆到桌面上",
+      "sentenceDe": "über den Tisch",
+      "sentenceZh": "摆到桌面上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p34",
+      "german": "jd arbeitet seit … bei …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jd arbeitet seit … bei …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p35",
+      "german": "jd ist seit … bei … tätig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jd ist seit … bei … tätig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p36",
+      "german": "Die Tätigkeit bei … hat er … begonnen/angefangen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Tätigkeit bei … hat er … begonnen/angefangen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p37",
+      "german": "jd arbeitet als … in der … abteilung.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jd arbeitet als … in der … abteilung.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p38",
+      "german": "jd ist als … in der Abteilung von … tätig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jd ist als … in der Abteilung von … tätig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p39",
+      "german": "jd ist …, sein Arbeitsplatz ist in der … abteilung.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jd ist …, sein Arbeitsplatz ist in der … abteilung.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p40",
+      "german": "Meine Aufgabe ist vor allem …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine Aufgabe ist vor allem …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p41",
+      "german": "jd ist für etwas (A) zuständig/verantwortlich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jd ist für etwas (A) zuständig/verantwortlich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-1-p42",
+      "german": "Mein Zuständigkeitsbereich ist …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Zuständigkeitsbereich ist …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

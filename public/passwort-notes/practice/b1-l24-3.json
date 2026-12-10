@@ -1,0 +1,566 @@
+{
+  "lessonId": "b1-l24-3",
+  "unitId": "pd-b1-l24-3",
+  "items": [
+    {
+      "id": "pd-b1-l24-3-p1",
+      "german": "Natürlich fällt sie im Seminarbetrieb auf.",
+      "zh": "她在讨论课上当然非常显眼。",
+      "sentenceDe": "Natürlich fällt sie im Seminarbetrieb auf.",
+      "sentenceZh": "她在讨论课上当然非常显眼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p2",
+      "german": "auffallen",
+      "zh": "显眼，引人注目",
+      "sentenceDe": "auffallen",
+      "sentenceZh": "显眼，引人注目",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p3",
+      "german": "Nicht nur wegen der grauen Haare und der zahlreichen Falten im Gesicht, sondern auch wegen ihres Interesses, ihrer kritischen Fragen und nicht zuletzt wegen ihrer freundlichen Art.",
+      "zh": "不仅仅是因为她满头银发以及脸上数不清的皱纹，还因为她的兴趣，她尖锐的问题以及她友好的方式。",
+      "sentenceDe": "Nicht nur wegen der grauen Haare und der zahlreichen Falten im Gesicht, sondern auch wegen ihres Interesses, ihrer kritischen Fragen und nicht zuletzt wegen ihrer freundlichen Art.",
+      "sentenceZh": "不仅仅是因为她满头银发以及脸上数不清的皱纹，还因为她的兴趣，她尖锐的问题以及她友好的方式。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p4",
+      "german": "graue Haare",
+      "zh": "白发，银发",
+      "sentenceDe": "graue Haare",
+      "sentenceZh": "白发，银发",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p5",
+      "german": "Brigitte Hamm ist mit 78 Jahren eine der ältesten Studentinnen der Friedlich-Schiller-Universität Jena. Brigitte Hamm",
+      "zh": "以她78岁的年纪成为弗里德里希席勒大学年纪最大的女生之一。",
+      "sentenceDe": "Brigitte Hamm ist mit 78 Jahren eine der ältesten Studentinnen der Friedlich-Schiller-Universität Jena. Brigitte Hamm",
+      "sentenceZh": "以她78岁的年纪成为弗里德里希席勒大学年纪最大的女生之一。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p6",
+      "german": "mit … Jahren",
+      "zh": "以 … 年龄",
+      "sentenceDe": "mit … Jahren",
+      "sentenceZh": "以 … 年龄",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p7",
+      "german": "eine/einer/eines der …",
+      "zh": "之一",
+      "sentenceDe": "eine/einer/eines der …",
+      "sentenceZh": "之一",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p8",
+      "german": "Trotz ihrer Sonderrolle sieht man sie nie allein auf dem Campus. Manche jungen Studenten scheinen ihre Nähe zu suchen und zu genießen.",
+      "zh": "尽管 Hamm 女士情况比较特殊，但是人们从来不会看到她独自一个人在校园。有些年轻的同学貌似非常喜欢亲近她也喜欢在她的身边。",
+      "sentenceDe": "Trotz ihrer Sonderrolle sieht man sie nie allein auf dem Campus. Manche jungen Studenten scheinen ihre Nähe zu suchen und zu genießen.",
+      "sentenceZh": "尽管 Hamm 女士情况比较特殊，但是人们从来不会看到她独自一个人在校园。有些年轻的同学貌似非常喜欢亲近她也喜欢在她的身边。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p9",
+      "german": "trotz + G.",
+      "zh": "尽管",
+      "sentenceDe": "trotz + G.",
+      "sentenceZh": "尽管",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p10",
+      "german": "allein",
+      "zh": "一个人，独自",
+      "sentenceDe": "allein",
+      "sentenceZh": "一个人，独自",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p11",
+      "german": "“So gut wie heute ging es mir nicht immer”, sagt die rüstige Rentnerin.",
+      "zh": "这位身体硬朗的退休老人说道，“我可不是一直像现在感觉那么好的。”",
+      "sentenceDe": "“So gut wie heute ging es mir nicht immer”, sagt die rüstige Rentnerin.",
+      "sentenceZh": "这位身体硬朗的退休老人说道，“我可不是一直像现在感觉那么好的。”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p12",
+      "german": "es geht jm gut",
+      "zh": "某人觉得身体很好。",
+      "sentenceDe": "es geht jm gut",
+      "sentenceZh": "某人觉得身体很好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p13",
+      "german": "Zwar wusste sie schon mit 14, dass sie Ärztin werden wollte, statt des erwünschten Medizinstudiums konnte sie jedoch nur eine Ausbildung als Krankenschwester machen.",
+      "zh": "虽然她在14岁的时候就知道自己想成为一名医生，但是她却没有如愿上大学，学医学专业，而是仅仅参加了护士的职业培训。",
+      "sentenceDe": "Zwar wusste sie schon mit 14, dass sie Ärztin werden wollte, statt des erwünschten Medizinstudiums konnte sie jedoch nur eine Ausbildung als Krankenschwester machen.",
+      "sentenceZh": "虽然她在14岁的时候就知道自己想成为一名医生，但是她却没有如愿上大学，学医学专业，而是仅仅参加了护士的职业培训。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p14",
+      "german": "statt G.",
+      "zh": "替代 …",
+      "sentenceDe": "statt G.",
+      "sentenceZh": "替代 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p15",
+      "german": "eine Ausbildung machen",
+      "zh": "职业培训",
+      "sentenceDe": "eine Ausbildung machen",
+      "sentenceZh": "职业培训",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p16",
+      "german": "Während der Kriegszeit konnten ja nur die wenigsten ihre Wünsche realisieren.",
+      "zh": "在战争期间只有极少数的人能实现自己的梦想。",
+      "sentenceDe": "Während der Kriegszeit konnten ja nur die wenigsten ihre Wünsche realisieren.",
+      "sentenceZh": "在战争期间只有极少数的人能实现自己的梦想。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p17",
+      "german": "Wünsche realisieren",
+      "zh": "实现愿望",
+      "sentenceDe": "Wünsche realisieren",
+      "sentenceZh": "实现愿望",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p18",
+      "german": "Und nach dem Krieg konnte sie natürlich auch nicht mehr an ein Studium denken.",
+      "zh": "战后当然也没有办法再考虑去上大学了。",
+      "sentenceDe": "Und nach dem Krieg konnte sie natürlich auch nicht mehr an ein Studium denken.",
+      "sentenceZh": "战后当然也没有办法再考虑去上大学了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p19",
+      "german": "Und die eigenen Wünsche standen an letzter Stelle.",
+      "zh": "自己的愿望排在最后一位。",
+      "sentenceDe": "Und die eigenen Wünsche standen an letzter Stelle.",
+      "sentenceZh": "自己的愿望排在最后一位。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p20",
+      "german": "an letzter Stelle stehen",
+      "zh": "排在最后一位",
+      "sentenceDe": "an letzter Stelle stehen",
+      "sentenceZh": "排在最后一位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p21",
+      "german": "Aber dann, als ich in Rente gegangen bin, habe ich mir vorgenommen ein bisschen mehr an mich zu denken.",
+      "zh": "不过后来，当我退休的时候，我决定要多为自己想一想。",
+      "sentenceDe": "Aber dann, als ich in Rente gegangen bin, habe ich mir vorgenommen ein bisschen mehr an mich zu denken.",
+      "sentenceZh": "不过后来，当我退休的时候，我决定要多为自己想一想。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p22",
+      "german": "in Rente gehen",
+      "zh": "退休",
+      "sentenceDe": "in Rente gehen",
+      "sentenceZh": "退休",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p23",
+      "german": "sich (D) etwas (A) vornehmen",
+      "zh": "打算",
+      "sentenceDe": "sich (D) etwas (A) vornehmen",
+      "sentenceZh": "打算",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p24",
+      "german": "Jetzt endlich war der Moment gekommen, mit meinem Studium zu beginnen.",
+      "zh": "可以开始读大学的时刻终于到来了。",
+      "sentenceDe": "Jetzt endlich war der Moment gekommen, mit meinem Studium zu beginnen.",
+      "sentenceZh": "可以开始读大学的时刻终于到来了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p25",
+      "german": "Der Moment ist gekommen.",
+      "zh": "那个时刻到来了。",
+      "sentenceDe": "Der Moment ist gekommen.",
+      "sentenceZh": "那个时刻到来了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p26",
+      "german": "Leider wurde aber auch daraus nichts: Nach einer schweren Krankheit wurde Frau Hamms Mutter ein Pflegefall.",
+      "zh": "可惜最后这个愿望还是没实现。在一场重病之后 Hamm 女士的母亲成为需要护理的病人。",
+      "sentenceDe": "Leider wurde aber auch daraus nichts: Nach einer schweren Krankheit wurde Frau Hamms Mutter ein Pflegefall.",
+      "sentenceZh": "可惜最后这个愿望还是没实现。在一场重病之后 Hamm 女士的母亲成为需要护理的病人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p27",
+      "german": "leider",
+      "zh": "可惜",
+      "sentenceDe": "leider",
+      "sentenceZh": "可惜",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p28",
+      "german": "aus etwas wird etwas (N)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "aus etwas wird etwas (N)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p29",
+      "german": "Das war eine harte Zeit für meinen Mann und mich.",
+      "zh": "对我和我的丈夫来说那真是一段艰难的时期。",
+      "sentenceDe": "Das war eine harte Zeit für meinen Mann und mich.",
+      "sentenceZh": "对我和我的丈夫来说那真是一段艰难的时期。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p30",
+      "german": "eine harte Zeit",
+      "zh": "艰难的时期",
+      "sentenceDe": "eine harte Zeit",
+      "sentenceZh": "艰难的时期",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p31",
+      "german": "Jahrelang musste meine Mutter betreut werden.",
+      "zh": "好几年我的母亲都必须被照料。",
+      "sentenceDe": "Jahrelang musste meine Mutter betreut werden.",
+      "sentenceZh": "好几年我的母亲都必须被照料。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p32",
+      "german": "Und so konnte Brigitte Hamm erst mit 73 Jahren Traum verwirklichen, sich für ein Studium einzuschreiben.",
+      "zh": "就这样 Brigitte Hamm 一直到73岁才能实现她的梦想，上大学。",
+      "sentenceDe": "Und so konnte Brigitte Hamm erst mit 73 Jahren Traum verwirklichen, sich für ein Studium einzuschreiben.",
+      "sentenceZh": "就这样 Brigitte Hamm 一直到73岁才能实现她的梦想，上大学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p33",
+      "german": "einen Traum verwirklichen/realisieren/erfüllen",
+      "zh": "实现梦想",
+      "sentenceDe": "einen Traum verwirklichen/realisieren/erfüllen",
+      "sentenceZh": "实现梦想",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p34",
+      "german": "“Letztendlich habe ich mich aber nicht für Medizin, sondern für Psychologie eingeschrieben”, sagt sie mit einem glücklichen Lächeln.",
+      "zh": "不过最终我并没有注册医学专业，而是心理学专业，说到这里她面带幸福的微笑。",
+      "sentenceDe": "“Letztendlich habe ich mich aber nicht für Medizin, sondern für Psychologie eingeschrieben”, sagt sie mit einem glücklichen Lächeln.",
+      "sentenceZh": "不过最终我并没有注册医学专业，而是心理学专业，说到这里她面带幸福的微笑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p35",
+      "german": "sich für etwas (A) einschreiben",
+      "zh": "报道，注册",
+      "sentenceDe": "sich für etwas (A) einschreiben",
+      "sentenceZh": "报道，注册",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p36",
+      "german": "Sich selbst und ihrer Familie will Brigitte Hamm beweisen, dass sie es trotz ihres Alters schafft, einen Studienabschluss zu bekommen. Hamm",
+      "zh": "女士想要向自己以及她的家人证明，尽管她年事已高，她还是可以这么做到顺利地完成学业，得到学位证书。",
+      "sentenceDe": "Sich selbst und ihrer Familie will Brigitte Hamm beweisen, dass sie es trotz ihres Alters schafft, einen Studienabschluss zu bekommen. Hamm",
+      "sentenceZh": "女士想要向自己以及她的家人证明，尽管她年事已高，她还是可以这么做到顺利地完成学业，得到学位证书。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p37",
+      "german": "Natürlich fällt sie im Seminarbetrieb auf. Nicht nur wegen der grauen Haare und der zahlreichen Falten im Gesicht, sondern auch wegen ihres Interesses, ihrer kritsichen Fragen und nicht zuletzt wegen ihrer freundlichen Art.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Natürlich fällt sie im Seminarbetrieb auf. Nicht nur wegen der grauen Haare und der zahlreichen Falten im Gesicht, sondern auch wegen ihres Interesses, ihrer kritsichen Fragen und nicht zuletzt wegen ihrer freundlichen Art.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p38",
+      "german": "wegen + G.",
+      "zh": "表原因，由于，因为",
+      "sentenceDe": "wegen + G.",
+      "sentenceZh": "表原因，由于，因为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p39",
+      "german": "weil",
+      "zh": "是连词，引导尾语序从句；wegen 是介词，构成状语成分",
+      "sentenceDe": "weil",
+      "sentenceZh": "是连词，引导尾语序从句；wegen 是介词，构成状语成分",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p40",
+      "german": "Wegen des hohen Preises habe ich das Handy nicht gekauft.",
+      "zh": "由于高昂的价格我没有购买那部手机。",
+      "sentenceDe": "Wegen des hohen Preises habe ich das Handy nicht gekauft.",
+      "sentenceZh": "由于高昂的价格我没有购买那部手机。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p41",
+      "german": "wegen",
+      "zh": "引导的成分后不加逗号！",
+      "sentenceDe": "wegen",
+      "sentenceZh": "引导的成分后不加逗号！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p42",
+      "german": "Weil der Preis hoch ist, habe ich das Handy nicht gekauft.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Weil der Preis hoch ist, habe ich das Handy nicht gekauft.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p43",
+      "german": "Wegen einer schweren Krankheit kann der Chef heute nicht kommen.",
+      "zh": "由于病得很重，老板今天不能来。",
+      "sentenceDe": "Wegen einer schweren Krankheit kann der Chef heute nicht kommen.",
+      "sentenceZh": "由于病得很重，老板今天不能来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p44",
+      "german": "Weil der Chef schwer krank ist, kann er heute nicht kommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Weil der Chef schwer krank ist, kann er heute nicht kommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p45",
+      "german": "schwer",
+      "zh": "做副词修饰 krank",
+      "sentenceDe": "schwer",
+      "sentenceZh": "做副词修饰 krank",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p46",
+      "german": "Trotz ihrer Sonderrolle sieht man sie nie allein auf dem Campus.",
+      "zh": "尽管她的身份特殊，但是人们永远不会看到她一个人在校园。",
+      "sentenceDe": "Trotz ihrer Sonderrolle sieht man sie nie allein auf dem Campus.",
+      "sentenceZh": "尽管她的身份特殊，但是人们永远不会看到她一个人在校园。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p47",
+      "german": "Sich selbst und ihrer Familie will Brigitte Hamm beweisen, dass sie es trotz ihres Alters schafft, einen Studienabschluss zu bekommen. Hamm",
+      "zh": "女士想要证明给自己以及她的家人看，尽管她的年纪很大了，她还是可以顺利毕业。",
+      "sentenceDe": "Sich selbst und ihrer Familie will Brigitte Hamm beweisen, dass sie es trotz ihres Alters schafft, einen Studienabschluss zu bekommen. Hamm",
+      "sentenceZh": "女士想要证明给自己以及她的家人看，尽管她的年纪很大了，她还是可以顺利毕业。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p48",
+      "german": "obwohl",
+      "zh": "为连词，引导从句，用尾语序；trotz 为介词",
+      "sentenceDe": "obwohl",
+      "sentenceZh": "为连词，引导从句，用尾语序；trotz 为介词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p49",
+      "german": "Trotz des hohen Preises habe ich das Handy gekauft.",
+      "zh": "尽管价格很高，但我还是买了这部手机。",
+      "sentenceDe": "Trotz des hohen Preises habe ich das Handy gekauft.",
+      "sentenceZh": "尽管价格很高，但我还是买了这部手机。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p50",
+      "german": "Obwohl der Preis hoch ist, habe ich das Handy gekauft.",
+      "zh": "改写句子后，hoch 由定语变为表语",
+      "sentenceDe": "Obwohl der Preis hoch ist, habe ich das Handy gekauft.",
+      "sentenceZh": "改写句子后，hoch 由定语变为表语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p51",
+      "german": "Trotz des schlechten Wetters sind wir spazieren gegangen.",
+      "zh": "尽管天气非常糟糕，我们还是出去散步了。",
+      "sentenceDe": "Trotz des schlechten Wetters sind wir spazieren gegangen.",
+      "sentenceZh": "尽管天气非常糟糕，我们还是出去散步了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p52",
+      "german": "Obwohl das Wetter schlecht ist, sind wir spazieren gegangen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Obwohl das Wetter schlecht ist, sind wir spazieren gegangen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p53",
+      "german": "Während der Kriegszeit konnten ja nur die wenigsten ihre Wünsche realisieren.",
+      "zh": "在战争期间，只有极少数人可以实现他们的愿望。",
+      "sentenceDe": "Während der Kriegszeit konnten ja nur die wenigsten ihre Wünsche realisieren.",
+      "sentenceZh": "在战争期间，只有极少数人可以实现他们的愿望。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p54",
+      "german": "Der Lehrer ist ärgerlich, weil Hans im Unterricht schläft.",
+      "zh": "老师很生气，因为 Hans 在上课的时候睡觉。",
+      "sentenceDe": "Der Lehrer ist ärgerlich, weil Hans im Unterricht schläft.",
+      "sentenceZh": "老师很生气，因为 Hans 在上课的时候睡觉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p55",
+      "german": "im Unterricht",
+      "zh": "在课堂上",
+      "sentenceDe": "im Unterricht",
+      "sentenceZh": "在课堂上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p56",
+      "german": "Der Lehrer ist ärgerlich, weil Hans während des Unterrichts schläft.",
+      "zh": "老师很生气，因为 Hans 在上课的时候一直在睡觉。",
+      "sentenceDe": "Der Lehrer ist ärgerlich, weil Hans während des Unterrichts schläft.",
+      "sentenceZh": "老师很生气，因为 Hans 在上课的时候一直在睡觉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p57",
+      "german": "während des Unterrichts",
+      "zh": "在上课期间，强调全过程",
+      "sentenceDe": "während des Unterrichts",
+      "sentenceZh": "在上课期间，强调全过程",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p58",
+      "german": "In den Ferien bin ich in Deutschland.",
+      "zh": "假期我在德国。",
+      "sentenceDe": "In den Ferien bin ich in Deutschland.",
+      "sentenceZh": "假期我在德国。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p59",
+      "german": "Während der Ferien bin ich in Deutschland.",
+      "zh": "整个假期我都在德国。",
+      "sentenceDe": "Während der Ferien bin ich in Deutschland.",
+      "sentenceZh": "整个假期我都在德国。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p60",
+      "german": "Während des Fahrens darf man nicht telefonieren.",
+      "zh": "在开车期间不允许打电话。",
+      "sentenceDe": "Während des Fahrens darf man nicht telefonieren.",
+      "sentenceZh": "在开车期间不允许打电话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p61",
+      "german": "Während man fährt, darf man nicht telefonieren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Während man fährt, darf man nicht telefonieren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p62",
+      "german": "Beim Fahren darf man nicht telefonieren./Wenn man fährt, darf man nicht telefonieren.",
+      "zh": "当你开车的时候，不可以打电话。",
+      "sentenceDe": "Beim Fahren darf man nicht telefonieren./Wenn man fährt, darf man nicht telefonieren.",
+      "sentenceZh": "当你开车的时候，不可以打电话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p63",
+      "german": "Statt des erwünschten Medizinstudiums konnte sie jedoch nur eine Ausbildung als Krankenschwester machen.",
+      "zh": "但她未能如愿以偿上大学读医学专业，而只是接受了护士的职业培训。",
+      "sentenceDe": "Statt des erwünschten Medizinstudiums konnte sie jedoch nur eine Ausbildung als Krankenschwester machen.",
+      "sentenceZh": "但她未能如愿以偿上大学读医学专业，而只是接受了护士的职业培训。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p64",
+      "german": "statt + G.",
+      "zh": "替代",
+      "sentenceDe": "statt + G.",
+      "sentenceZh": "替代",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p65",
+      "german": "Statt eines neuen Fahrrads hat der Student ein gebrauchtes gekauft.",
+      "zh": "这个男生并没有买新的自行车而是买了二手的。",
+      "sentenceDe": "Statt eines neuen Fahrrads hat der Student ein gebrauchtes gekauft.",
+      "sentenceZh": "这个男生并没有买新的自行车而是买了二手的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p66",
+      "german": "statt",
+      "zh": "隐含的意思：大家都认为他应该买一辆新车，但事实却有些出乎意料。",
+      "sentenceDe": "statt",
+      "sentenceZh": "隐含的意思：大家都认为他应该买一辆新车，但事实却有些出乎意料。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p67",
+      "german": "Statt Cola hat Anna heute beim Essen ein Bier bestellt.",
+      "zh": "安娜今天吃饭的时候没有喝可乐，而是点了一杯啤酒。",
+      "sentenceDe": "Statt Cola hat Anna heute beim Essen ein Bier bestellt.",
+      "sentenceZh": "安娜今天吃饭的时候没有喝可乐，而是点了一杯啤酒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p68",
+      "german": "statt",
+      "zh": "隐含的意思：安娜平时都喝可乐。",
+      "sentenceDe": "statt",
+      "sentenceZh": "隐含的意思：安娜平时都喝可乐。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p69",
+      "german": "Statt eines Mantels trägt die junge Frau eine dünne Jacke.",
+      "zh": "那位年轻女士并没有穿大衣，仅仅穿了单薄的夹克。",
+      "sentenceDe": "Statt eines Mantels trägt die junge Frau eine dünne Jacke.",
+      "sentenceZh": "那位年轻女士并没有穿大衣，仅仅穿了单薄的夹克。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-3-p70",
+      "german": "statt",
+      "zh": "隐含的意思：那位女士穿少了。",
+      "sentenceDe": "statt",
+      "sentenceZh": "隐含的意思：那位女士穿少了。",
+      "pos": "phrase"
+    }
+  ]
+}

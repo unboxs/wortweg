@@ -3,14 +3,14 @@ import { motion } from 'framer-motion'
 import { Check, Keyboard, Turtle, Volume2, X } from 'lucide-react'
 import { useStore } from '../store'
 import { useSpeech } from '../hooks/useSpeech'
-import { speakSequence, stopSpeaking, unlockMobileSpeech } from '../lib/tts'
+import { stopSpeaking, unlockMobileSpeech } from '../lib/tts'
+import { playLetterSequence, primeLetterAudio, stopLetterAudio } from '../lib/letter-audio'
 import { useVisualViewportLock } from '../hooks/useVisualViewportLock'
 import {
   pickSpellQuestion,
   spellable,
   spellMatch,
   spellSpaceReplaysWhileTyping,
-  toSpelling,
   type SpellLengthFilter,
   type SpellQ,
 } from '../lib/spell-dictation'
@@ -71,20 +71,21 @@ export default function SpellDictation({
 
   const play = (word: string, slow = false) => {
     unlockMobileSpeech()
+    primeLetterAudio()
     const gen = ++playGen.current
     stopSpeaking()
+    stopLetterAudio()
     setSpeakingIdx(-1)
     setAudioUi({ mode: 'loading', phase: slow ? 'slow' : 'normal' })
-    void speakSequence(toSpelling(word), {
-      rate,
-      voiceURI,
+    void playLetterSequence(word, {
       gapMs: slow ? 950 : 450,
+      isCurrent: () => playGen.current === gen,
       onIndex: (i) => {
         if (playGen.current !== gen) return
         setAudioUi({ mode: 'playing', phase: slow ? 'slow' : 'normal' })
         setSpeakingIdx(i)
       },
-    }).finally(() => {
+    }).then(() => {
       if (playGen.current !== gen) return
       setSpeakingIdx(-1)
       setAudioUi({ mode: 'idle', phase: 'none' })
@@ -110,6 +111,16 @@ export default function SpellDictation({
   useEffect(() => () => {
     playGen.current++
     stopSpeaking()
+    stopLetterAudio()
+  }, [])
+
+  // COM-36: 首题进入即自动逐字母朗读（课程入口的进入手势里已 primeLetterAudio）。
+  // StrictMode 开发态会先卸载再挂载：卸载清理会停掉第一次播放，重挂载后再播一次即可，
+  // 不会在生产环境造成可闻的双播。
+  useEffect(() => {
+    if (alreadyPlaying) return
+    play(q.word)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   // 答对短延迟自动下一题；答错不自动跳，等「下一题」
@@ -169,6 +180,7 @@ export default function SpellDictation({
             onClick={() => {
               playGen.current++
               stopSpeaking()
+              stopLetterAudio()
               onExit()
             }}
             className="cursor-pointer rounded-lg p-1.5 text-zinc-400 transition hover:text-zinc-700 dark:hover:text-zinc-200"
@@ -177,7 +189,7 @@ export default function SpellDictation({
             <X size={18} />
           </button>
           <div className="flex items-center gap-2 text-sm font-semibold text-zinc-500 dark:text-zinc-400">
-            <Keyboard size={16} className="text-amber-500 dark:text-amber-300" />
+            <Keyboard size={16} className="text-duo" />
             字母听写 · {score.ok}/{score.total}
           </div>
           <span className="text-[10px] text-zinc-400 dark:text-zinc-600">
@@ -198,7 +210,7 @@ export default function SpellDictation({
               onClick={() => setLength(id)}
               className={`chip border ${
                 length === id
-                  ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                  ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                   : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
               }`}
             >
@@ -220,7 +232,7 @@ export default function SpellDictation({
               transition={{ type: 'spring', stiffness: 400, damping: 25 }}
               className={`flex h-9 w-9 items-center justify-center rounded-xl border text-lg font-bold ${
                 speakingIdx === i
-                  ? 'border-amber-400/70 bg-amber-400/10 text-amber-500 dark:text-amber-300'
+                  ? 'border-[#58cc02]/70 bg-duo-soft text-duo'
                   : 'border-zinc-200 text-zinc-400 dark:border-white/10 dark:text-zinc-600'
               }`}
             >
@@ -232,7 +244,10 @@ export default function SpellDictation({
         <div className="mt-6 flex items-center justify-center gap-3">
           <button
             type="button"
-            onPointerDown={() => unlockMobileSpeech()}
+            onPointerDown={() => {
+              unlockMobileSpeech()
+              primeLetterAudio()
+            }}
             onClick={() => play(q.word)}
             className={`btn btn-gold relative h-14 w-14 rounded-full px-0 ${normal.glow ? 'transport-playing' : ''}`}
             aria-label={normal.ariaLabel}
@@ -243,7 +258,10 @@ export default function SpellDictation({
           </button>
           <button
             type="button"
-            onPointerDown={() => unlockMobileSpeech()}
+            onPointerDown={() => {
+              unlockMobileSpeech()
+              primeLetterAudio()
+            }}
             onClick={() => play(q.word, true)}
             className={`btn btn-ghost relative h-12 w-12 rounded-full px-0 ${slow.glow ? 'transport-playing' : ''}`}
             aria-label={slow.ariaLabel}
@@ -251,9 +269,6 @@ export default function SpellDictation({
           >
             <Turtle size={18} />
             {slow.badge && <span className="teach-audio-badge" aria-hidden />}
-          </button>
-          <button type="button" className="btn btn-ghost h-11 px-4" onClick={() => play(q.word)}>
-            重播
           </button>
         </div>
 
@@ -283,7 +298,7 @@ export default function SpellDictation({
 
         {result === null ? (
           revealed ? (
-            <div className="mt-3 text-center font-mono text-sm text-amber-600 dark:text-amber-300">
+            <div className="mt-3 text-center font-mono text-sm text-duo">
               提示：{q.word[0]}…（{q.word.length} 个字母）
             </div>
           ) : (
@@ -325,6 +340,15 @@ export default function SpellDictation({
             </div>
           </motion.div>
         )}
+        <p className="mt-auto pt-4 text-center text-[10px] leading-relaxed text-zinc-400 dark:text-zinc-600">
+          字母发音录音：Jeuwre，来自 Wikimedia Commons，采用 CC BY-SA 4.0 许可。
+          来源：
+          <a href="https://en.wiktionary.org/wiki/Appendix:German_alphabet" target="_blank" rel="noopener noreferrer" className="underline">Wiktionary 德语字母表</a>
+          · 许可：
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="underline">CC BY-SA 4.0</a>
+          <br />
+          音频仅做了格式转换（Ogg 转为 MP3），未改内容。
+        </p>
       </div>
     </div>
   )

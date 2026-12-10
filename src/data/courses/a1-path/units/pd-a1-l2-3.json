@@ -1,0 +1,194 @@
+{
+  "id": "pd-a1-l2-3",
+  "order": 11,
+  "title": "Eine Stadt, ein Dorf",
+  "hook": "形容词和复合词",
+  "tip": "本课整理自走遍德国笔记：Lektion 2-3 Eine Stadt, ein Dorf",
+  "recap": "你完成本课《Eine Stadt, ein Dorf》的词句整理。",
+  "goal": "掌握本课核心词句（Eine Stadt, ein Dorf）",
+  "grammarFocus": "走遍德国 A1 Lektion 2-3",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l2-3-v00022",
+      "german": "das Eis",
+      "zh": "冰",
+      "sentenceDe": "das Eis",
+      "sentenceZh": "冰",
+      "gender": "das",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00023",
+      "german": "der Kaffe",
+      "zh": "咖啡",
+      "sentenceDe": "der Kaffe",
+      "sentenceZh": "咖啡",
+      "gender": "der",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00024",
+      "german": "der Eiskaffee",
+      "zh": "冰咖啡",
+      "sentenceDe": "der Eiskaffee",
+      "sentenceZh": "冰咖啡",
+      "gender": "der",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00025",
+      "german": "die Zitrone",
+      "zh": "柠檬",
+      "sentenceDe": "die Zitrone",
+      "sentenceZh": "柠檬",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00026",
+      "german": "der Tee",
+      "zh": "茶",
+      "sentenceDe": "der Tee",
+      "sentenceZh": "茶",
+      "gender": "der",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00027",
+      "german": "der Zitronentee",
+      "zh": "柠檬茶",
+      "sentenceDe": "der Zitronentee",
+      "sentenceZh": "柠檬茶",
+      "gender": "der",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00028",
+      "german": "die Banane",
+      "zh": "香蕉",
+      "sentenceDe": "die Banane",
+      "sentenceZh": "香蕉",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00030",
+      "german": "das Bananeneis",
+      "zh": "香蕉冰淇淋",
+      "sentenceDe": "das Bananeneis",
+      "sentenceZh": "香蕉冰淇淋",
+      "gender": "das",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00031",
+      "german": "die Schokolade",
+      "zh": "巧克力",
+      "sentenceDe": "die Schokolade",
+      "sentenceZh": "巧克力",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00032",
+      "german": "die Torte",
+      "zh": "蛋糕",
+      "sentenceDe": "die Torte",
+      "sentenceZh": "蛋糕",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00033",
+      "german": "die Schokoladentorte",
+      "zh": "巧克力蛋糕",
+      "sentenceDe": "die Schokoladentorte",
+      "sentenceZh": "巧克力蛋糕",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00034",
+      "german": "der Berg",
+      "zh": "山",
+      "sentenceDe": "der Berg",
+      "sentenceZh": "山",
+      "gender": "der",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00035",
+      "german": "das Dorf",
+      "zh": "村庄",
+      "sentenceDe": "das Dorf",
+      "sentenceZh": "村庄",
+      "gender": "das",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00036",
+      "german": "das Bergdorf",
+      "zh": "山村",
+      "sentenceDe": "das Bergdorf",
+      "sentenceZh": "山村",
+      "gender": "das",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00037",
+      "german": "der Hafen",
+      "zh": "港口",
+      "sentenceDe": "der Hafen",
+      "sentenceZh": "港口",
+      "gender": "der",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00038",
+      "german": "die Stadt",
+      "zh": "城市",
+      "sentenceDe": "die Stadt",
+      "sentenceZh": "城市",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00039",
+      "german": "die Hafenstadt",
+      "zh": "港口城市",
+      "sentenceDe": "die Hafenstadt",
+      "sentenceZh": "港口城市",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00040",
+      "german": "die Welt",
+      "zh": "世界",
+      "sentenceDe": "die Welt",
+      "sentenceZh": "世界",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00041",
+      "german": "die Karte",
+      "zh": "图片",
+      "sentenceDe": "die Karte",
+      "sentenceZh": "图片",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v00042",
+      "german": "die Weltkarte",
+      "zh": "世界地图",
+      "sentenceDe": "die Weltkarte",
+      "sentenceZh": "世界地图",
+      "gender": "die",
+      "pos": "noun"
+    }
+  ],
+  "listen": []
+}

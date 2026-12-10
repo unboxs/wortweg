@@ -22,66 +22,39 @@ describe('course path offsets and sections', () => {
     expect(COURSE_PATH_OFFSETS).toHaveLength(24)
   })
 
-  it('groups six sections with exact titles and unit ranges', () => {
+  it('groups 33 sections: Lektion 1–30 then later stations (基本功 in Lektion 1)', () => {
     const sections = A1_COURSE.sections!
-    expect(sections).toHaveLength(6)
-    expect(sections.map((s) => s.title)).toEqual([
-      '第 1 站 · 见面打招呼',
-      '第 2 站 · 把话说清楚',
-      '第 3 站 · 基本功',
-      '第 4 站 · 出门办事',
-      '第 5 站 · 家人与核心动词',
-      '第 6 站 · 饮食、居家与情态表达',
-    ])
+    expect(sections).toHaveLength(33)
+    expect(sections[0].title).toBe('第 1 站 · 走遍德国 Lektion 1')
+    expect(sections[29].title).toBe('第 30 站 · 走遍德国 Lektion 30')
+    expect(sections[30].title).toBe('第 31 站 · 生活主题词')
+    expect(sections[31].title).toBe('第 32 站 · 生活场景')
+    expect(sections[32].title).toBe('第 33 站 · 巩固')
+    expect(sections.every((s) => !s.title.includes('基本功'))).toBe(true)
     expect([...sections[0].unitIds]).toEqual([
-      'a1-01-greetings',
-      'a1-02-courtesy',
-      'a1-scene-greeting',
-    ])
-    expect([...sections[1].unitIds]).toEqual([
-      'a1-03-pronouns',
-      'a1-04-questions',
-      'a1-scene-directions',
-      'a1-05-particles',
-      'a1-06-time',
-    ])
-    expect([...sections[2].unitIds]).toEqual([
       'a1-skill-spell',
+      'pd-a1-l1-1','pd-a1-l1-2','pd-a1-l1-3','pd-a1-l1-4','pd-a1-l1-5','pd-a1-l1-6','pd-a1-l1-7',
       'a1-skill-numbers',
-      'a1-practice-match',
-      'a1-practice-sentences',
+      'pd-a1-l1-8',
+      'a1-practice-match','a1-practice-translate','a1-practice-sentences',
     ])
-    expect([...sections[3].unitIds]).toEqual([
-      'a1-scene-cafe',
-      'a1-scene-bakery',
-      'a1-scene-bus',
-    ])
-    expect([...sections[4].unitIds]).toEqual([
-      'a1-07-family',
-      'a1-08-verbs',
-      'a1-scene-supermarket',
-    ])
-    expect([...sections[5].unitIds]).toEqual([
-      'a1-09-food',
-      'a1-10-modals',
-      'a1-11-home',
-      'a1-scene-restaurant',
-      'a1-12-weekdays',
-      'a1-practice-review',
-    ])
+    expect(A1_COURSE.units).toContain('pd-a2-l11-1')
+    expect(A1_COURSE.units).toContain('pd-b1-l21-1')
+    expect([...sections[30].unitIds][0]).toBe('a1-01-greetings')
+    expect([...sections[32].unitIds]).toEqual(['a1-practice-review'])
   })
 })
 
 describe('course path nodes', () => {
   it('marks locked / current / completed and mid-progress; every node has a title', () => {
-    const completed = ['a1-01-greetings']
-    const current = 'a1-02-courtesy'
+    const completed = ['a1-skill-spell']
+    const current = 'pd-a1-l1-1'
     const nodes = buildCoursePathNodes({
       units: A1_UNITS,
       completedUnitIds: completed,
       currentUnitId: current,
-      isUnlocked: (id) => id === 'a1-01-greetings' || id === 'a1-02-courtesy',
-      midProgressUnitId: 'a1-02-courtesy',
+      isUnlocked: (id) => id === 'a1-skill-spell' || id === 'pd-a1-l1-1',
+      midProgressUnitId: 'pd-a1-l1-1',
     })
     expect(nodes[0].state).toBe('completed')
     expect(nodes[1].state).toBe('current')
@@ -89,19 +62,22 @@ describe('course path nodes', () => {
     expect(nodes[2].state).toBe('locked')
     expect(nodes.every((n) => n.title.length > 0)).toBe(true)
     expect(nodes[2].title).toBe(A1_UNITS[2].title)
-    expect(nodes.map((n) => n.offsetPercent)).toEqual([...COURSE_PATH_OFFSETS])
-    expect(nodes).toHaveLength(24)
+    expect(nodes.map((n, i) => n.offsetPercent)).toEqual(
+      nodes.map((_, i) => COURSE_PATH_OFFSETS[i % COURSE_PATH_OFFSETS.length]),
+    )
+    expect(nodes).toHaveLength(209)
 
     const sections = buildCoursePathSections(nodes)
-    expect(sections).toHaveLength(6)
+    expect(sections).toHaveLength(33)
     expect(sections[0].completedInSection).toBe(1)
-    expect(sections[0].totalInSection).toBe(3)
+    expect(sections[0].totalInSection).toBe(13)
   })
 
   it('kindChip labels stay short', () => {
     expect(kindChip('words')).toBe('词句')
     expect(kindChip('scene')).toBe('场景')
     expect(kindChip('skill-spell')).toBe('听写')
+    expect(kindChip('practice-translate')).toBe('翻译')
   })
 
   it('builds a snake path through centers', () => {
@@ -153,15 +129,21 @@ describe('course teach rewrite contracts', () => {
     expect(home).toContain('ANKI_STUDY_TITLE')
     expect(home).toContain("homeTab === 'course'")
     expect(A1_COURSE.sections?.map((s) => s.title) ?? []).toEqual(
-      expect.arrayContaining(['第 1 站 · 见面打招呼', '第 4 站 · 出门办事']),
+      expect.arrayContaining([
+        '第 1 站 · 走遍德国 Lektion 1',
+        '第 31 站 · 生活主题词',
+        '第 32 站 · 生活场景',
+        '第 33 站 · 巩固',
+      ]),
     )
+    expect(A1_COURSE.sections?.some((s) => s.title.includes('基本功'))).toBe(false)
     expect(helpers).toContain('course.sections')
     expect(pathComp).toContain('section.title')
     expect(pathComp).toContain('nodeCenterInTrail')
     expect(pathComp).toContain('viewBox')
     expect(pathComp).toContain('ResizeObserver')
     expect(pathComp).not.toContain('A1_COURSE.description')
-    expect(pathComp).not.toMatch(/className=\"course-path-kind\"/)
+    expect(pathComp).not.toMatch(/className="course-path-kind"/)
   })
 
   it('nodeCenterInTrail uses the circle box, not a wider station', () => {

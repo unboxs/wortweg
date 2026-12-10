@@ -1,0 +1,278 @@
+{
+  "lessonId": "a2-l13-6",
+  "unitId": "pd-a2-l13-6",
+  "items": [
+    {
+      "id": "pd-a2-l13-6-v1",
+      "german": "über",
+      "zh": "在...期间 (",
+      "sentenceDe": "über",
+      "sentenceZh": "在...期间 (",
+      "pos": "präp"
+    },
+    {
+      "id": "pd-a2-l13-6-v2",
+      "german": "entlassen",
+      "zh": "释放",
+      "sentenceDe": "entlassen",
+      "sentenceZh": "释放",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-6-v3",
+      "german": "die Haft",
+      "zh": "监禁",
+      "sentenceDe": "die Haft",
+      "sentenceZh": "监禁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-6-v4",
+      "german": "verleihen",
+      "zh": "授予",
+      "sentenceDe": "verleihen",
+      "sentenceZh": "授予",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-6-v5",
+      "german": "bestehen",
+      "zh": "通过",
+      "sentenceDe": "bestehen",
+      "sentenceZh": "通过",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-6-v6",
+      "german": "entscheidend",
+      "zh": "决定性的，重大的",
+      "sentenceDe": "entscheidend",
+      "sentenceZh": "决定性的，重大的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-6-v7",
+      "german": "der Besuch",
+      "zh": "访问，做客",
+      "sentenceDe": "der Besuch",
+      "sentenceZh": "访问，做客",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-6-v8",
+      "german": "die Erinnerung",
+      "zh": "记忆，回忆",
+      "sentenceDe": "die Erinnerung",
+      "sentenceZh": "记忆，回忆",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-6-v9",
+      "german": "verwitwet",
+      "zh": "丧偶的",
+      "sentenceDe": "verwitwet",
+      "sentenceZh": "丧偶的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-6-v10",
+      "german": "vor/haben",
+      "zh": "计划，打算",
+      "sentenceDe": "vor/haben",
+      "sentenceZh": "计划，打算",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-6-p1",
+      "german": "entlässt, hat entlassen",
+      "zh": "动词变位",
+      "sentenceDe": "entlässt, hat entlassen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p2",
+      "german": "während der Karnevalstage (G)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "während der Karnevalstage (G)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p3",
+      "german": "während den Karnevalstagen (D)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "während den Karnevalstagen (D)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p4",
+      "german": "in Haft bleiben",
+      "zh": "受到监禁",
+      "sentenceDe": "in Haft bleiben",
+      "sentenceZh": "受到监禁",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p5",
+      "german": "hinter Gittern (sitzen)",
+      "zh": "坐牢 Er sollte die Karnevalstage nicht hinter Gittern verbringen. 嘉年华的这段时间，他不应该在监狱中度过。",
+      "sentenceDe": "hinter Gittern (sitzen)",
+      "sentenceZh": "坐牢 Er sollte die Karnevalstage nicht hinter Gittern verbringen. 嘉年华的这段时间，他不应该在监狱中度过。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p6",
+      "german": "verbringen",
+      "zh": "度过",
+      "sentenceDe": "verbringen",
+      "sentenceZh": "度过",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p7",
+      "german": "Ferien/Wochenende verbringen",
+      "zh": "度假/度过周末",
+      "sentenceDe": "Ferien/Wochenende verbringen",
+      "sentenceZh": "度假/度过周末",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p8",
+      "german": "ausgezeichnet",
+      "zh": "非常棒的，特别好的",
+      "sentenceDe": "ausgezeichnet",
+      "sentenceZh": "非常棒的，特别好的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p9",
+      "german": "Du bist ja ausgezeichnet.",
+      "zh": "你太棒了。",
+      "sentenceDe": "Du bist ja ausgezeichnet.",
+      "sentenceZh": "你太棒了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p10",
+      "german": "verleiht, hat verliehen",
+      "zh": "动词变位",
+      "sentenceDe": "verleiht, hat verliehen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p11",
+      "german": "Das Geschäft besteht noch nicht lange.",
+      "zh": "这家商店存在的时间还不是很长。",
+      "sentenceDe": "Das Geschäft besteht noch nicht lange.",
+      "sentenceZh": "这家商店存在的时间还不是很长。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p12",
+      "german": "einen Beitrag zu etwas. (D) leisten / zu etwas. (D) beitragen",
+      "zh": "对...作出贡献 Wir sollen zur Lösung der Frage beitragen. 我们应该对解决问题作出贡献。",
+      "sentenceDe": "einen Beitrag zu etwas. (D) leisten / zu etwas. (D) beitragen",
+      "sentenceZh": "对...作出贡献 Wir sollen zur Lösung der Frage beitragen. 我们应该对解决问题作出贡献。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p13",
+      "german": "entscheidend = wichtig",
+      "zh": "重要的",
+      "sentenceDe": "entscheidend = wichtig",
+      "sentenceZh": "重要的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p14",
+      "german": "zu Besuch sein",
+      "zh": "去做客",
+      "sentenceDe": "zu Besuch sein",
+      "sentenceZh": "去做客",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p15",
+      "german": "Erinnerung an etwas (A)",
+      "zh": "对 … 的回忆",
+      "sentenceDe": "Erinnerung an etwas (A)",
+      "sentenceZh": "对 … 的回忆",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p16",
+      "german": "Familienstand",
+      "zh": "婚姻状况",
+      "sentenceDe": "Familienstand",
+      "sentenceZh": "婚姻状况",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p17",
+      "german": "ledig",
+      "zh": "单身的",
+      "sentenceDe": "ledig",
+      "sentenceZh": "单身的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p18",
+      "german": "verheiratet",
+      "zh": "已婚的",
+      "sentenceDe": "verheiratet",
+      "sentenceZh": "已婚的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p19",
+      "german": "geschieden",
+      "zh": "离异的",
+      "sentenceDe": "geschieden",
+      "sentenceZh": "离异的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p20",
+      "german": "verwitwet",
+      "zh": "丧偶的",
+      "sentenceDe": "verwitwet",
+      "sentenceZh": "丧偶的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p21",
+      "german": "Er gilt als erster Einiger Europas und hat Ende des achten Jahrhunderts Aachen zu seiner Lieblingspfalz gewählt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er gilt als erster Einiger Europas und hat Ende des achten Jahrhunderts Aachen zu seiner Lieblingspfalz gewählt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p22",
+      "german": "gelten als …",
+      "zh": "被视作为 …",
+      "sentenceDe": "gelten als …",
+      "sentenceZh": "被视作为 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p23",
+      "german": "Mit ihm wurde eine Brücke zwischen europäischer Vergangenheit und Zukunft geschlagen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mit ihm wurde eine Brücke zwischen europäischer Vergangenheit und Zukunft geschlagen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-6-p24",
+      "german": "eine Brücke zwischen A und B schlagen",
+      "zh": "建起 A 和 B 之间的桥梁",
+      "sentenceDe": "eine Brücke zwischen A und B schlagen",
+      "sentenceZh": "建起 A 和 B 之间的桥梁",
+      "pos": "phrase"
+    }
+  ]
+}

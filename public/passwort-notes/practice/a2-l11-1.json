@@ -1,0 +1,278 @@
+{
+  "lessonId": "a2-l11-1",
+  "unitId": "pd-a2-l11-1",
+  "items": [
+    {
+      "id": "pd-a2-l11-1-v1",
+      "german": "der See",
+      "zh": "湖",
+      "sentenceDe": "der See",
+      "sentenceZh": "湖",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-1-v2",
+      "german": "die See",
+      "zh": "海",
+      "sentenceDe": "die See",
+      "sentenceZh": "海",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-1-v3",
+      "german": "der Sand",
+      "zh": "沙子",
+      "sentenceDe": "der Sand",
+      "sentenceZh": "沙子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-1-v4",
+      "german": "der Strand",
+      "zh": "海滩",
+      "sentenceDe": "der Strand",
+      "sentenceZh": "海滩",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-1-v5",
+      "german": "klar",
+      "zh": "清澈的",
+      "sentenceDe": "klar",
+      "sentenceZh": "清澈的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l11-1-v6",
+      "german": "die Brücke",
+      "zh": "桥梁",
+      "sentenceDe": "die Brücke",
+      "sentenceZh": "桥梁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-1-v7",
+      "german": "der Backstein",
+      "zh": "砖",
+      "sentenceDe": "der Backstein",
+      "sentenceZh": "砖",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-1-v8",
+      "german": "das Wahrzeichen",
+      "zh": "标志",
+      "sentenceDe": "das Wahrzeichen",
+      "sentenceZh": "标志",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-1-v9",
+      "german": "die Erklärung",
+      "zh": "解释说明",
+      "sentenceDe": "die Erklärung",
+      "sentenceZh": "解释说明",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-1-v10",
+      "german": "der Beitrag",
+      "zh": "贡献；文章",
+      "sentenceDe": "der Beitrag",
+      "sentenceZh": "贡献；文章",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-1-p1",
+      "german": "im = in + dem",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im = in + dem",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p2",
+      "german": "Sandstrand",
+      "zh": "海边沙滩",
+      "sentenceDe": "Sandstrand",
+      "sentenceZh": "海边沙滩",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p3",
+      "german": "klipp und klar",
+      "zh": "一清二楚 / Das ist mir klipp und klar. 这件事我一清二楚。",
+      "sentenceDe": "klipp und klar",
+      "sentenceZh": "一清二楚 / Das ist mir klipp und klar. 这件事我一清二楚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p4",
+      "german": "Der Sport schlägt eine Brücke zwischen den Völkern.",
+      "zh": "体育在各民族之间架起了一座桥梁。",
+      "sentenceDe": "Der Sport schlägt eine Brücke zwischen den Völkern.",
+      "sentenceZh": "体育在各民族之间架起了一座桥梁。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p5",
+      "german": "eine Brücke schlagen",
+      "zh": "架起一座桥梁",
+      "sentenceDe": "eine Brücke schlagen",
+      "sentenceZh": "架起一座桥梁",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p6",
+      "german": "aus",
+      "zh": "表示由某种材料构成，比如：aus Glas, aus Eise, aus Holz, 相当于动词词组: bestehen aus…",
+      "sentenceDe": "aus",
+      "sentenceZh": "表示由某种材料构成，比如：aus Glas, aus Eise, aus Holz, 相当于动词词组: bestehen aus…",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p7",
+      "german": "Ich schreibe einen Beitrag für eine Zeitschrift.",
+      "zh": "我为一本杂志撰写了一篇文章。",
+      "sentenceDe": "Ich schreibe einen Beitrag für eine Zeitschrift.",
+      "sentenceZh": "我为一本杂志撰写了一篇文章。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p8",
+      "german": "Europa-Universität Viadrina: Im Herzen Europas studieren für das Europa von morgen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Europa-Universität Viadrina: Im Herzen Europas studieren für das Europa von morgen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p9",
+      "german": "Das ist die Europa-Universität (欧洲大学) Viadrina. Die Universität liegt im Herzen Europas. Hier kann man für das Europa von morgen studieren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist die Europa-Universität (欧洲大学) Viadrina. Die Universität liegt im Herzen Europas. Hier kann man für das Europa von morgen studieren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p10",
+      "german": "im Herzen",
+      "zh": "阳性弱变化现象，即除却一格之外，其他情况都要在名词后面加上 n 或 en。比如： Herz 后加了 en。少数现象，了解即可。",
+      "sentenceDe": "im Herzen",
+      "sentenceZh": "阳性弱变化现象，即除却一格之外，其他情况都要在名词后面加上 n 或 en。比如： Herz 后加了 en。少数现象，了解即可。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p11",
+      "german": "Frankfurter Freizeit - und Campingpark Helene-See: klares Wasser und feiner Sandstrand.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frankfurter Freizeit - und Campingpark Helene-See: klares Wasser und feiner Sandstrand.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p12",
+      "german": "Der Frankfurter Freizeit - und Campingpark Helene-See ist besonders schön. Hier liegen klares Wasser und feiner Sandstrand.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Frankfurter Freizeit - und Campingpark Helene-See ist besonders schön. Hier liegen klares Wasser und feiner Sandstrand.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p13",
+      "german": "Das Rathaus aus Backstein, Wahrzeichen der alten Hanse - und Handelsstadt: Hier regiert der Stadtrat.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Rathaus aus Backstein, Wahrzeichen der alten Hanse - und Handelsstadt: Hier regiert der Stadtrat.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p14",
+      "german": "der alten Hanse - und Handelsstadt",
+      "zh": "二格后置，补充说明 Wahrzeichen",
+      "sentenceDe": "der alten Hanse - und Handelsstadt",
+      "sentenceZh": "二格后置，补充说明 Wahrzeichen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p15",
+      "german": "hier",
+      "zh": "指的是 im Rathaus",
+      "sentenceDe": "hier",
+      "sentenceZh": "指的是 im Rathaus",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p16",
+      "german": "Der Oder-Turm: Bürohochhaus, Einkaufszentrum und Treffpunkt für Jung und Alt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Oder-Turm: Bürohochhaus, Einkaufszentrum und Treffpunkt für Jung und Alt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p17",
+      "german": "Der Oder-Turm ist das Bürohochhaus, Einkaufszentrum und Treffpunkt für junge und alte Leute.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Oder-Turm ist das Bürohochhaus, Einkaufszentrum und Treffpunkt für junge und alte Leute.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p18",
+      "german": "Treffpunkt = treff (en) + Punkt",
+      "zh": "聚会地点",
+      "sentenceDe": "Treffpunkt = treff (en) + Punkt",
+      "sentenceZh": "聚会地点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p19",
+      "german": "Bei dem Projekt “Slubfurt” haben arbeitslose deutsche Verkäufer Polnisch und polnische Verkäufer Deutsch gelernt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bei dem Projekt “Slubfurt” haben arbeitslose deutsche Verkäufer Polnisch und polnische Verkäufer Deutsch gelernt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p20",
+      "german": "Ein Beitrag zur Freundschaft zwischen Polen und Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ein Beitrag zur Freundschaft zwischen Polen und Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p21",
+      "german": "Das Projekt “Slubfurt” ist ein Beitrag zur Freundschaft zwischen Polen und Deutschland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Projekt “Slubfurt” ist ein Beitrag zur Freundschaft zwischen Polen und Deutschland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p22",
+      "german": "im Tandem lernen",
+      "zh": "以语伴的形式学习",
+      "sentenceDe": "im Tandem lernen",
+      "sentenceZh": "以语伴的形式学习",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p23",
+      "german": "Tandempartner",
+      "zh": "语伴",
+      "sentenceDe": "Tandempartner",
+      "sentenceZh": "语伴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-1-p24",
+      "german": "mit etw. anfangen",
+      "zh": "开始做某事",
+      "sentenceDe": "mit etw. anfangen",
+      "sentenceZh": "开始做某事",
+      "pos": "phrase"
+    }
+  ]
+}

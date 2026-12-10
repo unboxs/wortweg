@@ -1,0 +1,278 @@
+{
+  "lessonId": "b1-l29-3",
+  "unitId": "pd-b1-l29-3",
+  "items": [
+    {
+      "id": "pd-b1-l29-3-v1",
+      "german": "die Lösungen",
+      "zh": "抄写同桌的答案",
+      "sentenceDe": "die Lösungen",
+      "sentenceZh": "抄写同桌的答案",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-3-v2",
+      "german": "der Herstellungsprozess",
+      "zh": "制作过程",
+      "sentenceDe": "der Herstellungsprozess",
+      "sentenceZh": "制作过程",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-3-v3",
+      "german": "die Druckerei",
+      "zh": "印刷厂",
+      "sentenceDe": "die Druckerei",
+      "sentenceZh": "印刷厂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-3-v4",
+      "german": "der Drucker",
+      "zh": "印刷工人，印刷机",
+      "sentenceDe": "der Drucker",
+      "sentenceZh": "印刷工人，印刷机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-3-v5",
+      "german": "der Goldschmied",
+      "zh": "金匠",
+      "sentenceDe": "der Goldschmied",
+      "sentenceZh": "金匠",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-3-v6",
+      "german": "das Jahrtausend",
+      "zh": "千年",
+      "sentenceDe": "das Jahrtausend",
+      "sentenceZh": "千年",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-3-v7",
+      "german": "die Letter",
+      "zh": "活字，铅字",
+      "sentenceDe": "die Letter",
+      "sentenceZh": "活字，铅字",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-3-v8",
+      "german": "die Verbreitung",
+      "zh": "传播",
+      "sentenceDe": "die Verbreitung",
+      "sentenceZh": "传播",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-3-p1",
+      "german": "ab/schreiben",
+      "zh": "抄写 Davor hat man Bücher von Hand abgeschrieben. 在这之前书籍都是用手来抄写的。",
+      "sentenceDe": "ab/schreiben",
+      "sentenceZh": "抄写 Davor hat man Bücher von Hand abgeschrieben. 在这之前书籍都是用手来抄写的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p2",
+      "german": "beweglich",
+      "zh": "活动的",
+      "sentenceDe": "beweglich",
+      "sentenceZh": "活动的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p3",
+      "german": "bewegen vt.",
+      "zh": "动词，移动",
+      "sentenceDe": "bewegen vt.",
+      "sentenceZh": "动词，移动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p4",
+      "german": "her/stellen",
+      "zh": "动词，生产",
+      "sentenceDe": "her/stellen",
+      "sentenceZh": "动词，生产",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p5",
+      "german": "ei …",
+      "zh": "店，工厂",
+      "sentenceDe": "ei …",
+      "sentenceZh": "店，工厂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p6",
+      "german": "schmieden",
+      "zh": "金属加热进而加工的工作",
+      "sentenceDe": "schmieden",
+      "sentenceZh": "金属加热进而加工的工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p7",
+      "german": "Jahrhundert",
+      "zh": "一百年",
+      "sentenceDe": "Jahrhundert",
+      "sentenceZh": "一百年",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p8",
+      "german": "wählen (zu D)",
+      "zh": "评选为 Die Schüler haben Mark zum Klassensprecher gewählt. 同学们把 Mark 选为班长。",
+      "sentenceDe": "wählen (zu D)",
+      "sentenceZh": "评选为 Die Schüler haben Mark zum Klassensprecher gewählt. 同学们把 Mark 选为班长。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p9",
+      "german": "ein gedruckter Buchstabe",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ein gedruckter Buchstabe",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p10",
+      "german": "etw (N) verbreitet sich (A)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "etw (N) verbreitet sich (A)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p11",
+      "german": "nachdem",
+      "zh": "在 … 之后 Nachdem er nach Mainz zurückgekommen war, richtete er die erste Druckwerkstatt ein. 在他回到美因茨之后，他设立了他的第一家印刷作坊。",
+      "sentenceDe": "nachdem",
+      "sentenceZh": "在 … 之后 Nachdem er nach Mainz zurückgekommen war, richtete er die erste Druckwerkstatt ein. 在他回到美因茨之后，他设立了他的第一家印刷作坊。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p12",
+      "german": "Wenn zum Beispiel Schulklassen das Museum besuchen, dürfen die Schüler selbst etwas drucken, nachdem ich sie durch das Haus geführt habe.",
+      "zh": "比如如果是我们的学校的同学来参观我们的博物馆的话，在我带领大家参观完之后，学生们可以自己亲身体验来印刷一些东西。",
+      "sentenceDe": "Wenn zum Beispiel Schulklassen das Museum besuchen, dürfen die Schüler selbst etwas drucken, nachdem ich sie durch das Haus geführt habe.",
+      "sentenceZh": "比如如果是我们的学校的同学来参观我们的博物馆的话，在我带领大家参观完之后，学生们可以自己亲身体验来印刷一些东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p13",
+      "german": "nachdem",
+      "zh": "从句用现在完成时，主句是现在时",
+      "sentenceDe": "nachdem",
+      "sentenceZh": "从句用现在完成时，主句是现在时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p14",
+      "german": "Damit wollte man den Erfinder des Buchdrucks ehren.",
+      "zh": "人们想以此向印刷术的发明者表示敬意。",
+      "sentenceDe": "Damit wollte man den Erfinder des Buchdrucks ehren.",
+      "sentenceZh": "人们想以此向印刷术的发明者表示敬意。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p15",
+      "german": "jn ehren",
+      "zh": "向某人表示敬意",
+      "sentenceDe": "jn ehren",
+      "sentenceZh": "向某人表示敬意",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p16",
+      "german": "Ja, ohne Gutenberg könnten wir keine Romane lesen, Zeitungen und Zeitschriften wären unbekannt.",
+      "zh": "对啊，要是没有 Gutenberg，那我们也就无法阅读小说，报纸和杂志也没有人知道。",
+      "sentenceDe": "Ja, ohne Gutenberg könnten wir keine Romane lesen, Zeitungen und Zeitschriften wären unbekannt.",
+      "sentenceZh": "对啊，要是没有 Gutenberg，那我们也就无法阅读小说，报纸和杂志也没有人知道。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p17",
+      "german": "Lavinia, Maximilian und Juliane schreiben eine Reportage für die Projektzeitung, nachdem sie sich mit Gutenberg beschäftigt haben. Lavinia, Maximilian",
+      "zh": "和 Juliane 在研究了 Gutenberg 之后，为他们的项目报纸写了一篇报道。",
+      "sentenceDe": "Lavinia, Maximilian und Juliane schreiben eine Reportage für die Projektzeitung, nachdem sie sich mit Gutenberg beschäftigt haben. Lavinia, Maximilian",
+      "sentenceZh": "和 Juliane 在研究了 Gutenberg 之后，为他们的项目报纸写了一篇报道。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p18",
+      "german": "sich mit etwas beschäftigen",
+      "zh": "忙于 … ；从事 ... 的研究",
+      "sentenceDe": "sich mit etwas beschäftigen",
+      "sentenceZh": "忙于 … ；从事 ... 的研究",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p19",
+      "german": "weiß man mehr über Gutenbergs Leben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "weiß man mehr über Gutenbergs Leben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p20",
+      "german": "probieren die Schüler selbst mal aus, wie man zur Zeit Gutenbergs gedruckt hat.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "probieren die Schüler selbst mal aus, wie man zur Zeit Gutenbergs gedruckt hat.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p21",
+      "german": "nachdem",
+      "zh": "要求从句一定要使用完成时，现在或过去完成时；主句决定从句究竟用现在完成时，还是过去完成时。",
+      "sentenceDe": "nachdem",
+      "sentenceZh": "要求从句一定要使用完成时，现在或过去完成时；主句决定从句究竟用现在完成时，还是过去完成时。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p22",
+      "german": "ging er zum Studium nach Erfurt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ging er zum Studium nach Erfurt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p23",
+      "german": "arbeitete er als Goldschmied in dieser Stadt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "arbeitete er als Goldschmied in dieser Stadt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p24",
+      "german": "zog er 1448 wieder nach Mainz zurück.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "zog er 1448 wieder nach Mainz zurück.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p25",
+      "german": "richtete er die erste Druckwerkstatt ein.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "richtete er die erste Druckwerkstatt ein.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-3-p26",
+      "german": "nachdem",
+      "zh": "引导的从句必须使用完成时时态（现在完成时和过去完成时）。",
+      "sentenceDe": "nachdem",
+      "sentenceZh": "引导的从句必须使用完成时时态（现在完成时和过去完成时）。",
+      "pos": "phrase"
+    }
+  ]
+}

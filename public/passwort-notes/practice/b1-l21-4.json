@@ -1,0 +1,502 @@
+{
+  "lessonId": "b1-l21-4",
+  "unitId": "pd-b1-l21-4",
+  "items": [
+    {
+      "id": "pd-b1-l21-4-v1",
+      "german": "das Volksfest",
+      "zh": "民间节日，民族节日",
+      "sentenceDe": "das Volksfest",
+      "sentenceZh": "民间节日，民族节日",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v2",
+      "german": "der Wirt",
+      "zh": "店主",
+      "sentenceDe": "der Wirt",
+      "sentenceZh": "店主",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v3",
+      "german": "das Hähnchen",
+      "zh": "童子鸡",
+      "sentenceDe": "das Hähnchen",
+      "sentenceZh": "童子鸡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v4",
+      "german": "der Hahn",
+      "zh": "公鸡",
+      "sentenceDe": "der Hahn",
+      "sentenceZh": "公鸡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v5",
+      "german": "das Leid",
+      "zh": "悲伤，痛苦",
+      "sentenceDe": "das Leid",
+      "sentenceZh": "悲伤，痛苦",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v6",
+      "german": "die Alkoholvergiftung",
+      "zh": "酒精中毒",
+      "sentenceDe": "die Alkoholvergiftung",
+      "sentenceZh": "酒精中毒",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v7",
+      "german": "der Anlass",
+      "zh": "事由 (=",
+      "sentenceDe": "der Anlass",
+      "sentenceZh": "事由 (=",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v8",
+      "german": "die Prinzessin",
+      "zh": "公主",
+      "sentenceDe": "die Prinzessin",
+      "sentenceZh": "公主",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v9",
+      "german": "der Prinz",
+      "zh": "王子",
+      "sentenceDe": "der Prinz",
+      "sentenceZh": "王子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v10",
+      "german": "das Fest",
+      "zh": "节日",
+      "sentenceDe": "das Fest",
+      "sentenceZh": "节日",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v11",
+      "german": "der Zug",
+      "zh": "游行，迁徙",
+      "sentenceDe": "der Zug",
+      "sentenceZh": "游行，迁徙",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v12",
+      "german": "der Festzug",
+      "zh": "节日游行队伍",
+      "sentenceDe": "der Festzug",
+      "sentenceZh": "节日游行队伍",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v13",
+      "german": "die Wiese",
+      "zh": "草地",
+      "sentenceDe": "die Wiese",
+      "sentenceZh": "草地",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v14",
+      "german": "das Fass",
+      "zh": "圆桶",
+      "sentenceDe": "das Fass",
+      "sentenceZh": "圆桶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v15",
+      "german": "der Schläger",
+      "zh": "球拍",
+      "sentenceDe": "der Schläger",
+      "sentenceZh": "球拍",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v16",
+      "german": "das Gelände",
+      "zh": "场地",
+      "sentenceDe": "das Gelände",
+      "sentenceZh": "场地",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v17",
+      "german": "der Transport",
+      "zh": "运输",
+      "sentenceDe": "der Transport",
+      "sentenceZh": "运输",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v18",
+      "german": "der Rummel",
+      "zh": "热闹",
+      "sentenceDe": "der Rummel",
+      "sentenceZh": "热闹",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-v19",
+      "german": "der Festrummel",
+      "zh": "节日热闹",
+      "sentenceDe": "der Festrummel",
+      "sentenceZh": "节日热闹",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-4-p1",
+      "german": "ab/bilden",
+      "zh": "反映 Können Sie beschreiben, was auf den Fotos abgebildet ist? 您能不能描述一下，照片上呈现出来的是什么情景？",
+      "sentenceDe": "ab/bilden",
+      "sentenceZh": "反映 Können Sie beschreiben, was auf den Fotos abgebildet ist? 您能不能描述一下，照片上呈现出来的是什么情景？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p2",
+      "german": "ein/fallen",
+      "zh": "的主语是物",
+      "sentenceDe": "ein/fallen",
+      "sentenceZh": "的主语是物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p3",
+      "german": "Mir fällt sonst nichts mehr dazu ein.",
+      "zh": "对此我也想不起别的什么来了。",
+      "sentenceDe": "Mir fällt sonst nichts mehr dazu ein.",
+      "sentenceZh": "对此我也想不起别的什么来了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p4",
+      "german": "aus/schenken",
+      "zh": "为某人斟酒",
+      "sentenceDe": "aus/schenken",
+      "sentenceZh": "为某人斟酒",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p5",
+      "german": "Wirt = der Gastwirt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wirt = der Gastwirt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p6",
+      "german": "erleiden",
+      "zh": "忍受...的痛苦 Jedes Jahr erleiden einige Besucher eine Alkoholvergiftung. 每年都有一些游客要承受酒精中毒的痛苦。",
+      "sentenceDe": "erleiden",
+      "sentenceZh": "忍受...的痛苦 Jedes Jahr erleiden einige Besucher eine Alkoholvergiftung. 每年都有一些游客要承受酒精中毒的痛苦。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p7",
+      "german": "erlitt, hat erlitten",
+      "zh": "动词变位",
+      "sentenceDe": "erlitt, hat erlitten",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p8",
+      "german": "vergiften",
+      "zh": "投毒",
+      "sentenceDe": "vergiften",
+      "sentenceZh": "投毒",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p9",
+      "german": "eine Alkoholvergiftung erleiden",
+      "zh": "承受酒精中毒",
+      "sentenceDe": "eine Alkoholvergiftung erleiden",
+      "sentenceZh": "承受酒精中毒",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p10",
+      "german": "insgesamt",
+      "zh": "总共 Die Gäste geben während des Oktoberfestes insgesamt etwa 500 Mio. € aus. 在慕尼黑10月啤酒节期间，游客总共会花费大约5亿欧元。",
+      "sentenceDe": "insgesamt",
+      "sentenceZh": "总共 Die Gäste geben während des Oktoberfestes insgesamt etwa 500 Mio. € aus. 在慕尼黑10月啤酒节期间，游客总共会花费大约5亿欧元。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p11",
+      "german": "aus/geben",
+      "zh": "花出，花费",
+      "sentenceDe": "aus/geben",
+      "sentenceZh": "花出，花费",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p12",
+      "german": "gelten (als)",
+      "zh": "看作 Das Oktoberfest gilt als das größte Volksfest der Welt. 十月啤酒节被看作是世界上最盛大的民族节日。",
+      "sentenceDe": "gelten (als)",
+      "sentenceZh": "看作 Das Oktoberfest gilt als das größte Volksfest der Welt. 十月啤酒节被看作是世界上最盛大的民族节日。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p13",
+      "german": "darunter",
+      "zh": "其中 Jedes Jahr kommen mehrere Millionen Besucher nach München, darunter viele ausländische Gäste. 每年都有几百万的游客来到慕尼黑，这其中有很多外国客人。",
+      "sentenceDe": "darunter",
+      "sentenceZh": "其中 Jedes Jahr kommen mehrere Millionen Besucher nach München, darunter viele ausländische Gäste. 每年都有几百万的游客来到慕尼黑，这其中有很多外国客人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p14",
+      "german": "da = mehrere Millionen Besucher",
+      "zh": "（笔记短语）",
+      "sentenceDe": "da = mehrere Millionen Besucher",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p15",
+      "german": "Unter den Studenten ist Hans am fleißigsten.",
+      "zh": "在同学之间汉斯最勤奋了。",
+      "sentenceDe": "Unter den Studenten ist Hans am fleißigsten.",
+      "sentenceZh": "在同学之间汉斯最勤奋了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p16",
+      "german": "festlich",
+      "zh": "节日的，隆重的",
+      "sentenceDe": "festlich",
+      "sentenceZh": "节日的，隆重的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p17",
+      "german": "ziehen",
+      "zh": "迁移，行进",
+      "sentenceDe": "ziehen",
+      "sentenceZh": "迁移，行进",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p18",
+      "german": "auf der Wiese",
+      "zh": "在草地上",
+      "sentenceDe": "auf der Wiese",
+      "sentenceZh": "在草地上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p19",
+      "german": "auf die Wiese fahren / gehen",
+      "zh": "踏上草地",
+      "sentenceDe": "auf die Wiese fahren / gehen",
+      "sentenceZh": "踏上草地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p20",
+      "german": "Theresienwiese",
+      "zh": "特雷泽草地",
+      "sentenceDe": "Theresienwiese",
+      "sentenceZh": "特雷泽草地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p21",
+      "german": "statt/finden",
+      "zh": "举办，举行",
+      "sentenceDe": "statt/finden",
+      "sentenceZh": "举办，举行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p22",
+      "german": "Punkt 12 Uhr",
+      "zh": "12点整",
+      "sentenceDe": "Punkt 12 Uhr",
+      "sentenceZh": "12点整",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p23",
+      "german": "Bierfass",
+      "zh": "装啤酒的圆桶",
+      "sentenceDe": "Bierfass",
+      "sentenceZh": "装啤酒的圆桶",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p24",
+      "german": "an/stechen",
+      "zh": "打开 (啤酒桶) Um Punkt 12 Uhr sticht der Oberbürgermeister das erste Fass Bier an. 在12点整的时候由市长打开第一桶啤酒。",
+      "sentenceDe": "an/stechen",
+      "sentenceZh": "打开 (啤酒桶) Um Punkt 12 Uhr sticht der Oberbürgermeister das erste Fass Bier an. 在12点整的时候由市长打开第一桶啤酒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p25",
+      "german": "stechen",
+      "zh": "刺，扎",
+      "sentenceDe": "stechen",
+      "sentenceZh": "刺，扎",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p26",
+      "german": "schlagen",
+      "zh": "打破 (记录) Auch finanziell schlägt das Oktoberfest alle Rekorde. 在财政方面10月啤酒节也打破了所有的记录。",
+      "sentenceDe": "schlagen",
+      "sentenceZh": "打破 (记录) Auch finanziell schlägt das Oktoberfest alle Rekorde. 在财政方面10月啤酒节也打破了所有的记录。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p27",
+      "german": "schlägt, schlug, hat geschlagen",
+      "zh": "动词变位",
+      "sentenceDe": "schlägt, schlug, hat geschlagen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p28",
+      "german": "einen Rekord schlagen",
+      "zh": "打破一项记录",
+      "sentenceDe": "einen Rekord schlagen",
+      "sentenceZh": "打破一项记录",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p29",
+      "german": "allein",
+      "zh": "仅仅",
+      "sentenceDe": "allein",
+      "sentenceZh": "仅仅",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p30",
+      "german": "Exportgelände",
+      "zh": "举办世博会的地方",
+      "sentenceDe": "Exportgelände",
+      "sentenceZh": "举办世博会的地方",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p31",
+      "german": "aus/geben",
+      "zh": "花费 Auf dem Oktoberfest geben die Leute unglaublich viel Geld aus. 在慕尼黑啤酒节上人们花费想象不到多的钱。",
+      "sentenceDe": "aus/geben",
+      "sentenceZh": "花费 Auf dem Oktoberfest geben die Leute unglaublich viel Geld aus. 在慕尼黑啤酒节上人们花费想象不到多的钱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p32",
+      "german": "unglaublich",
+      "zh": "难以置信，难以想象",
+      "sentenceDe": "unglaublich",
+      "sentenceZh": "难以置信，难以想象",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p33",
+      "german": "transportieren",
+      "zh": "运输",
+      "sentenceDe": "transportieren",
+      "sentenceZh": "运输",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p34",
+      "german": "ein/liefern",
+      "zh": "送到 Jedes Jahr müssen viele Besucher ins Krankenhaus eingeliefert werden. 每年都有很多游客不得不被送进医院。",
+      "sentenceDe": "ein/liefern",
+      "sentenceZh": "送到 Jedes Jahr müssen viele Besucher ins Krankenhaus eingeliefert werden. 每年都有很多游客不得不被送进医院。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p35",
+      "german": "sehenswert",
+      "zh": "值得一看的 Was ist in München sehenswert? 慕尼黑什么值得一看呢？",
+      "sentenceDe": "sehenswert",
+      "sentenceZh": "值得一看的 Was ist in München sehenswert? 慕尼黑什么值得一看呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p36",
+      "german": "sehenswürdig",
+      "zh": "值得一看的",
+      "sentenceDe": "sehenswürdig",
+      "sentenceZh": "值得一看的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p37",
+      "german": "empfehlenswert",
+      "zh": "值得推荐的",
+      "sentenceDe": "empfehlenswert",
+      "sentenceZh": "值得推荐的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p38",
+      "german": "Das Buch ist empfehlenswert.",
+      "zh": "这本书是值得推荐的。",
+      "sentenceDe": "Das Buch ist empfehlenswert.",
+      "sentenceZh": "这本书是值得推荐的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p39",
+      "german": "Sehenswürdigkeit",
+      "zh": "景点",
+      "sentenceDe": "Sehenswürdigkeit",
+      "sentenceZh": "景点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p40",
+      "german": "bayrisch",
+      "zh": "巴伐利亚的 München ist die bazrische Landeshauptstadt. 慕尼黑是巴伐利亚的州府。",
+      "sentenceDe": "bayrisch",
+      "sentenceZh": "巴伐利亚的 München ist die bazrische Landeshauptstadt. 慕尼黑是巴伐利亚的州府。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p41",
+      "german": "Bayern",
+      "zh": "巴伐利亚",
+      "sentenceDe": "Bayern",
+      "sentenceZh": "巴伐利亚",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p42",
+      "german": "auf/rufen",
+      "zh": "叫号，调出 Rufen Sie www.google.de auf. 请您调取 google.de 这个网页。",
+      "sentenceDe": "auf/rufen",
+      "sentenceZh": "叫号，调出 Rufen Sie www.google.de auf. 请您调取 google.de 这个网页。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-4-p43",
+      "german": "rief auf, hat aufgerufen",
+      "zh": "动词变位",
+      "sentenceDe": "rief auf, hat aufgerufen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    }
+  ]
+}

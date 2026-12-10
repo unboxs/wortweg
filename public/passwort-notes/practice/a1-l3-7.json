@@ -1,0 +1,298 @@
+{
+  "lessonId": "a1-l3-7",
+  "unitId": "pd-a1-l3-7",
+  "items": [
+    {
+      "id": "pd-a1-l3-7-v1",
+      "german": "der Brief",
+      "zh": "信",
+      "sentenceDe": "der Brief",
+      "sentenceZh": "信",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v2",
+      "german": "Briefe schreiben",
+      "zh": "写信",
+      "sentenceDe": "Briefe schreiben",
+      "sentenceZh": "写信"
+    },
+    {
+      "id": "pd-a1-l3-7-v3",
+      "german": "die Person",
+      "zh": "人",
+      "sentenceDe": "die Person",
+      "sentenceZh": "人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v4",
+      "german": "der Menschen",
+      "zh": "人；人类。Menschen 可以泛指人们 ->",
+      "sentenceDe": "der Menschen",
+      "sentenceZh": "人；人类。Menschen 可以泛指人们 ->",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v5",
+      "german": "Ach ja",
+      "zh": "突然意识到某事，突然想起某事。",
+      "sentenceDe": "Ach ja",
+      "sentenceZh": "突然意识到某事，突然想起某事。"
+    },
+    {
+      "id": "pd-a1-l3-7-v6",
+      "german": "Musik machen",
+      "zh": "演奏音乐",
+      "sentenceDe": "Musik machen",
+      "sentenceZh": "演奏音乐"
+    },
+    {
+      "id": "pd-a1-l3-7-v7",
+      "german": "Musik spielen",
+      "zh": "演奏音乐",
+      "sentenceDe": "Musik spielen",
+      "sentenceZh": "演奏音乐"
+    },
+    {
+      "id": "pd-a1-l3-7-v8",
+      "german": "das Lied",
+      "zh": "歌曲",
+      "sentenceDe": "das Lied",
+      "sentenceZh": "歌曲",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v9",
+      "german": "das Haustier",
+      "zh": "宠物",
+      "sentenceDe": "das Haustier",
+      "sentenceZh": "宠物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-p1",
+      "german": "liebe, lieber",
+      "zh": "亲爱的 Liebe Frau Schnell, ... / Lieber Herr Spring. 亲爱的 Schnell 女士；亲爱的 Spring 先生。",
+      "sentenceDe": "liebe, lieber",
+      "sentenceZh": "亲爱的 Liebe Frau Schnell, ... / Lieber Herr Spring. 亲爱的 Schnell 女士；亲爱的 Spring 先生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p2",
+      "german": "liebe",
+      "zh": "后加女性的称谓；lieber 后加男性的称谓。",
+      "sentenceDe": "liebe",
+      "sentenceZh": "后加女性的称谓；lieber 后加男性的称谓。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p3",
+      "german": "liebe / lieber",
+      "zh": "的词尾变位和定冠词变位相同：加阴性名词，词尾为 e, 加阳性名词，词尾为 er。",
+      "sentenceDe": "liebe / lieber",
+      "sentenceZh": "的词尾变位和定冠词变位相同：加阴性名词，词尾为 e, 加阳性名词，词尾为 er。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p4",
+      "german": "toll",
+      "zh": "极好的 Wir finden die Sendung ganz toll. 我们觉得这个节目棒极了。",
+      "sentenceDe": "toll",
+      "sentenceZh": "极好的 Wir finden die Sendung ganz toll. 我们觉得这个节目棒极了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p5",
+      "german": "finden",
+      "zh": "+ 名词 + 形容词 认为 ... (某物 / 某人) ... (怎么样)",
+      "sentenceDe": "finden",
+      "sentenceZh": "+ 名词 + 形容词 认为 ... (某物 / 某人) ... (怎么样)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p6",
+      "german": "spricht",
+      "zh": "为 sprechen 第三人称单数的变位",
+      "sentenceDe": "spricht",
+      "sentenceZh": "为 sprechen 第三人称单数的变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p7",
+      "german": "Person",
+      "zh": "强调人数。Ich bestelle einen Tisch für fünf Personen. 我今天订了一个可以坐5个人的桌子。/ Das Auto ist für sieben Personen. 这辆车是7人坐的。",
+      "sentenceDe": "Person",
+      "sentenceZh": "强调人数。Ich bestelle einen Tisch für fünf Personen. 我今天订了一个可以坐5个人的桌子。/ Das Auto ist für sieben Personen. 这辆车是7人坐的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p8",
+      "german": "zusammen",
+      "zh": "一起 Wir möchten zusammen Deutsch lernen. 我们想一起学德语。",
+      "sentenceDe": "zusammen",
+      "sentenceZh": "一起 Wir möchten zusammen Deutsch lernen. 我们想一起学德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p9",
+      "german": "Wir spielen zusammen Fußball.",
+      "zh": "我们一起踢球。",
+      "sentenceDe": "Wir spielen zusammen Fußball.",
+      "sentenceZh": "我们一起踢球。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p10",
+      "german": "Wir gehen zusammen ins Kino.",
+      "zh": "我们一起去看电影。",
+      "sentenceDe": "Wir gehen zusammen ins Kino.",
+      "sentenceZh": "我们一起去看电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p11",
+      "german": "ach ja",
+      "zh": "对了 Ach ja. Frau Mainka ist schon da. 哦，对了。Mainka 女士已经到了。",
+      "sentenceDe": "ach ja",
+      "sentenceZh": "对了 Ach ja. Frau Mainka ist schon da. 哦，对了。Mainka 女士已经到了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p12",
+      "german": "ein/laden",
+      "zh": "邀请 Bitte laden Sie meine ganze Familie ein! 请您邀请我的全家！",
+      "sentenceDe": "ein/laden",
+      "sentenceZh": "邀请 Bitte laden Sie meine ganze Familie ein! 请您邀请我的全家！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p13",
+      "german": "laden",
+      "zh": "是不规则动词。-> er lädt ein",
+      "sentenceDe": "laden",
+      "sentenceZh": "是不规则动词。-> er lädt ein",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p14",
+      "german": "Der Produzent lädt Frau Mainka ein.",
+      "zh": "制片人邀请了 Mainka 女士。",
+      "sentenceDe": "Der Produzent lädt Frau Mainka ein.",
+      "sentenceZh": "制片人邀请了 Mainka 女士。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p15",
+      "german": "ein Lied singen",
+      "zh": "唱一首歌",
+      "sentenceDe": "ein Lied singen",
+      "sentenceZh": "唱一首歌",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p16",
+      "german": "sicher",
+      "zh": "肯定 Sie gehen sicher ins Kino. 他们一定是去看电影了。",
+      "sentenceDe": "sicher",
+      "sentenceZh": "肯定 Sie gehen sicher ins Kino. 他们一定是去看电影了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p17",
+      "german": "Der Mann kommt sicher aus Deutschland.",
+      "zh": "这个男人肯定是德国人。",
+      "sentenceDe": "Der Mann kommt sicher aus Deutschland.",
+      "sentenceZh": "这个男人肯定是德国人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p18",
+      "german": "egal",
+      "zh": "无所谓的 Egal - wir singen es jetzt hier. 无所谓 - 我们现在就在这儿唱这首歌好了。",
+      "sentenceDe": "egal",
+      "sentenceZh": "无所谓的 Egal - wir singen es jetzt hier. 无所谓 - 我们现在就在这儿唱这首歌好了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p19",
+      "german": "Es ist egal. / Es ist mir egal.",
+      "zh": "这件事对我来说无所谓。",
+      "sentenceDe": "Es ist egal. / Es ist mir egal.",
+      "sentenceZh": "这件事对我来说无所谓。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p20",
+      "german": "Haustier = Haus (房子) + Tier (动物)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Haustier = Haus (房子) + Tier (动物)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-v10",
+      "german": "der Vater",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Vater",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v11",
+      "german": "die Mutter",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Mutter",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v12",
+      "german": "der Großvater",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Großvater",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v13",
+      "german": "die Großmutter",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Großmutter",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v14",
+      "german": "der Bruder",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Bruder",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v15",
+      "german": "die Schwester",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Schwester",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v16",
+      "german": "der Sohn",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Sohn",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v17",
+      "german": "die Tochter",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Tochter",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    }
+  ]
+}

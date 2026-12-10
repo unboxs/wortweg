@@ -1,0 +1,486 @@
+{
+  "lessonId": "b1-l23-1",
+  "unitId": "pd-b1-l23-1",
+  "items": [
+    {
+      "id": "pd-b1-l23-1-v1",
+      "german": "der Erhalt",
+      "zh": "保持",
+      "sentenceDe": "der Erhalt",
+      "sentenceZh": "保持",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v2",
+      "german": "der Kärntner",
+      "zh": "克恩顿人",
+      "sentenceDe": "der Kärntner",
+      "sentenceZh": "克恩顿人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v3",
+      "german": "die Feier",
+      "zh": "庆祝活动",
+      "sentenceDe": "die Feier",
+      "sentenceZh": "庆祝活动",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v4",
+      "german": "die Volksmusik",
+      "zh": "民间音乐",
+      "sentenceDe": "die Volksmusik",
+      "sentenceZh": "民间音乐",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v5",
+      "german": "der Tanz",
+      "zh": "舞蹈",
+      "sentenceDe": "der Tanz",
+      "sentenceZh": "舞蹈",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v6",
+      "german": "die Tracht",
+      "zh": "(民族) 服装",
+      "sentenceDe": "die Tracht",
+      "sentenceZh": "(民族) 服装",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v7",
+      "german": "die Minderheit",
+      "zh": "(此处为) 少数民族",
+      "sentenceDe": "die Minderheit",
+      "sentenceZh": "(此处为) 少数民族",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v8",
+      "german": "die Mehrheit",
+      "zh": "多数",
+      "sentenceDe": "die Mehrheit",
+      "sentenceZh": "多数",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v9",
+      "german": "die Zweisprachigkeit",
+      "zh": "说双语",
+      "sentenceDe": "die Zweisprachigkeit",
+      "sentenceZh": "说双语",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v10",
+      "german": "die Krankenschwester",
+      "zh": "护士",
+      "sentenceDe": "die Krankenschwester",
+      "sentenceZh": "护士",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v11",
+      "german": "der Pfleger",
+      "zh": "护工",
+      "sentenceDe": "der Pfleger",
+      "sentenceZh": "护工",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v12",
+      "german": "der Urlaubsort",
+      "zh": "度假地",
+      "sentenceDe": "der Urlaubsort",
+      "sentenceZh": "度假地",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v13",
+      "german": "die Diskothek",
+      "zh": "迪斯科舞厅",
+      "sentenceDe": "die Diskothek",
+      "sentenceZh": "迪斯科舞厅",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v14",
+      "german": "der Landeshauptmann",
+      "zh": "(奥地利) 州长",
+      "sentenceDe": "der Landeshauptmann",
+      "sentenceZh": "(奥地利) 州长",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v15",
+      "german": "der Ministerpräsident",
+      "zh": "(德国) 州长",
+      "sentenceDe": "der Ministerpräsident",
+      "sentenceZh": "(德国) 州长",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v16",
+      "german": "die Bergwelt",
+      "zh": "山中天地",
+      "sentenceDe": "die Bergwelt",
+      "sentenceZh": "山中天地",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v17",
+      "german": "das Paradies",
+      "zh": "天堂",
+      "sentenceDe": "das Paradies",
+      "sentenceZh": "天堂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v18",
+      "german": "die Gastfreundschaft",
+      "zh": "热情好客",
+      "sentenceDe": "die Gastfreundschaft",
+      "sentenceZh": "热情好客",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v19",
+      "german": "der Helfer",
+      "zh": "帮忙的人",
+      "sentenceDe": "der Helfer",
+      "sentenceZh": "帮忙的人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v20",
+      "german": "die Modenschau",
+      "zh": "时装表演",
+      "sentenceDe": "die Modenschau",
+      "sentenceZh": "时装表演",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-v21",
+      "german": "das Kongresszentrum",
+      "zh": "会议中心",
+      "sentenceDe": "das Kongresszentrum",
+      "sentenceZh": "会议中心",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-1-p1",
+      "german": "feierlich",
+      "zh": "节庆的",
+      "sentenceDe": "feierlich",
+      "sentenceZh": "节庆的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p2",
+      "german": "ein/leiten",
+      "zh": "引导 Das Villacher Volksfest wird immer mit einem feierlichen Gottesdienst eingeleitet. Villach 的民族节日总是以喜庆的礼拜仪式拉开帷幕。",
+      "sentenceDe": "ein/leiten",
+      "sentenceZh": "引导 Das Villacher Volksfest wird immer mit einem feierlichen Gottesdienst eingeleitet. Villach 的民族节日总是以喜庆的礼拜仪式拉开帷幕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p3",
+      "german": "ein/leiten = eröffnen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ein/leiten = eröffnen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p4",
+      "german": "folgen",
+      "zh": "的完成时：ist gefolgt",
+      "sentenceDe": "folgen",
+      "sentenceZh": "的完成时：ist gefolgt",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p5",
+      "german": "tanzen",
+      "zh": "跳舞",
+      "sentenceDe": "tanzen",
+      "sentenceZh": "跳舞",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p6",
+      "german": "Kärntner",
+      "zh": "克恩顿州的",
+      "sentenceDe": "Kärntner",
+      "sentenceZh": "克恩顿州的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p7",
+      "german": "Slowenisch (Sprache)",
+      "zh": "斯洛文尼亚语",
+      "sentenceDe": "Slowenisch (Sprache)",
+      "sentenceZh": "斯洛文尼亚语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p8",
+      "german": "deutsch",
+      "zh": "德国的 -> Deutsch 德语",
+      "sentenceDe": "deutsch",
+      "sentenceZh": "德国的 -> Deutsch 德语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p9",
+      "german": "chinesisch",
+      "zh": "中国的 -> Chinesisch 中文",
+      "sentenceDe": "chinesisch",
+      "sentenceZh": "中国的 -> Chinesisch 中文",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p10",
+      "german": "französisch",
+      "zh": "法国的 -> Französisch 法语",
+      "sentenceDe": "französisch",
+      "sentenceZh": "法国的 -> Französisch 法语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p11",
+      "german": "zweisprachig",
+      "zh": "说两种语言的",
+      "sentenceDe": "zweisprachig",
+      "sentenceZh": "说两种语言的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p12",
+      "german": "einsprachig",
+      "zh": "一门语言的，单语的",
+      "sentenceDe": "einsprachig",
+      "sentenceZh": "一门语言的，单语的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p13",
+      "german": "fremdsprachig",
+      "zh": "外语的",
+      "sentenceDe": "fremdsprachig",
+      "sentenceZh": "外语的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p14",
+      "german": "mehrsprachig",
+      "zh": "多语的",
+      "sentenceDe": "mehrsprachig",
+      "sentenceZh": "多语的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p15",
+      "german": "pflegen (此处为)",
+      "zh": "保持 Die meisten von ihnen sind zweisprachig, und diese Zweisprachigkeit wird auch geschützt und gepflegt. 他们中大部分人都是双语的，那么这种双语性也得到了保护和保持。",
+      "sentenceDe": "pflegen (此处为)",
+      "sentenceZh": "保持 Die meisten von ihnen sind zweisprachig, und diese Zweisprachigkeit wird auch geschützt und gepflegt. 他们中大部分人都是双语的，那么这种双语性也得到了保护和保持。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p16",
+      "german": "jn. pflegen",
+      "zh": "照顾，照料",
+      "sentenceDe": "jn. pflegen",
+      "sentenceZh": "照顾，照料",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p17",
+      "german": "etwas pflegen",
+      "zh": "打理某样东西",
+      "sentenceDe": "etwas pflegen",
+      "sentenceZh": "打理某样东西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p18",
+      "german": "sprachlich",
+      "zh": "语言的 Wie sind die Beziehungen der sprachlichen Minderheiten zueinander? 这些使用者了了的语言，它们互相之间又是什么关系呢？",
+      "sentenceDe": "sprachlich",
+      "sentenceZh": "语言的 Wie sind die Beziehungen der sprachlichen Minderheiten zueinander? 这些使用者了了的语言，它们互相之间又是什么关系呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p19",
+      "german": "In deinem Aufsatz gibt es zu viele sprachliche Fehler.",
+      "zh": "在你的作文里有太多的语言错误。",
+      "sentenceDe": "In deinem Aufsatz gibt es zu viele sprachliche Fehler.",
+      "sentenceZh": "在你的作文里有太多的语言错误。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p20",
+      "german": "sprachliche Fehler",
+      "zh": "语言错误",
+      "sentenceDe": "sprachliche Fehler",
+      "sentenceZh": "语言错误",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p21",
+      "german": "Diskotheken besuchen = in die Disko gehen",
+      "zh": "去舞厅",
+      "sentenceDe": "Diskotheken besuchen = in die Disko gehen",
+      "sentenceZh": "去舞厅",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p22",
+      "german": "alle … Jahre, Tage, Monate usw.",
+      "zh": "每 … 年/天/月 Der Kärntner Landtag wird alle fünf Jahre direkt vom Volk gewählt. 克恩顿州的州议会每五年由人民直接选举。",
+      "sentenceDe": "alle … Jahre, Tage, Monate usw.",
+      "sentenceZh": "每 … 年/天/月 Der Kärntner Landtag wird alle fünf Jahre direkt vom Volk gewählt. 克恩顿州的州议会每五年由人民直接选举。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p23",
+      "german": "alle vier Jahre",
+      "zh": "每四年，alle drei Tage 每三天",
+      "sentenceDe": "alle vier Jahre",
+      "sentenceZh": "每四年，alle drei Tage 每三天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p24",
+      "german": "innerhalb + Gen.",
+      "zh": "在 … 之内 Die Koexistenz verschiedener Kulturen innerhalb einer Region ist charakteristisch für Kärnten. 对于克恩顿州来说在一个地区的内部有不同文化的共同存在其实是非常典型的。",
+      "sentenceDe": "innerhalb + Gen.",
+      "sentenceZh": "在 … 之内 Die Koexistenz verschiedener Kulturen innerhalb einer Region ist charakteristisch für Kärnten. 对于克恩顿州来说在一个地区的内部有不同文化的共同存在其实是非常典型的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p25",
+      "german": "innerhalb der Stadt",
+      "zh": "在城市里，innerhalb des Monats 在这个月内",
+      "sentenceDe": "innerhalb der Stadt",
+      "sentenceZh": "在城市里，innerhalb des Monats 在这个月内",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p26",
+      "german": "außerhalb + Gen.",
+      "zh": "在 … 之外",
+      "sentenceDe": "außerhalb + Gen.",
+      "sentenceZh": "在 … 之外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p27",
+      "german": "charakteristisch = typisch",
+      "zh": "典型的",
+      "sentenceDe": "charakteristisch = typisch",
+      "sentenceZh": "典型的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p28",
+      "german": "majestätisch",
+      "zh": "雄伟的 Die majestätischen Berge sind beeindruckend. 雄伟的群山真是令人印象深刻。",
+      "sentenceDe": "majestätisch",
+      "sentenceZh": "雄伟的 Die majestätischen Berge sind beeindruckend. 雄伟的群山真是令人印象深刻。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p29",
+      "german": "beeindruckend",
+      "zh": "给人留下深刻印象的，令人印象深刻的",
+      "sentenceDe": "beeindruckend",
+      "sentenceZh": "给人留下深刻印象的，令人印象深刻的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p30",
+      "german": "Bergwelt = die Welt in Bergen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bergwelt = die Welt in Bergen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p31",
+      "german": "Paradies auf der Erde",
+      "zh": "人间天堂",
+      "sentenceDe": "Paradies auf der Erde",
+      "sentenceZh": "人间天堂",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p32",
+      "german": "touristisch",
+      "zh": "旅游业的 Kärnten ist für Österreich von großer touristischer Bedeutung. 对于奥地利来说克恩顿州对于旅游业有重大的意义。",
+      "sentenceDe": "touristisch",
+      "sentenceZh": "旅游业的 Kärnten ist für Österreich von großer touristischer Bedeutung. 对于奥地利来说克恩顿州对于旅游业有重大的意义。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p33",
+      "german": "von großer Bedeutung sein",
+      "zh": "具有重要的意义",
+      "sentenceDe": "von großer Bedeutung sein",
+      "sentenceZh": "具有重要的意义",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p34",
+      "german": "wichtig sein",
+      "zh": "很重要",
+      "sentenceDe": "wichtig sein",
+      "sentenceZh": "很重要",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p35",
+      "german": "danken + D.",
+      "zh": "感谢",
+      "sentenceDe": "danken + D.",
+      "sentenceZh": "感谢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p36",
+      "german": "Ich danke dir.",
+      "zh": "谢谢你。",
+      "sentenceDe": "Ich danke dir.",
+      "sentenceZh": "谢谢你。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p37",
+      "german": "sich (A) bei jemandem für etwas (A) bedanken",
+      "zh": "为某事感激某人",
+      "sentenceDe": "sich (A) bei jemandem für etwas (A) bedanken",
+      "sentenceZh": "为某事感激某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p38",
+      "german": "Der Bürgermeister bedankt sich bei den Villachern für ihre Gastfreundschaft.",
+      "zh": "市长感谢 Villach 居民的热情好客。",
+      "sentenceDe": "Der Bürgermeister bedankt sich bei den Villachern für ihre Gastfreundschaft.",
+      "sentenceZh": "市长感谢 Villach 居民的热情好客。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-1-p39",
+      "german": "Veranstaltngen finden statt. = Veranstaltungen werden veranstaltet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Veranstaltngen finden statt. = Veranstaltungen werden veranstaltet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

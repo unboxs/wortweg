@@ -1,0 +1,1028 @@
+{
+  "lessonId": "b1-l26-1",
+  "unitId": "pd-b1-l26-1",
+  "items": [
+    {
+      "id": "pd-b1-l26-1-v1",
+      "german": "wahnsinnig",
+      "zh": "疯狂的",
+      "sentenceDe": "wahnsinnig",
+      "sentenceZh": "疯狂的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l26-1-v2",
+      "german": "die Ausrüstung",
+      "zh": "装备，装置",
+      "sentenceDe": "die Ausrüstung",
+      "sentenceZh": "装备，装置",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v3",
+      "german": "das Unglück",
+      "zh": "不幸",
+      "sentenceDe": "das Unglück",
+      "sentenceZh": "不幸",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v4",
+      "german": "die Bergrettung",
+      "zh": "山区救援队",
+      "sentenceDe": "die Bergrettung",
+      "sentenceZh": "山区救援队",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-p1",
+      "german": "Der Sprecher erkundigt sich, wo er den berühmten Zytglogge-Turm in der Altstadt von Bern sehen kann.",
+      "zh": "说话的人在打听，在伯尔尼的老城区哪里才可以看到那座有名的 Zytglogge 钟楼。",
+      "sentenceDe": "Der Sprecher erkundigt sich, wo er den berühmten Zytglogge-Turm in der Altstadt von Bern sehen kann.",
+      "sentenceZh": "说话的人在打听，在伯尔尼的老城区哪里才可以看到那座有名的 Zytglogge 钟楼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p2",
+      "german": "sich erkundigen",
+      "zh": "打听",
+      "sentenceDe": "sich erkundigen",
+      "sentenceZh": "打听",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p3",
+      "german": "Äh, den Zeitglochen-Turm, der ist doch das Wahrzeichen von Bern und soll hier mitten in der Altstadt stehen.",
+      "zh": "我在找 Zeitglocken 钟楼，它是伯尔尼的象征，应该位于老城区的中心。",
+      "sentenceDe": "Äh, den Zeitglochen-Turm, der ist doch das Wahrzeichen von Bern und soll hier mitten in der Altstadt stehen.",
+      "sentenceZh": "我在找 Zeitglocken 钟楼，它是伯尔尼的象征，应该位于老城区的中心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p4",
+      "german": "sollen",
+      "zh": "据说",
+      "sentenceDe": "sollen",
+      "sentenceZh": "据说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p5",
+      "german": "Ach so, Sie meinen den Zytglogge-Turm! Ja sicher, der ist hier ganz in der Nähe …",
+      "zh": "啊，原来是Zytlogge钟楼。对的没错，它就在附近。",
+      "sentenceDe": "Ach so, Sie meinen den Zytglogge-Turm! Ja sicher, der ist hier ganz in der Nähe …",
+      "sentenceZh": "啊，原来是Zytlogge钟楼。对的没错，它就在附近。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p6",
+      "german": "in der Nähe",
+      "zh": "在附近",
+      "sentenceDe": "in der Nähe",
+      "sentenceZh": "在附近",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p7",
+      "german": "Heute sind wir für Sie in die Schweiz gereist und haben dort nach interessanten Rezepten gesucht.",
+      "zh": "今天我们来到了瑞士，并在这里为您寻找有意思的菜谱。",
+      "sentenceDe": "Heute sind wir für Sie in die Schweiz gereist und haben dort nach interessanten Rezepten gesucht.",
+      "sentenceZh": "今天我们来到了瑞士，并在这里为您寻找有意思的菜谱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p8",
+      "german": "in die Schweiz reisen",
+      "zh": "来到瑞士",
+      "sentenceDe": "in die Schweiz reisen",
+      "sentenceZh": "来到瑞士",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p9",
+      "german": "nach + suchen",
+      "zh": "努力寻找",
+      "sentenceDe": "nach + suchen",
+      "sentenceZh": "努力寻找",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p10",
+      "german": "Schaden nur, dass er ein bisschen viel Kalorien hat, also wenn Sie schlanker werden wollen, sollten Sie mit der Diät erst anfangen, wenn Sie alle Rezepte unserer Sendung ausprobiert haben.",
+      "zh": "就是有一点可惜，这种奶酪卡路里含量有点高。所以要是您把我们栏目推荐的菜谱都试了个遍的话，要想变得更加苗条，您得通过控制饮食来减肥了。",
+      "sentenceDe": "Schaden nur, dass er ein bisschen viel Kalorien hat, also wenn Sie schlanker werden wollen, sollten Sie mit der Diät erst anfangen, wenn Sie alle Rezepte unserer Sendung ausprobiert haben.",
+      "sentenceZh": "就是有一点可惜，这种奶酪卡路里含量有点高。所以要是您把我们栏目推荐的菜谱都试了个遍的话，要想变得更加苗条，您得通过控制饮食来减肥了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p11",
+      "german": "Diät machen",
+      "zh": "减肥；控制饮食",
+      "sentenceDe": "Diät machen",
+      "sentenceZh": "减肥；控制饮食",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p12",
+      "german": "Die Sprecherin ist entschlossen, auf jeden Fall ins Konzert der Rockgruppe Züri West zugehen.",
+      "zh": "这位说话的女士打定主意，无论如何都要去看摇滚乐团 Züri West 的音乐会。",
+      "sentenceDe": "Die Sprecherin ist entschlossen, auf jeden Fall ins Konzert der Rockgruppe Züri West zugehen.",
+      "sentenceZh": "这位说话的女士打定主意，无论如何都要去看摇滚乐团 Züri West 的音乐会。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p13",
+      "german": "entschlossen sein",
+      "zh": "打定主意的",
+      "sentenceDe": "entschlossen sein",
+      "sentenceZh": "打定主意的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p14",
+      "german": "auf jeden Fall",
+      "zh": "无论如何",
+      "sentenceDe": "auf jeden Fall",
+      "sentenceZh": "无论如何",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p15",
+      "german": "Grüß dich, Vreni, ich bin's, Hans. Wie geht's?",
+      "zh": "你好 Vreni, 是我呀 Hans， 你好吗？",
+      "sentenceDe": "Grüß dich, Vreni, ich bin's, Hans. Wie geht's?",
+      "sentenceZh": "你好 Vreni, 是我呀 Hans， 你好吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p16",
+      "german": "Grüß dich/Grüß Gott",
+      "zh": "德国南部，瑞士，奥地利常用的问好方式。",
+      "sentenceDe": "Grüß dich/Grüß Gott",
+      "sentenceZh": "德国南部，瑞士，奥地利常用的问好方式。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p17",
+      "german": "Ich habe eine Grippe, glaube ich. Jedenfalls habe ich schon den ganzen Tag Kopfschmerzen und heute Abend habe ich ein bisschen Fieber.",
+      "zh": "我想我得了流感，今天一整天我都头痛欲裂。而且晚上我还有点发烧。",
+      "sentenceDe": "Ich habe eine Grippe, glaube ich. Jedenfalls habe ich schon den ganzen Tag Kopfschmerzen und heute Abend habe ich ein bisschen Fieber.",
+      "sentenceZh": "我想我得了流感，今天一整天我都头痛欲裂。而且晚上我还有点发烧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p18",
+      "german": "Kopfschmerzen haben",
+      "zh": "头疼",
+      "sentenceDe": "Kopfschmerzen haben",
+      "sentenceZh": "头疼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p19",
+      "german": "Fieber haben",
+      "zh": "发烧",
+      "sentenceDe": "Fieber haben",
+      "sentenceZh": "发烧",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p20",
+      "german": "Ich wollte dich eigentlich fragen, ob du Lust hast,übermorgen ins Konzert von \"Züri West\" zu gehen.",
+      "zh": "其实我原本打电话给你是想问问你有没有兴趣，后天一起去看 Züri West 的演唱会。",
+      "sentenceDe": "Ich wollte dich eigentlich fragen, ob du Lust hast,übermorgen ins Konzert von \"Züri West\" zu gehen.",
+      "sentenceZh": "其实我原本打电话给你是想问问你有没有兴趣，后天一起去看 Züri West 的演唱会。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p21",
+      "german": "ins Konzert gehen",
+      "zh": "听音乐会，看演唱会",
+      "sentenceDe": "ins Konzert gehen",
+      "sentenceZh": "听音乐会，看演唱会",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p22",
+      "german": "Oooh, da würde ich wahnsinnig gern mitgehen!",
+      "zh": "噢，我真的是太想去了。",
+      "sentenceDe": "Oooh, da würde ich wahnsinnig gern mitgehen!",
+      "sentenceZh": "噢，我真的是太想去了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p23",
+      "german": "Also soll ich die Karte für dich aufheben oder soll ich noch jemand anders suchen?",
+      "zh": "那你说我是为你保留这张票呢还是再问问其他人。",
+      "sentenceDe": "Also soll ich die Karte für dich aufheben oder soll ich noch jemand anders suchen?",
+      "sentenceZh": "那你说我是为你保留这张票呢还是再问问其他人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p24",
+      "german": "aufheben",
+      "zh": "保留",
+      "sentenceDe": "aufheben",
+      "sentenceZh": "保留",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p25",
+      "german": "Der Sprecher erzählt davon, wie kompliziert und abenteuerlich seine Besteigung der Eiger-Nordwand war.",
+      "zh": "这位先生正在讲述，当年他攀登艾尔格峰北麓的时候风险和难度有多大。",
+      "sentenceDe": "Der Sprecher erzählt davon, wie kompliziert und abenteuerlich seine Besteigung der Eiger-Nordwand war.",
+      "sentenceZh": "这位先生正在讲述，当年他攀登艾尔格峰北麓的时候风险和难度有多大。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p26",
+      "german": "kompliziert",
+      "zh": "复杂的",
+      "sentenceDe": "kompliziert",
+      "sentenceZh": "复杂的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p27",
+      "german": "abenteuerlich",
+      "zh": "有风险的，冒险的",
+      "sentenceDe": "abenteuerlich",
+      "sentenceZh": "有风险的，冒险的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p28",
+      "german": "Die meisten Leute hatten kein Auto, es gab kaum Bergbahnen und die Ausrüstung war schlecht und sehr schwer.",
+      "zh": "大多数人都没有车，山上也没有缆车，登山的装备又笨重又不好用。",
+      "sentenceDe": "Die meisten Leute hatten kein Auto, es gab kaum Bergbahnen und die Ausrüstung war schlecht und sehr schwer.",
+      "sentenceZh": "大多数人都没有车，山上也没有缆车，登山的装备又笨重又不好用。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p29",
+      "german": "Das nimmt einem viel Kraft und Energie.",
+      "zh": "这会消耗一个人大量的力气和能量。",
+      "sentenceDe": "Das nimmt einem viel Kraft und Energie.",
+      "sentenceZh": "这会消耗一个人大量的力气和能量。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p30",
+      "german": "einem",
+      "zh": "是 man 的第三个形式",
+      "sentenceDe": "einem",
+      "sentenceZh": "是 man 的第三个形式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p31",
+      "german": "Als wir dann endlich auf dem Gipfel standen, alle total fertig, hungrig, durchgefroren und teilweise verletzt, dachten wir nur glücklich: \"Geschafft!\"",
+      "zh": "当我们终于都抵达山顶时，所有人都累坏了，饥寒交迫还有不同程度的受伤，但我们只有高兴的念头：我们做到了！",
+      "sentenceDe": "Als wir dann endlich auf dem Gipfel standen, alle total fertig, hungrig, durchgefroren und teilweise verletzt, dachten wir nur glücklich: \"Geschafft!\"",
+      "sentenceZh": "当我们终于都抵达山顶时，所有人都累坏了，饥寒交迫还有不同程度的受伤，但我们只有高兴的念头：我们做到了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p32",
+      "german": "geschafft",
+      "zh": "做到了",
+      "sentenceDe": "geschafft",
+      "sentenceZh": "做到了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p33",
+      "german": "Da wird man dann schnell unvorsichtig und so ist halt das Unglück beim Abstieg passiert.",
+      "zh": "不过一旦放松下来，就没有原来那么小心翼翼了。事故在下山的时候发生了。",
+      "sentenceDe": "Da wird man dann schnell unvorsichtig und so ist halt das Unglück beim Abstieg passiert.",
+      "sentenceZh": "不过一旦放松下来，就没有原来那么小心翼翼了。事故在下山的时候发生了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p34",
+      "german": "passieren (无法预料的事情)",
+      "zh": "发生",
+      "sentenceDe": "passieren (无法预料的事情)",
+      "sentenceZh": "发生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p35",
+      "german": "halt",
+      "zh": "语气词，表示无可奈何",
+      "sentenceDe": "halt",
+      "sentenceZh": "语气词，表示无可奈何",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p36",
+      "german": "Der Sprecher arbeitet bei der Bergrettung und fordert seine Kollegen auf, Feierabend zu machen.",
+      "zh": "说话者在山区救援队工作，他要求他的同事下班。",
+      "sentenceDe": "Der Sprecher arbeitet bei der Bergrettung und fordert seine Kollegen auf, Feierabend zu machen.",
+      "sentenceZh": "说话者在山区救援队工作，他要求他的同事下班。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p37",
+      "german": "auffordern",
+      "zh": "要求",
+      "sentenceDe": "auffordern",
+      "sentenceZh": "要求",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p38",
+      "german": "Feierabend machen",
+      "zh": "下班",
+      "sentenceDe": "Feierabend machen",
+      "sentenceZh": "下班",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p39",
+      "german": "Adieu.",
+      "zh": "再见。",
+      "sentenceDe": "Adieu.",
+      "sentenceZh": "再见。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p40",
+      "german": "Adieu = tschüss",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Adieu = tschüss",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p41",
+      "german": "Wir müssen uns beeilen, es kommt schlechtes Wetter.",
+      "zh": "我们得赶紧了，天气马上要变糟了。",
+      "sentenceDe": "Wir müssen uns beeilen, es kommt schlechtes Wetter.",
+      "sentenceZh": "我们得赶紧了，天气马上要变糟了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p42",
+      "german": "sich beeilen",
+      "zh": "抓紧，赶紧",
+      "sentenceDe": "sich beeilen",
+      "sentenceZh": "抓紧，赶紧",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-v5",
+      "german": "die Verhältnisse",
+      "zh": "(社会) 情况",
+      "sentenceDe": "die Verhältnisse",
+      "sentenceZh": "(社会) 情况",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v6",
+      "german": "das Verhältnis",
+      "zh": "关系",
+      "sentenceDe": "das Verhältnis",
+      "sentenceZh": "关系",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v7",
+      "german": "der Zeitungsbericht",
+      "zh": "报纸报道",
+      "sentenceDe": "der Zeitungsbericht",
+      "sentenceZh": "报纸报道",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v8",
+      "german": "der Pro-Kopf-Verbrauch",
+      "zh": "人均消费",
+      "sentenceDe": "der Pro-Kopf-Verbrauch",
+      "sentenceZh": "人均消费",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v9",
+      "german": "die Fragestellung",
+      "zh": "问题",
+      "sentenceDe": "die Fragestellung",
+      "sentenceZh": "问题",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v10",
+      "german": "häufig",
+      "zh": "经常的",
+      "sentenceDe": "häufig",
+      "sentenceZh": "经常的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l26-1-v11",
+      "german": "die Korrektheit",
+      "zh": "准确性",
+      "sentenceDe": "die Korrektheit",
+      "sentenceZh": "准确性",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v12",
+      "german": "die Neutralität",
+      "zh": "中立 ->",
+      "sentenceDe": "die Neutralität",
+      "sentenceZh": "中立 ->",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v13",
+      "german": "die Eigenschaft",
+      "zh": "特性",
+      "sentenceDe": "die Eigenschaft",
+      "sentenceZh": "特性",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v14",
+      "german": "der Fall",
+      "zh": "情况",
+      "sentenceDe": "der Fall",
+      "sentenceZh": "情况",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v15",
+      "german": "der Angriff",
+      "zh": "进攻",
+      "sentenceDe": "der Angriff",
+      "sentenceZh": "进攻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v16",
+      "german": "die Sprachenvielfalt",
+      "zh": "语言多样性",
+      "sentenceDe": "die Sprachenvielfalt",
+      "sentenceZh": "语言多样性",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v17",
+      "german": "die Vielfalt",
+      "zh": "多样性",
+      "sentenceDe": "die Vielfalt",
+      "sentenceZh": "多样性",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v18",
+      "german": "die Schießübung",
+      "zh": "射击练习",
+      "sentenceDe": "die Schießübung",
+      "sentenceZh": "射击练习",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v19",
+      "german": "der Schuss",
+      "zh": "射击",
+      "sentenceDe": "der Schuss",
+      "sentenceZh": "射击",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v20",
+      "german": "der Wanderweg",
+      "zh": "徒步漫游道路",
+      "sentenceDe": "der Wanderweg",
+      "sentenceZh": "徒步漫游道路",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v21",
+      "german": "der Wanderer",
+      "zh": "徒步旅行者",
+      "sentenceDe": "der Wanderer",
+      "sentenceZh": "徒步旅行者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v22",
+      "german": "der Spaziergänger",
+      "zh": "散步者",
+      "sentenceDe": "der Spaziergänger",
+      "sentenceZh": "散步者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v23",
+      "german": "der Steuersatz",
+      "zh": "税率",
+      "sentenceDe": "der Steuersatz",
+      "sentenceZh": "税率",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v24",
+      "german": "der Satz",
+      "zh": "收费标准",
+      "sentenceDe": "der Satz",
+      "sentenceZh": "收费标准",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v25",
+      "german": "das Blumenbeet",
+      "zh": "花坛",
+      "sentenceDe": "das Blumenbeet",
+      "sentenceZh": "花坛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v26",
+      "german": "das Eigentum",
+      "zh": "财产，所有物",
+      "sentenceDe": "das Eigentum",
+      "sentenceZh": "财产，所有物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v27",
+      "german": "die Notaufnahme",
+      "zh": "急诊室",
+      "sentenceDe": "die Notaufnahme",
+      "sentenceZh": "急诊室",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v28",
+      "german": "die Not",
+      "zh": "紧急情况",
+      "sentenceDe": "die Not",
+      "sentenceZh": "紧急情况",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v29",
+      "german": "Dienst habend",
+      "zh": "值班的",
+      "sentenceDe": "Dienst habend",
+      "sentenceZh": "值班的"
+    },
+    {
+      "id": "pd-b1-l26-1-v30",
+      "german": "Dienst haben",
+      "zh": "值班",
+      "sentenceDe": "Dienst haben",
+      "sentenceZh": "值班"
+    },
+    {
+      "id": "pd-b1-l26-1-v31",
+      "german": "die Ursache",
+      "zh": "起因；动机",
+      "sentenceDe": "die Ursache",
+      "sentenceZh": "起因；动机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v32",
+      "german": "die Tafel (Schokolade)",
+      "zh": "板",
+      "sentenceDe": "die Tafel (Schokolade)",
+      "sentenceZh": "板",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-v33",
+      "german": "das Kilo",
+      "zh": "千克，公斤",
+      "sentenceDe": "das Kilo",
+      "sentenceZh": "千克，公斤",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-1-p43",
+      "german": "berichten",
+      "zh": "报道",
+      "sentenceDe": "berichten",
+      "sentenceZh": "报道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p44",
+      "german": "erfahren",
+      "zh": "获悉，得知",
+      "sentenceDe": "erfahren",
+      "sentenceZh": "获悉，得知",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p45",
+      "german": "weit verbreitet",
+      "zh": "广为传播的 Dass die Schweizer von sich selbst überzeugt sind, ist eine weit verbreitete Meinung. 大家都认为，瑞士人对自己深信不疑。",
+      "sentenceDe": "weit verbreitet",
+      "sentenceZh": "广为传播的 Dass die Schweizer von sich selbst überzeugt sind, ist eine weit verbreitete Meinung. 大家都认为，瑞士人对自己深信不疑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p46",
+      "german": "weit",
+      "zh": "为副词，修饰 verbreitet",
+      "sentenceDe": "weit",
+      "sentenceZh": "为副词，修饰 verbreitet",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p47",
+      "german": "Wer hat denn diese Informationen verbreitet?",
+      "zh": "谁把这些信息传播出去的？",
+      "sentenceDe": "Wer hat denn diese Informationen verbreitet?",
+      "sentenceZh": "谁把这些信息传播出去的？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p48",
+      "german": "verbreiten",
+      "zh": "传播",
+      "sentenceDe": "verbreiten",
+      "sentenceZh": "传播",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p49",
+      "german": "etwas spricht für etwas …",
+      "zh": "可以证明 … Das Argument spricht für meine Meinung. 这个论据恰好可以支持我的观点。",
+      "sentenceDe": "etwas spricht für etwas …",
+      "sentenceZh": "可以证明 … Das Argument spricht für meine Meinung. 这个论据恰好可以支持我的观点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p50",
+      "german": "Die Zahlen sprechen für sich.",
+      "zh": "这些数字不言自明。",
+      "sentenceDe": "Die Zahlen sprechen für sich.",
+      "sentenceZh": "这些数字不言自明。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p51",
+      "german": "brauchen",
+      "zh": "需要 gebrauchen 使用 verbrauchen 消费",
+      "sentenceDe": "brauchen",
+      "sentenceZh": "需要 gebrauchen 使用 verbrauchen 消费",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p52",
+      "german": "pro",
+      "zh": "每",
+      "sentenceDe": "pro",
+      "sentenceZh": "每",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p53",
+      "german": "20 Yuan pro Tag",
+      "zh": "20元每天 20 Yuan pro Kopf 20元每人",
+      "sentenceDe": "20 Yuan pro Tag",
+      "sentenceZh": "20元每天 20 Yuan pro Kopf 20元每人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p54",
+      "german": "eine Frage stellen",
+      "zh": "提问",
+      "sentenceDe": "eine Frage stellen",
+      "sentenceZh": "提问",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p55",
+      "german": "charakteristisch = typisch",
+      "zh": "（笔记短语）",
+      "sentenceDe": "charakteristisch = typisch",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p56",
+      "german": "korrekt",
+      "zh": "准确的，无可指摘的",
+      "sentenceDe": "korrekt",
+      "sentenceZh": "准确的，无可指摘的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p57",
+      "german": "seien: sein",
+      "zh": "第一虚拟式形式，表示转述",
+      "sentenceDe": "seien: sein",
+      "sentenceZh": "第一虚拟式形式，表示转述",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p58",
+      "german": "bestens",
+      "zh": "最好地 Man sagt, sie seien sehr korrekt und alles funktioniere bei ihnen bestens. 据说他们非常准确，在他们那所有的一切都运行地最好。",
+      "sentenceDe": "bestens",
+      "sentenceZh": "最好地 Man sagt, sie seien sehr korrekt und alles funktioniere bei ihnen bestens. 据说他们非常准确，在他们那所有的一切都运行地最好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p59",
+      "german": "funktioniere",
+      "zh": "第一虚拟式形式",
+      "sentenceDe": "funktioniere",
+      "sentenceZh": "第一虚拟式形式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p60",
+      "german": "bei jemandem",
+      "zh": "在某人那",
+      "sentenceDe": "bei jemandem",
+      "sentenceZh": "在某人那",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p61",
+      "german": "befragen",
+      "zh": "询问 Eine große Gruppe von Menschen wurde zu diesem Thema befragt. 就这一主题询问了大量的人。",
+      "sentenceDe": "befragen",
+      "sentenceZh": "询问 Eine große Gruppe von Menschen wurde zu diesem Thema befragt. 就这一主题询问了大量的人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p62",
+      "german": "jemanden zu etwas/über etwas befragen",
+      "zh": "问某人某事",
+      "sentenceDe": "jemanden zu etwas/über etwas befragen",
+      "sentenceZh": "问某人某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p63",
+      "german": "der/die Befragte, -n",
+      "zh": "被询问者 Viele der Befragten nennen die politische Neutralität eine Schweizer Eigenschaft. 被询问者中的很多人都说瑞士的政治中立是他们的一个特性。",
+      "sentenceDe": "der/die Befragte, -n",
+      "sentenceZh": "被询问者 Viele der Befragten nennen die politische Neutralität eine Schweizer Eigenschaft. 被询问者中的很多人都说瑞士的政治中立是他们的一个特性。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p64",
+      "german": "Viele der Befragten",
+      "zh": "受访者中的很多人",
+      "sentenceDe": "Viele der Befragten",
+      "sentenceZh": "受访者中的很多人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p65",
+      "german": "verteidigen",
+      "zh": "保卫，防守",
+      "sentenceDe": "verteidigen",
+      "sentenceZh": "保卫，防守",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p66",
+      "german": "angreifen",
+      "zh": "进攻",
+      "sentenceDe": "angreifen",
+      "sentenceZh": "进攻",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p67",
+      "german": "behaupten",
+      "zh": "号称，宣称",
+      "sentenceDe": "behaupten",
+      "sentenceZh": "号称，宣称",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p68",
+      "german": "könnten",
+      "zh": "第一虚拟式形式",
+      "sentenceDe": "könnten",
+      "sentenceZh": "第一虚拟式形式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p69",
+      "german": "Die Vielfalt der Sprachen ist charakteristisch für die Schweiz.",
+      "zh": "语言的多样性可谓瑞士的特点。",
+      "sentenceDe": "Die Vielfalt der Sprachen ist charakteristisch für die Schweiz.",
+      "sentenceZh": "语言的多样性可谓瑞士的特点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p70",
+      "german": "Adj. vielfältig",
+      "zh": "多样的",
+      "sentenceDe": "Adj. vielfältig",
+      "sentenceZh": "多样的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p71",
+      "german": "es heißt, …",
+      "zh": "据说 … Es heißt, sie mache die Schweiz interessant. 据说这一点让瑞士变得有趣了。",
+      "sentenceDe": "es heißt, …",
+      "sentenceZh": "据说 … Es heißt, sie mache die Schweiz interessant. 据说这一点让瑞士变得有趣了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p72",
+      "german": "mache",
+      "zh": "第一虚拟式形式",
+      "sentenceDe": "mache",
+      "sentenceZh": "第一虚拟式形式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p73",
+      "german": "schießen",
+      "zh": "射击",
+      "sentenceDe": "schießen",
+      "sentenceZh": "射击",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p74",
+      "german": "Einige Bewohner machen militärische Schießübungen.",
+      "zh": "一些居民在进行军事射击练习。",
+      "sentenceDe": "Einige Bewohner machen militärische Schießübungen.",
+      "sentenceZh": "一些居民在进行军事射击练习。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p75",
+      "german": "jn. in Gefahr bringen",
+      "zh": "使某人陷入危险",
+      "sentenceDe": "jn. in Gefahr bringen",
+      "sentenceZh": "使某人陷入危险",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p76",
+      "german": "quer (über)",
+      "zh": "贯穿，越过",
+      "sentenceDe": "quer (über)",
+      "sentenceZh": "贯穿，越过",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p77",
+      "german": "über etw. hinweg",
+      "zh": "越过 Er winkt mir über die Straße hinweg zu. 他越过马路向我招手示意。",
+      "sentenceDe": "über etw. hinweg",
+      "sentenceZh": "越过 Er winkt mir über die Straße hinweg zu. 他越过马路向我招手示意。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p78",
+      "german": "wandern",
+      "zh": "徒步旅行",
+      "sentenceDe": "wandern",
+      "sentenceZh": "徒步旅行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p79",
+      "german": "spazieren gehen",
+      "zh": "散步",
+      "sentenceDe": "spazieren gehen",
+      "sentenceZh": "散步",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p80",
+      "german": "sich beschweren",
+      "zh": "抱怨，投诉",
+      "sentenceDe": "sich beschweren",
+      "sentenceZh": "抱怨，投诉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p81",
+      "german": "krachen",
+      "zh": "发出噼啪声 Der Weg liegt zwar tiefer als der Schießplatz. Doch sie haben Angst spazieren zu gehen, wenn die Schüsse krachen. 虽然徒步的道路低于射击场，但是人们在散步的时候听到枪响还是会非常害怕的。",
+      "sentenceDe": "krachen",
+      "sentenceZh": "发出噼啪声 Der Weg liegt zwar tiefer als der Schießplatz. Doch sie haben Angst spazieren zu gehen, wenn die Schüsse krachen. 虽然徒步的道路低于射击场，但是人们在散步的时候听到枪响还是会非常害怕的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p82",
+      "german": "Ein Donner kracht.",
+      "zh": "打雷了",
+      "sentenceDe": "Ein Donner kracht.",
+      "sentenceZh": "打雷了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p83",
+      "german": "alles andere als",
+      "zh": "一点也不 Die Schweiz ist alles andere als preiswert. 瑞士一点都不便宜。",
+      "sentenceDe": "alles andere als",
+      "sentenceZh": "一点也不 Die Schweiz ist alles andere als preiswert. 瑞士一点都不便宜。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p84",
+      "german": "preiswert",
+      "zh": "价廉物美的 = günstig",
+      "sentenceDe": "preiswert",
+      "sentenceZh": "价廉物美的 = günstig",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p85",
+      "german": "erhöhen",
+      "zh": "提高 Sie wollen die Einwohnerzahl erhöhen. 他们想要提高居民人数。",
+      "sentenceDe": "erhöhen",
+      "sentenceZh": "提高 Sie wollen die Einwohnerzahl erhöhen. 他们想要提高居民人数。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p86",
+      "german": "ausschlaggebend",
+      "zh": "决定性的 Was war ausschlaggebend für die Ehrung des jungen Mannes? 决定这位年轻男子获得此项荣誉的因素是什么？",
+      "sentenceDe": "ausschlaggebend",
+      "sentenceZh": "决定性的 Was war ausschlaggebend für die Ehrung des jungen Mannes? 决定这位年轻男子获得此项荣誉的因素是什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p87",
+      "german": "etwas in Ordnung bringen",
+      "zh": "整理好 Er bringt dreimal täglich seinen Garten in Ordnung. 他一天要整理他的花园三次。",
+      "sentenceDe": "etwas in Ordnung bringen",
+      "sentenceZh": "整理好 Er bringt dreimal täglich seinen Garten in Ordnung. 他一天要整理他的花园三次。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p88",
+      "german": "Sein Garten ist jetzt in Ordnung.",
+      "zh": "他的花园现在井然有序。",
+      "sentenceDe": "Sein Garten ist jetzt in Ordnung.",
+      "sentenceZh": "他的花园现在井然有序。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p89",
+      "german": "gepflegt",
+      "zh": "精心维护的",
+      "sentenceDe": "gepflegt",
+      "sentenceZh": "精心维护的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p90",
+      "german": "Ich habe heute Dienst.",
+      "zh": "今天我值班。",
+      "sentenceDe": "Ich habe heute Dienst.",
+      "sentenceZh": "今天我值班。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p91",
+      "german": "fest/stellen",
+      "zh": "查明，确定 Man konnte sie erst nach über einer Stunde feststellen. 在超过一个小时后人们才能确认。",
+      "sentenceDe": "fest/stellen",
+      "sentenceZh": "查明，确定 Man konnte sie erst nach über einer Stunde feststellen. 在超过一个小时后人们才能确认。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p92",
+      "german": "fest/legen",
+      "zh": "确定",
+      "sentenceDe": "fest/legen",
+      "sentenceZh": "确定",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p93",
+      "german": "eine Tafel Schokolade",
+      "zh": "一板巧克力",
+      "sentenceDe": "eine Tafel Schokolade",
+      "sentenceZh": "一板巧克力",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p94",
+      "german": "ein Stück Schololade",
+      "zh": "一块巧克力",
+      "sentenceDe": "ein Stück Schololade",
+      "sentenceZh": "一块巧克力",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-1-p95",
+      "german": "immerhin",
+      "zh": "毕竟，总归 Das ist immerhin ein ganzes Kilo Schokolade. 至少这是1公斤的巧克力啊。",
+      "sentenceDe": "immerhin",
+      "sentenceZh": "毕竟，总归 Das ist immerhin ein ganzes Kilo Schokolade. 至少这是1公斤的巧克力啊。",
+      "pos": "phrase"
+    }
+  ]
+}

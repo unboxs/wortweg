@@ -214,7 +214,7 @@ export default function SentencePractice({
         <X size={18} />
       </button>
       <div className="flex items-center gap-2 text-sm font-semibold text-zinc-500 dark:text-zinc-400">
-        <TitleIcon size={16} className="text-amber-500 dark:text-amber-300" />
+        <TitleIcon size={16} className="text-duo" />
         {title}
         {itemActive && (
           <span className="font-medium tabular-nums text-zinc-400">
@@ -399,7 +399,7 @@ export default function SentencePractice({
                   type="button"
                   key={`p-${i}`}
                   onClick={() => unplace(i)}
-                  className="chip border border-amber-400/50 bg-amber-400/10 font-mono text-amber-600 dark:text-amber-300"
+                  className="chip border border-[#58cc02]/50 bg-duo-soft font-mono text-duo"
                 >
                   {current.tiles[i]}
                 </button>
@@ -418,7 +418,7 @@ export default function SentencePractice({
                       className={`chip border font-mono ${
                         used
                           ? 'cursor-default border-zinc-200 text-zinc-300 dark:border-white/10 dark:text-zinc-600'
-                          : 'border-zinc-200 text-zinc-600 hover:border-amber-400/60 dark:border-white/10 dark:text-zinc-300'
+                          : 'border-zinc-200 text-zinc-600 hover:border-[#58cc02]/60 dark:border-white/10 dark:text-zinc-300'
                       }`}
                     >
                       {tile}

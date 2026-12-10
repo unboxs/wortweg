@@ -1,0 +1,293 @@
+{
+  "lessonId": "a1-l5-5",
+  "unitId": "pd-a1-l5-5",
+  "items": [
+    {
+      "id": "pd-a1-l5-5-v1",
+      "german": "das Frühstück",
+      "zh": "早饭",
+      "sentenceDe": "das Frühstück",
+      "sentenceZh": "早饭",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-5-v2",
+      "german": "das Gespräch",
+      "zh": "谈话",
+      "sentenceDe": "das Gespräch",
+      "sentenceZh": "谈话",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-5-v3",
+      "german": "der Dialog",
+      "zh": "(人工/人为创建的) 对话",
+      "sentenceDe": "der Dialog",
+      "sentenceZh": "(人工/人为创建的) 对话",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-5-v4",
+      "german": "das Gespräch",
+      "zh": "(日常生活中比较自然的) 谈话",
+      "sentenceDe": "das Gespräch",
+      "sentenceZh": "(日常生活中比较自然的) 谈话",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-5-v5",
+      "german": "das Lebensmittel",
+      "zh": "食品",
+      "sentenceDe": "das Lebensmittel",
+      "sentenceZh": "食品",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-5-v6",
+      "german": "der Kontakt",
+      "zh": "联系",
+      "sentenceDe": "der Kontakt",
+      "sentenceZh": "联系",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-5-v7",
+      "german": "Fußball spielen gehen",
+      "zh": "去踢球",
+      "sentenceDe": "Fußball spielen gehen",
+      "sentenceZh": "去踢球"
+    },
+    {
+      "id": "pd-a1-l5-5-p1",
+      "german": "früher",
+      "zh": "以前 Früher war ich Verkäuferin. 我以前是营业员。",
+      "sentenceDe": "früher",
+      "sentenceZh": "以前 Früher war ich Verkäuferin. 我以前是营业员。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p2",
+      "german": "ein Gespräch führen/haben/machen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ein Gespräch führen/haben/machen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p3",
+      "german": "schon einmal",
+      "zh": "已经有一次 Waren Sie schon einmal in Hamburg? 您去过汉堡吗？",
+      "sentenceDe": "schon einmal",
+      "sentenceZh": "已经有一次 Waren Sie schon einmal in Hamburg? 您去过汉堡吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p4",
+      "german": "schon",
+      "zh": "已经 einmal 一次",
+      "sentenceDe": "schon",
+      "sentenceZh": "已经 einmal 一次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p5",
+      "german": "Waren Sie schon einmal in China?",
+      "zh": "您之前有没有来过中国？",
+      "sentenceDe": "Waren Sie schon einmal in China?",
+      "sentenceZh": "您之前有没有来过中国？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p6",
+      "german": "Warst du schon einmal in China?",
+      "zh": "你之前有没有来过中国？",
+      "sentenceDe": "Warst du schon einmal in China?",
+      "sentenceZh": "你之前有没有来过中国？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p7",
+      "german": "wohl",
+      "zh": "大概，可能 Dann haben Sie wohl viel Arbeit? 那您大概有很多的工作要做吧？",
+      "sentenceDe": "wohl",
+      "sentenceZh": "大概，可能 Dann haben Sie wohl viel Arbeit? 那您大概有很多的工作要做吧？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p8",
+      "german": "aktiv",
+      "zh": "活跃 Frau König ist sehr aktiv. König 太太非常的积极，非常的活跃。",
+      "sentenceDe": "aktiv",
+      "sentenceZh": "活跃 Frau König ist sehr aktiv. König 太太非常的积极，非常的活跃。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p9",
+      "german": "Er/Sie ist sehr aktiv.",
+      "zh": "他/她非常的活跃。",
+      "sentenceDe": "Er/Sie ist sehr aktiv.",
+      "sentenceZh": "他/她非常的活跃。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p10",
+      "german": "leben",
+      "zh": "生活 (动词) das Leben 生活 (名词) das Mittel 工具，物质",
+      "sentenceDe": "leben",
+      "sentenceZh": "生活 (动词) das Leben 生活 (名词) das Mittel 工具，物质",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p11",
+      "german": "ja (Partikel)",
+      "zh": "真的，的确 Deutsch ist ja so schwer! 德语真的很难！",
+      "sentenceDe": "ja (Partikel)",
+      "sentenceZh": "真的，的确 Deutsch ist ja so schwer! 德语真的很难！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p12",
+      "german": "mehr",
+      "zh": "更多 Früher hatte man mehr zeit. 以前人们的时间更多。",
+      "sentenceDe": "mehr",
+      "sentenceZh": "更多 Früher hatte man mehr zeit. 以前人们的时间更多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p13",
+      "german": "Ich habe mehr Freunde.",
+      "zh": "我有更多的朋友。",
+      "sentenceDe": "Ich habe mehr Freunde.",
+      "sentenceZh": "我有更多的朋友。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p14",
+      "german": "Ich habe mehr Geld.",
+      "zh": "我有更多的钱。",
+      "sentenceDe": "Ich habe mehr Geld.",
+      "sentenceZh": "我有更多的钱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p15",
+      "german": "na ja",
+      "zh": "那 Na ja, heute ist es auch gut. 嗯，现在也不错。",
+      "sentenceDe": "na ja",
+      "sentenceZh": "那 Na ja, heute ist es auch gut. 嗯，现在也不错。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p16",
+      "german": "Na gut, machen wir eine Übung.",
+      "zh": "嗯，让我们来做一个练习吧。",
+      "sentenceDe": "Na gut, machen wir eine Übung.",
+      "sentenceZh": "嗯，让我们来做一个练习吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p17",
+      "german": "schwimmen",
+      "zh": "游泳 Gehen wir schwimmen! 我们去游泳吧！",
+      "sentenceDe": "schwimmen",
+      "sentenceZh": "游泳 Gehen wir schwimmen! 我们去游泳吧！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p18",
+      "german": "gehen + Inf. (动词原形) gehen",
+      "zh": "可以直接加动词原形。",
+      "sentenceDe": "gehen + Inf. (动词原形) gehen",
+      "sentenceZh": "可以直接加动词原形。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p19",
+      "german": "schwimmen gehen",
+      "zh": "去游泳",
+      "sentenceDe": "schwimmen gehen",
+      "sentenceZh": "去游泳",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p20",
+      "german": "spazieren gehen",
+      "zh": "去散步",
+      "sentenceDe": "spazieren gehen",
+      "sentenceZh": "去散步",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p21",
+      "german": "einkaufen gehen",
+      "zh": "去购物",
+      "sentenceDe": "einkaufen gehen",
+      "sentenceZh": "去购物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p22",
+      "german": "gestern",
+      "zh": "昨天 Gestern waren wir im Kino. 昨天我们在电影院。",
+      "sentenceDe": "gestern",
+      "sentenceZh": "昨天 Gestern waren wir im Kino. 昨天我们在电影院。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p23",
+      "german": "Ich war Verkäuferin.",
+      "zh": "我以前是做营业员的。",
+      "sentenceDe": "Ich war Verkäuferin.",
+      "sentenceZh": "我以前是做营业员的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p24",
+      "german": "Das Geschäft war klein.",
+      "zh": "这家店以前很小。",
+      "sentenceDe": "Das Geschäft war klein.",
+      "sentenceZh": "这家店以前很小。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p25",
+      "german": "Waren Sie schon einmal hier?",
+      "zh": "您以前来过这里吗？",
+      "sentenceDe": "Waren Sie schon einmal hier?",
+      "sentenceZh": "您以前来过这里吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p26",
+      "german": "Ich hatte viel Arbeit.",
+      "zh": "我以前有很多工作要做。",
+      "sentenceDe": "Ich hatte viel Arbeit.",
+      "sentenceZh": "我以前有很多工作要做。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p27",
+      "german": "Man hatte mehr Zeit.",
+      "zh": "以前人们的时间更多一点。",
+      "sentenceDe": "Man hatte mehr Zeit.",
+      "sentenceZh": "以前人们的时间更多一点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p28",
+      "german": "Meine Eltern hatten ein Geschäft.",
+      "zh": "以前我的父母有一家店。",
+      "sentenceDe": "Meine Eltern hatten ein Geschäft.",
+      "sentenceZh": "以前我的父母有一家店。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-5-p29",
+      "german": "wir/Sie/sie (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wir/Sie/sie (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

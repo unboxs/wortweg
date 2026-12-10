@@ -1,0 +1,118 @@
+{
+  "lessonId": "a1-l1-7",
+  "unitId": "pd-a1-l1-7",
+  "items": [
+    {
+      "id": "pd-a1-l1-7-p1",
+      "german": "Ich fahre nach Hannover. / Der Zug fährt nach Hannover.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich fahre nach Hannover. / Der Zug fährt nach Hannover.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p2",
+      "german": "wer",
+      "zh": "相当于 who, 当成单数来看待。",
+      "sentenceDe": "wer",
+      "sentenceZh": "相当于 who, 当成单数来看待。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-v1",
+      "german": "bis",
+      "zh": "直到",
+      "sentenceDe": "bis",
+      "sentenceZh": "直到",
+      "pos": "präp"
+    },
+    {
+      "id": "pd-a1-l1-7-v2",
+      "german": "bald",
+      "zh": "很快",
+      "sentenceDe": "bald",
+      "sentenceZh": "很快",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a1-l1-7-p3",
+      "german": "danke Int.",
+      "zh": "谢谢！",
+      "sentenceDe": "danke Int.",
+      "sentenceZh": "谢谢！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p4",
+      "german": "Danke!",
+      "zh": "的回答用 \"Bitte!\" (不用谢！)",
+      "sentenceDe": "Danke!",
+      "sentenceZh": "的回答用 \"Bitte!\" (不用谢！)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p5",
+      "german": "also Partikel",
+      "zh": "那，那么",
+      "sentenceDe": "also Partikel",
+      "sentenceZh": "那，那么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p6",
+      "german": "also",
+      "zh": "用于转换一个话题，或者对前面的话进行总结。",
+      "sentenceDe": "also",
+      "sentenceZh": "用于转换一个话题，或者对前面的话进行总结。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p7",
+      "german": "sechzehn = sechs + zehn",
+      "zh": "(去掉了 sechs 的词尾 s)",
+      "sentenceDe": "sechzehn = sechs + zehn",
+      "sentenceZh": "(去掉了 sechs 的词尾 s)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p8",
+      "german": "siebzehn = sieben + zehn",
+      "zh": "(去掉了 sieben 的词尾 en)",
+      "sentenceDe": "siebzehn = sieben + zehn",
+      "sentenceZh": "(去掉了 sieben 的词尾 en)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p9",
+      "german": "20 zwanzig",
+      "zh": "“2” 写作 zwan, 而不是 zwei。",
+      "sentenceDe": "20 zwanzig",
+      "sentenceZh": "“2” 写作 zwan, 而不是 zwei。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p10",
+      "german": "30 dreißig, \"",
+      "zh": "十\" 写作 ßig, 而不是 zig。",
+      "sentenceDe": "30 dreißig, \"",
+      "sentenceZh": "十\" 写作 ßig, 而不是 zig。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p11",
+      "german": "sechzig = sechs + zig",
+      "zh": "(去掉了 sechs 的词尾 s)",
+      "sentenceDe": "sechzig = sechs + zig",
+      "sentenceZh": "(去掉了 sechs 的词尾 s)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p12",
+      "german": "siebzig = sieben + zig",
+      "zh": "(去掉了 sieben 的词尾 en)",
+      "sentenceDe": "siebzig = sieben + zig",
+      "sentenceZh": "(去掉了 sieben 的词尾 en)",
+      "pos": "phrase"
+    }
+  ]
+}

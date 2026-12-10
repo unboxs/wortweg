@@ -1,0 +1,702 @@
+{
+  "lessonId": "a2-l20-1",
+  "unitId": "pd-a2-l20-1",
+  "items": [
+    {
+      "id": "pd-a2-l20-1-v1",
+      "german": "das Exil",
+      "zh": "流放，流亡",
+      "sentenceDe": "das Exil",
+      "sentenceZh": "流放，流亡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-1-v2",
+      "german": "die Generation",
+      "zh": "一代人，时代",
+      "sentenceDe": "die Generation",
+      "sentenceZh": "一代人，时代",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-1-v3",
+      "german": "der Babysitter",
+      "zh": "临时照看孩子的人",
+      "sentenceDe": "der Babysitter",
+      "sentenceZh": "临时照看孩子的人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-1-p1",
+      "german": "Mein Name ist Hilde Meier. Ich bin so alt wie das Saarland, denn eine eigenständige Region mit dem Namen Saarland gibt es erst seit 1920.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Name ist Hilde Meier. Ich bin so alt wie das Saarland, denn eine eigenständige Region mit dem Namen Saarland gibt es erst seit 1920.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p2",
+      "german": "so",
+      "zh": "+ 形容词 / 副词 (原级) + wie 和 … 一样 …",
+      "sentenceDe": "so",
+      "sentenceZh": "+ 形容词 / 副词 (原级) + wie 和 … 一样 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p3",
+      "german": "Heute ist das Wetter so schön wie gestern.",
+      "zh": "今天的天气和昨天一样好。",
+      "sentenceDe": "Heute ist das Wetter so schön wie gestern.",
+      "sentenceZh": "今天的天气和昨天一样好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p4",
+      "german": "Heute ist das Wetter schöner als gestern.",
+      "zh": "今天的天气比昨天好。",
+      "sentenceDe": "Heute ist das Wetter schöner als gestern.",
+      "sentenceZh": "今天的天气比昨天好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p5",
+      "german": "so schnell wie möglich",
+      "zh": "尽快地",
+      "sentenceDe": "so schnell wie möglich",
+      "sentenceZh": "尽快地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p6",
+      "german": "Meine Familie und ich, wir waren immer für ein selbstständiges Saarland, aber die meisten Saarländer wollten doch lieber zu Deutschland gehören.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meine Familie und ich, wir waren immer für ein selbstständiges Saarland, aber die meisten Saarländer wollten doch lieber zu Deutschland gehören.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p7",
+      "german": "selbstständig = eigenständig",
+      "zh": "独立的，自主的",
+      "sentenceDe": "selbstständig = eigenständig",
+      "sentenceZh": "独立的，自主的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p8",
+      "german": "für … sein",
+      "zh": "赞成，支持",
+      "sentenceDe": "für … sein",
+      "sentenceZh": "赞成，支持",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p9",
+      "german": "Mein Vater und meine Brüder waren politisch engagiert, und ich bin dann auch schon als junges Mädchen politisch aktiv gewesen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Vater und meine Brüder waren politisch engagiert, und ich bin dann auch schon als junges Mädchen politisch aktiv gewesen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p10",
+      "german": "engagiert",
+      "zh": "是 engagieren 的第二分词，表示热衷于。",
+      "sentenceDe": "engagiert",
+      "sentenceZh": "是 engagieren 的第二分词，表示热衷于。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p11",
+      "german": "engagieren: sich (für jn / etw. A) engagieren",
+      "zh": "(为 ...) 投身",
+      "sentenceDe": "engagieren: sich (für jn / etw. A) engagieren",
+      "sentenceZh": "(为 ...) 投身",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p12",
+      "german": "Sie engagierte sich sehr für die Rechte der Frauen.",
+      "zh": "她致力于争取妇女的权益。",
+      "sentenceDe": "Sie engagierte sich sehr für die Rechte der Frauen.",
+      "sentenceZh": "她致力于争取妇女的权益。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p13",
+      "german": "Einige Verwandte von mir mussten während es Krieges ins Exil nach Frankreich gehen und habe sich dort versteckt. Aber ich habe immer hier gelebt, auch in schwierigen Zeiten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Einige Verwandte von mir mussten während es Krieges ins Exil nach Frankreich gehen und habe sich dort versteckt. Aber ich habe immer hier gelebt, auch in schwierigen Zeiten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p14",
+      "german": "während des Krieges",
+      "zh": "在战争期间",
+      "sentenceDe": "während des Krieges",
+      "sentenceZh": "在战争期间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p15",
+      "german": "ins Exil gehen",
+      "zh": "去过流亡生活",
+      "sentenceDe": "ins Exil gehen",
+      "sentenceZh": "去过流亡生活",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p16",
+      "german": "im Exil leben",
+      "zh": "过流亡的生活",
+      "sentenceDe": "im Exil leben",
+      "sentenceZh": "过流亡的生活",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p17",
+      "german": "sich verstecken",
+      "zh": "藏起来，躲起来",
+      "sentenceDe": "sich verstecken",
+      "sentenceZh": "藏起来，躲起来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p18",
+      "german": "Heinz, mein Mann, ist leider schon vor einigen Jahren gestorben. Er fehlt mir manchmal sehr, deshalb freue ich mich umso mehr, wenn meine Tochter oder meine Enkel zu Besuch kommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Heinz, mein Mann, ist leider schon vor einigen Jahren gestorben. Er fehlt mir manchmal sehr, deshalb freue ich mich umso mehr, wenn meine Tochter oder meine Enkel zu Besuch kommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p19",
+      "german": "jd fehlt + jm",
+      "zh": "思念某人",
+      "sentenceDe": "jd fehlt + jm",
+      "sentenceZh": "思念某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p20",
+      "german": "umso mehr",
+      "zh": "更加 -> umso + 形容词比较级",
+      "sentenceDe": "umso mehr",
+      "sentenceZh": "更加 -> umso + 形容词比较级",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p21",
+      "german": "ich freue mich umso mehr, wenn …",
+      "zh": "当 … 的时候我就更加高兴。",
+      "sentenceDe": "ich freue mich umso mehr, wenn …",
+      "sentenceZh": "当 … 的时候我就更加高兴。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p22",
+      "german": "bei jm zu Besuch kommen/sein",
+      "zh": "拜访某人",
+      "sentenceDe": "bei jm zu Besuch kommen/sein",
+      "sentenceZh": "拜访某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p23",
+      "german": "Unsere Tante war gestern bei uns zu Besuch.",
+      "zh": "姑妈昨天在我家做客。",
+      "sentenceDe": "Unsere Tante war gestern bei uns zu Besuch.",
+      "sentenceZh": "姑妈昨天在我家做客。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p24",
+      "german": "Trotzdem sehe ich mich als Deutsche, denn meine Vorfahren sind, genau wie die meines Mannes, vor etwa 200 Jahren an die Wolga nach Russland ausgewandert und haben viele Generationen lang dort gelebt. Deshalb hat auch mein Mann einen deutschen Familiennamen, wir heißen Laubenstein.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Trotzdem sehe ich mich als Deutsche, denn meine Vorfahren sind, genau wie die meines Mannes, vor etwa 200 Jahren an die Wolga nach Russland ausgewandert und haben viele Generationen lang dort gelebt. Deshalb hat auch mein Mann einen deutschen Familiennamen, wir heißen Laubenstein.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p25",
+      "german": "die meines Mannes = die Vorfahren meines Mannes",
+      "zh": "我丈夫的祖先",
+      "sentenceDe": "die meines Mannes = die Vorfahren meines Mannes",
+      "sentenceZh": "我丈夫的祖先",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p26",
+      "german": "genau wie = so wie",
+      "zh": "（笔记短语）",
+      "sentenceDe": "genau wie = so wie",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p27",
+      "german": "nach",
+      "zh": "+ 地点 auswandern 迁移到某处，逃亡到某处",
+      "sentenceDe": "nach",
+      "sentenceZh": "+ 地点 auswandern 迁移到某处，逃亡到某处",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p28",
+      "german": "Unsere Eltern und Großeltern konnten noch Deutsch, aber unsere Generation und die jüngeren Leute sprechen nur noch Russisch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Unsere Eltern und Großeltern konnten noch Deutsch, aber unsere Generation und die jüngeren Leute sprechen nur noch Russisch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p29",
+      "german": "die jüngere Generation",
+      "zh": "更年轻的一代",
+      "sentenceDe": "die jüngere Generation",
+      "sentenceZh": "更年轻的一代",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p30",
+      "german": "die ältere Generation",
+      "zh": "老一辈的人",
+      "sentenceDe": "die ältere Generation",
+      "sentenceZh": "老一辈的人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p31",
+      "german": "Das kommt von der Kriegszeit, als die Russlanddeutschen von der Wolga nach Kasachstan und Sibirien gehen mussten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das kommt von der Kriegszeit, als die Russlanddeutschen von der Wolga nach Kasachstan und Sibirien gehen mussten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p32",
+      "german": "das",
+      "zh": "这里指代上一句出现的现象：父母和祖父会说德语，但是年轻一辈不会说德语。",
+      "sentenceDe": "das",
+      "sentenceZh": "这里指代上一句出现的现象：父母和祖父会说德语，但是年轻一辈不会说德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p33",
+      "german": "als",
+      "zh": "连词，当 … 时",
+      "sentenceDe": "als",
+      "sentenceZh": "连词，当 … 时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p34",
+      "german": "wenn",
+      "zh": "表示当 … 时，除了 als 适用的情况外，其他情况都用 wenn。",
+      "sentenceDe": "wenn",
+      "sentenceZh": "表示当 … 时，除了 als 适用的情况外，其他情况都用 wenn。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p35",
+      "german": "Als wir 1994 nach Deutschland ausgesiedelt sind, mussten wir also erst mal Deutschkurse besuchen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Als wir 1994 nach Deutschland ausgesiedelt sind, mussten wir also erst mal Deutschkurse besuchen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p36",
+      "german": "Kurs besuchen",
+      "zh": "上课",
+      "sentenceDe": "Kurs besuchen",
+      "sentenceZh": "上课",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p37",
+      "german": "Vorlesung besuchen",
+      "zh": "去听讲座",
+      "sentenceDe": "Vorlesung besuchen",
+      "sentenceZh": "去听讲座",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p38",
+      "german": "Unterricht besuchen",
+      "zh": "去上课",
+      "sentenceDe": "Unterricht besuchen",
+      "sentenceZh": "去上课",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p39",
+      "german": "Uni/Schule besuchen",
+      "zh": "念大学/小学",
+      "sentenceDe": "Uni/Schule besuchen",
+      "sentenceZh": "念大学/小学",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p40",
+      "german": "Überhaupt ist es nicht immer ganz einfach für uns hier. In Deutschland nennt man uns “Russen”, obwohl wir doch einen deutschen Pass haben!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Überhaupt ist es nicht immer ganz einfach für uns hier. In Deutschland nennt man uns “Russen”, obwohl wir doch einen deutschen Pass haben!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p41",
+      "german": "Sie nennt ihre Tochter Christa.",
+      "zh": "她给女儿取名 Christa。",
+      "sentenceDe": "Sie nennt ihre Tochter Christa.",
+      "sentenceZh": "她给女儿取名 Christa。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p42",
+      "german": "Sie nennen Klaus Störtebeker den König der Meere.",
+      "zh": "他们称呼 Klaus Störtebeker 为海洋之王。",
+      "sentenceDe": "Sie nennen Klaus Störtebeker den König der Meere.",
+      "sentenceZh": "他们称呼 Klaus Störtebeker 为海洋之王。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p43",
+      "german": "Und es ist sehr schwer Arbeit zu bekommen. Mein Mann arbeitet als Fahrer für einen Getränkehandel, aber ich und zwei von unseren drei Kindern sind arbeitslos.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Und es ist sehr schwer Arbeit zu bekommen. Mein Mann arbeitet als Fahrer für einen Getränkehandel, aber ich und zwei von unseren drei Kindern sind arbeitslos.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p44",
+      "german": "es ist schwer, etwas zu tun",
+      "zh": "做 … 很困难",
+      "sentenceDe": "es ist schwer, etwas zu tun",
+      "sentenceZh": "做 … 很困难",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p45",
+      "german": "Wir hoffen, dass es unseren Enkelkindern besser gehen wird.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir hoffen, dass es unseren Enkelkindern besser gehen wird.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p46",
+      "german": "etwas geht + irgendwie",
+      "zh": "某事进展如何",
+      "sentenceDe": "etwas geht + irgendwie",
+      "sentenceZh": "某事进展如何",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p47",
+      "german": "In der Firma geht es gut.",
+      "zh": "公司运作非常顺利。",
+      "sentenceDe": "In der Firma geht es gut.",
+      "sentenceZh": "公司运作非常顺利。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p48",
+      "german": "Es geht nich.",
+      "zh": "这不行。",
+      "sentenceDe": "Es geht nich.",
+      "sentenceZh": "这不行。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p49",
+      "german": "Jadranka kam in den Sommerferien oft in unser Dorf nach Kroatien, ja, und eines Tages haben wir uns verliebt und haben beschlossen, dass wir heiraten und dass ich nach Deutschland mitkomme.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jadranka kam in den Sommerferien oft in unser Dorf nach Kroatien, ja, und eines Tages haben wir uns verliebt und haben beschlossen, dass wir heiraten und dass ich nach Deutschland mitkomme.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p50",
+      "german": "Jadrankas Eltern haben ein Restaurant in Saarbrücken-Dudweiler, dort habe ich von Anfang an gearbeitet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jadrankas Eltern haben ein Restaurant in Saarbrücken-Dudweiler, dort habe ich von Anfang an gearbeitet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p51",
+      "german": "von Anfang an",
+      "zh": "从一开始",
+      "sentenceDe": "von Anfang an",
+      "sentenceZh": "从一开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p52",
+      "german": "von Morgen an",
+      "zh": "从早上开始",
+      "sentenceDe": "von Morgen an",
+      "sentenceZh": "从早上开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p53",
+      "german": "von der dritten Woche an",
+      "zh": "从第三个礼拜开始",
+      "sentenceDe": "von der dritten Woche an",
+      "sentenceZh": "从第三个礼拜开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p54",
+      "german": "Sie wollen bald aufhören und nach Kroatien zurückgehen, dann übernehmen meine Frau und ich das Restaurant.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie wollen bald aufhören und nach Kroatien zurückgehen, dann übernehmen meine Frau und ich das Restaurant.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p55",
+      "german": "auf/hören",
+      "zh": "停止",
+      "sentenceDe": "auf/hören",
+      "sentenceZh": "停止",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p56",
+      "german": "mit der Arbeit auf/hören",
+      "zh": "停止工作",
+      "sentenceDe": "mit der Arbeit auf/hören",
+      "sentenceZh": "停止工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p57",
+      "german": "Jadranka ist übrigens seit zwei Jahren Deutsche. Vielleicht möchte ich später mal auch einen deutschen Pass, mal sehen. Wenn ich in Deutschland bleibe, ist das für vieles einfacher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jadranka ist übrigens seit zwei Jahren Deutsche. Vielleicht möchte ich später mal auch einen deutschen Pass, mal sehen. Wenn ich in Deutschland bleibe, ist das für vieles einfacher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p58",
+      "german": "seit zwei Jahren",
+      "zh": "两年前",
+      "sentenceDe": "seit zwei Jahren",
+      "sentenceZh": "两年前",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p59",
+      "german": "mal sehen (口语)",
+      "zh": "走着瞧吧，看看事情怎么发展",
+      "sentenceDe": "mal sehen (口语)",
+      "sentenceZh": "走着瞧吧，看看事情怎么发展",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p60",
+      "german": "mal schauen, mal gucken",
+      "zh": "近义词",
+      "sentenceDe": "mal schauen, mal gucken",
+      "sentenceZh": "近义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p61",
+      "german": "Ich bin ein echter Saaländer, ich bin in Saarbrücken geboren und aufgewachsen. Hier wohne ich auch mit meiner Freundin Eva.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin ein echter Saaländer, ich bin in Saarbrücken geboren und aufgewachsen. Hier wohne ich auch mit meiner Freundin Eva.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p62",
+      "german": "ein echter Saaländer",
+      "zh": "真正的萨尔人",
+      "sentenceDe": "ein echter Saaländer",
+      "sentenceZh": "真正的萨尔人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p63",
+      "german": "Wir werden nächstes Jahr heiraten und wollen zusammen eine größere Wohnung oder vielleicht sogar ein Häuschen kaufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir werden nächstes Jahr heiraten und wollen zusammen eine größere Wohnung oder vielleicht sogar ein Häuschen kaufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p64",
+      "german": "werden",
+      "zh": "+ 动词原形 表示将来要做",
+      "sentenceDe": "werden",
+      "sentenceZh": "+ 动词原形 表示将来要做",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p65",
+      "german": "Wir würden gern ein bisschen außerhalb von Saarbrücken in einem kleineren Ort wohnen, zum Beispiel in Püttlingen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir würden gern ein bisschen außerhalb von Saarbrücken in einem kleineren Ort wohnen, zum Beispiel in Püttlingen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p66",
+      "german": "würden",
+      "zh": "+ 动词原形 表示愿望，未发生的事情",
+      "sentenceDe": "würden",
+      "sentenceZh": "+ 动词原形 表示愿望，未发生的事情",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p67",
+      "german": "außerhalb",
+      "zh": "在城外，在城郊",
+      "sentenceDe": "außerhalb",
+      "sentenceZh": "在城外，在城郊",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p68",
+      "german": "außerhalb der Kurszeiten",
+      "zh": "课程时间之外",
+      "sentenceDe": "außerhalb der Kurszeiten",
+      "sentenceZh": "课程时间之外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p69",
+      "german": "außerhalb Berlins",
+      "zh": "在柏林之外",
+      "sentenceDe": "außerhalb Berlins",
+      "sentenceZh": "在柏林之外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p70",
+      "german": "außerhalb des Hauses",
+      "zh": "在屋子，房子外面",
+      "sentenceDe": "außerhalb des Hauses",
+      "sentenceZh": "在屋子，房子外面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p71",
+      "german": "Dort leben auch meine Eltern, die würden sich natürlich freuen, wenn wir in ihrer Nähe wären, und außerdem könnten sie später auch mal babysitten. Dann hätte ich auch einen etwas kürzeren Weg zur Arbeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dort leben auch meine Eltern, die würden sich natürlich freuen, wenn wir in ihrer Nähe wären, und außerdem könnten sie später auch mal babysitten. Dann hätte ich auch einen etwas kürzeren Weg zur Arbeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p72",
+      "german": "babysitten",
+      "zh": "照看孩子",
+      "sentenceDe": "babysitten",
+      "sentenceZh": "照看孩子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p73",
+      "german": "Ich arbeite nämlich in Luxemburg und fahre jetzt schon jeen Tag eine Stunde hin und eine Stunde zurück. Mein Familienname Rivoir ist französisch, das gibt es im Saarland öfter, wir sind ja ganz in der Nähe von Frankreich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich arbeite nämlich in Luxemburg und fahre jetzt schon jeen Tag eine Stunde hin und eine Stunde zurück. Mein Familienname Rivoir ist französisch, das gibt es im Saarland öfter, wir sind ja ganz in der Nähe von Frankreich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p74",
+      "german": "in der Nähe von",
+      "zh": "靠近某地",
+      "sentenceDe": "in der Nähe von",
+      "sentenceZh": "靠近某地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p75",
+      "german": "Aber auch sonst gibt es in Deutschland französische Nachnamen; zum Beispiel sind im 18. Jahrhundert viele Hugenotten aus Frankreich nach Deutschland ausgewandert, weil es Religionskonflikte gegeben hat.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aber auch sonst gibt es in Deutschland französische Nachnamen; zum Beispiel sind im 18. Jahrhundert viele Hugenotten aus Frankreich nach Deutschland ausgewandert, weil es Religionskonflikte gegeben hat.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p76",
+      "german": "sonst",
+      "zh": "此外",
+      "sentenceDe": "sonst",
+      "sentenceZh": "此外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p77",
+      "german": "Ehrlich gesagt weiß ich aber nicht, wann der Name Rivoir in meine Familie gekommen ist, meine Verwandten sind jedenfalls alle Saarländer …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ehrlich gesagt weiß ich aber nicht, wann der Name Rivoir in meine Familie gekommen ist, meine Verwandten sind jedenfalls alle Saarländer …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p78",
+      "german": "Ehrlich gesagt",
+      "zh": "老实讲，说实话",
+      "sentenceDe": "Ehrlich gesagt",
+      "sentenceZh": "老实讲，说实话",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p79",
+      "german": "Wissen Sie denn?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wissen Sie denn?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p80",
+      "german": "Wann fangen die Ferien an?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wann fangen die Ferien an?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p81",
+      "german": "wenn",
+      "zh": "引导条件从句：表示在某种条件下发生某事。",
+      "sentenceDe": "wenn",
+      "sentenceZh": "引导条件从句：表示在某种条件下发生某事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p82",
+      "german": "Du verdienst Geld, wenn du fleißig arbeitest.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Du verdienst Geld, wenn du fleißig arbeitest.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p83",
+      "german": "Wenn er einen deutschen Pass hätte, könnte er natürlich auch wählen.",
+      "zh": "如果他拥有德国护照 (德国国籍)，他自然就可以参加选举。",
+      "sentenceDe": "Wenn er einen deutschen Pass hätte, könnte er natürlich auch wählen.",
+      "sentenceZh": "如果他拥有德国护照 (德国国籍)，他自然就可以参加选举。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-1-p84",
+      "german": "Wenn er als Flüchtling hier leben würde, könnte er nicht arbeiten.",
+      "zh": "如果他作为难民在这里生活的话，他就不能工作。",
+      "sentenceDe": "Wenn er als Flüchtling hier leben würde, könnte er nicht arbeiten.",
+      "sentenceZh": "如果他作为难民在这里生活的话，他就不能工作。",
+      "pos": "phrase"
+    }
+  ]
+}

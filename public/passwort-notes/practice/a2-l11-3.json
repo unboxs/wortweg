@@ -1,0 +1,830 @@
+{
+  "lessonId": "a2-l11-3",
+  "unitId": "pd-a2-l11-3",
+  "items": [
+    {
+      "id": "pd-a2-l11-3-v1",
+      "german": "die Herausforderung",
+      "zh": "挑战",
+      "sentenceDe": "die Herausforderung",
+      "sentenceZh": "挑战",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v2",
+      "german": "das Maß",
+      "zh": "程度",
+      "sentenceDe": "das Maß",
+      "sentenceZh": "程度",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v3",
+      "german": "die Wissenschaft",
+      "zh": "科学",
+      "sentenceDe": "die Wissenschaft",
+      "sentenceZh": "科学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v4",
+      "german": "fördern",
+      "zh": "促进",
+      "sentenceDe": "fördern",
+      "sentenceZh": "促进",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l11-3-v5",
+      "german": "die Freundschaft",
+      "zh": "促进友谊",
+      "sentenceDe": "die Freundschaft",
+      "sentenceZh": "促进友谊",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v6",
+      "german": "das Gymnasium",
+      "zh": "文理中学",
+      "sentenceDe": "das Gymnasium",
+      "sentenceZh": "文理中学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v7",
+      "german": "das Abitur",
+      "zh": "文理中学毕业考试",
+      "sentenceDe": "das Abitur",
+      "sentenceZh": "文理中学毕业考试",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v8",
+      "german": "die Realschule",
+      "zh": "实科中学，中级中学",
+      "sentenceDe": "die Realschule",
+      "sentenceZh": "实科中学，中级中学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v9",
+      "german": "die Hauptschule",
+      "zh": "(五至九年级的) 普通中学，初级中学",
+      "sentenceDe": "die Hauptschule",
+      "sentenceZh": "(五至九年级的) 普通中学，初级中学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v10",
+      "german": "die Gesamtschule",
+      "zh": "综合型学校",
+      "sentenceDe": "die Gesamtschule",
+      "sentenceZh": "综合型学校",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v11",
+      "german": "beenden",
+      "zh": "结束",
+      "sentenceDe": "beenden",
+      "sentenceZh": "结束",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l11-3-v12",
+      "german": "das Ende",
+      "zh": "结束",
+      "sentenceDe": "das Ende",
+      "sentenceZh": "结束",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v13",
+      "german": "der Schwerpunkt",
+      "zh": "重点",
+      "sentenceDe": "der Schwerpunkt",
+      "sentenceZh": "重点",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v14",
+      "german": "wenn",
+      "zh": "当...时",
+      "sentenceDe": "wenn",
+      "sentenceZh": "当...时",
+      "pos": "konj"
+    },
+    {
+      "id": "pd-a2-l11-3-v15",
+      "german": "allerdings",
+      "zh": "可是，不过",
+      "sentenceDe": "allerdings",
+      "sentenceZh": "可是，不过",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a2-l11-3-v16",
+      "german": "die Kenntnisse",
+      "zh": "知识",
+      "sentenceDe": "die Kenntnisse",
+      "sentenceZh": "知识",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v17",
+      "german": "das Kursort",
+      "zh": "学习班所在地",
+      "sentenceDe": "das Kursort",
+      "sentenceZh": "学习班所在地",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-p1",
+      "german": "Herausforderung für…",
+      "zh": "对...的挑战",
+      "sentenceDe": "Herausforderung für…",
+      "sentenceZh": "对...的挑战",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p2",
+      "german": "Maß",
+      "zh": "后面加 e 是一种语言习惯。",
+      "sentenceDe": "Maß",
+      "sentenceZh": "后面加 e 是一种语言习惯。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p3",
+      "german": "Jura (Studienfach)",
+      "zh": "法律 An der Universität kann man Jura studieren. 在大学里我们可以学习法律这门学科。",
+      "sentenceDe": "Jura (Studienfach)",
+      "sentenceZh": "法律 An der Universität kann man Jura studieren. 在大学里我们可以学习法律这门学科。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p4",
+      "german": "studieren",
+      "zh": "在大学学习",
+      "sentenceDe": "studieren",
+      "sentenceZh": "在大学学习",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p5",
+      "german": "lernen",
+      "zh": "在中小学学习",
+      "sentenceDe": "lernen",
+      "sentenceZh": "在中小学学习",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p6",
+      "german": "Wirtschaftswissenschaften",
+      "zh": "经济学",
+      "sentenceDe": "Wirtschaftswissenschaften",
+      "sentenceZh": "经济学",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p7",
+      "german": "den Appetit fördern",
+      "zh": "促进胃口",
+      "sentenceDe": "den Appetit fördern",
+      "sentenceZh": "促进胃口",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p8",
+      "german": "an dem Gymnasium = am Gymnasium",
+      "zh": "（笔记短语）",
+      "sentenceDe": "an dem Gymnasium = am Gymnasium",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p9",
+      "german": "mir",
+      "zh": "是第三格宾语，ein Studium 是直接宾语，也就是第四格宾语。",
+      "sentenceDe": "mir",
+      "sentenceZh": "是第三格宾语，ein Studium 是直接宾语，也就是第四格宾语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p10",
+      "german": "enden",
+      "zh": "为不及物动词",
+      "sentenceDe": "enden",
+      "sentenceZh": "为不及物动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p11",
+      "german": "Mein Studium geht längst zu Ende.",
+      "zh": "我的大学学习很早就结束了。",
+      "sentenceDe": "Mein Studium geht längst zu Ende.",
+      "sentenceZh": "我的大学学习很早就结束了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p12",
+      "german": "begeistert (sein)",
+      "zh": "振奋高兴的 Ich bin begeistert über das gute Angebot der Uni. 我对大学提供的这个机会非常的高兴。",
+      "sentenceDe": "begeistert (sein)",
+      "sentenceZh": "振奋高兴的 Ich bin begeistert über das gute Angebot der Uni. 我对大学提供的这个机会非常的高兴。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p13",
+      "german": "Ich bin begeistert darüber, dass das Angebot der Uni so gut ist.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin begeistert darüber, dass das Angebot der Uni so gut ist.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p14",
+      "german": "zu",
+      "zh": "+ 目的",
+      "sentenceDe": "zu",
+      "sentenceZh": "+ 目的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p15",
+      "german": "den Schwerpunkt auf… legen",
+      "zh": "把重点放在...上",
+      "sentenceDe": "den Schwerpunkt auf… legen",
+      "sentenceZh": "把重点放在...上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p16",
+      "german": "Wenn wir in Deutschland Urlaub machen, hilft uns die Sprache.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn wir in Deutschland Urlaub machen, hilft uns die Sprache.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p17",
+      "german": "etwas",
+      "zh": "是句子的主语。",
+      "sentenceDe": "etwas",
+      "sentenceZh": "是句子的主语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p18",
+      "german": "helfen + D + bei + D",
+      "zh": "在某方面帮助某人",
+      "sentenceDe": "helfen + D + bei + D",
+      "sentenceZh": "在某方面帮助某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-v18",
+      "german": "die Geschichte",
+      "zh": "历史，故事",
+      "sentenceDe": "die Geschichte",
+      "sentenceZh": "历史，故事",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v19",
+      "german": "die Orientierung",
+      "zh": "方向，定位",
+      "sentenceDe": "die Orientierung",
+      "sentenceZh": "方向，定位",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v20",
+      "german": "das Volk",
+      "zh": "民众，民族",
+      "sentenceDe": "das Volk",
+      "sentenceZh": "民众，民族",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v21",
+      "german": "die Begegung",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Begegung",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v22",
+      "german": "die Fakultät",
+      "zh": "大学学科，院系",
+      "sentenceDe": "die Fakultät",
+      "sentenceZh": "大学学科，院系",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v23",
+      "german": "die Universität",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Universität",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v24",
+      "german": "die Fachhochschule",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Fachhochschule",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v25",
+      "german": "das Fach",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Fach",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v26",
+      "german": "das Studienfach",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Studienfach",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v27",
+      "german": "das Studium",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Studium",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v28",
+      "german": "das Semester",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Semester",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v29",
+      "german": "der Professor",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Professor",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v30",
+      "german": "die Professorin",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Professorin",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v31",
+      "german": "der Austausch-Student",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Austausch-Student",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v32",
+      "german": "die Studienberatung",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Studienberatung",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v33",
+      "german": "das Stipendium",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Stipendium",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v34",
+      "german": "die Dimension",
+      "zh": "维度，规模，重要性",
+      "sentenceDe": "die Dimension",
+      "sentenceZh": "维度，规模，重要性",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v35",
+      "german": "die Sensibilität",
+      "zh": ") 敏感性",
+      "sentenceDe": "die Sensibilität",
+      "sentenceZh": ") 敏感性",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v36",
+      "german": "sensibel",
+      "zh": "敏感的",
+      "sentenceDe": "sensibel",
+      "sentenceZh": "敏感的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l11-3-v37",
+      "german": "die Denkweise",
+      "zh": "思维方式",
+      "sentenceDe": "die Denkweise",
+      "sentenceZh": "思维方式",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-v38",
+      "german": "die Weise",
+      "zh": "方式",
+      "sentenceDe": "die Weise",
+      "sentenceZh": "方式",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-3-p19",
+      "german": "Die Universität Viadrina in Frankfurt an der Oder hat eine lange Geschichte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Universität Viadrina in Frankfurt an der Oder hat eine lange Geschichte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p20",
+      "german": "Geschichte haben",
+      "zh": "有...的历史 China hat eine lange Geschichte. 中国有着悠久的历史。",
+      "sentenceDe": "Geschichte haben",
+      "sentenceZh": "有...的历史 China hat eine lange Geschichte. 中国有着悠久的历史。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p21",
+      "german": "Das ist doch eine spannende Geschichte.",
+      "zh": "这是一个非常紧张有趣的故事。",
+      "sentenceDe": "Das ist doch eine spannende Geschichte.",
+      "sentenceZh": "这是一个非常紧张有趣的故事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p22",
+      "german": "Damit stellt sie sich in besonderem Maße den Herausforderungen Europas und schlägt eine Brücke zwischen Ost- und Westeuropa.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Damit stellt sie sich in besonderem Maße den Herausforderungen Europas und schlägt eine Brücke zwischen Ost- und Westeuropa.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p23",
+      "german": "vt.",
+      "zh": "直放 (stellen + 方向补足语) / 提出",
+      "sentenceDe": "vt.",
+      "sentenceZh": "直放 (stellen + 方向补足语) / 提出",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p24",
+      "german": "Wohin sollen wir die Möbel stellen? / Stell dich dorthin! / Der Professor stellt uns eine Frage.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wohin sollen wir die Möbel stellen? / Stell dich dorthin! / Der Professor stellt uns eine Frage.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p25",
+      "german": "refl.",
+      "zh": "接待，迎战",
+      "sentenceDe": "refl.",
+      "sentenceZh": "接待，迎战",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p26",
+      "german": "Die Universität stellt sich in besonderem Maße den Herausforderungen Europas. / die Herausforderungen",
+      "zh": "> 第三格 den Herausforderungen / Europa + s -> 第二格",
+      "sentenceDe": "Die Universität stellt sich in besonderem Maße den Herausforderungen Europas. / die Herausforderungen",
+      "sentenceZh": "> 第三格 den Herausforderungen / Europa + s -> 第二格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p27",
+      "german": "eine Brücke schlagen",
+      "zh": "建起一座桥梁",
+      "sentenceDe": "eine Brücke schlagen",
+      "sentenceZh": "建起一座桥梁",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p28",
+      "german": "Eine internationale Orientierung und Verständigung zwischen den Völkern und den Kulturen sind Ziele der Europa-Universität.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Eine internationale Orientierung und Verständigung zwischen den Völkern und den Kulturen sind Ziele der Europa-Universität.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p29",
+      "german": "Eine internationale Orientierung ist an der Europa-Universität wichtig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Eine internationale Orientierung ist an der Europa-Universität wichtig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p30",
+      "german": "eine internationale Orientierung",
+      "zh": "国际化的方向",
+      "sentenceDe": "eine internationale Orientierung",
+      "sentenceZh": "国际化的方向",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p31",
+      "german": "zwischen",
+      "zh": "+ 第三格，第三格：复数名词定冠词 die -> den，复数名词词尾加 n",
+      "sentenceDe": "zwischen",
+      "sentenceZh": "+ 第三格，第三格：复数名词定冠词 die -> den，复数名词词尾加 n",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p32",
+      "german": "Schon jetzt ist die Hochschule eine Begegnungsuniversität für junge Menschen aus allen Teilen der Welt geworden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Schon jetzt ist die Hochschule eine Begegnungsuniversität für junge Menschen aus allen Teilen der Welt geworden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p33",
+      "german": "begegnen vi.",
+      "zh": "遇到 (不及物动词 + 第三格)",
+      "sentenceDe": "begegnen vi.",
+      "sentenceZh": "遇到 (不及物动词 + 第三格)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p34",
+      "german": "Andreas begegnet ihr zufällig. Andreas",
+      "zh": "偶然碰到了她。",
+      "sentenceDe": "Andreas begegnet ihr zufällig. Andreas",
+      "sentenceZh": "偶然碰到了她。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p35",
+      "german": "Wir begegnen uns in dem Wunsch, ihm zu helfen.",
+      "zh": "我们俩都愿意帮助他。",
+      "sentenceDe": "Wir begegnen uns in dem Wunsch, ihm zu helfen.",
+      "sentenceZh": "我们俩都愿意帮助他。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p36",
+      "german": "die Begegnungsuniversität",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die Begegnungsuniversität",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p37",
+      "german": "aus allen Teilen der Welt = weltweit",
+      "zh": "来自世界各地",
+      "sentenceDe": "aus allen Teilen der Welt = weltweit",
+      "sentenceZh": "来自世界各地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p38",
+      "german": "Ihre Studenten und Mitarbeiter studieren und leben in Frankfurt (Oder) und Slubice; sie kommen aus mehr als 40 Ländern und ein Drittel von ihnen sind Polen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ihre Studenten und Mitarbeiter studieren und leben in Frankfurt (Oder) und Slubice; sie kommen aus mehr als 40 Ländern und ein Drittel von ihnen sind Polen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p39",
+      "german": "mehr als = über",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mehr als = über",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p40",
+      "german": "m. Pole, -n",
+      "zh": "波兰人",
+      "sentenceDe": "m. Pole, -n",
+      "sentenceZh": "波兰人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p41",
+      "german": "polnisch adj.",
+      "zh": "波兰的",
+      "sentenceDe": "polnisch adj.",
+      "sentenceZh": "波兰的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p42",
+      "german": "In den Fakultäten an der Viadrina - Jura, Wirtschaftswissenschaften und Kulturwissenschaften - nehmem deshalb europäische und internationale Aspekte von Recht, Wirtschaft und Kultur eine besondere Rolle ein.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In den Fakultäten an der Viadrina - Jura, Wirtschaftswissenschaften und Kulturwissenschaften - nehmem deshalb europäische und internationale Aspekte von Recht, Wirtschaft und Kultur eine besondere Rolle ein.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p43",
+      "german": "ein/nehmen vt.",
+      "zh": "占据，收入",
+      "sentenceDe": "ein/nehmen vt.",
+      "sentenceZh": "占据，收入",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p44",
+      "german": "eine wichtige Rolle ein/nehmen (spielen)",
+      "zh": "占据重要地位，起重要作用",
+      "sentenceDe": "eine wichtige Rolle ein/nehmen (spielen)",
+      "sentenceZh": "占据重要地位，起重要作用",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p45",
+      "german": "Ich studiere an der medizinischen Fakultät.",
+      "zh": "我在医学院学习。",
+      "sentenceDe": "Ich studiere an der medizinischen Fakultät.",
+      "sentenceZh": "我在医学院学习。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p46",
+      "german": "Aspekt, -e",
+      "zh": "方面",
+      "sentenceDe": "Aspekt, -e",
+      "sentenceZh": "方面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p47",
+      "german": "Der internationale Aspekt ist in besonderem Maße wichtig.",
+      "zh": "国际化方面特别重要。",
+      "sentenceDe": "Der internationale Aspekt ist in besonderem Maße wichtig.",
+      "sentenceZh": "国际化方面特别重要。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p48",
+      "german": "Technische, medizinische, pädagogische Hochschulen",
+      "zh": "理工科大学，医科大学，师范大学",
+      "sentenceDe": "Technische, medizinische, pädagogische Hochschulen",
+      "sentenceZh": "理工科大学，医科大学，师范大学",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p49",
+      "german": "Berufsleben, Ausbildung",
+      "zh": "职业教育 / Praktikum 实习 / Praxisorientiert 以实践为目标",
+      "sentenceDe": "Berufsleben, Ausbildung",
+      "sentenceZh": "职业教育 / Praktikum 实习 / Praxisorientiert 以实践为目标",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p50",
+      "german": "Seit die Grenzen in Europa durchlässiger werden, hat auch das Lernen von Sprachen eine völlig neue Dimension erhalten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Seit die Grenzen in Europa durchlässiger werden, hat auch das Lernen von Sprachen eine völlig neue Dimension erhalten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p51",
+      "german": "1 Präp. (+Dativ)",
+      "zh": "从...以来 (一般加一段时间)",
+      "sentenceDe": "1 Präp. (+Dativ)",
+      "sentenceZh": "从...以来 (一般加一段时间)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p52",
+      "german": "Ich arbeite seit einem Monat bei dieser Zeitung.",
+      "zh": "一个月以来我一直在这家报社工作。",
+      "sentenceDe": "Ich arbeite seit einem Monat bei dieser Zeitung.",
+      "sentenceZh": "一个月以来我一直在这家报社工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p53",
+      "german": "Er ist schon seit langem arbeitslos.",
+      "zh": "他已经失业很久了。",
+      "sentenceDe": "Er ist schon seit langem arbeitslos.",
+      "sentenceZh": "他已经失业很久了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p54",
+      "german": "2 Kong. (= seitdem)",
+      "zh": "从...以来",
+      "sentenceDe": "2 Kong. (= seitdem)",
+      "sentenceZh": "从...以来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p55",
+      "german": "Er fährt kein Auto mehr, seit er den Unfall hatte. / Seitdem er den Unfall hatte, fährt er kein Auto mehr.",
+      "zh": "自从他发生交通事故以后，他就不开车了。",
+      "sentenceDe": "Er fährt kein Auto mehr, seit er den Unfall hatte. / Seitdem er den Unfall hatte, fährt er kein Auto mehr.",
+      "sentenceZh": "自从他发生交通事故以后，他就不开车了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p56",
+      "german": "Sprachunterricht hat verschiedene Dimensionen.",
+      "zh": "语言课程有很多不同的重要性。",
+      "sentenceDe": "Sprachunterricht hat verschiedene Dimensionen.",
+      "sentenceZh": "语言课程有很多不同的重要性。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p57",
+      "german": "Neben Sprachkenntnissen ist Sensibilität für andere Kulturen und Denkweisen gefragt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Neben Sprachkenntnissen ist Sensibilität für andere Kulturen und Denkweisen gefragt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p58",
+      "german": "auf diese Weise",
+      "zh": "以这种方式",
+      "sentenceDe": "auf diese Weise",
+      "sentenceZh": "以这种方式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p59",
+      "german": "Gefällt deiner Freundin das Bild?",
+      "zh": "你的女朋友喜欢这幅画儿吗？",
+      "sentenceDe": "Gefällt deiner Freundin das Bild?",
+      "sentenceZh": "你的女朋友喜欢这幅画儿吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p60",
+      "german": "Die Großstadtatmosphäre fehlt mir in Frankfurt (Oder).",
+      "zh": "我觉得法兰克福缺少大城市的氛围。",
+      "sentenceDe": "Die Großstadtatmosphäre fehlt mir in Frankfurt (Oder).",
+      "sentenceZh": "我觉得法兰克福缺少大城市的氛围。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p61",
+      "german": "Das Essen schmeckt meinen Eltern gut.",
+      "zh": "我的父母觉得这道菜好吃。",
+      "sentenceDe": "Das Essen schmeckt meinen Eltern gut.",
+      "sentenceZh": "我的父母觉得这道菜好吃。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p62",
+      "german": "Wir gratulieren ihm zum neuen Jahr.",
+      "zh": "我们祝他新年快乐。",
+      "sentenceDe": "Wir gratulieren ihm zum neuen Jahr.",
+      "sentenceZh": "我们祝他新年快乐。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p63",
+      "german": "Ich glaube dir kein Wort.",
+      "zh": "我不相信你的话。",
+      "sentenceDe": "Ich glaube dir kein Wort.",
+      "sentenceZh": "我不相信你的话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p64",
+      "german": "Kannst du mir etwas von Peter erzählen?",
+      "zh": "你能告诉我一些有关 Peter 的事情吗？",
+      "sentenceDe": "Kannst du mir etwas von Peter erzählen?",
+      "sentenceZh": "你能告诉我一些有关 Peter 的事情吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-3-p65",
+      "german": "Die Lehrerin hilft den Schülern.",
+      "zh": "老师帮助学生。",
+      "sentenceDe": "Die Lehrerin hilft den Schülern.",
+      "sentenceZh": "老师帮助学生。",
+      "pos": "phrase"
+    }
+  ]
+}

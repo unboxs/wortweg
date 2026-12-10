@@ -1,0 +1,571 @@
+{
+  "id": "a1-l3-8",
+  "level": "A1",
+  "lektion": 3,
+  "teil": 8,
+  "title": "Lektion 3-8 Im Deutschkurs",
+  "topic": "Im Deutschkurs",
+  "excerpt": "物主代词：我们的，你们的，他们的",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 3"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 3"
+  ],
+  "date": "2013-07-21",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%203/2013/07/21/lektion-3-8.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l3-8-s01",
+      "order": 1,
+      "heading": "重点回顾",
+      "level": "h2",
+      "heading_path": [
+        "重点回顾"
+      ],
+      "kind": "other",
+      "body_text": "物主代词根据名词的词性进行相应的变化；阳性，中性名词前物主代词不变；阴性名词或复数名词前物主代词需要变化，加词尾 -e。\n例：\n- mein Vater -> der Vater 阳性名词 -> 不变\n- mein Kind -> das Kind 中性名词 -> 不变\n- meine Mutter -> die Mutter 阴性名词 -> 加词尾 e\n- meine Kinder -> die Kinder 复数名词 -> 加词尾 e",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "物主代词根据名词的词性进行相应的变化；阳性，中性名词前物主代词不变；阴性名词或复数名词前物主代词需要变化，加词尾 -e。"
+        },
+        {
+          "type": "paragraph",
+          "text": "例："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "mein Vater -> der Vater 阳性名词 -> 不变",
+              "children": []
+            },
+            {
+              "text": "mein Kind -> das Kind 中性名词 -> 不变",
+              "children": []
+            },
+            {
+              "text": "meine Mutter -> die Mutter 阴性名词 -> 加词尾 e",
+              "children": []
+            },
+            {
+              "text": "meine Kinder -> die Kinder 复数名词 -> 加词尾 e",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-8-s02",
+      "order": 2,
+      "heading": "物主代词：我们的，你们的，他们的 Possessivartikel: unser, euer, ihr",
+      "level": "h2",
+      "heading_path": [
+        "物主代词：我们的，你们的，他们的 Possessivartikel: unser, euer, ihr"
+      ],
+      "kind": "mixed",
+      "body_text": "复数人称 | m | n | f | Pl.\nwir | unser Hund | unser Lied | unsere Katze | unsere Eltern\nihr | euer Hund | euer Lied | eure Katze | eure Eltern\nsie (Pl.) | ihr Hund | ihr Lied | ihre Katze | ihre Eltern\n[note] euer 属于特殊的物主代词，当它需要词尾变化时，需将中间的 e 去掉。euer -> eure\n | m | n | f | Pl.\nich | mein Hund | mein Lied | meine Familie | meine Eltern\ndu | dein Hund | dein Lied | deine Familie | deine Eltern\ner/es | sein Hund | sein Lied | seine Familie | seine Eltern\nsie (Sg.) / sie (Pl.) | ihr Hund | ihr Lied | ihre Familie | ihre Eltern\nSie | Ihr Hund | Ihr Lied | Ihre Familie | Ihre Eltern\nwir | unser Hund | unser Lied | unsere Familie | unsere Eltern\nihr | euer Hund | euer Lied | eure Familie | eure Eltern\n[note] - 当物主代词后跟阳/中性名词时，不需要变化；后跟阴性/复数名词时，需要加词尾 e\n[note] - ihr 既可表示物主代词 \"她的，他们的\"，又是人称代词 \"你们\"\n[note] - eure 加词尾时需去掉中间字母 e, euer -> eure",
+      "notes_zh": "euer 属于特殊的物主代词，当它需要词尾变化时，需将中间的 e 去掉。euer -> eure\n当物主代词后跟阳/中性名词时，不需要变化；后跟阴性/复数名词时，需要加词尾 e\nihr 既可表示物主代词 \"她的，他们的\"，又是人称代词 \"你们\"\neure 加词尾时需去掉中间字母 e, euer -> eure",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "复数人称",
+              "m",
+              "n",
+              "f",
+              "Pl."
+            ],
+            [
+              "wir",
+              "unser Hund",
+              "unser Lied",
+              "unsere Katze",
+              "unsere Eltern"
+            ],
+            [
+              "ihr",
+              "euer Hund",
+              "euer Lied",
+              "eure Katze",
+              "eure Eltern"
+            ],
+            [
+              "sie (Pl.)",
+              "ihr Hund",
+              "ihr Lied",
+              "ihre Katze",
+              "ihre Eltern"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "m",
+              "n",
+              "f",
+              "Pl."
+            ],
+            [
+              "ich",
+              "mein Hund",
+              "mein Lied",
+              "meine Familie",
+              "meine Eltern"
+            ],
+            [
+              "du",
+              "dein Hund",
+              "dein Lied",
+              "deine Familie",
+              "deine Eltern"
+            ],
+            [
+              "er/es",
+              "sein Hund",
+              "sein Lied",
+              "seine Familie",
+              "seine Eltern"
+            ],
+            [
+              "sie (Sg.) / sie (Pl.)",
+              "ihr Hund",
+              "ihr Lied",
+              "ihre Familie",
+              "ihre Eltern"
+            ],
+            [
+              "Sie",
+              "Ihr Hund",
+              "Ihr Lied",
+              "Ihre Familie",
+              "Ihre Eltern"
+            ],
+            [
+              "wir",
+              "unser Hund",
+              "unser Lied",
+              "unsere Familie",
+              "unsere Eltern"
+            ],
+            [
+              "ihr",
+              "euer Hund",
+              "euer Lied",
+              "eure Familie",
+              "eure Eltern"
+            ]
+          ],
+          "n_rows": 8,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "复数人称",
+                "m",
+                "n",
+                "f",
+                "Pl."
+              ],
+              [
+                "wir",
+                "unser Hund",
+                "unser Lied",
+                "unsere Katze",
+                "unsere Eltern"
+              ],
+              [
+                "ihr",
+                "euer Hund",
+                "euer Lied",
+                "eure Katze",
+                "eure Eltern"
+              ],
+              [
+                "sie (Pl.)",
+                "ihr Hund",
+                "ihr Lied",
+                "ihre Katze",
+                "ihre Eltern"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "euer 属于特殊的物主代词，当它需要词尾变化时，需将中间的 e 去掉。euer -> eure"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "m",
+                "n",
+                "f",
+                "Pl."
+              ],
+              [
+                "ich",
+                "mein Hund",
+                "mein Lied",
+                "meine Familie",
+                "meine Eltern"
+              ],
+              [
+                "du",
+                "dein Hund",
+                "dein Lied",
+                "deine Familie",
+                "deine Eltern"
+              ],
+              [
+                "er/es",
+                "sein Hund",
+                "sein Lied",
+                "seine Familie",
+                "seine Eltern"
+              ],
+              [
+                "sie (Sg.) / sie (Pl.)",
+                "ihr Hund",
+                "ihr Lied",
+                "ihre Familie",
+                "ihre Eltern"
+              ],
+              [
+                "Sie",
+                "Ihr Hund",
+                "Ihr Lied",
+                "Ihre Familie",
+                "Ihre Eltern"
+              ],
+              [
+                "wir",
+                "unser Hund",
+                "unser Lied",
+                "unsere Familie",
+                "unsere Eltern"
+              ],
+              [
+                "ihr",
+                "euer Hund",
+                "euer Lied",
+                "eure Familie",
+                "eure Eltern"
+              ]
+            ],
+            "n_rows": 8,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "当物主代词后跟阳/中性名词时，不需要变化；后跟阴性/复数名词时，需要加词尾 e",
+                  "children": []
+                },
+                {
+                  "text": "ihr 既可表示物主代词 \"她的，他们的\"，又是人称代词 \"你们\"",
+                  "children": []
+                },
+                {
+                  "text": "eure 加词尾时需去掉中间字母 e, euer -> eure",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "sie (Pl.)",
+          "kind": "sentence"
+        },
+        {
+          "de": "euer",
+          "zh": "属于特殊的物主代词，当它需要词尾变化时，需将中间的 e 去掉。euer -> eure",
+          "kind": "word"
+        },
+        {
+          "de": "m n f Pl.",
+          "kind": "sentence"
+        },
+        {
+          "de": "sie (Sg.) / sie (Pl.)",
+          "kind": "sentence"
+        },
+        {
+          "de": "ihr",
+          "zh": "既可表示物主代词 \"她的，他们的\"，又是人称代词 \"你们\"",
+          "kind": "word"
+        },
+        {
+          "de": "eure",
+          "zh": "加词尾时需去掉中间字母 e, euer -> eure",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-8-s03",
+      "order": 3,
+      "heading": "Der Kalendar 日程表",
+      "level": "h2",
+      "heading_path": [
+        "Der Kalendar 日程表"
+      ],
+      "kind": "mixed",
+      "body_text": "Welcher Tag ist heute? | 今天星期几？\nHeute ist Montag. | 今天星期一\nHeute ist Dienstag. | 今天星期二\nHeute ist Mittwoch. | 今天星期三\nHeute ist Donnerstag. | 今天星期四\nHeute ist Freitag. | 今天星期五\nHeute ist Samstag. | 今天星期六\nHeute ist Sonntag. | 今天星期日",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Welcher Tag ist heute?",
+              "今天星期几？"
+            ],
+            [
+              "Heute ist Montag.",
+              "今天星期一"
+            ],
+            [
+              "Heute ist Dienstag.",
+              "今天星期二"
+            ],
+            [
+              "Heute ist Mittwoch.",
+              "今天星期三"
+            ],
+            [
+              "Heute ist Donnerstag.",
+              "今天星期四"
+            ],
+            [
+              "Heute ist Freitag.",
+              "今天星期五"
+            ],
+            [
+              "Heute ist Samstag.",
+              "今天星期六"
+            ],
+            [
+              "Heute ist Sonntag.",
+              "今天星期日"
+            ]
+          ],
+          "n_rows": 8,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Welcher Tag ist heute?",
+                "今天星期几？"
+              ],
+              [
+                "Heute ist Montag.",
+                "今天星期一"
+              ],
+              [
+                "Heute ist Dienstag.",
+                "今天星期二"
+              ],
+              [
+                "Heute ist Mittwoch.",
+                "今天星期三"
+              ],
+              [
+                "Heute ist Donnerstag.",
+                "今天星期四"
+              ],
+              [
+                "Heute ist Freitag.",
+                "今天星期五"
+              ],
+              [
+                "Heute ist Samstag.",
+                "今天星期六"
+              ],
+              [
+                "Heute ist Sonntag.",
+                "今天星期日"
+              ]
+            ],
+            "n_rows": 8,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Welcher Tag ist heute?",
+          "zh": "今天星期几？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Heute ist Montag.",
+          "zh": "今天星期一",
+          "kind": "sentence"
+        },
+        {
+          "de": "Heute ist Dienstag.",
+          "zh": "今天星期二",
+          "kind": "sentence"
+        },
+        {
+          "de": "Heute ist Mittwoch.",
+          "zh": "今天星期三",
+          "kind": "sentence"
+        },
+        {
+          "de": "Heute ist Donnerstag.",
+          "zh": "今天星期四",
+          "kind": "sentence"
+        },
+        {
+          "de": "Heute ist Freitag.",
+          "zh": "今天星期五",
+          "kind": "sentence"
+        },
+        {
+          "de": "Heute ist Samstag.",
+          "zh": "今天星期六",
+          "kind": "sentence"
+        },
+        {
+          "de": "Heute ist Sonntag.",
+          "zh": "今天星期日",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-8-s04",
+      "order": 4,
+      "heading": "常用句型",
+      "level": "h2",
+      "heading_path": [
+        "常用句型"
+      ],
+      "kind": "phrases",
+      "body_text": "Wann lernen Sie Deutsch? 您什么时候学德语？/ Ich lerne am Montag Deutsch. 我周一学德语。\n[note] - am Morgen/Vormittag/Mittag/Nachmittag\n[note] - am = an dem, 介词是 an\nUm wie viel Uhr lernen Sie Deutsch? 您几点学德语？/ Ich lerne um 16 Uhr Deutsch. 我下午四点学德语。 / Ich lerne am Montag um 16 Uhr Deutsch. 我在周一下午四点学德语。",
+      "notes_zh": "am Morgen/Vormittag/Mittag/Nachmittag\nam = an dem, 介词是 an",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wann lernen Sie Deutsch? 您什么时候学德语？/ Ich lerne am Montag Deutsch. 我周一学德语。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "am Morgen/Vormittag/Mittag/Nachmittag",
+                  "children": []
+                },
+                {
+                  "text": "am = an dem, 介词是 an",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Um wie viel Uhr lernen Sie Deutsch? 您几点学德语？/ Ich lerne um 16 Uhr Deutsch. 我下午四点学德语。 / Ich lerne am Montag um 16 Uhr Deutsch. 我在周一下午四点学德语。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wann lernen Sie Deutsch?",
+          "zh": "您什么时候学德语？/ Ich lerne am Montag Deutsch. 我周一学德语。",
+          "kind": "sentence"
+        },
+        {
+          "de": "am Morgen/Vormittag/Mittag/Nachmittag",
+          "kind": "phrase"
+        },
+        {
+          "de": "am = an dem",
+          "zh": "介词是 an",
+          "kind": "phrase"
+        },
+        {
+          "de": "Um wie viel Uhr lernen Sie Deutsch?",
+          "zh": "您几点学德语？/ Ich lerne um 16 Uhr Deutsch. 我下午四点学德语。 / Ich lerne am Montag um 16 Uhr Deutsch. 我在周一下午四点学德语。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

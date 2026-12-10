@@ -1,0 +1,390 @@
+{
+  "lessonId": "a2-l11-7",
+  "unitId": "pd-a2-l11-7",
+  "items": [
+    {
+      "id": "pd-a2-l11-7-v1",
+      "german": "die Beschreibung",
+      "zh": "描述，描绘",
+      "sentenceDe": "die Beschreibung",
+      "sentenceZh": "描述，描绘",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v2",
+      "german": "zeigen",
+      "zh": "画的是，展示",
+      "sentenceDe": "zeigen",
+      "sentenceZh": "画的是，展示",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l11-7-v3",
+      "german": "spielen",
+      "zh": "(此处为) 发生在...",
+      "sentenceDe": "spielen",
+      "sentenceZh": "(此处为) 发生在...",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l11-7-v4",
+      "german": "diszipliniert",
+      "zh": "守纪律的，有纪律的",
+      "sentenceDe": "diszipliniert",
+      "sentenceZh": "守纪律的，有纪律的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l11-7-v5",
+      "german": "ernst",
+      "zh": "严肃的",
+      "sentenceDe": "ernst",
+      "sentenceZh": "严肃的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l11-7-p1",
+      "german": "beschreiben",
+      "zh": "说明，描述",
+      "sentenceDe": "beschreiben",
+      "sentenceZh": "说明，描述",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p2",
+      "german": "Beschreiben Sie das Bild bitte.",
+      "zh": "请你描述一下这幅图片。",
+      "sentenceDe": "Beschreiben Sie das Bild bitte.",
+      "sentenceZh": "请你描述一下这幅图片。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p3",
+      "german": "Zeig mir deinen Pass bitte.",
+      "zh": "请出示一下你的护照。",
+      "sentenceDe": "Zeig mir deinen Pass bitte.",
+      "sentenceZh": "请出示一下你的护照。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p4",
+      "german": "Die Geschichte spielt im Sommer.",
+      "zh": "这个故事发生在夏天的时候。",
+      "sentenceDe": "Die Geschichte spielt im Sommer.",
+      "sentenceZh": "这个故事发生在夏天的时候。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p5",
+      "german": "undiszipliniert",
+      "zh": "不守纪律的",
+      "sentenceDe": "undiszipliniert",
+      "sentenceZh": "不守纪律的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-v6",
+      "german": "der Anzug",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Anzug",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v7",
+      "german": "der Mantel",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Mantel",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v8",
+      "german": "das Kleid",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Kleid",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v9",
+      "german": "der Pullover",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Pullover",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v10",
+      "german": "das Hemd",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Hemd",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v11",
+      "german": "die Bluse",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Bluse",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v12",
+      "german": "die Jacke",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Jacke",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v13",
+      "german": "der Rock",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Rock",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v14",
+      "german": "die Krawatte",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Krawatte",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v15",
+      "german": "der Gürtel",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Gürtel",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v16",
+      "german": "der Handschuh",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Handschuh",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v17",
+      "german": "der Hut",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Hut",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v18",
+      "german": "der Schal",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Schal",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v19",
+      "german": "die Socke",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Socke",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l11-7-v20",
+      "german": "um",
+      "zh": "(时间) 大概在...的时候；(地点) 在...周围",
+      "sentenceDe": "um",
+      "sentenceZh": "(时间) 大概在...的时候；(地点) 在...周围",
+      "pos": "präp"
+    },
+    {
+      "id": "pd-a2-l11-7-v21",
+      "german": "wirken",
+      "zh": "起作用",
+      "sentenceDe": "wirken",
+      "sentenceZh": "起作用",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l11-7-p6",
+      "german": "Es zeigt eine Szene aus dem Studentenleben um 1805.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es zeigt eine Szene aus dem Studentenleben um 1805.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p7",
+      "german": "jm. etwas zeigen",
+      "zh": "给某人展示某事",
+      "sentenceDe": "jm. etwas zeigen",
+      "sentenceZh": "给某人展示某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p8",
+      "german": "Er hat mir den Brief gezeigt. / Sie zeigt großes Interesse für Geschichte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hat mir den Brief gezeigt. / Sie zeigt großes Interesse für Geschichte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p9",
+      "german": "Um das Dorf liegen die Felder.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Um das Dorf liegen die Felder.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p10",
+      "german": "Die Studenten tragen Uniform und reiten auf Pferden. Hier begleiten sie wohl eine Dame. Sie trägt einen schwarzen Mantel und sitzt in einem Pferdeschlitten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Studenten tragen Uniform und reiten auf Pferden. Hier begleiten sie wohl eine Dame. Sie trägt einen schwarzen Mantel und sitzt in einem Pferdeschlitten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p11",
+      "german": "tragen",
+      "zh": "穿着，戴着 VS an/ziehen: 穿上",
+      "sentenceDe": "tragen",
+      "sentenceZh": "穿着，戴着 VS an/ziehen: 穿上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p12",
+      "german": "Zieh den Mantel an! Es ist kalt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zieh den Mantel an! Es ist kalt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p13",
+      "german": "Die Szene spielt also im Winter. Die Gesellschaft auf diesem Bild wirkt heiter und fröhlich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Szene spielt also im Winter. Die Gesellschaft auf diesem Bild wirkt heiter und fröhlich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p14",
+      "german": "Das Medikament wirkt schnell.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Medikament wirkt schnell.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p15",
+      "german": "Hier ist ein Student in der Uniform einer Studentenverbindung oder Burschenschaft zu sehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hier ist ein Student in der Uniform einer Studentenverbindung oder Burschenschaft zu sehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p16",
+      "german": "einer Studentenverbindung = von einer Studenenverbindung, …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "einer Studentenverbindung = von einer Studenenverbindung, …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p17",
+      "german": "Auf dem Bild ist … abgebildet. (ein Baum)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Auf dem Bild ist … abgebildet. (ein Baum)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p18",
+      "german": "Hier ist … zu sehen. (ein Baum)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hier ist … zu sehen. (ein Baum)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p19",
+      "german": "Das Bild zeigt … (einen Baum)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Bild zeigt … (einen Baum)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p20",
+      "german": "Hier sieht man … (einen Baum)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hier sieht man … (einen Baum)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p21",
+      "german": "wirken z.B. Die Personen machen eine Grillparty und sie wirken heiter und fröhlich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wirken z.B. Die Personen machen eine Grillparty und sie wirken heiter und fröhlich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p22",
+      "german": "aus/sehen z.B. Der Mann sieht aber ärgerlich aus.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "aus/sehen z.B. Der Mann sieht aber ärgerlich aus.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p23",
+      "german": "Im Vordergrund / Im Hintergrund …",
+      "zh": "在前面部分，在后面部分",
+      "sentenceDe": "Im Vordergrund / Im Hintergrund …",
+      "sentenceZh": "在前面部分，在后面部分",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p24",
+      "german": "In der Mitte",
+      "zh": "在中间",
+      "sentenceDe": "In der Mitte",
+      "sentenceZh": "在中间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p25",
+      "german": "oben",
+      "zh": "在上面",
+      "sentenceDe": "oben",
+      "sentenceZh": "在上面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p26",
+      "german": "unten",
+      "zh": "在下面",
+      "sentenceDe": "unten",
+      "sentenceZh": "在下面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-7-p27",
+      "german": "Auf der linken Seite / Auf der rechten Seite …",
+      "zh": "在左边，在右边",
+      "sentenceDe": "Auf der linken Seite / Auf der rechten Seite …",
+      "sentenceZh": "在左边，在右边",
+      "pos": "phrase"
+    }
+  ]
+}

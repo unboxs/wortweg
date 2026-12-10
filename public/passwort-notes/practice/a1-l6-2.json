@@ -1,0 +1,221 @@
+{
+  "lessonId": "a1-l6-2",
+  "unitId": "pd-a1-l6-2",
+  "items": [
+    {
+      "id": "pd-a1-l6-2-v1",
+      "german": "der Mitschüler",
+      "zh": "同学",
+      "sentenceDe": "der Mitschüler",
+      "sentenceZh": "同学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-2-v2",
+      "german": "die Veränderung",
+      "zh": "改变，变化",
+      "sentenceDe": "die Veränderung",
+      "sentenceZh": "改变，变化",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-2-v3",
+      "german": "die Angst",
+      "zh": "害怕，恐惧",
+      "sentenceDe": "die Angst",
+      "sentenceZh": "害怕，恐惧",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-2-v4",
+      "german": "Angst haben",
+      "zh": "很害怕",
+      "sentenceDe": "Angst haben",
+      "sentenceZh": "很害怕"
+    },
+    {
+      "id": "pd-a1-l6-2-v5",
+      "german": "das Herz",
+      "zh": "心，心脏",
+      "sentenceDe": "das Herz",
+      "sentenceZh": "心，心脏",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l6-2-p1",
+      "german": "Schüler",
+      "zh": "中小学生，Mitschüler 不能表示大学同学。",
+      "sentenceDe": "Schüler",
+      "sentenceZh": "中小学生，Mitschüler 不能表示大学同学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p2",
+      "german": "lachen",
+      "zh": "笑 Sie haben viel gelacht. 他们笑了很多。",
+      "sentenceDe": "lachen",
+      "sentenceZh": "笑 Sie haben viel gelacht. 他们笑了很多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p3",
+      "german": "Veränderung",
+      "zh": "是比较大的改变，是外部因素引起的变化。",
+      "sentenceDe": "Veränderung",
+      "sentenceZh": "是比较大的改变，是外部因素引起的变化。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p4",
+      "german": "hoffentlich",
+      "zh": "但愿 Hoffentlich könnt ihr alle kommen! 但愿你们所有的人都能来。",
+      "sentenceDe": "hoffentlich",
+      "sentenceZh": "但愿 Hoffentlich könnt ihr alle kommen! 但愿你们所有的人都能来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p5",
+      "german": "Hoffentlich ist es morgen nicht warm.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hoffentlich ist es morgen nicht warm.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p6",
+      "german": "herzlich",
+      "zh": "衷心的 Herzliche Grüße. (Briefschluss) 致以衷心的问候。",
+      "sentenceDe": "herzlich",
+      "sentenceZh": "衷心的 Herzliche Grüße. (Briefschluss) 致以衷心的问候。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p7",
+      "german": "Präteritumo: Wir hatten viele Ideen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Präteritumo: Wir hatten viele Ideen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p8",
+      "german": "Perfekt: Wir haben viele Ideen gehabt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Perfekt: Wir haben viele Ideen gehabt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p9",
+      "german": "Wir haben hier eine Arbeit gefunden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir haben hier eine Arbeit gefunden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p10",
+      "german": "Hilfsverb: Numerus (数), Konjugation (变位)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hilfsverb: Numerus (数), Konjugation (变位)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p11",
+      "german": "machen: Wir haben gemacht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "machen: Wir haben gemacht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p12",
+      "german": "geben: Es hat gegeben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "geben: Es hat gegeben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p13",
+      "german": "trinken: Sie hat getrunken.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "trinken: Sie hat getrunken.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p14",
+      "german": "essen: Er hat gegessen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "essen: Er hat gegessen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p15",
+      "german": "im Vergleich zum Englischen",
+      "zh": "和英语比较",
+      "sentenceDe": "im Vergleich zum Englischen",
+      "sentenceZh": "和英语比较",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p16",
+      "german": "Hilfsverben: haben (大多数动词) / sein",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hilfsverben: haben (大多数动词) / sein",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p17",
+      "german": "regelmäßige Verben",
+      "zh": "规则动词",
+      "sentenceDe": "regelmäßige Verben",
+      "sentenceZh": "规则动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p18",
+      "german": "ge + Verbstamm + t",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ge + Verbstamm + t",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p19",
+      "german": "ge",
+      "zh": "+ 词干 + t (词干：动词去掉 en 或者 n)",
+      "sentenceDe": "ge",
+      "sentenceZh": "+ 词干 + t (词干：动词去掉 en 或者 n)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p20",
+      "german": "unregelmäßige Verben",
+      "zh": "不规则动词",
+      "sentenceDe": "unregelmäßige Verben",
+      "sentenceZh": "不规则动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p21",
+      "german": "ge + veränderter Verbstamm + en",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ge + veränderter Verbstamm + en",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l6-2-p22",
+      "german": "ge",
+      "zh": "+ 变化后词干 + en",
+      "sentenceDe": "ge",
+      "sentenceZh": "+ 变化后词干 + en",
+      "pos": "phrase"
+    }
+  ]
+}

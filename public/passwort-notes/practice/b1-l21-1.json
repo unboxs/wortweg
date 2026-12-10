@@ -1,0 +1,366 @@
+{
+  "lessonId": "b1-l21-1",
+  "unitId": "pd-b1-l21-1",
+  "items": [
+    {
+      "id": "pd-b1-l21-1-v1",
+      "german": "die Ansicht",
+      "zh": "观点",
+      "sentenceDe": "die Ansicht",
+      "sentenceZh": "观点",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v2",
+      "german": "der Ansicht",
+      "zh": "二格形式",
+      "sentenceDe": "der Ansicht",
+      "sentenceZh": "二格形式",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v3",
+      "german": "der Feinmechaniker",
+      "zh": "精密机械工人",
+      "sentenceDe": "der Feinmechaniker",
+      "sentenceZh": "精密机械工人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v4",
+      "german": "der Schwager",
+      "zh": "大伯子；小叔子",
+      "sentenceDe": "der Schwager",
+      "sentenceZh": "大伯子；小叔子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v5",
+      "german": "der Lebensstandard",
+      "zh": "生活水平",
+      "sentenceDe": "der Lebensstandard",
+      "sentenceZh": "生活水平",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v6",
+      "german": "das Leben",
+      "zh": "生活 +",
+      "sentenceDe": "das Leben",
+      "sentenceZh": "生活 +",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v7",
+      "german": "der Vorort",
+      "zh": "郊区，市区",
+      "sentenceDe": "der Vorort",
+      "sentenceZh": "郊区，市区",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v8",
+      "german": "der Wagen",
+      "zh": "汽车",
+      "sentenceDe": "der Wagen",
+      "sentenceZh": "汽车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v9",
+      "german": "der Alpenverein",
+      "zh": "阿尔卑斯山协会",
+      "sentenceDe": "der Alpenverein",
+      "sentenceZh": "阿尔卑斯山协会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v10",
+      "german": "die Alpen",
+      "zh": "阿尔卑斯山脉 +",
+      "sentenceDe": "die Alpen",
+      "sentenceZh": "阿尔卑斯山脉 +",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v11",
+      "german": "das Zitat",
+      "zh": "引文；名句",
+      "sentenceDe": "das Zitat",
+      "sentenceZh": "引文；名句",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v12",
+      "german": "die Fernsehserie",
+      "zh": "电视连续剧",
+      "sentenceDe": "die Fernsehserie",
+      "sentenceZh": "电视连续剧",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-v13",
+      "german": "die Kriminalität",
+      "zh": "犯罪行为",
+      "sentenceDe": "die Kriminalität",
+      "sentenceZh": "犯罪行为",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-1-p1",
+      "german": "Sicht: sehen",
+      "zh": "的名词",
+      "sentenceDe": "Sicht: sehen",
+      "sentenceZh": "的名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p2",
+      "german": "ansehen",
+      "zh": "盯着看，仔细看",
+      "sentenceDe": "ansehen",
+      "sentenceZh": "盯着看，仔细看",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p3",
+      "german": "Ich bin der Ansicht, dass Deutsch schwer ist.",
+      "zh": "我的观点是德语很难。",
+      "sentenceDe": "Ich bin der Ansicht, dass Deutsch schwer ist.",
+      "sentenceZh": "我的观点是德语很难。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p4",
+      "german": "Meiner Ansicht nach ist Deutsch schwer.",
+      "zh": "根据我的观点，德语很难。",
+      "sentenceDe": "Meiner Ansicht nach ist Deutsch schwer.",
+      "sentenceZh": "根据我的观点，德语很难。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p5",
+      "german": "leitend",
+      "zh": "领导的 Alois Huber ist leitender Angestellter. Alois Huber 是有领导职能的雇员。",
+      "sentenceDe": "leitend",
+      "sentenceZh": "领导的 Alois Huber ist leitender Angestellter. Alois Huber 是有领导职能的雇员。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p6",
+      "german": "fein",
+      "zh": "精细的 + Mechaniker 机械师",
+      "sentenceDe": "fein",
+      "sentenceZh": "精细的 + Mechaniker 机械师",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p7",
+      "german": "arbeiten als",
+      "zh": "作为...身份工作",
+      "sentenceDe": "arbeiten als",
+      "sentenceZh": "作为...身份工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p8",
+      "german": "aus/packen",
+      "zh": "(打开...从中) 取出，拿出 Sie packt gerade ihren Korb mit dem Abendessen aus. 她正在把装着晚餐的篮子里的东西取出来。",
+      "sentenceDe": "aus/packen",
+      "sentenceZh": "(打开...从中) 取出，拿出 Sie packt gerade ihren Korb mit dem Abendessen aus. 她正在把装着晚餐的篮子里的东西取出来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p9",
+      "german": "packen",
+      "zh": "打包，包装",
+      "sentenceDe": "packen",
+      "sentenceZh": "打包，包装",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p10",
+      "german": "aus",
+      "zh": "从...出来",
+      "sentenceDe": "aus",
+      "sentenceZh": "从...出来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p11",
+      "german": "ein/packen",
+      "zh": "将...打包进去",
+      "sentenceDe": "ein/packen",
+      "sentenceZh": "将...打包进去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p12",
+      "german": "vieler Münchner",
+      "zh": "二格，很多慕尼黑人的",
+      "sentenceDe": "vieler Münchner",
+      "sentenceZh": "二格，很多慕尼黑人的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p13",
+      "german": "sich",
+      "zh": "三格，为他们自己",
+      "sentenceDe": "sich",
+      "sentenceZh": "三格，为他们自己",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p14",
+      "german": "am liebsten",
+      "zh": "最喜欢，修饰动词做状语",
+      "sentenceDe": "am liebsten",
+      "sentenceZh": "最喜欢，修饰动词做状语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p15",
+      "german": "aus dem Alpenverein",
+      "zh": "介宾短语修饰前置名词，翻译时须提前。",
+      "sentenceDe": "aus dem Alpenverein",
+      "sentenceZh": "介宾短语修饰前置名词，翻译时须提前。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p16",
+      "german": "befreundet (sein)",
+      "zh": "友好，亲密的 Sie teilen sich mit einer befreundeten Familie eine Ferienwohnung in Italien. 他们和一个关系很好的家庭，一起分享一套位于意大利的度假住房。",
+      "sentenceDe": "befreundet (sein)",
+      "sentenceZh": "友好，亲密的 Sie teilen sich mit einer befreundeten Familie eine Ferienwohnung in Italien. 他们和一个关系很好的家庭，一起分享一套位于意大利的度假住房。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p17",
+      "german": "sich A mit jemandem befreunden",
+      "zh": "与某人成为朋友",
+      "sentenceDe": "sich A mit jemandem befreunden",
+      "sentenceZh": "与某人成为朋友",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p18",
+      "german": "Ich habe mich mit Anna gut befreundet.",
+      "zh": "我和安娜成为了好朋友。",
+      "sentenceDe": "Ich habe mich mit Anna gut befreundet.",
+      "sentenceZh": "我和安娜成为了好朋友。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p19",
+      "german": "passen zu",
+      "zh": "和...相般配的",
+      "sentenceDe": "passen zu",
+      "sentenceZh": "和...相般配的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p20",
+      "german": "fernseh (en)",
+      "zh": "看电视 + Serie 系列",
+      "sentenceDe": "fernseh (en)",
+      "sentenceZh": "看电视 + Serie 系列",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p21",
+      "german": "als",
+      "zh": "比 …",
+      "sentenceDe": "als",
+      "sentenceZh": "比 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p22",
+      "german": "sich fürchten (vor Dat.)",
+      "zh": "担心，害怕 Frau Meixner fürchtet sich nicht vor Kriminalität, denn in München passiert im Vergleich zu anderen Großstädten durchschnittlich ziemlich wenig. Meixner 女士并不害怕犯罪行为，因为和其他大城市相比，在慕尼黑平均发生的犯罪行为真的是相当少了。",
+      "sentenceDe": "sich fürchten (vor Dat.)",
+      "sentenceZh": "担心，害怕 Frau Meixner fürchtet sich nicht vor Kriminalität, denn in München passiert im Vergleich zu anderen Großstädten durchschnittlich ziemlich wenig. Meixner 女士并不害怕犯罪行为，因为和其他大城市相比，在慕尼黑平均发生的犯罪行为真的是相当少了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p23",
+      "german": "Angst vor Dat. haben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Angst vor Dat. haben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p24",
+      "german": "im Vergleich zu",
+      "zh": "和...相比",
+      "sentenceDe": "im Vergleich zu",
+      "sentenceZh": "和...相比",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p25",
+      "german": "durchschnittlich",
+      "zh": "平均的 = im Durchschnitt",
+      "sentenceDe": "durchschnittlich",
+      "sentenceZh": "平均的 = im Durchschnitt",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p26",
+      "german": "platzen",
+      "zh": "破裂 An meiner Hose ist eine Naht geplatzt, ich muss sie nähen. 我裤子上有一条裤缝崩开了，我要补一补。",
+      "sentenceDe": "platzen",
+      "sentenceZh": "破裂 An meiner Hose ist eine Naht geplatzt, ich muss sie nähen. 我裤子上有一条裤缝崩开了，我要补一补。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p27",
+      "german": "ist geplatzt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ist geplatzt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p28",
+      "german": "Mein Plan ist geplatzt.",
+      "zh": "我的计划破灭了。",
+      "sentenceDe": "Mein Plan ist geplatzt.",
+      "sentenceZh": "我的计划破灭了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p29",
+      "german": "aus allen Nähten platzen",
+      "zh": "非常拥挤 Wenn Oktoberfest ist, platzt die Stadt aus allen Nähten. 每当举办十月啤酒节的时候，街道就变得非常拥挤。",
+      "sentenceDe": "aus allen Nähten platzen",
+      "sentenceZh": "非常拥挤 Wenn Oktoberfest ist, platzt die Stadt aus allen Nähten. 每当举办十月啤酒节的时候，街道就变得非常拥挤。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p30",
+      "german": "zu Recht",
+      "zh": "有权，有理由 Ich finde, die Leute sagen zu Recht, dass die Bayern irgendwie anders sind als die restlichen Deutschen. 我觉得，人们有理由说，巴伐利亚人和其他的德国人总有哪儿有点儿不一样。",
+      "sentenceDe": "zu Recht",
+      "sentenceZh": "有权，有理由 Ich finde, die Leute sagen zu Recht, dass die Bayern irgendwie anders sind als die restlichen Deutschen. 我觉得，人们有理由说，巴伐利亚人和其他的德国人总有哪儿有点儿不一样。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p31",
+      "german": "anders als",
+      "zh": "和...不一样",
+      "sentenceDe": "anders als",
+      "sentenceZh": "和...不一样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-1-p32",
+      "german": "irgendwie",
+      "zh": "不知怎么地",
+      "sentenceDe": "irgendwie",
+      "sentenceZh": "不知怎么地",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,916 @@
+{
+  "id": "a1-l3-2",
+  "level": "A1",
+  "lektion": 3,
+  "teil": 2,
+  "title": "Lektion 3-2 haben & sein",
+  "topic": "haben & sein",
+  "excerpt": "询问姓名，年龄，职业，婚姻状况，子女；haben 和 sein；物主代词mein, dein, Ihr. 我的，你的，您的",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 3"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 3"
+  ],
+  "date": "2013-07-13",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%203/2013/07/13/lektion-3-2.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l3-2-s01",
+      "order": 1,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "phrases",
+      "body_text": "1. Sie sind also eine Kandidatin für \"Meine Familie und ich\"? 您是 \"我和我家\" 节目组的一个候选人吧？\n[note] 口语中：陈述句语调上升，加上问号，表示疑问。",
+      "notes_zh": "口语中：陈述句语调上升，加上问号，表示疑问。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Sie sind also eine Kandidatin für \"Meine Familie und ich\"? 您是 \"我和我家\" 节目组的一个候选人吧？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "口语中：陈述句语调上升，加上问号，表示疑问。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Sie sind also eine Kandidatin für \"Meine Familie und ich\"?",
+          "zh": "您是 \"我和我家\" 节目组的一个候选人吧？",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-2-s02",
+      "order": 2,
+      "heading": "重点句型",
+      "level": "h2",
+      "heading_path": [
+        "重点句型"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-2-s03",
+      "order": 3,
+      "heading": "询问：姓名，年龄，职业，婚姻状况，子女",
+      "level": "h3",
+      "heading_path": [
+        "重点句型",
+        "询问：姓名，年龄，职业，婚姻状况，子女"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-2-s04",
+      "order": 4,
+      "heading": "1. 姓名",
+      "level": "h4",
+      "heading_path": [
+        "重点句型",
+        "询问：姓名，年龄，职业，婚姻状况，子女",
+        "1. 姓名"
+      ],
+      "kind": "phrases",
+      "body_text": "- Wie heißen Sie? 您叫什么名字？ Ich heiße...\n- Wie ist Ihr Name? 请问您的名字是？ Mein Name ist...\n[note] 询问姓名，地址以及婚姻状况用 Wie。\n[note] - Wie ist Ihr Familienname? 请问您贵姓？ Mein Familienname ist...\n[note] - Wie ist Ihr Vorname? 请问您的名是？ Mein Vorname ist...",
+      "notes_zh": "询问姓名，地址以及婚姻状况用 Wie。\nWie ist Ihr Familienname? 请问您贵姓？ Mein Familienname ist...\nWie ist Ihr Vorname? 请问您的名是？ Mein Vorname ist...",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wie heißen Sie? 您叫什么名字？ Ich heiße...",
+              "children": []
+            },
+            {
+              "text": "Wie ist Ihr Name? 请问您的名字是？ Mein Name ist...",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "询问姓名，地址以及婚姻状况用 Wie。"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Wie ist Ihr Familienname? 请问您贵姓？ Mein Familienname ist...",
+                  "children": []
+                },
+                {
+                  "text": "Wie ist Ihr Vorname? 请问您的名是？ Mein Vorname ist...",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie heißen Sie?",
+          "zh": "您叫什么名字？ Ich heiße...",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist Ihr Name?",
+          "zh": "请问您的名字是？ Mein Name ist...",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist Ihr Familienname?",
+          "zh": "请问您贵姓？ Mein Familienname ist...",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist Ihr Vorname?",
+          "zh": "请问您的名是？ Mein Vorname ist...",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-2-s05",
+      "order": 5,
+      "heading": "2. 年龄，职业，婚姻状况，子女",
+      "level": "h4",
+      "heading_path": [
+        "重点句型",
+        "询问：姓名，年龄，职业，婚姻状况，子女",
+        "2. 年龄，职业，婚姻状况，子女"
+      ],
+      "kind": "phrases",
+      "body_text": "siezen:\n- Wie alt sind Sie? 请问您的年龄是？\n- Ich bin ... jahre alt.\n- Was sind Sie von Beruf? 请问您的职业是？\n- Ich bin...\n- Wie ist Ihr Familienstand? 请问您的婚姻状况是？\n- Ich bin...\n- Sind Sie verheiratet? 请问您是否已婚？\n- Ja./Nein.\n- Haben Sie Kinder? 您有孩子吗？\n- Ja./Nein.\n- Wie alt sind Ihre Kinder? 您的孩子几岁？\n- Sie sind ...\nduzen:\n- Wie heißt du?\n- Wie ist dein Name?\n- Wie ist dein Familienname?\n- Wie ist dein Vorname?\n- Wie alt bist du?\n- Was bist du von Beruf?\n- Wie ist dein Familienstand?\n- Bist du verheiratet?\n- Hast du Kinder?\n- Wie alt sind deine Kinder?",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "siezen:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wie alt sind Sie? 请问您的年龄是？",
+              "children": []
+            },
+            {
+              "text": "Ich bin ... jahre alt.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Was sind Sie von Beruf? 请问您的职业是？",
+              "children": []
+            },
+            {
+              "text": "Ich bin...",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wie ist Ihr Familienstand? 请问您的婚姻状况是？",
+              "children": []
+            },
+            {
+              "text": "Ich bin...",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Sind Sie verheiratet? 请问您是否已婚？",
+              "children": []
+            },
+            {
+              "text": "Ja./Nein.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Haben Sie Kinder? 您有孩子吗？",
+              "children": []
+            },
+            {
+              "text": "Ja./Nein.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wie alt sind Ihre Kinder? 您的孩子几岁？",
+              "children": []
+            },
+            {
+              "text": "Sie sind ...",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "duzen:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wie heißt du?",
+              "children": []
+            },
+            {
+              "text": "Wie ist dein Name?",
+              "children": []
+            },
+            {
+              "text": "Wie ist dein Familienname?",
+              "children": []
+            },
+            {
+              "text": "Wie ist dein Vorname?",
+              "children": []
+            },
+            {
+              "text": "Wie alt bist du?",
+              "children": []
+            },
+            {
+              "text": "Was bist du von Beruf?",
+              "children": []
+            },
+            {
+              "text": "Wie ist dein Familienstand?",
+              "children": []
+            },
+            {
+              "text": "Bist du verheiratet?",
+              "children": []
+            },
+            {
+              "text": "Hast du Kinder?",
+              "children": []
+            },
+            {
+              "text": "Wie alt sind deine Kinder?",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie alt sind Sie?",
+          "zh": "请问您的年龄是？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin ... jahre alt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Was sind Sie von Beruf?",
+          "zh": "请问您的职业是？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin...",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist Ihr Familienstand?",
+          "zh": "请问您的婚姻状况是？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sind Sie verheiratet?",
+          "zh": "请问您是否已婚？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ja./Nein.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Haben Sie Kinder?",
+          "zh": "您有孩子吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie alt sind Ihre Kinder?",
+          "zh": "您的孩子几岁？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sie sind ...",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie heißt du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist dein Name?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist dein Familienname?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist dein Vorname?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie alt bist du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Was bist du von Beruf?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist dein Familienstand?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Bist du verheiratet?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Hast du Kinder?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie alt sind deine Kinder?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-2-s06",
+      "order": 6,
+      "heading": "haben und sein (haben 和 sein)",
+      "level": "h2",
+      "heading_path": [
+        "haben und sein (haben 和 sein)"
+      ],
+      "kind": "mixed",
+      "body_text": " | haben\nich | habe\ner/sie/es | hat\ndu | hast\nihr | habt\nwir/Sie/sie | haben\nBeispiele:\n- Ich habe ein Foto.\n- Ich habe zwei Kinder.\n- Ich habe viele Bücher.\n | sein\nich | bin\ner/sie/es | ist\ndu | bist\nihr | seid\nwir/Sie/sie | sind\nBeispiele:\n- Ich bin Irene Mainka.\n- Ich bin aus China.\n- Ich bin in Deutschland.\n- Ich bin Krankenschwester.\n- Ich bin 34 Jahre alt.\n- Ich bin verheiratet.\n- Ich bin nicht groß.",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "haben"
+            ],
+            [
+              "ich",
+              "habe"
+            ],
+            [
+              "er/sie/es",
+              "hat"
+            ],
+            [
+              "du",
+              "hast"
+            ],
+            [
+              "ihr",
+              "habt"
+            ],
+            [
+              "wir/Sie/sie",
+              "haben"
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "sein"
+            ],
+            [
+              "ich",
+              "bin"
+            ],
+            [
+              "er/sie/es",
+              "ist"
+            ],
+            [
+              "du",
+              "bist"
+            ],
+            [
+              "ihr",
+              "seid"
+            ],
+            [
+              "wir/Sie/sie",
+              "sind"
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "haben"
+              ],
+              [
+                "ich",
+                "habe"
+              ],
+              [
+                "er/sie/es",
+                "hat"
+              ],
+              [
+                "du",
+                "hast"
+              ],
+              [
+                "ihr",
+                "habt"
+              ],
+              [
+                "wir/Sie/sie",
+                "haben"
+              ]
+            ],
+            "n_rows": 6,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ich habe ein Foto.",
+              "children": []
+            },
+            {
+              "text": "Ich habe zwei Kinder.",
+              "children": []
+            },
+            {
+              "text": "Ich habe viele Bücher.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "sein"
+              ],
+              [
+                "ich",
+                "bin"
+              ],
+              [
+                "er/sie/es",
+                "ist"
+              ],
+              [
+                "du",
+                "bist"
+              ],
+              [
+                "ihr",
+                "seid"
+              ],
+              [
+                "wir/Sie/sie",
+                "sind"
+              ]
+            ],
+            "n_rows": 6,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ich bin Irene Mainka.",
+              "children": []
+            },
+            {
+              "text": "Ich bin aus China.",
+              "children": []
+            },
+            {
+              "text": "Ich bin in Deutschland.",
+              "children": []
+            },
+            {
+              "text": "Ich bin Krankenschwester.",
+              "children": []
+            },
+            {
+              "text": "Ich bin 34 Jahre alt.",
+              "children": []
+            },
+            {
+              "text": "Ich bin verheiratet.",
+              "children": []
+            },
+            {
+              "text": "Ich bin nicht groß.",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich habe ein Foto.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe zwei Kinder.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe viele Bücher.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin Irene Mainka.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin aus China.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin in Deutschland.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin Krankenschwester.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin 34 Jahre alt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin verheiratet.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin nicht groß.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-2-s07",
+      "order": 7,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l3-2-s08",
+      "order": 8,
+      "heading": "物主代词 Possessivartikel: mein, dein, Ihr 我的，你的，您的",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "物主代词 Possessivartikel: mein, dein, Ihr 我的，你的，您的"
+      ],
+      "kind": "mixed",
+      "body_text": " | m | n | f\nDas ist | ein Fernseher | ein Foto | eine Familie\n | mein Fernseher | mein Foto | meine Familie\n | dein Fernseher | dein Foto | deine Familie\n | Ihr Fernseher | Ihr Foto | Ihre Familie\n[note] - 物主代词的词尾和不定冠词的词尾保持一致\n[note] - 物主代词 dein 和 mein 的词尾变化完全一致\n[note] - 物主代词 Ihr 对应人称代词 Sie, 首字母需大写\n[note] - 阳性名词和中性名词：物主代词词尾没有变化\n[note] - 阴性名词：物主代词词尾加 e\n | Pl.\nDas sind | Kinder\n | meine Kinder\n | deine Kinder\n | Ihre Kinder\n[note] - 复数名词前的物主代词词尾参考定冠词 die 的词尾\n[note] - 物主代词后面加复数名词，物主代词的词尾加 e\n[note] - kein 也适用这个规律",
+      "notes_zh": "物主代词的词尾和不定冠词的词尾保持一致\n物主代词 dein 和 mein 的词尾变化完全一致\n物主代词 Ihr 对应人称代词 Sie, 首字母需大写\n阳性名词和中性名词：物主代词词尾没有变化\n阴性名词：物主代词词尾加 e\n复数名词前的物主代词词尾参考定冠词 die 的词尾\n物主代词后面加复数名词，物主代词的词尾加 e\nkein 也适用这个规律",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "m",
+              "n",
+              "f"
+            ],
+            [
+              "Das ist",
+              "ein Fernseher",
+              "ein Foto",
+              "eine Familie"
+            ],
+            [
+              "",
+              "mein Fernseher",
+              "mein Foto",
+              "meine Familie"
+            ],
+            [
+              "",
+              "dein Fernseher",
+              "dein Foto",
+              "deine Familie"
+            ],
+            [
+              "",
+              "Ihr Fernseher",
+              "Ihr Foto",
+              "Ihre Familie"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Pl."
+            ],
+            [
+              "Das sind",
+              "Kinder"
+            ],
+            [
+              "",
+              "meine Kinder"
+            ],
+            [
+              "",
+              "deine Kinder"
+            ],
+            [
+              "",
+              "Ihre Kinder"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "m",
+                "n",
+                "f"
+              ],
+              [
+                "Das ist",
+                "ein Fernseher",
+                "ein Foto",
+                "eine Familie"
+              ],
+              [
+                "",
+                "mein Fernseher",
+                "mein Foto",
+                "meine Familie"
+              ],
+              [
+                "",
+                "dein Fernseher",
+                "dein Foto",
+                "deine Familie"
+              ],
+              [
+                "",
+                "Ihr Fernseher",
+                "Ihr Foto",
+                "Ihre Familie"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "物主代词的词尾和不定冠词的词尾保持一致",
+                  "children": []
+                },
+                {
+                  "text": "物主代词 dein 和 mein 的词尾变化完全一致",
+                  "children": []
+                },
+                {
+                  "text": "物主代词 Ihr 对应人称代词 Sie, 首字母需大写",
+                  "children": []
+                },
+                {
+                  "text": "阳性名词和中性名词：物主代词词尾没有变化",
+                  "children": []
+                },
+                {
+                  "text": "阴性名词：物主代词词尾加 e",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "Pl."
+              ],
+              [
+                "Das sind",
+                "Kinder"
+              ],
+              [
+                "",
+                "meine Kinder"
+              ],
+              [
+                "",
+                "deine Kinder"
+              ],
+              [
+                "",
+                "Ihre Kinder"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "复数名词前的物主代词词尾参考定冠词 die 的词尾",
+                  "children": []
+                },
+                {
+                  "text": "物主代词后面加复数名词，物主代词的词尾加 e",
+                  "children": []
+                },
+                {
+                  "text": "kein 也适用这个规律",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "kein",
+          "zh": "也适用这个规律",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

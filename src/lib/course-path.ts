@@ -112,6 +112,8 @@ export function kindChip(kind: CourseUnit['kind']): string {
       return '数字'
     case 'practice-match':
       return '连线'
+    case 'practice-translate':
+      return '翻译'
     case 'practice-sentences':
       return '句子'
     default:

@@ -1,0 +1,310 @@
+{
+  "lessonId": "a2-l14-1",
+  "unitId": "pd-a2-l14-1",
+  "items": [
+    {
+      "id": "pd-a2-l14-1-v1",
+      "german": "spenden",
+      "zh": "捐赠，贡献",
+      "sentenceDe": "spenden",
+      "sentenceZh": "捐赠，贡献",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-1-v2",
+      "german": "untersuchen",
+      "zh": "检查，调查",
+      "sentenceDe": "untersuchen",
+      "sentenceZh": "检查，调查",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-1-v3",
+      "german": "die Routine",
+      "zh": "例行，常规",
+      "sentenceDe": "die Routine",
+      "sentenceZh": "例行，常规",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-1-v4",
+      "german": "die Routinearbeit",
+      "zh": "例行工作",
+      "sentenceDe": "die Routinearbeit",
+      "sentenceZh": "例行工作",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-1-v5",
+      "german": "ein/fallen",
+      "zh": "想起",
+      "sentenceDe": "ein/fallen",
+      "sentenceZh": "想起",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-1-p1",
+      "german": "Der “Ruf aus Dresden” einer Bürgerinitiative fand in der ganzen Welt ein Echo.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der “Ruf aus Dresden” einer Bürgerinitiative fand in der ganzen Welt ein Echo.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p2",
+      "german": "ein Echo finden",
+      "zh": "得到回声，得到回应",
+      "sentenceDe": "ein Echo finden",
+      "sentenceZh": "得到回声，得到回应",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p3",
+      "german": "Der Film fand kein Echo bei den Zuschauern.",
+      "zh": "这部电影没有得到观众的赞赏。",
+      "sentenceDe": "Der Film fand kein Echo bei den Zuschauern.",
+      "sentenceZh": "这部电影没有得到观众的赞赏。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p4",
+      "german": "die zur Verständigung zwischen den Menschen und Völkern beitragen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die zur Verständigung zwischen den Menschen und Völkern beitragen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p5",
+      "german": "einen Beitrag zu etwas (D.) leisten",
+      "zh": "做出贡献 = zu etwas. beitragen",
+      "sentenceDe": "einen Beitrag zu etwas (D.) leisten",
+      "sentenceZh": "做出贡献 = zu etwas. beitragen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p6",
+      "german": "Der Euro hat zur Entwicklung Europas beigetragen. = Der Euro hat einen Beitrag zur Entwicklung Europas geleistet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Euro hat zur Entwicklung Europas beigetragen. = Der Euro hat einen Beitrag zur Entwicklung Europas geleistet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p7",
+      "german": "Sie können dieses Ziel jetzt mit einem ganz persönlichen Beitrag unterstützen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie können dieses Ziel jetzt mit einem ganz persönlichen Beitrag unterstützen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p8",
+      "german": "Blut spenden",
+      "zh": "献血",
+      "sentenceDe": "Blut spenden",
+      "sentenceZh": "献血",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p9",
+      "german": "Mach doch mit mir einen Stadtrundgang!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mach doch mit mir einen Stadtrundgang!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p10",
+      "german": "einen Stadtrundgang machen",
+      "zh": "环城游",
+      "sentenceDe": "einen Stadtrundgang machen",
+      "sentenceZh": "环城游",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p11",
+      "german": "Na ja, das muss ja nicht sein. Wie wäre es mit einer Schiffahrt auf der Elbe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Na ja, das muss ja nicht sein. Wie wäre es mit einer Schiffahrt auf der Elbe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p12",
+      "german": "Wie wäre es mit …",
+      "zh": "怎么样",
+      "sentenceDe": "Wie wäre es mit …",
+      "sentenceZh": "怎么样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p13",
+      "german": "Was machst du am Wochenende? Wie wäre es mit einer Party?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was machst du am Wochenende? Wie wäre es mit einer Party?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p14",
+      "german": "Montags ist da nämlich nicht so viel los.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Montags ist da nämlich nicht so viel los.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p15",
+      "german": "am Montag = montags (Adv.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "am Montag = montags (Adv.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p16",
+      "german": "Ins Museum möchte ich auch mal wieder.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ins Museum möchte ich auch mal wieder.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p17",
+      "german": "möchten",
+      "zh": "+ 方向补足语",
+      "sentenceDe": "möchten",
+      "sentenceZh": "+ 方向补足语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p18",
+      "german": "Was möchtest du denn sehen? Mittwochs gibt es in der Gemäldegalerie um 16.00 Uhr eine Führung. Die kannst du mitmachen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was möchtest du denn sehen? Mittwochs gibt es in der Gemäldegalerie um 16.00 Uhr eine Führung. Die kannst du mitmachen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p19",
+      "german": "mittwochs = am Mittwoch",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mittwochs = am Mittwoch",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p20",
+      "german": "Nu, das nun noch nicht. Aber geh rugig hin, es gibt schon einiges zu sehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nu, das nun noch nicht. Aber geh rugig hin, es gibt schon einiges zu sehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p21",
+      "german": "ruhig",
+      "zh": "尽管",
+      "sentenceDe": "ruhig",
+      "sentenceZh": "尽管",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p22",
+      "german": "Ich muss sogar unbedingt hin! Ich soll für unsere Uni-Zeitung eine Reportage über den Wiederaufbau der Frauenkirche schreiben. Da kannst du mir sicher noch was erzählen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich muss sogar unbedingt hin! Ich soll für unsere Uni-Zeitung eine Reportage über den Wiederaufbau der Frauenkirche schreiben. Da kannst du mir sicher noch was erzählen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p23",
+      "german": "Die Frauenkirche sollten wir uns für Dienstag vornehmen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Frauenkirche sollten wir uns für Dienstag vornehmen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p24",
+      "german": "sich etwas vor/nehmen",
+      "zh": "计划",
+      "sentenceDe": "sich etwas vor/nehmen",
+      "sentenceZh": "计划",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p25",
+      "german": "Dort findet am Abend nämlich ein Konzert statt. Ich habe schon Karten besorgt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dort findet am Abend nämlich ein Konzert statt. Ich habe schon Karten besorgt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p26",
+      "german": "etwas besorgen",
+      "zh": "购买，弄到",
+      "sentenceDe": "etwas besorgen",
+      "sentenceZh": "购买，弄到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p27",
+      "german": "Ich habe schon die Eintrittskarten besorgt.",
+      "zh": "我已经买好入场券了。",
+      "sentenceDe": "Ich habe schon die Eintrittskarten besorgt.",
+      "sentenceZh": "我已经买好入场券了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p28",
+      "german": "besorgt seim um",
+      "zh": "对 … 感到担心",
+      "sentenceDe": "besorgt seim um",
+      "sentenceZh": "对 … 感到担心",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p29",
+      "german": "Die Eltern sind besorgt um die Gesundheit des Kindes.",
+      "zh": "父母对孩子健康表示担心。",
+      "sentenceDe": "Die Eltern sind besorgt um die Gesundheit des Kindes.",
+      "sentenceZh": "父母对孩子健康表示担心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p30",
+      "german": "Nee, nee! Nur eine Routineuntersuchung. Aber Gisela sehen wir am Dienstagabend. Sie kommt mit zum Konzert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nee, nee! Nur eine Routineuntersuchung. Aber Gisela sehen wir am Dienstagabend. Sie kommt mit zum Konzert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p31",
+      "german": "Nu, da fällt mir ein: Du wolltest doch, dass ich meine Erfahrungen in der Bombennacht aufschreibe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nu, da fällt mir ein: Du wolltest doch, dass ich meine Erfahrungen in der Bombennacht aufschreibe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p32",
+      "german": "etwas fällt jm. ein",
+      "zh": "某人想起某件事情",
+      "sentenceDe": "etwas fällt jm. ein",
+      "sentenceZh": "某人想起某件事情",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-1-p33",
+      "german": "Es fällt mir ein, dass ich meinen Regenschirm zu Hause vergessen habe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es fällt mir ein, dass ich meinen Regenschirm zu Hause vergessen habe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

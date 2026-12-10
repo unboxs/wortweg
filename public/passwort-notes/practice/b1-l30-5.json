@@ -1,0 +1,613 @@
+{
+  "lessonId": "b1-l30-5",
+  "unitId": "pd-b1-l30-5",
+  "items": [
+    {
+      "id": "pd-b1-l30-5-v1",
+      "german": "der Test",
+      "zh": "测验，测试",
+      "sentenceDe": "der Test",
+      "sentenceZh": "测验，测试",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v2",
+      "german": "die Prüfung",
+      "zh": "通过考试",
+      "sentenceDe": "die Prüfung",
+      "sentenceZh": "通过考试",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v3",
+      "german": "der Einstufungstest",
+      "zh": "分级考试",
+      "sentenceDe": "der Einstufungstest",
+      "sentenceZh": "分级考试",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v4",
+      "german": "die Stufe",
+      "zh": "等级",
+      "sentenceDe": "die Stufe",
+      "sentenceZh": "等级",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v5",
+      "german": "das Diplom",
+      "zh": "硕士学位",
+      "sentenceDe": "das Diplom",
+      "sentenceZh": "硕士学位",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v6",
+      "german": "die Vorbereitung",
+      "zh": "准备",
+      "sentenceDe": "die Vorbereitung",
+      "sentenceZh": "准备",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v7",
+      "german": "die Arbeitsanweisung",
+      "zh": "工作提示",
+      "sentenceDe": "die Arbeitsanweisung",
+      "sentenceZh": "工作提示",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v8",
+      "german": "die Aufgabenstellung",
+      "zh": "考题",
+      "sentenceDe": "die Aufgabenstellung",
+      "sentenceZh": "考题",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v9",
+      "german": "die Aufgabe",
+      "zh": "任务，题目",
+      "sentenceDe": "die Aufgabe",
+      "sentenceZh": "任务，题目",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v10",
+      "german": "die Stellung",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Stellung",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v11",
+      "german": "der Antwortbogen",
+      "zh": "答题纸",
+      "sentenceDe": "der Antwortbogen",
+      "sentenceZh": "答题纸",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v12",
+      "german": "der Bogen",
+      "zh": "纸张",
+      "sentenceDe": "der Bogen",
+      "sentenceZh": "纸张",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v13",
+      "german": "die Ergebnisse",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Ergebnisse",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v14",
+      "german": "Kenntnisse beherrschen",
+      "zh": "掌握知识",
+      "sentenceDe": "Kenntnisse beherrschen",
+      "sentenceZh": "掌握知识"
+    },
+    {
+      "id": "pd-b1-l30-5-v15",
+      "german": "das System",
+      "zh": "系统",
+      "sentenceDe": "das System",
+      "sentenceZh": "系统",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v16",
+      "german": "das Thema",
+      "zh": "主题",
+      "sentenceDe": "das Thema",
+      "sentenceZh": "主题",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v17",
+      "german": "der Prüfungstag",
+      "zh": "考试日",
+      "sentenceDe": "der Prüfungstag",
+      "sentenceZh": "考试日",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v18",
+      "german": "der Einwand",
+      "zh": "异议，反对",
+      "sentenceDe": "der Einwand",
+      "sentenceZh": "异议，反对",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v19",
+      "german": "die Prüfungsangst",
+      "zh": "考试恐惧",
+      "sentenceDe": "die Prüfungsangst",
+      "sentenceZh": "考试恐惧",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v20",
+      "german": "die Angst",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Angst",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-v21",
+      "german": "die Kandidaten",
+      "zh": "参加考试的考生",
+      "sentenceDe": "die Kandidaten",
+      "sentenceZh": "参加考试的考生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-p1",
+      "german": "Test vs. Prüfung",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Test vs. Prüfung",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p2",
+      "german": "Test",
+      "zh": "小测验",
+      "sentenceDe": "Test",
+      "sentenceZh": "小测验",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p3",
+      "german": "Prüfung",
+      "zh": "考试",
+      "sentenceDe": "Prüfung",
+      "sentenceZh": "考试",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p4",
+      "german": "Diplom vs. Master",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Diplom vs. Master",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p5",
+      "german": "Diplom",
+      "zh": "本硕连读 (理工类)，文学类的为 Magister",
+      "sentenceDe": "Diplom",
+      "sentenceZh": "本硕连读 (理工类)，文学类的为 Magister",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p6",
+      "german": "Magister",
+      "zh": "相对于 Bachelor (学士学位) ，Magister 是硕士学位",
+      "sentenceDe": "Magister",
+      "sentenceZh": "相对于 Bachelor (学士学位) ，Magister 是硕士学位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p7",
+      "german": "betreffen",
+      "zh": "涉及 Welche Tipps betreffen die Vorbereitung auf die Prüfung? 哪些建议涉及的是复习迎考的部分？",
+      "sentenceDe": "betreffen",
+      "sentenceZh": "涉及 Welche Tipps betreffen die Vorbereitung auf die Prüfung? 哪些建议涉及的是复习迎考的部分？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p8",
+      "german": "er betrifft, betraf, hat betroffen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er betrifft, betraf, hat betroffen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p9",
+      "german": "etw. durch/arbeiten",
+      "zh": "仔细研究 Arbeiten Sie die Aufgabenstellungen noch einmal intensiv durch! 请您把考题再仔细地研究一下！",
+      "sentenceDe": "etw. durch/arbeiten",
+      "sentenceZh": "仔细研究 Arbeiten Sie die Aufgabenstellungen noch einmal intensiv durch! 请您把考题再仔细地研究一下！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p10",
+      "german": "einen meist schierigen Text sehr genau lesen, intensiv studieren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "einen meist schierigen Text sehr genau lesen, intensiv studieren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p11",
+      "german": "durch",
+      "zh": "从头至尾",
+      "sentenceDe": "durch",
+      "sentenceZh": "从头至尾",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p12",
+      "german": "eine Frage stellen",
+      "zh": "提问题",
+      "sentenceDe": "eine Frage stellen",
+      "sentenceZh": "提问题",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p13",
+      "german": "auf keinen Fall",
+      "zh": "无论如何不 Vergessen Sie auf keinen Fall, Ihre Ergebnisse auf den Antwortbogen zu übertragen. 无论如何请您都不要忘记把您的答案誊写到答题纸上。",
+      "sentenceDe": "auf keinen Fall",
+      "sentenceZh": "无论如何不 Vergessen Sie auf keinen Fall, Ihre Ergebnisse auf den Antwortbogen zu übertragen. 无论如何请您都不要忘记把您的答案誊写到答题纸上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p14",
+      "german": "auf jeden Fall",
+      "zh": "无论如何都",
+      "sentenceDe": "auf jeden Fall",
+      "sentenceZh": "无论如何都",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p15",
+      "german": "auf keinen Fall = keinesfalls = niemals = unter keinen Umständen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "auf keinen Fall = keinesfalls = niemals = unter keinen Umständen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p16",
+      "german": "übertragen",
+      "zh": "转播 Das Spiel wird übertragen.",
+      "sentenceDe": "übertragen",
+      "sentenceZh": "转播 Das Spiel wird übertragen.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p17",
+      "german": "er überträgt, übertrug, hat übertragen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er überträgt, übertrug, hat übertragen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p18",
+      "german": "durch/lesen",
+      "zh": "读完，通读 Lesen Sie Ihre Ergebnisse noch einmal durch. 请您把自己的答案再通读一遍。",
+      "sentenceDe": "durch/lesen",
+      "sentenceZh": "读完，通读 Lesen Sie Ihre Ergebnisse noch einmal durch. 请您把自己的答案再通读一遍。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p19",
+      "german": "beherrschen",
+      "zh": "掌握 Beherrschen Sie denn alles, was Sie gelernt haben? 你所学的所有内容您都掌握了吗？",
+      "sentenceDe": "beherrschen",
+      "sentenceZh": "掌握 Beherrschen Sie denn alles, was Sie gelernt haben? 你所学的所有内容您都掌握了吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p20",
+      "german": "was",
+      "zh": "> 引导定语从句，修饰主句中的 alles",
+      "sentenceDe": "was",
+      "sentenceZh": "> 引导定语从句，修饰主句中的 alles",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p21",
+      "german": "systematisch",
+      "zh": "系统性的 Wiederholen Sie systematisch und suchen Sie sich einen Lernpartner, dann können Sie sich gegenseitig abfragen. 请您进行系统复习，并找一个可以互相提问的小伙伴。",
+      "sentenceDe": "systematisch",
+      "sentenceZh": "系统性的 Wiederholen Sie systematisch und suchen Sie sich einen Lernpartner, dann können Sie sich gegenseitig abfragen. 请您进行系统复习，并找一个可以互相提问的小伙伴。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p22",
+      "german": "sich (D) einen Lernpartner suchen",
+      "zh": "为自己找一个学习伙伴",
+      "sentenceDe": "sich (D) einen Lernpartner suchen",
+      "sentenceZh": "为自己找一个学习伙伴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p23",
+      "german": "ab/fragen",
+      "zh": "拷问，提问 Der Lehrer fragte den Schüler ab. 当时老师正在拷问那个同学。",
+      "sentenceDe": "ab/fragen",
+      "sentenceZh": "拷问，提问 Der Lehrer fragte den Schüler ab. 当时老师正在拷问那个同学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p24",
+      "german": "Der Lehrer fragte dem Schüler die Vokabeln ab.",
+      "zh": "这个老师正在提问那个同学单词的问题。",
+      "sentenceDe": "Der Lehrer fragte dem Schüler die Vokabeln ab.",
+      "sentenceZh": "这个老师正在提问那个同学单词的问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p25",
+      "german": "sich gegenseitig abfragen (相互反身) = Ich frage dich ab und du fragst mich ab.",
+      "zh": "我来拷问你，你来拷问我。",
+      "sentenceDe": "sich gegenseitig abfragen (相互反身) = Ich frage dich ab und du fragst mich ab.",
+      "sentenceZh": "我来拷问你，你来拷问我。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p26",
+      "german": "jdm. Probleme bereiten",
+      "zh": "引起问题 Schreiben Sie die Wörter auf Karteikarten, die Ihnen Probleme bereiten. 把那些会给您造成困难麻烦的单词都写到卡片上。",
+      "sentenceDe": "jdm. Probleme bereiten",
+      "sentenceZh": "引起问题 Schreiben Sie die Wörter auf Karteikarten, die Ihnen Probleme bereiten. 把那些会给您造成困难麻烦的单词都写到卡片上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p27",
+      "german": "thematisch",
+      "zh": "主题的 Ordnen Sie die Vokabeln thematisch. 请将单词根据不同的主题归类。",
+      "sentenceDe": "thematisch",
+      "sentenceZh": "主题的 Ordnen Sie die Vokabeln thematisch. 请将单词根据不同的主题归类。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p28",
+      "german": "rechtzeitig",
+      "zh": "按时，准时",
+      "sentenceDe": "rechtzeitig",
+      "sentenceZh": "按时，准时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p29",
+      "german": "grundsätzlich",
+      "zh": "基本的，原则性的 Etwas gilt grundsätzlich, es gibt aber Einwände oder Ausnahmen. 有些事或者有些规则原则上始终有效但总会有一些反对意见或者有一些例外。",
+      "sentenceDe": "grundsätzlich",
+      "sentenceZh": "基本的，原则性的 Etwas gilt grundsätzlich, es gibt aber Einwände oder Ausnahmen. 有些事或者有些规则原则上始终有效但总会有一些反对意见或者有一些例外。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p30",
+      "german": "brauchen nicht zu",
+      "zh": "不必要，不需要",
+      "sentenceDe": "brauchen nicht zu",
+      "sentenceZh": "不必要，不需要",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p31",
+      "german": "verwechseln",
+      "zh": "弄错，混淆 Stell dir vor, dass der Prüfer die Kandidaten verwechselt hat. 你想象一下，考官竟然把考生给弄混了。",
+      "sentenceDe": "verwechseln",
+      "sentenceZh": "弄错，混淆 Stell dir vor, dass der Prüfer die Kandidaten verwechselt hat. 你想象一下，考官竟然把考生给弄混了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-v22",
+      "german": "der Trick",
+      "zh": "计谋、技巧",
+      "sentenceDe": "der Trick",
+      "sentenceZh": "计谋、技巧",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-5-p32",
+      "german": "Machen Sie sich doch eine Liste mit allen Grammatikthemen,die Ihnen schwer fallen, und wiederholen Sie diese Themen systematisch.",
+      "zh": "可以做一个目录清单，把您觉得有困难的语法主题都一一列出，并对这些语法主题做系统性的复习。",
+      "sentenceDe": "Machen Sie sich doch eine Liste mit allen Grammatikthemen,die Ihnen schwer fallen, und wiederholen Sie diese Themen systematisch.",
+      "sentenceZh": "可以做一个目录清单，把您觉得有困难的语法主题都一一列出，并对这些语法主题做系统性的复习。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p33",
+      "german": "Die Grammatikthemen fallen Ihnen schwer. = Sie finden diese Grammatikthemen schwer.",
+      "zh": "这些语法主题让你觉得困难。",
+      "sentenceDe": "Die Grammatikthemen fallen Ihnen schwer. = Sie finden diese Grammatikthemen schwer.",
+      "sentenceZh": "这些语法主题让你觉得困难。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p34",
+      "german": "Bei der mündlichen und schriftlichen Prüfung müssen Sie selbst auf die Zeit achten.",
+      "zh": "不管是口试还是笔试都得自己注意时间。",
+      "sentenceDe": "Bei der mündlichen und schriftlichen Prüfung müssen Sie selbst auf die Zeit achten.",
+      "sentenceZh": "不管是口试还是笔试都得自己注意时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p35",
+      "german": "auf die Zeit achten",
+      "zh": "注意时间",
+      "sentenceDe": "auf die Zeit achten",
+      "sentenceZh": "注意时间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p36",
+      "german": "Jedesmal wenn er jemanden mündlich prüfen musste, hatte er Angst, dass ihm keine Passenden Fragen einfallen.",
+      "zh": "那个时候他不管是口试某一个同学，他自己也会非常的紧张，因为他害怕他一下子会想不到合适的问题。",
+      "sentenceDe": "Jedesmal wenn er jemanden mündlich prüfen musste, hatte er Angst, dass ihm keine Passenden Fragen einfallen.",
+      "sentenceZh": "那个时候他不管是口试某一个同学，他自己也会非常的紧张，因为他害怕他一下子会想不到合适的问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p37",
+      "german": "einfallen",
+      "zh": "想起",
+      "sentenceDe": "einfallen",
+      "sentenceZh": "想起",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p38",
+      "german": "etwas fällt jm. ein",
+      "zh": "让某人想起某事",
+      "sentenceDe": "etwas fällt jm. ein",
+      "sentenceZh": "让某人想起某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p39",
+      "german": "Und besonders nervös war er, weil diese Prüfungen ihm immer so viel Zeit wegnahmen.",
+      "zh": "他之所以这么紧张，是因为这些考试是要花掉他大量的时间。",
+      "sentenceDe": "Und besonders nervös war er, weil diese Prüfungen ihm immer so viel Zeit wegnahmen.",
+      "sentenceZh": "他之所以这么紧张，是因为这些考试是要花掉他大量的时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p40",
+      "german": "Die Prüfungen nahmen ihm immer so viel Zeit weg.",
+      "zh": "考试从他那里夺走很多时间。",
+      "sentenceDe": "Die Prüfungen nahmen ihm immer so viel Zeit weg.",
+      "sentenceZh": "考试从他那里夺走很多时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p41",
+      "german": "Wenn ich dann selbst geprüft wurde, habe ich mir immer vorgestellt, der Prüfer ist mein Vater und ist froh, wenn alle Prüfungskandidaten endlich fertig sind.",
+      "zh": "以前我每次自己考试的时候，我总是这样想象，把考官当成我的爸爸，并且设想当所有考生都考完之后考官应该也是非常高兴的。",
+      "sentenceDe": "Wenn ich dann selbst geprüft wurde, habe ich mir immer vorgestellt, der Prüfer ist mein Vater und ist froh, wenn alle Prüfungskandidaten endlich fertig sind.",
+      "sentenceZh": "以前我每次自己考试的时候，我总是这样想象，把考官当成我的爸爸，并且设想当所有考生都考完之后考官应该也是非常高兴的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p42",
+      "german": "sich vorstellen",
+      "zh": "设想，想象",
+      "sentenceDe": "sich vorstellen",
+      "sentenceZh": "设想，想象",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p43",
+      "german": "Hm. Ich habe bestimmt trotzdem Angst: Ich habe schon oft wegen meiner Prüfungsangst keine Antwort gewusst.",
+      "zh": "就算这样想，我肯定也会害怕的：我经常发生因为紧张回答不出来。",
+      "sentenceDe": "Hm. Ich habe bestimmt trotzdem Angst: Ich habe schon oft wegen meiner Prüfungsangst keine Antwort gewusst.",
+      "sentenceZh": "就算这样想，我肯定也会害怕的：我经常发生因为紧张回答不出来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p44",
+      "german": "keine Antwort wissen",
+      "zh": "不知道答案",
+      "sentenceDe": "keine Antwort wissen",
+      "sentenceZh": "不知道答案",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p45",
+      "german": "Wirklich? Da weiß ich aber einen kleinen Trick.",
+      "zh": "真的吗？要解决你这种问题我也有一个小小的窍门。",
+      "sentenceDe": "Wirklich? Da weiß ich aber einen kleinen Trick.",
+      "sentenceZh": "真的吗？要解决你这种问题我也有一个小小的窍门。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p46",
+      "german": "Aber da gibt es tausend Möglichkeiten, die man sich ausdenken kann.",
+      "zh": "我们可以想出上千种可能性来。",
+      "sentenceDe": "Aber da gibt es tausend Möglichkeiten, die man sich ausdenken kann.",
+      "sentenceZh": "我们可以想出上千种可能性来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p47",
+      "german": "sich (D) ausdenken",
+      "zh": "想出",
+      "sentenceDe": "sich (D) ausdenken",
+      "sentenceZh": "想出",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p48",
+      "german": "Sind Sie denn immer sicher, dass Ihre Antworten richtig sind?",
+      "zh": "你是不是总是确信你的答案是对的呢？",
+      "sentenceDe": "Sind Sie denn immer sicher, dass Ihre Antworten richtig sind?",
+      "sentenceZh": "你是不是总是确信你的答案是对的呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p49",
+      "german": "Was machst du denn?",
+      "zh": "你到底在干嘛？",
+      "sentenceDe": "Was machst du denn?",
+      "sentenceZh": "你到底在干嘛？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p50",
+      "german": "Eigentlich wollte ich kommen.",
+      "zh": "我原本是想来的。(但是后来我没有来。)",
+      "sentenceDe": "Eigentlich wollte ich kommen.",
+      "sentenceZh": "我原本是想来的。(但是后来我没有来。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p51",
+      "german": "Sie sind eigentlich gut vorbereitet.",
+      "zh": "您原本已经准备得很好了。",
+      "sentenceDe": "Sie sind eigentlich gut vorbereitet.",
+      "sentenceZh": "您原本已经准备得很好了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p52",
+      "german": "Vielleicht finden Sie ja noch ein paar kleine Fehler.",
+      "zh": "也许你还可以找到一些小错误吧。",
+      "sentenceDe": "Vielleicht finden Sie ja noch ein paar kleine Fehler.",
+      "sentenceZh": "也许你还可以找到一些小错误吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p53",
+      "german": "Deutsch ist ja schwer.",
+      "zh": "德语还是蛮难的。",
+      "sentenceDe": "Deutsch ist ja schwer.",
+      "sentenceZh": "德语还是蛮难的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-5-p54",
+      "german": "Machen Sie sich doch eine Liste mit allen Grammatikthemen.",
+      "zh": "就请你做一个把所有语法点都列在上面的清单吧。",
+      "sentenceDe": "Machen Sie sich doch eine Liste mit allen Grammatikthemen.",
+      "sentenceZh": "就请你做一个把所有语法点都列在上面的清单吧。",
+      "pos": "phrase"
+    }
+  ]
+}

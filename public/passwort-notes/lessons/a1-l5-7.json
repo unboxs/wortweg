@@ -1,0 +1,733 @@
+{
+  "id": "a1-l5-7",
+  "level": "A1",
+  "lektion": 5,
+  "teil": 7,
+  "title": "Lektion 5-7 Eine Spezialität aus Hamburg",
+  "topic": "Eine Spezialität aus Hamburg",
+  "excerpt": "人称代词的四格形式，加四格宾语的介词 für 和 ohne",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 5"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 5"
+  ],
+  "date": "2013-08-20",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%205/2013/08/20/lektion-5-7.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l5-7-s01",
+      "order": 1,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l5-7-s02",
+      "order": 2,
+      "heading": "人称代词的四格形式 Akkusativformen der Pronomen",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "人称代词的四格形式 Akkusativformen der Pronomen"
+      ],
+      "kind": "mixed",
+      "body_text": "Beispiele:\nIch liebe dich. | 我爱你。 | Du liebst mich. | 你爱我\nDich liebe ich. | 我爱你。 | Mich liebst du. | 你爱我。\n[note] 德语中语序和语意是无关的。\n[note] 理由是：\n[note] - 格数：句中的 ich 都是主格，dich 都是宾语。\n[note] - 动词变位：liebe 的主语一定是 ich 而不是 du。",
+      "notes_zh": "德语中语序和语意是无关的。\n理由是：\n格数：句中的 ich 都是主格，dich 都是宾语。\n动词变位：liebe 的主语一定是 ich 而不是 du。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Ich liebe dich.",
+              "我爱你。",
+              "Du liebst mich.",
+              "你爱我"
+            ],
+            [
+              "Dich liebe ich.",
+              "我爱你。",
+              "Mich liebst du.",
+              "你爱我。"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Ich liebe dich.",
+                "我爱你。",
+                "Du liebst mich.",
+                "你爱我"
+              ],
+              [
+                "Dich liebe ich.",
+                "我爱你。",
+                "Mich liebst du.",
+                "你爱我。"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "德语中语序和语意是无关的。"
+            },
+            {
+              "type": "paragraph",
+              "text": "理由是："
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "格数：句中的 ich 都是主格，dich 都是宾语。",
+                  "children": []
+                },
+                {
+                  "text": "动词变位：liebe 的主语一定是 ich 而不是 du。",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich liebe dich.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Du liebst mich.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Dich liebe ich.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Mich liebst du.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l5-7-s03",
+      "order": 3,
+      "heading": "das Pronomen (Akkusativ)",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "人称代词的四格形式 Akkusativformen der Pronomen",
+        "das Pronomen (Akkusativ)"
+      ],
+      "kind": "table",
+      "body_text": " | Sg. |  | Pl. | \n1. Person | ich | mich | wir | uns\n2. Person | du | dich | ihr | euch\n | Sie | Sie | Sie | Sie\n3. Person | er | ihn | sie | sie\n | sie | sie |  | \n | es | es |  | ",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Sg.",
+              "",
+              "Pl.",
+              ""
+            ],
+            [
+              "1. Person",
+              "ich",
+              "mich",
+              "wir",
+              "uns"
+            ],
+            [
+              "2. Person",
+              "du",
+              "dich",
+              "ihr",
+              "euch"
+            ],
+            [
+              "",
+              "Sie",
+              "Sie",
+              "Sie",
+              "Sie"
+            ],
+            [
+              "3. Person",
+              "er",
+              "ihn",
+              "sie",
+              "sie"
+            ],
+            [
+              "",
+              "sie",
+              "sie",
+              "",
+              ""
+            ],
+            [
+              "",
+              "es",
+              "es",
+              "",
+              ""
+            ]
+          ],
+          "n_rows": 7,
+          "n_cols": 5,
+          "has_spans": true,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "Sg.",
+                "",
+                "Pl.",
+                ""
+              ],
+              [
+                "1. Person",
+                "ich",
+                "mich",
+                "wir",
+                "uns"
+              ],
+              [
+                "2. Person",
+                "du",
+                "dich",
+                "ihr",
+                "euch"
+              ],
+              [
+                "",
+                "Sie",
+                "Sie",
+                "Sie",
+                "Sie"
+              ],
+              [
+                "3. Person",
+                "er",
+                "ihn",
+                "sie",
+                "sie"
+              ],
+              [
+                "",
+                "sie",
+                "sie",
+                "",
+                ""
+              ],
+              [
+                "",
+                "es",
+                "es",
+                "",
+                ""
+              ]
+            ],
+            "n_rows": 7,
+            "n_cols": 5,
+            "has_spans": true,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l5-7-s04",
+      "order": 4,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. die Familienidylle, -n 理想和谐的家庭生活\n[note] die Idylle, -n 田园生活，放松和谐的生活状态。\n2. die Idealfrau, -en 理想妻子 Andrea ist die Idealfrau für Kostas. 对于 Kostas 来说，Andrea 是他理想的妻子。\n[note] ideal 理想的，完美的。\n3. das Glück (nur Sg.) 幸福 Die Kinder sind ein großes Glück für uns.\n[note] Glück haben 运气好，很幸福\n[note] Ich habe Glück. 我运气真好，真幸福。",
+      "notes_zh": "die Idylle, -n 田园生活，放松和谐的生活状态。\nideal 理想的，完美的。\nGlück haben 运气好，很幸福\nIch habe Glück. 我运气真好，真幸福。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. die Familienidylle, -n 理想和谐的家庭生活"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "die Idylle, -n 田园生活，放松和谐的生活状态。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. die Idealfrau, -en 理想妻子 Andrea ist die Idealfrau für Kostas. 对于 Kostas 来说，Andrea 是他理想的妻子。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "ideal 理想的，完美的。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. das Glück (nur Sg.) 幸福 Die Kinder sind ein großes Glück für uns."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Glück haben 运气好，很幸福"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ich habe Glück. 我运气真好，真幸福。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "ideal",
+          "zh": "理想的，完美的。",
+          "kind": "word"
+        },
+        {
+          "de": "Ich habe Glück.",
+          "zh": "我运气真好，真幸福。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Familienidylle",
+          "article": "die",
+          "plural": "-n",
+          "zh": "理想和谐的家庭生活",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Idylle",
+          "article": "die",
+          "plural": "-n",
+          "zh": "田园生活，放松和谐的生活状态。",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Idealfrau",
+          "article": "die",
+          "plural": "-en",
+          "zh": "理想妻子",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Glück",
+          "article": "das",
+          "zh": "幸福",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Glück haben",
+          "zh": "运气好，很幸福"
+        }
+      ]
+    },
+    {
+      "id": "a1-l5-7-s05",
+      "order": 5,
+      "heading": "die Präpositionen für, ohne + Akkusativ (加四格宾语的介词 für 和 ohne)",
+      "level": "h2",
+      "heading_path": [
+        "die Präpositionen für, ohne + Akkusativ (加四格宾语的介词 für 和 ohne)"
+      ],
+      "kind": "phrases",
+      "body_text": "für: 为了；对于...来说\nohne: 没有...\nBeispiele:\n- Ich trinke Kaffee ohne Milch. 我喝咖啡不加牛奶。\n- Wir gehen ins Restaurant ohne die Kinder. 我们没有带孩子们一起去饭店。\n- Können die Eltern für ihre Kinder alles machen? 父母真的能为孩子做所有的事情吗？\n- Ich brauche für meine Suppe noch etwas Gemüse. 为了我的汤我需要一些蔬菜。\n[note] ohne 或 für 都可接人或物，但注意提问时是不同的。",
+      "notes_zh": "ohne 或 für 都可接人或物，但注意提问时是不同的。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "für: 为了；对于...来说"
+        },
+        {
+          "type": "paragraph",
+          "text": "ohne: 没有..."
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ich trinke Kaffee ohne Milch. 我喝咖啡不加牛奶。",
+              "children": []
+            },
+            {
+              "text": "Wir gehen ins Restaurant ohne die Kinder. 我们没有带孩子们一起去饭店。",
+              "children": []
+            },
+            {
+              "text": "Können die Eltern für ihre Kinder alles machen? 父母真的能为孩子做所有的事情吗？",
+              "children": []
+            },
+            {
+              "text": "Ich brauche für meine Suppe noch etwas Gemüse. 为了我的汤我需要一些蔬菜。",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "ohne 或 für 都可接人或物，但注意提问时是不同的。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "für",
+          "zh": "为了；对于...来说",
+          "kind": "word"
+        },
+        {
+          "de": "ohne",
+          "zh": "没有...",
+          "kind": "word"
+        },
+        {
+          "de": "Ich trinke Kaffee ohne Milch.",
+          "zh": "我喝咖啡不加牛奶。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir gehen ins Restaurant ohne die Kinder.",
+          "zh": "我们没有带孩子们一起去饭店。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Können die Eltern für ihre Kinder alles machen?",
+          "zh": "父母真的能为孩子做所有的事情吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich brauche für meine Suppe noch etwas Gemüse.",
+          "zh": "为了我的汤我需要一些蔬菜。",
+          "kind": "sentence"
+        },
+        {
+          "de": "ohne",
+          "zh": "或 für 都可接人或物，但注意提问时是不同的。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l5-7-s06",
+      "order": 6,
+      "heading": "W-Frage: 针对介词宾语的划线部分提问",
+      "level": "h3",
+      "heading_path": [
+        "die Präpositionen für, ohne + Akkusativ (加四格宾语的介词 für 和 ohne)",
+        "W-Frage: 针对介词宾语的划线部分提问"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l5-7-s07",
+      "order": 7,
+      "heading": "Beispiele 1:",
+      "level": "h4",
+      "heading_path": [
+        "die Präpositionen für, ohne + Akkusativ (加四格宾语的介词 für 和 ohne)",
+        "W-Frage: 针对介词宾语的划线部分提问",
+        "Beispiele 1:"
+      ],
+      "kind": "phrases",
+      "body_text": "Wir brauchen Geld für unsere Kinder. 为了我们的孩子，我们需要钱。\n[note] 思路：谁 = wer -> für 要求四格 -> wer 的四格 = wen -> für wen\n[note] -> Für wen braucht ihr Geld? 你们是为了谁需要钱？\nWir brauchen Geld für unsere Wohnung. (-> keine Person) 为了我们的那套房子，我们需要钱。\n-> Wofür braucht ihr Geld? 你们是为了什么需要钱？",
+      "notes_zh": "思路：谁 = wer -> für 要求四格 -> wer 的四格 = wen -> für wen\n-> Für wen braucht ihr Geld? 你们是为了谁需要钱？",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wir brauchen Geld für unsere Kinder. 为了我们的孩子，我们需要钱。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "思路：谁 = wer -> für 要求四格 -> wer 的四格 = wen -> für wen"
+            },
+            {
+              "type": "paragraph",
+              "text": "-> Für wen braucht ihr Geld? 你们是为了谁需要钱？"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Wir brauchen Geld für unsere Wohnung. (-> keine Person) 为了我们的那套房子，我们需要钱。"
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Wofür braucht ihr Geld? 你们是为了什么需要钱？"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wir brauchen Geld für unsere Kinder.",
+          "zh": "为了我们的孩子，我们需要钱。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l5-7-s08",
+      "order": 8,
+      "heading": "Beispiele 2:",
+      "level": "h4",
+      "heading_path": [
+        "die Präpositionen für, ohne + Akkusativ (加四格宾语的介词 für 和 ohne)",
+        "W-Frage: 针对介词宾语的划线部分提问",
+        "Beispiele 2:"
+      ],
+      "kind": "phrases",
+      "body_text": "auf etw. warten 等待\nKostas wartet auf seine Frau. (-> Person) Kostas 在等待他的太太。\n-> Auf wen wartet Kostas? Kostas 在等谁？\nKostas wartet auf den Bus. (-> keine Person) Kostas 在等车。\n-> Worauf wartet Kostas? Kostas 在等什么？\n[note] 当 wo 加以元音开头的介词时，需要在中间加 r, 方便发音。",
+      "notes_zh": "当 wo 加以元音开头的介词时，需要在中间加 r, 方便发音。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "auf etw. warten 等待"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kostas wartet auf seine Frau. (-> Person) Kostas 在等待他的太太。"
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Auf wen wartet Kostas? Kostas 在等谁？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kostas wartet auf den Bus. (-> keine Person) Kostas 在等车。"
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Worauf wartet Kostas? Kostas 在等什么？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "当 wo 加以元音开头的介词时，需要在中间加 r, 方便发音。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "auf etw. warten",
+          "zh": "等待",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l5-7-s09",
+      "order": 9,
+      "heading": "Aber: Ausnahme 1",
+      "level": "h4",
+      "heading_path": [
+        "die Präpositionen für, ohne + Akkusativ (加四格宾语的介词 für 和 ohne)",
+        "W-Frage: 针对介词宾语的划线部分提问",
+        "Aber: Ausnahme 1"
+      ],
+      "kind": "note",
+      "body_text": "Ohne dich ist mein Leben nicht schön. (-> Person) 没有你，我的生活一点儿都不美好。\n-> Ohne wen ist den Leben nicht schön? 没有谁你的生活不美好呀？\nOhne Geld ist mein Leben nicht schön. (-> keine Person) 没有钱，我的生活一点儿都不美好。\n-> Ohne was ist den Leben nicht schön? 没有什么你的生活就不美好呀？\n[note] 大多数的介词是符合 wo (+r) + 介词的规律的，例外属于极少数。",
+      "notes_zh": "大多数的介词是符合 wo (+r) + 介词的规律的，例外属于极少数。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ohne dich ist mein Leben nicht schön. (-> Person) 没有你，我的生活一点儿都不美好。"
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Ohne wen ist den Leben nicht schön? 没有谁你的生活不美好呀？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ohne Geld ist mein Leben nicht schön. (-> keine Person) 没有钱，我的生活一点儿都不美好。"
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Ohne was ist den Leben nicht schön? 没有什么你的生活就不美好呀？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "大多数的介词是符合 wo (+r) + 介词的规律的，例外属于极少数。"
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l5-7-s10",
+      "order": 10,
+      "heading": "Ausnahme 2",
+      "level": "h4",
+      "heading_path": [
+        "die Präpositionen für, ohne + Akkusativ (加四格宾语的介词 für 和 ohne)",
+        "W-Frage: 针对介词宾语的划线部分提问",
+        "Ausnahme 2"
+      ],
+      "kind": "phrases",
+      "body_text": "Ich komme aus China. 我来自中国。\n-> Woher kommen Sie? 您来自哪里？\nIch fahre nach Berlin. 我坐车去柏林。\n-> Wohin fahren Sie? 您坐车去哪儿？\nIch lebe in Shanghai. 我生活在上海。\n-> Wo leben Sie? 您住在哪里？\n[note] 去，从哪里来的方向性疑问词，在哪里的方位疑问词是特定的。即 woher, wohin, wo。",
+      "notes_zh": "去，从哪里来的方向性疑问词，在哪里的方位疑问词是特定的。即 woher, wohin, wo。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ich komme aus China. 我来自中国。"
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Woher kommen Sie? 您来自哪里？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich fahre nach Berlin. 我坐车去柏林。"
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Wohin fahren Sie? 您坐车去哪儿？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich lebe in Shanghai. 我生活在上海。"
+        },
+        {
+          "type": "paragraph",
+          "text": "-> Wo leben Sie? 您住在哪里？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "去，从哪里来的方向性疑问词，在哪里的方位疑问词是特定的。即 woher, wohin, wo。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich komme aus China.",
+          "zh": "我来自中国。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich fahre nach Berlin.",
+          "zh": "我坐车去柏林。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich lebe in Shanghai.",
+          "zh": "我生活在上海。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

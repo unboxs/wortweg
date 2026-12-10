@@ -136,7 +136,7 @@ export function ExampleList({
               {example.audioName && deckId && (
                 <button
                   type="button"
-                  className="mt-0.5 shrink-0 cursor-pointer rounded-md p-1 text-zinc-400 hover:bg-amber-400/15 hover:text-amber-500 dark:hover:text-amber-300"
+                  className="mt-0.5 shrink-0 cursor-pointer rounded-md p-1 text-zinc-400 hover:bg-duo-soft hover:text-duo dark:hover:text-[#89e219]"
                   title="播放例句原声"
                   onClick={() => void speakExample(deckId, example.audioName!)}
                 >

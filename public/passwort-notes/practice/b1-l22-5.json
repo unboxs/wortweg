@@ -1,0 +1,446 @@
+{
+  "lessonId": "b1-l22-5",
+  "unitId": "pd-b1-l22-5",
+  "items": [
+    {
+      "id": "pd-b1-l22-5-p1",
+      "german": "Pontresina vor dem Aufkommen des Tourismus.",
+      "zh": "面临旅游业发展的 Pontresina。",
+      "sentenceDe": "Pontresina vor dem Aufkommen des Tourismus.",
+      "sentenceZh": "面临旅游业发展的 Pontresina。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p2",
+      "german": "Aufkommen des Tourismus",
+      "zh": "旅游业的出现，旅游业的发展",
+      "sentenceDe": "Aufkommen des Tourismus",
+      "sentenceZh": "旅游业的出现，旅游业的发展",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p3",
+      "german": "Meine Arbeit an der Bernina-Talstation ist sehr saisonabhängig.",
+      "zh": "我在 Bernina 山谷车站的工作非常依赖于季节。",
+      "sentenceDe": "Meine Arbeit an der Bernina-Talstation ist sehr saisonabhängig.",
+      "sentenceZh": "我在 Bernina 山谷车站的工作非常依赖于季节。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p4",
+      "german": "saisonabhängig",
+      "zh": "依赖季节的 = abhängig von der Saison",
+      "sentenceDe": "saisonabhängig",
+      "sentenceZh": "依赖季节的 = abhängig von der Saison",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p5",
+      "german": "Außerhalb der Saison braucht Ursula nicht zu arbeiten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Außerhalb der Saison braucht Ursula nicht zu arbeiten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p6",
+      "german": "brauchen nicht zu + inf.",
+      "zh": "不需要做某事",
+      "sentenceDe": "brauchen nicht zu + inf.",
+      "sentenceZh": "不需要做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p7",
+      "german": "Wenn man in dieser Branche tätig ist, hat man Kontakt mit Menschen aus aller Welt.",
+      "zh": "如果我们在这个领域工作，我们就可以接触到全世界来的不同的人。",
+      "sentenceDe": "Wenn man in dieser Branche tätig ist, hat man Kontakt mit Menschen aus aller Welt.",
+      "sentenceZh": "如果我们在这个领域工作，我们就可以接触到全世界来的不同的人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p8",
+      "german": "tätig sein",
+      "zh": "在某个领域工作 (= arbeiten)",
+      "sentenceDe": "tätig sein",
+      "sentenceZh": "在某个领域工作 (= arbeiten)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p9",
+      "german": "Kontakt mit jm.",
+      "zh": "和某人接触",
+      "sentenceDe": "Kontakt mit jm.",
+      "sentenceZh": "和某人接触",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p10",
+      "german": "In der Tourismusbrauche sollte man möglichst immer freundlich und gut gelaunt sein.",
+      "zh": "那么在旅游业这个行业，人们必须尽可能的始终保持友好和好心情。",
+      "sentenceDe": "In der Tourismusbrauche sollte man möglichst immer freundlich und gut gelaunt sein.",
+      "sentenceZh": "那么在旅游业这个行业，人们必须尽可能的始终保持友好和好心情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p11",
+      "german": "möglichst immer",
+      "zh": "尽可能总是",
+      "sentenceDe": "möglichst immer",
+      "sentenceZh": "尽可能总是",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p12",
+      "german": "zwar …, aber …",
+      "zh": "虽然，但是",
+      "sentenceDe": "zwar …, aber …",
+      "sentenceZh": "虽然，但是",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p13",
+      "german": "zwar",
+      "zh": "占位，aber 不占位",
+      "sentenceDe": "zwar",
+      "sentenceZh": "占位，aber 不占位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p14",
+      "german": "nicht nur …, sondern auch …",
+      "zh": "不仅，而且",
+      "sentenceDe": "nicht nur …, sondern auch …",
+      "sentenceZh": "不仅，而且",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p15",
+      "german": "sowohl … als auch/sowohl … wie …",
+      "zh": "既，又",
+      "sentenceDe": "sowohl … als auch/sowohl … wie …",
+      "sentenceZh": "既，又",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p16",
+      "german": "nicht nur …, sondern auch …",
+      "zh": "中间必须用逗号隔开",
+      "sentenceDe": "nicht nur …, sondern auch …",
+      "sentenceZh": "中间必须用逗号隔开",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p17",
+      "german": "sowohl … als auch",
+      "zh": "中间没有逗号",
+      "sentenceDe": "sowohl … als auch",
+      "sentenceZh": "中间没有逗号",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p18",
+      "german": "entweder … oder …",
+      "zh": "要么，那么",
+      "sentenceDe": "entweder … oder …",
+      "sentenceZh": "要么，那么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p19",
+      "german": "weder … noch …",
+      "zh": "既不，也不",
+      "sentenceDe": "weder … noch …",
+      "sentenceZh": "既不，也不",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p20",
+      "german": "Das Restaurant ist zwar teuer, aber sehr gut.",
+      "zh": "这家饭店虽然贵，但是非常的好。",
+      "sentenceDe": "Das Restaurant ist zwar teuer, aber sehr gut.",
+      "sentenceZh": "这家饭店虽然贵，但是非常的好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p21",
+      "german": "Ich spreche nicht nur Deutsch, sondern auch Englisch.",
+      "zh": "我不仅说德语，还说英语。",
+      "sentenceDe": "Ich spreche nicht nur Deutsch, sondern auch Englisch.",
+      "sentenceZh": "我不仅说德语，还说英语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p22",
+      "german": "Ich spreche sowohl Deutsch als auch Englisch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich spreche sowohl Deutsch als auch Englisch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p23",
+      "german": "Spaß machen die Berge sowohl im Winter wie im Sommer.",
+      "zh": "不管是冬天还是夏天，大山都会给我们带来乐趣。",
+      "sentenceDe": "Spaß machen die Berge sowohl im Winter wie im Sommer.",
+      "sentenceZh": "不管是冬天还是夏天，大山都会给我们带来乐趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p24",
+      "german": "Nächstes Jahr fahren wir im Urlaub entweder nach Italien oder nach Spanien.",
+      "zh": "明年我们度假，要么去意大利，要么去西班牙。",
+      "sentenceDe": "Nächstes Jahr fahren wir im Urlaub entweder nach Italien oder nach Spanien.",
+      "sentenceZh": "明年我们度假，要么去意大利，要么去西班牙。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p25",
+      "german": "In der Hochsaison habe ich weder Wochenende noch Freizeit.",
+      "zh": "在旺季我既没有周末也没有业余时间。",
+      "sentenceDe": "In der Hochsaison habe ich weder Wochenende noch Freizeit.",
+      "sentenceZh": "在旺季我既没有周末也没有业余时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p26",
+      "german": "Das Wetter ist zwar nicht gut, aber wir haben einen Spaziergang gemacht.",
+      "zh": "虽然天气不是很好，我们还是可以去散步。",
+      "sentenceDe": "Das Wetter ist zwar nicht gut, aber wir haben einen Spaziergang gemacht.",
+      "sentenceZh": "虽然天气不是很好，我们还是可以去散步。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p27",
+      "german": "Zwar ist das Wetter nicht gut, aber wir haben einen Spaziergang gemacht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zwar ist das Wetter nicht gut, aber wir haben einen Spaziergang gemacht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p28",
+      "german": "Das Wetter ist zwar nicht gut, wir haben aber einen Spaziergang gemacht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Wetter ist zwar nicht gut, wir haben aber einen Spaziergang gemacht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p29",
+      "german": "Entweder ist man ein flexibler Typ, oder man hat keine Chance.",
+      "zh": "要么你是非常灵活的类型，要么你就没有任何机会。",
+      "sentenceDe": "Entweder ist man ein flexibler Typ, oder man hat keine Chance.",
+      "sentenceZh": "要么你是非常灵活的类型，要么你就没有任何机会。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p30",
+      "german": "Wir haben nicht nur europäische Gäste, sondern die Gäste kommen auch aus Übersee.",
+      "zh": "我们不仅有欧洲的客人，我们的客人还来自于海外。",
+      "sentenceDe": "Wir haben nicht nur europäische Gäste, sondern die Gäste kommen auch aus Übersee.",
+      "sentenceZh": "我们不仅有欧洲的客人，我们的客人还来自于海外。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p31",
+      "german": "Konjunktionen und, aber, oder, denn, sondern, stehen immer auf Position 0.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Konjunktionen und, aber, oder, denn, sondern, stehen immer auf Position 0.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p32",
+      "german": "und, aber, oder, denn, sondern",
+      "zh": "这几个连词都是零占位，也就是说，不会改变后面句子的语序。",
+      "sentenceDe": "und, aber, oder, denn, sondern",
+      "sentenceZh": "这几个连词都是零占位，也就是说，不会改变后面句子的语序。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-v1",
+      "german": "die SMS",
+      "zh": "(手机) 短信",
+      "sentenceDe": "die SMS",
+      "sentenceZh": "(手机) 短信",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-5-v2",
+      "german": "die SMS-Nachricht",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die SMS-Nachricht",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-5-v3",
+      "german": "der Schnee",
+      "zh": "雪",
+      "sentenceDe": "der Schnee",
+      "sentenceZh": "雪",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-5-v4",
+      "german": "das Wesen",
+      "zh": "本质",
+      "sentenceDe": "das Wesen",
+      "sentenceZh": "本质",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-5-p33",
+      "german": "vi. schneien",
+      "zh": "下雪",
+      "sentenceDe": "vi. schneien",
+      "sentenceZh": "下雪",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p34",
+      "german": "Es schneit.",
+      "zh": "下雪了。",
+      "sentenceDe": "Es schneit.",
+      "sentenceZh": "下雪了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p35",
+      "german": "aufgeregt",
+      "zh": "激动的，紧张的 Andere warten aufgeregt auf den Lehrer. 其他人十分紧张地等待着老师的出现。",
+      "sentenceDe": "aufgeregt",
+      "sentenceZh": "激动的，紧张的 Andere warten aufgeregt auf den Lehrer. 其他人十分紧张地等待着老师的出现。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p36",
+      "german": "verschicken",
+      "zh": "发送 Ein paar Teilnehmer verschicken noch schnell eine SMS. 有几个参加者还在那里很快的发送短信。",
+      "sentenceDe": "verschicken",
+      "sentenceZh": "发送 Ein paar Teilnehmer verschicken noch schnell eine SMS. 有几个参加者还在那里很快的发送短信。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p37",
+      "german": "ein paar = einige",
+      "zh": "一些，若干",
+      "sentenceDe": "ein paar = einige",
+      "sentenceZh": "一些，若干",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p38",
+      "german": "senkrecht",
+      "zh": "垂直的",
+      "sentenceDe": "senkrecht",
+      "sentenceZh": "垂直的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p39",
+      "german": "senken",
+      "zh": "降低，使某物下降",
+      "sentenceDe": "senken",
+      "sentenceZh": "降低，使某物下降",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p40",
+      "german": "waag(e)recht",
+      "zh": "水平的",
+      "sentenceDe": "waag(e)recht",
+      "sentenceZh": "水平的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p41",
+      "german": "runtergehen (ugs.)",
+      "zh": "下降 Die Piste ist so steil, dass man denkt, sie geht senkrecht runter. 这条滑雪道是如此的陡，以至于人们觉得它是垂直向下的。",
+      "sentenceDe": "runtergehen (ugs.)",
+      "sentenceZh": "下降 Die Piste ist so steil, dass man denkt, sie geht senkrecht runter. 这条滑雪道是如此的陡，以至于人们觉得它是垂直向下的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p42",
+      "german": "runter = hinunter/herunter",
+      "zh": "（笔记短语）",
+      "sentenceDe": "runter = hinunter/herunter",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p43",
+      "german": "so … dass …",
+      "zh": "如此，以至于",
+      "sentenceDe": "so … dass …",
+      "sentenceZh": "如此，以至于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p44",
+      "german": "schwach",
+      "zh": "虚弱 Ich bin noch ganz schwach in den Knien. 我的膝盖还很虚弱。",
+      "sentenceDe": "schwach",
+      "sentenceZh": "虚弱 Ich bin noch ganz schwach in den Knien. 我的膝盖还很虚弱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p45",
+      "german": "dünn",
+      "zh": "瘦的；薄的；稀薄的 Meine Jacke ist zu dünn. 我的夹克太薄了。",
+      "sentenceDe": "dünn",
+      "sentenceZh": "瘦的；薄的；稀薄的 Meine Jacke ist zu dünn. 我的夹克太薄了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p46",
+      "german": "so was von … (ugs.)",
+      "zh": "(表示惊讶，气愤) 真没想到 Die Nora finde ich so was von hässlich! 我觉得 Nora 真的是太丑了！",
+      "sentenceDe": "so was von … (ugs.)",
+      "sentenceZh": "(表示惊讶，气愤) 真没想到 Die Nora finde ich so was von hässlich! 我觉得 Nora 真的是太丑了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p47",
+      "german": "wesentlich",
+      "zh": "根本的 Micha fährt wesentlich besser als Eva. Micha 滑的要比 Eva 好的多。",
+      "sentenceDe": "wesentlich",
+      "sentenceZh": "根本的 Micha fährt wesentlich besser als Eva. Micha 滑的要比 Eva 好的多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p48",
+      "german": "Micha fährt viel besser als Eva.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Micha fährt viel besser als Eva.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p49",
+      "german": "konzentriert (sein)",
+      "zh": "全神贯注的 Fred ist nicht immer ganz konzentriert. Fred 并不总是集中精力的。",
+      "sentenceDe": "konzentriert (sein)",
+      "sentenceZh": "全神贯注的 Fred ist nicht immer ganz konzentriert. Fred 并不总是集中精力的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p50",
+      "german": "sich (A) auf etwas (A) konzentrieren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sich (A) auf etwas (A) konzentrieren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-5-p51",
+      "german": "sich (A) in jn. verlieben",
+      "zh": "爱上某人 Sophie hat sich in den Skilehrer verliebt. Sophie 爱上了那个滑雪老师。",
+      "sentenceDe": "sich (A) in jn. verlieben",
+      "sentenceZh": "爱上某人 Sophie hat sich in den Skilehrer verliebt. Sophie 爱上了那个滑雪老师。",
+      "pos": "phrase"
+    }
+  ]
+}

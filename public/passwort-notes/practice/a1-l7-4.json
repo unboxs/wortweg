@@ -1,0 +1,469 @@
+{
+  "lessonId": "a1-l7-4",
+  "unitId": "pd-a1-l7-4",
+  "items": [
+    {
+      "id": "pd-a1-l7-4-v1",
+      "german": "der Schlüssel",
+      "zh": "钥匙",
+      "sentenceDe": "der Schlüssel",
+      "sentenceZh": "钥匙",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-4-v2",
+      "german": "der Spaß",
+      "zh": "高兴，乐趣",
+      "sentenceDe": "der Spaß",
+      "sentenceZh": "高兴，乐趣",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-4-v3",
+      "german": "Spaß haben",
+      "zh": "过得很开心",
+      "sentenceDe": "Spaß haben",
+      "sentenceZh": "过得很开心"
+    },
+    {
+      "id": "pd-a1-l7-4-v4",
+      "german": "das Klo",
+      "zh": "厕所 (口语)",
+      "sentenceDe": "das Klo",
+      "sentenceZh": "厕所 (口语)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-4-v5",
+      "german": "die Nacht",
+      "zh": "夜",
+      "sentenceDe": "die Nacht",
+      "sentenceZh": "夜",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-4-v6",
+      "german": "der Blick",
+      "zh": "(望出去可见的) 风景，景色",
+      "sentenceDe": "der Blick",
+      "sentenceZh": "(望出去可见的) 风景，景色",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-4-v7",
+      "german": "die Übernachtung",
+      "zh": "夜宿，留宿",
+      "sentenceDe": "die Übernachtung",
+      "sentenceZh": "夜宿，留宿",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-4-v8",
+      "german": "die Hilfe",
+      "zh": "帮助，帮忙",
+      "sentenceDe": "die Hilfe",
+      "sentenceZh": "帮助，帮忙",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l7-4-p1",
+      "german": "an",
+      "zh": "在...旁边，(紧靠) 在...上",
+      "sentenceDe": "an",
+      "sentenceZh": "在...旁边，(紧靠) 在...上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p2",
+      "german": "an der Rezeption",
+      "zh": "在酒店前台",
+      "sentenceDe": "an der Rezeption",
+      "sentenceZh": "在酒店前台",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p3",
+      "german": "an Tisch sitzen",
+      "zh": "坐在桌边",
+      "sentenceDe": "an Tisch sitzen",
+      "sentenceZh": "坐在桌边",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p4",
+      "german": "an",
+      "zh": "+ 三格/四格 (静三动四)",
+      "sentenceDe": "an",
+      "sentenceZh": "+ 三格/四格 (静三动四)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p5",
+      "german": "am Morgen, am Vormittag, am Mittag",
+      "zh": "（笔记短语）",
+      "sentenceDe": "am Morgen, am Vormittag, am Mittag",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p6",
+      "german": "an der Rezeption: der",
+      "zh": "是 die 的三格形式。",
+      "sentenceDe": "an der Rezeption: der",
+      "sentenceZh": "是 die 的三格形式。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p7",
+      "german": "Grüß Gott!",
+      "zh": "你好！(奥地利，南德) Grüß Gott, Herr Jajewski. Jajewski 先生你好。",
+      "sentenceDe": "Grüß Gott!",
+      "sentenceZh": "你好！(奥地利，南德) Grüß Gott, Herr Jajewski. Jajewski 先生你好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p8",
+      "german": "grüßen",
+      "zh": "问候 / Gott 上帝，神明",
+      "sentenceDe": "grüßen",
+      "sentenceZh": "问候 / Gott 上帝，神明",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p9",
+      "german": "mit",
+      "zh": "跟，同，和...一起 Ich habe mit Frau Walketseder telefoniert. 我和 Walketseder 女士通过话。",
+      "sentenceDe": "mit",
+      "sentenceZh": "跟，同，和...一起 Ich habe mit Frau Walketseder telefoniert. 我和 Walketseder 女士通过话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p10",
+      "german": "telefonieren (不及物动词) + mit jm.",
+      "zh": "和某人讲电话",
+      "sentenceDe": "telefonieren (不及物动词) + mit jm.",
+      "sentenceZh": "和某人讲电话",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p11",
+      "german": "stimmen",
+      "zh": "对，正确 Mann sagt, hier gibt es eine schöne Altstadt. Stimmt das? 听说这里有座非常美丽的老城。是不是这样呢？",
+      "sentenceDe": "stimmen",
+      "sentenceZh": "对，正确 Mann sagt, hier gibt es eine schöne Altstadt. Stimmt das? 听说这里有座非常美丽的老城。是不是这样呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p12",
+      "german": "Stimmt das? = Ist das richtig / wahr?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Stimmt das? = Ist das richtig / wahr?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p13",
+      "german": "Ja, das stimmt. / Nein, das stimmt nicht.",
+      "zh": "是的。/ 不是这样的。",
+      "sentenceDe": "Ja, das stimmt. / Nein, das stimmt nicht.",
+      "sentenceZh": "是的。/ 不是这样的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p14",
+      "german": "sehr",
+      "zh": "强调 bitte 的语气和程度。",
+      "sentenceDe": "sehr",
+      "sentenceZh": "强调 bitte 的语气和程度。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p15",
+      "german": "bitte sehr",
+      "zh": "别客气，没关系",
+      "sentenceDe": "bitte sehr",
+      "sentenceZh": "别客气，没关系",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p16",
+      "german": "danke sehr",
+      "zh": "非常感谢",
+      "sentenceDe": "danke sehr",
+      "sentenceZh": "非常感谢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p17",
+      "german": "danke schön",
+      "zh": "多谢 Hier ist Ihr Schlüssel. Danke schön. 这是您的钥匙，非常感谢。",
+      "sentenceDe": "danke schön",
+      "sentenceZh": "多谢 Hier ist Ihr Schlüssel. Danke schön. 这是您的钥匙，非常感谢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p18",
+      "german": "bitte schön",
+      "zh": "回答",
+      "sentenceDe": "bitte schön",
+      "sentenceZh": "回答",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p19",
+      "german": "Viel Spaß!",
+      "zh": "祝你愉快！",
+      "sentenceDe": "Viel Spaß!",
+      "sentenceZh": "祝你愉快！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p20",
+      "german": "Viel Spaß in Salzburg!",
+      "zh": "在萨尔茨堡玩得开心哦！",
+      "sentenceDe": "Viel Spaß in Salzburg!",
+      "sentenceZh": "在萨尔茨堡玩得开心哦！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p21",
+      "german": "Viel Spaß in Deutschland!",
+      "zh": "在德国玩得开心哦！",
+      "sentenceDe": "Viel Spaß in Deutschland!",
+      "sentenceZh": "在德国玩得开心哦！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p22",
+      "german": "zurück/gehen",
+      "zh": "走回，回去 Papa ist ins Haus zurückgegangen. 爸爸又走回屋子里去了。",
+      "sentenceDe": "zurück/gehen",
+      "sentenceZh": "走回，回去 Papa ist ins Haus zurückgegangen. 爸爸又走回屋子里去了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p23",
+      "german": "zurück",
+      "zh": "副词：回去",
+      "sentenceDe": "zurück",
+      "sentenceZh": "副词：回去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p24",
+      "german": "Ich bin zurück.",
+      "zh": "我回来了。",
+      "sentenceDe": "Ich bin zurück.",
+      "sentenceZh": "我回来了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p25",
+      "german": "langweilig",
+      "zh": "无聊的 Die Reise war so langweilig! 旅行真无聊啊！",
+      "sentenceDe": "langweilig",
+      "sentenceZh": "无聊的 Die Reise war so langweilig! 旅行真无聊啊！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p26",
+      "german": "Ich bin langweilig.",
+      "zh": "我是一个无趣的人。",
+      "sentenceDe": "Ich bin langweilig.",
+      "sentenceZh": "我是一个无趣的人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p27",
+      "german": "auf",
+      "zh": "在...上面 aufs = auf das",
+      "sentenceDe": "auf",
+      "sentenceZh": "在...上面 aufs = auf das",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p28",
+      "german": "aufs Klo gehen",
+      "zh": "上厕所 (口语) Mama und Julia sind aufs Klo gegangen. 妈妈和 Julia 去上厕所了。",
+      "sentenceDe": "aufs Klo gehen",
+      "sentenceZh": "上厕所 (口语) Mama und Julia sind aufs Klo gegangen. 妈妈和 Julia 去上厕所了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p29",
+      "german": "lange",
+      "zh": "很长，长时间地 Ich habe Hans schon lange nicht gesehen. 我很久都没有看见 Hans 了。",
+      "sentenceDe": "lange",
+      "sentenceZh": "很长，长时间地 Ich habe Hans schon lange nicht gesehen. 我很久都没有看见 Hans 了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p30",
+      "german": "lang",
+      "zh": "长的 Der Fluss ist sehr lang. 这条河非常的长。",
+      "sentenceDe": "lang",
+      "sentenceZh": "长的 Der Fluss ist sehr lang. 这条河非常的长。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p31",
+      "german": "Wir haben lange gewartet.",
+      "zh": "我们等了很久。",
+      "sentenceDe": "Wir haben lange gewartet.",
+      "sentenceZh": "我们等了很久。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p32",
+      "german": "sauer",
+      "zh": "原意：酸的 Die Suppe ist sehr sauer. 这个汤很酸。",
+      "sentenceDe": "sauer",
+      "sentenceZh": "原意：酸的 Die Suppe ist sehr sauer. 这个汤很酸。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p33",
+      "german": "sprechen (及物)",
+      "zh": "+ 语言：Deutsch sprechen 说德语",
+      "sentenceDe": "sprechen (及物)",
+      "sentenceZh": "+ 语言：Deutsch sprechen 说德语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p34",
+      "german": "sprechen (不及物) + mit jm.",
+      "zh": "和某人说话",
+      "sentenceDe": "sprechen (不及物) + mit jm.",
+      "sentenceZh": "和某人说话",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p35",
+      "german": "in der Nacht",
+      "zh": "在晚上 / 深夜 (der 是 die 的第三格)",
+      "sentenceDe": "in der Nacht",
+      "sentenceZh": "在晚上 / 深夜 (der 是 die 的第三格)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p36",
+      "german": "Ich möchte ein Zimmer mit Blick aufs Meer.",
+      "zh": "我想要一个海景的房间。",
+      "sentenceDe": "Ich möchte ein Zimmer mit Blick aufs Meer.",
+      "sentenceZh": "我想要一个海景的房间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p37",
+      "german": "übernachten",
+      "zh": "过夜",
+      "sentenceDe": "übernachten",
+      "sentenceZh": "过夜",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p38",
+      "german": "Hilfe = help (英语)",
+      "zh": "动词为 helfen",
+      "sentenceDe": "Hilfe = help (英语)",
+      "sentenceZh": "动词为 helfen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p39",
+      "german": "Ich brauche Hilfe.",
+      "zh": "我需要帮助。",
+      "sentenceDe": "Ich brauche Hilfe.",
+      "sentenceZh": "我需要帮助。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p40",
+      "german": "Hilfe! Hilfe!",
+      "zh": "救命！",
+      "sentenceDe": "Hilfe! Hilfe!",
+      "sentenceZh": "救命！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p41",
+      "german": "Verben auf -ieren sind regelmäßige Verben.",
+      "zh": "以 -ieren 结尾的动词都是规则动词。",
+      "sentenceDe": "Verben auf -ieren sind regelmäßige Verben.",
+      "sentenceZh": "以 -ieren 结尾的动词都是规则动词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p42",
+      "german": "Verben auf -ieren",
+      "zh": "以 -ieren 结尾的动词",
+      "sentenceDe": "Verben auf -ieren",
+      "sentenceZh": "以 -ieren 结尾的动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p43",
+      "german": "hat buchstabiert",
+      "zh": "拼写",
+      "sentenceDe": "hat buchstabiert",
+      "sentenceZh": "拼写",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p44",
+      "german": "hat fotografiert",
+      "zh": "摄影",
+      "sentenceDe": "hat fotografiert",
+      "sentenceZh": "摄影",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p45",
+      "german": "hat kombiniert",
+      "zh": "配对",
+      "sentenceDe": "hat kombiniert",
+      "sentenceZh": "配对",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p46",
+      "german": "hat markiert",
+      "zh": "标记",
+      "sentenceDe": "hat markiert",
+      "sentenceZh": "标记",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p47",
+      "german": "hat nummeriert",
+      "zh": "标号",
+      "sentenceDe": "hat nummeriert",
+      "sentenceZh": "标号",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p48",
+      "german": "hat organisiert",
+      "zh": "组织",
+      "sentenceDe": "hat organisiert",
+      "sentenceZh": "组织",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p49",
+      "german": "hat repariert",
+      "zh": "修理",
+      "sentenceDe": "hat repariert",
+      "sentenceZh": "修理",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l7-4-p50",
+      "german": "ist spaziert",
+      "zh": "散步",
+      "sentenceDe": "ist spaziert",
+      "sentenceZh": "散步",
+      "pos": "phrase"
+    }
+  ]
+}

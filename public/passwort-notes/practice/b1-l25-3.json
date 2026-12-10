@@ -1,0 +1,774 @@
+{
+  "lessonId": "b1-l25-3",
+  "unitId": "pd-b1-l25-3",
+  "items": [
+    {
+      "id": "pd-b1-l25-3-v1",
+      "german": "die Nachfrage",
+      "zh": "需求",
+      "sentenceDe": "die Nachfrage",
+      "sentenceZh": "需求",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v2",
+      "german": "das Angebot",
+      "zh": "对 … 的供应",
+      "sentenceDe": "das Angebot",
+      "sentenceZh": "对 … 的供应",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v3",
+      "german": "der Internetnutzer",
+      "zh": "上网者",
+      "sentenceDe": "der Internetnutzer",
+      "sentenceZh": "上网者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v4",
+      "german": "der Kauf",
+      "zh": "购买，购物",
+      "sentenceDe": "der Kauf",
+      "sentenceZh": "购买，购物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v5",
+      "german": "der Schiffer",
+      "zh": "船员",
+      "sentenceDe": "der Schiffer",
+      "sentenceZh": "船员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v6",
+      "german": "das Schiff",
+      "zh": "船只",
+      "sentenceDe": "das Schiff",
+      "sentenceZh": "船只",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v7",
+      "german": "der Schiffsführer",
+      "zh": "船长",
+      "sentenceDe": "der Schiffsführer",
+      "sentenceZh": "船长",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v8",
+      "german": "gefangen",
+      "zh": "囚禁的",
+      "sentenceDe": "gefangen",
+      "sentenceZh": "囚禁的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l25-3-v9",
+      "german": "das Baumaterial",
+      "zh": "建筑材料",
+      "sentenceDe": "das Baumaterial",
+      "sentenceZh": "建筑材料",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v10",
+      "german": "der Fall",
+      "zh": "是这么回事",
+      "sentenceDe": "der Fall",
+      "sentenceZh": "是这么回事",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v11",
+      "german": "das Ehepaar",
+      "zh": "夫妇",
+      "sentenceDe": "das Ehepaar",
+      "sentenceZh": "夫妇",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v12",
+      "german": "die Ehe",
+      "zh": "婚姻",
+      "sentenceDe": "die Ehe",
+      "sentenceZh": "婚姻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v13",
+      "german": "das Buch",
+      "zh": "相比电影，更喜欢书",
+      "sentenceDe": "das Buch",
+      "sentenceZh": "相比电影，更喜欢书",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v14",
+      "german": "die Evakuierung",
+      "zh": "撤离",
+      "sentenceDe": "die Evakuierung",
+      "sentenceZh": "撤离",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v15",
+      "german": "die Einwohner",
+      "zh": "使居民撤离村庄",
+      "sentenceDe": "die Einwohner",
+      "sentenceZh": "使居民撤离村庄",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v16",
+      "german": "der Marsch",
+      "zh": "长途行军；行军",
+      "sentenceDe": "der Marsch",
+      "sentenceZh": "长途行军；行军",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v17",
+      "german": "die Sorge",
+      "zh": "忧虑",
+      "sentenceDe": "die Sorge",
+      "sentenceZh": "忧虑",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v18",
+      "german": "der Schiffsjunge",
+      "zh": "见习水手",
+      "sentenceDe": "der Schiffsjunge",
+      "sentenceZh": "见习水手",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v19",
+      "german": "das Frachtschiff",
+      "zh": "货船",
+      "sentenceDe": "das Frachtschiff",
+      "sentenceZh": "货船",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v20",
+      "german": "die Fracht",
+      "zh": "货物",
+      "sentenceDe": "die Fracht",
+      "sentenceZh": "货物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v21",
+      "german": "das Frachtflugzeug",
+      "zh": "货机",
+      "sentenceDe": "das Frachtflugzeug",
+      "sentenceZh": "货机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v22",
+      "german": "später-",
+      "zh": "后来的，日后的",
+      "sentenceDe": "später-",
+      "sentenceZh": "后来的，日后的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l25-3-v23",
+      "german": "der Stiefvater",
+      "zh": "继父",
+      "sentenceDe": "der Stiefvater",
+      "sentenceZh": "继父",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v24",
+      "german": "der Stiefsohn",
+      "zh": "继子",
+      "sentenceDe": "der Stiefsohn",
+      "sentenceZh": "继子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v25",
+      "german": "der Matrose",
+      "zh": "水手",
+      "sentenceDe": "der Matrose",
+      "sentenceZh": "水手",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v26",
+      "german": "der Radarbildschirm",
+      "zh": "雷达显示屏",
+      "sentenceDe": "der Radarbildschirm",
+      "sentenceZh": "雷达显示屏",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v27",
+      "german": "der Bildschirm",
+      "zh": "显示屏",
+      "sentenceDe": "der Bildschirm",
+      "sentenceZh": "显示屏",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v28",
+      "german": "das Steuerrad",
+      "zh": "舵轮，方向盘",
+      "sentenceDe": "das Steuerrad",
+      "sentenceZh": "舵轮，方向盘",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-v29",
+      "german": "das Wissen",
+      "zh": "知识",
+      "sentenceDe": "das Wissen",
+      "sentenceZh": "知识",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-3-p1",
+      "german": "kaufen",
+      "zh": "动词",
+      "sentenceDe": "kaufen",
+      "sentenceZh": "动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p2",
+      "german": "verreisen",
+      "zh": "外出旅行 Wohin verreist ihr dieses Jahr? 今年你们去哪儿旅行呀？",
+      "sentenceDe": "verreisen",
+      "sentenceZh": "外出旅行 Wohin verreist ihr dieses Jahr? 今年你们去哪儿旅行呀？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p3",
+      "german": "reisen, eine Reise machen",
+      "zh": "近义词和短语",
+      "sentenceDe": "reisen, eine Reise machen",
+      "sentenceZh": "近义词和短语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p4",
+      "german": "verreiste, ist verreist",
+      "zh": "动词变位",
+      "sentenceDe": "verreiste, ist verreist",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p5",
+      "german": "mit etwas (D) zu tun haben",
+      "zh": "与 … 有关 Er interessiert sich für alles, was mit Autos zu tun hat. 他对所有和汽车有关的，都很感兴趣。",
+      "sentenceDe": "mit etwas (D) zu tun haben",
+      "sentenceZh": "与 … 有关 Er interessiert sich für alles, was mit Autos zu tun hat. 他对所有和汽车有关的，都很感兴趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p6",
+      "german": "was",
+      "zh": "引导的定语从句",
+      "sentenceDe": "was",
+      "sentenceZh": "引导的定语从句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p7",
+      "german": "erwerben",
+      "zh": "买进；获得",
+      "sentenceDe": "erwerben",
+      "sentenceZh": "买进；获得",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p8",
+      "german": "betrachten = an/sehen",
+      "zh": "仔细看",
+      "sentenceDe": "betrachten = an/sehen",
+      "sentenceZh": "仔细看",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p9",
+      "german": "beobachten",
+      "zh": "观察 (后面加动态的宾语)",
+      "sentenceDe": "beobachten",
+      "sentenceZh": "观察 (后面加动态的宾语)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p10",
+      "german": "hoch/fahren",
+      "zh": "向上 (游) 行驶 Sechs Jahre lang ist er mit ihr den Rhein hoch- und runtergefahren. 在这六年中他驾驶着他的燕子号在莱茵河上来来回回行驶。",
+      "sentenceDe": "hoch/fahren",
+      "sentenceZh": "向上 (游) 行驶 Sechs Jahre lang ist er mit ihr den Rhein hoch- und runtergefahren. 在这六年中他驾驶着他的燕子号在莱茵河上来来回回行驶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p11",
+      "german": "in gewisser Weise",
+      "zh": "在某种程度上 Unsere Kinder lebten in gewisser Weise auf dem Wasser. 当时我们的孩子们从某种意义上来说是生活在水上的。",
+      "sentenceDe": "in gewisser Weise",
+      "sentenceZh": "在某种程度上 Unsere Kinder lebten in gewisser Weise auf dem Wasser. 当时我们的孩子们从某种意义上来说是生活在水上的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p12",
+      "german": "laden",
+      "zh": "装载 Sie spielten mit dem, was wir auf dem Schiff geladen hatten. 当时我们船上装载什么，他们就会玩什么。",
+      "sentenceDe": "laden",
+      "sentenceZh": "装载 Sie spielten mit dem, was wir auf dem Schiff geladen hatten. 当时我们船上装载什么，他们就会玩什么。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p13",
+      "german": "Das Schiff lädt Holz.",
+      "zh": "这艘船装载着木头。",
+      "sentenceDe": "Das Schiff lädt Holz.",
+      "sentenceZh": "这艘船装载着木头。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p14",
+      "german": "dennoch",
+      "zh": "仍然，但是 Und dennoch wollte meine Frau wieder an Land. 尽管这样我的太太还是想要上岸。",
+      "sentenceDe": "dennoch",
+      "sentenceZh": "仍然，但是 Und dennoch wollte meine Frau wieder an Land. 尽管这样我的太太还是想要上岸。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p15",
+      "german": "trotzdem",
+      "zh": "近义词",
+      "sentenceDe": "trotzdem",
+      "sentenceZh": "近义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p16",
+      "german": "aufwachsen",
+      "zh": "长大",
+      "sentenceDe": "aufwachsen",
+      "sentenceZh": "长大",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p17",
+      "german": "vor/ziehen",
+      "zh": "宁愿，更喜欢",
+      "sentenceDe": "vor/ziehen",
+      "sentenceZh": "宁愿，更喜欢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p18",
+      "german": "etwas (A) etwas (D) vorziehen",
+      "zh": "相较于 … (三格宾语) 更偏爱 … (四格宾语)",
+      "sentenceDe": "etwas (A) etwas (D) vorziehen",
+      "sentenceZh": "相较于 … (三格宾语) 更偏爱 … (四格宾语)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p19",
+      "german": "jdn jdm vorziehen",
+      "zh": "相较于 … (三格人称) 更偏爱 … (四格人称)",
+      "sentenceDe": "jdn jdm vorziehen",
+      "sentenceZh": "相较于 … (三格人称) 更偏爱 … (四格人称)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p20",
+      "german": "bevorzugen",
+      "zh": "偏爱",
+      "sentenceDe": "bevorzugen",
+      "sentenceZh": "偏爱",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p21",
+      "german": "etwas (A) vor + etwas (D) bevorzugen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "etwas (A) vor + etwas (D) bevorzugen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p22",
+      "german": "das Dorf evakuieren",
+      "zh": "句型转换",
+      "sentenceDe": "das Dorf evakuieren",
+      "sentenceZh": "句型转换",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p23",
+      "german": "eine lange Strecke ziemlich schnell zu Fuß gehen",
+      "zh": "以相对比较快的速度步行长途跋涉",
+      "sentenceDe": "eine lange Strecke ziemlich schnell zu Fuß gehen",
+      "sentenceZh": "以相对比较快的速度步行长途跋涉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p24",
+      "german": "sorgenfrei",
+      "zh": "无忧无虑的 Ich hatte alles andere als eine sorgenfreie Kindheit. 我根本就没有无忧无虑的童年。",
+      "sentenceDe": "sorgenfrei",
+      "sentenceZh": "无忧无虑的 Ich hatte alles andere als eine sorgenfreie Kindheit. 我根本就没有无忧无虑的童年。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p25",
+      "german": "frei",
+      "zh": "褒义，-los 贬义",
+      "sentenceDe": "frei",
+      "sentenceZh": "褒义，-los 贬义",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p26",
+      "german": "Deutsch ist alles andere als leicht.",
+      "zh": "德语一点读不容易。",
+      "sentenceDe": "Deutsch ist alles andere als leicht.",
+      "sentenceZh": "德语一点读不容易。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p27",
+      "german": "wie gesagt",
+      "zh": "如同所说的那样 Sie war, wie gesagt, mit zwölf sowieso vorbei. 反正正如所说的那样，我12岁的时候童年就已经结束了。",
+      "sentenceDe": "wie gesagt",
+      "sentenceZh": "如同所说的那样 Sie war, wie gesagt, mit zwölf sowieso vorbei. 反正正如所说的那样，我12岁的时候童年就已经结束了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p28",
+      "german": "mit zwölf",
+      "zh": "12岁的时候",
+      "sentenceDe": "mit zwölf",
+      "sentenceZh": "12岁的时候",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p29",
+      "german": "etwas ist vorbei",
+      "zh": "某事已经过去了",
+      "sentenceDe": "etwas ist vorbei",
+      "sentenceZh": "某事已经过去了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p30",
+      "german": "Schiffsjunge ist ein Junge auf dem Schiff",
+      "zh": "船上的小男孩",
+      "sentenceDe": "Schiffsjunge ist ein Junge auf dem Schiff",
+      "sentenceZh": "船上的小男孩",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p31",
+      "german": "die spätere Prüfung",
+      "zh": "以后的考试",
+      "sentenceDe": "die spätere Prüfung",
+      "sentenceZh": "以后的考试",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p32",
+      "german": "sich beklagen",
+      "zh": "抱怨 Alwin beklagt sich nicht über seine harte Kindheit. Alwin 并不抱怨他艰苦的童年。",
+      "sentenceDe": "sich beklagen",
+      "sentenceZh": "抱怨 Alwin beklagt sich nicht über seine harte Kindheit. Alwin 并不抱怨他艰苦的童年。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p33",
+      "german": "sich (A) bei jdm über etwas (A) beklagen",
+      "zh": "向谁抱怨某事",
+      "sentenceDe": "sich (A) bei jdm über etwas (A) beklagen",
+      "sentenceZh": "向谁抱怨某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p34",
+      "german": "Matrose",
+      "zh": "为弱变化阳性名词",
+      "sentenceDe": "Matrose",
+      "sentenceZh": "为弱变化阳性名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p35",
+      "german": "der/das Radar",
+      "zh": "雷达",
+      "sentenceDe": "der/das Radar",
+      "sentenceZh": "雷达",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p36",
+      "german": "die Kenntnis, -se",
+      "zh": "近义词",
+      "sentenceDe": "die Kenntnis, -se",
+      "sentenceZh": "近义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p37",
+      "german": "sich (auf + jdn/etwas A) verlassen",
+      "zh": "信任，依赖 Als Kapitän musste man pausenlos am Steuerrad stehen und sich auf sein Wissen verlassen. 当时的船长必须始终站在舵轮的旁边，并且依靠自己的知识做出判断。",
+      "sentenceDe": "sich (auf + jdn/etwas A) verlassen",
+      "sentenceZh": "信任，依赖 Als Kapitän musste man pausenlos am Steuerrad stehen und sich auf sein Wissen verlassen. 当时的船长必须始终站在舵轮的旁边，并且依靠自己的知识做出判断。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p38",
+      "german": "heraus/finden",
+      "zh": "找出来，查明 Die anderen müssen herausfinden, was richtig und was falsch ist. 其他人必须找出，什么是对的，什么是错的。",
+      "sentenceDe": "heraus/finden",
+      "sentenceZh": "找出来，查明 Die anderen müssen herausfinden, was richtig und was falsch ist. 其他人必须找出，什么是对的，什么是错的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p39",
+      "german": "entspannen",
+      "zh": "放松，缓和 Die Stimme hat etwas Entspannendes. 这个声音里蕴含着让人放松的东西。",
+      "sentenceDe": "entspannen",
+      "sentenceZh": "放松，缓和 Die Stimme hat etwas Entspannendes. 这个声音里蕴含着让人放松的东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p40",
+      "german": "Die Musik hat mich entspannt.",
+      "zh": "音乐让我放松下来。",
+      "sentenceDe": "Die Musik hat mich entspannt.",
+      "sentenceZh": "音乐让我放松下来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p41",
+      "german": "Ich möchte mich entspannen.",
+      "zh": "我想要放松自己。",
+      "sentenceDe": "Ich möchte mich entspannen.",
+      "sentenceZh": "我想要放松自己。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p42",
+      "german": "verboten",
+      "zh": "被禁止的 Es ist verboten, bei Gewitter zu schwimmen. 在雷雨天游泳是被禁止的。",
+      "sentenceDe": "verboten",
+      "sentenceZh": "被禁止的 Es ist verboten, bei Gewitter zu schwimmen. 在雷雨天游泳是被禁止的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p43",
+      "german": "jdm etwas (A) verbieten",
+      "zh": "禁止某人做某事",
+      "sentenceDe": "jdm etwas (A) verbieten",
+      "sentenceZh": "禁止某人做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p44",
+      "german": "An erster Stelle stehen die Bücher.",
+      "zh": "排名第一的是书籍。",
+      "sentenceDe": "An erster Stelle stehen die Bücher.",
+      "sentenceZh": "排名第一的是书籍。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p45",
+      "german": "an erster Stelle stehen",
+      "zh": "排名第一",
+      "sentenceDe": "an erster Stelle stehen",
+      "sentenceZh": "排名第一",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p46",
+      "german": "Mehr als 30% haben schon bei Internet-Auktionen, z.B. ebay, etwas gekauft.",
+      "zh": "超过30%的网民曾经在网上拍卖，例如：曾经在ebay这样的网站上购买过商品。",
+      "sentenceDe": "Mehr als 30% haben schon bei Internet-Auktionen, z.B. ebay, etwas gekauft.",
+      "sentenceZh": "超过30%的网民曾经在网上拍卖，例如：曾经在ebay这样的网站上购买过商品。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p47",
+      "german": "mehr als = über",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mehr als = über",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p48",
+      "german": "Anscheinend ist der Online-Kauf auch für alles interessant, was mit Verreisen zu tun hat: Reisen, Bahn- oder Flugtickets und Hotelzimmer.",
+      "zh": "看起来网上购物对于所有和旅行相关的也很有吸引力，包括旅行、火车票或者飞机票以及酒店房间。",
+      "sentenceDe": "Anscheinend ist der Online-Kauf auch für alles interessant, was mit Verreisen zu tun hat: Reisen, Bahn- oder Flugtickets und Hotelzimmer.",
+      "sentenceZh": "看起来网上购物对于所有和旅行相关的也很有吸引力，包括旅行、火车票或者飞机票以及酒店房间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p49",
+      "german": "was",
+      "zh": "> 指代的是 alles",
+      "sentenceDe": "was",
+      "sentenceZh": "> 指代的是 alles",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p50",
+      "german": "“Ja, das war meine Zeit.“ Wehmütig betrachtet Alwin Würges die wenigen Fotos aus seiner Zeit als Schiffsfrührer auf dem Rhein. Alwin Würges",
+      "zh": "看着那些他在莱茵河上当船长时拍的为数不多的照片，难过地说到：“是啊，那真是我的时代。”",
+      "sentenceDe": "“Ja, das war meine Zeit.“ Wehmütig betrachtet Alwin Würges die wenigen Fotos aus seiner Zeit als Schiffsfrührer auf dem Rhein. Alwin Würges",
+      "sentenceZh": "看着那些他在莱茵河上当船长时拍的为数不多的照片，难过地说到：“是啊，那真是我的时代。”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p51",
+      "german": "betrachten",
+      "zh": "+ 静止的物体",
+      "sentenceDe": "betrachten",
+      "sentenceZh": "+ 静止的物体",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p52",
+      "german": "Platz genug dafür, neben den Transportlasten mit der ganzen Familie in einer gemütlich eingerichteten Wohnung zu leben.",
+      "zh": "“燕子号”上有足够的空间，除了他们运载的货物之外，还能给全家提供一个布置的非常舒适的居所。",
+      "sentenceDe": "Platz genug dafür, neben den Transportlasten mit der ganzen Familie in einer gemütlich eingerichteten Wohnung zu leben.",
+      "sentenceZh": "“燕子号”上有足够的空间，除了他们运载的货物之外，还能给全家提供一个布置的非常舒适的居所。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p53",
+      "german": "einrichten",
+      "zh": "布置",
+      "sentenceDe": "einrichten",
+      "sentenceZh": "布置",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p54",
+      "german": "eingerichtet",
+      "zh": "被布置的",
+      "sentenceDe": "eingerichtet",
+      "sentenceZh": "被布置的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p55",
+      "german": "„Ich hatte das Gefühl von Freiheit, obwohl wir auf dem Schiff doch in gewisser Weise gefangen waren.",
+      "zh": "那个时候我有自由的感觉，虽然我们在船上从某种意义上来说是被束缚住的。",
+      "sentenceDe": "„Ich hatte das Gefühl von Freiheit, obwohl wir auf dem Schiff doch in gewisser Weise gefangen waren.",
+      "sentenceZh": "那个时候我有自由的感觉，虽然我们在船上从某种意义上来说是被束缚住的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p56",
+      "german": "fangen",
+      "zh": "抓住",
+      "sentenceDe": "fangen",
+      "sentenceZh": "抓住",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p57",
+      "german": "gefangen",
+      "zh": "被抓住",
+      "sentenceDe": "gefangen",
+      "sentenceZh": "被抓住",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p58",
+      "german": "Auf dem Schiff konnten sie immer etwas Interessantes zum Spielen finden.",
+      "zh": "在船上他们总是可以找到一些有趣的，可以拿来玩的东西。",
+      "sentenceDe": "Auf dem Schiff konnten sie immer etwas Interessantes zum Spielen finden.",
+      "sentenceZh": "在船上他们总是可以找到一些有趣的，可以拿来玩的东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p59",
+      "german": "etwas Interessantes",
+      "zh": "> 形容词作中性名词",
+      "sentenceDe": "etwas Interessantes",
+      "sentenceZh": "> 形容词作中性名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p60",
+      "german": "„Aber es ist mir schwer gefallen, mich an das Landleben zu gewöhnen“, erinnert Alwin sich. Alwin",
+      "zh": "回忆道：“不过要适应陆地上的生活对我来说真的非常的难。“",
+      "sentenceDe": "„Aber es ist mir schwer gefallen, mich an das Landleben zu gewöhnen“, erinnert Alwin sich. Alwin",
+      "sentenceZh": "回忆道：“不过要适应陆地上的生活对我来说真的非常的难。“",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p61",
+      "german": "etwas fällt jm. schwer",
+      "zh": "某事对某人来说很难",
+      "sentenceDe": "etwas fällt jm. schwer",
+      "sentenceZh": "某事对某人来说很难",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p62",
+      "german": "Tod seines Vaters im Krieg, Bombenangriffe auf sein Dorf, Evakuierung nach Thüringen und 1945, nach sechs Wochen Fußmarsch, nach Hause zurück nach Bendorf, dem völlig zerstörten Dorf am Rhein.",
+      "zh": "父亲已经在战争中去世，村庄遭遇轰炸空袭，撤离到图林根，然在1945年，经过六周的步行跋涉，回到家，回到 Bendorf，那个莱茵河畔一片废墟的村庄。",
+      "sentenceDe": "Tod seines Vaters im Krieg, Bombenangriffe auf sein Dorf, Evakuierung nach Thüringen und 1945, nach sechs Wochen Fußmarsch, nach Hause zurück nach Bendorf, dem völlig zerstörten Dorf am Rhein.",
+      "sentenceZh": "父亲已经在战争中去世，村庄遭遇轰炸空袭，撤离到图林根，然在1945年，经过六周的步行跋涉，回到家，回到 Bendorf，那个莱茵河畔一片废墟的村庄。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p63",
+      "german": "zerstören",
+      "zh": "毁坏，破坏",
+      "sentenceDe": "zerstören",
+      "sentenceZh": "毁坏，破坏",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p64",
+      "german": "zerstört",
+      "zh": "第二分词作形容词，被毁坏的",
+      "sentenceDe": "zerstört",
+      "sentenceZh": "第二分词作形容词，被毁坏的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p65",
+      "german": "Doch Alwin bekalgt sich nicht über diese harte Zeit, er erzählt weiter aus seinem Leben.",
+      "zh": "不过 Alwin 并没有抱怨那段艰苦的时代，他继续讲述他的生活中发生的事情。",
+      "sentenceDe": "Doch Alwin bekalgt sich nicht über diese harte Zeit, er erzählt weiter aus seinem Leben.",
+      "sentenceZh": "不过 Alwin 并没有抱怨那段艰苦的时代，他继续讲述他的生活中发生的事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p66",
+      "german": "Man musste pausenlos am Steuerrad stehen, konnte sich nur auf sein eigenes Gefühl und Wissen verlassen.",
+      "zh": "我们只能始终站在船舵的旁边，并且仅仅依赖自己的感觉和知识。",
+      "sentenceDe": "Man musste pausenlos am Steuerrad stehen, konnte sich nur auf sein eigenes Gefühl und Wissen verlassen.",
+      "sentenceZh": "我们只能始终站在船舵的旁边，并且仅仅依赖自己的感觉和知识。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-3-p67",
+      "german": "sich auf jn/etwas (A) verlassen",
+      "zh": "依赖某人/某物",
+      "sentenceDe": "sich auf jn/etwas (A) verlassen",
+      "sentenceZh": "依赖某人/某物",
+      "pos": "phrase"
+    }
+  ]
+}

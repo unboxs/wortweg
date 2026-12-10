@@ -1,0 +1,222 @@
+{
+  "lessonId": "a1-l2-5",
+  "unitId": "pd-a1-l2-5",
+  "items": [
+    {
+      "id": "pd-a1-l2-5-p1",
+      "german": "Grüß Gott!",
+      "zh": "你好！(南德)",
+      "sentenceDe": "Grüß Gott!",
+      "sentenceZh": "你好！(南德)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p2",
+      "german": "zu Fuß gehen",
+      "zh": "步行",
+      "sentenceDe": "zu Fuß gehen",
+      "sentenceZh": "步行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p3",
+      "german": "ins Kino gehen",
+      "zh": "去看电影 (ins = in das)",
+      "sentenceDe": "ins Kino gehen",
+      "sentenceZh": "去看电影 (ins = in das)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p4",
+      "german": "ins Restaurant gehen",
+      "zh": "去饭店吃饭",
+      "sentenceDe": "ins Restaurant gehen",
+      "sentenceZh": "去饭店吃饭",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p5",
+      "german": "Guten Appetit!",
+      "zh": "祝你胃口好！",
+      "sentenceDe": "Guten Appetit!",
+      "sentenceZh": "祝你胃口好！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p6",
+      "german": "Schönen Dank = Vielen Dank",
+      "zh": "= 非常感谢",
+      "sentenceDe": "Schönen Dank = Vielen Dank",
+      "sentenceZh": "= 非常感谢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-v1",
+      "german": "das Problem",
+      "zh": "问题",
+      "sentenceDe": "das Problem",
+      "sentenceZh": "问题",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-5-v2",
+      "german": "die Frage",
+      "zh": "问题 (可以提问并且回答的问题)",
+      "sentenceDe": "die Frage",
+      "sentenceZh": "问题 (可以提问并且回答的问题)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-5-v3",
+      "german": "das Diktat",
+      "zh": "听写",
+      "sentenceDe": "das Diktat",
+      "sentenceZh": "听写",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-5-v4",
+      "german": "der Tourist",
+      "zh": "旅游者",
+      "sentenceDe": "der Tourist",
+      "sentenceZh": "旅游者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-5-v5",
+      "german": "das Jahr",
+      "zh": "年",
+      "sentenceDe": "das Jahr",
+      "sentenceZh": "年",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-5-p7",
+      "german": "ein Diktat schreiben (做)",
+      "zh": "听写",
+      "sentenceDe": "ein Diktat schreiben (做)",
+      "sentenceZh": "听写",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p8",
+      "german": "Ich reise viel.",
+      "zh": "我旅游了好几次。",
+      "sentenceDe": "Ich reise viel.",
+      "sentenceZh": "我旅游了好几次。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p9",
+      "german": "Ich arbeite viel.",
+      "zh": "我是工作狂。",
+      "sentenceDe": "Ich arbeite viel.",
+      "sentenceZh": "我是工作狂。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p10",
+      "german": "wie alt",
+      "zh": "多大，多久",
+      "sentenceDe": "wie alt",
+      "sentenceZh": "多大，多久",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p11",
+      "german": "A: Wie alt ist die Stadt Köln?",
+      "zh": "科隆这座城市有多老了？ / B: 2000 Jahre. 有2000年的历史了。",
+      "sentenceDe": "A: Wie alt ist die Stadt Köln?",
+      "sentenceZh": "科隆这座城市有多老了？ / B: 2000 Jahre. 有2000年的历史了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p12",
+      "german": "Wie alt bist du?",
+      "zh": "你几岁了？",
+      "sentenceDe": "Wie alt bist du?",
+      "sentenceZh": "你几岁了？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p13",
+      "german": "hoch",
+      "zh": "高",
+      "sentenceDe": "hoch",
+      "sentenceZh": "高",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p14",
+      "german": "wie viele",
+      "zh": "多少 Wie viele Menschen wohnen in Köln? 有多少人居住在科隆？",
+      "sentenceDe": "wie viele",
+      "sentenceZh": "多少 Wie viele Menschen wohnen in Köln? 有多少人居住在科隆？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p15",
+      "german": "wie viele = how many",
+      "zh": "修饰可数名词",
+      "sentenceDe": "wie viele = how many",
+      "sentenceZh": "修饰可数名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p16",
+      "german": "Wie geht's?",
+      "zh": "你好吗？(如果和对方是 siezen 的关系的话，则为 Wie geht's Ihnen?)",
+      "sentenceDe": "Wie geht's?",
+      "sentenceZh": "你好吗？(如果和对方是 siezen 的关系的话，则为 Wie geht's Ihnen?)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p17",
+      "german": "Danke, gut.",
+      "zh": "谢谢，我很好。",
+      "sentenceDe": "Danke, gut.",
+      "sentenceZh": "谢谢，我很好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p18",
+      "german": "Danke, es geht.",
+      "zh": "谢谢，还行。",
+      "sentenceDe": "Danke, es geht.",
+      "sentenceZh": "谢谢，还行。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p19",
+      "german": "Danke, nicht so gut.",
+      "zh": "谢谢，不怎么样。",
+      "sentenceDe": "Danke, nicht so gut.",
+      "sentenceZh": "谢谢，不怎么样。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p20",
+      "german": "Das ist sehr nett.",
+      "zh": "您真客气。",
+      "sentenceDe": "Das ist sehr nett.",
+      "sentenceZh": "您真客气。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p21",
+      "german": "Vielen Dank.",
+      "zh": "非常感谢。",
+      "sentenceDe": "Vielen Dank.",
+      "sentenceZh": "非常感谢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p22",
+      "german": "Schönen Dank.",
+      "zh": "非常感谢。",
+      "sentenceDe": "Schönen Dank.",
+      "sentenceZh": "非常感谢。",
+      "pos": "phrase"
+    }
+  ]
+}

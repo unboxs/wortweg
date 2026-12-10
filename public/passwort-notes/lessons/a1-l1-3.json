@@ -1,0 +1,430 @@
+{
+  "id": "a1-l1-3",
+  "level": "A1",
+  "lektion": 1,
+  "teil": 3,
+  "title": "Lektion 1-3 Die Welt",
+  "topic": "Die Welt",
+  "excerpt": "六大洲和国家名称介绍",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 1"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 1"
+  ],
+  "date": "2013-06-02",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%201/2013/06/02/lektion-1-3.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l1-3-s01",
+      "order": 1,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-3-s02",
+      "order": 2,
+      "heading": "Die sechs Kontinente 六大洲",
+      "level": "h3",
+      "heading_path": [
+        "词汇讲解",
+        "Die sechs Kontinente 六大洲"
+      ],
+      "kind": "vocab",
+      "body_text": "- Afrika 非洲\n- Amerika 美洲\n- Asien 亚洲\n- Australien 大洋洲\n- Europa 欧洲\n- Antarktis 南极洲\n | Länder | \nArgentinien 阿根廷 | Belgien 比利时 | China 中国\nDänemark 丹麦 | Deutschland 德国 | Ekuador 厄瓜多尔\nFrankreich 法国 | Großbritannien 大不列颠 | Honduras 洪都拉斯\nIndien 印度 | Japan 日本 | Kenia 肯尼亚\nLuxemburg 卢森堡 | Marokko 摩洛哥 | Norwegen 挪威\nOman 阿曼 | Österreich 奥地利 | Polen 波兰\nRussland 俄罗斯 | die Schweiz 瑞士 | Spanien 西班牙\nTunesien 突尼斯 | Ungarn 匈牙利 | Vietnam 越南\nZypern 塞浦路斯 |  | ",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "",
+            "Länder",
+            ""
+          ],
+          "rows": [
+            [
+              "",
+              "Länder",
+              ""
+            ],
+            [
+              "Argentinien 阿根廷",
+              "Belgien 比利时",
+              "China 中国"
+            ],
+            [
+              "Dänemark 丹麦",
+              "Deutschland 德国",
+              "Ekuador 厄瓜多尔"
+            ],
+            [
+              "Frankreich 法国",
+              "Großbritannien 大不列颠",
+              "Honduras 洪都拉斯"
+            ],
+            [
+              "Indien 印度",
+              "Japan 日本",
+              "Kenia 肯尼亚"
+            ],
+            [
+              "Luxemburg 卢森堡",
+              "Marokko 摩洛哥",
+              "Norwegen 挪威"
+            ],
+            [
+              "Oman 阿曼",
+              "Österreich 奥地利",
+              "Polen 波兰"
+            ],
+            [
+              "Russland 俄罗斯",
+              "die Schweiz 瑞士",
+              "Spanien 西班牙"
+            ],
+            [
+              "Tunesien 突尼斯",
+              "Ungarn 匈牙利",
+              "Vietnam 越南"
+            ],
+            [
+              "Zypern 塞浦路斯",
+              "",
+              ""
+            ]
+          ],
+          "n_rows": 10,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Afrika 非洲",
+              "children": []
+            },
+            {
+              "text": "Amerika 美洲",
+              "children": []
+            },
+            {
+              "text": "Asien 亚洲",
+              "children": []
+            },
+            {
+              "text": "Australien 大洋洲",
+              "children": []
+            },
+            {
+              "text": "Europa 欧洲",
+              "children": []
+            },
+            {
+              "text": "Antarktis 南极洲",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "",
+              "Länder",
+              ""
+            ],
+            "rows": [
+              [
+                "",
+                "Länder",
+                ""
+              ],
+              [
+                "Argentinien 阿根廷",
+                "Belgien 比利时",
+                "China 中国"
+              ],
+              [
+                "Dänemark 丹麦",
+                "Deutschland 德国",
+                "Ekuador 厄瓜多尔"
+              ],
+              [
+                "Frankreich 法国",
+                "Großbritannien 大不列颠",
+                "Honduras 洪都拉斯"
+              ],
+              [
+                "Indien 印度",
+                "Japan 日本",
+                "Kenia 肯尼亚"
+              ],
+              [
+                "Luxemburg 卢森堡",
+                "Marokko 摩洛哥",
+                "Norwegen 挪威"
+              ],
+              [
+                "Oman 阿曼",
+                "Österreich 奥地利",
+                "Polen 波兰"
+              ],
+              [
+                "Russland 俄罗斯",
+                "die Schweiz 瑞士",
+                "Spanien 西班牙"
+              ],
+              [
+                "Tunesien 突尼斯",
+                "Ungarn 匈牙利",
+                "Vietnam 越南"
+              ],
+              [
+                "Zypern 塞浦路斯",
+                "",
+                ""
+              ]
+            ],
+            "n_rows": 10,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Afrika",
+          "zh": "非洲",
+          "kind": "word"
+        },
+        {
+          "de": "Amerika",
+          "zh": "美洲",
+          "kind": "word"
+        },
+        {
+          "de": "Asien",
+          "zh": "亚洲",
+          "kind": "word"
+        },
+        {
+          "de": "Australien",
+          "zh": "大洋洲",
+          "kind": "word"
+        },
+        {
+          "de": "Europa",
+          "zh": "欧洲",
+          "kind": "word"
+        },
+        {
+          "de": "Antarktis",
+          "zh": "南极洲",
+          "kind": "word"
+        },
+        {
+          "de": "Argentinien",
+          "zh": "阿根廷",
+          "kind": "word"
+        },
+        {
+          "de": "Belgien",
+          "zh": "比利时",
+          "kind": "word"
+        },
+        {
+          "de": "China",
+          "zh": "中国",
+          "kind": "word"
+        },
+        {
+          "de": "Dänemark",
+          "zh": "丹麦",
+          "kind": "word"
+        },
+        {
+          "de": "Deutschland",
+          "zh": "德国",
+          "kind": "word"
+        },
+        {
+          "de": "Ekuador",
+          "zh": "厄瓜多尔",
+          "kind": "word"
+        },
+        {
+          "de": "Frankreich",
+          "zh": "法国",
+          "kind": "word"
+        },
+        {
+          "de": "Großbritannien",
+          "zh": "大不列颠",
+          "kind": "word"
+        },
+        {
+          "de": "Honduras",
+          "zh": "洪都拉斯",
+          "kind": "word"
+        },
+        {
+          "de": "Indien",
+          "zh": "印度",
+          "kind": "word"
+        },
+        {
+          "de": "Japan",
+          "zh": "日本",
+          "kind": "word"
+        },
+        {
+          "de": "Kenia",
+          "zh": "肯尼亚",
+          "kind": "word"
+        },
+        {
+          "de": "Luxemburg",
+          "zh": "卢森堡",
+          "kind": "word"
+        },
+        {
+          "de": "Marokko",
+          "zh": "摩洛哥",
+          "kind": "word"
+        },
+        {
+          "de": "Norwegen",
+          "zh": "挪威",
+          "kind": "word"
+        },
+        {
+          "de": "Oman",
+          "zh": "阿曼",
+          "kind": "word"
+        },
+        {
+          "de": "Österreich",
+          "zh": "奥地利",
+          "kind": "word"
+        },
+        {
+          "de": "Polen",
+          "zh": "波兰",
+          "kind": "word"
+        },
+        {
+          "de": "Russland",
+          "zh": "俄罗斯",
+          "kind": "word"
+        },
+        {
+          "de": "Spanien",
+          "zh": "西班牙",
+          "kind": "word"
+        },
+        {
+          "de": "Tunesien",
+          "zh": "突尼斯",
+          "kind": "word"
+        },
+        {
+          "de": "Ungarn",
+          "zh": "匈牙利",
+          "kind": "word"
+        },
+        {
+          "de": "Vietnam",
+          "zh": "越南",
+          "kind": "word"
+        },
+        {
+          "de": "Zypern",
+          "zh": "塞浦路斯",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Schweiz",
+          "article": "die",
+          "zh": "瑞士",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l1-3-s03",
+      "order": 3,
+      "heading": "课文讲解",
+      "level": "h2",
+      "heading_path": [
+        "课文讲解"
+      ],
+      "kind": "phrases",
+      "body_text": "1. Eine Weltkarte.\n省略句，等价为 Das ist eine Weltkarte.\n2. Hier ist Europa. 这儿是欧洲\n动词前后的成分可以互相调换： Europa ist hier. 陈述句中的动词一定要占据第二位，其他成分是可以互相调换的。\n3. und\n列举两样事物时，两者间可以用 und 连接。列举三样或三样以上的事物时，单个事物间用逗号隔开，末尾两个事物间用 und 连接。如 A, B und C.",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Eine Weltkarte."
+        },
+        {
+          "type": "paragraph",
+          "text": "省略句，等价为 Das ist eine Weltkarte."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Hier ist Europa. 这儿是欧洲"
+        },
+        {
+          "type": "paragraph",
+          "text": "动词前后的成分可以互相调换： Europa ist hier. 陈述句中的动词一定要占据第二位，其他成分是可以互相调换的。"
+        },
+        {
+          "type": "paragraph",
+          "text": "3. und"
+        },
+        {
+          "type": "paragraph",
+          "text": "列举两样事物时，两者间可以用 und 连接。列举三样或三样以上的事物时，单个事物间用逗号隔开，末尾两个事物间用 und 连接。如 A, B und C."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Eine Weltkarte.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Hier ist Europa.",
+          "zh": "这儿是欧洲",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

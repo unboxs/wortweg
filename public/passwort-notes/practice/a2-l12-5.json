@@ -1,0 +1,654 @@
+{
+  "lessonId": "a2-l12-5",
+  "unitId": "pd-a2-l12-5",
+  "items": [
+    {
+      "id": "pd-a2-l12-5-v1",
+      "german": "der Feiertag",
+      "zh": "节日",
+      "sentenceDe": "der Feiertag",
+      "sentenceZh": "节日",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-5-v2",
+      "german": "das Fest",
+      "zh": "节日",
+      "sentenceDe": "das Fest",
+      "sentenceZh": "节日",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-5-v3",
+      "german": "das Frühlingsfest",
+      "zh": "春节",
+      "sentenceDe": "das Frühlingsfest",
+      "sentenceZh": "春节",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-5-v4",
+      "german": "das Geschenk",
+      "zh": "礼物",
+      "sentenceDe": "das Geschenk",
+      "sentenceZh": "礼物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-5-v5",
+      "german": "das Gift",
+      "zh": "毒药",
+      "sentenceDe": "das Gift",
+      "sentenceZh": "毒药",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-5-v6",
+      "german": "christlich",
+      "zh": "基督教的",
+      "sentenceDe": "christlich",
+      "sentenceZh": "基督教的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l12-5-v7",
+      "german": "verstecken",
+      "zh": "藏，隐藏",
+      "sentenceDe": "verstecken",
+      "sentenceZh": "藏，隐藏",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l12-5-v8",
+      "german": "die Jahreszeiten",
+      "zh": "四季",
+      "sentenceDe": "die Jahreszeiten",
+      "sentenceZh": "四季",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-5-v9",
+      "german": "der Frühling",
+      "zh": "春",
+      "sentenceDe": "der Frühling",
+      "sentenceZh": "春",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-5-v10",
+      "german": "der Sommer",
+      "zh": "夏",
+      "sentenceDe": "der Sommer",
+      "sentenceZh": "夏",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-5-v11",
+      "german": "der Herbst",
+      "zh": "秋",
+      "sentenceDe": "der Herbst",
+      "sentenceZh": "秋",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-5-v12",
+      "german": "der Winter",
+      "zh": "冬",
+      "sentenceDe": "der Winter",
+      "sentenceZh": "冬",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-5-p1",
+      "german": "Silvester",
+      "zh": "除夕 (12.31)",
+      "sentenceDe": "Silvester",
+      "sentenceZh": "除夕 (12.31)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p2",
+      "german": "Neujahr",
+      "zh": "新年 (1.1)",
+      "sentenceDe": "Neujahr",
+      "sentenceZh": "新年 (1.1)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p3",
+      "german": "Dreikönig",
+      "zh": "三王来朝节 (1.6)",
+      "sentenceDe": "Dreikönig",
+      "sentenceZh": "三王来朝节 (1.6)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p4",
+      "german": "der Valentinstag, -e",
+      "zh": "情人节 (2.14)",
+      "sentenceDe": "der Valentinstag, -e",
+      "sentenceZh": "情人节 (2.14)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p5",
+      "german": "der Karneval",
+      "zh": "嘉年华 (2月或3月)",
+      "sentenceDe": "der Karneval",
+      "sentenceZh": "嘉年华 (2月或3月)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p6",
+      "german": "Ostern",
+      "zh": "复活节 (4月中旬，立春后第一个满月后的周日)",
+      "sentenceDe": "Ostern",
+      "sentenceZh": "复活节 (4月中旬，立春后第一个满月后的周日)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p7",
+      "german": "der Tag der Arbeit",
+      "zh": "劳动节 (5.1)",
+      "sentenceDe": "der Tag der Arbeit",
+      "sentenceZh": "劳动节 (5.1)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p8",
+      "german": "Pfingsten",
+      "zh": "圣灵降临节 (复活节后第一个星期日)",
+      "sentenceDe": "Pfingsten",
+      "sentenceZh": "圣灵降临节 (复活节后第一个星期日)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p9",
+      "german": "der Nationalfeiertag, -e",
+      "zh": "国庆节 (10.3)",
+      "sentenceDe": "der Nationalfeiertag, -e",
+      "sentenceZh": "国庆节 (10.3)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p10",
+      "german": "der Tag der Deutschen Einheit",
+      "zh": "德国统一日 (10.3)",
+      "sentenceDe": "der Tag der Deutschen Einheit",
+      "sentenceZh": "德国统一日 (10.3)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p11",
+      "german": "die Bundesfeier, -n (CH)",
+      "zh": "瑞士国庆 (8.1)",
+      "sentenceDe": "die Bundesfeier, -n (CH)",
+      "sentenceZh": "瑞士国庆 (8.1)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p12",
+      "german": "Nikolaus",
+      "zh": "尼古拉斯节 (12.6)",
+      "sentenceDe": "Nikolaus",
+      "sentenceZh": "尼古拉斯节 (12.6)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p13",
+      "german": "Heiligabend",
+      "zh": "圣诞夜 (12.24)",
+      "sentenceDe": "Heiligabend",
+      "sentenceZh": "圣诞夜 (12.24)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p14",
+      "german": "Weihnachten",
+      "zh": "圣诞节 (12.25/26)",
+      "sentenceDe": "Weihnachten",
+      "sentenceZh": "圣诞节 (12.25/26)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p15",
+      "german": "am letzten Tag",
+      "zh": "在最后一天 Am letzten Tag im Dezember feiert man Silvester. 在十二月的最后一天，大家一起庆祝除夕。",
+      "sentenceDe": "am letzten Tag",
+      "sentenceZh": "在最后一天 Am letzten Tag im Dezember feiert man Silvester. 在十二月的最后一天，大家一起庆祝除夕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p16",
+      "german": "um Mitternacht",
+      "zh": "在午夜时分 Um Mitternacht gehen die Leute auf die Straße. 人们在午夜12点的时候走上街头。",
+      "sentenceDe": "um Mitternacht",
+      "sentenceZh": "在午夜时分 Um Mitternacht gehen die Leute auf die Straße. 人们在午夜12点的时候走上街头。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p17",
+      "german": "jm. etwas wünschen",
+      "zh": "祝愿 Ich wünsche dir viel Glück für das neue Jahr. 我祝愿你新年好运。",
+      "sentenceDe": "jm. etwas wünschen",
+      "sentenceZh": "祝愿 Ich wünsche dir viel Glück für das neue Jahr. 我祝愿你新年好运。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p18",
+      "german": "verbreiten, vt.",
+      "zh": "传播",
+      "sentenceDe": "verbreiten, vt.",
+      "sentenceZh": "传播",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p19",
+      "german": "Die Meldung ist durch die Presse verbreitet.",
+      "zh": "这一消息通过新闻媒体发布了出去。",
+      "sentenceDe": "Die Meldung ist durch die Presse verbreitet.",
+      "sentenceZh": "这一消息通过新闻媒体发布了出去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p20",
+      "german": "Wo hat Johannes Süßigkeiten versteckt?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo hat Johannes Süßigkeiten versteckt?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p21",
+      "german": "am ersten, zweiten",
+      "zh": "在一号，二号 Am dritten Oktober ist der Tag der Deutschen Einheit. 十月三号是德国的统一日。",
+      "sentenceDe": "am ersten, zweiten",
+      "sentenceZh": "在一号，二号 Am dritten Oktober ist der Tag der Deutschen Einheit. 十月三号是德国的统一日。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p22",
+      "german": "zum ersten Mal",
+      "zh": "第一次 Die Deutschen haben ihren Nationalfeiertag zum ersten Mal 1990 gefeiert. 德国人在1990年的时候第一次庆祝他们的国庆。",
+      "sentenceDe": "zum ersten Mal",
+      "sentenceZh": "第一次 Die Deutschen haben ihren Nationalfeiertag zum ersten Mal 1990 gefeiert. 德国人在1990年的时候第一次庆祝他们的国庆。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p23",
+      "german": "zum zweiten Mal",
+      "zh": "第二次",
+      "sentenceDe": "zum zweiten Mal",
+      "sentenceZh": "第二次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p24",
+      "german": "zum dritten Mal",
+      "zh": "第三次",
+      "sentenceDe": "zum dritten Mal",
+      "sentenceZh": "第三次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p25",
+      "german": "zum zwanzigsten Mal",
+      "zh": "第二十次",
+      "sentenceDe": "zum zwanzigsten Mal",
+      "sentenceZh": "第二十次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p26",
+      "german": "Um Mitternacht gibt es überall ein Feuerwerk.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Um Mitternacht gibt es überall ein Feuerwerk.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p27",
+      "german": "Mitternacht",
+      "zh": "(午夜12点) 是具体的时间点，所以用 um。",
+      "sentenceDe": "Mitternacht",
+      "sentenceZh": "(午夜12点) 是具体的时间点，所以用 um。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p28",
+      "german": "man trinkt Sekt und wünscht sich viel Glück für das neue Jahr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "man trinkt Sekt und wünscht sich viel Glück für das neue Jahr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p29",
+      "german": "jm. etwas wünschen",
+      "zh": "祝愿某人拥有...",
+      "sentenceDe": "jm. etwas wünschen",
+      "sentenceZh": "祝愿某人拥有...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p30",
+      "german": "Ich wünsche dir ein glückliches Neujahr.",
+      "zh": "我祝你新年一切顺利。",
+      "sentenceDe": "Ich wünsche dir ein glückliches Neujahr.",
+      "sentenceZh": "我祝你新年一切顺利。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p31",
+      "german": "Ich wünsche mir / Er wünscht sich zu Weihnachten ein neues Handy.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich wünsche mir / Er wünscht sich zu Weihnachten ein neues Handy.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p32",
+      "german": "Sie wünschen? Was wünschen Sie bitte?",
+      "zh": "您想要些什么吗？",
+      "sentenceDe": "Sie wünschen? Was wünschen Sie bitte?",
+      "sentenceZh": "您想要些什么吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p33",
+      "german": "Was feiert man eigentlich am 1. Mai?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was feiert man eigentlich am 1. Mai?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p34",
+      "german": "an dem ersten Mai = am ersten Mai",
+      "zh": "（笔记短语）",
+      "sentenceDe": "an dem ersten Mai = am ersten Mai",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p35",
+      "german": "Weißt du das nicht? Das ist doch der Internationale Tag der Arbeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Weißt du das nicht? Das ist doch der Internationale Tag der Arbeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p36",
+      "german": "Am 3. Oktober. 1990 haben wir den zum ersten Mal gefeiert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Am 3. Oktober. 1990 haben wir den zum ersten Mal gefeiert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p37",
+      "german": "(1-19) zum ersten Mal",
+      "zh": "第一次",
+      "sentenceDe": "(1-19) zum ersten Mal",
+      "sentenceZh": "第一次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p38",
+      "german": "zum zweiten Mal",
+      "zh": "第二次",
+      "sentenceDe": "zum zweiten Mal",
+      "sentenceZh": "第二次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p39",
+      "german": "zum dritten Mal",
+      "zh": "第三次",
+      "sentenceDe": "zum dritten Mal",
+      "sentenceZh": "第三次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p40",
+      "german": "(>= 20) zum zwanzigsten",
+      "zh": "第二十次",
+      "sentenceDe": "(>= 20) zum zwanzigsten",
+      "sentenceZh": "第二十次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p41",
+      "german": "Ich glaube, weil die Menschen sich da auf das Ende vom Winter freuen, weil sie den Winter vertreiben wollen und auf den Frühling warten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich glaube, weil die Menschen sich da auf das Ende vom Winter freuen, weil sie den Winter vertreiben wollen und auf den Frühling warten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p42",
+      "german": "Ich freue mich auf das Konzert schon.",
+      "zh": "我对这次的音乐会已经非常的期待了。",
+      "sentenceDe": "Ich freue mich auf das Konzert schon.",
+      "sentenceZh": "我对这次的音乐会已经非常的期待了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p43",
+      "german": "auf etwas / jn (A) warten",
+      "zh": "等，等待",
+      "sentenceDe": "auf etwas / jn (A) warten",
+      "sentenceZh": "等，等待",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p44",
+      "german": "Wir haben schon eine Stunde auf dich gewartet!",
+      "zh": "我们已经等了你一个小时了！",
+      "sentenceDe": "Wir haben schon eine Stunde auf dich gewartet!",
+      "sentenceZh": "我们已经等了你一个小时了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p45",
+      "german": "So nennt man den Abend vor dem 1. Januar. Da feiern wir das Ende vom alten Jahr und den Anfang vom neuen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "So nennt man den Abend vor dem 1. Januar. Da feiern wir das Ende vom alten Jahr und den Anfang vom neuen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p46",
+      "german": "nennen + etwas (A.) + etwas (A.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "nennen + etwas (A.) + etwas (A.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p47",
+      "german": "Wir nennen Macau Venedig in Asien.",
+      "zh": "我们将澳门称为亚洲的威尼斯。",
+      "sentenceDe": "Wir nennen Macau Venedig in Asien.",
+      "sentenceZh": "我们将澳门称为亚洲的威尼斯。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p48",
+      "german": "Um 7 Uhr stehe ich jeden Tag auf.",
+      "zh": "我每天7点钟起床。",
+      "sentenceDe": "Um 7 Uhr stehe ich jeden Tag auf.",
+      "sentenceZh": "我每天7点钟起床。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p49",
+      "german": "Um 20.30 Uhr fahren wir ab.",
+      "zh": "晚上8点半的时候我们一起出发。",
+      "sentenceDe": "Um 20.30 Uhr fahren wir ab.",
+      "sentenceZh": "晚上8点半的时候我们一起出发。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p50",
+      "german": "Um Mitternacht gibt es überall Feuerwerk.",
+      "zh": "在12点的时候到处都有烟花。",
+      "sentenceDe": "Um Mitternacht gibt es überall Feuerwerk.",
+      "sentenceZh": "在12点的时候到处都有烟花。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p51",
+      "german": "um Mitternacht = um 12 Uhr in der Nacht",
+      "zh": "（笔记短语）",
+      "sentenceDe": "um Mitternacht = um 12 Uhr in der Nacht",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p52",
+      "german": "am Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend",
+      "zh": "（笔记短语）",
+      "sentenceDe": "am Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p53",
+      "german": "Wann macht ihr Selbstlernen?",
+      "zh": "你们什么时候自学呢？",
+      "sentenceDe": "Wann macht ihr Selbstlernen?",
+      "sentenceZh": "你们什么时候自学呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p54",
+      "german": "Am Abend.",
+      "zh": "在傍晚的时候。",
+      "sentenceDe": "Am Abend.",
+      "sentenceZh": "在傍晚的时候。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p55",
+      "german": "am Montag, am Dienstag, am Mittwoch, am Donnerstag, am Freitag, am Samstag, am Sonntag",
+      "zh": "（笔记短语）",
+      "sentenceDe": "am Montag, am Dienstag, am Mittwoch, am Donnerstag, am Freitag, am Samstag, am Sonntag",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p56",
+      "german": "am ersten Oktober",
+      "zh": "在10月1日 (am ersten Zehnten) 1.10.",
+      "sentenceDe": "am ersten Oktober",
+      "sentenceZh": "在10月1日 (am ersten Zehnten) 1.10.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p57",
+      "german": "am zweiten Oktober",
+      "zh": "在10月2日 (am zweiten Zehnten) 2.10.",
+      "sentenceDe": "am zweiten Oktober",
+      "sentenceZh": "在10月2日 (am zweiten Zehnten) 2.10.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p58",
+      "german": "am dritten Oktober",
+      "zh": "在10月3日 (am dritten Zehnten) 3.10.",
+      "sentenceDe": "am dritten Oktober",
+      "sentenceZh": "在10月3日 (am dritten Zehnten) 3.10.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p59",
+      "german": "am zwangzigsten Oktober",
+      "zh": "在10月20日 (am zwanzigsten Zehnten) 20.10.",
+      "sentenceDe": "am zwangzigsten Oktober",
+      "sentenceZh": "在10月20日 (am zwanzigsten Zehnten) 20.10.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p60",
+      "german": "Am Wochenende gehe ich oft ins Kino.",
+      "zh": "在周末的时候我经常去看电影。",
+      "sentenceDe": "Am Wochenende gehe ich oft ins Kino.",
+      "sentenceZh": "在周末的时候我经常去看电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p61",
+      "german": "Montat (月份)，Jahreszeit (季节)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Montat (月份)，Jahreszeit (季节)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p62",
+      "german": "im Januar, im Dezember",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Januar, im Dezember",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p63",
+      "german": "im Frühling, im Sommer, im Herbst, im Winter",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Frühling, im Sommer, im Herbst, im Winter",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p64",
+      "german": "1989, 1990 (= im Jahr 1990)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1989, 1990 (= im Jahr 1990)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p65",
+      "german": "Im Jahr 1980 bin ich geboren. = Ich bin 1980 geboren.",
+      "zh": "我在1980年的时候出生。",
+      "sentenceDe": "Im Jahr 1980 bin ich geboren. = Ich bin 1980 geboren.",
+      "sentenceZh": "我在1980年的时候出生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p66",
+      "german": "Im Sommer ist es hier sehr heiß.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Im Sommer ist es hier sehr heiß.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p67",
+      "german": "Wann ist es sehr heiß?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wann ist es sehr heiß?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p68",
+      "german": "Es ist jetzt 18 Uhr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es ist jetzt 18 Uhr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-5-p69",
+      "german": "Wie spät ist es?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie spät ist es?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

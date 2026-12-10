@@ -1,0 +1,267 @@
+{
+  "lessonId": "a2-l15-4",
+  "unitId": "pd-a2-l15-4",
+  "items": [
+    {
+      "id": "pd-a2-l15-4-v1",
+      "german": "der Walzer",
+      "zh": "华尔兹舞，圆舞曲",
+      "sentenceDe": "der Walzer",
+      "sentenceZh": "华尔兹舞，圆舞曲",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-4-v2",
+      "german": "Walzer tanzen",
+      "zh": "跳华尔兹舞",
+      "sentenceDe": "Walzer tanzen",
+      "sentenceZh": "跳华尔兹舞"
+    },
+    {
+      "id": "pd-a2-l15-4-v3",
+      "german": "die Verletzung",
+      "zh": "损伤，伤",
+      "sentenceDe": "die Verletzung",
+      "sentenceZh": "损伤，伤",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-4-v4",
+      "german": "Verletzung haben",
+      "zh": "受伤",
+      "sentenceDe": "Verletzung haben",
+      "sentenceZh": "受伤"
+    },
+    {
+      "id": "pd-a2-l15-4-v5",
+      "german": "Leid tun",
+      "zh": "感到遗憾",
+      "sentenceDe": "Leid tun",
+      "sentenceZh": "感到遗憾"
+    },
+    {
+      "id": "pd-a2-l15-4-v6",
+      "german": "der Unterschied",
+      "zh": "区别，差别",
+      "sentenceDe": "der Unterschied",
+      "sentenceZh": "区别，差别",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-4-v7",
+      "german": "leihen",
+      "zh": "借出，借给",
+      "sentenceDe": "leihen",
+      "sentenceZh": "借出，借给",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l15-4-v8",
+      "german": "der Fahrplan",
+      "zh": "行车时刻表",
+      "sentenceDe": "der Fahrplan",
+      "sentenceZh": "行车时刻表",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-4-p1",
+      "german": "zu bieten haben",
+      "zh": "有 … 可提供 Keine Weltstadt hat so viele Tanzveranstaltungen zu bieten wie Wien. 没有其他任何一座世界性的大都市提供像维也纳这么多的舞蹈活动。",
+      "sentenceDe": "zu bieten haben",
+      "sentenceZh": "有 … 可提供 Keine Weltstadt hat so viele Tanzveranstaltungen zu bieten wie Wien. 没有其他任何一座世界性的大都市提供像维也纳这么多的舞蹈活动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p2",
+      "german": "es gern … haben",
+      "zh": "喜欢 … Viele haben es im Urlaub gern gemütlich. 很多人喜欢在度假的时候享受比较舒适的环境。",
+      "sentenceDe": "es gern … haben",
+      "sentenceZh": "喜欢 … Viele haben es im Urlaub gern gemütlich. 很多人喜欢在度假的时候享受比较舒适的环境。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p3",
+      "german": "vorbei/tanzen",
+      "zh": "从 … 旁边跳过 Die Debütanten tanzen dicht an den Zuschauen vorbei. 那些首次登台者紧挨着观众从他们身旁跳过。",
+      "sentenceDe": "vorbei/tanzen",
+      "sentenceZh": "从 … 旁边跳过 Die Debütanten tanzen dicht an den Zuschauen vorbei. 那些首次登台者紧挨着观众从他们身旁跳过。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p4",
+      "german": "tanzt vorbei, ist vorbeigetanzt",
+      "zh": "动词变位",
+      "sentenceDe": "tanzt vorbei, ist vorbeigetanzt",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p5",
+      "german": "Unterschied zwischen A und B A",
+      "zh": "和 B 之间的区别",
+      "sentenceDe": "Unterschied zwischen A und B A",
+      "sentenceZh": "和 B 之间的区别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p6",
+      "german": "leiht, hat geliehen",
+      "zh": "动词变位",
+      "sentenceDe": "leiht, hat geliehen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p7",
+      "german": "jm. etwas (D) leihen",
+      "zh": "借给某人某样东西",
+      "sentenceDe": "jm. etwas (D) leihen",
+      "sentenceZh": "借给某人某样东西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p8",
+      "german": "schauen",
+      "zh": "+ 方向补足语",
+      "sentenceDe": "schauen",
+      "sentenceZh": "+ 方向补足语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p9",
+      "german": "Wien ist nicht nur die Hauptstadt Österreichs.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wien ist nicht nur die Hauptstadt Österreichs.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p10",
+      "german": "Zu den rund 5000 Gästen des traditionsreichen Balles in der Wiener Staatsoper zählen berühmte Persönlichkeiten aus Politik und Wirtschaft",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zu den rund 5000 Gästen des traditionsreichen Balles in der Wiener Staatsoper zählen berühmte Persönlichkeiten aus Politik und Wirtschaft",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p11",
+      "german": "zählen etwas (A) zu etwas (D)",
+      "zh": "把 … 算入",
+      "sentenceDe": "zählen etwas (A) zu etwas (D)",
+      "sentenceZh": "把 … 算入",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p12",
+      "german": "Ich zähle ihn zu meinen Freunden.",
+      "zh": "我把他算成是我的朋友。",
+      "sentenceDe": "Ich zähle ihn zu meinen Freunden.",
+      "sentenceZh": "我把他算成是我的朋友。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p13",
+      "german": "Er zählt zu meinen Freunden.",
+      "zh": "他是 (属于) 我的朋友。",
+      "sentenceDe": "Er zählt zu meinen Freunden.",
+      "sentenceZh": "他是 (属于) 我的朋友。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p14",
+      "german": "aber auch Künstler aus dem In- und Ausland und natürlich tanzfreudige Bürger, die hier die Gelegenheit suchen, mit den Größen der Gesellschaft in Kontakt zu kommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "aber auch Künstler aus dem In- und Ausland und natürlich tanzfreudige Bürger, die hier die Gelegenheit suchen, mit den Größen der Gesellschaft in Kontakt zu kommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p15",
+      "german": "in Kontakt kommen",
+      "zh": "保持联系，有接触",
+      "sentenceDe": "in Kontakt kommen",
+      "sentenceZh": "保持联系，有接触",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p16",
+      "german": "Dafür sind ihnen auch die 200 Euro Eintritt nicht zu viel.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dafür sind ihnen auch die 200 Euro Eintritt nicht zu viel.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p17",
+      "german": "ihnen = für sie",
+      "zh": "对于他们来说",
+      "sentenceDe": "ihnen = für sie",
+      "sentenceZh": "对于他们来说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p18",
+      "german": "Dürfte ich Sie vielleicht zu einem Wein einladen?",
+      "zh": "您能不能允许我邀请您去喝一杯呢？",
+      "sentenceDe": "Dürfte ich Sie vielleicht zu einem Wein einladen?",
+      "sentenceZh": "您能不能允许我邀请您去喝一杯呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p19",
+      "german": "Dürften wir das Fenster öffnen?",
+      "zh": "我们可不可以开一下窗呢？",
+      "sentenceDe": "Dürften wir das Fenster öffnen?",
+      "sentenceZh": "我们可不可以开一下窗呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p20",
+      "german": "Könnte ich kurz Ihr Handy benutzen?",
+      "zh": "我可不可以用一下您的手机呢？",
+      "sentenceDe": "Könnte ich kurz Ihr Handy benutzen?",
+      "sentenceZh": "我可不可以用一下您的手机呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p21",
+      "german": "Könnten Sie mir bitte sagen, wo das Museum ist?",
+      "zh": "请您告诉我一下博物馆在哪里？(问路常用句)",
+      "sentenceDe": "Könnten Sie mir bitte sagen, wo das Museum ist?",
+      "sentenceZh": "请您告诉我一下博物馆在哪里？(问路常用句)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p22",
+      "german": "Könntest du vielleicht noch einen Moment warten? Herr Wang kommt gleich.",
+      "zh": "你可不可以再稍微等一下？王先生马上就来了。",
+      "sentenceDe": "Könntest du vielleicht noch einen Moment warten? Herr Wang kommt gleich.",
+      "sentenceZh": "你可不可以再稍微等一下？王先生马上就来了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p23",
+      "german": "Würden Sie mit mir tanzen?",
+      "zh": "您可不可以和我跳舞呢？",
+      "sentenceDe": "Würden Sie mit mir tanzen?",
+      "sentenceZh": "您可不可以和我跳舞呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p24",
+      "german": "Würdest du mich nachher bitte anrufen?",
+      "zh": "等会儿你会不会打电话给我呢？",
+      "sentenceDe": "Würdest du mich nachher bitte anrufen?",
+      "sentenceZh": "等会儿你会不会打电话给我呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-4-p25",
+      "german": "Würdet ihr zusammen mitspielen?",
+      "zh": "你们想不想一起玩？",
+      "sentenceDe": "Würdet ihr zusammen mitspielen?",
+      "sentenceZh": "你们想不想一起玩？",
+      "pos": "phrase"
+    }
+  ]
+}

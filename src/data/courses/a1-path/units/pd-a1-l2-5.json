@@ -1,0 +1,184 @@
+{
+  "id": "pd-a1-l2-5",
+  "order": 13,
+  "title": "In Köln",
+  "hook": "重点词汇",
+  "tip": "本课整理自走遍德国笔记：Lektion 2-5 In Köln",
+  "recap": "你完成本课《In Köln》的词句整理。",
+  "goal": "掌握本课核心词句（In Köln）",
+  "grammarFocus": "走遍德国 A1 Lektion 2-5",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l2-5-v00056",
+      "german": "das Problem",
+      "zh": "问题",
+      "sentenceDe": "Das ist kein Problem!",
+      "sentenceZh": "这没有问题。",
+      "gender": "das",
+      "plural": "-e",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-5-v00057",
+      "german": "die Frage",
+      "zh": "问题",
+      "sentenceDe": "die Frage",
+      "sentenceZh": "问题",
+      "gender": "die",
+      "plural": "-n",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-5-v00058",
+      "german": "das Diktat",
+      "zh": "听写",
+      "sentenceDe": "Wir machen jetzt ein Diktat.",
+      "sentenceZh": "我们现在来做一个听写。",
+      "gender": "das",
+      "plural": "-e",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-5-v00059",
+      "german": "der Tourist",
+      "zh": "旅游者",
+      "sentenceDe": "Die Touristen in Köln fragen viel.",
+      "sentenceZh": "在科隆的游客，他们的问题很多。",
+      "gender": "der",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-5-v00060",
+      "german": "das Jahr",
+      "zh": "年",
+      "sentenceDe": "Anna ist 22 Jahre alt.",
+      "sentenceZh": "安娜22岁了。",
+      "gender": "das",
+      "plural": "-e",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-5-p00313",
+      "german": "Grüß Gott!",
+      "zh": "你好！",
+      "sentenceDe": "Grüß Gott!",
+      "sentenceZh": "你好！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00314",
+      "german": "zu Fuß gehen",
+      "zh": "步行",
+      "sentenceDe": "zu Fuß gehen",
+      "sentenceZh": "步行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00316",
+      "german": "ins Restaurant gehen",
+      "zh": "去饭店吃饭",
+      "sentenceDe": "ins Restaurant gehen",
+      "sentenceZh": "去饭店吃饭",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00317",
+      "german": "Guten Appetit!",
+      "zh": "祝你胃口好！",
+      "sentenceDe": "Guten Appetit!",
+      "sentenceZh": "祝你胃口好！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00319",
+      "german": "ein Diktat schreiben",
+      "zh": "听写",
+      "sentenceDe": "ein Diktat schreiben (做)",
+      "sentenceZh": "听写",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00320",
+      "german": "Ich reise viel.",
+      "zh": "我旅游了好几次。",
+      "sentenceDe": "Ich reise viel.",
+      "sentenceZh": "我旅游了好几次。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00321",
+      "german": "Ich arbeite viel.",
+      "zh": "我是工作狂。",
+      "sentenceDe": "Ich arbeite viel.",
+      "sentenceZh": "我是工作狂。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00322",
+      "german": "wie alt",
+      "zh": "多大，多久",
+      "sentenceDe": "wie alt",
+      "sentenceZh": "多大，多久",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00324",
+      "german": "Wie alt bist du?",
+      "zh": "你几岁了？",
+      "sentenceDe": "Wie alt bist du?",
+      "sentenceZh": "你几岁了？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00325",
+      "german": "hoch",
+      "zh": "高",
+      "sentenceDe": "hoch",
+      "sentenceZh": "高",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00327",
+      "german": "wie viele = how many",
+      "zh": "修饰可数名词",
+      "sentenceDe": "wie viele = how many",
+      "sentenceZh": "修饰可数名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00328",
+      "german": "Das ist kein Problem!",
+      "zh": "这没有问题。",
+      "sentenceDe": "Das ist kein Problem!",
+      "sentenceZh": "这没有问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00329",
+      "german": "Wir machen jetzt ein Diktat.",
+      "zh": "我们现在来做一个听写。",
+      "sentenceDe": "Wir machen jetzt ein Diktat.",
+      "sentenceZh": "我们现在来做一个听写。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00330",
+      "german": "Die Touristen in Köln fragen viel.",
+      "zh": "在科隆的游客，他们的问题很多。",
+      "sentenceDe": "Die Touristen in Köln fragen viel.",
+      "sentenceZh": "在科隆的游客，他们的问题很多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-5-p00331",
+      "german": "Anna ist 22 Jahre alt.",
+      "zh": "安娜22岁了。",
+      "sentenceDe": "Anna ist 22 Jahre alt.",
+      "sentenceZh": "安娜22岁了。",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

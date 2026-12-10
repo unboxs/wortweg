@@ -1,0 +1,316 @@
+{
+  "lessonId": "b1-l29-5",
+  "unitId": "pd-b1-l29-5",
+  "items": [
+    {
+      "id": "pd-b1-l29-5-v1",
+      "german": "der Radio-",
+      "zh": "无线电及电视技师",
+      "sentenceDe": "der Radio-",
+      "sentenceZh": "无线电及电视技师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v2",
+      "german": "die Technik",
+      "zh": "技术",
+      "sentenceDe": "die Technik",
+      "sentenceZh": "技术",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v3",
+      "german": "die Arbeitsstelle",
+      "zh": "工作职位",
+      "sentenceDe": "die Arbeitsstelle",
+      "sentenceZh": "工作职位",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v4",
+      "german": "das Brasilien",
+      "zh": "巴西",
+      "sentenceDe": "das Brasilien",
+      "sentenceZh": "巴西",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v5",
+      "german": "der Akzent",
+      "zh": "口音；重音",
+      "sentenceDe": "der Akzent",
+      "sentenceZh": "口音；重音",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v6",
+      "german": "das Schach",
+      "zh": "棋",
+      "sentenceDe": "das Schach",
+      "sentenceZh": "棋",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v7",
+      "german": "Schach spielen",
+      "zh": "下棋",
+      "sentenceDe": "Schach spielen",
+      "sentenceZh": "下棋"
+    },
+    {
+      "id": "pd-b1-l29-5-v8",
+      "german": "die Nichte",
+      "zh": "侄女，外甥女",
+      "sentenceDe": "die Nichte",
+      "sentenceZh": "侄女，外甥女",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v9",
+      "german": "der Neffe",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Neffe",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v10",
+      "german": "der Gesprächsausschnitt",
+      "zh": "谈话片段",
+      "sentenceDe": "der Gesprächsausschnitt",
+      "sentenceZh": "谈话片段",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v11",
+      "german": "der Textausschnitt",
+      "zh": "课文节选",
+      "sentenceDe": "der Textausschnitt",
+      "sentenceZh": "课文节选",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v12",
+      "german": "das Super-Hotel",
+      "zh": "高级酒店",
+      "sentenceDe": "das Super-Hotel",
+      "sentenceZh": "高级酒店",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v13",
+      "german": "der Stern",
+      "zh": "星星；星级",
+      "sentenceDe": "der Stern",
+      "sentenceZh": "星星；星级",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v14",
+      "german": "der Sitz",
+      "zh": "驻地，所在地",
+      "sentenceDe": "der Sitz",
+      "sentenceZh": "驻地，所在地",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-v15",
+      "german": "Sitz irgendwo haben",
+      "zh": "在某处有驻地",
+      "sentenceDe": "Sitz irgendwo haben",
+      "sentenceZh": "在某处有驻地"
+    },
+    {
+      "id": "pd-b1-l29-5-p1",
+      "german": "brasilianisch",
+      "zh": "巴西的 Sie schreibt ihrem brasilianischen Freund. 她给她的巴西朋友写信。",
+      "sentenceDe": "brasilianisch",
+      "sentenceZh": "巴西的 Sie schreibt ihrem brasilianischen Freund. 她给她的巴西朋友写信。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p2",
+      "german": "akzentfrei",
+      "zh": "无口音的",
+      "sentenceDe": "akzentfrei",
+      "sentenceZh": "无口音的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p3",
+      "german": "der/die Interessierte, -n",
+      "zh": "感兴趣者 Sie sprechen akzentfrei Deutsch und diskutieren mit anderen Interessierten. 您的德语说得非常纯正并且和其他感兴趣的人进行讨论。",
+      "sentenceDe": "der/die Interessierte, -n",
+      "sentenceZh": "感兴趣者 Sie sprechen akzentfrei Deutsch und diskutieren mit anderen Interessierten. 您的德语说得非常纯正并且和其他感兴趣的人进行讨论。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p4",
+      "german": "das chinesische Schach",
+      "zh": "象棋",
+      "sentenceDe": "das chinesische Schach",
+      "sentenceZh": "象棋",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p5",
+      "german": "Schach!",
+      "zh": "将！",
+      "sentenceDe": "Schach!",
+      "sentenceZh": "将！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p6",
+      "german": "sich (D) etwas Gutes tun (此处为)",
+      "zh": "让自己享受一下 Sie wollen sich etwas Gutes tun. 您想要享受一下。",
+      "sentenceDe": "sich (D) etwas Gutes tun (此处为)",
+      "sentenceZh": "让自己享受一下 Sie wollen sich etwas Gutes tun. 您想要享受一下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-v16",
+      "german": "die Ehekrise",
+      "zh": "婚姻危机",
+      "sentenceDe": "die Ehekrise",
+      "sentenceZh": "婚姻危机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l29-5-p7",
+      "german": "Ihre Freundin hat eine Ehekrise und sucht Hilfe.",
+      "zh": "您的闺蜜遭遇婚姻危机想要寻求帮助。",
+      "sentenceDe": "Ihre Freundin hat eine Ehekrise und sucht Hilfe.",
+      "sentenceZh": "您的闺蜜遭遇婚姻危机想要寻求帮助。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p8",
+      "german": "Sie wollen sich etwas Gutes tun und sich einen halben Tag lang in einem schönen Bad erholen.",
+      "zh": "您想要好好的享受一下，在一家美丽的浴场好好的休息半天。",
+      "sentenceDe": "Sie wollen sich etwas Gutes tun und sich einen halben Tag lang in einem schönen Bad erholen.",
+      "sentenceZh": "您想要好好的享受一下，在一家美丽的浴场好好的休息半天。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p9",
+      "german": "sich erholen",
+      "zh": "休息，修养",
+      "sentenceDe": "sich erholen",
+      "sentenceZh": "休息，修养",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p10",
+      "german": "Mit „welch-“ fragt man nach einer bestimmten Sache. Es bezieht sich auf die Auswahl aus einer Menge. „welch-“ soll wie „der, die, das“ dekliniert werden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mit „welch-“ fragt man nach einer bestimmten Sache. Es bezieht sich auf die Auswahl aus einer Menge. „welch-“ soll wie „der, die, das“ dekliniert werden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p11",
+      "german": "Welcher Student kommt aus Deutschland?",
+      "zh": "哪个同学是德国来的？Der große Student kommt aus Deutschland. 那个高大的同学是德国来的。",
+      "sentenceDe": "Welcher Student kommt aus Deutschland?",
+      "sentenceZh": "哪个同学是德国来的？Der große Student kommt aus Deutschland. 那个高大的同学是德国来的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p12",
+      "german": "Welches Handy nimmst du?",
+      "zh": "你买哪款手机？Ich nehme das schöne Handy. 我买这部漂亮的。",
+      "sentenceDe": "Welches Handy nimmst du?",
+      "sentenceZh": "你买哪款手机？Ich nehme das schöne Handy. 我买这部漂亮的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p13",
+      "german": "Welche Übungen könnt ihr nicht machen?",
+      "zh": "哪些练习你们不会做？Die Übungen auf Seite 193 können wir nicht machen. 193页上的练习我们不会做。",
+      "sentenceDe": "Welche Übungen könnt ihr nicht machen?",
+      "sentenceZh": "哪些练习你们不会做？Die Übungen auf Seite 193 können wir nicht machen. 193页上的练习我们不会做。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p14",
+      "german": "Mit welchem Auto bist du nach München gefahren?",
+      "zh": "你是开哪辆车去的慕尼黑？Ich bin mit dem neuen Auto dorthin gefahren. 我是开新车去的慕尼黑。",
+      "sentenceDe": "Mit welchem Auto bist du nach München gefahren?",
+      "sentenceZh": "你是开哪辆车去的慕尼黑？Ich bin mit dem neuen Auto dorthin gefahren. 我是开新车去的慕尼黑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p15",
+      "german": "Mit „was für ein“ fragt man nach der Art einer Sache. „was für ein“ soll wie „ein, eine, ein“ dekliniert werden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mit „was für ein“ fragt man nach der Art einer Sache. „was für ein“ soll wie „ein, eine, ein“ dekliniert werden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p16",
+      "german": "Was für ein Student ist Hans? Hans",
+      "zh": "是一个什么样的学生？Er ist ein fleißiger Student. 他是一个勤奋的学生。",
+      "sentenceDe": "Was für ein Student ist Hans? Hans",
+      "sentenceZh": "是一个什么样的学生？Er ist ein fleißiger Student. 他是一个勤奋的学生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p17",
+      "german": "Was für eine Wohnung suchst du?",
+      "zh": "你在找一套什么样的房子？Ich suche eine billige Wohnung. 我在找一套便宜的房子。",
+      "sentenceDe": "Was für eine Wohnung suchst du?",
+      "sentenceZh": "你在找一套什么样的房子？Ich suche eine billige Wohnung. 我在找一套便宜的房子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p18",
+      "german": "Was für einer Dame habt ihr geholfen?",
+      "zh": "你们帮助了一位什么样的女士？Wir haben einer alten Dame geholfen. 我们帮助了一位老妇人。",
+      "sentenceDe": "Was für einer Dame habt ihr geholfen?",
+      "sentenceZh": "你们帮助了一位什么样的女士？Wir haben einer alten Dame geholfen. 我们帮助了一位老妇人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p19",
+      "german": "Auf was für (/) Ferien freust du dich?",
+      "zh": "你期待什么样的假期？Ich freue mich auf (/) lange Ferien. 我期待悠长的假期。",
+      "sentenceDe": "Auf was für (/) Ferien freust du dich?",
+      "sentenceZh": "你期待什么样的假期？Ich freue mich auf (/) lange Ferien. 我期待悠长的假期。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p20",
+      "german": "welch",
+      "zh": "的词尾与定冠词变化相同",
+      "sentenceDe": "welch",
+      "sentenceZh": "的词尾与定冠词变化相同",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p21",
+      "german": "was für ein",
+      "zh": "词尾与不定冠词 ein- 变化相同",
+      "sentenceDe": "was für ein",
+      "sentenceZh": "词尾与不定冠词 ein- 变化相同",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p22",
+      "german": "Was für eine Freundin wünschst du?",
+      "zh": "什么样的/怎么样的 …",
+      "sentenceDe": "Was für eine Freundin wünschst du?",
+      "sentenceZh": "什么样的/怎么样的 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l29-5-p23",
+      "german": "Welches Mädchen gefällt dir",
+      "zh": "？哪个 ...",
+      "sentenceDe": "Welches Mädchen gefällt dir",
+      "sentenceZh": "？哪个 ...",
+      "pos": "phrase"
+    }
+  ]
+}

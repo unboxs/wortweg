@@ -1,0 +1,589 @@
+{
+  "lessonId": "a2-l16-2",
+  "unitId": "pd-a2-l16-2",
+  "items": [
+    {
+      "id": "pd-a2-l16-2-v1",
+      "german": "der Geldautomat",
+      "zh": "自动提款机",
+      "sentenceDe": "der Geldautomat",
+      "sentenceZh": "自动提款机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v2",
+      "german": "der Schalter",
+      "zh": "窗口，咨询台",
+      "sentenceDe": "der Schalter",
+      "sentenceZh": "窗口，咨询台",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v3",
+      "german": "der Selbstbedienungsautomat",
+      "zh": "自动售卖机 =",
+      "sentenceDe": "der Selbstbedienungsautomat",
+      "sentenceZh": "自动售卖机 =",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v4",
+      "german": "der Auszugsdrucker",
+      "zh": "对账单打印机",
+      "sentenceDe": "der Auszugsdrucker",
+      "sentenceZh": "对账单打印机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v5",
+      "german": "der Kontoauszug",
+      "zh": "银行对账单",
+      "sentenceDe": "der Kontoauszug",
+      "sentenceZh": "银行对账单",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v6",
+      "german": "der Drucker",
+      "zh": "打印机",
+      "sentenceDe": "der Drucker",
+      "sentenceZh": "打印机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v7",
+      "german": "das Konto",
+      "zh": "账户，户头",
+      "sentenceDe": "das Konto",
+      "sentenceZh": "账户，户头",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v8",
+      "german": "das Modell",
+      "zh": "模式",
+      "sentenceDe": "das Modell",
+      "sentenceZh": "模式",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v9",
+      "german": "das Privatkonto",
+      "zh": "私人账户",
+      "sentenceDe": "das Privatkonto",
+      "sentenceZh": "私人账户",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v10",
+      "german": "das Geschäftskonto",
+      "zh": "交易账户",
+      "sentenceDe": "das Geschäftskonto",
+      "sentenceZh": "交易账户",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v11",
+      "german": "die Karte",
+      "zh": ") 卡片，卡 (银行卡",
+      "sentenceDe": "die Karte",
+      "sentenceZh": ") 卡片，卡 (银行卡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v12",
+      "german": "die Geheimzahl",
+      "zh": "密码",
+      "sentenceDe": "die Geheimzahl",
+      "sentenceZh": "密码",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v13",
+      "german": "Geheimzahl eingeben",
+      "zh": "输入密码",
+      "sentenceDe": "Geheimzahl eingeben",
+      "sentenceZh": "输入密码"
+    },
+    {
+      "id": "pd-a2-l16-2-v14",
+      "german": "die Geheimzahl",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Geheimzahl",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v15",
+      "german": "die EC-Karte",
+      "zh": "欧洲支票卡",
+      "sentenceDe": "die EC-Karte",
+      "sentenceZh": "欧洲支票卡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v16",
+      "german": "das Telefon",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Telefon",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v17",
+      "german": "die Auszahlung",
+      "zh": "支付现款",
+      "sentenceDe": "die Auszahlung",
+      "sentenceZh": "支付现款",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v18",
+      "german": "die Einzahlung",
+      "zh": "缴款；存款",
+      "sentenceDe": "die Einzahlung",
+      "sentenceZh": "缴款；存款",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v19",
+      "german": "die Überweisung",
+      "zh": "汇，汇总",
+      "sentenceDe": "die Überweisung",
+      "sentenceZh": "汇，汇总",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-p1",
+      "german": "rechts (副词)",
+      "zh": "右侧，右边，这里修饰 neben dem Eingang, 进一步描述",
+      "sentenceDe": "rechts (副词)",
+      "sentenceZh": "右侧，右边，这里修饰 neben dem Eingang, 进一步描述",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p2",
+      "german": "links (副词)",
+      "zh": "左侧，左边",
+      "sentenceDe": "links (副词)",
+      "sentenceZh": "左侧，左边",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p3",
+      "german": "Das Buch steht links auf dem Schreibtisch.",
+      "zh": "课本在书桌的左边。",
+      "sentenceDe": "Das Buch steht links auf dem Schreibtisch.",
+      "sentenceZh": "课本在书桌的左边。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p4",
+      "german": "jn. bedienen",
+      "zh": "为某人服务，招待，接待",
+      "sentenceDe": "jn. bedienen",
+      "sentenceZh": "为某人服务，招待，接待",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p5",
+      "german": "Herr",
+      "zh": "阳性弱变化名词",
+      "sentenceDe": "Herr",
+      "sentenceZh": "阳性弱变化名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p6",
+      "german": "Herr Leber lässt seine Kontoauszüge am Drucker ausdrucken. Leber",
+      "zh": "先生用打印机打印出了自己的银行对账单。",
+      "sentenceDe": "Herr Leber lässt seine Kontoauszüge am Drucker ausdrucken. Leber",
+      "sentenceZh": "先生用打印机打印出了自己的银行对账单。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p7",
+      "german": "druck- Den Text drucke ich weiter dann noch auf Papier.",
+      "zh": "这篇文章我一伙儿还有打印到纸上。",
+      "sentenceDe": "druck- Den Text drucke ich weiter dann noch auf Papier.",
+      "sentenceZh": "这篇文章我一伙儿还有打印到纸上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p8",
+      "german": "aus/drucken",
+      "zh": "打印 (出)",
+      "sentenceDe": "aus/drucken",
+      "sentenceZh": "打印 (出)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p9",
+      "german": "drucken",
+      "zh": "印刷，打印",
+      "sentenceDe": "drucken",
+      "sentenceZh": "印刷，打印",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p10",
+      "german": "etw A + (auf A) drucken",
+      "zh": "把 … 打印到 … 上",
+      "sentenceDe": "etw A + (auf A) drucken",
+      "sentenceZh": "把 … 打印到 … 上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p11",
+      "german": "aus/drucken: aus",
+      "zh": "> 强调结果: 打印出来",
+      "sentenceDe": "aus/drucken: aus",
+      "sentenceZh": "> 强调结果: 打印出来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p12",
+      "german": "Den Text habe ich schon ausgedruckt.",
+      "zh": "这篇文章我已经打印出来了。",
+      "sentenceDe": "Den Text habe ich schon ausgedruckt.",
+      "sentenceZh": "这篇文章我已经打印出来了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p13",
+      "german": "Konto eröffnen (银行)",
+      "zh": "开户",
+      "sentenceDe": "Konto eröffnen (银行)",
+      "sentenceZh": "开户",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p14",
+      "german": "Landkarte",
+      "zh": "地图",
+      "sentenceDe": "Landkarte",
+      "sentenceZh": "地图",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p15",
+      "german": "schieben",
+      "zh": "推，塞",
+      "sentenceDe": "schieben",
+      "sentenceZh": "推，塞",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p16",
+      "german": "er/sie/es schiebt, hat geschoben",
+      "zh": "动词变位",
+      "sentenceDe": "er/sie/es schiebt, hat geschoben",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p17",
+      "german": "eingeben",
+      "zh": "输入",
+      "sentenceDe": "eingeben",
+      "sentenceZh": "输入",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p18",
+      "german": "Eurocheque-Karten",
+      "zh": "欧洲支票卡",
+      "sentenceDe": "Eurocheque-Karten",
+      "sentenceZh": "欧洲支票卡",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p19",
+      "german": "statt .. zu + Infinitiv",
+      "zh": "方式状语，意为: 不 … 而 …",
+      "sentenceDe": "statt .. zu + Infinitiv",
+      "sentenceZh": "方式状语，意为: 不 … 而 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p20",
+      "german": "holen Susanne holt aus ihrer Geldbörse 12 Euro. Susanne",
+      "zh": "从她的钱包里拿了12欧元出来。",
+      "sentenceDe": "holen Susanne holt aus ihrer Geldbörse 12 Euro. Susanne",
+      "sentenceZh": "从她的钱包里拿了12欧元出来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p21",
+      "german": "A aus irgendwo holen",
+      "zh": "将某物从某个地方拿出来",
+      "sentenceDe": "A aus irgendwo holen",
+      "sentenceZh": "将某物从某个地方拿出来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p22",
+      "german": "auszahlen",
+      "zh": "支付，付给，付出 Für Auszahlung muss man zur Kasse gehen. 取钱要到存取款处操作。",
+      "sentenceDe": "auszahlen",
+      "sentenceZh": "支付，付给，付出 Für Auszahlung muss man zur Kasse gehen. 取钱要到存取款处操作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p23",
+      "german": "einzahlen",
+      "zh": "缴款，存款 Einzahlung können Sie an der Kasse machen. 您可以在存取款处办理存款业务。",
+      "sentenceDe": "einzahlen",
+      "sentenceZh": "缴款，存款 Einzahlung können Sie an der Kasse machen. 您可以在存取款处办理存款业务。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p24",
+      "german": "überweisen",
+      "zh": "汇款 Ich möchte eine Überweisung machen. 我想要汇款。",
+      "sentenceDe": "überweisen",
+      "sentenceZh": "汇款 Ich möchte eine Überweisung machen. 我想要汇款。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p25",
+      "german": "wechseln",
+      "zh": "兑换；换零钱，换开 Wo kann ich Schweizer Franken in Euro wechseln? 我的瑞士法郎可以在哪儿换成欧元？",
+      "sentenceDe": "wechseln",
+      "sentenceZh": "兑换；换零钱，换开 Wo kann ich Schweizer Franken in Euro wechseln? 我的瑞士法郎可以在哪儿换成欧元？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p26",
+      "german": "(jm) etw. (in etw. (A)) wechseln",
+      "zh": "（笔记短语）",
+      "sentenceDe": "(jm) etw. (in etw. (A)) wechseln",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p27",
+      "german": "Kannst du mir 100 Euro in zwei Fünfziger wechseln?",
+      "zh": "你可以帮我把100欧换成两张50么？",
+      "sentenceDe": "Kannst du mir 100 Euro in zwei Fünfziger wechseln?",
+      "sentenceZh": "你可以帮我把100欧换成两张50么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p28",
+      "german": "verdienen",
+      "zh": "赚钱，赚 Susanne verdient 12 Euro pro Stunde. Susanne 一小时挣12欧元。",
+      "sentenceDe": "verdienen",
+      "sentenceZh": "赚钱，赚 Susanne verdient 12 Euro pro Stunde. Susanne 一小时挣12欧元。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p29",
+      "german": "Ich verdiene nicht genug / nicht schlecht / gut/ viel / wenig.",
+      "zh": "我挣得不够，还不差，挺好，挺多，很少。",
+      "sentenceDe": "Ich verdiene nicht genug / nicht schlecht / gut/ viel / wenig.",
+      "sentenceZh": "我挣得不够，还不差，挺好，挺多，很少。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p30",
+      "german": "leihen",
+      "zh": "借给，借出；借来，借到 Kannst du mir bitte bis morgen 10 Euro leihen? 可以请你借我10欧元么，明天还你？",
+      "sentenceDe": "leihen",
+      "sentenceZh": "借给，借出；借来，借到 Kannst du mir bitte bis morgen 10 Euro leihen? 可以请你借我10欧元么，明天还你？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p31",
+      "german": "er/sie/es lieh, hat geliehen",
+      "zh": "动词变位",
+      "sentenceDe": "er/sie/es lieh, hat geliehen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p32",
+      "german": "(jm) etw. (A) leihen",
+      "zh": "借给某人某物",
+      "sentenceDe": "(jm) etw. (A) leihen",
+      "sentenceZh": "借给某人某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p33",
+      "german": "sich (D) etw. (A) (von jm.) leihen",
+      "zh": "向某人借来某物",
+      "sentenceDe": "sich (D) etw. (A) (von jm.) leihen",
+      "sentenceZh": "向某人借来某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p34",
+      "german": "Das Motorrad gehört ihm nicht. Er hat es sich von seinem Freund geliehen.",
+      "zh": "这辆摩托车不是他的。他从朋友那儿借来的。",
+      "sentenceDe": "Das Motorrad gehört ihm nicht. Er hat es sich von seinem Freund geliehen.",
+      "sentenceZh": "这辆摩托车不是他的。他从朋友那儿借来的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-v20",
+      "german": "die Broschüre",
+      "zh": "小册子",
+      "sentenceDe": "die Broschüre",
+      "sentenceZh": "小册子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l16-2-v21",
+      "german": "inbegriffen",
+      "zh": "包括在内，包含在内",
+      "sentenceDe": "inbegriffen",
+      "sentenceZh": "包括在内，包含在内",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l16-2-p35",
+      "german": "Grüezi, ich wollte mal fragen wegen einem Konto bei Ihnen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Grüezi, ich wollte mal fragen wegen einem Konto bei Ihnen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p36",
+      "german": "Grüezi",
+      "zh": "瑞士常用打招呼用语 (= Guten Tag!)",
+      "sentenceDe": "Grüezi",
+      "sentenceZh": "瑞士常用打招呼用语 (= Guten Tag!)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p37",
+      "german": "wegen + Dat.",
+      "zh": "关于 …",
+      "sentenceDe": "wegen + Dat.",
+      "sentenceZh": "关于 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p38",
+      "german": "jn. nach etw. (Dat.) fragen",
+      "zh": "询问某人某事",
+      "sentenceDe": "jn. nach etw. (Dat.) fragen",
+      "sentenceZh": "询问某人某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p39",
+      "german": "Eine Freundin frage ich nach ihrer Meinung.",
+      "zh": "我在询问一个女朋友的意见。",
+      "sentenceDe": "Eine Freundin frage ich nach ihrer Meinung.",
+      "sentenceZh": "我在询问一个女朋友的意见。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p40",
+      "german": "Ich arbeite nämlich seit diesem Monat hier nebenan im Retaurant und deshalb brauche ich unbedingt ein Konto. Da wollte ich mich mal informieren …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich arbeite nämlich seit diesem Monat hier nebenan im Retaurant und deshalb brauche ich unbedingt ein Konto. Da wollte ich mich mal informieren …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p41",
+      "german": "nähmlich = denn",
+      "zh": "因为",
+      "sentenceDe": "nähmlich = denn",
+      "sentenceZh": "因为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p42",
+      "german": "nebenan",
+      "zh": "在 … 附近，在 … 旁边",
+      "sentenceDe": "nebenan",
+      "sentenceZh": "在 … 附近，在 … 旁边",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p43",
+      "german": "unbedingt",
+      "zh": "一定，无论如何",
+      "sentenceDe": "unbedingt",
+      "sentenceZh": "一定，无论如何",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p44",
+      "german": "sich irgendwo über etw. (A) informieren",
+      "zh": "从 … 地方了解打听到 ...",
+      "sentenceDe": "sich irgendwo über etw. (A) informieren",
+      "sentenceZh": "从 … 地方了解打听到 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p45",
+      "german": "Hier haben Sie erst mal eine Broschüre, da sehen Sie auf einen Blick, was bei den einzelnen Modellen inbegriffen ist. Wollen Sie die mal durchlesen? Und dann besprechen wir zusammen, was für Sie am besten ist.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hier haben Sie erst mal eine Broschüre, da sehen Sie auf einen Blick, was bei den einzelnen Modellen inbegriffen ist. Wollen Sie die mal durchlesen? Und dann besprechen wir zusammen, was für Sie am besten ist.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p46",
+      "german": "in etw. (Dat.) inbegriffen sein …",
+      "zh": "包含在 … 里面",
+      "sentenceDe": "in etw. (Dat.) inbegriffen sein …",
+      "sentenceZh": "包含在 … 里面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p47",
+      "german": "durch/lesen",
+      "zh": "通读，读完",
+      "sentenceDe": "durch/lesen",
+      "sentenceZh": "通读，读完",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p48",
+      "german": "besprechen",
+      "zh": "讨论，商量",
+      "sentenceDe": "besprechen",
+      "sentenceZh": "讨论，商量",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p49",
+      "german": "Ja, … äh … guten Tag. Ich habe ein Problem mit dem Automaten. Ich wollte gerade Geld abheben, aber meine Karte funktioniert nicht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, … äh … guten Tag. Ich habe ein Problem mit dem Automaten. Ich wollte gerade Geld abheben, aber meine Karte funktioniert nicht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p50",
+      "german": "funktionieren",
+      "zh": "运作",
+      "sentenceDe": "funktionieren",
+      "sentenceZh": "运作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p51",
+      "german": "Meine Karte funktioniert nicht.",
+      "zh": "我的银行卡不管用了。",
+      "sentenceDe": "Meine Karte funktioniert nicht.",
+      "sentenceZh": "我的银行卡不管用了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l16-2-p52",
+      "german": "Mein Computer funktioniert nicht.",
+      "zh": "我的电脑卡机了。",
+      "sentenceDe": "Mein Computer funktioniert nicht.",
+      "sentenceZh": "我的电脑卡机了。",
+      "pos": "phrase"
+    }
+  ]
+}

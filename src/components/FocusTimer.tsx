@@ -49,16 +49,16 @@ export default function FocusTimer() {
   return (
     <div className="card p-5">
       <div className="mb-4 flex items-center gap-2 text-sm font-semibold text-zinc-500 dark:text-zinc-400">
-        <Timer size={16} className="text-amber-500 dark:text-amber-300" />
+        <Timer size={16} className="text-duo" />
         专注计时 · 自愿参加
       </div>
       <div className="flex items-center justify-between gap-4">
         <div>
-          <div className={`font-mono text-4xl font-semibold tabular-nums tracking-tight ${running ? 'text-amber-500 dark:text-amber-300' : 'text-zinc-400 dark:text-zinc-500'}`}>
+          <div className={`font-mono text-4xl font-semibold tabular-nums tracking-tight ${running ? 'text-duo' : 'text-zinc-400 dark:text-zinc-500'}`}>
             {mm}:{ss}
           </div>
           <div className="mt-1 h-1 w-36 overflow-hidden rounded-full bg-zinc-200 dark:bg-white/10">
-            <div className="h-full rounded-full bg-amber-400 transition-all" style={{ width: `${pct * 100}%` }} />
+            <div className="h-full rounded-full bg-[#58cc02] transition-all" style={{ width: `${pct * 100}%` }} />
           </div>
         </div>
         <div className="flex items-center gap-2">

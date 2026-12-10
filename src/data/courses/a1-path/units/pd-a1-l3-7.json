@@ -1,0 +1,184 @@
+{
+  "id": "pd-a1-l3-7",
+  "order": 21,
+  "title": "Ein Brief aus Tübingen",
+  "hook": "重点词汇；表示称呼的名词",
+  "tip": "本课整理自走遍德国笔记：Lektion 3-7 Ein Brief aus Tübingen",
+  "recap": "你完成本课《Ein Brief aus Tübingen》的词句整理。",
+  "goal": "掌握本课核心词句（Ein Brief aus Tübingen）",
+  "grammarFocus": "走遍德国 A1 Lektion 3-7",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l3-7-v00106",
+      "german": "der Brief",
+      "zh": "信",
+      "sentenceDe": "Der Brief von Familie Troll kommt aus Tübingen.",
+      "sentenceZh": "Troll 一家的来信是从 Tübingen 寄过来的。",
+      "gender": "der",
+      "plural": "-e",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v00108",
+      "german": "die Person",
+      "zh": "人",
+      "sentenceDe": "Warum spricht nur eine Person?",
+      "sentenceZh": "为什么只有一个人说话呢？",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v00109",
+      "german": "der Menschen",
+      "zh": "人；人类。Menschen 可以泛指人们 ->",
+      "sentenceDe": "viele Menschen。Oh, Mensch!",
+      "sentenceZh": "可表达 \"哇靠！\"",
+      "gender": "der",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v00111",
+      "german": "Musik machen",
+      "zh": "演奏音乐",
+      "sentenceDe": "Familie Troll macht gern Musik.",
+      "sentenceZh": "Troll 一家很喜欢演奏音乐。"
+    },
+    {
+      "id": "pd-a1-l3-7-v00113",
+      "german": "das Lied",
+      "zh": "歌曲",
+      "sentenceDe": "Famile Troll singt ein Lied.",
+      "sentenceZh": "Troll 一家唱一首歌。",
+      "gender": "das",
+      "plural": "-er",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-v00114",
+      "german": "das Haustier",
+      "zh": "宠物",
+      "sentenceDe": "Familie Troll hat zwei Haustiere.",
+      "sentenceZh": "Troll 一家养了两个宠物。",
+      "gender": "das",
+      "plural": "-e",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-7-p00579",
+      "german": "Wir spielen zusammen Fußball.",
+      "zh": "我们一起踢球。",
+      "sentenceDe": "Wir spielen zusammen Fußball.",
+      "sentenceZh": "我们一起踢球。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00580",
+      "german": "Wir gehen zusammen ins Kino.",
+      "zh": "我们一起去看电影。",
+      "sentenceDe": "Wir gehen zusammen ins Kino.",
+      "sentenceZh": "我们一起去看电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00584",
+      "german": "Der Produzent lädt Frau Mainka ein.",
+      "zh": "制片人邀请了 Mainka 女士。",
+      "sentenceDe": "Der Produzent lädt Frau Mainka ein.",
+      "sentenceZh": "制片人邀请了 Mainka 女士。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00585",
+      "german": "ein Lied singen",
+      "zh": "唱一首歌",
+      "sentenceDe": "ein Lied singen",
+      "sentenceZh": "唱一首歌",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00588",
+      "german": "Der Mann kommt sicher aus Deutschland.",
+      "zh": "这个男人肯定是德国人。",
+      "sentenceDe": "Der Mann kommt sicher aus Deutschland.",
+      "sentenceZh": "这个男人肯定是德国人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00590",
+      "german": "Es ist egal. / Es ist mir egal.",
+      "zh": "这件事对我来说无所谓。",
+      "sentenceDe": "Es ist egal. / Es ist mir egal.",
+      "sentenceZh": "这件事对我来说无所谓。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00591",
+      "german": "Haustier = Haus+ Tier",
+      "zh": "房子",
+      "sentenceDe": "Haustier = Haus (房子) + Tier (动物)",
+      "sentenceZh": "房子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00592",
+      "german": "Der Brief von Familie Troll kommt aus Tübingen.",
+      "zh": "Troll 一家的来信是从 Tübingen 寄过来的。",
+      "sentenceDe": "Der Brief von Familie Troll kommt aus Tübingen.",
+      "sentenceZh": "Troll 一家的来信是从 Tübingen 寄过来的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00593",
+      "german": "Warum spricht nur eine Person?",
+      "zh": "为什么只有一个人说话呢？",
+      "sentenceDe": "Warum spricht nur eine Person?",
+      "sentenceZh": "为什么只有一个人说话呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00594",
+      "german": "viele Menschen。Oh, Mensch!",
+      "zh": "可表达 \"哇靠！\"",
+      "sentenceDe": "viele Menschen。Oh, Mensch!",
+      "sentenceZh": "可表达 \"哇靠！\"",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00595",
+      "german": "Familie Troll macht gern Musik.",
+      "zh": "Troll 一家很喜欢演奏音乐。",
+      "sentenceDe": "Familie Troll macht gern Musik.",
+      "sentenceZh": "Troll 一家很喜欢演奏音乐。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00596",
+      "german": "Famile Troll singt ein Lied.",
+      "zh": "Troll 一家唱一首歌。",
+      "sentenceDe": "Famile Troll singt ein Lied.",
+      "sentenceZh": "Troll 一家唱一首歌。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-p00597",
+      "german": "Familie Troll hat zwei Haustiere.",
+      "zh": "Troll 一家养了两个宠物。",
+      "sentenceDe": "Familie Troll hat zwei Haustiere.",
+      "sentenceZh": "Troll 一家养了两个宠物。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-7-20",
+      "german": "die Eltern",
+      "zh": "父亲",
+      "sentenceDe": "die Eltern",
+      "sentenceZh": "父亲",
+      "gender": "die",
+      "pos": "noun"
+    }
+  ],
+  "listen": []
+}

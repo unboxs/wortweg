@@ -1,0 +1,357 @@
+{
+  "lessonId": "a1-l10-3",
+  "unitId": "pd-a1-l10-3",
+  "items": [
+    {
+      "id": "pd-a1-l10-3-p1",
+      "german": "das Präteritum von \"haben\" und \"sein\" haben",
+      "zh": "和 sein 的过去时",
+      "sentenceDe": "das Präteritum von \"haben\" und \"sein\" haben",
+      "sentenceZh": "和 sein 的过去时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p2",
+      "german": "sein haben",
+      "zh": "规律总结： (过去时变位)",
+      "sentenceDe": "sein haben",
+      "sentenceZh": "规律总结： (过去时变位)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p3",
+      "german": "ich",
+      "zh": "和 er/sie/es 共用一个基本形态 / du 的变位： 基本形态 + st / ihr 的变位： 基本形态 + t / wir/sie/Sie 的变位： 基本形态 + n (将词尾补成 en)",
+      "sentenceDe": "ich",
+      "sentenceZh": "和 er/sie/es 共用一个基本形态 / du 的变位： 基本形态 + st / ihr 的变位： 基本形态 + t / wir/sie/Sie 的变位： 基本形态 + n (将词尾补成 en)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p4",
+      "german": "wir/Sie/sie (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wir/Sie/sie (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p5",
+      "german": "Früher musste man hart arbeiten.",
+      "zh": "以前人们不得不辛苦工作。 (第二位情态动词 + 句尾实义动词，注意点： 情态动词根据人称变位，实义动词用原形)",
+      "sentenceDe": "Früher musste man hart arbeiten.",
+      "sentenceZh": "以前人们不得不辛苦工作。 (第二位情态动词 + 句尾实义动词，注意点： 情态动词根据人称变位，实义动词用原形)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p6",
+      "german": "Ich wollte eigentlich ins Kino gehen.",
+      "zh": "我原本是想要去看电影的。",
+      "sentenceDe": "Ich wollte eigentlich ins Kino gehen.",
+      "sentenceZh": "我原本是想要去看电影的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p7",
+      "german": "Frauen durften früher nicht arbeiten.",
+      "zh": "以前女性是不被允许工作的。",
+      "sentenceDe": "Frauen durften früher nicht arbeiten.",
+      "sentenceZh": "以前女性是不被允许工作的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p8",
+      "german": "Früher konnte ich nicht Deutsch sprechen.",
+      "zh": "以前我不会说德语。 (拓展： Ich kann jetzt Deutsch sprechen. 我现在会说德语。)",
+      "sentenceDe": "Früher konnte ich nicht Deutsch sprechen.",
+      "sentenceZh": "以前我不会说德语。 (拓展： Ich kann jetzt Deutsch sprechen. 我现在会说德语。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-v1",
+      "german": "die Nachtschicht",
+      "zh": "夜班",
+      "sentenceDe": "die Nachtschicht",
+      "sentenceZh": "夜班",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-3-v2",
+      "german": "die Tagesschicht",
+      "zh": "日班",
+      "sentenceDe": "die Tagesschicht",
+      "sentenceZh": "日班",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-3-v3",
+      "german": "die Frage",
+      "zh": ") 搭配动词： antworten / beantworten",
+      "sentenceDe": "die Frage",
+      "sentenceZh": ") 搭配动词： antworten / beantworten",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-3-v4",
+      "german": "die Stewardess",
+      "zh": ") 空中小姐",
+      "sentenceDe": "die Stewardess",
+      "sentenceZh": ") 空中小姐",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-3-v5",
+      "german": "Recht haben",
+      "zh": "说得对，有道理",
+      "sentenceDe": "Recht haben",
+      "sentenceZh": "说得对，有道理"
+    },
+    {
+      "id": "pd-a1-l10-3-v6",
+      "german": "die Schreinerin",
+      "zh": "女木工",
+      "sentenceDe": "die Schreinerin",
+      "sentenceZh": "女木工",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-3-v7",
+      "german": "der Schreiner",
+      "zh": "男木工",
+      "sentenceDe": "der Schreiner",
+      "sentenceZh": "男木工",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-3-v8",
+      "german": "der Tischler",
+      "zh": "木匠",
+      "sentenceDe": "der Tischler",
+      "sentenceZh": "木匠",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-3-v9",
+      "german": "das Beste",
+      "zh": "最好的事或物",
+      "sentenceDe": "das Beste",
+      "sentenceZh": "最好的事或物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-3-v10",
+      "german": "die Kindheit",
+      "zh": "童年",
+      "sentenceDe": "die Kindheit",
+      "sentenceZh": "童年",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-3-v11",
+      "german": "die Jeanshose",
+      "zh": ") 牛仔裤",
+      "sentenceDe": "die Jeanshose",
+      "sentenceZh": ") 牛仔裤",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-3-p9",
+      "german": "jeden",
+      "zh": "每个，每一 Er musste früher jeden Samstag arbeiten. 以前他每个周六都必须工作。",
+      "sentenceDe": "jeden",
+      "sentenceZh": "每个，每一 Er musste früher jeden Samstag arbeiten. 以前他每个周六都必须工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p10",
+      "german": "jeden Samstag = samstags",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jeden Samstag = samstags",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p11",
+      "german": "Wochentag- + s = jeden + Wochentag",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wochentag- + s = jeden + Wochentag",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p12",
+      "german": "lösen",
+      "zh": "解决，解答 Lösen Sie bitte diese Aufgabe. 请您解答这道题。",
+      "sentenceDe": "lösen",
+      "sentenceZh": "解决，解答 Lösen Sie bitte diese Aufgabe. 请您解答这道题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p13",
+      "german": "ein Problem lösen",
+      "zh": "解决麻烦/问题",
+      "sentenceDe": "ein Problem lösen",
+      "sentenceZh": "解决麻烦/问题",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p14",
+      "german": "gefallen",
+      "zh": "使...喜欢，使...喜爱 Meine Arbeit gefällt mir sehr gut. 我非常喜欢我的工作。",
+      "sentenceDe": "gefallen",
+      "sentenceZh": "使...喜欢，使...喜爱 Meine Arbeit gefällt mir sehr gut. 我非常喜欢我的工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p15",
+      "german": "Das Buch gefällt mir.",
+      "zh": "我喜欢这本书。",
+      "sentenceDe": "Das Buch gefällt mir.",
+      "sentenceZh": "我喜欢这本书。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p16",
+      "german": "etwas anderes",
+      "zh": "别的事，其他的事 Ich wollte eigentlich etwas ganz anderes machen. 原本我是想做一些其他的事情。",
+      "sentenceDe": "etwas anderes",
+      "sentenceZh": "别的事，其他的事 Ich wollte eigentlich etwas ganz anderes machen. 原本我是想做一些其他的事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p17",
+      "german": "etwas",
+      "zh": "+ 形容词 (词尾加 es)",
+      "sentenceDe": "etwas",
+      "sentenceZh": "+ 形容词 (词尾加 es)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p18",
+      "german": "something wrong = etwas Falsches (形容词名词化)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "something wrong = etwas Falsches (形容词名词化)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p19",
+      "german": "something interesting = etwas Interessantes",
+      "zh": "（笔记短语）",
+      "sentenceDe": "something interesting = etwas Interessantes",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p20",
+      "german": "etwas anderes",
+      "zh": "中的 anderes 属于特殊情况，首字母可以大写也可以小写；日常生活中多用小写形式。",
+      "sentenceDe": "etwas anderes",
+      "sentenceZh": "中的 anderes 属于特殊情况，首字母可以大写也可以小写；日常生活中多用小写形式。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p21",
+      "german": "Stewardess (一格) werden",
+      "zh": "成为空姐",
+      "sentenceDe": "Stewardess (一格) werden",
+      "sentenceZh": "成为空姐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p22",
+      "german": "ach",
+      "zh": "啊 Ach, mein Vater hat gesagt: Das ist zu gefährlich. 对了，我爸爸曾经说过这样太危险了。",
+      "sentenceDe": "ach",
+      "sentenceZh": "啊 Ach, mein Vater hat gesagt: Das ist zu gefährlich. 对了，我爸爸曾经说过这样太危险了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p23",
+      "german": "ach (小品词)",
+      "zh": "在句中根据上下文确定含义",
+      "sentenceDe": "ach (小品词)",
+      "sentenceZh": "在句中根据上下文确定含义",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p24",
+      "german": "Du hast Recht.",
+      "zh": "你说得对。",
+      "sentenceDe": "Du hast Recht.",
+      "sentenceZh": "你说得对。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p25",
+      "german": "entscheiden",
+      "zh": "决定 Wir durften nichts selbst entscheiden. 我们自己不可以决定任何事。",
+      "sentenceDe": "entscheiden",
+      "sentenceZh": "决定 Wir durften nichts selbst entscheiden. 我们自己不可以决定任何事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p26",
+      "german": "bestimmen",
+      "zh": "和 entscheiden",
+      "sentenceDe": "bestimmen",
+      "sentenceZh": "和 entscheiden",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p27",
+      "german": "entscheiden",
+      "zh": "决定： 不定代词 (das / alles)",
+      "sentenceDe": "entscheiden",
+      "sentenceZh": "决定： 不定代词 (das / alles)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p28",
+      "german": "das",
+      "zh": "+ 形容词 (词尾加 e)",
+      "sentenceDe": "das",
+      "sentenceZh": "+ 形容词 (词尾加 e)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p29",
+      "german": "in der Kindheit",
+      "zh": "在童年",
+      "sentenceDe": "in der Kindheit",
+      "sentenceZh": "在童年",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p30",
+      "german": "in meiner Kindheit",
+      "zh": "在我的童年",
+      "sentenceDe": "in meiner Kindheit",
+      "sentenceZh": "在我的童年",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p31",
+      "german": "1959, im Alter von 17 Jahren.",
+      "zh": "1959年，当我们17岁的时候。",
+      "sentenceDe": "1959, im Alter von 17 Jahren.",
+      "sentenceZh": "1959年，当我们17岁的时候。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p32",
+      "german": "im Alter von... = at the age of...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Alter von... = at the age of...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-3-p33",
+      "german": "im Alter von",
+      "zh": "10 在10岁的时候",
+      "sentenceDe": "im Alter von",
+      "sentenceZh": "10 在10岁的时候",
+      "pos": "phrase"
+    }
+  ]
+}

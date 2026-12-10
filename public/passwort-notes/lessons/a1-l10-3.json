@@ -1,0 +1,920 @@
+{
+  "id": "a1-l10-3",
+  "level": "A1",
+  "lektion": 10,
+  "teil": 3,
+  "title": "Lektion 10-3 Zwei Biografien",
+  "topic": "Zwei Biografien",
+  "excerpt": "情态动词的过去时",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 10"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 10"
+  ],
+  "date": "2013-12-15",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%2010/2013/12/15/lektion-10-3.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l10-3-s01",
+      "order": 1,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l10-3-s02",
+      "order": 2,
+      "heading": "Modalverben im Präteritum 情态动词的过去时",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Modalverben im Präteritum 情态动词的过去时"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l10-3-s03",
+      "order": 3,
+      "heading": "Wiederholung 复习",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Modalverben im Präteritum 情态动词的过去时",
+        "Wiederholung 复习"
+      ],
+      "kind": "mixed",
+      "body_text": "das Präteritum von \"haben\" und \"sein\" haben 和 sein 的过去时 |  |  | \n | sein | haben | 规律总结： (过去时变位)\nich | war | hatte | ich 和 er/sie/es 共用一个基本形态 / du 的变位： 基本形态 + st / ihr 的变位： 基本形态 + t / wir/sie/Sie 的变位： 基本形态 + n (将词尾补成 en)\ner/sie (Sg.)/es | war | hatte | \ndu | warst | hattest | \nihr | wart | hattet | \nwir/Sie/sie (Pl.) | waren | hatten | \n | müssen | können | dürfen | wollen\nich | musste | konnte | durfte | wollte\ner/sie (Sg.)/es | musste | konnte | durfte | wollte\ndu | musstest | konntest | durftest | wolltest\nihr | musstet | konntet | durftet | wolltet\nwir/sie (Pl.)/Sie | mussten | konnten | durften | wollten",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "das Präteritum von \"haben\" und \"sein\" haben 和 sein 的过去时",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "sein",
+              "haben",
+              "规律总结： (过去时变位)"
+            ],
+            [
+              "ich",
+              "war",
+              "hatte",
+              "ich 和 er/sie/es 共用一个基本形态 / du 的变位： 基本形态 + st / ihr 的变位： 基本形态 + t / wir/sie/Sie 的变位： 基本形态 + n (将词尾补成 en)"
+            ],
+            [
+              "er/sie (Sg.)/es",
+              "war",
+              "hatte",
+              ""
+            ],
+            [
+              "du",
+              "warst",
+              "hattest",
+              ""
+            ],
+            [
+              "ihr",
+              "wart",
+              "hattet",
+              ""
+            ],
+            [
+              "wir/Sie/sie (Pl.)",
+              "waren",
+              "hatten",
+              ""
+            ]
+          ],
+          "n_rows": 7,
+          "n_cols": 4,
+          "has_spans": true,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "müssen",
+              "können",
+              "dürfen",
+              "wollen"
+            ],
+            [
+              "ich",
+              "musste",
+              "konnte",
+              "durfte",
+              "wollte"
+            ],
+            [
+              "er/sie (Sg.)/es",
+              "musste",
+              "konnte",
+              "durfte",
+              "wollte"
+            ],
+            [
+              "du",
+              "musstest",
+              "konntest",
+              "durftest",
+              "wolltest"
+            ],
+            [
+              "ihr",
+              "musstet",
+              "konntet",
+              "durftet",
+              "wolltet"
+            ],
+            [
+              "wir/sie (Pl.)/Sie",
+              "mussten",
+              "konnten",
+              "durften",
+              "wollten"
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "das Präteritum von \"haben\" und \"sein\" haben 和 sein 的过去时",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "sein",
+                "haben",
+                "规律总结： (过去时变位)"
+              ],
+              [
+                "ich",
+                "war",
+                "hatte",
+                "ich 和 er/sie/es 共用一个基本形态 / du 的变位： 基本形态 + st / ihr 的变位： 基本形态 + t / wir/sie/Sie 的变位： 基本形态 + n (将词尾补成 en)"
+              ],
+              [
+                "er/sie (Sg.)/es",
+                "war",
+                "hatte",
+                ""
+              ],
+              [
+                "du",
+                "warst",
+                "hattest",
+                ""
+              ],
+              [
+                "ihr",
+                "wart",
+                "hattet",
+                ""
+              ],
+              [
+                "wir/Sie/sie (Pl.)",
+                "waren",
+                "hatten",
+                ""
+              ]
+            ],
+            "n_rows": 7,
+            "n_cols": 4,
+            "has_spans": true,
+            "images": []
+          }
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "müssen",
+                "können",
+                "dürfen",
+                "wollen"
+              ],
+              [
+                "ich",
+                "musste",
+                "konnte",
+                "durfte",
+                "wollte"
+              ],
+              [
+                "er/sie (Sg.)/es",
+                "musste",
+                "konnte",
+                "durfte",
+                "wollte"
+              ],
+              [
+                "du",
+                "musstest",
+                "konntest",
+                "durftest",
+                "wolltest"
+              ],
+              [
+                "ihr",
+                "musstet",
+                "konntet",
+                "durftet",
+                "wolltet"
+              ],
+              [
+                "wir/sie (Pl.)/Sie",
+                "mussten",
+                "konnten",
+                "durften",
+                "wollten"
+              ]
+            ],
+            "n_rows": 6,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "das Präteritum von \"haben\" und \"sein\" haben",
+          "zh": "和 sein 的过去时",
+          "kind": "phrase"
+        },
+        {
+          "de": "sein haben",
+          "zh": "规律总结： (过去时变位)",
+          "kind": "phrase"
+        },
+        {
+          "de": "ich",
+          "zh": "和 er/sie/es 共用一个基本形态 / du 的变位： 基本形态 + st / ihr 的变位： 基本形态 + t / wir/sie/Sie 的变位： 基本形态 + n (将词尾补成 en)",
+          "kind": "word"
+        },
+        {
+          "de": "wir/Sie/sie (Pl.)",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l10-3-s04",
+      "order": 4,
+      "heading": "规律总结： (情态动词过去时)",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Modalverben im Präteritum 情态动词的过去时",
+        "规律总结： (情态动词过去时)"
+      ],
+      "kind": "grammar",
+      "body_text": "- 根据基本形态推导出各人称下的变位\n- 基本形态： 情态动词词干 (变元音去两点) + te",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "根据基本形态推导出各人称下的变位",
+              "children": []
+            },
+            {
+              "text": "基本形态： 情态动词词干 (变元音去两点) + te",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l10-3-s05",
+      "order": 5,
+      "heading": "Beispiele (例句)：",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Modalverben im Präteritum 情态动词的过去时",
+        "Beispiele (例句)："
+      ],
+      "kind": "phrases",
+      "body_text": "- Früher musste man hart arbeiten. 以前人们不得不辛苦工作。 (第二位情态动词 + 句尾实义动词，注意点： 情态动词根据人称变位，实义动词用原形)\n- Ich wollte eigentlich ins Kino gehen. 我原本是想要去看电影的。\n- Frauen durften früher nicht arbeiten. 以前女性是不被允许工作的。\n- Früher konnte ich nicht Deutsch sprechen. 以前我不会说德语。 (拓展： Ich kann jetzt Deutsch sprechen. 我现在会说德语。)",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Früher musste man hart arbeiten. 以前人们不得不辛苦工作。 (第二位情态动词 + 句尾实义动词，注意点： 情态动词根据人称变位，实义动词用原形)",
+              "children": []
+            },
+            {
+              "text": "Ich wollte eigentlich ins Kino gehen. 我原本是想要去看电影的。",
+              "children": []
+            },
+            {
+              "text": "Frauen durften früher nicht arbeiten. 以前女性是不被允许工作的。",
+              "children": []
+            },
+            {
+              "text": "Früher konnte ich nicht Deutsch sprechen. 以前我不会说德语。 (拓展： Ich kann jetzt Deutsch sprechen. 我现在会说德语。)",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Früher musste man hart arbeiten.",
+          "zh": "以前人们不得不辛苦工作。 (第二位情态动词 + 句尾实义动词，注意点： 情态动词根据人称变位，实义动词用原形)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich wollte eigentlich ins Kino gehen.",
+          "zh": "我原本是想要去看电影的。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Frauen durften früher nicht arbeiten.",
+          "zh": "以前女性是不被允许工作的。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Früher konnte ich nicht Deutsch sprechen.",
+          "zh": "以前我不会说德语。 (拓展： Ich kann jetzt Deutsch sprechen. 我现在会说德语。)",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l10-3-s06",
+      "order": 6,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. jeden 每个，每一 Er musste früher jeden Samstag arbeiten. 以前他每个周六都必须工作。\n[note] jeden -> jeder 的四格形式\n[note] 德语中四格可以直接做时间状语\n[note] jeden Samstag = samstags\n[note] 句型转换： Er musste früher samstags arbeiten.\n[note] Wochentag- + s = jeden + Wochentag\n2. die Nachtschicht, -en 夜班 Die Nachtschicht beginnt um 18 Uhr. 晚班从晚上六点开始。\n[note] die Nachtschicht = die Nacht (晚上) + die Schicht (班次)\n[note] die Tagesschicht 日班\n3. lösen 解决，解答 Lösen Sie bitte diese Aufgabe. 请您解答这道题。\n[note] lösen (=solve) + A (常用 das Problem)\n[note] die Frage (=question) 搭配动词： antworten / beantworten\n[note] ein Problem lösen 解决麻烦/问题\n4. gefallen 使...喜欢，使...喜爱 Meine Arbeit gefällt mir sehr gut. 我非常喜欢我的工作。\n[note] gefallen 变位： er gefällt, hat gefallen\n[note] gefallen + D\n[note] Das Buch gefällt mir. 我喜欢这本书。\n5. etwas anderes 别的事，其他的事 Ich wollte eigentlich etwas ganz anderes machen. 原本我是想做一些其他的事情。\n[note] etwas + 形容词 (词尾加 es)\n[note] something wrong = etwas Falsches (形容词名词化)\n[note] something interesting = etwas Interessantes\n[note] etwas anderes 中的 anderes 属于特殊情况，首字母可以大写也可以小写；日常生活中多用小写形式。\n6. die Stewardess, -en (engl.) 空中小姐 Ich wollte Stewardess werden. 以前我想当空姐。\n[note] Stewardess (一格) werden 成为空姐\n7. ach 啊 Ach, mein Vater hat gesagt: Das ist zu gefährlich. 对了，我爸爸曾经说过这样太危险了。\n[note] ach (小品词) 在句中根据上下文确定含义\n8. Recht haben 说得对，有道理 Da hatte er Recht! 在这点上他说得对！\n[note] Du hast Recht. 你说得对。\n9. entscheiden 决定 Wir durften nichts selbst entscheiden. 我们自己不可以决定任何事。\n[note] entscheiden 变位： er entscheidet, hat entschieden\n[note] bestimmen 和 entscheiden\n[note] - bestimmen 确定： 时间/地点\n[note] - entscheiden 决定： 不定代词 (das / alles)\n10. die Schreinerin, -nen 女木工 Meine Schwester wollte Schreinerin werden. 当时我的姐姐/妹妹想要成为一个女木工。\n[note] der Schreiner 男木工\n[note] der Tischler 木匠\n11. das Beste (nur Sing.) 最好的事或物 Ihr Vater wollte doch sicher nur das Beste für Sie. 您的父亲当然是想要给您最好的。\n[note] das + 形容词 (词尾加 e)\n12. die Kindheit, -en 童年 Wie war Ihre Kindheit? 您的童年怎么样？\n[note] in der Kindheit 在童年\n[note] in meiner Kindheit 在我的童年\n13. die Jeanshose, -n (engl.) 牛仔裤 Ich durfte nie Jeanshosen tragen. 当时我从来不可以穿牛仔裤。\n[note] die Jeanshose = die Jeans (牛仔裤) + die Hose (裤子)",
+      "notes_zh": "jeden -> jeder 的四格形式\n德语中四格可以直接做时间状语\njeden Samstag = samstags\n句型转换： Er musste früher samstags arbeiten.\nWochentag- + s = jeden + Wochentag\ndie Nachtschicht = die Nacht (晚上) + die Schicht (班次)\ndie Tagesschicht 日班\nlösen (=solve) + A (常用 das Problem)\ndie Frage (=question) 搭配动词： antworten / beantworten\nein Problem lösen 解决麻烦/问题\ngefallen 变位： er gefällt, hat gefallen\ngefallen + D\nDas Buch gefällt mir. 我喜欢这本书。\netwas + 形容词 (词尾加 es)\nsomething wrong = etwas Falsches (形容词名词化)\nsomething interesting = etwas Interessantes\netwas anderes 中的 anderes 属于特殊情况，首字母可以大写也可以小写；日常生活中多用小写形式。\nStewardess (一格) werden 成为空姐\nach (小品词) 在句中根据上下文确定含义\nDu hast Recht. 你说得对。\nentscheiden 变位： er entscheidet, hat entschieden\nbestimmen 和 entscheiden\nbestimmen 确定： 时间/地点\nentscheiden 决定： 不定代词 (das / alles)\nder Schreiner 男木工\nder Tischler 木匠\ndas + 形容词 (词尾加 e)\nin der Kindheit 在童年\nin meiner Kindheit 在我的童年\ndie Jeanshose = die Jeans (牛仔裤) + die Hose (裤子)",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. jeden 每个，每一 Er musste früher jeden Samstag arbeiten. 以前他每个周六都必须工作。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "jeden -> jeder 的四格形式"
+            },
+            {
+              "type": "paragraph",
+              "text": "德语中四格可以直接做时间状语"
+            },
+            {
+              "type": "paragraph",
+              "text": "jeden Samstag = samstags"
+            },
+            {
+              "type": "paragraph",
+              "text": "句型转换： Er musste früher samstags arbeiten."
+            },
+            {
+              "type": "paragraph",
+              "text": "Wochentag- + s = jeden + Wochentag"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. die Nachtschicht, -en 夜班 Die Nachtschicht beginnt um 18 Uhr. 晚班从晚上六点开始。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "die Nachtschicht = die Nacht (晚上) + die Schicht (班次)"
+            },
+            {
+              "type": "paragraph",
+              "text": "die Tagesschicht 日班"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. lösen 解决，解答 Lösen Sie bitte diese Aufgabe. 请您解答这道题。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "lösen (=solve) + A (常用 das Problem)"
+            },
+            {
+              "type": "paragraph",
+              "text": "die Frage (=question) 搭配动词： antworten / beantworten"
+            },
+            {
+              "type": "paragraph",
+              "text": "ein Problem lösen 解决麻烦/问题"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. gefallen 使...喜欢，使...喜爱 Meine Arbeit gefällt mir sehr gut. 我非常喜欢我的工作。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "gefallen 变位： er gefällt, hat gefallen"
+            },
+            {
+              "type": "paragraph",
+              "text": "gefallen + D"
+            },
+            {
+              "type": "paragraph",
+              "text": "Das Buch gefällt mir. 我喜欢这本书。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "5. etwas anderes 别的事，其他的事 Ich wollte eigentlich etwas ganz anderes machen. 原本我是想做一些其他的事情。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "etwas + 形容词 (词尾加 es)"
+            },
+            {
+              "type": "paragraph",
+              "text": "something wrong = etwas Falsches (形容词名词化)"
+            },
+            {
+              "type": "paragraph",
+              "text": "something interesting = etwas Interessantes"
+            },
+            {
+              "type": "paragraph",
+              "text": "etwas anderes 中的 anderes 属于特殊情况，首字母可以大写也可以小写；日常生活中多用小写形式。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "6. die Stewardess, -en (engl.) 空中小姐 Ich wollte Stewardess werden. 以前我想当空姐。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Stewardess (一格) werden 成为空姐"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "7. ach 啊 Ach, mein Vater hat gesagt: Das ist zu gefährlich. 对了，我爸爸曾经说过这样太危险了。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "ach (小品词) 在句中根据上下文确定含义"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "8. Recht haben 说得对，有道理 Da hatte er Recht! 在这点上他说得对！"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Du hast Recht. 你说得对。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "9. entscheiden 决定 Wir durften nichts selbst entscheiden. 我们自己不可以决定任何事。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "entscheiden 变位： er entscheidet, hat entschieden"
+            },
+            {
+              "type": "paragraph",
+              "text": "bestimmen 和 entscheiden"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "bestimmen 确定： 时间/地点",
+                  "children": []
+                },
+                {
+                  "text": "entscheiden 决定： 不定代词 (das / alles)",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "10. die Schreinerin, -nen 女木工 Meine Schwester wollte Schreinerin werden. 当时我的姐姐/妹妹想要成为一个女木工。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "der Schreiner 男木工"
+            },
+            {
+              "type": "paragraph",
+              "text": "der Tischler 木匠"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "11. das Beste (nur Sing.) 最好的事或物 Ihr Vater wollte doch sicher nur das Beste für Sie. 您的父亲当然是想要给您最好的。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "das + 形容词 (词尾加 e)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "12. die Kindheit, -en 童年 Wie war Ihre Kindheit? 您的童年怎么样？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "in der Kindheit 在童年"
+            },
+            {
+              "type": "paragraph",
+              "text": "in meiner Kindheit 在我的童年"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "13. die Jeanshose, -n (engl.) 牛仔裤 Ich durfte nie Jeanshosen tragen. 当时我从来不可以穿牛仔裤。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "die Jeanshose = die Jeans (牛仔裤) + die Hose (裤子)"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "jeden",
+          "zh": "每个，每一 Er musste früher jeden Samstag arbeiten. 以前他每个周六都必须工作。",
+          "kind": "word"
+        },
+        {
+          "de": "jeden Samstag = samstags",
+          "kind": "phrase"
+        },
+        {
+          "de": "Wochentag- + s = jeden + Wochentag",
+          "kind": "phrase"
+        },
+        {
+          "de": "lösen",
+          "zh": "解决，解答 Lösen Sie bitte diese Aufgabe. 请您解答这道题。",
+          "kind": "word"
+        },
+        {
+          "de": "ein Problem lösen",
+          "zh": "解决麻烦/问题",
+          "kind": "phrase"
+        },
+        {
+          "de": "gefallen",
+          "zh": "使...喜欢，使...喜爱 Meine Arbeit gefällt mir sehr gut. 我非常喜欢我的工作。",
+          "kind": "word"
+        },
+        {
+          "de": "gefallen",
+          "zh": "变位： er gefällt, hat gefallen",
+          "kind": "word"
+        },
+        {
+          "de": "Das Buch gefällt mir.",
+          "zh": "我喜欢这本书。",
+          "kind": "sentence"
+        },
+        {
+          "de": "etwas anderes",
+          "zh": "别的事，其他的事 Ich wollte eigentlich etwas ganz anderes machen. 原本我是想做一些其他的事情。",
+          "kind": "phrase"
+        },
+        {
+          "de": "etwas",
+          "zh": "+ 形容词 (词尾加 es)",
+          "kind": "word"
+        },
+        {
+          "de": "something wrong = etwas Falsches (形容词名词化)",
+          "kind": "phrase"
+        },
+        {
+          "de": "something interesting = etwas Interessantes",
+          "kind": "phrase"
+        },
+        {
+          "de": "etwas anderes",
+          "zh": "中的 anderes 属于特殊情况，首字母可以大写也可以小写；日常生活中多用小写形式。",
+          "kind": "phrase"
+        },
+        {
+          "de": "Stewardess (一格) werden",
+          "zh": "成为空姐",
+          "kind": "phrase"
+        },
+        {
+          "de": "ach",
+          "zh": "啊 Ach, mein Vater hat gesagt: Das ist zu gefährlich. 对了，我爸爸曾经说过这样太危险了。",
+          "kind": "word"
+        },
+        {
+          "de": "ach (小品词)",
+          "zh": "在句中根据上下文确定含义",
+          "kind": "phrase"
+        },
+        {
+          "de": "Du hast Recht.",
+          "zh": "你说得对。",
+          "kind": "sentence"
+        },
+        {
+          "de": "entscheiden",
+          "zh": "决定 Wir durften nichts selbst entscheiden. 我们自己不可以决定任何事。",
+          "kind": "word"
+        },
+        {
+          "de": "entscheiden",
+          "zh": "变位： er entscheidet, hat entschieden",
+          "kind": "word"
+        },
+        {
+          "de": "bestimmen",
+          "zh": "和 entscheiden",
+          "kind": "word"
+        },
+        {
+          "de": "bestimmen",
+          "zh": "确定： 时间/地点",
+          "kind": "word"
+        },
+        {
+          "de": "entscheiden",
+          "zh": "决定： 不定代词 (das / alles)",
+          "kind": "word"
+        },
+        {
+          "de": "das",
+          "zh": "+ 形容词 (词尾加 e)",
+          "kind": "word"
+        },
+        {
+          "de": "in der Kindheit",
+          "zh": "在童年",
+          "kind": "phrase"
+        },
+        {
+          "de": "in meiner Kindheit",
+          "zh": "在我的童年",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Nachtschicht",
+          "article": "die",
+          "plural": "-en",
+          "zh": "夜班",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Nachtschicht",
+          "article": "die",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Tagesschicht",
+          "article": "die",
+          "zh": "日班",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Frage",
+          "article": "die",
+          "zh": ") 搭配动词： antworten / beantworten",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Stewardess",
+          "article": "die",
+          "plural": "-en",
+          "zh": ") 空中小姐",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Recht haben",
+          "zh": "说得对，有道理"
+        },
+        {
+          "lemma": "Schreinerin",
+          "article": "die",
+          "plural": "-nen",
+          "zh": "女木工",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Schreiner",
+          "article": "der",
+          "zh": "男木工",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Tischler",
+          "article": "der",
+          "zh": "木匠",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Beste",
+          "article": "das",
+          "zh": "最好的事或物",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Kindheit",
+          "article": "die",
+          "plural": "-en",
+          "zh": "童年",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Jeanshose",
+          "article": "die",
+          "plural": "-n",
+          "zh": ") 牛仔裤",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Jeanshose",
+          "article": "die",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l10-3-s07",
+      "order": 7,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "phrases",
+      "body_text": "1. 1959, im Alter von 17 Jahren. 1959年，当我们17岁的时候。\n[note] im Alter von... = at the age of...\n[note] im Alter von 10 在10岁的时候",
+      "notes_zh": "im Alter von... = at the age of...\nim Alter von 10 在10岁的时候",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. 1959, im Alter von 17 Jahren. 1959年，当我们17岁的时候。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "im Alter von... = at the age of..."
+            },
+            {
+              "type": "paragraph",
+              "text": "im Alter von 10 在10岁的时候"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "1959, im Alter von 17 Jahren.",
+          "zh": "1959年，当我们17岁的时候。",
+          "kind": "sentence"
+        },
+        {
+          "de": "im Alter von... = at the age of...",
+          "kind": "sentence"
+        },
+        {
+          "de": "im Alter von",
+          "zh": "10 在10岁的时候",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "lessonId": "b1-l26-4",
+  "unitId": "pd-b1-l26-4",
+  "items": [
+    {
+      "id": "pd-b1-l26-4-v1",
+      "german": "vorstellen",
+      "zh": "想象，设想",
+      "sentenceDe": "vorstellen",
+      "sentenceZh": "想象，设想",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-b1-l26-4-v2",
+      "german": "das Flüsschen",
+      "zh": "小河",
+      "sentenceDe": "das Flüsschen",
+      "sentenceZh": "小河",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-4-v3",
+      "german": "der Fluss",
+      "zh": "小化词尾",
+      "sentenceDe": "der Fluss",
+      "sentenceZh": "小化词尾",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-4-v4",
+      "german": "der Emmentaler",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Emmentaler",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-4-v5",
+      "german": "die Herstellung",
+      "zh": "制作；生产",
+      "sentenceDe": "die Herstellung",
+      "sentenceZh": "制作；生产",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-4-v6",
+      "german": "die Bakterie",
+      "zh": "细菌",
+      "sentenceDe": "die Bakterie",
+      "sentenceZh": "细菌",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-4-v7",
+      "german": "die Kuhmilch",
+      "zh": "牛奶",
+      "sentenceDe": "die Kuhmilch",
+      "sentenceZh": "牛奶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-4-v8",
+      "german": "das Beste",
+      "zh": "形容词作名词，用",
+      "sentenceDe": "das Beste",
+      "sentenceZh": "形容词作名词，用",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-4-v9",
+      "german": "der Weißwein",
+      "zh": "白葡萄酒",
+      "sentenceDe": "der Weißwein",
+      "sentenceZh": "白葡萄酒",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l26-4-p1",
+      "german": "unvorstellbar",
+      "zh": "无法想象的，不可思议的 Unvorstellbar, ein gutes Essen ohne Käse zum Schluss! 一顿美食最后没有奶酪，真是无法想象！",
+      "sentenceDe": "unvorstellbar",
+      "sentenceZh": "无法想象的，不可思议的 Unvorstellbar, ein gutes Essen ohne Käse zum Schluss! 一顿美食最后没有奶酪，真是无法想象！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p2",
+      "german": "sich (D) etw (A) vorstellen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sich (D) etw (A) vorstellen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p3",
+      "german": "Das kann ich mir nicht vorstellen.",
+      "zh": "这我是真的无法想象的。",
+      "sentenceDe": "Das kann ich mir nicht vorstellen.",
+      "sentenceZh": "这我是真的无法想象的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p4",
+      "german": "in Mode kommen",
+      "zh": "流行，变成时尚 Essen aus dem Westen kommt in Japan immer mehr in Mode. 在日本，来自西方的食物越来越受欢迎，越来越流行了。",
+      "sentenceDe": "in Mode kommen",
+      "sentenceZh": "流行，变成时尚 Essen aus dem Westen kommt in Japan immer mehr in Mode. 在日本，来自西方的食物越来越受欢迎，越来越流行了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p5",
+      "german": "in Mode sein",
+      "zh": "表示一种状态，正在流行中",
+      "sentenceDe": "in Mode sein",
+      "sentenceZh": "表示一种状态，正在流行中",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p6",
+      "german": "lieblich",
+      "zh": "秀丽的，明媚的 Der gold-gelbe Emmentaler wird auch außerhalb des lieblichen Emmentals produziert. 除了在秀丽的埃门塔尔，在其他的地方，人们也制作金黄色的埃门塔尔奶酪。",
+      "sentenceDe": "lieblich",
+      "sentenceZh": "秀丽的，明媚的 Der gold-gelbe Emmentaler wird auch außerhalb des lieblichen Emmentals produziert. 除了在秀丽的埃门塔尔，在其他的地方，人们也制作金黄色的埃门塔尔奶酪。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p7",
+      "german": "Das Emmental ist lieblich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Emmental ist lieblich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p8",
+      "german": "Das Mädchen ist lieblich./ein liebliches Mädchen = Das Mädchen ist schön und sanft.",
+      "zh": "这个女孩又漂亮又温柔。",
+      "sentenceDe": "Das Mädchen ist lieblich./ein liebliches Mädchen = Das Mädchen ist schön und sanft.",
+      "sentenceZh": "这个女孩又漂亮又温柔。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p9",
+      "german": "außerhalb",
+      "zh": "介词，加二格，在 … 之外",
+      "sentenceDe": "außerhalb",
+      "sentenceZh": "介词，加二格，在 … 之外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p10",
+      "german": "wird ＋ produziert",
+      "zh": "被动态，被生产。",
+      "sentenceDe": "wird ＋ produziert",
+      "sentenceZh": "被动态，被生产。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p11",
+      "german": "französischsprachig",
+      "zh": "讲法语的",
+      "sentenceDe": "französischsprachig",
+      "sentenceZh": "讲法语的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p12",
+      "german": "sprachig",
+      "zh": "常用词缀",
+      "sentenceDe": "sprachig",
+      "sentenceZh": "常用词缀",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p13",
+      "german": "hingegen",
+      "zh": "反之，与此相反 Auf der französischsprachigen Seite hingegen produziert man einen anderen Käse. 相反的是，在法语区人们生产另一种奶酪。",
+      "sentenceDe": "hingegen",
+      "sentenceZh": "反之，与此相反 Auf der französischsprachigen Seite hingegen produziert man einen anderen Käse. 相反的是，在法语区人们生产另一种奶酪。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p14",
+      "german": "＝ dagegen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "＝ dagegen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p15",
+      "german": "verschmelzen",
+      "zh": "熔化；融合 Da verschmelzen Sprachgrenze und Käsegrenze. 语言和奶酪的界限相互融合，无法区分了。",
+      "sentenceDe": "verschmelzen",
+      "sentenceZh": "熔化；融合 Da verschmelzen Sprachgrenze und Käsegrenze. 语言和奶酪的界限相互融合，无法区分了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p16",
+      "german": "Das Auto gehört in die Garage.",
+      "zh": "这辆车得停到车库里面去。",
+      "sentenceDe": "Das Auto gehört in die Garage.",
+      "sentenceZh": "这辆车得停到车库里面去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p17",
+      "german": "Gras und Heu",
+      "zh": "此处可翻译成 \"草料\"，无需逐字翻译。",
+      "sentenceDe": "Gras und Heu",
+      "sentenceZh": "此处可翻译成 \"草料\"，无需逐字翻译。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p18",
+      "german": "benötigen",
+      "zh": "动词，需要。",
+      "sentenceDe": "benötigen",
+      "sentenceZh": "动词，需要。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p19",
+      "german": "es heißt (+Inf.)",
+      "zh": "词组＋动词原形表示：需要，必须",
+      "sentenceDe": "es heißt (+Inf.)",
+      "sentenceZh": "词组＋动词原形表示：需要，必须",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p20",
+      "german": "in (aller) Ruhe",
+      "zh": "静静地；从容不迫地 Der Käse muss in aller Ruhe reif werden. 奶酪必须静静地变得成熟。",
+      "sentenceDe": "in (aller) Ruhe",
+      "sentenceZh": "静静地；从容不迫地 Der Käse muss in aller Ruhe reif werden. 奶酪必须静静地变得成熟。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p21",
+      "german": "reif",
+      "zh": "成熟 reif werden 变得成熟",
+      "sentenceDe": "reif",
+      "sentenceZh": "成熟 reif werden 变得成熟",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p22",
+      "german": "reifen",
+      "zh": "成熟，变得成熟",
+      "sentenceDe": "reifen",
+      "sentenceZh": "成熟，变得成熟",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p23",
+      "german": "reifte, ist gereift.",
+      "zh": "变位",
+      "sentenceDe": "reifte, ist gereift.",
+      "sentenceZh": "变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p24",
+      "german": "Das Obst reift.",
+      "zh": "水果成熟了。",
+      "sentenceDe": "Das Obst reift.",
+      "sentenceZh": "水果成熟了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p25",
+      "german": "aus",
+      "zh": "介词，引出源头，此处为原材料。",
+      "sentenceDe": "aus",
+      "sentenceZh": "介词，引出源头，此处为原材料。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p26",
+      "german": "original",
+      "zh": "原产的，原装的 Original Emmentaler Käse ist doch das Beste, was es gibt! 原装的埃门塔尔奶酪是所有当中最好的。",
+      "sentenceDe": "original",
+      "sentenceZh": "原产的，原装的 Original Emmentaler Käse ist doch das Beste, was es gibt! 原装的埃门塔尔奶酪是所有当中最好的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p27",
+      "german": "schmelzen",
+      "zh": "融化 Für das Fondue braucht man geschmolzenen Käse. 要做奶酪火锅的话，我们需要融化了的奶酪。",
+      "sentenceDe": "schmelzen",
+      "sentenceZh": "融化 Für das Fondue braucht man geschmolzenen Käse. 要做奶酪火锅的话，我们需要融化了的奶酪。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p28",
+      "german": "verschmelzen",
+      "zh": "两物融化后融合到一起",
+      "sentenceDe": "verschmelzen",
+      "sentenceZh": "两物融化后融合到一起",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p29",
+      "german": "geschmolzen",
+      "zh": "第二分词，表示 “已经融化了的”，名词状态发生变化",
+      "sentenceDe": "geschmolzen",
+      "sentenceZh": "第二分词，表示 “已经融化了的”，名词状态发生变化",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p30",
+      "german": "etwas",
+      "zh": "可修饰不可数名词，表示 “一些”。",
+      "sentenceDe": "etwas",
+      "sentenceZh": "可修饰不可数名词，表示 “一些”。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p31",
+      "german": "verfeinern",
+      "zh": "使精美，使精制 Es verfeinert den Geschmack des Fondues. 这么做可以让火锅的味道更精美。",
+      "sentenceDe": "verfeinern",
+      "sentenceZh": "使精美，使精制 Es verfeinert den Geschmack des Fondues. 这么做可以让火锅的味道更精美。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p32",
+      "german": "ver ＋ feiner",
+      "zh": "(形容词 fein 的比较级) ＋ -n",
+      "sentenceDe": "ver ＋ feiner",
+      "sentenceZh": "(形容词 fein 的比较级) ＋ -n",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p33",
+      "german": "Taucher",
+      "zh": "潜水员，来自不及物动词 tauchen，表示潜入。",
+      "sentenceDe": "Taucher",
+      "sentenceZh": "潜水员，来自不及物动词 tauchen，表示潜入。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p34",
+      "german": "etw. heiß halten",
+      "zh": "保持热度",
+      "sentenceDe": "etw. heiß halten",
+      "sentenceZh": "保持热度",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p35",
+      "german": "etw. frisch halten",
+      "zh": "保持新鲜",
+      "sentenceDe": "etw. frisch halten",
+      "sentenceZh": "保持新鲜",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p36",
+      "german": "das (Ess) Stäbchen",
+      "zh": "筷子 In China isst man mit Stäbchen. 在中国，人们用筷子吃饭。",
+      "sentenceDe": "das (Ess) Stäbchen",
+      "sentenceZh": "筷子 In China isst man mit Stäbchen. 在中国，人们用筷子吃饭。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p37",
+      "german": "mit",
+      "zh": "介词，使用某种工具。",
+      "sentenceDe": "mit",
+      "sentenceZh": "介词，使用某种工具。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p38",
+      "german": "Alles, was zwischen dem Berg Napf und der schweizerischen Hauptstadt Bern liegt, gehört zum Emmental. Napf",
+      "zh": "山以及瑞士首都伯尔尼之间所有的一切都属于埃门塔尔。",
+      "sentenceDe": "Alles, was zwischen dem Berg Napf und der schweizerischen Hauptstadt Bern liegt, gehört zum Emmental. Napf",
+      "sentenceZh": "山以及瑞士首都伯尔尼之间所有的一切都属于埃门塔尔。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p39",
+      "german": "was",
+      "zh": "从句修饰前置词 was",
+      "sentenceDe": "was",
+      "sentenceZh": "从句修饰前置词 was",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p40",
+      "german": "Das Wichtigste, was man für die Herstellung unseres Emmentalers braucht, ist frische Milch von glücklichen Kühen, die nur Gras und Heu fressen.",
+      "zh": "生产埃门塔尔奶酪时，我们需要最重要的东西是来自幸福奶牛的新鲜牛奶。",
+      "sentenceDe": "Das Wichtigste, was man für die Herstellung unseres Emmentalers braucht, ist frische Milch von glücklichen Kühen, die nur Gras und Heu fressen.",
+      "sentenceZh": "生产埃门塔尔奶酪时，我们需要最重要的东西是来自幸福奶牛的新鲜牛奶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p41",
+      "german": "fressen",
+      "zh": "动词，吃，用于动物。",
+      "sentenceDe": "fressen",
+      "sentenceZh": "动词，吃，用于动物。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p42",
+      "german": "Und dann heißt es warten, bis der Käse reif ist und sein nussähnliches Aroma entwickelt hat - was er bei uns im schönen Emmental in aller Ruhe tun kann!",
+      "zh": "接下去就得等待了，静候奶酪成熟，散发出类似于坚果的芳香。而这一切恰好是埃门塔尔奶酪在我们美丽的埃门塔尔可以静静完成的。",
+      "sentenceDe": "Und dann heißt es warten, bis der Käse reif ist und sein nussähnliches Aroma entwickelt hat - was er bei uns im schönen Emmental in aller Ruhe tun kann!",
+      "sentenceZh": "接下去就得等待了，静候奶酪成熟，散发出类似于坚果的芳香。而这一切恰好是埃门塔尔奶酪在我们美丽的埃门塔尔可以静静完成的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p43",
+      "german": "was",
+      "zh": "引导从句时，可指代整个句子。",
+      "sentenceDe": "was",
+      "sentenceZh": "引导从句时，可指代整个句子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p44",
+      "german": "Es gibt keinen Käse, der besser als Emmentaler Käse schmeckt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es gibt keinen Käse, der besser als Emmentaler Käse schmeckt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p45",
+      "german": "der",
+      "zh": "引导的从句修饰名词 Käse。",
+      "sentenceDe": "der",
+      "sentenceZh": "引导的从句修饰名词 Käse。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p46",
+      "german": "Das Tal der Emme, das in der Nähe von Bern liegt, ist die Heimat dieser Spezialität.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Tal der Emme, das in der Nähe von Bern liegt, ist die Heimat dieser Spezialität.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p47",
+      "german": "der",
+      "zh": "阳性名词",
+      "sentenceDe": "der",
+      "sentenceZh": "阳性名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p48",
+      "german": "die",
+      "zh": "阴性名词",
+      "sentenceDe": "die",
+      "sentenceZh": "阴性名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p49",
+      "german": "das",
+      "zh": "中性名词",
+      "sentenceDe": "das",
+      "sentenceZh": "中性名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p50",
+      "german": "nichts",
+      "zh": "非名词，无法确认词性。",
+      "sentenceDe": "nichts",
+      "sentenceZh": "非名词，无法确认词性。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p51",
+      "german": "Alles, was zwischen dem Berg Napf und der schweizerischen Hauptstadt Bern liegt, gehört zum Emmental.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Alles, was zwischen dem Berg Napf und der schweizerischen Hauptstadt Bern liegt, gehört zum Emmental.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p52",
+      "german": "alles",
+      "zh": "亦非名词，无法确认词性。",
+      "sentenceDe": "alles",
+      "sentenceZh": "亦非名词，无法确认词性。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p53",
+      "german": "was",
+      "zh": "引导的关系从句修饰的是指代事物的指示代词和不定代词，泛指不确定的事物。",
+      "sentenceDe": "was",
+      "sentenceZh": "引导的关系从句修饰的是指代事物的指示代词和不定代词，泛指不确定的事物。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p54",
+      "german": "Die Löcher im Käse sind das, was typisch für den Emmentaler ist.",
+      "zh": "奶酪里的气孔，就是埃门塔尔奶酪最典型的地方。",
+      "sentenceDe": "Die Löcher im Käse sind das, was typisch für den Emmentaler ist.",
+      "sentenceZh": "奶酪里的气孔，就是埃门塔尔奶酪最典型的地方。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p55",
+      "german": "Das, was das Emmental so berühmt gemacht hat, ist der Käse.",
+      "zh": "那个让埃门塔尔如此有名的东西，就是奶酪。",
+      "sentenceDe": "Das, was das Emmental so berühmt gemacht hat, ist der Käse.",
+      "sentenceZh": "那个让埃门塔尔如此有名的东西，就是奶酪。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p56",
+      "german": "was",
+      "zh": "如果修饰 das，则可省去 das。",
+      "sentenceDe": "was",
+      "sentenceZh": "如果修饰 das，则可省去 das。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p57",
+      "german": "Was das Emmental so berühmt gemacht hat, ist der Käse.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was das Emmental so berühmt gemacht hat, ist der Käse.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p58",
+      "german": "Alles, was der Emmentaler braucht, ist gute Milch und Zeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Alles, was der Emmentaler braucht, ist gute Milch und Zeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p59",
+      "german": "was",
+      "zh": "如果修饰 alles，则 alles 也可以省去。",
+      "sentenceDe": "was",
+      "sentenceZh": "如果修饰 alles，则 alles 也可以省去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p60",
+      "german": "Was der Emmentaler braucht, ist gute Milch und Zeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was der Emmentaler braucht, ist gute Milch und Zeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p61",
+      "german": "Emmentaler ist das Beste, was es gibt.",
+      "zh": "埃门塔尔奶酪是存在的最好的东西。",
+      "sentenceDe": "Emmentaler ist das Beste, was es gibt.",
+      "sentenceZh": "埃门塔尔奶酪是存在的最好的东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p62",
+      "german": "das",
+      "zh": "和 etwas 后接名词化的形容词，如 das Beste，etwas Besseres，仍然用 was 引导从句来修饰。",
+      "sentenceDe": "das",
+      "sentenceZh": "和 etwas 后接名词化的形容词，如 das Beste，etwas Besseres，仍然用 was 引导从句来修饰。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p63",
+      "german": "In diesem Buch steht etwas Interessantes, was mich sehr interessiert.",
+      "zh": "这本书里有一些吸引我非常有意思的东西。",
+      "sentenceDe": "In diesem Buch steht etwas Interessantes, was mich sehr interessiert.",
+      "sentenceZh": "这本书里有一些吸引我非常有意思的东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p64",
+      "german": "was",
+      "zh": "引导的从句可以指代整个主句。",
+      "sentenceDe": "was",
+      "sentenceZh": "引导的从句可以指代整个主句。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p65",
+      "german": "Der Käse muss reif werden, was er im Emmental in aller Ruhe tun kann!",
+      "zh": "奶酪可以在这里成熟，而这一点正好是它可以在埃门塔尔静静地完成的事情。",
+      "sentenceDe": "Der Käse muss reif werden, was er im Emmental in aller Ruhe tun kann!",
+      "sentenceZh": "奶酪可以在这里成熟，而这一点正好是它可以在埃门塔尔静静地完成的事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l26-4-p66",
+      "german": "Meine Freunde haben mich gestern besucht, was mich sehr gefreut hat.",
+      "zh": "我朋友昨天来看我了，而这一点让我很高兴。",
+      "sentenceDe": "Meine Freunde haben mich gestern besucht, was mich sehr gefreut hat.",
+      "sentenceZh": "我朋友昨天来看我了，而这一点让我很高兴。",
+      "pos": "phrase"
+    }
+  ]
+}

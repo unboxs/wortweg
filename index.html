@@ -21,7 +21,10 @@
       // 防闪烁：从持久化数据里读取主题偏好（默认深色）
       try {
         var s = JSON.parse(localStorage.getItem('wortweg-storage') || 'null')
-        var light = s && s.state && s.state.settings && s.state.settings.theme === 'light'
+        var stored = s && s.state && s.state.settings && s.state.settings.theme
+        // COM-31: auto 跟随系统；无效/缺失 → 深色
+        var sysDark = !window.matchMedia || window.matchMedia('(prefers-color-scheme: dark)').matches
+        var light = stored === 'light' || (stored === 'auto' && !sysDark)
         if (light) document.documentElement.classList.remove('dark')
         var theme = document.querySelector('meta[name="theme-color"]')
         // 与顶栏实色一致：浅色白、深色 zinc-950

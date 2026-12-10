@@ -1,0 +1,517 @@
+{
+  "lessonId": "a1-l5-3",
+  "unitId": "pd-a1-l5-3",
+  "items": [
+    {
+      "id": "pd-a1-l5-3-p1",
+      "german": "Andrea Solling - Raptis",
+      "zh": "其中 Solling 为娘家的姓式，- 为连字符，Raptis 为夫家的姓式。",
+      "sentenceDe": "Andrea Solling - Raptis",
+      "sentenceZh": "其中 Solling 为娘家的姓式，- 为连字符，Raptis 为夫家的姓式。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-v1",
+      "german": "der Wecker",
+      "zh": "闹钟",
+      "sentenceDe": "der Wecker",
+      "sentenceZh": "闹钟",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v2",
+      "german": "das Krankenhaus",
+      "zh": "医院",
+      "sentenceDe": "das Krankenhaus",
+      "sentenceZh": "医院",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v3",
+      "german": "der Freund",
+      "zh": "朋友",
+      "sentenceDe": "der Freund",
+      "sentenceZh": "朋友",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v4",
+      "german": "die Freundin",
+      "zh": "女朋友",
+      "sentenceDe": "die Freundin",
+      "sentenceZh": "女朋友",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v5",
+      "german": "der Unterricht",
+      "zh": "课",
+      "sentenceDe": "der Unterricht",
+      "sentenceZh": "课",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v6",
+      "german": "Unterricht haben",
+      "zh": "上课",
+      "sentenceDe": "Unterricht haben",
+      "sentenceZh": "上课"
+    },
+    {
+      "id": "pd-a1-l5-3-v7",
+      "german": "der Haushalt",
+      "zh": "家务",
+      "sentenceDe": "der Haushalt",
+      "sentenceZh": "家务",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v8",
+      "german": "der Unterricht",
+      "zh": "上课",
+      "sentenceDe": "der Unterricht",
+      "sentenceZh": "上课",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v9",
+      "german": "die Volkschochschule",
+      "zh": "业余大学",
+      "sentenceDe": "die Volkschochschule",
+      "sentenceZh": "业余大学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v10",
+      "german": "das Bett",
+      "zh": "床",
+      "sentenceDe": "das Bett",
+      "sentenceZh": "床",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v11",
+      "german": "die Arbeit",
+      "zh": "工作",
+      "sentenceDe": "die Arbeit",
+      "sentenceZh": "工作",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-p2",
+      "german": "organisieren",
+      "zh": "安排，组织 Wie organisieren Sie Ihren Tag? 您的一天是怎么安排的呢？",
+      "sentenceDe": "organisieren",
+      "sentenceZh": "安排，组织 Wie organisieren Sie Ihren Tag? 您的一天是怎么安排的呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p3",
+      "german": "Ihren Tag",
+      "zh": "四格宾语；organisieren + A",
+      "sentenceDe": "Ihren Tag",
+      "sentenceZh": "四格宾语；organisieren + A",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p4",
+      "german": "ohne",
+      "zh": "只加四格",
+      "sentenceDe": "ohne",
+      "sentenceZh": "只加四格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p5",
+      "german": "gehen",
+      "zh": "可行，可以 Sie trinkt Kaffee, und danach geht alles. 她喝了一杯咖啡，然后一切都可以了。",
+      "sentenceDe": "gehen",
+      "sentenceZh": "可行，可以 Sie trinkt Kaffee, und danach geht alles. 她喝了一杯咖啡，然后一切都可以了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p6",
+      "german": "Ich komme morgen, geht das?",
+      "zh": "我明天来，行吗？",
+      "sentenceDe": "Ich komme morgen, geht das?",
+      "sentenceZh": "我明天来，行吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p7",
+      "german": "Nein, das geht nicht.",
+      "zh": "不行，明天不行。",
+      "sentenceDe": "Nein, das geht nicht.",
+      "sentenceZh": "不行，明天不行。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p8",
+      "german": "Ja, das geht.",
+      "zh": "好，可以的。",
+      "sentenceDe": "Ja, das geht.",
+      "sentenceZh": "好，可以的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p9",
+      "german": "Geht das?",
+      "zh": "行吗？可以吗？",
+      "sentenceDe": "Geht das?",
+      "sentenceZh": "行吗？可以吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p10",
+      "german": "nichts",
+      "zh": "没有任何东西 Clemens isst morgens nichts. Clemens 早上什么东西都不吃。",
+      "sentenceDe": "nichts",
+      "sentenceZh": "没有任何东西 Clemens isst morgens nichts. Clemens 早上什么东西都不吃。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p11",
+      "german": "Ich möchte nichts kaufen.",
+      "zh": "我什么也不想买。",
+      "sentenceDe": "Ich möchte nichts kaufen.",
+      "sentenceZh": "我什么也不想买。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p12",
+      "german": "Ohne Geld geht nichts.",
+      "zh": "没钱什么事都做不成。",
+      "sentenceDe": "Ohne Geld geht nichts.",
+      "sentenceZh": "没钱什么事都做不成。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p13",
+      "german": "nichts",
+      "zh": "作四格宾语时不用变化。",
+      "sentenceDe": "nichts",
+      "sentenceZh": "作四格宾语时不用变化。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p14",
+      "german": "wecken",
+      "zh": "叫醒 Morgens weckt Andren ihre Kinder. 早晨，Andrea 叫她的孩子们起床。",
+      "sentenceDe": "wecken",
+      "sentenceZh": "叫醒 Morgens weckt Andren ihre Kinder. 早晨，Andrea 叫她的孩子们起床。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p15",
+      "german": "Wer arbeitet auch im Krankenhaus?",
+      "zh": "还有谁在医院工作呢？",
+      "sentenceDe": "Wer arbeitet auch im Krankenhaus?",
+      "sentenceZh": "还有谁在医院工作呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p16",
+      "german": "Krankenschwester.",
+      "zh": "护士小姐。",
+      "sentenceDe": "Krankenschwester.",
+      "sentenceZh": "护士小姐。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p17",
+      "german": "treffen (er trifft)",
+      "zh": "见面 Dort treffen sie ihre Freunde. 在那里，他们和他们的朋友见面。",
+      "sentenceDe": "treffen (er trifft)",
+      "sentenceZh": "见面 Dort treffen sie ihre Freunde. 在那里，他们和他们的朋友见面。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p18",
+      "german": "mein Freund / meine Freundin",
+      "zh": "通常表示我的男/女朋友。",
+      "sentenceDe": "mein Freund / meine Freundin",
+      "sentenceZh": "通常表示我的男/女朋友。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p19",
+      "german": "ein Freund von mir",
+      "zh": "我的一个朋友",
+      "sentenceDe": "ein Freund von mir",
+      "sentenceZh": "我的一个朋友",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p20",
+      "german": "Wir haben heute keinen Unterricht.",
+      "zh": "我们今天没课。",
+      "sentenceDe": "Wir haben heute keinen Unterricht.",
+      "sentenceZh": "我们今天没课。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p21",
+      "german": "den Haushalt machen",
+      "zh": "做家务",
+      "sentenceDe": "den Haushalt machen",
+      "sentenceZh": "做家务",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p22",
+      "german": "erst",
+      "zh": "才 Ich komme erst um 23 Uhr. 我需要到晚上11点才来。",
+      "sentenceDe": "erst",
+      "sentenceZh": "才 Ich komme erst um 23 Uhr. 我需要到晚上11点才来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p23",
+      "german": "Es ist schon 10 Uhr.",
+      "zh": "已经10点钟了呀。",
+      "sentenceDe": "Es ist schon 10 Uhr.",
+      "sentenceZh": "已经10点钟了呀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p24",
+      "german": "Es ist erst 10 Uhr.",
+      "zh": "才10点钟呀。",
+      "sentenceDe": "Es ist erst 10 Uhr.",
+      "sentenceZh": "才10点钟呀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p25",
+      "german": "erst",
+      "zh": "和 schon 能表达对时间的看法。",
+      "sentenceDe": "erst",
+      "sentenceZh": "和 schon 能表达对时间的看法。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p26",
+      "german": "anstrengend",
+      "zh": "使人疲劳的 Der Beruf \"Arzt\" ist sehr anstrengend. 医生这个职业真的是很令人疲惫的。",
+      "sentenceDe": "anstrengend",
+      "sentenceZh": "使人疲劳的 Der Beruf \"Arzt\" ist sehr anstrengend. 医生这个职业真的是很令人疲惫的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p27",
+      "german": "anstrengen",
+      "zh": "动词原形 + d 词尾 = 第一分词，令人疲惫的，令人疲劳的。",
+      "sentenceDe": "anstrengen",
+      "sentenceZh": "动词原形 + d 词尾 = 第一分词，令人疲惫的，令人疲劳的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p28",
+      "german": "besuchen",
+      "zh": "拜访 Bald besuchen wir unsere Freunde in Bayern. 很快我们将去拜访我们在巴伐利亚的朋友们。",
+      "sentenceDe": "besuchen",
+      "sentenceZh": "拜访 Bald besuchen wir unsere Freunde in Bayern. 很快我们将去拜访我们在巴伐利亚的朋友们。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p29",
+      "german": "eine Schule besuchen",
+      "zh": "上学",
+      "sentenceDe": "eine Schule besuchen",
+      "sentenceZh": "上学",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p30",
+      "german": "Volk",
+      "zh": "民族 + hoch 高 + Schule 中小学 = 夜校",
+      "sentenceDe": "Volk",
+      "sentenceZh": "民族 + hoch 高 + Schule 中小学 = 夜校",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p31",
+      "german": "zu Hause",
+      "zh": "在家 Abends ist Kostas zu Hause. Kostas 晚上在家。",
+      "sentenceDe": "zu Hause",
+      "sentenceZh": "在家 Abends ist Kostas zu Hause. Kostas 晚上在家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p32",
+      "german": "Abends isst Kostas zu Hause. Kostas",
+      "zh": "晚上在家吃饭。",
+      "sentenceDe": "Abends isst Kostas zu Hause. Kostas",
+      "sentenceZh": "晚上在家吃饭。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p33",
+      "german": "zu Hause",
+      "zh": "地点状语",
+      "sentenceDe": "zu Hause",
+      "sentenceZh": "地点状语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p34",
+      "german": "Ich lerne zu Hause Deutsch.",
+      "zh": "我在家学德语。",
+      "sentenceDe": "Ich lerne zu Hause Deutsch.",
+      "sentenceZh": "我在家学德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p35",
+      "german": "Ich arbeite zu Hause.",
+      "zh": "我在家工作。",
+      "sentenceDe": "Ich arbeite zu Hause.",
+      "sentenceZh": "我在家工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p36",
+      "german": "ins Bett gehen",
+      "zh": "上床睡觉",
+      "sentenceDe": "ins Bett gehen",
+      "sentenceZh": "上床睡觉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p37",
+      "german": "ins Bett bringen",
+      "zh": "领...上床",
+      "sentenceDe": "ins Bett bringen",
+      "sentenceZh": "领...上床",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p38",
+      "german": "Dann bringt er die Kinder ins Bett.",
+      "zh": "然后，他让孩子们上床睡觉。",
+      "sentenceDe": "Dann bringt er die Kinder ins Bett.",
+      "sentenceZh": "然后，他让孩子们上床睡觉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p39",
+      "german": "planen",
+      "zh": "计划；规划 Morgens plant Andrea den Deutschunterricht. 早上，Andrea 在备课。",
+      "sentenceDe": "planen",
+      "sentenceZh": "计划；规划 Morgens plant Andrea den Deutschunterricht. 早上，Andrea 在备课。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p40",
+      "german": "eine Stadt planen / ein Haus planen",
+      "zh": "规划一个城市/设计一个房子",
+      "sentenceDe": "eine Stadt planen / ein Haus planen",
+      "sentenceZh": "规划一个城市/设计一个房子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p41",
+      "german": "Tageszeit",
+      "zh": "一天里的某一段时间，比如早中晚，下午，深夜等。",
+      "sentenceDe": "Tageszeit",
+      "sentenceZh": "一天里的某一段时间，比如早中晚，下午，深夜等。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p42",
+      "german": "Mahlzeit",
+      "zh": "一顿正餐，某一顿饭。",
+      "sentenceDe": "Mahlzeit",
+      "sentenceZh": "一顿正餐，某一顿饭。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p43",
+      "german": "Guten Appetit!",
+      "zh": "祝你好胃口！",
+      "sentenceDe": "Guten Appetit!",
+      "sentenceZh": "祝你好胃口！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-p44",
+      "german": "Mahlzeit",
+      "zh": "吃饭时间可作为问候语。",
+      "sentenceDe": "Mahlzeit",
+      "sentenceZh": "吃饭时间可作为问候语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-3-v12",
+      "german": "der Morgen",
+      "zh": "早晨 ->",
+      "sentenceDe": "der Morgen",
+      "sentenceZh": "早晨 ->",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v13",
+      "german": "der Vormittag",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Vormittag",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v14",
+      "german": "der Mittag",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Mittag",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v15",
+      "german": "der Nachmittag",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Nachmittag",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v16",
+      "german": "der Abend",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Abend",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v17",
+      "german": "die Nacht",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Nacht",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v18",
+      "german": "das Frühstück",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Frühstück",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v19",
+      "german": "das Mittagessen",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Mittagessen",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-3-v20",
+      "german": "das Abendessen",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das Abendessen",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    }
+  ]
+}

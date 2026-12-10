@@ -1,0 +1,990 @@
+{
+  "lessonId": "a2-l19-6",
+  "unitId": "pd-a2-l19-6",
+  "items": [
+    {
+      "id": "pd-a2-l19-6-v1",
+      "german": "die Zubereitung",
+      "zh": "准备，烹调",
+      "sentenceDe": "die Zubereitung",
+      "sentenceZh": "准备，烹调",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-6-v2",
+      "german": "die Kanne",
+      "zh": "茶壶，茶具",
+      "sentenceDe": "die Kanne",
+      "sentenceZh": "茶壶，茶具",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-6-v3",
+      "german": "der Teelöffel",
+      "zh": "茶匙",
+      "sentenceDe": "der Teelöffel",
+      "sentenceZh": "茶匙",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-6-v4",
+      "german": "das Porzellan",
+      "zh": "瓷器",
+      "sentenceDe": "das Porzellan",
+      "sentenceZh": "瓷器",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-6-v5",
+      "german": "das Geschirr",
+      "zh": "一套瓷器餐具",
+      "sentenceDe": "das Geschirr",
+      "sentenceZh": "一套瓷器餐具",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-6-v6",
+      "german": "der Kandis",
+      "zh": "冰糖",
+      "sentenceDe": "der Kandis",
+      "sentenceZh": "冰糖",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-6-v7",
+      "german": "der Schluck",
+      "zh": "一口",
+      "sentenceDe": "der Schluck",
+      "sentenceZh": "一口",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-6-p1",
+      "german": "Drei Tage dauerte der Kampf und am Ende hatte Klaus Störtebeker ihn verloren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Drei Tage dauerte der Kampf und am Ende hatte Klaus Störtebeker ihn verloren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p2",
+      "german": "wie lange?",
+      "zh": "对一段时间提问。",
+      "sentenceDe": "wie lange?",
+      "sentenceZh": "对一段时间提问。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p3",
+      "german": "Wie lange muss ich noch warten?",
+      "zh": "我还要等多久？",
+      "sentenceDe": "Wie lange muss ich noch warten?",
+      "sentenceZh": "我还要等多久？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p4",
+      "german": "Wie lange dauert diese Fahrt?",
+      "zh": "行程一共多久？",
+      "sentenceDe": "Wie lange dauert diese Fahrt?",
+      "sentenceZh": "行程一共多久？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p5",
+      "german": "Es dauert ungefähr 5 Stunden.",
+      "zh": "要5个小时。",
+      "sentenceDe": "Es dauert ungefähr 5 Stunden.",
+      "sentenceZh": "要5个小时。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p6",
+      "german": "wie",
+      "zh": "+ 计量形容词",
+      "sentenceDe": "wie",
+      "sentenceZh": "+ 计量形容词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p7",
+      "german": "Wie hoch?",
+      "zh": "多高？Wie groß? 多大？Wie weit? 多远？",
+      "sentenceDe": "Wie hoch?",
+      "sentenceZh": "多高？Wie groß? 多大？Wie weit? 多远？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p8",
+      "german": "ihn = der Kampf",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ihn = der Kampf",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p9",
+      "german": "Klaus hatte den Kampf verloren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Klaus hatte den Kampf verloren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p10",
+      "german": "Zusammen mit 69 seiner Männer nahm man ihn gefangen und brachte ihn nach Hamburg.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zusammen mit 69 seiner Männer nahm man ihn gefangen und brachte ihn nach Hamburg.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p11",
+      "german": "eine meiner Freundinnen",
+      "zh": "我的一个朋友。",
+      "sentenceDe": "eine meiner Freundinnen",
+      "sentenceZh": "我的一个朋友。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p12",
+      "german": "Viele Bürger standen am Weg, gaben den Seeräubern etwas zu essen, umarmten sie, winkten und weinten. Sie riefen “Likedeeler, wir danken euch.” Das alles half ihnen nichts.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Viele Bürger standen am Weg, gaben den Seeräubern etwas zu essen, umarmten sie, winkten und weinten. Sie riefen “Likedeeler, wir danken euch.” Das alles half ihnen nichts.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p13",
+      "german": "jm. etwas (A) geben",
+      "zh": "给某人某物 (人三物四)",
+      "sentenceDe": "jm. etwas (A) geben",
+      "sentenceZh": "给某人某物 (人三物四)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p14",
+      "german": "jm. helfen",
+      "zh": "帮助某人",
+      "sentenceDe": "jm. helfen",
+      "sentenceZh": "帮助某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p15",
+      "german": "Nach zwei Monaten im Gefängnis sollte ihnen der Kopf abgeschlagen werden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nach zwei Monaten im Gefängnis sollte ihnen der Kopf abgeschlagen werden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p16",
+      "german": "nach",
+      "zh": "+ 时间 某个时间之后",
+      "sentenceDe": "nach",
+      "sentenceZh": "+ 时间 某个时间之后",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p17",
+      "german": "jm. den Kopf abschlafen",
+      "zh": "砍头",
+      "sentenceDe": "jm. den Kopf abschlafen",
+      "sentenceZh": "砍头",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p18",
+      "german": "Vorher durfte Störtebeker jedoch seine letzte Bitte aussprechen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Vorher durfte Störtebeker jedoch seine letzte Bitte aussprechen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p19",
+      "german": "vorher",
+      "zh": "在事情发生之前，在此之前",
+      "sentenceDe": "vorher",
+      "sentenceZh": "在事情发生之前，在此之前",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p20",
+      "german": "drei Wochen vorher",
+      "zh": "三个礼拜之前",
+      "sentenceDe": "drei Wochen vorher",
+      "sentenceZh": "三个礼拜之前",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p21",
+      "german": "vorher",
+      "zh": "也可以放在句子中间，表示：早，提前。",
+      "sentenceDe": "vorher",
+      "sentenceZh": "也可以放在句子中间，表示：早，提前。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p22",
+      "german": "Das solltest du vorher wissen.",
+      "zh": "这事儿你早该知道。",
+      "sentenceDe": "Das solltest du vorher wissen.",
+      "sentenceZh": "这事儿你早该知道。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p23",
+      "german": "nachher",
+      "zh": "反义词",
+      "sentenceDe": "nachher",
+      "sentenceZh": "反义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p24",
+      "german": "Alle seine Männer, an denen er mit abgeschlagenem Kopf noch vorbeilaufen konnte, sollten freikommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Alle seine Männer, an denen er mit abgeschlagenem Kopf noch vorbeilaufen konnte, sollten freikommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p25",
+      "german": "an jm. vorbei/laufen",
+      "zh": "从某人身边跑过",
+      "sentenceDe": "an jm. vorbei/laufen",
+      "sentenceZh": "从某人身边跑过",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p26",
+      "german": "Alle seine Männer sollten freikommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Alle seine Männer sollten freikommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p27",
+      "german": "An seinen Männern konnte er mit abgeschlagenem Kopf noch vorbeilaufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "An seinen Männern konnte er mit abgeschlagenem Kopf noch vorbeilaufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p28",
+      "german": "Und tatsächlich, Störtebeker schaffte es, ohne Kopf an elf Männern vorbeizulaufen!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Und tatsächlich, Störtebeker schaffte es, ohne Kopf an elf Männern vorbeizulaufen!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p29",
+      "german": "schaffen",
+      "zh": "完成，做到",
+      "sentenceDe": "schaffen",
+      "sentenceZh": "完成，做到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p30",
+      "german": "Die Erinnerung an den Seeräuber Klaus Störtebeker ist bis heute an der Nordseeküste lebendig geblieben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Erinnerung an den Seeräuber Klaus Störtebeker ist bis heute an der Nordseeküste lebendig geblieben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p31",
+      "german": "Erinnerung",
+      "zh": "> 动词：erinnern",
+      "sentenceDe": "Erinnerung",
+      "sentenceZh": "> 动词：erinnern",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p32",
+      "german": "an + etwas (A) erinnern",
+      "zh": "回忆起某事",
+      "sentenceDe": "an + etwas (A) erinnern",
+      "sentenceZh": "回忆起某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p33",
+      "german": "Die Teezubereitung in Ostfriesland. Nummerieren Sie in der Passenden Reihenfolge.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Teezubereitung in Ostfriesland. Nummerieren Sie in der Passenden Reihenfolge.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p34",
+      "german": "Wie bereitet man in Norddeutschland Tee zu?",
+      "zh": "北德的人是怎么泡茶的呢？",
+      "sentenceDe": "Wie bereitet man in Norddeutschland Tee zu?",
+      "sentenceZh": "北德的人是怎么泡茶的呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p35",
+      "german": "Zuerst wird die Kanne mit heißem Wasser ausgespült, damit die schön warm ist.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zuerst wird die Kanne mit heißem Wasser ausgespült, damit die schön warm ist.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p36",
+      "german": "aus/spülen",
+      "zh": "冲洗",
+      "sentenceDe": "aus/spülen",
+      "sentenceZh": "冲洗",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p37",
+      "german": "mit + etwas (D)",
+      "zh": "用某手段",
+      "sentenceDe": "mit + etwas (D)",
+      "sentenceZh": "用某手段",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p38",
+      "german": "damit",
+      "zh": "引导目的从句，表示：因此",
+      "sentenceDe": "damit",
+      "sentenceZh": "引导目的从句，表示：因此",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p39",
+      "german": "Danach gibt man pro Tasse einen Teelöffel kräftigen, schwarzen Tee hinein und noch einen Teelöffel für die Kanne extra.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Danach gibt man pro Tasse einen Teelöffel kräftigen, schwarzen Tee hinein und noch einen Teelöffel für die Kanne extra.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p40",
+      "german": "etwas (A) hinein/geben",
+      "zh": "把某物放到某物里面去",
+      "sentenceDe": "etwas (A) hinein/geben",
+      "sentenceZh": "把某物放到某物里面去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p41",
+      "german": "hinein/bringen, hinein/laufen, hinein/fliegen",
+      "zh": "相关词汇",
+      "sentenceDe": "hinein/bringen, hinein/laufen, hinein/fliegen",
+      "sentenceZh": "相关词汇",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p42",
+      "german": "kräftig",
+      "zh": "(形容词：有力量的，强大的) -> die Kraft (力量)",
+      "sentenceDe": "kräftig",
+      "sentenceZh": "(形容词：有力量的，强大的) -> die Kraft (力量)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p43",
+      "german": "ein kräftiger Geruch oder Geschmack",
+      "zh": "存在感比较强的气味或者口味",
+      "sentenceDe": "ein kräftiger Geruch oder Geschmack",
+      "sentenceZh": "存在感比较强的气味或者口味",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p44",
+      "german": "kräftiger schwarzer Tee",
+      "zh": "口感比较浓郁的红茶",
+      "sentenceDe": "kräftiger schwarzer Tee",
+      "sentenceZh": "口感比较浓郁的红茶",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p45",
+      "german": "Dann gießt man in die Kanne so viel kochendes Wasser, dass die Blätter frei schwimmen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dann gießt man in die Kanne so viel kochendes Wasser, dass die Blätter frei schwimmen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p46",
+      "german": "kochendes Wasser",
+      "zh": "煮好的热水",
+      "sentenceDe": "kochendes Wasser",
+      "sentenceZh": "煮好的热水",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p47",
+      "german": "so … dass …",
+      "zh": "强调结果",
+      "sentenceDe": "so … dass …",
+      "sentenceZh": "强调结果",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p48",
+      "german": "Deutschland ist so schön, dass alle dort reisen möchten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Deutschland ist so schön, dass alle dort reisen möchten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p49",
+      "german": "Der Tee muss jetzt drei bis fünf Minuten ziehen. Am besten stellt man vorher die Kanne auf ein Stövchen, so bleibt sie warm.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Tee muss jetzt drei bis fünf Minuten ziehen. Am besten stellt man vorher die Kanne auf ein Stövchen, so bleibt sie warm.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p50",
+      "german": "am besten",
+      "zh": "最好",
+      "sentenceDe": "am besten",
+      "sentenceZh": "最好",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p51",
+      "german": "so",
+      "zh": "所以，因此",
+      "sentenceDe": "so",
+      "sentenceZh": "所以，因此",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p52",
+      "german": "Anschließend füllt man die Kanne mit kochendem Wasser auf.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Anschließend füllt man die Kanne mit kochendem Wasser auf.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p53",
+      "german": "auf/füllen",
+      "zh": "添满",
+      "sentenceDe": "auf/füllen",
+      "sentenceZh": "添满",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p54",
+      "german": "mit etwas (D) auf/füllen",
+      "zh": "用什么东西灌满，用什么东西填满",
+      "sentenceDe": "mit etwas (D) auf/füllen",
+      "sentenceZh": "用什么东西灌满，用什么东西填满",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p55",
+      "german": "In Ostfriesland serviert man Tee in kleinen Porzellantassen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In Ostfriesland serviert man Tee in kleinen Porzellantassen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p56",
+      "german": "In jede Tasse kommt zuerst ein Stück Kandis, dann gießt man den heißen Tee darauf und gibt zum Schluss einen Löffel Sahne dazu.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In jede Tasse kommt zuerst ein Stück Kandis, dann gießt man den heißen Tee darauf und gibt zum Schluss einen Löffel Sahne dazu.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p57",
+      "german": "Es entstehen sofort kleine Sahnewölkchen. Man darf den Tee nicht mehr umrühren!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es entstehen sofort kleine Sahnewölkchen. Man darf den Tee nicht mehr umrühren!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p58",
+      "german": "chen",
+      "zh": "名词小词化词缀，都是中性，可数名词单复数相同",
+      "sentenceDe": "chen",
+      "sentenceZh": "名词小词化词缀，都是中性，可数名词单复数相同",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p59",
+      "german": "um/rühren",
+      "zh": "搅拌",
+      "sentenceDe": "um/rühren",
+      "sentenceZh": "搅拌",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p60",
+      "german": "Man trinkt den Tee in drei Schluchen: Beim ersten Schluck schmeckt man die weiche Sahne, beim zweiten Schluck den herben Tee, beim dritten Schluck den den süßen Zucker.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man trinkt den Tee in drei Schluchen: Beim ersten Schluck schmeckt man die weiche Sahne, beim zweiten Schluck den herben Tee, beim dritten Schluck den den süßen Zucker.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p61",
+      "german": "bei + etwas (D)",
+      "zh": "某事发生的同时",
+      "sentenceDe": "bei + etwas (D)",
+      "sentenceZh": "某事发生的同时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p62",
+      "german": "erst, zweit, dritt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "erst, zweit, dritt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p63",
+      "german": "Erste: aufstehen um 6 Uhr. Oh, Gott Müde!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Erste: aufstehen um 6 Uhr. Oh, Gott Müde!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p64",
+      "german": "Zweite: ein Glas Wasser trinken.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zweite: ein Glas Wasser trinken.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p65",
+      "german": "Dritte: die Zähne putzen usw.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dritte: die Zähne putzen usw.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p66",
+      "german": "Ofwachten un Tee drinken. (Abwarten und Tee trinken.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ofwachten un Tee drinken. (Abwarten und Tee trinken.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p67",
+      "german": "Ostfriesisches Sprichwort",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ostfriesisches Sprichwort",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p68",
+      "german": "ab/warten",
+      "zh": "等待",
+      "sentenceDe": "ab/warten",
+      "sentenceZh": "等待",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p69",
+      "german": "zuerst, dann, danach",
+      "zh": "描述顺序的副词",
+      "sentenceDe": "zuerst, dann, danach",
+      "sentenceZh": "描述顺序的副词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p70",
+      "german": "jetzt",
+      "zh": "表示时间前后的副词",
+      "sentenceDe": "jetzt",
+      "sentenceZh": "表示时间前后的副词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p71",
+      "german": "morgen, wochenlang, zuerst",
+      "zh": "时间副词",
+      "sentenceDe": "morgen, wochenlang, zuerst",
+      "sentenceZh": "时间副词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p72",
+      "german": "einen Moment, jeden Tag",
+      "zh": "四格名词补足语",
+      "sentenceDe": "einen Moment, jeden Tag",
+      "sentenceZh": "四格名词补足语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p73",
+      "german": "Zeitpunkt",
+      "zh": "时间点 -> Wann",
+      "sentenceDe": "Zeitpunkt",
+      "sentenceZh": "时间点 -> Wann",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p74",
+      "german": "Zeitraum",
+      "zh": "时间段 -> von wann, bis wann",
+      "sentenceDe": "Zeitraum",
+      "sentenceZh": "时间段 -> von wann, bis wann",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p75",
+      "german": "Zeitdauer",
+      "zh": "时间延续 -> wie lange",
+      "sentenceDe": "Zeitdauer",
+      "sentenceZh": "时间延续 -> wie lange",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p76",
+      "german": "Häufigkeit/Wiederholung",
+      "zh": "重复频率 -> wie oft",
+      "sentenceDe": "Häufigkeit/Wiederholung",
+      "sentenceZh": "重复频率 -> wie oft",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p77",
+      "german": "Zeitliche Reihenfolge",
+      "zh": "时间顺序",
+      "sentenceDe": "Zeitliche Reihenfolge",
+      "sentenceZh": "时间顺序",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p78",
+      "german": "Uhrzeit",
+      "zh": "(介词用 um)，如：um 2:30 Uhr",
+      "sentenceDe": "Uhrzeit",
+      "sentenceZh": "(介词用 um)，如：um 2:30 Uhr",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p79",
+      "german": "Tageszeit",
+      "zh": "(介词用 an)，如：am Vormittag",
+      "sentenceDe": "Tageszeit",
+      "sentenceZh": "(介词用 an)，如：am Vormittag",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p80",
+      "german": "Tag",
+      "zh": "(介词用 an)，如：am Samstag，或者直接用副词：heute, morgen",
+      "sentenceDe": "Tag",
+      "sentenceZh": "(介词用 an)，如：am Samstag，或者直接用副词：heute, morgen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p81",
+      "german": "Datum",
+      "zh": "(介词用 an)，如：am 13. Juni",
+      "sentenceDe": "Datum",
+      "sentenceZh": "(介词用 an)，如：am 13. Juni",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p82",
+      "german": "Woche",
+      "zh": "(介词用 in)，如：in der nächsten Woche",
+      "sentenceDe": "Woche",
+      "sentenceZh": "(介词用 in)，如：in der nächsten Woche",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p83",
+      "german": "Monate",
+      "zh": "(介词用 in)，如：im Juli",
+      "sentenceDe": "Monate",
+      "sentenceZh": "(介词用 in)，如：im Juli",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p84",
+      "german": "Jahr",
+      "zh": "(介词用 in)，如：im Jahr 1945 或者 1945",
+      "sentenceDe": "Jahr",
+      "sentenceZh": "(介词用 in)，如：im Jahr 1945 或者 1945",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p85",
+      "german": "Jahreszeit",
+      "zh": "(介词用 in)，如：im Sommer, im Winter",
+      "sentenceDe": "Jahreszeit",
+      "sentenceZh": "(介词用 in)，如：im Sommer, im Winter",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p86",
+      "german": "Jahrhundert, Jahrzehnt",
+      "zh": "(介词用 in)，如：im 21. Jahrhundert, in den 80ern",
+      "sentenceDe": "Jahrhundert, Jahrzehnt",
+      "sentenceZh": "(介词用 in)，如：im 21. Jahrhundert, in den 80ern",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p87",
+      "german": "Wann fangen wir unser Spiel an?",
+      "zh": "我们的比赛什么时候开始呢？",
+      "sentenceDe": "Wann fangen wir unser Spiel an?",
+      "sentenceZh": "我们的比赛什么时候开始呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p88",
+      "german": "Morgen.",
+      "zh": "明天。",
+      "sentenceDe": "Morgen.",
+      "sentenceZh": "明天。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p89",
+      "german": "von … bis …",
+      "zh": "从 … 到 …",
+      "sentenceDe": "von … bis …",
+      "sentenceZh": "从 … 到 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p90",
+      "german": "innerhalb",
+      "zh": "在 … 之内",
+      "sentenceDe": "innerhalb",
+      "sentenceZh": "在 … 之内",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p91",
+      "german": "Von wann bis wann haben sie dann ihr Kurs?",
+      "zh": "你们的课的起始日期是？",
+      "sentenceDe": "Von wann bis wann haben sie dann ihr Kurs?",
+      "sentenceZh": "你们的课的起始日期是？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p92",
+      "german": "Von gestern bis gerade.",
+      "zh": "昨天开始，刚刚结束。",
+      "sentenceDe": "Von gestern bis gerade.",
+      "sentenceZh": "昨天开始，刚刚结束。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p93",
+      "german": "seit letzter Woche",
+      "zh": "从过去到现在，比如",
+      "sentenceDe": "seit letzter Woche",
+      "sentenceZh": "从过去到现在，比如",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p94",
+      "german": "beim Essen",
+      "zh": "同时进行的，比如",
+      "sentenceDe": "beim Essen",
+      "sentenceZh": "同时进行的，比如",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p95",
+      "german": "Wie lange ist das Fest?",
+      "zh": "这个节日有多长？",
+      "sentenceDe": "Wie lange ist das Fest?",
+      "sentenceZh": "这个节日有多长？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p96",
+      "german": "Es ist ein dreitägiges Fest.",
+      "zh": "这个是三天的节日。",
+      "sentenceDe": "Es ist ein dreitägiges Fest.",
+      "sentenceZh": "这个是三天的节日。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p97",
+      "german": "stundenlang, tagelang, wochenlang, monatelang, jahrelang, jahrzehntelang",
+      "zh": "（笔记短语）",
+      "sentenceDe": "stundenlang, tagelang, wochenlang, monatelang, jahrelang, jahrzehntelang",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p98",
+      "german": "wöchig, -monatig, -jährig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wöchig, -monatig, -jährig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p99",
+      "german": "morgens",
+      "zh": "每天早上",
+      "sentenceDe": "morgens",
+      "sentenceZh": "每天早上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p100",
+      "german": "jede Nacht",
+      "zh": "每天晚上",
+      "sentenceDe": "jede Nacht",
+      "sentenceZh": "每天晚上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p101",
+      "german": "Wie oft lernen Sie Deutsch?",
+      "zh": "你多久学一次德语？",
+      "sentenceDe": "Wie oft lernen Sie Deutsch?",
+      "sentenceZh": "你多久学一次德语？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p102",
+      "german": "ziemlich oft.",
+      "zh": "挺频繁的。",
+      "sentenceDe": "ziemlich oft.",
+      "sentenceZh": "挺频繁的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p103",
+      "german": "Ich lerne täglich.",
+      "zh": "我每天都学。",
+      "sentenceDe": "Ich lerne täglich.",
+      "sentenceZh": "我每天都学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p104",
+      "german": "Montags, mittwochs und dann freitags.",
+      "zh": "每个周一，周三和周五。",
+      "sentenceDe": "Montags, mittwochs und dann freitags.",
+      "sentenceZh": "每个周一，周三和周五。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p105",
+      "german": "ab und zu",
+      "zh": "偶尔，有时",
+      "sentenceDe": "ab und zu",
+      "sentenceZh": "偶尔，有时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p106",
+      "german": "stündlich",
+      "zh": "每小时的",
+      "sentenceDe": "stündlich",
+      "sentenceZh": "每小时的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p107",
+      "german": "täglich",
+      "zh": "每天的",
+      "sentenceDe": "täglich",
+      "sentenceZh": "每天的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p108",
+      "german": "wöchentlich",
+      "zh": "每周的",
+      "sentenceDe": "wöchentlich",
+      "sentenceZh": "每周的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p109",
+      "german": "monatlich",
+      "zh": "每月的",
+      "sentenceDe": "monatlich",
+      "sentenceZh": "每月的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p110",
+      "german": "jährlich",
+      "zh": "每年的",
+      "sentenceDe": "jährlich",
+      "sentenceZh": "每年的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p111",
+      "german": "montags, diesntags, mittwochs, donnerstags, freitags, samstags, sonntags; morgens, vormittags, mittags, nachmittags, abends, nachts.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "montags, diesntags, mittwochs, donnerstags, freitags, samstags, sonntags; morgens, vormittags, mittags, nachmittags, abends, nachts.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p112",
+      "german": "zuerst, dann",
+      "zh": "副词",
+      "sentenceDe": "zuerst, dann",
+      "sentenceZh": "副词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p113",
+      "german": "zum Schuluss, am Ende",
+      "zh": "介词短语",
+      "sentenceDe": "zum Schuluss, am Ende",
+      "sentenceZh": "介词短语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p114",
+      "german": "Zuerst gebe ich ein Stück Kandis in die Tasse, dann gieße den heißen Tee darauf.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zuerst gebe ich ein Stück Kandis in die Tasse, dann gieße den heißen Tee darauf.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p115",
+      "german": "zuerst / erstens / anfangs / voher / davor",
+      "zh": "（笔记短语）",
+      "sentenceDe": "zuerst / erstens / anfangs / voher / davor",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-6-p116",
+      "german": "am Ende / zum Schluss",
+      "zh": "（笔记短语）",
+      "sentenceDe": "am Ende / zum Schluss",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

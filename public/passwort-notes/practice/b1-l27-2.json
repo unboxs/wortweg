@@ -1,0 +1,701 @@
+{
+  "lessonId": "b1-l27-2",
+  "unitId": "pd-b1-l27-2",
+  "items": [
+    {
+      "id": "pd-b1-l27-2-v1",
+      "german": "Fahrräder mieten",
+      "zh": "租借自行车",
+      "sentenceDe": "Fahrräder mieten",
+      "sentenceZh": "租借自行车"
+    },
+    {
+      "id": "pd-b1-l27-2-v2",
+      "german": "die Räder",
+      "zh": "把自行车带回去",
+      "sentenceDe": "die Räder",
+      "sentenceZh": "把自行车带回去",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-2-v3",
+      "german": "die Geschäftsführerin",
+      "zh": "女经营者",
+      "sentenceDe": "die Geschäftsführerin",
+      "sentenceZh": "女经营者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-2-v4",
+      "german": "die Familienpension",
+      "zh": "家庭小旅馆",
+      "sentenceDe": "die Familienpension",
+      "sentenceZh": "家庭小旅馆",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-2-v5",
+      "german": "der Schatz",
+      "zh": "亲爱的，宝藏",
+      "sentenceDe": "der Schatz",
+      "sentenceZh": "亲爱的，宝藏",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-2-v6",
+      "german": "das Familienmitglied",
+      "zh": "家庭成员",
+      "sentenceDe": "das Familienmitglied",
+      "sentenceZh": "家庭成员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-2-v7",
+      "german": "das Mitglied",
+      "zh": "成员",
+      "sentenceDe": "das Mitglied",
+      "sentenceZh": "成员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-2-v8",
+      "german": "das Chaos",
+      "zh": "混乱，杂乱",
+      "sentenceDe": "das Chaos",
+      "sentenceZh": "混乱，杂乱",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-2-v9",
+      "german": "der Platz",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Platz",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-2-v10",
+      "german": "die Meinungen",
+      "zh": "交流观点",
+      "sentenceDe": "die Meinungen",
+      "sentenceZh": "交流观点",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-2-v11",
+      "german": "die Studenten",
+      "zh": "交流学生",
+      "sentenceDe": "die Studenten",
+      "sentenceZh": "交流学生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-2-p1",
+      "german": "Wir haben uns umgehört und einige Besucher gefragt, wie und warum sie ihren Urlaub hier verbringen.",
+      "zh": "我们电台到处采访了一下，并且询问了一些游客，他们为什么选博登湖作为他们 的目的地，并且在博登湖是怎么度过他们的假期的呢？",
+      "sentenceDe": "Wir haben uns umgehört und einige Besucher gefragt, wie und warum sie ihren Urlaub hier verbringen.",
+      "sentenceZh": "我们电台到处采访了一下，并且询问了一些游客，他们为什么选博登湖作为他们 的目的地，并且在博登湖是怎么度过他们的假期的呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p2",
+      "german": "sich umhören",
+      "zh": "打听，询问",
+      "sentenceDe": "sich umhören",
+      "sentenceZh": "打听，询问",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p3",
+      "german": "Mein Freund Arne hier und ich, wir haben uns Fahrräder gemietet und fahren jetzt einmal rund um den Bodensee, eine Woche lang.",
+      "zh": "我和我的朋友 Arne，我们在这里租了自行车，打算绕着博登湖骑行一圈，花一周时间。",
+      "sentenceDe": "Mein Freund Arne hier und ich, wir haben uns Fahrräder gemietet und fahren jetzt einmal rund um den Bodensee, eine Woche lang.",
+      "sentenceZh": "我和我的朋友 Arne，我们在这里租了自行车，打算绕着博登湖骑行一圈，花一周时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p4",
+      "german": "um",
+      "zh": "围绕",
+      "sentenceDe": "um",
+      "sentenceZh": "围绕",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p5",
+      "german": "Morgen machen wir einen kleinen Abstecher nach St. Gallen und dann rauf in die Berge.",
+      "zh": "明天我们打算偏离原计划，到瑞士的圣加仑去游玩，之后去山里爬山去。",
+      "sentenceDe": "Morgen machen wir einen kleinen Abstecher nach St. Gallen und dann rauf in die Berge.",
+      "sentenceZh": "明天我们打算偏离原计划，到瑞士的圣加仑去游玩，之后去山里爬山去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p6",
+      "german": "einen Abstecher machen (偏离原计划)",
+      "zh": "绕道去游玩",
+      "sentenceDe": "einen Abstecher machen (偏离原计划)",
+      "sentenceZh": "绕道去游玩",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p7",
+      "german": "rauf",
+      "zh": "往上",
+      "sentenceDe": "rauf",
+      "sentenceZh": "往上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p8",
+      "german": "Danach geht's dann nach Konstanz, da müssen wir die Räder zurückbringen und dann ab nach Berlin.",
+      "zh": "然后就要回到康斯坦茨，因为在那里我们要把自行车还回去，之后我们就要动身 回柏林了。",
+      "sentenceDe": "Danach geht's dann nach Konstanz, da müssen wir die Räder zurückbringen und dann ab nach Berlin.",
+      "sentenceZh": "然后就要回到康斯坦茨，因为在那里我们要把自行车还回去，之后我们就要动身 回柏林了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p9",
+      "german": "ab",
+      "zh": "脱离，启程；abfahren 启程。",
+      "sentenceDe": "ab",
+      "sentenceZh": "脱离，启程；abfahren 启程。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p10",
+      "german": "Leider haben wir die Fahrkarten schon, sonst würden wir noch länger dableiben … Schade!",
+      "zh": "真可惜已经把回程的车票买好了，要不然我们更愿意在这边待几天，真可惜！",
+      "sentenceDe": "Leider haben wir die Fahrkarten schon, sonst würden wir noch länger dableiben … Schade!",
+      "sentenceZh": "真可惜已经把回程的车票买好了，要不然我们更愿意在这边待几天，真可惜！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p11",
+      "german": "sonst",
+      "zh": "不然，常加第二虚拟式。",
+      "sentenceDe": "sonst",
+      "sentenceZh": "不然，常加第二虚拟式。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p12",
+      "german": "Prof. Dietschi ist nicht zum ersten Mal in Bregenz. Dietschi",
+      "zh": "教授不是第一次 Bregenz。",
+      "sentenceDe": "Prof. Dietschi ist nicht zum ersten Mal in Bregenz. Dietschi",
+      "sentenceZh": "教授不是第一次 Bregenz。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p13",
+      "german": "zum ersten Mal",
+      "zh": "第一次",
+      "sentenceDe": "zum ersten Mal",
+      "sentenceZh": "第一次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p14",
+      "german": "Ich habe den Film zum ersten Mal gesehen.",
+      "zh": "这部电影我第一次看。",
+      "sentenceDe": "Ich habe den Film zum ersten Mal gesehen.",
+      "sentenceZh": "这部电影我第一次看。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p15",
+      "german": "Letztes Jahr hatten wir ziemlich Pech mit der Unterkunft, hoffentlich wird das diesmal besser.",
+      "zh": "去年住宿的情况实在是太糟糕了，希望今年能够好一些。",
+      "sentenceDe": "Letztes Jahr hatten wir ziemlich Pech mit der Unterkunft, hoffentlich wird das diesmal besser.",
+      "sentenceZh": "去年住宿的情况实在是太糟糕了，希望今年能够好一些。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p16",
+      "german": "Pech mit etwas haben",
+      "zh": "在某件事情上倒霉",
+      "sentenceDe": "Pech mit etwas haben",
+      "sentenceZh": "在某件事情上倒霉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p17",
+      "german": "Schau' ich wohl schon so aus?",
+      "zh": "还是我看起来有点儿像游客。",
+      "sentenceDe": "Schau' ich wohl schon so aus?",
+      "sentenceZh": "还是我看起来有点儿像游客。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p18",
+      "german": "ausschauen = aussehen",
+      "zh": "看起来像",
+      "sentenceDe": "ausschauen = aussehen",
+      "sentenceZh": "看起来像",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p19",
+      "german": "Ich hab' allerdings beruflich viel mit Touristen zu tun, weil … ich bin Geschäftsführerin einer Pension hier in Bregenz.",
+      "zh": "其实在职业上我和游客们是有很多交道要打的，因为其实我就是 Bregenz 一家家庭旅舍的老板娘。",
+      "sentenceDe": "Ich hab' allerdings beruflich viel mit Touristen zu tun, weil … ich bin Geschäftsführerin einer Pension hier in Bregenz.",
+      "sentenceZh": "其实在职业上我和游客们是有很多交道要打的，因为其实我就是 Bregenz 一家家庭旅舍的老板娘。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p20",
+      "german": "Geschäft",
+      "zh": "商店，生意；ein Geschäft führen 做生意，经营商店",
+      "sentenceDe": "Geschäft",
+      "sentenceZh": "商店，生意；ein Geschäft führen 做生意，经营商店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p21",
+      "german": "Da haben wir allerdings im Moment jede Menge zu tun, nächste Woche beginnen doch die Festspiele.",
+      "zh": "眼下我们有很多事情要做，因为下一周文艺节日活动就要开始啦。",
+      "sentenceDe": "Da haben wir allerdings im Moment jede Menge zu tun, nächste Woche beginnen doch die Festspiele.",
+      "sentenceZh": "眼下我们有很多事情要做，因为下一周文艺节日活动就要开始啦。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p22",
+      "german": "im Moment ＝ jetzt ＝ zurzeit",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Moment ＝ jetzt ＝ zurzeit",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p23",
+      "german": "jede Menge",
+      "zh": "大量",
+      "sentenceDe": "jede Menge",
+      "sentenceZh": "大量",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p24",
+      "german": "Ich dagegen bin jeden Morgen um halb sechs schon am Organisieren.",
+      "zh": "跟他们不一样，我每天早上五点半就要起来打理旅馆的各种事宜。",
+      "sentenceDe": "Ich dagegen bin jeden Morgen um halb sechs schon am Organisieren.",
+      "sentenceZh": "跟他们不一样，我每天早上五点半就要起来打理旅馆的各种事宜。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p25",
+      "german": "am Organisieren sein",
+      "zh": "做管理组织的工作",
+      "sentenceDe": "am Organisieren sein",
+      "sentenceZh": "做管理组织的工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p26",
+      "german": "Frau Bosse ist von der Insel Mainau begeistert. Bosse",
+      "zh": "女士为 Mainau 岛上的美景而振奋。",
+      "sentenceDe": "Frau Bosse ist von der Insel Mainau begeistert. Bosse",
+      "sentenceZh": "女士为 Mainau 岛上的美景而振奋。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p27",
+      "german": "begeistern",
+      "zh": "让某人很兴奋，让某人很激动；begeistert 是其状态被动态，也可直接用作形容词。",
+      "sentenceDe": "begeistern",
+      "sentenceZh": "让某人很兴奋，让某人很激动；begeistert 是其状态被动态，也可直接用作形容词。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p28",
+      "german": "Der hat ja keine Ahnung!",
+      "zh": "他什么都不懂的！",
+      "sentenceDe": "Der hat ja keine Ahnung!",
+      "sentenceZh": "他什么都不懂的！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p29",
+      "german": "keine Ahnung haben",
+      "zh": "没有概念",
+      "sentenceDe": "keine Ahnung haben",
+      "sentenceZh": "没有概念",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p30",
+      "german": "Wir haben noch nicht einmal eine Unterkunft.",
+      "zh": "甚至我们连住宿的地方都没有呢。",
+      "sentenceDe": "Wir haben noch nicht einmal eine Unterkunft.",
+      "sentenceZh": "甚至我们连住宿的地方都没有呢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p31",
+      "german": "nicht einmal ＝ sogar nicht",
+      "zh": "（笔记短语）",
+      "sentenceDe": "nicht einmal ＝ sogar nicht",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p32",
+      "german": "Eigentlich wollten wir ja in die Toskana fahren, aber heute Morgen haben wir uns dann doch umentschieden.",
+      "zh": "其实原本吧，是想去托斯卡纳的，但是今天早上我们改主意了。",
+      "sentenceDe": "Eigentlich wollten wir ja in die Toskana fahren, aber heute Morgen haben wir uns dann doch umentschieden.",
+      "sentenceZh": "其实原本吧，是想去托斯卡纳的，但是今天早上我们改主意了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p33",
+      "german": "sich umentscheiden",
+      "zh": "改注意，改变注意",
+      "sentenceDe": "sich umentscheiden",
+      "sentenceZh": "改注意，改变注意",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p34",
+      "german": "sich entscheiden",
+      "zh": "决定",
+      "sentenceDe": "sich entscheiden",
+      "sentenceZh": "决定",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p35",
+      "german": "um",
+      "zh": "前缀，改变，调换",
+      "sentenceDe": "um",
+      "sentenceZh": "前缀，改变，调换",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p36",
+      "german": "umziehen",
+      "zh": "搬家，换衣服",
+      "sentenceDe": "umziehen",
+      "sentenceZh": "搬家，换衣服",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p37",
+      "german": "umsteigen",
+      "zh": "换乘车",
+      "sentenceDe": "umsteigen",
+      "sentenceZh": "换乘车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p38",
+      "german": "Weiß vielleicht einer Ihrer Hörer, wo noch eine Ferienwohnung frei ist?",
+      "zh": "也许你们节目的哪个听众知道，哪里还有空的套房？",
+      "sentenceDe": "Weiß vielleicht einer Ihrer Hörer, wo noch eine Ferienwohnung frei ist?",
+      "sentenceZh": "也许你们节目的哪个听众知道，哪里还有空的套房？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p39",
+      "german": "einer Ihrer Hörer",
+      "zh": "节目听众之一",
+      "sentenceDe": "einer Ihrer Hörer",
+      "sentenceZh": "节目听众之一",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p40",
+      "german": "ausgebucht",
+      "zh": "预定完的",
+      "sentenceDe": "ausgebucht",
+      "sentenceZh": "预定完的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p41",
+      "german": "schätzen",
+      "zh": "重视，赏识 Die Gäste schätzen das freundliche Klima und die familiäre Atmosphäre. 客人们非常喜欢这里亲切的气氛以及宾至如归的感觉。",
+      "sentenceDe": "schätzen",
+      "sentenceZh": "重视，赏识 Die Gäste schätzen das freundliche Klima und die familiäre Atmosphäre. 客人们非常喜欢这里亲切的气氛以及宾至如归的感觉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p42",
+      "german": "konkurrieren",
+      "zh": "竞争，不及物动词 Sie muss nicht mit den großen Hotelketten konkurrieren. 她不需要和大型的连锁酒店竞争。",
+      "sentenceDe": "konkurrieren",
+      "sentenceZh": "竞争，不及物动词 Sie muss nicht mit den großen Hotelketten konkurrieren. 她不需要和大型的连锁酒店竞争。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p43",
+      "german": "mit jemandem konkurrieren",
+      "zh": "和某人竞争",
+      "sentenceDe": "mit jemandem konkurrieren",
+      "sentenceZh": "和某人竞争",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p44",
+      "german": "raus",
+      "zh": "出来 Die Betten müssen raus in den Garten (kommen). 那些床必须放到外面花园里面去。",
+      "sentenceDe": "raus",
+      "sentenceZh": "出来 Die Betten müssen raus in den Garten (kommen). 那些床必须放到外面花园里面去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p45",
+      "german": "raus/stellen",
+      "zh": "将 … 放置到外面 Stellen Sie die Betten bitte raus. 请您把床放到外面去。",
+      "sentenceDe": "raus/stellen",
+      "sentenceZh": "将 … 放置到外面 Stellen Sie die Betten bitte raus. 请您把床放到外面去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p46",
+      "german": "runter/bringen",
+      "zh": "拿下来 Bringen Sie bitte den Müll runter in die Küche. 请您把垃圾拿下去 (来) 拿到厨房里。",
+      "sentenceDe": "runter/bringen",
+      "sentenceZh": "拿下来 Bringen Sie bitte den Müll runter in die Küche. 请您把垃圾拿下去 (来) 拿到厨房里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p47",
+      "german": "hin/bringen",
+      "zh": "拿去，带去 Bringen Sie den Wagen bitte heute noch hin. 请您今天还是把车开过去。",
+      "sentenceDe": "hin/bringen",
+      "sentenceZh": "拿去，带去 Bringen Sie den Wagen bitte heute noch hin. 请您今天还是把车开过去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p48",
+      "german": "rauf/kommen",
+      "zh": "上来 Der Tisch kommt am besten rauf in Zimmer 11. 桌子最好还是摆到楼上的十一号房间里。",
+      "sentenceDe": "rauf/kommen",
+      "sentenceZh": "上来 Der Tisch kommt am besten rauf in Zimmer 11. 桌子最好还是摆到楼上的十一号房间里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p49",
+      "german": "her/holen",
+      "zh": "拿过来 Holen Sie mal die Lampe her. 请您把灯拿到我这儿来。",
+      "sentenceDe": "her/holen",
+      "sentenceZh": "拿过来 Holen Sie mal die Lampe her. 请您把灯拿到我这儿来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p50",
+      "german": "mal sehen",
+      "zh": "看看吧，视情况而定 Mal sehen, ob die noch funktioniert. 看看吧，看它是不是还能用。",
+      "sentenceDe": "mal sehen",
+      "sentenceZh": "看看吧，视情况而定 Mal sehen, ob die noch funktioniert. 看看吧，看它是不是还能用。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p51",
+      "german": "rüber (ugs. f. herüber)",
+      "zh": "过来，过去 Muss sie jetzt schon rüber ins andere Zimmer? 它现在就得放到对面别的房间去吗？",
+      "sentenceDe": "rüber (ugs. f. herüber)",
+      "sentenceZh": "过来，过去 Muss sie jetzt schon rüber ins andere Zimmer? 它现在就得放到对面别的房间去吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p52",
+      "german": "rüber/bringen",
+      "zh": "把 … 拿过来 (去) Bringen Sie sie bitte rüber in Zimmer 12. 请您把它送到对面的12号房间去。",
+      "sentenceDe": "rüber/bringen",
+      "sentenceZh": "把 … 拿过来 (去) Bringen Sie sie bitte rüber in Zimmer 12. 请您把它送到对面的12号房间去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p53",
+      "german": "her/kommen",
+      "zh": "过来 Mein Bruder kommt vielleicht her und hilft uns. 我兄弟可能会过来，并且帮助我们。",
+      "sentenceDe": "her/kommen",
+      "sentenceZh": "过来 Mein Bruder kommt vielleicht her und hilft uns. 我兄弟可能会过来，并且帮助我们。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p54",
+      "german": "rein/stellen",
+      "zh": "将 … 放进去 (来) Es ist besser, wir stellen den Schrank rein. 还是把柜子放到里面去比较好吧。",
+      "sentenceDe": "rein/stellen",
+      "sentenceZh": "将 … 放进去 (来) Es ist besser, wir stellen den Schrank rein. 还是把柜子放到里面去比较好吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p55",
+      "german": "ein/zeichnen",
+      "zh": "把 … 画上 Zeichnen Sie verschiedene Gegenstände ein. 请您再把不同的物品画到这幅画上面去。",
+      "sentenceDe": "ein/zeichnen",
+      "sentenceZh": "把 … 画上 Zeichnen Sie verschiedene Gegenstände ein. 请您再把不同的物品画到这幅画上面去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p56",
+      "german": "chaotisch",
+      "zh": "杂乱无章的，混乱的 Ihr Haus ist sehr chaotisch. 她/您的房子非常的混乱。",
+      "sentenceDe": "chaotisch",
+      "sentenceZh": "杂乱无章的，混乱的 Ihr Haus ist sehr chaotisch. 她/您的房子非常的混乱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p57",
+      "german": "am falschen Platz",
+      "zh": "在错误的位置上",
+      "sentenceDe": "am falschen Platz",
+      "sentenceZh": "在错误的位置上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p58",
+      "german": "aus/tauschen",
+      "zh": "交换，调换，多用于交流，交换 (观点) Tauschen Sie Ihre Zettel aus. 请大家交换自己的小纸片。",
+      "sentenceDe": "aus/tauschen",
+      "sentenceZh": "交换，调换，多用于交流，交换 (观点) Tauschen Sie Ihre Zettel aus. 请大家交换自己的小纸片。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p59",
+      "german": "drinnen",
+      "zh": "在 ... 里面 innen: 在里面 / da + innen = drinnen",
+      "sentenceDe": "drinnen",
+      "sentenceZh": "在 ... 里面 innen: 在里面 / da + innen = drinnen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p60",
+      "german": "draußen",
+      "zh": "在 ... 外面 da + außen = draußen",
+      "sentenceDe": "draußen",
+      "sentenceZh": "在 ... 外面 da + außen = draußen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p61",
+      "german": "oben",
+      "zh": "上面",
+      "sentenceDe": "oben",
+      "sentenceZh": "上面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p62",
+      "german": "unten",
+      "zh": "下面",
+      "sentenceDe": "unten",
+      "sentenceZh": "下面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p63",
+      "german": "drüben",
+      "zh": "在对面",
+      "sentenceDe": "drüben",
+      "sentenceZh": "在对面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p64",
+      "german": "Wo sind die Kinder?",
+      "zh": "孩子们在哪儿里？",
+      "sentenceDe": "Wo sind die Kinder?",
+      "sentenceZh": "孩子们在哪儿里？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p65",
+      "german": "Die Kinder spielen draußen.",
+      "zh": "孩子们在外面玩。",
+      "sentenceDe": "Die Kinder spielen draußen.",
+      "sentenceZh": "孩子们在外面玩。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p66",
+      "german": "Wo sind die Eltern?",
+      "zh": "父母在哪里？",
+      "sentenceDe": "Wo sind die Eltern?",
+      "sentenceZh": "父母在哪里？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p67",
+      "german": "Die Eltern kochen drinnen.",
+      "zh": "父母在里面做饭。",
+      "sentenceDe": "Die Eltern kochen drinnen.",
+      "sentenceZh": "父母在里面做饭。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p68",
+      "german": "Ich habe ein Haus. Ich wohne oben und meine Eltern wohnen unten.",
+      "zh": "我有一套房子。我住在楼上，我父母住在楼下。",
+      "sentenceDe": "Ich habe ein Haus. Ich wohne oben und meine Eltern wohnen unten.",
+      "sentenceZh": "我有一套房子。我住在楼上，我父母住在楼下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p69",
+      "german": "Meine Mutter ist jetzt nicht zu Hause. Sie ist drüben bei unseren Nachbarn.",
+      "zh": "我妈妈现在不在家，她现在在对面邻居家。",
+      "sentenceDe": "Meine Mutter ist jetzt nicht zu Hause. Sie ist drüben bei unseren Nachbarn.",
+      "sentenceZh": "我妈妈现在不在家，她现在在对面邻居家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p70",
+      "german": "hin",
+      "zh": "远离说话人，到 ... 去；去 wohin: 去哪里？",
+      "sentenceDe": "hin",
+      "sentenceZh": "远离说话人，到 ... 去；去 wohin: 去哪里？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p71",
+      "german": "her",
+      "zh": "靠近说话人，从 ... 来；来 引申出：hin-/her- 加其他词时，可以简写成 r-。 woher: 从哪里来？",
+      "sentenceDe": "her",
+      "sentenceZh": "靠近说话人，从 ... 来；来 引申出：hin-/her- 加其他词时，可以简写成 r-。 woher: 从哪里来？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p72",
+      "german": "rein",
+      "zh": "既可是 hinein，也可是 herein，表示进去或者进来。具体意思需根据上下文判断。 z.B. Gehen Sie hinein/rein! 请您进去！ / Kommen Sie bitte herein/rein! 请您进来！",
+      "sentenceDe": "rein",
+      "sentenceZh": "既可是 hinein，也可是 herein，表示进去或者进来。具体意思需根据上下文判断。 z.B. Gehen Sie hinein/rein! 请您进去！ / Kommen Sie bitte herein/rein! 请您进来！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p73",
+      "german": "raus",
+      "zh": "既可是 hinaus，也可是 heraus，表示出去或者出来。 z.B. Hinaus! 滚出去！ / Raus!",
+      "sentenceDe": "raus",
+      "sentenceZh": "既可是 hinaus，也可是 heraus，表示出去或者出来。 z.B. Hinaus! 滚出去！ / Raus!",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p74",
+      "german": "rauf",
+      "zh": "到上面去，到上面来；往上",
+      "sentenceDe": "rauf",
+      "sentenceZh": "到上面去，到上面来；往上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p75",
+      "german": "runter",
+      "zh": "往下",
+      "sentenceDe": "runter",
+      "sentenceZh": "往下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-2-p76",
+      "german": "rüber",
+      "zh": "到对面去，到对面来",
+      "sentenceDe": "rüber",
+      "sentenceZh": "到对面去，到对面来",
+      "pos": "phrase"
+    }
+  ]
+}

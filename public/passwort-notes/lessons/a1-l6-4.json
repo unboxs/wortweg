@@ -1,0 +1,695 @@
+{
+  "id": "a1-l6-4",
+  "level": "A1",
+  "lektion": 6,
+  "teil": 4,
+  "title": "Lektion 6-4 Treffpunkt Augustusplatz",
+  "topic": "Treffpunkt Augustusplatz",
+  "excerpt": "不规则动词的现在完成时的变位规则",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 6"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 6"
+  ],
+  "date": "2013-09-08",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%206/2013/09/08/lektion-6-4.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l6-4-s01",
+      "order": 1,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l6-4-s02",
+      "order": 2,
+      "heading": "Perfekt von unregelmäßigen Verben 不规则动词的现在完成时",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Perfekt von unregelmäßigen Verben 不规则动词的现在完成时"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l6-4-s03",
+      "order": 3,
+      "heading": "a -> a",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Perfekt von unregelmäßigen Verben 不规则动词的现在完成时",
+        "a -> a"
+      ],
+      "kind": "table",
+      "body_text": "raten | hat geraten\nbraten | hat gebraten\nfahren | hat / ist gefahren\nschlafen | hat geschlafen\nwaschen | hat gewaschen\n[note] fahren -> hat / ist gefahren\n[note] 不及物动词：坐车去/开车去 -> ist gefahren\n[note] 及物动词：用车载...去 -> hat gefahren",
+      "notes_zh": "fahren -> hat / ist gefahren\n不及物动词：坐车去/开车去 -> ist gefahren\n及物动词：用车载...去 -> hat gefahren",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "raten",
+              "hat geraten"
+            ],
+            [
+              "braten",
+              "hat gebraten"
+            ],
+            [
+              "fahren",
+              "hat / ist gefahren"
+            ],
+            [
+              "schlafen",
+              "hat geschlafen"
+            ],
+            [
+              "waschen",
+              "hat gewaschen"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "raten",
+                "hat geraten"
+              ],
+              [
+                "braten",
+                "hat gebraten"
+              ],
+              [
+                "fahren",
+                "hat / ist gefahren"
+              ],
+              [
+                "schlafen",
+                "hat geschlafen"
+              ],
+              [
+                "waschen",
+                "hat gewaschen"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "fahren -> hat / ist gefahren"
+            },
+            {
+              "type": "paragraph",
+              "text": "不及物动词：坐车去/开车去 -> ist gefahren"
+            },
+            {
+              "type": "paragraph",
+              "text": "及物动词：用车载...去 -> hat gefahren"
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l6-4-s04",
+      "order": 4,
+      "heading": "i -> u",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Perfekt von unregelmäßigen Verben 不规则动词的现在完成时",
+        "i -> u"
+      ],
+      "kind": "table",
+      "body_text": "finden | hat gefunden\ntrinken | hat getrunken\nsingen | hat gesungen\naber:\nschwimmen | hat geschwommen",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "finden",
+              "hat gefunden"
+            ],
+            [
+              "trinken",
+              "hat getrunken"
+            ],
+            [
+              "singen",
+              "hat gesungen"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "schwimmen",
+              "hat geschwommen"
+            ]
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "finden",
+                "hat gefunden"
+              ],
+              [
+                "trinken",
+                "hat getrunken"
+              ],
+              [
+                "singen",
+                "hat gesungen"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "aber:"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "schwimmen",
+                "hat geschwommen"
+              ]
+            ],
+            "n_rows": 1,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l6-4-s05",
+      "order": 5,
+      "heading": "e -> e",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Perfekt von unregelmäßigen Verben 不规则动词的现在完成时",
+        "e -> e"
+      ],
+      "kind": "table",
+      "body_text": "geben | hat gegeben\nessen | hat gegessen\nlesen | hat gelesen\nsehen | hat gesehen",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "geben",
+              "hat gegeben"
+            ],
+            [
+              "essen",
+              "hat gegessen"
+            ],
+            [
+              "lesen",
+              "hat gelesen"
+            ],
+            [
+              "sehen",
+              "hat gesehen"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "geben",
+                "hat gegeben"
+              ],
+              [
+                "essen",
+                "hat gegessen"
+              ],
+              [
+                "lesen",
+                "hat gelesen"
+              ],
+              [
+                "sehen",
+                "hat gesehen"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l6-4-s06",
+      "order": 6,
+      "heading": "e -> o",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Perfekt von unregelmäßigen Verben 不规则动词的现在完成时",
+        "e -> o"
+      ],
+      "kind": "table",
+      "body_text": "sprechen | hat gesprochen\ntreffen | hat getroffen\nnehmen | hat genommen",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "sprechen",
+              "hat gesprochen"
+            ],
+            [
+              "treffen",
+              "hat getroffen"
+            ],
+            [
+              "nehmen",
+              "hat genommen"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "sprechen",
+                "hat gesprochen"
+              ],
+              [
+                "treffen",
+                "hat getroffen"
+              ],
+              [
+                "nehmen",
+                "hat genommen"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l6-4-s07",
+      "order": 7,
+      "heading": "e -> a",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Perfekt von unregelmäßigen Verben 不规则动词的现在完成时",
+        "e -> a"
+      ],
+      "kind": "table",
+      "body_text": "stehen | hat gestanden\ngehen | ist gegangen",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "stehen",
+              "hat gestanden"
+            ],
+            [
+              "gehen",
+              "ist gegangen"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "stehen",
+                "hat gestanden"
+              ],
+              [
+                "gehen",
+                "ist gegangen"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l6-4-s08",
+      "order": 8,
+      "heading": "ei -> ie",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Perfekt von unregelmäßigen Verben 不规则动词的现在完成时",
+        "ei -> ie"
+      ],
+      "kind": "table",
+      "body_text": "schreiben | hat geschrieben\nsteigen | ist gestiegen\naber:\nheißen | hat geheißen\nschneiden | ist geschnitten",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "schreiben",
+              "hat geschrieben"
+            ],
+            [
+              "steigen",
+              "ist gestiegen"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "heißen",
+              "hat geheißen"
+            ],
+            [
+              "schneiden",
+              "ist geschnitten"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "schreiben",
+                "hat geschrieben"
+              ],
+              [
+                "steigen",
+                "ist gestiegen"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "aber:"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "heißen",
+                "hat geheißen"
+              ],
+              [
+                "schneiden",
+                "ist geschnitten"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l6-4-s09",
+      "order": 9,
+      "heading": "ie -> o",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Perfekt von unregelmäßigen Verben 不规则动词的现在完成时",
+        "ie -> o"
+      ],
+      "kind": "table",
+      "body_text": "schließen | hat geschlossen\naber:\nliegen | hat gelegen",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "schließen",
+              "hat geschlossen"
+            ]
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "liegen",
+              "hat gelegen"
+            ]
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "schließen",
+                "hat geschlossen"
+              ]
+            ],
+            "n_rows": 1,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "aber:"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "liegen",
+                "hat gelegen"
+              ]
+            ],
+            "n_rows": 1,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l6-4-s10",
+      "order": 10,
+      "heading": "Sonstiges",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Perfekt von unregelmäßigen Verben 不规则动词的现在完成时",
+        "Sonstiges"
+      ],
+      "kind": "table",
+      "body_text": "kommen | ist gekommen\nsein | ist gewesen",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "kommen",
+              "ist gekommen"
+            ],
+            [
+              "sein",
+              "ist gewesen"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "kommen",
+                "ist gekommen"
+              ],
+              [
+                "sein",
+                "ist gewesen"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    }
+  ]
+}

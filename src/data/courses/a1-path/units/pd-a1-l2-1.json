@@ -1,0 +1,89 @@
+{
+  "id": "pd-a1-l2-1",
+  "order": 9,
+  "title": "Bilder aus Deutschland",
+  "hook": "重点词汇",
+  "tip": "本课整理自走遍德国笔记：Lektion 2-1 Bilder aus Deutschland",
+  "recap": "你完成本课《Bilder aus Deutschland》的词句整理。",
+  "goal": "掌握本课核心词句（Bilder aus Deutschland）",
+  "grammarFocus": "走遍德国 A1 Lektion 2-1",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l2-1-v00016",
+      "german": "das Restaurant",
+      "zh": "饭店",
+      "sentenceDe": "das Restaurant",
+      "sentenceZh": "饭店",
+      "gender": "das",
+      "plural": "-s",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-1-v00017",
+      "german": "die Alpen",
+      "zh": "阿尔卑斯山",
+      "sentenceDe": "die Alpen",
+      "sentenceZh": "阿尔卑斯山",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-1-p00218",
+      "german": "Der Zug fährt aus Beijing.",
+      "zh": "火车从北京始发",
+      "sentenceDe": "Der Zug fährt aus Beijing. (火车从北京始发)",
+      "sentenceZh": "火车从北京始发",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-1-p00219",
+      "german": "Der Zug fährt von Beijing.",
+      "zh": "(火车从北京的方向开来，可能途径北京)",
+      "sentenceDe": "Der Zug fährt von Beijing.",
+      "sentenceZh": "(火车从北京的方向开来，可能途径北京)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-1-05",
+      "german": "von … nach",
+      "zh": "从…到",
+      "sentenceDe": "von … nach",
+      "sentenceZh": "从…到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-1-06",
+      "german": "von",
+      "zh": "从…来",
+      "sentenceDe": "von",
+      "sentenceZh": "从…来（方向）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-1-07",
+      "german": "aus",
+      "zh": "从…出来",
+      "sentenceDe": "aus",
+      "sentenceZh": "从…出来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-1-08",
+      "german": "Der Zug fährt von Beijing nach Shanghai.",
+      "zh": "火车从北京开到上海",
+      "sentenceDe": "Der Zug fährt von Beijing nach Shanghai.",
+      "sentenceZh": "火车从北京开到上海",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-1-09",
+      "german": "Das ist der Computer von Peter.",
+      "zh": "这是彼得的电脑",
+      "sentenceDe": "Das ist der Computer von Peter.",
+      "sentenceZh": "这是彼得的电脑",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

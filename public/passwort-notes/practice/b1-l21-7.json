@@ -1,0 +1,526 @@
+{
+  "lessonId": "b1-l21-7",
+  "unitId": "pd-b1-l21-7",
+  "items": [
+    {
+      "id": "pd-b1-l21-7-v1",
+      "german": "der Polizist",
+      "zh": "警察",
+      "sentenceDe": "der Polizist",
+      "sentenceZh": "警察",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-7-v2",
+      "german": "das Gericht",
+      "zh": "法庭",
+      "sentenceDe": "das Gericht",
+      "sentenceZh": "法庭",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-7-v3",
+      "german": "das Gefängnis",
+      "zh": "监狱",
+      "sentenceDe": "das Gefängnis",
+      "sentenceZh": "监狱",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-7-p1",
+      "german": "Wie viele Gerichte",
+      "zh": "一道菜",
+      "sentenceDe": "Wie viele Gerichte",
+      "sentenceZh": "一道菜",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p2",
+      "german": "im Gefängnis",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Gefängnis",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p3",
+      "german": "stehlen vt.",
+      "zh": "偷窃",
+      "sentenceDe": "stehlen vt.",
+      "sentenceZh": "偷窃",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p4",
+      "german": "stiehlt, stahl, hat gestohlen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "stiehlt, stahl, hat gestohlen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p5",
+      "german": "ein/brechen vi.",
+      "zh": "入室盗窃",
+      "sentenceDe": "ein/brechen vi.",
+      "sentenceZh": "入室盗窃",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p6",
+      "german": "bricht ein, brach ein, ist eingebrochen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "bricht ein, brach ein, ist eingebrochen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p7",
+      "german": "überfallen vt.",
+      "zh": "袭击",
+      "sentenceDe": "überfallen vt.",
+      "sentenceZh": "袭击",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p8",
+      "german": "überfällt, überfiel, hat überfallen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "überfällt, überfiel, hat überfallen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p9",
+      "german": "eine Bank überfallen",
+      "zh": "抢银行",
+      "sentenceDe": "eine Bank überfallen",
+      "sentenceZh": "抢银行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-v4",
+      "german": "der Betrunken",
+      "zh": "指代醉汉",
+      "sentenceDe": "der Betrunken",
+      "sentenceZh": "指代醉汉",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-7-v5",
+      "german": "das Delikt",
+      "zh": "犯罪行为",
+      "sentenceDe": "das Delikt",
+      "sentenceZh": "犯罪行为",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-7-p10",
+      "german": "Gegen 7 Uhr morgens wurde in den Kassenwagen der Achterbahn eingebrochen.",
+      "zh": "早晨7点左右的时间过山车的收银车被人撬窃了。",
+      "sentenceDe": "Gegen 7 Uhr morgens wurde in den Kassenwagen der Achterbahn eingebrochen.",
+      "sentenceZh": "早晨7点左右的时间过山车的收银车被人撬窃了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p11",
+      "german": "ein/brechen",
+      "zh": "不及物动词",
+      "sentenceDe": "ein/brechen",
+      "sentenceZh": "不及物动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p12",
+      "german": "in ein Haus einbrechen",
+      "zh": "入室盗窃",
+      "sentenceDe": "in ein Haus einbrechen",
+      "sentenceZh": "入室盗窃",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p13",
+      "german": "Die Kasse mit mehr als 1000 € Wechselgeld wurde dabei seltsamerweise nicht gestohlen, jedoch fehlte eine größere Menge Fahrchips.",
+      "zh": "令人觉得异样的是：收银箱里1000多欧的零钱竟然没有被偷掉，只是遗失了一部分坐过山车的游戏币。",
+      "sentenceDe": "Die Kasse mit mehr als 1000 € Wechselgeld wurde dabei seltsamerweise nicht gestohlen, jedoch fehlte eine größere Menge Fahrchips.",
+      "sentenceZh": "令人觉得异样的是：收银箱里1000多欧的零钱竟然没有被偷掉，只是遗失了一部分坐过山车的游戏币。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p14",
+      "german": "eine größere Menge (相对比较级)",
+      "zh": "蛮多量的，一定量的",
+      "sentenceDe": "eine größere Menge (相对比较级)",
+      "sentenceZh": "蛮多量的，一定量的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p15",
+      "german": "Am nächsten Tag fiel der Kassiererin (=Kassierin",
+      "zh": "此处为南德用法) ein Schüler auf, der mehr als zehn Mal hintereinander Achterbahn fuhr, ohne an die Kasse zu kommen. 第二天有一名学生引起了收银员的注意，这名学生接连做了十多次的过山车，但是却没有来收银处买过票。",
+      "sentenceDe": "Am nächsten Tag fiel der Kassiererin (=Kassierin",
+      "sentenceZh": "此处为南德用法) ein Schüler auf, der mehr als zehn Mal hintereinander Achterbahn fuhr, ohne an die Kasse zu kommen. 第二天有一名学生引起了收银员的注意，这名学生接连做了十多次的过山车，但是却没有来收银处买过票。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p16",
+      "german": "auf/fallen",
+      "zh": "引起某人的注意",
+      "sentenceDe": "auf/fallen",
+      "sentenceZh": "引起某人的注意",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p17",
+      "german": "ohne...zu…",
+      "zh": "没有做某事，就...",
+      "sentenceDe": "ohne...zu…",
+      "sentenceZh": "没有做某事，就...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p18",
+      "german": "Ich gehe zum Unterricht, ohne zu frühstücken.",
+      "zh": "我没有吃早饭就去上课了。",
+      "sentenceDe": "Ich gehe zum Unterricht, ohne zu frühstücken.",
+      "sentenceZh": "我没有吃早饭就去上课了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p19",
+      "german": "an die Kasse kommen",
+      "zh": "去收银台",
+      "sentenceDe": "an die Kasse kommen",
+      "sentenceZh": "去收银台",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p20",
+      "german": "an der Kasse",
+      "zh": "在收银台",
+      "sentenceDe": "an der Kasse",
+      "sentenceZh": "在收银台",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p21",
+      "german": "Als der wenig später bezahlen wollte, fehlte seine Geldbörse.",
+      "zh": "但当这名游客过了一会儿想要买单的时候，他发现他的钱包不见了。",
+      "sentenceDe": "Als der wenig später bezahlen wollte, fehlte seine Geldbörse.",
+      "sentenceZh": "但当这名游客过了一会儿想要买单的时候，他发现他的钱包不见了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p22",
+      "german": "der = der Tourist",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der = der Tourist",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p23",
+      "german": "Eine Kellnerin hatte sie beobachtet, als sie einem anderen Touristen auf die gleiche Weise das Handy stahl.",
+      "zh": "当她故技重施，以同样的方式偷取另外一名游客的手机的时候，被一名女服务员发现了。",
+      "sentenceDe": "Eine Kellnerin hatte sie beobachtet, als sie einem anderen Touristen auf die gleiche Weise das Handy stahl.",
+      "sentenceZh": "当她故技重施，以同样的方式偷取另外一名游客的手机的时候，被一名女服务员发现了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p24",
+      "german": "beobachten",
+      "zh": "观察",
+      "sentenceDe": "beobachten",
+      "sentenceZh": "观察",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p25",
+      "german": "auf die gleiche Weise",
+      "zh": "以同样的方式",
+      "sentenceDe": "auf die gleiche Weise",
+      "sentenceZh": "以同样的方式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p26",
+      "german": "jm. etwas (A) stehlen",
+      "zh": "偷某人的某物",
+      "sentenceDe": "jm. etwas (A) stehlen",
+      "sentenceZh": "偷某人的某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p27",
+      "german": "Als ein 25-jähriger Italiener ihr helfen wollte, wurde er von dem Betrunkenen mit einem leeren Bierkrug niedergeschlagen und schwer verletzt.",
+      "zh": "当一名25岁的意大利男子想要上前来帮助这名服务员的时候，他被那位醉酒的客人用一个空的啤酒酒杯打倒在地，受了重伤。",
+      "sentenceDe": "Als ein 25-jähriger Italiener ihr helfen wollte, wurde er von dem Betrunkenen mit einem leeren Bierkrug niedergeschlagen und schwer verletzt.",
+      "sentenceZh": "当一名25岁的意大利男子想要上前来帮助这名服务员的时候，他被那位醉酒的客人用一个空的啤酒酒杯打倒在地，受了重伤。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p28",
+      "german": "mit …",
+      "zh": "借助 … 工具",
+      "sentenceDe": "mit …",
+      "sentenceZh": "借助 … 工具",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p29",
+      "german": "Über die Temperaturen der Getränke im Gefängnis konnten ihn die Polizisten nicht informieren.",
+      "zh": "警察们可不能告诉他监狱里饮料的温度到底是怎么样的啊。",
+      "sentenceDe": "Über die Temperaturen der Getränke im Gefängnis konnten ihn die Polizisten nicht informieren.",
+      "sentenceZh": "警察们可不能告诉他监狱里饮料的温度到底是怎么样的啊。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p30",
+      "german": "jn. über etwas (A) informieren",
+      "zh": "告诉某人某事",
+      "sentenceDe": "jn. über etwas (A) informieren",
+      "sentenceZh": "告诉某人某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p31",
+      "german": "Meine Damen und Herren, wie Sie wissen, ist das Oktoberfest jedes Jahr eine große Herausforderung für die Polizei.",
+      "zh": "女士们先生们，众所周知，每年的10月啤酒节对于警方来说都是巨大的挑战。",
+      "sentenceDe": "Meine Damen und Herren, wie Sie wissen, ist das Oktoberfest jedes Jahr eine große Herausforderung für die Polizei.",
+      "sentenceZh": "女士们先生们，众所周知，每年的10月啤酒节对于警方来说都是巨大的挑战。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p32",
+      "german": "Herausforderung",
+      "zh": "挑战",
+      "sentenceDe": "Herausforderung",
+      "sentenceZh": "挑战",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p33",
+      "german": "eine Herausforderung für jn.",
+      "zh": "对某人来说某事是一个挑战",
+      "sentenceDe": "eine Herausforderung für jn.",
+      "sentenceZh": "对某人来说某事是一个挑战",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p34",
+      "german": "Dieses Jahr waren mehr als 400 Poliyeibeamte auf der Theresienwiese im Einsatz.",
+      "zh": "今年有400多名警员到啤酒节现场维持秩序。",
+      "sentenceDe": "Dieses Jahr waren mehr als 400 Poliyeibeamte auf der Theresienwiese im Einsatz.",
+      "sentenceZh": "今年有400多名警员到啤酒节现场维持秩序。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p35",
+      "german": "im Einsatz sein",
+      "zh": "投入使用，投入工作",
+      "sentenceDe": "im Einsatz sein",
+      "sentenceZh": "投入使用，投入工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p36",
+      "german": "Die Entwicklung bei den Eigentumsdelikten ist leider negativ.",
+      "zh": "侵占他人财产的犯罪行为可惜有抬头的趋势。",
+      "sentenceDe": "Die Entwicklung bei den Eigentumsdelikten ist leider negativ.",
+      "sentenceZh": "侵占他人财产的犯罪行为可惜有抬头的趋势。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p37",
+      "german": "Dieses Jahr wurde mehr gestohlen als letztes Jahr.",
+      "zh": "今年被偷窃的东西要比去年来的多。",
+      "sentenceDe": "Dieses Jahr wurde mehr gestohlen als letztes Jahr.",
+      "sentenceZh": "今年被偷窃的东西要比去年来的多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p38",
+      "german": "mehr als …",
+      "zh": "比...多",
+      "sentenceDe": "mehr als …",
+      "sentenceZh": "比...多",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p39",
+      "german": "Ihre Zahl hat dank der neuen Videokameras weiter abgenommen.",
+      "zh": "多亏了新装的摄像头入室盗窃案件的数字继续下降。",
+      "sentenceDe": "Ihre Zahl hat dank der neuen Videokameras weiter abgenommen.",
+      "sentenceZh": "多亏了新装的摄像头入室盗窃案件的数字继续下降。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p40",
+      "german": "Bei den Körperverletzungsdelikten gibt es nichts Neues.",
+      "zh": "身体伤害方面的案件没有什么变化。",
+      "sentenceDe": "Bei den Körperverletzungsdelikten gibt es nichts Neues.",
+      "sentenceZh": "身体伤害方面的案件没有什么变化。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p41",
+      "german": "nichts Neues",
+      "zh": "没有什么新鲜的事情",
+      "sentenceDe": "nichts Neues",
+      "sentenceZh": "没有什么新鲜的事情",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p42",
+      "german": "220 Personen wurden verletzt, etwa genau so viele wie im Vorjahr.",
+      "zh": "有220人受到伤害，这个数字和去年基本一致。",
+      "sentenceDe": "220 Personen wurden verletzt, etwa genau so viele wie im Vorjahr.",
+      "sentenceZh": "有220人受到伤害，这个数字和去年基本一致。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p43",
+      "german": "so viele wie im Vorjahr",
+      "zh": "和去年一样",
+      "sentenceDe": "so viele wie im Vorjahr",
+      "sentenceZh": "和去年一样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p44",
+      "german": "Insgesamt wurden 365 Personen verhaftet, das ist deutlich mehr als im Jahr zuvor.",
+      "zh": "总共有365人被拘捕，这一数字和去年相比明显的多了很多。",
+      "sentenceDe": "Insgesamt wurden 365 Personen verhaftet, das ist deutlich mehr als im Jahr zuvor.",
+      "sentenceZh": "总共有365人被拘捕，这一数字和去年相比明显的多了很多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p45",
+      "german": "im Jahr zuvor = im Vorjahr",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Jahr zuvor = im Vorjahr",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p46",
+      "german": "Zuletzt noch eine positive Nachricht von unseren Kollegen der Sanitätswache",
+      "zh": "最后还有一条我们急救站同事传来的好消息。",
+      "sentenceDe": "Zuletzt noch eine positive Nachricht von unseren Kollegen der Sanitätswache",
+      "sentenceZh": "最后还有一条我们急救站同事传来的好消息。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p47",
+      "german": "Sanitätswache",
+      "zh": "急救站",
+      "sentenceDe": "Sanitätswache",
+      "sentenceZh": "急救站",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p48",
+      "german": "Dieses Jahr wurden wesentlich weniger Personen mit Alkoholvergiftung ins Krankenhaus gebraucht.",
+      "zh": "今年因为酒精中毒被送进医院就诊的人数明显下降。",
+      "sentenceDe": "Dieses Jahr wurden wesentlich weniger Personen mit Alkoholvergiftung ins Krankenhaus gebraucht.",
+      "sentenceZh": "今年因为酒精中毒被送进医院就诊的人数明显下降。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p49",
+      "german": "wesentlich",
+      "zh": "+ 比较级",
+      "sentenceDe": "wesentlich",
+      "sentenceZh": "+ 比较级",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p50",
+      "german": "werden",
+      "zh": "的动词变位 (过去时)",
+      "sentenceDe": "werden",
+      "sentenceZh": "的动词变位 (过去时)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p51",
+      "german": "wir/Sie/sie (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wir/Sie/sie (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p52",
+      "german": "Die Frau wurde gestern von der Polizei verhaftet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Frau wurde gestern von der Polizei verhaftet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p53",
+      "german": "Gegen 7 Uhr morgens wurde in den Kassenwagen der Achterbahn eingebrochen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Gegen 7 Uhr morgens wurde in den Kassenwagen der Achterbahn eingebrochen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p54",
+      "german": "Der Preis ist gestiegen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Preis ist gestiegen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p55",
+      "german": "Der Preis ist angestiegen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Preis ist angestiegen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p56",
+      "german": "Der Preis hat zugenommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Preis hat zugenommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p57",
+      "german": "Der Preis ist gleich geblieben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Preis ist gleich geblieben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p58",
+      "german": "Der Preis ist gesunken.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Preis ist gesunken.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p59",
+      "german": "Der Preis ist gefallen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Preis ist gefallen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-7-p60",
+      "german": "Der Preis hat abgenommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Preis hat abgenommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -5,9 +5,9 @@ import { useStore } from '../store'
 import type { ToastMsg } from '../types'
 
 const META: Record<ToastMsg['kind'], { icon: typeof Target; cls: string }> = {
-  achievement: { icon: Sparkles, cls: 'text-amber-500 dark:text-amber-300' },
+  achievement: { icon: Sparkles, cls: 'text-duo' },
   level: { icon: TrendingUp, cls: 'text-emerald-500 dark:text-emerald-300' },
-  goal: { icon: Target, cls: 'text-amber-500 dark:text-amber-300' },
+  goal: { icon: Target, cls: 'text-duo' },
 }
 
 function Toast({ t }: { t: ToastMsg }) {

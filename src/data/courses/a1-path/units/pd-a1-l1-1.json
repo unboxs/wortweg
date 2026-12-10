@@ -1,0 +1,174 @@
+{
+  "id": "pd-a1-l1-1",
+  "order": 1,
+  "title": "Guten Tag",
+  "hook": "问候，告别，介绍自己的姓名",
+  "tip": "本课整理自走遍德国笔记：Lektion 1-1 Guten Tag",
+  "recap": "你完成本课《Guten Tag》的词句整理。",
+  "goal": "掌握本课核心词句（Guten Tag）",
+  "grammarFocus": "走遍德国 A1 Lektion 1-1",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l1-1-p00001",
+      "german": "Guten Morgen!",
+      "zh": "早上好",
+      "sentenceDe": "Guten Morgen!",
+      "sentenceZh": "早上好",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00002",
+      "german": "Guten Tag!",
+      "zh": "你好！",
+      "sentenceDe": "Guten Tag!",
+      "sentenceZh": "你好！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00003",
+      "german": "Guten Abend!",
+      "zh": "晚上好",
+      "sentenceDe": "Guten Abend!",
+      "sentenceZh": "晚上好",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00004",
+      "german": "Hallo!",
+      "zh": "你好",
+      "sentenceDe": "Hallo!",
+      "sentenceZh": "你好",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00007",
+      "german": "Auf Wiedersehen!",
+      "zh": "告别",
+      "sentenceDe": "Auf Wiedersehen!",
+      "sentenceZh": "告别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00008",
+      "german": "Wiedersehen!",
+      "zh": "告别",
+      "sentenceDe": "Wiedersehen!",
+      "sentenceZh": "告别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00009",
+      "german": "Tschüs!",
+      "zh": "告别",
+      "sentenceDe": "Tschüs!",
+      "sentenceZh": "告别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00010",
+      "german": "Tschau! / Ciao",
+      "zh": "告别",
+      "sentenceDe": "Tschau! / Ciao",
+      "sentenceZh": "告别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00011",
+      "german": "Ich heiße...",
+      "zh": "自我介绍",
+      "sentenceDe": "Ich heiße...",
+      "sentenceZh": "自我介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00012",
+      "german": "Ich bin...",
+      "zh": "自我介绍",
+      "sentenceDe": "Ich bin...",
+      "sentenceZh": "自我介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00013",
+      "german": "Mein Name ist...",
+      "zh": "自我介绍",
+      "sentenceDe": "Mein Name ist...",
+      "sentenceZh": "自我介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00016",
+      "german": "Ich bin Anna.",
+      "zh": "我是安娜。",
+      "sentenceDe": "Ich bin Anna.",
+      "sentenceZh": "我是安娜。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00017",
+      "german": "Du bist Philipp.",
+      "zh": "自我介绍",
+      "sentenceDe": "Du bist Philipp.",
+      "sentenceZh": "自我介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00018",
+      "german": "Ihr seid Hansen und Philipp.",
+      "zh": "自我介绍",
+      "sentenceDe": "Ihr seid Hansen und Philipp.",
+      "sentenceZh": "自我介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00019",
+      "german": "Sie sind Herr Schmidt.",
+      "zh": "自我介绍",
+      "sentenceDe": "Sie sind Herr Schmidt.",
+      "sentenceZh": "自我介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00020",
+      "german": "Sie sind Herr Schmidt und Herr Hansen.",
+      "zh": "自我介绍",
+      "sentenceDe": "Sie sind Herr Schmidt und Herr Hansen.",
+      "sentenceZh": "自我介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00021",
+      "german": "Das ist Christian.",
+      "zh": "自我介绍",
+      "sentenceDe": "Das ist Christian.",
+      "sentenceZh": "自我介绍",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00022",
+      "german": "duzen",
+      "zh": "称呼“你”",
+      "sentenceDe": "duzen",
+      "sentenceZh": "称呼“你”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00023",
+      "german": "siezen",
+      "zh": "称呼“您”",
+      "sentenceDe": "siezen",
+      "sentenceZh": "称呼“您”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p00025",
+      "german": "Sie: Guten Tag, Frau Bauer!",
+      "zh": "如何称呼",
+      "sentenceDe": "Sie: Guten Tag, Frau Bauer!",
+      "sentenceZh": "如何称呼",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

@@ -1,0 +1,150 @@
+{
+  "lessonId": "a1-l3-8",
+  "unitId": "pd-a1-l3-8",
+  "items": [
+    {
+      "id": "pd-a1-l3-8-p1",
+      "german": "sie (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sie (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p2",
+      "german": "euer",
+      "zh": "属于特殊的物主代词，当它需要词尾变化时，需将中间的 e 去掉。euer -> eure",
+      "sentenceDe": "euer",
+      "sentenceZh": "属于特殊的物主代词，当它需要词尾变化时，需将中间的 e 去掉。euer -> eure",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p3",
+      "german": "m n f Pl.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "m n f Pl.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p4",
+      "german": "sie (Sg.) / sie (Pl.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sie (Sg.) / sie (Pl.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p5",
+      "german": "ihr",
+      "zh": "既可表示物主代词 \"她的，他们的\"，又是人称代词 \"你们\"",
+      "sentenceDe": "ihr",
+      "sentenceZh": "既可表示物主代词 \"她的，他们的\"，又是人称代词 \"你们\"",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p6",
+      "german": "eure",
+      "zh": "加词尾时需去掉中间字母 e, euer -> eure",
+      "sentenceDe": "eure",
+      "sentenceZh": "加词尾时需去掉中间字母 e, euer -> eure",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p7",
+      "german": "Welcher Tag ist heute?",
+      "zh": "今天星期几？",
+      "sentenceDe": "Welcher Tag ist heute?",
+      "sentenceZh": "今天星期几？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p8",
+      "german": "Heute ist Montag.",
+      "zh": "今天星期一",
+      "sentenceDe": "Heute ist Montag.",
+      "sentenceZh": "今天星期一",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p9",
+      "german": "Heute ist Dienstag.",
+      "zh": "今天星期二",
+      "sentenceDe": "Heute ist Dienstag.",
+      "sentenceZh": "今天星期二",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p10",
+      "german": "Heute ist Mittwoch.",
+      "zh": "今天星期三",
+      "sentenceDe": "Heute ist Mittwoch.",
+      "sentenceZh": "今天星期三",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p11",
+      "german": "Heute ist Donnerstag.",
+      "zh": "今天星期四",
+      "sentenceDe": "Heute ist Donnerstag.",
+      "sentenceZh": "今天星期四",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p12",
+      "german": "Heute ist Freitag.",
+      "zh": "今天星期五",
+      "sentenceDe": "Heute ist Freitag.",
+      "sentenceZh": "今天星期五",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p13",
+      "german": "Heute ist Samstag.",
+      "zh": "今天星期六",
+      "sentenceDe": "Heute ist Samstag.",
+      "sentenceZh": "今天星期六",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p14",
+      "german": "Heute ist Sonntag.",
+      "zh": "今天星期日",
+      "sentenceDe": "Heute ist Sonntag.",
+      "sentenceZh": "今天星期日",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p15",
+      "german": "Wann lernen Sie Deutsch?",
+      "zh": "您什么时候学德语？/ Ich lerne am Montag Deutsch. 我周一学德语。",
+      "sentenceDe": "Wann lernen Sie Deutsch?",
+      "sentenceZh": "您什么时候学德语？/ Ich lerne am Montag Deutsch. 我周一学德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p16",
+      "german": "am Morgen/Vormittag/Mittag/Nachmittag",
+      "zh": "（笔记短语）",
+      "sentenceDe": "am Morgen/Vormittag/Mittag/Nachmittag",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p17",
+      "german": "am = an dem",
+      "zh": "介词是 an",
+      "sentenceDe": "am = an dem",
+      "sentenceZh": "介词是 an",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p18",
+      "german": "Um wie viel Uhr lernen Sie Deutsch?",
+      "zh": "您几点学德语？/ Ich lerne um 16 Uhr Deutsch. 我下午四点学德语。 / Ich lerne am Montag um 16 Uhr Deutsch. 我在周一下午四点学德语。",
+      "sentenceDe": "Um wie viel Uhr lernen Sie Deutsch?",
+      "sentenceZh": "您几点学德语？/ Ich lerne um 16 Uhr Deutsch. 我下午四点学德语。 / Ich lerne am Montag um 16 Uhr Deutsch. 我在周一下午四点学德语。",
+      "pos": "phrase"
+    }
+  ]
+}

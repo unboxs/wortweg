@@ -1,0 +1,718 @@
+{
+  "lessonId": "a2-l19-4",
+  "unitId": "pd-a2-l19-4",
+  "items": [
+    {
+      "id": "pd-a2-l19-4-v1",
+      "german": "der Unsinn",
+      "zh": "没有意义，无关紧要",
+      "sentenceDe": "der Unsinn",
+      "sentenceZh": "没有意义，无关紧要",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-4-p1",
+      "german": "Bevor die hässlichen Windräder hier standen, war es viel schöner bei uns. Ich bin dagegen, dass man die Windenergie verstärkt nutzt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bevor die hässlichen Windräder hier standen, war es viel schöner bei uns. Ich bin dagegen, dass man die Windenergie verstärkt nutzt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p2",
+      "german": "bevor",
+      "zh": "引导从句：在某事发生之前",
+      "sentenceDe": "bevor",
+      "sentenceZh": "引导从句：在某事发生之前",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p3",
+      "german": "hässlich",
+      "zh": "难看的，丑陋的；讨厌的，可恨的",
+      "sentenceDe": "hässlich",
+      "sentenceZh": "难看的，丑陋的；讨厌的，可恨的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p4",
+      "german": "verkleinern",
+      "zh": "缩小，贬低",
+      "sentenceDe": "verkleinern",
+      "sentenceZh": "缩小，贬低",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p5",
+      "german": "vergrößern",
+      "zh": "扩大，放大",
+      "sentenceDe": "vergrößern",
+      "sentenceZh": "扩大，放大",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p6",
+      "german": "verbessern",
+      "zh": "改善，提高",
+      "sentenceDe": "verbessern",
+      "sentenceZh": "改善，提高",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p7",
+      "german": "Ich bin dagegen, dass man an der Küste mehr Windräder aufstellt.",
+      "zh": "我反对在海边建造更多的风车。",
+      "sentenceDe": "Ich bin dagegen, dass man an der Küste mehr Windräder aufstellt.",
+      "sentenceZh": "我反对在海边建造更多的风车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p8",
+      "german": "Ja, Sie haben Recht. Seit die Windräder laufen, will ich hier gar nicht mehr spazieren gehen. Meiner Meinung nach sind diese Apparate gefährlich. Fallen die den wirklich nicht um, wenn so ein richtiger Sturm kommt? Seit 1962 die Sturmflut da war, wissen wir doch, dass die Natur stärker ist als der Mensch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, Sie haben Recht. Seit die Windräder laufen, will ich hier gar nicht mehr spazieren gehen. Meiner Meinung nach sind diese Apparate gefährlich. Fallen die den wirklich nicht um, wenn so ein richtiger Sturm kommt? Seit 1962 die Sturmflut da war, wissen wir doch, dass die Natur stärker ist als der Mensch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p9",
+      "german": "Sie haben Recht.",
+      "zh": "您说的对，我赞成。",
+      "sentenceDe": "Sie haben Recht.",
+      "sentenceZh": "您说的对，我赞成。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p10",
+      "german": "seit …",
+      "zh": "自从什么时候开始",
+      "sentenceDe": "seit …",
+      "sentenceZh": "自从什么时候开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p11",
+      "german": "nach meiner Meinung = meiner Meinung nach",
+      "zh": "（笔记短语）",
+      "sentenceDe": "nach meiner Meinung = meiner Meinung nach",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p12",
+      "german": "um/fallen",
+      "zh": "倒塌，倒下",
+      "sentenceDe": "um/fallen",
+      "sentenceZh": "倒塌，倒下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p13",
+      "german": "Die Vase ist umgefallen.",
+      "zh": "花瓶摔碎了。",
+      "sentenceDe": "Die Vase ist umgefallen.",
+      "sentenceZh": "花瓶摔碎了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p14",
+      "german": "Ja, Sie haben Recht.",
+      "zh": "是呀，您说的对。",
+      "sentenceDe": "Ja, Sie haben Recht.",
+      "sentenceZh": "是呀，您说的对。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p15",
+      "german": "Meiner Meinung nach / nach meiner Meinung",
+      "zh": "提出自己的观点",
+      "sentenceDe": "Meiner Meinung nach / nach meiner Meinung",
+      "sentenceZh": "提出自己的观点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p16",
+      "german": "Unsinn, das stimmt doch gar nicht, natürlich können wir uns vor der Natur schützen. Aber wir müssen auch verantwortungsvoll mit ihr umgehen und sie gut behandeln. Strom aus Windkraftwerken ist eine gute Möglichkeit dafür.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Unsinn, das stimmt doch gar nicht, natürlich können wir uns vor der Natur schützen. Aber wir müssen auch verantwortungsvoll mit ihr umgehen und sie gut behandeln. Strom aus Windkraftwerken ist eine gute Möglichkeit dafür.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p17",
+      "german": "verantwortungsvoll",
+      "zh": "形容词，充满责任的，责任重大的",
+      "sentenceDe": "verantwortungsvoll",
+      "sentenceZh": "形容词，充满责任的，责任重大的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p18",
+      "german": "verantwortlich für",
+      "zh": "负责某事",
+      "sentenceDe": "verantwortlich für",
+      "sentenceZh": "负责某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p19",
+      "german": "mit D um/gehen",
+      "zh": "和什么打交道",
+      "sentenceDe": "mit D um/gehen",
+      "sentenceZh": "和什么打交道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p20",
+      "german": "im Umgang mit D",
+      "zh": "名词词组",
+      "sentenceDe": "im Umgang mit D",
+      "sentenceZh": "名词词组",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p21",
+      "german": "vorsichtig/gut mit D um/gehen",
+      "zh": "小心翼翼地和某人交往，和某人交往的很融洽",
+      "sentenceDe": "vorsichtig/gut mit D um/gehen",
+      "sentenceZh": "小心翼翼地和某人交往，和某人交往的很融洽",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p22",
+      "german": "jn irgendwie behandeln",
+      "zh": "如何对待某人",
+      "sentenceDe": "jn irgendwie behandeln",
+      "sentenceZh": "如何对待某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p23",
+      "german": "dafür",
+      "zh": "在此处是一个省略",
+      "sentenceDe": "dafür",
+      "sentenceZh": "在此处是一个省略",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p24",
+      "german": "Unsinn.",
+      "zh": "胡说八道。",
+      "sentenceDe": "Unsinn.",
+      "sentenceZh": "胡说八道。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p25",
+      "german": "Das stimmt doch nicht.",
+      "zh": "这完全不对。",
+      "sentenceDe": "Das stimmt doch nicht.",
+      "sentenceZh": "这完全不对。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p26",
+      "german": "Ja, das stimmt.",
+      "zh": "我赞成。",
+      "sentenceDe": "Ja, das stimmt.",
+      "sentenceZh": "我赞成。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p27",
+      "german": "Ja, einverstanden. Die Umweltschützer haben Recht, wenn sie sagen, dass wir erneuerbare Energiequellen nutzen müssen. Deshalb sind Windräder gut. Der Stromverbrauch steigt doch kontinuierlich an, seitdem alle Leute Computer und so haben. Also brauchen wir eher noch mehr Windräder an der Küsste.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, einverstanden. Die Umweltschützer haben Recht, wenn sie sagen, dass wir erneuerbare Energiequellen nutzen müssen. Deshalb sind Windräder gut. Der Stromverbrauch steigt doch kontinuierlich an, seitdem alle Leute Computer und so haben. Also brauchen wir eher noch mehr Windräder an der Küsste.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p28",
+      "german": "einverstanden",
+      "zh": "形容词，赞成的，同意的",
+      "sentenceDe": "einverstanden",
+      "sentenceZh": "形容词，赞成的，同意的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p29",
+      "german": "mit jm./etwas (D) einverstanden",
+      "zh": "同意某物/某人",
+      "sentenceDe": "mit jm./etwas (D) einverstanden",
+      "sentenceZh": "同意某物/某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p30",
+      "german": "Corinna ist einverstanden mit Birger. Corinna",
+      "zh": "同意 Birger 的看法。",
+      "sentenceDe": "Corinna ist einverstanden mit Birger. Corinna",
+      "sentenceZh": "同意 Birger 的看法。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p31",
+      "german": "kontinuierlich",
+      "zh": "持续的，不断的，渐渐的",
+      "sentenceDe": "kontinuierlich",
+      "sentenceZh": "持续的，不断的，渐渐的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p32",
+      "german": "Der Stromverbrauch steigt doch kontinuierlich an.",
+      "zh": "用电需求不断的上涨。",
+      "sentenceDe": "Der Stromverbrauch steigt doch kontinuierlich an.",
+      "sentenceZh": "用电需求不断的上涨。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p33",
+      "german": "seitdem",
+      "zh": "引导从句：自从 … 开始",
+      "sentenceDe": "seitdem",
+      "sentenceZh": "引导从句：自从 … 开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p34",
+      "german": "ja, einverstanden.",
+      "zh": "是呀，赞成/同意。",
+      "sentenceDe": "ja, einverstanden.",
+      "sentenceZh": "是呀，赞成/同意。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p35",
+      "german": "Jemand hat Recht, wenn …",
+      "zh": "当 … 的时候，某人是正确的。",
+      "sentenceDe": "Jemand hat Recht, wenn …",
+      "sentenceZh": "当 … 的时候，某人是正确的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p36",
+      "german": "etwas ist gut.",
+      "zh": "某个观点很不错。",
+      "sentenceDe": "etwas ist gut.",
+      "sentenceZh": "某个观点很不错。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p37",
+      "german": "Bevor es Elektrizität gab, hat man hier schon die Windenergie genutzt für Windmühlen. Diese Technik passt also sehr gut hierher, finde ich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bevor es Elektrizität gab, hat man hier schon die Windenergie genutzt für Windmühlen. Diese Technik passt also sehr gut hierher, finde ich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p38",
+      "german": "Ich finde …",
+      "zh": "我认为 …",
+      "sentenceDe": "Ich finde …",
+      "sentenceZh": "我认为 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p39",
+      "german": "finden + etwas (A)",
+      "zh": "+ 形容词",
+      "sentenceDe": "finden + etwas (A)",
+      "sentenceZh": "+ 形容词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p40",
+      "german": "Ich finde es einfach gut.",
+      "zh": "我觉得这很不错。",
+      "sentenceDe": "Ich finde es einfach gut.",
+      "sentenceZh": "我觉得这很不错。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p41",
+      "german": "Ich finde, sie sehen heute besonders gut aus.",
+      "zh": "我觉得他们今天看起来特别好。",
+      "sentenceDe": "Ich finde, sie sehen heute besonders gut aus.",
+      "sentenceZh": "我觉得他们今天看起来特别好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p42",
+      "german": "Das ist schon richtig, ich glaube auch, dass alternative Energiegewinnung wichtig ist. Aber bevor hier immer noch mehr Windräder laufen, sollten wir lieber versuchen Energie zu sparen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist schon richtig, ich glaube auch, dass alternative Energiegewinnung wichtig ist. Aber bevor hier immer noch mehr Windräder laufen, sollten wir lieber versuchen Energie zu sparen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p43",
+      "german": "ich glaube auch, / ich finde auch",
+      "zh": "表达赞同观点，可以插在句子的中间",
+      "sentenceDe": "ich glaube auch, / ich finde auch",
+      "sentenceZh": "表达赞同观点，可以插在句子的中间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p44",
+      "german": "Das ist schon richtig, dass …",
+      "zh": "什么是很正确的。",
+      "sentenceDe": "Das ist schon richtig, dass …",
+      "sentenceZh": "什么是很正确的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p45",
+      "german": "ich glaube/finde",
+      "zh": "我相信/觉得 …",
+      "sentenceDe": "ich glaube/finde",
+      "sentenceZh": "我相信/觉得 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p46",
+      "german": "Sind Sie denn sicher, dass der Energieverbrauch immer weiter steigt? Ich weiß nicht. Und außerdem habe ich neulich gehört, dass man Zukunft die Windräder draußen im Meer, viele Kilometer vor der Küsste aufstellen wird. Das wäre doch sehr gut.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sind Sie denn sicher, dass der Energieverbrauch immer weiter steigt? Ich weiß nicht. Und außerdem habe ich neulich gehört, dass man Zukunft die Windräder draußen im Meer, viele Kilometer vor der Küsste aufstellen wird. Das wäre doch sehr gut.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p47",
+      "german": "sicher",
+      "zh": "肯定",
+      "sentenceDe": "sicher",
+      "sentenceZh": "肯定",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p48",
+      "german": "Ich bin sicher, dass …",
+      "zh": "我很确定 …",
+      "sentenceDe": "Ich bin sicher, dass …",
+      "sentenceZh": "我很确定 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p49",
+      "german": "neulich",
+      "zh": "不久之前，最近",
+      "sentenceDe": "neulich",
+      "sentenceZh": "不久之前，最近",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p50",
+      "german": "Ich habe neulich gehört.",
+      "zh": "我最近刚听说。",
+      "sentenceDe": "Ich habe neulich gehört.",
+      "sentenceZh": "我最近刚听说。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p51",
+      "german": "Ich habe neulich gehört, dass …",
+      "zh": "我最近听说",
+      "sentenceDe": "Ich habe neulich gehört, dass …",
+      "sentenceZh": "我最近听说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p52",
+      "german": "Sind Sie sicher, dass …",
+      "zh": "您确定某事是真的吗？",
+      "sentenceDe": "Sind Sie sicher, dass …",
+      "sentenceZh": "您确定某事是真的吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p53",
+      "german": "Das wäre doch sehr gut.",
+      "zh": "那倒是很不错。",
+      "sentenceDe": "Das wäre doch sehr gut.",
+      "sentenceZh": "那倒是很不错。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p54",
+      "german": "Ehrlich gesagt bin ich da anderer Meinung. Der Baulärm wird die empfindlichen Meerestiere stören, und die Windräder sind bestimmt eine große Gefahr für die Seevögel.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ehrlich gesagt bin ich da anderer Meinung. Der Baulärm wird die empfindlichen Meerestiere stören, und die Windräder sind bestimmt eine große Gefahr für die Seevögel.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p55",
+      "german": "ehrlich gesagt",
+      "zh": "老实说，实话说",
+      "sentenceDe": "ehrlich gesagt",
+      "sentenceZh": "老实说，实话说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p56",
+      "german": "Ich bin der Meinung.",
+      "zh": "我持有这个观点。",
+      "sentenceDe": "Ich bin der Meinung.",
+      "sentenceZh": "我持有这个观点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p57",
+      "german": "Ich bin da anderer Meinung.",
+      "zh": "我不这么想。",
+      "sentenceDe": "Ich bin da anderer Meinung.",
+      "sentenceZh": "我不这么想。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p58",
+      "german": "empfindlich",
+      "zh": "神经系统比较敏感；容易受伤，容易生气",
+      "sentenceDe": "empfindlich",
+      "sentenceZh": "神经系统比较敏感；容易受伤，容易生气",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p59",
+      "german": "ein empfindliches Mädchen",
+      "zh": "一个敏感的女孩",
+      "sentenceDe": "ein empfindliches Mädchen",
+      "sentenceZh": "一个敏感的女孩",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p60",
+      "german": "ehrlich gesagt",
+      "zh": "老实说",
+      "sentenceDe": "ehrlich gesagt",
+      "sentenceZh": "老实说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p61",
+      "german": "Ich bin da anderer Meinung.",
+      "zh": "我有另一种看法。",
+      "sentenceDe": "Ich bin da anderer Meinung.",
+      "sentenceZh": "我有另一种看法。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p62",
+      "german": "ich bin dagegen, dass…",
+      "zh": "反对某事",
+      "sentenceDe": "ich bin dagegen, dass…",
+      "sentenceZh": "反对某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p63",
+      "german": "ich bin dafür, dass …",
+      "zh": "赞成某事",
+      "sentenceDe": "ich bin dafür, dass …",
+      "sentenceZh": "赞成某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p64",
+      "german": "Unsinn! Das stimmt doch nicht.",
+      "zh": "胡说八道！",
+      "sentenceDe": "Unsinn! Das stimmt doch nicht.",
+      "sentenceZh": "胡说八道！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p65",
+      "german": "Ja, Sie haben Recht.",
+      "zh": "是呀！您说的对！",
+      "sentenceDe": "Ja, Sie haben Recht.",
+      "sentenceZh": "是呀！您说的对！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p66",
+      "german": "Jemand hat Recht, wenn …",
+      "zh": "当什么时候，某个人是正确的。",
+      "sentenceDe": "Jemand hat Recht, wenn …",
+      "sentenceZh": "当什么时候，某个人是正确的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p67",
+      "german": "Sind Sie sicher, dass …",
+      "zh": "您确定某事是对的吗？是肯定的吗？",
+      "sentenceDe": "Sind Sie sicher, dass …",
+      "sentenceZh": "您确定某事是对的吗？是肯定的吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p68",
+      "german": "Das wäre doch gut.",
+      "zh": "那倒是很不错。",
+      "sentenceDe": "Das wäre doch gut.",
+      "sentenceZh": "那倒是很不错。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p69",
+      "german": "Ich glaube/finde …",
+      "zh": "我相信，我觉得",
+      "sentenceDe": "Ich glaube/finde …",
+      "sentenceZh": "我相信，我觉得",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p70",
+      "german": "Ich habe neulich gehört, dass …",
+      "zh": "我最近听说 …",
+      "sentenceDe": "Ich habe neulich gehört, dass …",
+      "sentenceZh": "我最近听说 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p71",
+      "german": "ehrlich gesagt",
+      "zh": "老实讲",
+      "sentenceDe": "ehrlich gesagt",
+      "sentenceZh": "老实讲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p72",
+      "german": "Meiner Meinung nach/nach meiner Meinung",
+      "zh": "我认为，根据我的观点",
+      "sentenceDe": "Meiner Meinung nach/nach meiner Meinung",
+      "sentenceZh": "我认为，根据我的观点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p73",
+      "german": "Ich bin da anderer Meinung.",
+      "zh": "我有另一种看法。",
+      "sentenceDe": "Ich bin da anderer Meinung.",
+      "sentenceZh": "我有另一种看法。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-v2",
+      "german": "der Umweltschutz",
+      "zh": "环境保护",
+      "sentenceDe": "der Umweltschutz",
+      "sentenceZh": "环境保护",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-4-v3",
+      "german": "der Umweltschützer",
+      "zh": "环境保护者",
+      "sentenceDe": "der Umweltschützer",
+      "sentenceZh": "环境保护者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-4-v4",
+      "german": "die Umweltschutzbewegung",
+      "zh": "环保行动",
+      "sentenceDe": "die Umweltschutzbewegung",
+      "sentenceZh": "环保行动",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-4-v5",
+      "german": "das Abgas",
+      "zh": "尾气，废气",
+      "sentenceDe": "das Abgas",
+      "sentenceZh": "尾气，废气",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-4-v6",
+      "german": "die Abgase",
+      "zh": "汽车尾气，机器废气",
+      "sentenceDe": "die Abgase",
+      "sentenceZh": "汽车尾气，机器废气",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-4-p74",
+      "german": "umweltfreundlich",
+      "zh": "对环境有好的",
+      "sentenceDe": "umweltfreundlich",
+      "sentenceZh": "对环境有好的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p75",
+      "german": "umweltfeindlich",
+      "zh": "对环境有害的",
+      "sentenceDe": "umweltfeindlich",
+      "sentenceZh": "对环境有害的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p76",
+      "german": "umweltschädlich",
+      "zh": "对环境有害的",
+      "sentenceDe": "umweltschädlich",
+      "sentenceZh": "对环境有害的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p77",
+      "german": "verschmutzen",
+      "zh": "弄脏，污染 Die Kinder haben oft beim Spielen ihre Kleidung verschmutzt. 孩子们经常在游戏中弄脏他么的衣服。",
+      "sentenceDe": "verschmutzen",
+      "sentenceZh": "弄脏，污染 Die Kinder haben oft beim Spielen ihre Kleidung verschmutzt. 孩子们经常在游戏中弄脏他么的衣服。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p78",
+      "german": "zerstören",
+      "zh": "毁坏，摧毁 Der Sturm hat das Land zerstört. 暴风雨摧毁了这片土地。",
+      "sentenceDe": "zerstören",
+      "sentenceZh": "毁坏，摧毁 Der Sturm hat das Land zerstört. 暴风雨摧毁了这片土地。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p79",
+      "german": "z.B Bevor Sie gehen, rufen Sie bitte erst Herrn Müller an.",
+      "zh": "在你们走之前，先请给 Müller 先生打个电话。",
+      "sentenceDe": "z.B Bevor Sie gehen, rufen Sie bitte erst Herrn Müller an.",
+      "sentenceZh": "在你们走之前，先请给 Müller 先生打个电话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p80",
+      "german": "z.B Seit/seitdem alle Leute Computer habe, steigt der Stromverbrauch.",
+      "zh": "自从所有人拥有电脑之后，用电需求上涨了。",
+      "sentenceDe": "z.B Seit/seitdem alle Leute Computer habe, steigt der Stromverbrauch.",
+      "sentenceZh": "自从所有人拥有电脑之后，用电需求上涨了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p81",
+      "german": "Als 1989 die Mauer geöffnet wurde, reisten viele Menschen aus der DDR in den Westen.",
+      "zh": "1989年柏林墙开放通行之后，很多人从DDR来到西边游玩。s",
+      "sentenceDe": "Als 1989 die Mauer geöffnet wurde, reisten viele Menschen aus der DDR in den Westen.",
+      "sentenceZh": "1989年柏林墙开放通行之后，很多人从DDR来到西边游玩。s",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p82",
+      "german": "Während ich hier arbeite, soll mich bitte niemand stören.",
+      "zh": "当我在这儿工作的时候，谁也别来打扰我。",
+      "sentenceDe": "Während ich hier arbeite, soll mich bitte niemand stören.",
+      "sentenceZh": "当我在这儿工作的时候，谁也别来打扰我。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-4-p83",
+      "german": "Seit/Seitdem sie geheiratet hat, lebt sie in München.",
+      "zh": "自从结婚了之后，她住在慕尼黑。",
+      "sentenceDe": "Seit/Seitdem sie geheiratet hat, lebt sie in München.",
+      "sentenceZh": "自从结婚了之后，她住在慕尼黑。",
+      "pos": "phrase"
+    }
+  ]
+}

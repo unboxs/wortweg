@@ -1,0 +1,558 @@
+{
+  "lessonId": "a2-l18-4",
+  "unitId": "pd-a2-l18-4",
+  "items": [
+    {
+      "id": "pd-a2-l18-4-p1",
+      "german": "Ruf mich bitte gleich an, wenn du in Chicago ankommst.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ruf mich bitte gleich an, wenn du in Chicago ankommst.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p2",
+      "german": "Frau Hoffmann wurde Großmutter, als dieseres Jahrhundert begann.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frau Hoffmann wurde Großmutter, als dieseres Jahrhundert begann.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p3",
+      "german": "(Immer) wenn wir Mathe hatten, langweilte ich mich sehr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "(Immer) wenn wir Mathe hatten, langweilte ich mich sehr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p4",
+      "german": "Als sie zum Himmel schaute, sah sie Flugzeuge kommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Als sie zum Himmel schaute, sah sie Flugzeuge kommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p5",
+      "german": "wenn",
+      "zh": "引导时间状语从句，通常放在主句的前面。",
+      "sentenceDe": "wenn",
+      "sentenceZh": "引导时间状语从句，通常放在主句的前面。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p6",
+      "german": "Wenn sie Zeit hat.",
+      "zh": "她有时间的时候就会来了。",
+      "sentenceDe": "Wenn sie Zeit hat.",
+      "sentenceZh": "她有时间的时候就会来了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p7",
+      "german": "Sie gerät immer wieder in Panik, wenn die Prüfung kommt.",
+      "zh": "考试一来，他就紧张。",
+      "sentenceDe": "Sie gerät immer wieder in Panik, wenn die Prüfung kommt.",
+      "sentenceZh": "考试一来，他就紧张。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p8",
+      "german": "Wenn wir in den Urlaub gefahren sind, standen wir jedes Mal in Stau.",
+      "zh": "每次我们去休假，总是被堵在路上。",
+      "sentenceDe": "Wenn wir in den Urlaub gefahren sind, standen wir jedes Mal in Stau.",
+      "sentenceZh": "每次我们去休假，总是被堵在路上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p9",
+      "german": "Als ich sechs Jahre alt war, kam ich in die erste Klasse.",
+      "zh": "念一年级的时候我六岁。",
+      "sentenceDe": "Als ich sechs Jahre alt war, kam ich in die erste Klasse.",
+      "sentenceZh": "念一年级的时候我六岁。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p10",
+      "german": "immer/jedesmal wenn",
+      "zh": "常用结构",
+      "sentenceDe": "immer/jedesmal wenn",
+      "sentenceZh": "常用结构",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-v1",
+      "german": "die Partnerschaft",
+      "zh": "伙伴关系，合作关系",
+      "sentenceDe": "die Partnerschaft",
+      "sentenceZh": "伙伴关系，合作关系",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-4-v2",
+      "german": "der Fachhändler",
+      "zh": "专业商人",
+      "sentenceDe": "der Fachhändler",
+      "sentenceZh": "专业商人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-4-v3",
+      "german": "der Garant",
+      "zh": "保证",
+      "sentenceDe": "der Garant",
+      "sentenceZh": "保证",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-4-v4",
+      "german": "der Ausbau",
+      "zh": "扩张，扩大",
+      "sentenceDe": "der Ausbau",
+      "sentenceZh": "扩张，扩大",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-4-v5",
+      "german": "die Voraussetzung",
+      "zh": "前提条件",
+      "sentenceDe": "die Voraussetzung",
+      "sentenceZh": "前提条件",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-4-v6",
+      "german": "die Gleitzeit",
+      "zh": "弹性工作制",
+      "sentenceDe": "die Gleitzeit",
+      "sentenceZh": "弹性工作制",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-4-v7",
+      "german": "die Gegenfrage",
+      "zh": "相反的问题",
+      "sentenceDe": "die Gegenfrage",
+      "sentenceZh": "相反的问题",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-4-p11",
+      "german": "Für unsere internationale Marketingabteilung suchen wir schnellstmöglich eine (n) Projekt-Assistent (in)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Für unsere internationale Marketingabteilung suchen wir schnellstmöglich eine (n) Projekt-Assistent (in)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p12",
+      "german": "schnellstmölich (尽可能最快) = schnellst (最快的) + möglich (可能的)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "schnellstmölich (尽可能最快) = schnellst (最快的) + möglich (可能的)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p13",
+      "german": "Professionelles Marketing für unsere innovativen Bürokommunikationsprodukte und die Partnerschaft mit qualifizierten Fachhändlern sind die Garanten für den weiteren Ausbau unserer bedeutenden Marktposition. Dafür sorgen weltweit unsere motivierten und engagierten Mitarbeiter.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Professionelles Marketing für unsere innovativen Bürokommunikationsprodukte und die Partnerschaft mit qualifizierten Fachhändlern sind die Garanten für den weiteren Ausbau unserer bedeutenden Marktposition. Dafür sorgen weltweit unsere motivierten und engagierten Mitarbeiter.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p14",
+      "german": "innovativ",
+      "zh": "革新的，改革的",
+      "sentenceDe": "innovativ",
+      "sentenceZh": "革新的，改革的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p15",
+      "german": "qualifiziert",
+      "zh": "具有专门知识的，专业的",
+      "sentenceDe": "qualifiziert",
+      "sentenceZh": "具有专门知识的，专业的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p16",
+      "german": "Wir brauchen qualifizierte Mitarbeiter.",
+      "zh": "我们需要专业的同事。",
+      "sentenceDe": "Wir brauchen qualifizierte Mitarbeiter.",
+      "sentenceZh": "我们需要专业的同事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p17",
+      "german": "garantieren",
+      "zh": "动词",
+      "sentenceDe": "garantieren",
+      "sentenceZh": "动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p18",
+      "german": "bedeutend",
+      "zh": "重要的",
+      "sentenceDe": "bedeutend",
+      "sentenceZh": "重要的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p19",
+      "german": "für etwas (A) sorgen",
+      "zh": "关心，担心",
+      "sentenceDe": "für etwas (A) sorgen",
+      "sentenceZh": "关心，担心",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p20",
+      "german": "motiviert",
+      "zh": "有积极性的",
+      "sentenceDe": "motiviert",
+      "sentenceZh": "有积极性的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p21",
+      "german": "engagiert",
+      "zh": "有事业心的",
+      "sentenceDe": "engagiert",
+      "sentenceZh": "有事业心的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p22",
+      "german": "Unsere Erwartungen: kaufmännische Ausbidung und/oder Erfahrung in einer vergleichbaren Position, Marketing-Kenntnisse, umfassende EDV-Kenntnisse, selbstständige Arbeitsweise, Teamfähigkeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Unsere Erwartungen: kaufmännische Ausbidung und/oder Erfahrung in einer vergleichbaren Position, Marketing-Kenntnisse, umfassende EDV-Kenntnisse, selbstständige Arbeitsweise, Teamfähigkeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p23",
+      "german": "umfassend",
+      "zh": "全面的，广泛的",
+      "sentenceDe": "umfassend",
+      "sentenceZh": "全面的，广泛的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p24",
+      "german": "selbstständig",
+      "zh": "独立的，同样的",
+      "sentenceDe": "selbstständig",
+      "sentenceZh": "独立的，同样的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p25",
+      "german": "Wir bieten einen abwechslungsreichen Arbeitsplatz in einem engagierten Team mit angemessenem Verdienst und zusätzlichen Sozialleistungen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir bieten einen abwechslungsreichen Arbeitsplatz in einem engagierten Team mit angemessenem Verdienst und zusätzlichen Sozialleistungen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p26",
+      "german": "abwechslungsreich (花样很多的) = abwechslung",
+      "zh": "(交换，交替) + reich (丰富的)s",
+      "sentenceDe": "abwechslungsreich (花样很多的) = abwechslung",
+      "sentenceZh": "(交换，交替) + reich (丰富的)s",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p27",
+      "german": "angemessen",
+      "zh": "合适的",
+      "sentenceDe": "angemessen",
+      "sentenceZh": "合适的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p28",
+      "german": "Senden Sie uns bitte Ihre aussagefähigen Bewerbungsunterlagen mit Angabe des möglichen Eintrittstermins und Ihrer Gehaltsvorstellung. Wir freuen uns auf ein erstes Gespräch mit Ihnen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Senden Sie uns bitte Ihre aussagefähigen Bewerbungsunterlagen mit Angabe des möglichen Eintrittstermins und Ihrer Gehaltsvorstellung. Wir freuen uns auf ein erstes Gespräch mit Ihnen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p29",
+      "german": "aussagefähig",
+      "zh": "有陈述能力的",
+      "sentenceDe": "aussagefähig",
+      "sentenceZh": "有陈述能力的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p30",
+      "german": "Bewerbungsunterlage",
+      "zh": "申请材料，应聘材料",
+      "sentenceDe": "Bewerbungsunterlage",
+      "sentenceZh": "申请材料，应聘材料",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p31",
+      "german": "Eintrittstermin",
+      "zh": "进入的时间 (eintreten 进入)",
+      "sentenceDe": "Eintrittstermin",
+      "sentenceZh": "进入的时间 (eintreten 进入)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p32",
+      "german": "Gehaltsvorstellung",
+      "zh": "期望薪资",
+      "sentenceDe": "Gehaltsvorstellung",
+      "sentenceZh": "期望薪资",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p33",
+      "german": "Danach habe ich bei GWI in Lübeck in der Marketingabteilug angefangen, wo ich jetzt immer noch tätig bin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Danach habe ich bei GWI in Lübeck in der Marketingabteilug angefangen, wo ich jetzt immer noch tätig bin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p34",
+      "german": "danach",
+      "zh": "在 … 之后",
+      "sentenceDe": "danach",
+      "sentenceZh": "在 … 之后",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p35",
+      "german": "nach einer Stunde = eine Stunde danach",
+      "zh": "一个小时之后",
+      "sentenceDe": "nach einer Stunde = eine Stunde danach",
+      "sentenceZh": "一个小时之后",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p36",
+      "german": "Aha. Und warum haben Sie sich jetzt gerade auf diese Stelle beworben?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aha. Und warum haben Sie sich jetzt gerade auf diese Stelle beworben?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p37",
+      "german": "sich um eine Stelle/eine Position/einen Job bewerben",
+      "zh": "申请这个职位/岗位/工作",
+      "sentenceDe": "sich um eine Stelle/eine Position/einen Job bewerben",
+      "sentenceZh": "申请这个职位/岗位/工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p38",
+      "german": "Ich habe mich bei dieser Firma beworben.",
+      "zh": "我申请了这家公司。",
+      "sentenceDe": "Ich habe mich bei dieser Firma beworben.",
+      "sentenceZh": "我申请了这家公司。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p39",
+      "german": "Na ja, ich möchte mich einfach beruflich weiterentwickeln.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Na ja, ich möchte mich einfach beruflich weiterentwickeln.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p40",
+      "german": "weiterentwickeln",
+      "zh": "持续发展，深入发展",
+      "sentenceDe": "weiterentwickeln",
+      "sentenceZh": "持续发展，深入发展",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p41",
+      "german": "Und eine Weltfirma wie Minolta reizt mich einfach. Professionalität, internationale Kontakte … Da kann ich auch meine Fremdsprachenkenntnisse wieder anwenden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Und eine Weltfirma wie Minolta reizt mich einfach. Professionalität, internationale Kontakte … Da kann ich auch meine Fremdsprachenkenntnisse wieder anwenden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p42",
+      "german": "etwas reizt jn.",
+      "zh": "某件事情引起了某人的注意力",
+      "sentenceDe": "etwas reizt jn.",
+      "sentenceZh": "某件事情引起了某人的注意力",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p43",
+      "german": "Das Buch reizt ihn.",
+      "zh": "这本书非常吸引他。",
+      "sentenceDe": "Das Buch reizt ihn.",
+      "sentenceZh": "这本书非常吸引他。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p44",
+      "german": "Es reizt immer wieder, etwas Neues anzufangen.",
+      "zh": "开始做一件新事情总是有诱惑力的。",
+      "sentenceDe": "Es reizt immer wieder, etwas Neues anzufangen.",
+      "sentenceZh": "开始做一件新事情总是有诱惑力的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p45",
+      "german": "Haben Sie sich denn beruflich weitergebildet, Frau Kern?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Haben Sie sich denn beruflich weitergebildet, Frau Kern?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p46",
+      "german": "sich weiter/bilden",
+      "zh": "进修，深造",
+      "sentenceDe": "sich weiter/bilden",
+      "sentenceZh": "进修，深造",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p47",
+      "german": "Ah, das ist für unsere Stelle natürlich von Vorteil.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ah, das ist für unsere Stelle natürlich von Vorteil.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p48",
+      "german": "von Vorteil sein",
+      "zh": "有利的",
+      "sentenceDe": "von Vorteil sein",
+      "sentenceZh": "有利的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p49",
+      "german": "von Nachteil sein",
+      "zh": "是一个劣势",
+      "sentenceDe": "von Nachteil sein",
+      "sentenceZh": "是一个劣势",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p50",
+      "german": "Welche Voraussetzungen muss man denn für die Stelle erfüllen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Welche Voraussetzungen muss man denn für die Stelle erfüllen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p51",
+      "german": "Voraussetzungen erfüllen",
+      "zh": "满足条件，符合条件",
+      "sentenceDe": "Voraussetzungen erfüllen",
+      "sentenceZh": "满足条件，符合条件",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p52",
+      "german": "Durchschnittlich, würde ich sagen. Ich arbeite täglich mit Winword und Excel und habe auch schon einige Erfahrung mit Grafikprogrammen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Durchschnittlich, würde ich sagen. Ich arbeite täglich mit Winword und Excel und habe auch schon einige Erfahrung mit Grafikprogrammen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p53",
+      "german": "durchschnittlich",
+      "zh": "平均的，一般的",
+      "sentenceDe": "durchschnittlich",
+      "sentenceZh": "平均的，一般的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p54",
+      "german": "täglich",
+      "zh": "每天的；wöchentlich 每周的",
+      "sentenceDe": "täglich",
+      "sentenceZh": "每天的；wöchentlich 每周的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p55",
+      "german": "Ja, ich hätte noch einige Fragen: Wie sind denn die Arbeitszeiten bei Ihnen geregelt?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, ich hätte noch einige Fragen: Wie sind denn die Arbeitszeiten bei Ihnen geregelt?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p56",
+      "german": "regeln",
+      "zh": "按照某种规定设置调整",
+      "sentenceDe": "regeln",
+      "sentenceZh": "按照某种规定设置调整",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p57",
+      "german": "die Regel",
+      "zh": "名词",
+      "sentenceDe": "die Regel",
+      "sentenceZh": "名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p58",
+      "german": "sich regeln",
+      "zh": "按照某种秩序顺利进行",
+      "sentenceDe": "sich regeln",
+      "sentenceZh": "按照某种秩序顺利进行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p59",
+      "german": "Bei Minolta gibt es Gleitzeit, die Arbeitszeiten sind also flexibel. Die Kernarbeitszeit ist von 9 bis 16 Uhr und freitags bis 13 Uhr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bei Minolta gibt es Gleitzeit, die Arbeitszeiten sind also flexibel. Die Kernarbeitszeit ist von 9 bis 16 Uhr und freitags bis 13 Uhr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p60",
+      "german": "Hm, Gegenfrage: Wie sind denn Ihre Gehaltsvorstellungen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hm, Gegenfrage: Wie sind denn Ihre Gehaltsvorstellungen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p61",
+      "german": "Ich habe mir so zwei-zwei brutto vorgestellt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe mir so zwei-zwei brutto vorgestellt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-4-p62",
+      "german": "brutto",
+      "zh": "税前 -> netto 税后",
+      "sentenceDe": "brutto",
+      "sentenceZh": "税前 -> netto 税后",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "lessonId": "b1-l24-4",
+  "unitId": "pd-b1-l24-4",
+  "items": [
+    {
+      "id": "pd-b1-l24-4-p1",
+      "german": "Ja, die Brigitte! Die mag ich wirklich gern.",
+      "zh": "就是那个 Brigitte! 我真的是很喜欢她。",
+      "sentenceDe": "Ja, die Brigitte! Die mag ich wirklich gern.",
+      "sentenceZh": "就是那个 Brigitte! 我真的是很喜欢她。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p2",
+      "german": "mag",
+      "zh": "> 原形是 mögen",
+      "sentenceDe": "mag",
+      "sentenceZh": "> 原形是 mögen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p3",
+      "german": "Die ist unheimlich interessiert an allem.",
+      "zh": "她真的是对所有的一切都非常的有兴趣呢。",
+      "sentenceDe": "Die ist unheimlich interessiert an allem.",
+      "sentenceZh": "她真的是对所有的一切都非常的有兴趣呢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p4",
+      "german": "unheimlich (adv.)",
+      "zh": "非常，十分 = sehr",
+      "sentenceDe": "unheimlich (adv.)",
+      "sentenceZh": "非常，十分 = sehr",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p5",
+      "german": "interessiert (adj.)",
+      "zh": "有兴趣的",
+      "sentenceDe": "interessiert (adj.)",
+      "sentenceZh": "有兴趣的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p6",
+      "german": "Wir hatten schon viele Gespräche mit ihr.",
+      "zh": "我们跟她说过很多次话。",
+      "sentenceDe": "Wir hatten schon viele Gespräche mit ihr.",
+      "sentenceZh": "我们跟她说过很多次话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p7",
+      "german": "Gespräche mit jm. haben",
+      "zh": "和某人谈话",
+      "sentenceDe": "Gespräche mit jm. haben",
+      "sentenceZh": "和某人谈话",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p8",
+      "german": "(单数) ein Gespräch mit jm. haben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "(单数) ein Gespräch mit jm. haben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p9",
+      "german": "Und wir verstehen uns total gut, obwohl sie viel älter ist als wir.",
+      "zh": "虽然她年龄要比我们大很多，但是我们互相理解，沟通无障碍。",
+      "sentenceDe": "Und wir verstehen uns total gut, obwohl sie viel älter ist als wir.",
+      "sentenceZh": "虽然她年龄要比我们大很多，但是我们互相理解，沟通无障碍。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p10",
+      "german": "viel",
+      "zh": "> 修饰比较级的程度",
+      "sentenceDe": "viel",
+      "sentenceZh": "> 修饰比较级的程度",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p11",
+      "german": "Na ja, ich finde das schon sehr egoistisch.",
+      "zh": "我觉得这样做事非常自私的。",
+      "sentenceDe": "Na ja, ich finde das schon sehr egoistisch.",
+      "sentenceZh": "我觉得这样做事非常自私的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p12",
+      "german": "egoistisch",
+      "zh": "自私的",
+      "sentenceDe": "egoistisch",
+      "sentenceZh": "自私的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p13",
+      "german": "Die Seminare sind so voll!",
+      "zh": "讨论课坐的多满呀！",
+      "sentenceDe": "Die Seminare sind so voll!",
+      "sentenceZh": "讨论课坐的多满呀！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p14",
+      "german": "voll",
+      "zh": "满的",
+      "sentenceDe": "voll",
+      "sentenceZh": "满的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p15",
+      "german": "Wenn jetzt immer mehr alte Menschen studieren wollen, dann gibt es für junge Studenten noch weniger Plätze.",
+      "zh": "要是现在越来越多的老年人都想来上大学，那么对于年轻的同学就没有位置了。",
+      "sentenceDe": "Wenn jetzt immer mehr alte Menschen studieren wollen, dann gibt es für junge Studenten noch weniger Plätze.",
+      "sentenceZh": "要是现在越来越多的老年人都想来上大学，那么对于年轻的同学就没有位置了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p16",
+      "german": "immer mehr",
+      "zh": "越来越多",
+      "sentenceDe": "immer mehr",
+      "sentenceZh": "越来越多",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p17",
+      "german": "Man kann sich absolut auf sie verlassen.",
+      "zh": "我们完全可以信任依赖她。",
+      "sentenceDe": "Man kann sich absolut auf sie verlassen.",
+      "sentenceZh": "我们完全可以信任依赖她。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p18",
+      "german": "sich auf jn. verlassen",
+      "zh": "信赖某人",
+      "sentenceDe": "sich auf jn. verlassen",
+      "sentenceZh": "信赖某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p19",
+      "german": "Auch die Professoren mögen sie, obwohl sie oftmals kritische Fragen stellt.",
+      "zh": "教授们也喜欢她，虽然她经常会提出尖锐的问题。",
+      "sentenceDe": "Auch die Professoren mögen sie, obwohl sie oftmals kritische Fragen stellt.",
+      "sentenceZh": "教授们也喜欢她，虽然她经常会提出尖锐的问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p20",
+      "german": "kritische Fragen stellen",
+      "zh": "提出尖锐的问题",
+      "sentenceDe": "kritische Fragen stellen",
+      "sentenceZh": "提出尖锐的问题",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p21",
+      "german": "Und weil sie so freundlich ist, hat sie auch viele Kontakte hier.",
+      "zh": "就是因为她这么的友好，所以在这里她认识很多人，有很多朋友。",
+      "sentenceDe": "Und weil sie so freundlich ist, hat sie auch viele Kontakte hier.",
+      "sentenceZh": "就是因为她这么的友好，所以在这里她认识很多人，有很多朋友。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p22",
+      "german": "viele Kontakt haben",
+      "zh": "跟很多人都有接触 (人际关系好)",
+      "sentenceDe": "viele Kontakt haben",
+      "sentenceZh": "跟很多人都有接触 (人际关系好)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p23",
+      "german": "Also, manchmal stellt sie ja Fragen, die nicht nötig sind.",
+      "zh": "有的时候她会提那些没有必要的问题。",
+      "sentenceDe": "Also, manchmal stellt sie ja Fragen, die nicht nötig sind.",
+      "sentenceZh": "有的时候她会提那些没有必要的问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p24",
+      "german": "nötig",
+      "zh": "必要的",
+      "sentenceDe": "nötig",
+      "sentenceZh": "必要的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p25",
+      "german": "unnötig",
+      "zh": "不必要的",
+      "sentenceDe": "unnötig",
+      "sentenceZh": "不必要的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-v1",
+      "german": "die Bücherei",
+      "zh": "图书馆",
+      "sentenceDe": "die Bücherei",
+      "sentenceZh": "图书馆",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v2",
+      "german": "die Bibliothek",
+      "zh": "图书馆",
+      "sentenceDe": "die Bibliothek",
+      "sentenceZh": "图书馆",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v3",
+      "german": "die Slowakei",
+      "zh": "斯洛伐克",
+      "sentenceDe": "die Slowakei",
+      "sentenceZh": "斯洛伐克",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v4",
+      "german": "der Titel",
+      "zh": "称号；头衔",
+      "sentenceDe": "der Titel",
+      "sentenceZh": "称号；头衔",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v5",
+      "german": "der Doktortitel",
+      "zh": "博士头衔",
+      "sentenceDe": "der Doktortitel",
+      "sentenceZh": "博士头衔",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v6",
+      "german": "der Springbrunnen",
+      "zh": "喷泉",
+      "sentenceDe": "der Springbrunnen",
+      "sentenceZh": "喷泉",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v7",
+      "german": "das Schwein",
+      "zh": "猪",
+      "sentenceDe": "das Schwein",
+      "sentenceZh": "猪",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v8",
+      "german": "das Rennauto",
+      "zh": "赛车",
+      "sentenceDe": "das Rennauto",
+      "sentenceZh": "赛车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v9",
+      "german": "der Augenblick",
+      "zh": "片刻",
+      "sentenceDe": "der Augenblick",
+      "sentenceZh": "片刻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v10",
+      "german": "der Moment",
+      "zh": "片刻",
+      "sentenceDe": "der Moment",
+      "sentenceZh": "片刻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v11",
+      "german": "der Band",
+      "zh": "卷，册",
+      "sentenceDe": "der Band",
+      "sentenceZh": "卷，册",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v12",
+      "german": "die Erzählung",
+      "zh": "短篇小说",
+      "sentenceDe": "die Erzählung",
+      "sentenceZh": "短篇小说",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v13",
+      "german": "der Roman",
+      "zh": "长篇小说",
+      "sentenceDe": "der Roman",
+      "sentenceZh": "长篇小说",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v14",
+      "german": "der Klappentext",
+      "zh": "(印在书的封面或封底上的) 间接文字",
+      "sentenceDe": "der Klappentext",
+      "sentenceZh": "(印在书的封面或封底上的) 间接文字",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v15",
+      "german": "der Hauptpreis",
+      "zh": "头等奖",
+      "sentenceDe": "der Hauptpreis",
+      "sentenceZh": "头等奖",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v16",
+      "german": "das Verständnis",
+      "zh": "理解",
+      "sentenceDe": "das Verständnis",
+      "sentenceZh": "理解",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v17",
+      "german": "die Ägyptologin",
+      "zh": "埃及学女研究者",
+      "sentenceDe": "die Ägyptologin",
+      "sentenceZh": "埃及学女研究者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v18",
+      "german": "die Ägyptologie",
+      "zh": "埃及学",
+      "sentenceDe": "die Ägyptologie",
+      "sentenceZh": "埃及学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v19",
+      "german": "der Ausgangspunkt",
+      "zh": "(此处为) 开头",
+      "sentenceDe": "der Ausgangspunkt",
+      "sentenceZh": "(此处为) 开头",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v20",
+      "german": "das Geheimnis",
+      "zh": "秘密",
+      "sentenceDe": "das Geheimnis",
+      "sentenceZh": "秘密",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v21",
+      "german": "der Zusammenbruch",
+      "zh": "垮台",
+      "sentenceDe": "der Zusammenbruch",
+      "sentenceZh": "垮台",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v22",
+      "german": "das Regime",
+      "zh": ") 政权 (贬义",
+      "sentenceDe": "das Regime",
+      "sentenceZh": ") 政权 (贬义",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v23",
+      "german": "die Regierung",
+      "zh": "政府，政权 (正面的)",
+      "sentenceDe": "die Regierung",
+      "sentenceZh": "政府，政权 (正面的)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v24",
+      "german": "die Initiative",
+      "zh": "积极性，主动性；民间自发组织",
+      "sentenceDe": "die Initiative",
+      "sentenceZh": "积极性，主动性；民间自发组织",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v25",
+      "german": "der Mut",
+      "zh": "勇气",
+      "sentenceDe": "der Mut",
+      "sentenceZh": "勇气",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v26",
+      "german": "der Erstaunen",
+      "zh": "惊讶",
+      "sentenceDe": "der Erstaunen",
+      "sentenceZh": "惊讶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v27",
+      "german": "der Aufstieg",
+      "zh": "提升",
+      "sentenceDe": "der Aufstieg",
+      "sentenceZh": "提升",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v28",
+      "german": "der Spiegel",
+      "zh": "镜子",
+      "sentenceDe": "der Spiegel",
+      "sentenceZh": "镜子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v29",
+      "german": "die Ehekrise",
+      "zh": "婚姻危机",
+      "sentenceDe": "die Ehekrise",
+      "sentenceZh": "婚姻危机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v30",
+      "german": "die Ehe",
+      "zh": "婚姻",
+      "sentenceDe": "die Ehe",
+      "sentenceZh": "婚姻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v31",
+      "german": "die Wirtschaftskrise",
+      "zh": "经济危机",
+      "sentenceDe": "die Wirtschaftskrise",
+      "sentenceZh": "经济危机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v32",
+      "german": "die Medien",
+      "zh": "媒体",
+      "sentenceDe": "die Medien",
+      "sentenceZh": "媒体",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-v33",
+      "german": "das Medium",
+      "zh": "(单) 媒体",
+      "sentenceDe": "das Medium",
+      "sentenceZh": "(单) 媒体",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-4-p26",
+      "german": "Bäckerei",
+      "zh": "面包店，Fischerein 鱼铺",
+      "sentenceDe": "Bäckerei",
+      "sentenceZh": "面包店，Fischerein 鱼铺",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p27",
+      "german": "aus/leihen",
+      "zh": "借出 Was kann man in einer Bibliothek alles machen byw. ausleihen? 在图书馆可以做什么，确切地说可以借什么呢？",
+      "sentenceDe": "aus/leihen",
+      "sentenceZh": "借出 Was kann man in einer Bibliothek alles machen byw. ausleihen? 在图书馆可以做什么，确切地说可以借什么呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p28",
+      "german": "Bücher aus/leihen",
+      "zh": "借书",
+      "sentenceDe": "Bücher aus/leihen",
+      "sentenceZh": "借书",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p29",
+      "german": "lieh aus, hat ausgeliehen",
+      "zh": "动词变位",
+      "sentenceDe": "lieh aus, hat ausgeliehen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p30",
+      "german": "Ich möchte in die Slowakei gehen.",
+      "zh": "我想去斯洛伐克。",
+      "sentenceDe": "Ich möchte in die Slowakei gehen.",
+      "sentenceZh": "我想去斯洛伐克。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p31",
+      "german": "aktuell",
+      "zh": "现实的 (最新的) Welches sind die aktuellen Aktivitäten der Bibliothek? 图书馆最新的活动有哪些？",
+      "sentenceDe": "aktuell",
+      "sentenceZh": "现实的 (最新的) Welches sind die aktuellen Aktivitäten der Bibliothek? 图书馆最新的活动有哪些？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p32",
+      "german": "aktuelle Aktivitäten",
+      "zh": "最新的活动",
+      "sentenceDe": "aktuelle Aktivitäten",
+      "sentenceZh": "最新的活动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p33",
+      "german": "aktuelle Ereignisse",
+      "zh": "时事事件",
+      "sentenceDe": "aktuelle Ereignisse",
+      "sentenceZh": "时事事件",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p34",
+      "german": "springen (动词)",
+      "zh": "跳跃",
+      "sentenceDe": "springen (动词)",
+      "sentenceZh": "跳跃",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p35",
+      "german": "zu",
+      "zh": "表达目的",
+      "sentenceDe": "zu",
+      "sentenceZh": "表达目的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p36",
+      "german": "Schwein haben = Glück haben",
+      "zh": "非常的幸运",
+      "sentenceDe": "Schwein haben = Glück haben",
+      "sentenceZh": "非常的幸运",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p37",
+      "german": "rennen",
+      "zh": "跑 Es ist ein Rennschwein, weil es schnell rennt. 它是一头赛猪，因为它跑得非常快。",
+      "sentenceDe": "rennen",
+      "sentenceZh": "跑 Es ist ein Rennschwein, weil es schnell rennt. 它是一头赛猪，因为它跑得非常快。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p38",
+      "german": "rannte, ist gerannt",
+      "zh": "动词变位",
+      "sentenceDe": "rannte, ist gerannt",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p39",
+      "german": "Gedichtband",
+      "zh": "诗集",
+      "sentenceDe": "Gedichtband",
+      "sentenceZh": "诗集",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p40",
+      "german": "veröffentlichen",
+      "zh": "发表",
+      "sentenceDe": "veröffentlichen",
+      "sentenceZh": "发表",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p41",
+      "german": "den Hauptpreis gewinnen",
+      "zh": "获得头等奖",
+      "sentenceDe": "den Hauptpreis gewinnen",
+      "sentenceZh": "获得头等奖",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p42",
+      "german": "Meine Eltern haben kein Verständnis für mich.",
+      "zh": "我爸妈不理解我。",
+      "sentenceDe": "Meine Eltern haben kein Verständnis für mich.",
+      "sentenceZh": "我爸妈不理解我。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p43",
+      "german": "aus/gehen",
+      "zh": "出发",
+      "sentenceDe": "aus/gehen",
+      "sentenceZh": "出发",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p44",
+      "german": "harmlos",
+      "zh": "无害的",
+      "sentenceDe": "harmlos",
+      "sentenceZh": "无害的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p45",
+      "german": "jugendlich",
+      "zh": "青年人的 Die Ehefrau und die beiden jugendlichen Kinder warten auf den Vater. 太太以及两个年轻的孩子在等待着父亲。",
+      "sentenceDe": "jugendlich",
+      "sentenceZh": "青年人的 Die Ehefrau und die beiden jugendlichen Kinder warten auf den Vater. 太太以及两个年轻的孩子在等待着父亲。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p46",
+      "german": "der/die Jugendliche",
+      "zh": "青年人",
+      "sentenceDe": "der/die Jugendliche",
+      "sentenceZh": "青年人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p47",
+      "german": "mitreißend",
+      "zh": "吸引人的，动人的 Die Autorin erzählt auf eine mitreißende Art. 这个女作者以引人入胜的手法叙述这个故事。",
+      "sentenceDe": "mitreißend",
+      "sentenceZh": "吸引人的，动人的 Die Autorin erzählt auf eine mitreißende Art. 这个女作者以引人入胜的手法叙述这个故事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p48",
+      "german": "reißen",
+      "zh": "撕扯，拖拉",
+      "sentenceDe": "reißen",
+      "sentenceZh": "撕扯，拖拉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p49",
+      "german": "schildern",
+      "zh": "描述 Sie schildert sehr lebendig, was bisher passiert ist. 她生动地描述了到现在发生的事情。",
+      "sentenceDe": "schildern",
+      "sentenceZh": "描述 Sie schildert sehr lebendig, was bisher passiert ist. 她生动地描述了到现在发生的事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p50",
+      "german": "beschreiben",
+      "zh": "同义词",
+      "sentenceDe": "beschreiben",
+      "sentenceZh": "同义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p51",
+      "german": "Fassade",
+      "zh": "建筑物的正面",
+      "sentenceDe": "Fassade",
+      "sentenceZh": "建筑物的正面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p52",
+      "german": "rebellieren",
+      "zh": "反抗 Warum haben sie nicht schon lange gegen das Verhalten des Vaters rebelliert? 他们为什么不早点反抗父亲的这种行为呢？",
+      "sentenceDe": "rebellieren",
+      "sentenceZh": "反抗 Warum haben sie nicht schon lange gegen das Verhalten des Vaters rebelliert? 他们为什么不早点反抗父亲的这种行为呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p53",
+      "german": "gegen A/jn. rebellieren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "gegen A/jn. rebellieren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p54",
+      "german": "hin/hören",
+      "zh": "倾听 Man muss bei dieser Geschichte deutlich hinhören. 这个故事我们必须要仔细的倾听。",
+      "sentenceDe": "hin/hören",
+      "sentenceZh": "倾听 Man muss bei dieser Geschichte deutlich hinhören. 这个故事我们必须要仔细的倾听。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p55",
+      "german": "zuhören",
+      "zh": "倾听",
+      "sentenceDe": "zuhören",
+      "sentenceZh": "倾听",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p56",
+      "german": "zusammen/brechen (动词)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "zusammen/brechen (动词)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p57",
+      "german": "Das Haus ist zusammengebrochen.",
+      "zh": "房子倒塌了。",
+      "sentenceDe": "Das Haus ist zusammengebrochen.",
+      "sentenceZh": "房子倒塌了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p58",
+      "german": "Die Firma ist zusammengebrochen.",
+      "zh": "这个公司破产了。",
+      "sentenceDe": "Die Firma ist zusammengebrochen.",
+      "sentenceZh": "这个公司破产了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p59",
+      "german": "Der Verkehr ist zusammengebrochen.",
+      "zh": "交通瘫痪了。",
+      "sentenceDe": "Der Verkehr ist zusammengebrochen.",
+      "sentenceZh": "交通瘫痪了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p60",
+      "german": "Jemand ist zusammengebrochen.",
+      "zh": "某人累垮了。",
+      "sentenceDe": "Jemand ist zusammengebrochen.",
+      "sentenceZh": "某人累垮了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p61",
+      "german": "jn. zu D + auf/rufen",
+      "zh": "号召，呼吁",
+      "sentenceDe": "jn. zu D + auf/rufen",
+      "sentenceZh": "号召，呼吁",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p62",
+      "german": "sich bewerben",
+      "zh": "申请",
+      "sentenceDe": "sich bewerben",
+      "sentenceZh": "申请",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p63",
+      "german": "mutig",
+      "zh": "勇敢的",
+      "sentenceDe": "mutig",
+      "sentenceZh": "勇敢的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p64",
+      "german": "zu jms. Erstaunen",
+      "zh": "令某人惊讶的是 ...",
+      "sentenceDe": "zu jms. Erstaunen",
+      "sentenceZh": "令某人惊讶的是 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p65",
+      "german": "sich/etwas (A) spiegeln",
+      "zh": "反射，反映 Sein berufliches Glück spiegelt sich aber ganz und gar nicht im Privaten. 但他在职场获得的幸福感却完全没有体现在他的个人生活中。",
+      "sentenceDe": "sich/etwas (A) spiegeln",
+      "sentenceZh": "反射，反映 Sein berufliches Glück spiegelt sich aber ganz und gar nicht im Privaten. 但他在职场获得的幸福感却完全没有体现在他的个人生活中。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p66",
+      "german": "Das Buch spiegelt das Problem der Gesellschaft.",
+      "zh": "这本书反映了社会的某个问题。",
+      "sentenceDe": "Das Buch spiegelt das Problem der Gesellschaft.",
+      "sentenceZh": "这本书反映了社会的某个问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p67",
+      "german": "Die Bäume spiegeln sich im Wasser.",
+      "zh": "树木倒映在水中。",
+      "sentenceDe": "Die Bäume spiegeln sich im Wasser.",
+      "sentenceZh": "树木倒映在水中。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p68",
+      "german": "ganz und gar (nicht)",
+      "zh": "完全，彻底 (不)",
+      "sentenceDe": "ganz und gar (nicht)",
+      "sentenceZh": "完全，彻底 (不)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p69",
+      "german": "eine Ehe führen",
+      "zh": "经营婚姻",
+      "sentenceDe": "eine Ehe führen",
+      "sentenceZh": "经营婚姻",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-4-p70",
+      "german": "in den Medien",
+      "zh": "媒体常用复数，在媒体上用",
+      "sentenceDe": "in den Medien",
+      "sentenceZh": "媒体常用复数，在媒体上用",
+      "pos": "phrase"
+    }
+  ]
+}

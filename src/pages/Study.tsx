@@ -1,7 +1,7 @@
 import { startTransition, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { ArrowRight, BookOpen, Gem, Headphones, Hash, Keyboard, Link2, ListOrdered, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
+import { ArrowRight, BookA, BookOpen, Gem, Headphones, Hash, Keyboard, Layers, Link2, ListOrdered, Map as MapIcon, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, Swords, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
 import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
@@ -20,13 +20,14 @@ import { takeInDeckOrder } from '../lib/apkg/order'
 import { listNotes } from '../lib/apkg/storage'
 import { noteToSeed } from '../lib/apkg/seed'
 import type { StoredNote } from '../lib/apkg/types'
-import { BANK } from '../data/bank'
+import { useWordBank } from '../hooks/useWordBank'
 import { DeckImage, ExampleList, GrammarLine } from '../components/ImportedBits'
 import { IpaLine } from '../components/IpaLine'
 import { Gloss } from '../components/Gloss'
 import { TtsNotice } from '../components/TtsNotice'
 import { ShadowRead } from '../components/ShadowRead'
 import TeachCardSwiper from '../components/TeachCardSwiper'
+import VerbQuest from './VerbQuest'
 import { CourseHomeCard } from '../components/CoursePath'
 import { isShadowDialogOpen } from '../lib/shadow-session'
 import { decideTeachAutoplay } from '../lib/teach-autoplay'
@@ -37,6 +38,7 @@ import ExerciseCard from '../components/ExerciseCard'
 import SpellDictation from '../components/SpellDictation'
 import SentencePractice from '../components/SentencePractice'
 import BankCategoryGroups from '../components/BankCategoryGroups'
+import BankVocabPanel from '../components/BankVocabPanel'
 import ApkgImporter from '../components/ApkgImporter'
 import {
   ANKI_STUDY_EMPTY,
@@ -102,6 +104,8 @@ const typingIn = (e: KeyboardEvent): boolean => {
 }
 
 export default function Study() {
+  const { categories: BANK } = useWordBank()
+
   const nav = useNavigate()
   const lists = useStore((s) => s.lists)
   const settings = useStore((s) => s.settings)
@@ -116,7 +120,7 @@ export default function Study() {
   const skipAutoRef = useRef(false)
 
   const [mode, setMode] = useState<Mode | null>(null)
-  const [homeTab, setHomeTab] = useState<'course' | 'anki'>('course')
+  const [homeTab, setHomeTab] = useState<'quest' | 'course' | 'bank' | 'anki'>('course')
   const [spellBoot, setSpellBoot] = useState<{ q: SpellQ; alreadyPlaying: boolean } | null>(null)
   const [numberBoot, setNumberBoot] = useState<{ n: number; rangeId: RangeId; alreadyPlaying: boolean } | null>(null)
   const [theme, setTheme] = useState<string | null>(null)
@@ -437,7 +441,7 @@ export default function Study() {
           <div className="study-home-topbar-inner">
             <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-2 text-lg font-bold tracking-tight">
-                <Headphones size={20} className="text-amber-500 dark:text-amber-300" />
+                <Headphones size={20} className="text-[#58cc02]" />
                 学习模式
               </div>
               <button type="button" onClick={() => nav('/')} className="btn btn-ghost h-9">
@@ -448,13 +452,50 @@ export default function Study() {
               <button
                 type="button"
                 role="tab"
+                id="study-tab-quest"
+                aria-controls="study-panel-quest"
+                aria-selected={homeTab === 'quest'}
+                aria-label="变位大冒险"
+                title="变位大冒险"
+                className={`study-home-tab ${homeTab === 'quest' ? 'study-home-tab--active' : ''}`}
+                onClick={() => setHomeTab('quest')}
+              >
+                <span className="study-home-tab-inner">
+                  <Swords size={18} className="study-home-tab-icon" aria-hidden />
+                  <span className="study-home-tab-label">变位大冒险</span>
+                </span>
+              </button>
+              <button
+                type="button"
+                role="tab"
                 id="study-tab-course"
                 aria-controls="study-panel-course"
                 aria-selected={homeTab === 'course'}
+                aria-label="课程"
+                title="课程"
                 className={`study-home-tab ${homeTab === 'course' ? 'study-home-tab--active' : ''}`}
                 onClick={() => setHomeTab('course')}
               >
-                课程
+                <span className="study-home-tab-inner">
+                  <MapIcon size={18} className="study-home-tab-icon" aria-hidden />
+                  <span className="study-home-tab-label">课程</span>
+                </span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="study-tab-bank"
+                aria-controls="study-panel-bank"
+                aria-selected={homeTab === 'bank'}
+                aria-label="背单词"
+                title="背单词"
+                className={`study-home-tab ${homeTab === 'bank' ? 'study-home-tab--active' : ''}`}
+                onClick={() => setHomeTab('bank')}
+              >
+                <span className="study-home-tab-inner">
+                  <BookA size={18} className="study-home-tab-icon" aria-hidden />
+                  <span className="study-home-tab-label">背单词</span>
+                </span>
               </button>
               <button
                 type="button"
@@ -462,23 +503,37 @@ export default function Study() {
                 id="study-tab-anki"
                 aria-controls="study-panel-anki"
                 aria-selected={homeTab === 'anki'}
+                aria-label={ANKI_STUDY_TITLE}
+                title={ANKI_STUDY_TITLE}
                 className={`study-home-tab ${homeTab === 'anki' ? 'study-home-tab--active' : ''}`}
                 onClick={() => setHomeTab('anki')}
               >
-                {ANKI_STUDY_TITLE}
+                <span className="study-home-tab-inner">
+                  <Layers size={18} className="study-home-tab-icon" aria-hidden />
+                  <span className="study-home-tab-label">{ANKI_STUDY_TITLE}</span>
+                </span>
               </button>
             </div>
           </div>
         </header>
 
         <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          className={`mx-auto w-full flex-1 pb-8 pt-3 ${
-            homeTab === 'anki' ? 'max-w-lg space-y-4 px-4' : ''
-          }`}
+          initial={{ opacity: 0, ...(homeTab === 'course' ? {} : { y: 12 }) }}
+          animate={{ opacity: 1, ...(homeTab === 'course' ? {} : { y: 0 }) }}
+          className={`mx-auto w-full flex-1 pb-8 ${
+            homeTab === 'course' ? 'pt-0' : 'pt-3'
+          } ${homeTab === 'anki' ? 'max-w-lg space-y-4 px-4' : ''}`}
         >
-          {homeTab === 'course' ? (
+          {homeTab === 'quest' ? (
+            <div
+              role="tabpanel"
+              id="study-panel-quest"
+              aria-labelledby="study-tab-quest"
+              className="w-full"
+            >
+              <VerbQuest embedded />
+            </div>
+          ) : homeTab === 'course' ? (
             <div
               role="tabpanel"
               id="study-panel-course"
@@ -487,8 +542,17 @@ export default function Study() {
             >
               <CourseHomeCard />
               <p className="mx-auto mt-4 max-w-lg px-4 text-center text-[11px] leading-relaxed text-zinc-400">
-                在课程里练过的词会计入今日目标。
+                课程脊梁为《走遍德国》A1 Lektion 1–3（GermanGarden 笔记）。练过的词会计入今日目标。
               </p>
+            </div>
+          ) : homeTab === 'bank' ? (
+            <div
+              role="tabpanel"
+              id="study-panel-bank"
+              aria-labelledby="study-tab-bank"
+              className="w-full"
+            >
+              <BankVocabPanel />
             </div>
           ) : (
             <div
@@ -515,7 +579,7 @@ export default function Study() {
         <motion.div initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} className="card w-full max-w-md p-7 text-center">
           {mode === 'review' ? (
             <>
-              <Gem size={26} className="mx-auto mb-3 text-amber-500 dark:text-amber-300" />
+              <Gem size={26} className="mx-auto mb-3 text-duo" />
               <h1 className="text-xl font-bold tracking-tight">温习完成</h1>
               <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
                 练完了 {pool.length} 个已入册的词 —— 长期记忆需要偶尔浇浇水。
@@ -531,7 +595,7 @@ export default function Study() {
             </>
           ) : (
             <>
-              <BookOpen size={26} className="mx-auto mb-3 text-amber-500 dark:text-amber-300" />
+              <BookOpen size={26} className="mx-auto mb-3 text-duo" />
               <h1 className="text-xl font-bold tracking-tight">这批生词练完了</h1>
               <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
                 {pool.length} 个「{catName}」新词多过了一遍。喜欢的话，把它们变成下一份 Headlist。
@@ -591,7 +655,7 @@ export default function Study() {
               {mode === 'review' ? '温习' : `探索 · ${catName}`} · {idx + 1} / {pool.length}
             </span>
             <Bar pct={(idx + 1) / pool.length} gold />
-            <span className="shrink-0 text-xs tabular-nums text-amber-500 dark:text-amber-300">{solved.size} 已练习</span>
+            <span className="shrink-0 text-xs tabular-nums text-duo">{solved.size} 已练习</span>
             <span className="flex-1" />
             <div className="flex shrink-0 gap-1">
               <button
@@ -602,7 +666,7 @@ export default function Study() {
               </button>
               <button
                 onClick={() => setSettings({ studyMode: 'practice' })}
-                className="chip border border-amber-400/60 bg-amber-400/10 px-2.5 py-1 text-[11px] text-amber-600 dark:text-amber-300"
+                className="chip border border-[#58cc02]/60 bg-duo-soft px-2.5 py-1 text-[11px] text-duo"
               >
                 练习
               </button>
@@ -650,7 +714,7 @@ export default function Study() {
         <div className="teach-mode-switch">
           <button
             onClick={() => setSettings({ studyMode: 'teach' })}
-            className="chip border border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300"
+            className="chip border border-[#58cc02]/60 bg-duo-soft text-duo"
           >
             教学
           </button>
@@ -804,7 +868,7 @@ function MyDecksCourseEntries({
   return (
     <section className="card w-full p-5">
       <div className="flex items-center gap-2 font-semibold">
-        <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> {ANKI_STUDY_TITLE}
+        <BookOpen size={16} className="text-duo" /> {ANKI_STUDY_TITLE}
       </div>
       {view === 'loading' && (
         <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">{ANKI_STUDY_LOADING}</p>

@@ -1,0 +1,178 @@
+{
+  "id": "pd-a1-l3-3",
+  "order": 17,
+  "title": "Die Hobbys von Frau Mainka",
+  "hook": "询问兴趣爱好；框架结构 (1)",
+  "tip": "本课整理自走遍德国笔记：Lektion 3-3 Die Hobbys von Frau Mainka",
+  "recap": "你完成本课《Die Hobbys von Frau Mainka》的词句整理。",
+  "goal": "掌握本课核心词句（Die Hobbys von Frau Mainka）",
+  "grammarFocus": "走遍德国 A1 Lektion 3-3",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l3-3-v00078",
+      "german": "das Hobby",
+      "zh": "兴趣爱好",
+      "sentenceDe": "Mein Hobby ist Musik hören.",
+      "sentenceZh": "兴趣爱好",
+      "gender": "das",
+      "plural": "-s",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-3-v00081",
+      "german": "Sport machen",
+      "zh": "做运动",
+      "sentenceDe": "Thomas macht gern Sport.",
+      "sentenceZh": "做运动"
+    },
+    {
+      "id": "pd-a1-l3-3-v00082",
+      "german": "der Montag",
+      "zh": "周一",
+      "sentenceDe": "Heute ist Montag.",
+      "sentenceZh": "今天是星期一。/ Morgen ist Montag. 明天是星期一。",
+      "gender": "der",
+      "plural": "-e",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-3-v00083",
+      "german": "die Uhr",
+      "zh": "钟；钟点",
+      "sentenceDe": "Wie viel Uhr ist es? Ich habe keine Uhr.",
+      "sentenceZh": "现在几点啦？我没有手表。",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-3-v00084",
+      "german": "Auto fahren",
+      "zh": "开汽车",
+      "sentenceDe": "Fährst du gern Auto?",
+      "sentenceZh": "你喜欢开车吗？"
+    },
+    {
+      "id": "pd-a1-l3-3-p00445",
+      "german": "Was ist dein Hobby?",
+      "zh": "词汇讲解",
+      "sentenceDe": "Was ist dein Hobby?",
+      "sentenceZh": "词汇讲解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00446",
+      "german": "Was ist Ihr Hobby?",
+      "zh": "词汇讲解",
+      "sentenceDe": "Was ist Ihr Hobby?",
+      "sentenceZh": "词汇讲解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00448",
+      "german": "ins = in das",
+      "zh": "词汇讲解",
+      "sentenceDe": "ins = in das",
+      "sentenceZh": "词汇讲解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00449",
+      "german": "ins Kino gehen = in das Kino gehen",
+      "zh": "词汇讲解",
+      "sentenceDe": "ins Kino gehen = in das Kino gehen",
+      "sentenceZh": "词汇讲解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00451",
+      "german": "Ich bin sehr unsportlich.",
+      "zh": "我非常不擅长运动。",
+      "sentenceDe": "Ich bin sehr unsportlich.",
+      "sentenceZh": "我非常不擅长运动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00452",
+      "german": "ziemlich < sehr",
+      "zh": "程度",
+      "sentenceDe": "ziemlich < sehr",
+      "sentenceZh": "程度",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00453",
+      "german": "Die Kirche ist sehr hoch.",
+      "zh": "这座教堂好高呀。",
+      "sentenceDe": "Die Kirche ist sehr hoch.",
+      "sentenceZh": "这座教堂好高呀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00454",
+      "german": "Die Kirche ist ziemlich hoch.",
+      "zh": "这座教堂相当高。",
+      "sentenceDe": "Die Kirche ist ziemlich hoch.",
+      "sentenceZh": "这座教堂相当高。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00456",
+      "german": "am = an dem",
+      "zh": "挨着，靠着",
+      "sentenceDe": "am = an dem",
+      "sentenceZh": "挨着，靠着",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00457",
+      "german": "am Morgen",
+      "zh": "在早晨",
+      "sentenceDe": "am Morgen",
+      "sentenceZh": "在早晨",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00458",
+      "german": "am Nachmittg",
+      "zh": "在下午",
+      "sentenceDe": "am Nachmittg",
+      "sentenceZh": "在下午",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00459",
+      "german": "Uhr",
+      "zh": "钟；手表",
+      "sentenceDe": "Uhr (可数)",
+      "sentenceZh": "钟；手表",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00461",
+      "german": "Wie viel Uhr ist es?",
+      "zh": "问时间的固定句型",
+      "sentenceDe": "Wie viel Uhr ist es?",
+      "sentenceZh": "问时间的固定句型",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00463",
+      "german": "am Morgen um 6 Uhr",
+      "zh": "早上六点",
+      "sentenceDe": "am Morgen um 6 Uhr",
+      "sentenceZh": "早上六点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p00464",
+      "german": "Es ist ... Uhr",
+      "zh": "现在是 ...",
+      "sentenceDe": "Es ist ... Uhr",
+      "sentenceZh": "现在是 ...",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

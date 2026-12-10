@@ -1,0 +1,470 @@
+{
+  "lessonId": "a2-l19-1",
+  "unitId": "pd-a2-l19-1",
+  "items": [
+    {
+      "id": "pd-a2-l19-1-v1",
+      "german": "die Welle",
+      "zh": "波浪",
+      "sentenceDe": "die Welle",
+      "sentenceZh": "波浪",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v2",
+      "german": "der Strand",
+      "zh": "沙滩",
+      "sentenceDe": "der Strand",
+      "sentenceZh": "沙滩",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v3",
+      "german": "die Möwe",
+      "zh": "海鸥",
+      "sentenceDe": "die Möwe",
+      "sentenceZh": "海鸥",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v4",
+      "german": "die Woge",
+      "zh": "巨浪",
+      "sentenceDe": "die Woge",
+      "sentenceZh": "巨浪",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v5",
+      "german": "das Wiegenlied",
+      "zh": "摇篮) + das Lied (歌曲",
+      "sentenceDe": "das Wiegenlied",
+      "sentenceZh": "摇篮) + das Lied (歌曲",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v6",
+      "german": "der Deich",
+      "zh": "堤坝",
+      "sentenceDe": "der Deich",
+      "sentenceZh": "堤坝",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v7",
+      "german": "die Weite",
+      "zh": "辽阔",
+      "sentenceDe": "die Weite",
+      "sentenceZh": "辽阔",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v8",
+      "german": "der Wolkenberg",
+      "zh": "非常厚的云层 =",
+      "sentenceDe": "der Wolkenberg",
+      "sentenceZh": "非常厚的云层 =",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v9",
+      "german": "der Horizont",
+      "zh": "地平线",
+      "sentenceDe": "der Horizont",
+      "sentenceZh": "地平线",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v10",
+      "german": "die Brandung",
+      "zh": "拍岸的浪花，波涛",
+      "sentenceDe": "die Brandung",
+      "sentenceZh": "拍岸的浪花，波涛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v11",
+      "german": "das Windrat",
+      "zh": "风车",
+      "sentenceDe": "das Windrat",
+      "sentenceZh": "风车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v12",
+      "german": "das Wattwandern",
+      "zh": "动词名词化，浅滩漫步",
+      "sentenceDe": "das Wattwandern",
+      "sentenceZh": "动词名词化，浅滩漫步",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v13",
+      "german": "das Becken",
+      "zh": "盆地",
+      "sentenceDe": "das Becken",
+      "sentenceZh": "盆地",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v14",
+      "german": "das Dach",
+      "zh": "头顶上的屋顶，指代家或者房子",
+      "sentenceDe": "das Dach",
+      "sentenceZh": "头顶上的屋顶，指代家或者房子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-v15",
+      "german": "der Arbeitszweig",
+      "zh": "职业范畴",
+      "sentenceDe": "der Arbeitszweig",
+      "sentenceZh": "职业范畴",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-1-p1",
+      "german": "Wor de Nordseewellen treken an den Strand",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wor de Nordseewellen treken an den Strand",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p2",
+      "german": "ziehen",
+      "zh": "移动，行动",
+      "sentenceDe": "ziehen",
+      "sentenceZh": "移动，行动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p3",
+      "german": "Wor de geelen Blumen blöh’n in’t gröne Land",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wor de geelen Blumen blöh’n in’t gröne Land",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p4",
+      "german": "blühen",
+      "zh": "开花",
+      "sentenceDe": "blühen",
+      "sentenceZh": "开花",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p5",
+      "german": "Sie blüht wie ein Rosa.",
+      "zh": "笑得很开心。",
+      "sentenceDe": "Sie blüht wie ein Rosa.",
+      "sentenceZh": "笑得很开心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p6",
+      "german": "Wor de Möven schriegen hell in‘n Stormgebruus",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wor de Möven schriegen hell in‘n Stormgebruus",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p7",
+      "german": "das Sturmgebraus (在暴风雨持续不断的呼啸声中) = der Sturm (风暴) + das Gebraus (不断的呼啸声)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Sturmgebraus (在暴风雨持续不断的呼啸声中) = der Sturm (风暴) + das Gebraus (不断的呼啸声)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p8",
+      "german": "Dor ist mine Heimat, dor bün ick tu Huus.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dor ist mine Heimat, dor bün ick tu Huus.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p9",
+      "german": "Weel’n un Wogen sungen dor meen Weegenleed",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Weel’n un Wogen sungen dor meen Weegenleed",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p10",
+      "german": "Un de hogen Dieken kennt min Kinnerleed",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Un de hogen Dieken kennt min Kinnerleed",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p11",
+      "german": "Kennt ook all min Sehnsucht, as ich wussen weer",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kennt ook all min Sehnsucht, as ich wussen weer",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p12",
+      "german": "auf/wachsen",
+      "zh": "长大，成长",
+      "sentenceDe": "auf/wachsen",
+      "sentenceZh": "长大，成长",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p13",
+      "german": "Wir sind zusammen aufgewachsen.",
+      "zh": "我们青梅竹马。",
+      "sentenceDe": "Wir sind zusammen aufgewachsen.",
+      "sentenceZh": "我们青梅竹马。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p14",
+      "german": "irgendwo auf/wachsen",
+      "zh": "在某地长大",
+      "sentenceDe": "irgendwo auf/wachsen",
+      "sentenceZh": "在某地长大",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p15",
+      "german": "In de Welt to fleegen, öber Land un Meer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In de Welt to fleegen, öber Land un Meer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p16",
+      "german": "Grenzenlose Weite, Wolkenberge über endlosem Horizont, Inseln und Halligen, Dünen und Deiche, Wattemeer und wilde Brandung, Windräder, die sich unaufhörlich drehen - das ist das Land an der Nordseeküste.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Grenzenlose Weite, Wolkenberge über endlosem Horizont, Inseln und Halligen, Dünen und Deiche, Wattemeer und wilde Brandung, Windräder, die sich unaufhörlich drehen - das ist das Land an der Nordseeküste.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p17",
+      "german": "grenzenlos",
+      "zh": "(1) 看不到边境的",
+      "sentenceDe": "grenzenlos",
+      "sentenceZh": "(1) 看不到边境的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p18",
+      "german": "Vor uns liegt die grenzenlose Weite des Meeres.",
+      "zh": "在我们面前是一片无边无际的海平面。",
+      "sentenceDe": "Vor uns liegt die grenzenlose Weite des Meeres.",
+      "sentenceZh": "在我们面前是一片无边无际的海平面。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p19",
+      "german": "Ihre Liebe ist grenzenlos.",
+      "zh": "她的爱是无条件的。",
+      "sentenceDe": "Ihre Liebe ist grenzenlos.",
+      "sentenceZh": "她的爱是无条件的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p20",
+      "german": "endlos",
+      "zh": "无尽的",
+      "sentenceDe": "endlos",
+      "sentenceZh": "无尽的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p21",
+      "german": "Dünen und Deiche",
+      "zh": "沙丘和堤坝",
+      "sentenceDe": "Dünen und Deiche",
+      "sentenceZh": "沙丘和堤坝",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p22",
+      "german": "Wattemeer und wilde Brandung",
+      "zh": "浅滩和剧烈拍打岸边的浪花",
+      "sentenceDe": "Wattemeer und wilde Brandung",
+      "sentenceZh": "浅滩和剧烈拍打岸边的浪花",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p23",
+      "german": "die tobende Brandung",
+      "zh": "汹涌的波涛，呼啸的海浪",
+      "sentenceDe": "die tobende Brandung",
+      "sentenceZh": "汹涌的波涛，呼啸的海浪",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p24",
+      "german": "wild",
+      "zh": "有野性的，野生的",
+      "sentenceDe": "wild",
+      "sentenceZh": "有野性的，野生的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p25",
+      "german": "wilde Rosen",
+      "zh": "野生的玫瑰",
+      "sentenceDe": "wilde Rosen",
+      "sentenceZh": "野生的玫瑰",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p26",
+      "german": "Wind und Wetter, Ebbe und Flut bestimmen den täglichen Lebensrhythmus von Mensch und Natur. Das Wattwandern von Insel zu Insel kann zu einem lebensgefährlichen Abendteuer werden, wenn man sich mit dem Gezeitenkalender nicht auskennt. Die Flut kommt oft blitzschnell, Seenebel kann in Minutenschnelle aufziehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wind und Wetter, Ebbe und Flut bestimmen den täglichen Lebensrhythmus von Mensch und Natur. Das Wattwandern von Insel zu Insel kann zu einem lebensgefährlichen Abendteuer werden, wenn man sich mit dem Gezeitenkalender nicht auskennt. Die Flut kommt oft blitzschnell, Seenebel kann in Minutenschnelle aufziehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p27",
+      "german": "bestimmen",
+      "zh": "刻下印记，起到决定性的影响",
+      "sentenceDe": "bestimmen",
+      "sentenceZh": "刻下印记，起到决定性的影响",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p28",
+      "german": "Über Nacht wurde das Wasser zu Eis.",
+      "zh": "夜里水会变成冰。",
+      "sentenceDe": "Über Nacht wurde das Wasser zu Eis.",
+      "sentenceZh": "夜里水会变成冰。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p29",
+      "german": "Das Kind ist zum Mann geworden.",
+      "zh": "孩子会长成男人。",
+      "sentenceDe": "Das Kind ist zum Mann geworden.",
+      "sentenceZh": "孩子会长成男人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p30",
+      "german": "sich aus/kennen",
+      "zh": "熟悉某一个领域，了解某件事情。",
+      "sentenceDe": "sich aus/kennen",
+      "sentenceZh": "熟悉某一个领域，了解某件事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p31",
+      "german": "blitzschnell",
+      "zh": "像闪电一样快速",
+      "sentenceDe": "blitzschnell",
+      "sentenceZh": "像闪电一样快速",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p32",
+      "german": "in Minutenschnelle",
+      "zh": "在短短的几分钟之内",
+      "sentenceDe": "in Minutenschnelle",
+      "sentenceZh": "在短短的几分钟之内",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p33",
+      "german": "Seit Urzeiten formt der Sturm dieses Land: Er zerstört, baut auf und gestaltet. Vor etwa 8000 Jahren erreichte die Nordsee ihr heutiges Becken. Der ewige Westwind hat immer weider große Sturmfluten verursacht: Festland wurde zu Inseln; Städte, Dörfer und Höfe versanken im Meer. Bei der letzten großen Sturmflut von 1962 brachen die Nordseedeiche an 61 Stellen. Die Flut erreichte in Windeseile Hamburg. Über 300 Menschen starben, viele verloren ihr Dach über dem Kopf.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Seit Urzeiten formt der Sturm dieses Land: Er zerstört, baut auf und gestaltet. Vor etwa 8000 Jahren erreichte die Nordsee ihr heutiges Becken. Der ewige Westwind hat immer weider große Sturmfluten verursacht: Festland wurde zu Inseln; Städte, Dörfer und Höfe versanken im Meer. Bei der letzten großen Sturmflut von 1962 brachen die Nordseedeiche an 61 Stellen. Die Flut erreichte in Windeseile Hamburg. Über 300 Menschen starben, viele verloren ihr Dach über dem Kopf.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p34",
+      "german": "seit Uhrzeiten",
+      "zh": "自古以来",
+      "sentenceDe": "seit Uhrzeiten",
+      "sentenceZh": "自古以来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p35",
+      "german": "formen",
+      "zh": "把某物变成某形状",
+      "sentenceDe": "formen",
+      "sentenceZh": "把某物变成某形状",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p36",
+      "german": "ewig",
+      "zh": "永远的，永恒的",
+      "sentenceDe": "ewig",
+      "sentenceZh": "永远的，永恒的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p37",
+      "german": "verursachen",
+      "zh": "造成，是某事的起因",
+      "sentenceDe": "verursachen",
+      "sentenceZh": "造成，是某事的起因",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p38",
+      "german": "Seit Jahrhunderten versuchen die Küsten- und Inselbewohner, sich mit Deichen vor dem Meer zu schützen und ihm neues Land für die Landwirtschaft abzugewinnen. Neben den traditionellen Arbeitszweigen wie Fischfang und Fischverarbeitung, Deichbau, Landwirtschaft und Schiffsbau bestimmen heute vor allem Tourismus, Windkraftanlagen, Umweltschutzprojekte und Rettungsdienste das Arbeitsleben und die Gespräche der Küstenbewohner.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Seit Jahrhunderten versuchen die Küsten- und Inselbewohner, sich mit Deichen vor dem Meer zu schützen und ihm neues Land für die Landwirtschaft abzugewinnen. Neben den traditionellen Arbeitszweigen wie Fischfang und Fischverarbeitung, Deichbau, Landwirtschaft und Schiffsbau bestimmen heute vor allem Tourismus, Windkraftanlagen, Umweltschutzprojekte und Rettungsdienste das Arbeitsleben und die Gespräche der Küstenbewohner.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p39",
+      "german": "sich schützen",
+      "zh": "保护，保护自己",
+      "sentenceDe": "sich schützen",
+      "sentenceZh": "保护，保护自己",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p40",
+      "german": "jm etwas (A) abgewinnen",
+      "zh": "从某人手中夺到什么东西",
+      "sentenceDe": "jm etwas (A) abgewinnen",
+      "sentenceZh": "从某人手中夺到什么东西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p41",
+      "german": "Fischfang und Fischverarbeitung",
+      "zh": "捕鱼和海产品加工",
+      "sentenceDe": "Fischfang und Fischverarbeitung",
+      "sentenceZh": "捕鱼和海产品加工",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p42",
+      "german": "Deichbau, Landwirtschaft und Schiffsbau",
+      "zh": "堤坝建造，农业和造船业",
+      "sentenceDe": "Deichbau, Landwirtschaft und Schiffsbau",
+      "sentenceZh": "堤坝建造，农业和造船业",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-1-p43",
+      "german": "Tourismus, Windkraftanlagen, Umweltschutzprojekte und Rettungsdienste",
+      "zh": "旅游业，风力设备，环保项目和救护工作",
+      "sentenceDe": "Tourismus, Windkraftanlagen, Umweltschutzprojekte und Rettungsdienste",
+      "sentenceZh": "旅游业，风力设备，环保项目和救护工作",
+      "pos": "phrase"
+    }
+  ]
+}

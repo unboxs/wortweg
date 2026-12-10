@@ -1,0 +1,238 @@
+{
+  "lessonId": "a1-l1-1",
+  "unitId": "pd-a1-l1-1",
+  "items": [
+    {
+      "id": "pd-a1-l1-1-p1",
+      "german": "Guten Morgen!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Guten Morgen!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p2",
+      "german": "Guten Tag!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Guten Tag!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p3",
+      "german": "Guten Abend!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Guten Abend!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p4",
+      "german": "Hallo!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hallo!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p5",
+      "german": "Guten Morgen",
+      "zh": "表示早上好，适用时间段为早上～11:00 AM。 Guten Tag 意为你好，白天的时候都可以用。 Guten Abend 表示晚上好，适用时间段为天黑～11:00 PM。 Hallo 主要用于朋友，同学之间打招呼，属非正式表达。",
+      "sentenceDe": "Guten Morgen",
+      "sentenceZh": "表示早上好，适用时间段为早上～11:00 AM。 Guten Tag 意为你好，白天的时候都可以用。 Guten Abend 表示晚上好，适用时间段为天黑～11:00 PM。 Hallo 主要用于朋友，同学之间打招呼，属非正式表达。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p6",
+      "german": "Guten",
+      "zh": "其实对应的是一个形容词 gut, 当形容词作表语时，其词尾不需要变化；当形容词位于名词前作定语时，形容词根据名词的性数格作相应的变化，这称为形容词词尾变格。",
+      "sentenceDe": "Guten",
+      "sentenceZh": "其实对应的是一个形容词 gut, 当形容词作表语时，其词尾不需要变化；当形容词位于名词前作定语时，形容词根据名词的性数格作相应的变化，这称为形容词词尾变格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p7",
+      "german": "Auf Wiedersehen!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Auf Wiedersehen!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p8",
+      "german": "Wiedersehen!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wiedersehen!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p9",
+      "german": "Tschüs!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Tschüs!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p10",
+      "german": "Tschau! / Ciao",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Tschau! / Ciao",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p11",
+      "german": "Ich heiße...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich heiße...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p12",
+      "german": "Ich bin...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p13",
+      "german": "Mein Name ist...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Name ist...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p14",
+      "german": "Ich heiße",
+      "zh": "后面既可接姓名，也可以单独接姓或名（视双方关系而定）。 Ich bin 后面不直接加姓氏，只能接姓名或名。 Mein Name ist 同 Ich heiße。",
+      "sentenceDe": "Ich heiße",
+      "sentenceZh": "后面既可接姓名，也可以单独接姓或名（视双方关系而定）。 Ich bin 后面不直接加姓氏，只能接姓名或名。 Mein Name ist 同 Ich heiße。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p15",
+      "german": "bin",
+      "zh": "是德语动词 “是” sein 的一种变位，sein 和英语中的 be 一样，根据人称的不同变化。其变位形式为",
+      "sentenceDe": "bin",
+      "sentenceZh": "是德语动词 “是” sein 的一种变位，sein 和英语中的 be 一样，根据人称的不同变化。其变位形式为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p16",
+      "german": "Ich bin Anna.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin Anna.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p17",
+      "german": "Du bist Philipp.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Du bist Philipp.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p18",
+      "german": "Ihr seid Hansen und Philipp.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ihr seid Hansen und Philipp.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p19",
+      "german": "Sie sind Herr Schmidt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie sind Herr Schmidt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p20",
+      "german": "Sie sind Herr Schmidt und Herr Hansen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie sind Herr Schmidt und Herr Hansen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p21",
+      "german": "Das ist Christian.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das ist Christian.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p22",
+      "german": "duzen",
+      "zh": "称呼“你”",
+      "sentenceDe": "duzen",
+      "sentenceZh": "称呼“你”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p23",
+      "german": "siezen",
+      "zh": "称呼“您”",
+      "sentenceDe": "siezen",
+      "sentenceZh": "称呼“您”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p24",
+      "german": "Sie（您）",
+      "zh": "的复数仍为 Sie（您们），du（你）的复数为 ihr（你们）。",
+      "sentenceDe": "Sie（您）",
+      "sentenceZh": "的复数仍为 Sie（您们），du（你）的复数为 ihr（你们）。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p25",
+      "german": "Sie: Guten Tag, Frau Bauer!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie: Guten Tag, Frau Bauer!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p26",
+      "german": "du: Hallo, Anna!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "du: Hallo, Anna!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p27",
+      "german": "Sie: Guten Tag, Herr Müller!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie: Guten Tag, Herr Müller!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p28",
+      "german": "du: Hallo, Christian!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "du: Hallo, Christian!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-1-p29",
+      "german": "Frau",
+      "zh": "既可以用来称呼未婚女性 (Miss)，也可以用来称呼已婚女性 (Mrs)。",
+      "sentenceDe": "Frau",
+      "sentenceZh": "既可以用来称呼未婚女性 (Miss)，也可以用来称呼已婚女性 (Mrs)。",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -82,7 +82,7 @@ export default function AnkiPanel() {
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="font-medium">{deck.name}</span>
-                    <span className="chip border border-amber-400/50 bg-amber-400/10 text-[10px] text-amber-700 dark:text-amber-200">已导入</span>
+                    <span className="chip border border-[#58cc02]/50 bg-duo-soft text-[10px] text-duo-dark">已导入</span>
                     {deck.level && <span className="text-[11px] text-zinc-400">{deck.level}</span>}
                   </div>
                   <p className="mt-1 text-xs text-zinc-400 dark:text-zinc-500">
@@ -129,7 +129,7 @@ export default function AnkiPanel() {
             {removeError}
           </p>
         )}
-        {exportMsg && <p className="text-xs leading-relaxed text-amber-700 dark:text-amber-200">{exportMsg}</p>}
+        {exportMsg && <p className="text-xs leading-relaxed text-duo-dark">{exportMsg}</p>}
       </div>
 
       <Modal

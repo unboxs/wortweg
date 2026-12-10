@@ -1,0 +1,358 @@
+{
+  "lessonId": "a2-l18-5",
+  "unitId": "pd-a2-l18-5",
+  "items": [
+    {
+      "id": "pd-a2-l18-5-v1",
+      "german": "die Busfahrt",
+      "zh": "坐小巴出游，或者坐巴士行驶一段路程",
+      "sentenceDe": "die Busfahrt",
+      "sentenceZh": "坐小巴出游，或者坐巴士行驶一段路程",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-5-v2",
+      "german": "die Zugfahrt",
+      "zh": "乘坐火车出去游玩",
+      "sentenceDe": "die Zugfahrt",
+      "sentenceZh": "乘坐火车出去游玩",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-5-v3",
+      "german": "der Tagesablauf",
+      "zh": "日程，行程",
+      "sentenceDe": "der Tagesablauf",
+      "sentenceZh": "日程，行程",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-5-v4",
+      "german": "die Laune",
+      "zh": "心情",
+      "sentenceDe": "die Laune",
+      "sentenceZh": "心情",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-5-v5",
+      "german": "die Rückmeldung",
+      "zh": "回馈信息",
+      "sentenceDe": "die Rückmeldung",
+      "sentenceZh": "回馈信息",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-5-v6",
+      "german": "das Wahlergebnis",
+      "zh": "公布选举结果",
+      "sentenceDe": "das Wahlergebnis",
+      "sentenceZh": "公布选举结果",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-5-v7",
+      "german": "das Pech",
+      "zh": "倒霉",
+      "sentenceDe": "das Pech",
+      "sentenceZh": "倒霉",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-5-p1",
+      "german": "In diesem Jahr steht eine Busfahrt in die mittelalterliche Stadt Celle auf dem Programm.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In diesem Jahr steht eine Busfahrt in die mittelalterliche Stadt Celle auf dem Programm.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p2",
+      "german": "mittelalterlich",
+      "zh": "中世纪的",
+      "sentenceDe": "mittelalterlich",
+      "sentenceZh": "中世纪的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p3",
+      "german": "mittelalterliche Kunst",
+      "zh": "中世纪艺术",
+      "sentenceDe": "mittelalterliche Kunst",
+      "sentenceZh": "中世纪艺术",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p4",
+      "german": "mittelalterlich",
+      "zh": "中年的",
+      "sentenceDe": "mittelalterlich",
+      "sentenceZh": "中年的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p5",
+      "german": "mittelalterliche Gäste",
+      "zh": "中年的客人",
+      "sentenceDe": "mittelalterliche Gäste",
+      "sentenceZh": "中年的客人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p6",
+      "german": "Genauer Tagesablauf siehe Dateianhang.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Genauer Tagesablauf siehe Dateianhang.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p7",
+      "german": "Wie sieht der genauer Tagesablauf aus?",
+      "zh": "准确的日程是怎样安排的呢？",
+      "sentenceDe": "Wie sieht der genauer Tagesablauf aus?",
+      "sentenceZh": "准确的日程是怎样安排的呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p8",
+      "german": "ein geregelter Tagesablauf",
+      "zh": "已经安排好的日程",
+      "sentenceDe": "ein geregelter Tagesablauf",
+      "sentenceZh": "已经安排好的日程",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p9",
+      "german": "Dateianhang (附件) = Datei (资料) + Anhang (附件)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dateianhang (附件) = Datei (资料) + Anhang (附件)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p10",
+      "german": "Obwohl Sie an diesem Tag also früh aufstehen müssen, sind Sie hoffentlich alle dabei und bringen gute Laune mit!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Obwohl Sie an diesem Tag also früh aufstehen müssen, sind Sie hoffentlich alle dabei und bringen gute Laune mit!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p11",
+      "german": "schlechte Laune",
+      "zh": "心情不好",
+      "sentenceDe": "schlechte Laune",
+      "sentenceZh": "心情不好",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p12",
+      "german": "Ich habe heute schlechte Laune.",
+      "zh": "我今天心情很糟糕。",
+      "sentenceDe": "Ich habe heute schlechte Laune.",
+      "sentenceZh": "我今天心情很糟糕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p13",
+      "german": "jm die Laune verderben",
+      "zh": "毁了某人的好心情",
+      "sentenceDe": "jm die Laune verderben",
+      "sentenceZh": "毁了某人的好心情",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p14",
+      "german": "obwohl",
+      "zh": "即使，虽然 (引导让步状语从句)",
+      "sentenceDe": "obwohl",
+      "sentenceZh": "即使，虽然 (引导让步状语从句)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p15",
+      "german": "Rückmeldungen bitte bis spätestens 18. Mai bei Annette Lauscher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Rückmeldungen bitte bis spätestens 18. Mai bei Annette Lauscher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p16",
+      "german": "Frau Estermeier hält eine Rede in der Firma.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frau Estermeier hält eine Rede in der Firma.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p17",
+      "german": "eine Rede halten",
+      "zh": "发表讲话",
+      "sentenceDe": "eine Rede halten",
+      "sentenceZh": "发表讲话",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p18",
+      "german": "Dürfte ich … Bitte schön … Dürfte ich einen kurzen Moment um Ihre Aufmerksamkeit bitten? Ich möchte nur kurz ein paar Worte sagen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dürfte ich … Bitte schön … Dürfte ich einen kurzen Moment um Ihre Aufmerksamkeit bitten? Ich möchte nur kurz ein paar Worte sagen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p19",
+      "german": "Bitte schön.",
+      "zh": "安静一下；请看这里",
+      "sentenceDe": "Bitte schön.",
+      "sentenceZh": "安静一下；请看这里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p20",
+      "german": "einen kurzen Moment (很短的时间)",
+      "zh": "一会儿",
+      "sentenceDe": "einen kurzen Moment (很短的时间)",
+      "sentenceZh": "一会儿",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p21",
+      "german": "Ich freue mich, dass wir fast komplett sind.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich freue mich, dass wir fast komplett sind.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p22",
+      "german": "fast (副词)",
+      "zh": "几乎，差一点",
+      "sentenceDe": "fast (副词)",
+      "sentenceZh": "几乎，差一点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p23",
+      "german": "komplett",
+      "zh": "完整的，齐全的",
+      "sentenceDe": "komplett",
+      "sentenceZh": "完整的，齐全的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p24",
+      "german": "Eine Sache möchte ich gerne noch bekannt geben - für alle, die es noch nicht wissen: Frau Obermann begeht in diesem Jahr ihr 25 - jähriges Betriebsjubiläum bei uns.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Eine Sache möchte ich gerne noch bekannt geben - für alle, die es noch nicht wissen: Frau Obermann begeht in diesem Jahr ihr 25 - jähriges Betriebsjubiläum bei uns.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p25",
+      "german": "etwas bekannt geben",
+      "zh": "公布某事，把某件事情告诉所有人",
+      "sentenceDe": "etwas bekannt geben",
+      "sentenceZh": "公布某事，把某件事情告诉所有人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p26",
+      "german": "Ich darf Ihnen sehr herzlich zu diesem Ereignis gratulieren - und als Leiterin der Abteilung Buchhaltung spreche ich natürlich auch im Namen aller Mitarbeiter.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich darf Ihnen sehr herzlich zu diesem Ereignis gratulieren - und als Leiterin der Abteilung Buchhaltung spreche ich natürlich auch im Namen aller Mitarbeiter.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p27",
+      "german": "Psst! Nicht so laut! Sie kann uns doch hören! Erst gestern in der Kantine beim Essen. Sie wollte nicht, dass es gleich alle erfahren. Erzähle es bitte erst mal nicht weiter. Aber toll, nicht?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Psst! Nicht so laut! Sie kann uns doch hören! Erst gestern in der Kantine beim Essen. Sie wollte nicht, dass es gleich alle erfahren. Erzähle es bitte erst mal nicht weiter. Aber toll, nicht?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p28",
+      "german": "Psst!",
+      "zh": "嘘！",
+      "sentenceDe": "Psst!",
+      "sentenceZh": "嘘！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p29",
+      "german": "Erzähle es bitte erst mal nicht weiter.",
+      "zh": "不要跟别人说。",
+      "sentenceDe": "Erzähle es bitte erst mal nicht weiter.",
+      "sentenceZh": "不要跟别人说。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p30",
+      "german": "Ja, nicht? Er hatte immer schon so viel Pech, aber so etwas … Seine Frau war schon immer oft krank, aber so eine schlimme Krankheit …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, nicht? Er hatte immer schon so viel Pech, aber so etwas … Seine Frau war schon immer oft krank, aber so eine schlimme Krankheit …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p31",
+      "german": "Ich habe Pech.",
+      "zh": "我倒霉了。",
+      "sentenceDe": "Ich habe Pech.",
+      "sentenceZh": "我倒霉了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p32",
+      "german": "Obwohl Sie and diesem Tag also früh aufstehen müssen, sind Sie hoffentlich alle dabei und bringen gute Laune mit!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Obwohl Sie and diesem Tag also früh aufstehen müssen, sind Sie hoffentlich alle dabei und bringen gute Laune mit!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p33",
+      "german": "Sie müssen an diesem Tag früh aufstehen.",
+      "zh": "当天你们必须早起。",
+      "sentenceDe": "Sie müssen an diesem Tag früh aufstehen.",
+      "sentenceZh": "当天你们必须早起。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p34",
+      "german": "Sind sind hoffentlich alle dabei und bringen gute Laune mit!",
+      "zh": "希望你们全体到场并且带着好心情。",
+      "sentenceDe": "Sind sind hoffentlich alle dabei und bringen gute Laune mit!",
+      "sentenceZh": "希望你们全体到场并且带着好心情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p35",
+      "german": "obwohl",
+      "zh": "引导让步状语从句时，通常置于句首。",
+      "sentenceDe": "obwohl",
+      "sentenceZh": "引导让步状语从句时，通常置于句首。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p36",
+      "german": "Von Zürich habe ich noch nichts gesehen, obwohl ich seit drei Wochen hier bin.",
+      "zh": "虽然我在这儿快三个礼拜了，我一点儿也不了解苏黎世。",
+      "sentenceDe": "Von Zürich habe ich noch nichts gesehen, obwohl ich seit drei Wochen hier bin.",
+      "sentenceZh": "虽然我在这儿快三个礼拜了，我一点儿也不了解苏黎世。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-5-p37",
+      "german": "Obwohl er Medizin studiere, wolle er lieber Dichter werden.",
+      "zh": "虽然他是医学生，他更希望成为诗人。",
+      "sentenceDe": "Obwohl er Medizin studiere, wolle er lieber Dichter werden.",
+      "sentenceZh": "虽然他是医学生，他更希望成为诗人。",
+      "pos": "phrase"
+    }
+  ]
+}

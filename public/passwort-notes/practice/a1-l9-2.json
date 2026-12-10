@@ -1,0 +1,630 @@
+{
+  "lessonId": "a1-l9-2",
+  "unitId": "pd-a1-l9-2",
+  "items": [
+    {
+      "id": "pd-a1-l9-2-v1",
+      "german": "der Wanderarbeiter",
+      "zh": "民工",
+      "sentenceDe": "der Wanderarbeiter",
+      "sentenceZh": "民工",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v2",
+      "german": "der Polizist",
+      "zh": "警察",
+      "sentenceDe": "der Polizist",
+      "sentenceZh": "警察",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v3",
+      "german": "der Chauffeur",
+      "zh": "(汽车) 司机",
+      "sentenceDe": "der Chauffeur",
+      "sentenceZh": "(汽车) 司机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v4",
+      "german": "der Programmierer",
+      "zh": "程序员",
+      "sentenceDe": "der Programmierer",
+      "sentenceZh": "程序员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v5",
+      "german": "das Programm",
+      "zh": "程序",
+      "sentenceDe": "das Programm",
+      "sentenceZh": "程序",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v6",
+      "german": "die Diskussion",
+      "zh": "讨论",
+      "sentenceDe": "die Diskussion",
+      "sentenceZh": "讨论",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v7",
+      "german": "die Miete",
+      "zh": "租金，房租",
+      "sentenceDe": "die Miete",
+      "sentenceZh": "租金，房租",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v8",
+      "german": "das Angebot",
+      "zh": "供应",
+      "sentenceDe": "das Angebot",
+      "sentenceZh": "供应",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v9",
+      "german": "die Nachfrage",
+      "zh": "需求",
+      "sentenceDe": "die Nachfrage",
+      "sentenceZh": "需求",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v10",
+      "german": "das Landleben",
+      "zh": "乡村生活",
+      "sentenceDe": "das Landleben",
+      "sentenceZh": "乡村生活",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v11",
+      "german": "der Vergleich",
+      "zh": "比较，对比",
+      "sentenceDe": "der Vergleich",
+      "sentenceZh": "比较，对比",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v12",
+      "german": "das Stadtleben",
+      "zh": "城市生活",
+      "sentenceDe": "das Stadtleben",
+      "sentenceZh": "城市生活",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v13",
+      "german": "das Wohnen",
+      "zh": "居住，住宿",
+      "sentenceDe": "das Wohnen",
+      "sentenceZh": "居住，住宿",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-v14",
+      "german": "die Meinung",
+      "zh": "意见，想法",
+      "sentenceDe": "die Meinung",
+      "sentenceZh": "意见，想法",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-2-p1",
+      "german": "wandern",
+      "zh": "徒步旅行 Er geht am Wochenende gern wandern. 他很喜欢在周末出去徒步旅行。",
+      "sentenceDe": "wandern",
+      "sentenceZh": "徒步旅行 Er geht am Wochenende gern wandern. 他很喜欢在周末出去徒步旅行。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p2",
+      "german": "er wandert, ist gewandert",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er wandert, ist gewandert",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p3",
+      "german": "wandern",
+      "zh": "迁徙 (从一个地方跑到另一个地方)",
+      "sentenceDe": "wandern",
+      "sentenceZh": "迁徙 (从一个地方跑到另一个地方)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p4",
+      "german": "Polizei (集合概念)",
+      "zh": "警察，Polizist (单个/具体) 警察",
+      "sentenceDe": "Polizei (集合概念)",
+      "sentenceZh": "警察，Polizist (单个/具体) 警察",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p5",
+      "german": "Chauffeur (专门为某人开车的司机)",
+      "zh": "私家车司机等。",
+      "sentenceDe": "Chauffeur (专门为某人开车的司机)",
+      "sentenceZh": "私家车司机等。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p6",
+      "german": "Fahrer",
+      "zh": "> 出租车司机： Taxifahrer",
+      "sentenceDe": "Fahrer",
+      "sentenceZh": "> 出租车司机： Taxifahrer",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p7",
+      "german": "programmieren",
+      "zh": "编程",
+      "sentenceDe": "programmieren",
+      "sentenceZh": "编程",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p8",
+      "german": "gegen",
+      "zh": "反对 Haben Sie gute Argumente gegen das Leben in der Stadt? 您有没有反对城市生活的好论据？",
+      "sentenceDe": "gegen",
+      "sentenceZh": "反对 Haben Sie gute Argumente gegen das Leben in der Stadt? 您有没有反对城市生活的好论据？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p9",
+      "german": "Haben Sie gute Argumente für das Leben in der Stadt?",
+      "zh": "您有没有支持城市生活的好论据？",
+      "sentenceDe": "Haben Sie gute Argumente für das Leben in der Stadt?",
+      "sentenceZh": "您有没有支持城市生活的好论据？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p10",
+      "german": "südlich von",
+      "zh": "在...以南 Kilchberg ist ein Ort ungefähr 38 Kilometer südlich von Basel. Kilchberg 是一个位于巴塞尔以南约38公里的地方。",
+      "sentenceDe": "südlich von",
+      "sentenceZh": "在...以南 Kilchberg ist ein Ort ungefähr 38 Kilometer südlich von Basel. Kilchberg 是一个位于巴塞尔以南约38公里的地方。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p11",
+      "german": "38 Kilometer südlich von Basel",
+      "zh": "不指： 巴塞尔南部； 而是： 巴塞尔以南38公里",
+      "sentenceDe": "38 Kilometer südlich von Basel",
+      "sentenceZh": "不指： 巴塞尔南部； 而是： 巴塞尔以南38公里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p12",
+      "german": "die meisen",
+      "zh": "大多数的 Die meisten Kilchberger arbeiten in Basel. 大多数 Kilchberg 人都在巴塞尔工作。",
+      "sentenceDe": "die meisen",
+      "sentenceZh": "大多数的 Die meisten Kilchberger arbeiten in Basel. 大多数 Kilchberg 人都在巴塞尔工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p13",
+      "german": "die meisten Studenten",
+      "zh": "大多数学生",
+      "sentenceDe": "die meisten Studenten",
+      "sentenceZh": "大多数学生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p14",
+      "german": "die meisten Länder",
+      "zh": "大多数国家",
+      "sentenceDe": "die meisten Länder",
+      "sentenceZh": "大多数国家",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p15",
+      "german": "diskutieren",
+      "zh": "讨论",
+      "sentenceDe": "diskutieren",
+      "sentenceZh": "讨论",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p16",
+      "german": "eine Diskussion über A",
+      "zh": "关于...的讨论",
+      "sentenceDe": "eine Diskussion über A",
+      "sentenceZh": "关于...的讨论",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p17",
+      "german": "als (比较)",
+      "zh": "比 Ist Basel denn schöner als Kilchweg? 那么巴塞尔是不是比 Kilchweg 漂亮呢？",
+      "sentenceDe": "als (比较)",
+      "sentenceZh": "比 Ist Basel denn schöner als Kilchweg? 那么巴塞尔是不是比 Kilchweg 漂亮呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p18",
+      "german": "als",
+      "zh": "作为 Er arbeitet als Elektriker. 他是一名电工。",
+      "sentenceDe": "als",
+      "sentenceZh": "作为 Er arbeitet als Elektriker. 他是一名电工。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p19",
+      "german": "schöner (比较级) = schön + er",
+      "zh": "（笔记短语）",
+      "sentenceDe": "schöner (比较级) = schön + er",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p20",
+      "german": "als = than",
+      "zh": "表示比较",
+      "sentenceDe": "als = than",
+      "sentenceZh": "表示比较",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p21",
+      "german": "los sein",
+      "zh": "发生...事情 Hier ist immer viel los. 这里总是有很多事情。",
+      "sentenceDe": "los sein",
+      "sentenceZh": "发生...事情 Hier ist immer viel los. 这里总是有很多事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p22",
+      "german": "Was ist denn los?",
+      "zh": "究竟发生了什么事情？",
+      "sentenceDe": "Was ist denn los?",
+      "sentenceZh": "究竟发生了什么事情？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p23",
+      "german": "Der Supermarkt hat ein großes Angebot.",
+      "zh": "这家超市供应非常的全面。",
+      "sentenceDe": "Der Supermarkt hat ein großes Angebot.",
+      "sentenceZh": "这家超市供应非常的全面。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p24",
+      "german": "einfach adj.",
+      "zh": "容易，简单； adv. 简直，干脆 Das Leben in den Bergen ist einfach schön. 在山里的生活简直太美好了。",
+      "sentenceDe": "einfach adj.",
+      "sentenceZh": "容易，简单； adv. 简直，干脆 Das Leben in den Bergen ist einfach schön. 在山里的生活简直太美好了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p25",
+      "german": "Kommen Sie einfach mal zu mir!",
+      "zh": "你就干脆来我们这一趟吧！",
+      "sentenceDe": "Kommen Sie einfach mal zu mir!",
+      "sentenceZh": "你就干脆来我们这一趟吧！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p26",
+      "german": "Das Landleben ist das Leben auf dem Land. Landleben",
+      "zh": "是在农村的生活。",
+      "sentenceDe": "Das Landleben ist das Leben auf dem Land. Landleben",
+      "sentenceZh": "是在农村的生活。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p27",
+      "german": "einen Vergleich machen",
+      "zh": "对比",
+      "sentenceDe": "einen Vergleich machen",
+      "sentenceZh": "对比",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p28",
+      "german": "Das Stadtleben ist das Leben in der Stadt. Stadtleben",
+      "zh": "是指城里的生活。",
+      "sentenceDe": "Das Stadtleben ist das Leben in der Stadt. Stadtleben",
+      "sentenceZh": "是指城里的生活。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p29",
+      "german": "denken",
+      "zh": "想，料想 Was denken Sie, wer sagt was? 您怎么想，谁说了什么呢？",
+      "sentenceDe": "denken",
+      "sentenceZh": "想，料想 Was denken Sie, wer sagt was? 您怎么想，谁说了什么呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p30",
+      "german": "denken = think",
+      "zh": "（笔记短语）",
+      "sentenceDe": "denken = think",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p31",
+      "german": "Meinung = Opinion",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Meinung = Opinion",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p32",
+      "german": "meinen",
+      "zh": "认为，觉得",
+      "sentenceDe": "meinen",
+      "sentenceZh": "认为，觉得",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p33",
+      "german": "Ich denke/meine, Deutsch ist schwer.",
+      "zh": "我觉得德语很难。",
+      "sentenceDe": "Ich denke/meine, Deutsch ist schwer.",
+      "sentenceZh": "我觉得德语很难。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p34",
+      "german": "Ich denke/meine",
+      "zh": "+ 从句",
+      "sentenceDe": "Ich denke/meine",
+      "sentenceZh": "+ 从句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p35",
+      "german": "meiner Meinung nach",
+      "zh": "根据我的观点， nach + 第三格： 此处放在 Meinung 后面。 Meiner Meinung nach ist Deutsch nicht schwer. 根据我的观点，德语不怎么难。",
+      "sentenceDe": "meiner Meinung nach",
+      "sentenceZh": "根据我的观点， nach + 第三格： 此处放在 Meinung 后面。 Meiner Meinung nach ist Deutsch nicht schwer. 根据我的观点，德语不怎么难。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p36",
+      "german": "unfreundlich",
+      "zh": "不友好的 Einige Verkäufer sind unfreundlich. 有些营业员不是非常的友好。",
+      "sentenceDe": "unfreundlich",
+      "sentenceZh": "不友好的 Einige Verkäufer sind unfreundlich. 有些营业员不是非常的友好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p37",
+      "german": "un (否定前缀) + freundlich = unfreundlich",
+      "zh": "不友好的",
+      "sentenceDe": "un (否定前缀) + freundlich = unfreundlich",
+      "sentenceZh": "不友好的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p38",
+      "german": "sauber",
+      "zh": "干净的， 整洁的 Ich finde es dort sehr sauber. 我觉得那儿非常的干净。",
+      "sentenceDe": "sauber",
+      "sentenceZh": "干净的， 整洁的 Ich finde es dort sehr sauber. 我觉得那儿非常的干净。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p39",
+      "german": "Die Luft in einer großen Stadt ist schmutzig.",
+      "zh": "大城市里的空气污染很严重， 非常的肮脏。",
+      "sentenceDe": "Die Luft in einer großen Stadt ist schmutzig.",
+      "sentenceZh": "大城市里的空气污染很严重， 非常的肮脏。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p40",
+      "german": "unzufrieden",
+      "zh": "不满意的 In einer Kleinstadt bist du sicher unzufrieden. 在一座小城市你肯定不会感到满意的。",
+      "sentenceDe": "unzufrieden",
+      "sentenceZh": "不满意的 In einer Kleinstadt bist du sicher unzufrieden. 在一座小城市你肯定不会感到满意的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p41",
+      "german": "zufrieden",
+      "zh": "反义词",
+      "sentenceDe": "zufrieden",
+      "sentenceZh": "反义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p42",
+      "german": "mit etwas zufrieden sein",
+      "zh": "对...感到满意",
+      "sentenceDe": "mit etwas zufrieden sein",
+      "sentenceZh": "对...感到满意",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p43",
+      "german": "mit etwas unzufrieden sein",
+      "zh": "对...感到不满意",
+      "sentenceDe": "mit etwas unzufrieden sein",
+      "sentenceZh": "对...感到不满意",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p44",
+      "german": "Das Leben auf dem Land ist billiger als das Stadtleben.",
+      "zh": "农村生活要比城市生活来的便宜。",
+      "sentenceDe": "Das Leben auf dem Land ist billiger als das Stadtleben.",
+      "sentenceZh": "农村生活要比城市生活来的便宜。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p45",
+      "german": "billiger als...",
+      "zh": "比...便宜",
+      "sentenceDe": "billiger als...",
+      "sentenceZh": "比...便宜",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p46",
+      "german": "Das Leben in Basel ist interessanter als das Landleben.",
+      "zh": "巴塞尔的生活要比农村生活来的有趣。",
+      "sentenceDe": "Das Leben in Basel ist interessanter als das Landleben.",
+      "sentenceZh": "巴塞尔的生活要比农村生活来的有趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p47",
+      "german": "interessanter als...",
+      "zh": "比...有趣",
+      "sentenceDe": "interessanter als...",
+      "sentenceZh": "比...有趣",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p48",
+      "german": "Auf dem Land ist es viel ruhiger als in der Stadt.",
+      "zh": "在农村要比在城市安静的多。",
+      "sentenceDe": "Auf dem Land ist es viel ruhiger als in der Stadt.",
+      "sentenceZh": "在农村要比在城市安静的多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p49",
+      "german": "ruhiger als...",
+      "zh": "比...安静",
+      "sentenceDe": "ruhiger als...",
+      "sentenceZh": "比...安静",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p50",
+      "german": "Ich laufe schneller als Markus.",
+      "zh": "我比 Markus 跑得快。",
+      "sentenceDe": "Ich laufe schneller als Markus.",
+      "sentenceZh": "我比 Markus 跑得快。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p51",
+      "german": "schnell",
+      "zh": "是副词， 比较级也是在词尾加 er。",
+      "sentenceDe": "schnell",
+      "sentenceZh": "是副词， 比较级也是在词尾加 er。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p52",
+      "german": "Ich laufe viel schneller als Markus.",
+      "zh": "我比 Markus 跑得快得多。",
+      "sentenceDe": "Ich laufe viel schneller als Markus.",
+      "sentenceZh": "我比 Markus 跑得快得多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p53",
+      "german": "viel = much (加强程度)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "viel = much (加强程度)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p54",
+      "german": "Ich laufe etwas schneller als Markus.",
+      "zh": "我比 Markus 跑得快一些。",
+      "sentenceDe": "Ich laufe etwas schneller als Markus.",
+      "sentenceZh": "我比 Markus 跑得快一些。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p55",
+      "german": "Ich laufe ein bisschen schneller als Markus.",
+      "zh": "我比 Markus 跑得快一点儿。",
+      "sentenceDe": "Ich laufe ein bisschen schneller als Markus.",
+      "sentenceZh": "我比 Markus 跑得快一点儿。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p56",
+      "german": "Markus läuft schnell. Aber ich laufe noch schneller. Markus",
+      "zh": "跑得是快，但是我跑得还要快。",
+      "sentenceDe": "Markus läuft schnell. Aber ich laufe noch schneller. Markus",
+      "sentenceZh": "跑得是快，但是我跑得还要快。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p57",
+      "german": "Die Leute in Basel schlafen länger als die Pendler.",
+      "zh": "在巴塞尔的人们睡得比那些生活在别的城市的人要久。",
+      "sentenceDe": "Die Leute in Basel schlafen länger als die Pendler.",
+      "sentenceZh": "在巴塞尔的人们睡得比那些生活在别的城市的人要久。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p58",
+      "german": "Das Kulturangebot in der Stadt is größer als auf dem Land.",
+      "zh": "城市里的文化活动选择要比农村的来的大。",
+      "sentenceDe": "Das Kulturangebot in der Stadt is größer als auf dem Land.",
+      "sentenceZh": "城市里的文化活动选择要比农村的来的大。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p59",
+      "german": "Auf dem Land lebt man gesünder.",
+      "zh": "在农村人们生活的更健康。",
+      "sentenceDe": "Auf dem Land lebt man gesünder.",
+      "sentenceZh": "在农村人们生活的更健康。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p60",
+      "german": "Adj.",
+      "zh": "+ 变音 er, 其中 gesund 这个单词是一个例外。",
+      "sentenceDe": "Adj.",
+      "sentenceZh": "+ 变音 er, 其中 gesund 这个单词是一个例外。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p61",
+      "german": "In Basel ist alles teurer als in Kilchberg.",
+      "zh": "巴塞尔的所有东西都比 Kilchberg 贵。",
+      "sentenceDe": "In Basel ist alles teurer als in Kilchberg.",
+      "sentenceZh": "巴塞尔的所有东西都比 Kilchberg 贵。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p62",
+      "german": "Die Mieten in Basel sind viel höher als hier.",
+      "zh": "巴塞尔的房租要比这儿的房租高得多。",
+      "sentenceDe": "Die Mieten in Basel sind viel höher als hier.",
+      "sentenceZh": "巴塞尔的房租要比这儿的房租高得多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p63",
+      "german": "Das Kleid ist dunkler als der Rock.",
+      "zh": "这条连衣裙比那条半身裙颜色要深。",
+      "sentenceDe": "Das Kleid ist dunkler als der Rock.",
+      "sentenceZh": "这条连衣裙比那条半身裙颜色要深。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-2-p64",
+      "german": "lieber",
+      "zh": "(更喜欢/宁愿)",
+      "sentenceDe": "lieber",
+      "sentenceZh": "(更喜欢/宁愿)",
+      "pos": "phrase"
+    }
+  ]
+}

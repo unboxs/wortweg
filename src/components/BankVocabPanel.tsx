@@ -1,0 +1,1221 @@
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react'
+import { useNavigate } from 'react-router-dom'
+import { BookA, Check, Library, PlusCircle, Volume2, X } from 'lucide-react'
+import { Modal } from './ui'
+import { useWordBank } from '../hooks/useWordBank'
+import type { BankCategory } from '../types'
+import BankCategoryGroups from './BankCategoryGroups'
+import { useSpeech } from '../hooks/useSpeech'
+import { useStore, type NewEntrySeed } from '../store'
+import { transcribed } from '../lib/exercises'
+import { gradeCloze, gradeMatch, makeMatchRound, type MatchRound } from '../lib/practice-games'
+import {
+  bankLearnedKey,
+  countLearnedInCategory,
+  loadBankLearned,
+  markBankLearned,
+  saveBankLearned,
+  unmarkBankLearned,
+  type BankLearnedKey,
+} from '../lib/bank-learned'
+import {
+  type BankMatchStep,
+  type BankRoundStep,
+  type BankWordRef,
+} from '../lib/bank-vocab-round'
+import {
+  addBankTestFailed,
+  clearTestFailedForWords,
+  keysToMarkLearnedOnCorrect,
+  loadBankTestFailed,
+  splitMatchWords,
+} from '../lib/bank-test-unknown'
+import {
+  buildTestStepsForWords,
+  mergeLearnMarks,
+  nextPhaseAfterLearnMarks,
+  partitionAfterFilters,
+  phaseChip,
+  shuffledFilterQueue,
+  startLearnSession,
+  weakQueueFromMarks,
+  type LearnPhase,
+} from '../lib/bank-vocab-learn'
+import { primeMobileTtsAudio, unlockMobileSpeech } from '../lib/tts'
+import {
+  classifyDrillKey,
+  isTextInputTarget,
+  judgeTypedEnter,
+  shouldAutofocusDrillInput,
+  typedAnswerMatches,
+} from '../lib/drill-shortcuts'
+
+type View = 'home' | 'learn' | 'test' | 'learned'
+
+/**
+ * 学习模式 · 背单词：正序 → 乱序 → 不会的正序 → 不会的乱序 → 轮番测试（补词/连线/翻译/默写）。
+ * 四轮学习结束不写「已学过」；只有测试答对才写入。测试不会会从已学过删除，并持久化失败记录。
+ */
+export default function BankVocabPanel() {
+  const nav = useNavigate()
+  const createList = useStore((s) => s.createList)
+  const recordStudy = useStore((s) => s.recordStudy)
+  const { speak } = useSpeech()
+  const { categories: BANK, status: bankStatus, error: bankError } = useWordBank()
+  const [learned, setLearned] = useState<Set<BankLearnedKey>>(() => loadBankLearned())
+  const [view, setView] = useState<View>('home')
+  const [selectedCat, setSelectedCat] = useState<BankCategory | null>(null)
+
+  // Session batch
+  const [sessionWords, setSessionWords] = useState<BankWordRef[]>([])
+  const [categoryName, setCategoryName] = useState('')
+  const [phase, setPhase] = useState<LearnPhase>('learn1')
+  const [queue, setQueue] = useState<BankWordRef[]>([])
+  const [cardIdx, setCardIdx] = useState(0)
+  const [learn1Marks, setLearn1Marks] = useState<Map<BankLearnedKey, boolean>>(() => new Map())
+  const [learn2Marks, setLearn2Marks] = useState<Map<BankLearnedKey, boolean>>(() => new Map())
+  const [filter1Marks, setFilter1Marks] = useState<Map<BankLearnedKey, boolean>>(() => new Map())
+  const [filter2Marks, setFilter2Marks] = useState<Map<BankLearnedKey, boolean>>(() => new Map())
+  const [knownWords, setKnownWords] = useState<BankWordRef[]>([])
+  const [unknownWords, setUnknownWords] = useState<BankWordRef[]>([])
+  const [learn2QueueCache, setLearn2QueueCache] = useState<BankWordRef[]>([])
+
+  // Test phase
+  const [testSteps, setTestSteps] = useState<BankRoundStep[]>([])
+  const [stepIdx, setStepIdx] = useState(0)
+  const [roundCorrect, setRoundCorrect] = useState(0)
+  const [roundNewLearned, setRoundNewLearned] = useState<BankLearnedKey[]>([])
+  const [finished, setFinished] = useState(false)
+  const [pickedLearned, setPickedLearned] = useState<Set<BankLearnedKey>>(() => new Set())
+  const [confirmClearLearned, setConfirmClearLearned] = useState(false)
+
+  /** COM-34 / t180: test-failed keys, hydrated from localStorage so refresh cannot write them back as 学过. */
+  const testFailedRef = useRef<Set<BankLearnedKey>>(loadBankTestFailed())
+
+  const refreshLearned = () => setLearned(loadBankLearned())
+
+  const resetSessionFlags = () => {
+    setCardIdx(0)
+    setLearn1Marks(new Map())
+    setLearn2Marks(new Map())
+    setFilter1Marks(new Map())
+    setFilter2Marks(new Map())
+    setKnownWords([])
+    setUnknownWords([])
+    setTestSteps([])
+    setStepIdx(0)
+    setRoundCorrect(0)
+    setRoundNewLearned([])
+    setFinished(false)
+  }
+
+  const startSession = (cat: BankCategory) => {
+    const next = startLearnSession(cat, loadBankLearned())
+    if (!next) return
+    setSelectedCat(cat)
+    setSessionWords(next.words)
+    setCategoryName(next.categoryName)
+    setLearn2QueueCache(next.learn2Queue)
+    resetSessionFlags()
+    setPhase('learn1')
+    setQueue(next.learn1Queue)
+    setView('learn')
+  }
+
+  const play = (text: string, rate?: number) => {
+    unlockMobileSpeech()
+    primeMobileTtsAudio()
+    void speak(text, rate)
+  }
+
+  const markAndAdvance = (known: boolean) => {
+    const word = queue[cardIdx]
+    if (!word) return
+
+    const bump = (
+      setter: typeof setLearn1Marks,
+      current: Map<BankLearnedKey, boolean>,
+    ): Map<BankLearnedKey, boolean> => {
+      const n = new Map(current)
+      n.set(word.key, known)
+      setter(n)
+      return n
+    }
+
+    let nextLearn1 = learn1Marks
+    let nextLearn2 = learn2Marks
+    let nextF1 = filter1Marks
+    let nextF2 = filter2Marks
+
+    if (phase === 'learn1') nextLearn1 = bump(setLearn1Marks, learn1Marks)
+    else if (phase === 'learn2') nextLearn2 = bump(setLearn2Marks, learn2Marks)
+    else if (phase === 'filter1') nextF1 = bump(setFilter1Marks, filter1Marks)
+    else if (phase === 'filter2') nextF2 = bump(setFilter2Marks, filter2Marks)
+
+    if (cardIdx + 1 < queue.length) {
+      setCardIdx((i) => i + 1)
+      return
+    }
+
+    if (phase === 'learn1') {
+      setPhase('learn2')
+      setQueue(learn2QueueCache)
+      setCardIdx(0)
+      return
+    }
+
+    if (phase === 'learn2') {
+      const merged = mergeLearnMarks(nextLearn1, nextLearn2, sessionWords.map((w) => w.key))
+      const weak = weakQueueFromMarks(sessionWords, merged)
+      const next = nextPhaseAfterLearnMarks('learn2', weak)
+      if (next === 'test') {
+        beginTestsAfterLearning(merged, new Map(), new Map())
+        return
+      }
+      setPhase('filter1')
+      setQueue(weak)
+      setCardIdx(0)
+      return
+    }
+
+    if (phase === 'filter1') {
+      const merged = mergeLearnMarks(nextLearn1, nextLearn2, sessionWords.map((w) => w.key))
+      const originallyWeak = sessionWords.filter((w) => merged.get(w.key) !== true)
+      const stillWeak = weakQueueFromMarks(originallyWeak, nextF1)
+      const next = nextPhaseAfterLearnMarks('filter1', stillWeak)
+      if (next === 'test') {
+        beginTestsAfterLearning(merged, nextF1, new Map())
+        return
+      }
+      setPhase('filter2')
+      setQueue(shuffledFilterQueue(stillWeak))
+      setCardIdx(0)
+      return
+    }
+
+    if (phase === 'filter2') {
+      const merged = mergeLearnMarks(nextLearn1, nextLearn2, sessionWords.map((w) => w.key))
+      beginTestsAfterLearning(merged, nextF1, nextF2)
+    }
+  }
+
+  /**
+   * t180: after the four learning passes, go straight into rotating tests for the
+   * whole session batch. Do NOT write 学过 here. Clear persisted test-failed for
+   * this batch so a fresh learning cycle can earn 学过 again in the upcoming tests.
+   */
+  const beginTestsAfterLearning = (
+    learnMarks: Map<BankLearnedKey, boolean>,
+    f1: Map<BankLearnedKey, boolean>,
+    f2: Map<BankLearnedKey, boolean>,
+  ) => {
+    const { known, unknown } = partitionAfterFilters(sessionWords, learnMarks, f1, f2)
+    setKnownWords(known)
+    setUnknownWords(unknown)
+    const cleared = clearTestFailedForWords(sessionWords)
+    testFailedRef.current = cleared
+    const pool = sessionWords
+    if (pool.length === 0) return
+    const steps = buildTestStepsForWords(pool)
+    if (steps.length === 0) return
+    setTestSteps(steps)
+    setStepIdx(0)
+    setRoundCorrect(0)
+    setRoundNewLearned([])
+    setFinished(false)
+    setPhase('test')
+    setView('test')
+  }
+
+  const onStepCorrect = (step: BankRoundStep) => {
+    recordStudy(1)
+    setRoundCorrect((n) => n + 1)
+    const keys = keysToMarkLearnedOnCorrect(step, testFailedRef.current)
+    if (keys.length) {
+      const before = loadBankLearned()
+      const fresh = keys.filter((k) => !before.has(k))
+      const next = markBankLearned(keys)
+      setLearned(next)
+      if (fresh.length) setRoundNewLearned((prev) => [...new Set([...prev, ...fresh])])
+    }
+  }
+
+  /** COM-34: 连线整组完成——连错过的按测试不会处理，没连错的标学过。 */
+  const handleMatchComplete = (step: BankMatchStep, mismatchedGermans: string[]) => {
+    recordStudy(1)
+    setRoundCorrect((n) => n + 1)
+    const { clean, mismatched } = splitMatchWords(step, mismatchedGermans)
+    for (const w of mismatched) testFailedRef.current.add(w.key)
+    if (mismatched.length) {
+      addBankTestFailed(mismatched.map((w) => w.key))
+      unmarkBankLearned(mismatched.map((w) => w.key))
+    }
+    const cleanKeys = clean.map((w) => w.key).filter((k) => !testFailedRef.current.has(k))
+    const before = loadBankLearned()
+    const fresh = cleanKeys.filter((k) => !before.has(k))
+    if (cleanKeys.length) markBankLearned(cleanKeys)
+    setLearned(loadBankLearned())
+    const mismatchedKeys = new Set(mismatched.map((w) => w.key))
+    setKnownWords((prev) => prev.filter((k) => !mismatchedKeys.has(k.key)))
+    setUnknownWords((prev) => {
+      const existing = new Set(prev.map((k) => k.key))
+      const toAdd = mismatched.filter((w) => !existing.has(w.key))
+      return toAdd.length ? [...prev, ...toAdd] : prev
+    })
+    setRoundNewLearned((prev) => {
+      const filtered = prev.filter((k) => !mismatchedKeys.has(k))
+      return fresh.length ? [...new Set([...filtered, ...fresh])] : filtered
+    })
+  }
+
+  /**
+   * COM-34: 记为「测试中不会」——移出已保存学过集合，加入本轮失败集，
+   * 从学会了移到还不会，并从本轮新学过列表移除。
+   */
+  const recordTestUnknownBatch = (words: BankWordRef[]) => {
+    if (words.length === 0) return
+    for (const w of words) testFailedRef.current.add(w.key)
+    addBankTestFailed(words.map((w) => w.key))
+    const next = unmarkBankLearned(words.map((w) => w.key))
+    setLearned(next)
+    const keys = new Set(words.map((w) => w.key))
+    setKnownWords((prev) => prev.filter((k) => !keys.has(k.key)))
+    setUnknownWords((prev) => {
+      const existing = new Set(prev.map((k) => k.key))
+      const toAdd = words.filter((w) => !existing.has(w.key))
+      return toAdd.length ? [...prev, ...toAdd] : prev
+    })
+    setRoundNewLearned((prev) => prev.filter((k) => !keys.has(k)))
+  }
+
+  const advanceTest = () => {
+    if (stepIdx + 1 >= testSteps.length) {
+      setFinished(true)
+      refreshLearned()
+      return
+    }
+    setStepIdx((i) => i + 1)
+  }
+
+  /**
+   * 测试里点「这个不会，记录」：本轮 学会 → 不会；不标学过，并写入持久化失败集。
+   */
+  const recordTestDontKnow = (step: BankRoundStep) => {
+    if (step.kind === 'match') return
+    recordTestUnknownBatch([step.word])
+  }
+
+  const learnedEntries = useMemo(() => {
+    const out: BankWordRef[] = []
+    for (const cat of BANK) {
+      for (const e of cat.entries) {
+        const key = bankLearnedKey(cat.id, e.german)
+        if (learned.has(key)) {
+          out.push({
+            key,
+            categoryId: cat.id,
+            german: e.german,
+            zh: e.zh,
+            example: e.example,
+          })
+        }
+      }
+    }
+    return out
+  }, [learned])
+
+  const addPickedToHeadlist = () => {
+    const seeds: NewEntrySeed[] = learnedEntries
+      .filter((w) => pickedLearned.has(w.key))
+      .map((w) => ({
+        german: w.german,
+        zh: w.zh,
+        example: w.example,
+        tags: [w.categoryId, 'bank-learned'],
+      }))
+    if (!seeds.length) return
+    const id = createList(`Headlist · 已学词库 · ${new Date().toLocaleDateString('zh-CN')}`, seeds)
+    setPickedLearned(new Set())
+    nav(`/write/${id}`)
+  }
+
+  const addRoundLearnedToHeadlist = () => {
+    if (roundNewLearned.length === 0) return
+    const byKey = new Map(sessionWords.map((w) => [w.key, w]))
+    const seeds: NewEntrySeed[] = roundNewLearned
+      .map((k) => byKey.get(k))
+      .filter((w): w is BankWordRef => Boolean(w))
+      .map((w) => ({
+        german: w.german,
+        zh: w.zh,
+        example: w.example,
+        tags: [w.categoryId, 'bank-learned'],
+      }))
+    if (!seeds.length) return
+    const id = createList(`Headlist · ${categoryName}`, seeds, selectedCat?.id)
+    nav(`/write/${id}`)
+  }
+
+  if (view === 'learned') {
+    return (
+      <div className="mx-auto w-full max-w-lg space-y-4 px-4 pb-8">
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="text-lg font-extrabold tracking-tight">已学过的单词</h2>
+          <button type="button" className="btn btn-ghost h-9" onClick={() => setView('home')}>
+            返回
+          </button>
+        </div>
+        <p className="text-sm text-zinc-500">勾选后可建成 Headlist 开始抄写冷却。</p>
+        {learnedEntries.length === 0 ? (
+          <div className="card p-5 text-center text-sm text-zinc-500">还没有学过的词。先挑一个分类学一轮吧。</div>
+        ) : (
+          <>
+            <div className="flex gap-2">
+              <button
+                type="button"
+                className="btn btn-ghost flex-1"
+                onClick={() => setPickedLearned(new Set(learnedEntries.map((w) => w.key)))}
+              >
+                全选
+              </button>
+              <button
+                type="button"
+                className="btn btn-ghost flex-1"
+                onClick={() => setConfirmClearLearned(true)}
+              >
+                清空
+              </button>
+            </div>
+            <ul className="space-y-2">
+              {learnedEntries.map((w) => {
+                const on = pickedLearned.has(w.key)
+                return (
+                  <li key={w.key}>
+                    <button
+                      type="button"
+                      className={`card flex w-full items-center gap-3 p-3 text-left ${on ? 'border-[#58cc02]/60 bg-duo-soft' : ''}`}
+                      onClick={() => {
+                        setPickedLearned((prev) => {
+                          const next = new Set(prev)
+                          if (next.has(w.key)) next.delete(w.key)
+                          else next.add(w.key)
+                          return next
+                        })
+                      }}
+                    >
+                      <span
+                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-md border ${
+                          on ? 'border-[#58cc02] bg-[#58cc02] text-white' : 'border-zinc-300'
+                        }`}
+                        aria-hidden
+                      >
+                        {on ? <Check size={14} /> : null}
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block font-semibold" lang="de">
+                          {w.german}
+                        </span>
+                        <span className="block text-sm text-zinc-500">{w.zh}</span>
+                      </span>
+                    </button>
+                  </li>
+                )
+              })}
+            </ul>
+            <button
+              type="button"
+              className="btn btn-gold w-full min-h-12"
+              disabled={pickedLearned.size === 0}
+              onClick={addPickedToHeadlist}
+            >
+              <PlusCircle size={16} /> 将已选 {pickedLearned.size} 词加入 Headlist
+            </button>
+          </>
+        )}
+        <Modal
+          open={confirmClearLearned}
+          title="清空已学过的单词？"
+          onClose={() => setConfirmClearLearned(false)}
+          footer={
+            <>
+              <button
+                type="button"
+                className="btn btn-ghost h-9"
+                onClick={() => setConfirmClearLearned(false)}
+              >
+                取消
+              </button>
+              <button
+                type="button"
+                className="btn btn-danger h-9"
+                onClick={() => {
+                  saveBankLearned([])
+                  setLearned(new Set())
+                  setPickedLearned(new Set())
+                  setConfirmClearLearned(false)
+                }}
+              >
+                确认清空
+              </button>
+            </>
+          }
+        >
+          只会清掉背单词里的「已学过」记录，不会删除 Headlist、课程进度或其他学习数据。
+        </Modal>
+      </div>
+    )
+  }
+
+  if (view === 'learn' && queue[cardIdx]) {
+    const word = queue[cardIdx]
+    return (
+      <div className="mx-auto w-full max-w-lg px-4 pb-8">
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <button
+            type="button"
+            className="btn btn-ghost h-9"
+            onClick={() => {
+              setView('home')
+              setSessionWords([])
+            }}
+          >
+            <X size={15} /> 退出
+          </button>
+          <span className="text-sm font-semibold text-zinc-500">
+            {phaseChip(phase)} · {cardIdx + 1}/{queue.length}
+          </span>
+        </div>
+        <LearnCard
+          key={`${phase}:${cardIdx}:${word.key}`}
+          cardKey={`${phase}:${cardIdx}:${word.key}`}
+          word={word}
+          phaseLabel={phaseChip(phase)}
+          progressLabel={`${cardIdx + 1} / ${queue.length} · ${categoryName}`}
+          play={play}
+          onKnown={() => markAndAdvance(true)}
+          onUnknown={() => markAndAdvance(false)}
+        />
+      </div>
+    )
+  }
+
+  if (view === 'test' && testSteps.length > 0) {
+    if (finished) {
+      return (
+        <div className="mx-auto flex w-full max-w-lg flex-col items-center px-4 pb-10 pt-6 text-center">
+          <div className="card w-full p-6">
+            <Library className="mx-auto mb-3 text-duo" size={28} />
+            <h2 className="text-xl font-extrabold">测试练完了</h2>
+            <p className="mt-2 text-sm text-zinc-500">
+              做对 {roundCorrect} 题 · 本轮新学过 {roundNewLearned.length} 个词
+            </p>
+            <div className="mt-6 space-y-2">
+              {selectedCat ? (
+                <button type="button" className="btn btn-gold w-full min-h-12" onClick={() => startSession(selectedCat)}>
+                  再来 10 个
+                </button>
+              ) : null}
+              {roundNewLearned.length > 0 ? (
+                <button type="button" className="btn btn-ghost w-full min-h-12" onClick={addRoundLearnedToHeadlist}>
+                  <PlusCircle size={16} /> 将本轮学过的加入 Headlist
+                </button>
+              ) : null}
+              <button
+                type="button"
+                className="btn btn-ghost w-full min-h-12"
+                onClick={() => {
+                  setView('learned')
+                  refreshLearned()
+                }}
+              >
+                查看已学
+              </button>
+              <button
+                type="button"
+                className="btn btn-ghost w-full"
+                onClick={() => {
+                  setView('home')
+                  setSessionWords([])
+                }}
+              >
+                换分类
+              </button>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
+    const step = testSteps[stepIdx]
+    return (
+      <div className="mx-auto w-full max-w-lg px-4 pb-8">
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <button
+            type="button"
+            className="btn btn-ghost h-9"
+            onClick={() => {
+              setView('home')
+              setSessionWords([])
+              setFinished(false)
+            }}
+          >
+            <X size={15} /> 退出测试
+          </button>
+          <span className="text-sm font-semibold text-zinc-500">
+            {phaseChip('test')} · {stepIdx + 1}/{testSteps.length} · {categoryName}
+          </span>
+        </div>
+        {unknownWords.length > 0 ? (
+          <p className="mb-3 text-sm text-amber-700 dark:text-amber-300">
+            本轮学习后还不会：{unknownWords.map((w) => w.german).join('、')}
+          </p>
+        ) : null}
+        <BankRoundStepView
+          step={step}
+          play={play}
+          onCorrect={() => {
+            onStepCorrect(step)
+            advanceTest()
+          }}
+          onWrongContinue={() => {
+            if (step.kind !== 'match') recordTestUnknownBatch([step.word])
+            advanceTest()
+          }}
+          onMatchComplete={(_ok, mismatchedGermans) => {
+            if (step.kind === 'match') handleMatchComplete(step, mismatchedGermans)
+            advanceTest()
+          }}
+          onMatchMismatch={(german) => {
+            if (step.kind !== 'match') return
+            const word = step.words.find((w) => w.german === german)
+            if (word) recordTestUnknownBatch([word])
+          }}
+          onDontKnow={() => {
+            recordTestDontKnow(step)
+            advanceTest()
+          }}
+        />
+      </div>
+    )
+  }
+
+  return (
+    <div className="mx-auto w-full max-w-lg space-y-4 px-4 pb-8">
+      <div className="card space-y-3 p-5">
+        <div className="flex items-start gap-3">
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-duo-soft text-duo">
+            <BookA size={22} aria-hidden />
+          </div>
+          <div>
+            <h2 className="text-lg font-extrabold tracking-tight">背单词</h2>
+            <p className="mt-1 text-sm leading-relaxed text-zinc-500">
+              正序、乱序学一轮，不会的再正序、乱序，然后补词、连线、翻译、默写轮番练。测试答对才标成学过；测试不会会从已学过拿掉。也能挑进 Headlist。
+            </p>
+          </div>
+        </div>
+        <button type="button" className="btn btn-ghost w-full min-h-11" onClick={() => setView('learned')}>
+          已学过 {learned.size} 词 · 管理 / 加入 Headlist
+        </button>
+      </div>
+
+      {bankStatus === 'loading' ? (
+        <p className="px-1 text-sm text-zinc-500">词库加载中…</p>
+      ) : null}
+      {bankStatus === 'error' ? (
+        <p className="px-1 text-sm text-rose-600">{bankError}</p>
+      ) : null}
+      <BankCategoryGroups
+        categories={BANK}
+        selectedId={selectedCat?.id}
+        layout="stack"
+        chipClassName={({ selected, disabled }) => {
+          if (disabled)
+            return 'flex w-full cursor-not-allowed items-center justify-between rounded-2xl border border-zinc-200 px-4 py-3 text-left text-sm text-zinc-300 dark:border-white/10'
+          if (selected)
+            return 'flex w-full items-center justify-between rounded-2xl border border-[#58cc02]/60 bg-duo-soft px-4 py-3 text-left text-sm font-semibold text-duo'
+          return 'flex w-full items-center justify-between rounded-2xl border border-zinc-200 px-4 py-3 text-left text-sm font-medium text-zinc-700 transition hover:border-[#58cc02]/60 hover:text-duo dark:border-white/10 dark:text-zinc-200'
+        }}
+        onSelect={(cat) => {
+          setSelectedCat(cat)
+          startSession(cat)
+        }}
+        countFor={(cat) => {
+          const learnedN = countLearnedInCategory(cat.id, cat.entries, learned)
+          const total = cat.entries.length
+          return {
+            label: `${learnedN}/${total} 学过`,
+            disabled: total === 0,
+          }
+        }}
+      />
+    </div>
+  )
+}
+
+const LEARN_HINT = '打对即下一词 · Enter 判断 · Alt+R 重播 · Alt+U 这个不会，记录'
+const TEST_TYPED_HINT = '输入正确即下一词 · Enter 判断 · Alt+R 重播 · Alt+U 这个不会，记录'
+const TEST_MC_HINT = '1–4 选答案 · 答错后 Enter 继续 · Alt+R 重播 · Alt+U 这个不会，记录'
+
+function DesktopShortcutHint({ text }: { text: string }) {
+  return (
+    <p className="shortcut-hint mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-500" aria-hidden>
+      {text}
+    </p>
+  )
+}
+
+function LearnCard({
+  word,
+  cardKey,
+  phaseLabel,
+  progressLabel,
+  play,
+  onKnown,
+  onUnknown,
+}: {
+  word: BankWordRef
+  cardKey: string
+  phaseLabel: string
+  progressLabel: string
+  play: (text: string, rate?: number) => void
+  onKnown: () => void
+  onUnknown: () => void
+}) {
+  const [typed, setTyped] = useState('')
+  const [mismatch, setMismatch] = useState(false)
+  const inputRef = useRef<HTMLInputElement | null>(null)
+  const doneRef = useRef(false)
+
+  useEffect(() => {
+    doneRef.current = false
+    setTyped('')
+    setMismatch(false)
+    play(word.german)
+    if (shouldAutofocusDrillInput()) inputRef.current?.focus()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cardKey])
+
+  const finish = (known: boolean) => {
+    if (doneRef.current) return
+    doneRef.current = true
+    if (known) onKnown()
+    else onUnknown()
+  }
+
+  // Live match: only a full match advances; prefixes never count as wrong.
+  const onTypedChange = (value: string) => {
+    if (doneRef.current) return
+    setTyped(value)
+    setMismatch(false)
+    if (typedAnswerMatches(value, word.german)) finish(true)
+  }
+
+  const handleKey = (e: KeyboardEvent | ReactKeyboardEvent<HTMLInputElement>, inTextInput: boolean) => {
+    const action = classifyDrillKey(e, { inTextInput, allowUnknown: true, allowMcDigits: false })
+    if (action === 'replay') {
+      e.preventDefault()
+      play(word.german)
+      return
+    }
+    if (action === 'unknown') {
+      e.preventDefault()
+      finish(false)
+      return
+    }
+    if (action === 'enter' && inTextInput) {
+      const verdict = judgeTypedEnter({
+        typed,
+        answer: word.german,
+        wrongShowing: false,
+        isComposing: Boolean((e as { isComposing?: boolean }).isComposing || (e as KeyboardEvent).isComposing),
+      })
+      if (verdict === 'advance') {
+        e.preventDefault()
+        finish(true)
+      } else if (verdict === 'wrong') {
+        e.preventDefault()
+        // Learn pass: do not mark 不认识 automatically; let the learner retry.
+        setMismatch(true)
+      }
+    }
+  }
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (isTextInputTarget(e.target)) return
+      handleKey(e, false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cardKey, typed])
+
+  return (
+    <div className="card flex flex-col p-5">
+      <p className="text-xs font-bold uppercase tracking-wide text-duo">{phaseLabel}</p>
+      <p className="mt-1 text-sm text-zinc-500">{progressLabel}</p>
+      <p className="mt-4 text-3xl font-extrabold tracking-tight" lang="de">
+        {word.german}
+      </p>
+      <p className="mt-2 text-lg text-zinc-700 dark:text-zinc-200">{word.zh}</p>
+      {word.example ? (
+        <p className="mt-3 rounded-xl bg-zinc-50 p-3 text-sm text-zinc-600 dark:bg-white/5 dark:text-zinc-300" lang="de">
+          {word.example}
+        </p>
+      ) : null}
+      <button type="button" className="btn btn-gold mt-5 min-h-12 w-full" onClick={() => play(word.german)}>
+        <Volume2 size={16} /> 听单词
+      </button>
+      <label className="mt-4 block text-sm font-semibold text-zinc-600 dark:text-zinc-300" htmlFor={`learn-type-${word.key}`}>
+        照着上面的德语打一遍
+      </label>
+      <input
+        id={`learn-type-${word.key}`}
+        ref={inputRef}
+        className={`mt-2 w-full rounded-xl border bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:bg-zinc-900 ${
+          mismatch ? 'border-red-400 dark:border-red-500/60' : 'border-zinc-200 dark:border-white/10'
+        }`}
+        lang="de"
+        autoCapitalize="off"
+        autoCorrect="off"
+        spellCheck={false}
+        autoComplete="off"
+        enterKeyHint="done"
+        value={typed}
+        onChange={(e) => onTypedChange(e.target.value)}
+        onKeyDown={(e) => handleKey(e, true)}
+        placeholder="打出这个德语词"
+      />
+      {mismatch ? (
+        <p role="alert" className="mt-2 text-sm font-medium text-red-600 dark:text-red-300">
+          还没对上。对照上面的德语再打一次；不会可以点「这个不会，记录」。
+        </p>
+      ) : null}
+      <button type="button" className="btn btn-ghost mt-4 min-h-12 w-full" onClick={() => finish(false)}>
+        这个不会，记录
+      </button>
+      <DesktopShortcutHint text={LEARN_HINT} />
+    </div>
+  )
+}
+
+
+function BankRoundStepView({
+  step,
+  play,
+  onCorrect,
+  onWrongContinue,
+  onMatchComplete,
+  onMatchMismatch,
+  onDontKnow,
+}: {
+  step: BankRoundStep
+  play: (text: string, rate?: number) => void
+  onCorrect: () => void
+  onWrongContinue: () => void
+  onMatchComplete: (ok: boolean, mismatchedGermans: string[]) => void
+  /** COM-34: 连线连错时立即记为本轮不会（不必等整组连完） */
+  onMatchMismatch?: (german: string) => void
+  /** 「这个不会，记录」：记为本轮不会并立即下一题 */
+  onDontKnow: () => void
+}) {
+  const [status, setStatus] = useState<'idle' | 'correct' | 'wrong'>('idle')
+  const [typed, setTyped] = useState('')
+  const [chosen, setChosen] = useState<string | null>(null)
+  const [shake, setShake] = useState(false)
+
+  const stepKey =
+    step.kind === 'match' ? `match:${step.pairs.map((p) => p.id).join('|')}` : `${step.kind}:${step.word.key}`
+
+  const inputRef = useRef<HTMLInputElement | null>(null)
+  const doneRef = useRef(false)
+  const statusRef = useRef(status)
+  statusRef.current = status
+
+  // COM-35 follow-up: 在渲染期间（而非 useEffect 里）重置每题状态。
+  // React「prop 变化时调整 state」模式：stepKey 变化时同步重置，React 会在
+  // commit 前重新渲染，所以新题的输入框在提交的 DOM 里已是 enabled，
+  // React 的 autoFocus 在挂载时聚焦成功（iOS Safari 也接受这种发生在
+  // 用户手势调用栈内的同步 focus）。
+  const [prevStepKey, setPrevStepKey] = useState(stepKey)
+  if (prevStepKey !== stepKey) {
+    setPrevStepKey(stepKey)
+    setStatus('idle')
+    setTyped('')
+    setChosen(null)
+    setShake(false)
+    doneRef.current = false
+  }
+
+  useEffect(() => {
+    // COM-35: 补词/默写 在手机上也自动聚焦；其余题型保持原桌面端门控。
+    if (step.kind === 'cloze' || step.kind === 'dictation') {
+      // 状态已在渲染期间重置，autoFocus 在挂载时同步聚焦；0ms 定时器仅作兜底。
+      window.setTimeout(() => inputRef.current?.focus(), 0)
+    } else if (step.kind !== 'match' && step.kind !== 'translate-mc' && shouldAutofocusDrillInput()) {
+      inputRef.current?.focus()
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stepKey])
+
+  const typedAnswer =
+    step.kind === 'cloze' ? step.answer : step.kind === 'translate-write' || step.kind === 'dictation' ? step.answerDe : ''
+
+  const succeed = () => {
+    if (doneRef.current) return
+    doneRef.current = true
+    setStatus('correct')
+    onCorrect()
+  }
+
+  const markWrong = () => {
+    if (doneRef.current) return
+    setStatus('wrong')
+    setShake(true)
+    window.setTimeout(() => setShake(false), 420)
+    if (step.kind === 'dictation') play(step.speakText, 1.35)
+    else if (step.kind !== 'match') play(step.word.german, 1.35)
+  }
+
+  const onTypedChange = (value: string) => {
+    if (doneRef.current || statusRef.current !== 'idle') return
+    setTyped(value)
+    if (typedAnswer && typedAnswerMatches(value, typedAnswer)) succeed()
+  }
+
+  const chooseMc = (zh: string) => {
+    if (step.kind !== 'translate-mc' || statusRef.current !== 'idle' || doneRef.current) return
+    setChosen(zh)
+    if (zh === step.answerZh) succeed()
+    else markWrong()
+  }
+
+  const dontKnow = () => {
+    if (doneRef.current) return
+    doneRef.current = true
+    onDontKnow()
+  }
+
+  const replayAudio = () => {
+    if (step.kind === 'dictation') play(step.speakText)
+    else if (step.kind !== 'match') play(step.word.german)
+  }
+
+  const handleKey = (e: KeyboardEvent, inTextInput: boolean) => {
+    const action = classifyDrillKey(e, {
+      inTextInput,
+      allowUnknown: true,
+      allowMcDigits: step.kind === 'translate-mc',
+    })
+    if (action === 'replay') {
+      e.preventDefault()
+      replayAudio()
+      return
+    }
+    if (action === 'unknown') {
+      e.preventDefault()
+      dontKnow()
+      return
+    }
+    if (action.startsWith('mc-') && step.kind === 'translate-mc') {
+      const idx = Number(action.slice(3)) - 1
+      const opt = step.optionsZh[idx]
+      if (opt !== undefined) {
+        e.preventDefault()
+        chooseMc(opt)
+      }
+      return
+    }
+    if (action === 'enter') {
+      if (statusRef.current === 'wrong') {
+        e.preventDefault()
+        onWrongContinue()
+        return
+      }
+      if (!inTextInput || !typedAnswer) return
+      const verdict = judgeTypedEnter({
+        typed,
+        answer: typedAnswer,
+        wrongShowing: false,
+        isComposing: e.isComposing,
+      })
+      if (verdict === 'advance') {
+        e.preventDefault()
+        succeed()
+      } else if (verdict === 'wrong') {
+        e.preventDefault()
+        markWrong()
+      }
+    }
+  }
+
+  useEffect(() => {
+    if (step.kind === 'match') return
+    const onKey = (e: KeyboardEvent) => {
+      if (isTextInputTarget(e.target)) return
+      handleKey(e, false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stepKey, typed, status])
+
+  if (step.kind === 'match') {
+    return (
+      <InlineMatchStep
+        pairs={step.pairs}
+        onDone={(mismatched) => onMatchComplete(true, mismatched)}
+        onMismatch={onMatchMismatch}
+      />
+    )
+  }
+
+  const title =
+    step.kind === 'translate-mc'
+      ? '翻译 · 选中文'
+      : step.kind === 'translate-write'
+        ? '翻译 · 写出德语'
+        : step.kind === 'cloze'
+          ? '补词'
+          : '默写'
+
+  return (
+    <div className="card flex flex-col p-5">
+      <p className="text-xs font-bold uppercase tracking-wide text-duo">{title}</p>
+
+      {step.kind === 'translate-mc' && (
+        <>
+          <p className="mt-3 text-2xl font-extrabold" lang="de">
+            {step.promptDe}
+          </p>
+          <button type="button" className="btn btn-gold mt-4 min-h-12 w-full" onClick={() => play(step.promptDe)}>
+            <Volume2 size={16} /> 听单词
+          </button>
+          <div className={`mt-4 grid gap-2 ${shake ? 'course-answer-shake' : ''}`}>
+            {step.optionsZh.map((zh) => {
+              let cls = 'card w-full p-4 text-left text-base transition hover:border-[#58cc02]/60 disabled:opacity-60'
+              if (status === 'correct' && zh === step.answerZh) cls += ' course-answer-correct'
+              if (status === 'wrong' && chosen === zh) cls += ' course-answer-wrong'
+              if (status === 'wrong' && zh === step.answerZh) cls += ' course-answer-correct'
+              return (
+                <button
+                  key={zh}
+                  type="button"
+                  disabled={status !== 'idle'}
+                  className={cls}
+                  onClick={() => chooseMc(zh)}
+                >
+                  <span className="shortcut-hint mr-2 inline-block min-w-5 rounded border border-zinc-300 px-1 text-center text-xs text-zinc-400 dark:border-white/20">
+                    {step.optionsZh.indexOf(zh) + 1}
+                  </span>
+                  {zh}
+                </button>
+              )
+            })}
+          </div>
+        </>
+      )}
+
+      {step.kind === 'translate-write' && (
+        <>
+          <p className="mt-3 text-lg text-zinc-700 dark:text-zinc-200">{step.promptZh}</p>
+          <input
+            className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:border-white/10 dark:bg-zinc-900 ${
+              status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
+            } ${shake ? 'course-answer-shake' : ''}`}
+            lang="de"
+            autoCapitalize="off"
+            autoCorrect="off"
+            spellCheck={false}
+            ref={inputRef}
+            value={typed}
+            disabled={status !== 'idle'}
+            autoComplete="off"
+            enterKeyHint="done"
+            onChange={(e) => onTypedChange(e.target.value)}
+            onKeyDown={(e) => handleKey(e.nativeEvent, true)}
+            placeholder="写出德语…"
+          />
+        </>
+      )}
+
+      {step.kind === 'cloze' && (
+        <>
+          <p className="mt-3 text-lg font-medium" lang="de">
+            {step.display}
+          </p>
+          <p className="mt-2 text-sm text-zinc-500">提示：{step.hint}</p>
+          <input
+            key={stepKey}
+            autoFocus
+            className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:border-white/10 dark:bg-zinc-900 ${
+              status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
+            } ${shake ? 'course-answer-shake' : ''}`}
+            lang="de"
+            autoCapitalize="off"
+            autoCorrect="off"
+            spellCheck={false}
+            ref={inputRef}
+            value={typed}
+            disabled={status !== 'idle'}
+            autoComplete="off"
+            enterKeyHint="done"
+            onChange={(e) => onTypedChange(e.target.value)}
+            onKeyDown={(e) => handleKey(e.nativeEvent, true)}
+            placeholder="填入空缺…"
+          />
+        </>
+      )}
+
+      {step.kind === 'dictation' && (
+        <>
+          <p className="mt-3 text-base text-zinc-600 dark:text-zinc-300">听发音或看释义，默写德语</p>
+          <p className="mt-2 text-lg">{step.promptZh}</p>
+          <button type="button" className="btn btn-gold mt-4 min-h-12 w-full" onClick={() => play(step.speakText)}>
+            <Volume2 size={16} /> 听单词
+          </button>
+          <input
+            key={stepKey}
+            autoFocus
+            className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:border-white/10 dark:bg-zinc-900 ${
+              status === 'correct' ? 'course-answer-correct' : status === 'wrong' ? 'course-answer-wrong' : ''
+            } ${shake ? 'course-answer-shake' : ''}`}
+            lang="de"
+            autoCapitalize="off"
+            autoCorrect="off"
+            spellCheck={false}
+            ref={inputRef}
+            value={typed}
+            disabled={status !== 'idle'}
+            autoComplete="off"
+            enterKeyHint="done"
+            onChange={(e) => onTypedChange(e.target.value)}
+            onKeyDown={(e) => handleKey(e.nativeEvent, true)}
+            placeholder="默写德语…"
+          />
+        </>
+      )}
+
+      {status === 'wrong' && (
+        <div className="mt-4 space-y-3">
+          <p className="font-medium text-red-500 dark:text-red-300">
+            正确答案：
+            <span lang="de">
+              {step.kind === 'translate-mc' ? step.answerZh : step.kind === 'cloze' ? step.answer : step.answerDe}
+            </span>
+          </p>
+          <button type="button" className="btn btn-gold min-h-12 w-full" onClick={onWrongContinue}>
+            继续
+          </button>
+        </div>
+      )}
+      <button type="button" className="btn btn-ghost mt-4 min-h-12 w-full" onClick={dontKnow}>
+        这个不会，记录
+      </button>
+      <DesktopShortcutHint text={step.kind === 'translate-mc' ? TEST_MC_HINT : TEST_TYPED_HINT} />
+    </div>
+  )
+}
+
+function InlineMatchStep({
+  pairs,
+  onDone,
+  onMismatch,
+}: {
+  pairs: { id: string; german: string; zh: string }[]
+  onDone: (mismatchedGermans: string[]) => void
+  onMismatch?: (german: string) => void
+}) {
+  const [batch, setBatch] = useState<MatchRound | null>(null)
+  const [locked, setLocked] = useState<Set<string>>(() => new Set())
+  const [selWord, setSelWord] = useState<string | null>(null)
+  const [wrongZh, setWrongZh] = useState<string | null>(null)
+  const mismatchedRef = useRef<Set<string>>(new Set())
+
+  const pairsKey = pairs.map((p) => p.id).join('|')
+  useEffect(() => {
+    setBatch(makeMatchRound(pairs, []))
+    setLocked(new Set())
+    setSelWord(null)
+    setWrongZh(null)
+    mismatchedRef.current = new Set()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pairsKey])
+
+  if (!batch) {
+    return <p className="text-sm text-zinc-500">准备连线…</p>
+  }
+
+  const cellCls = (state: 'idle' | 'sel' | 'locked' | 'wrong') =>
+    `card block w-full cursor-pointer p-3 text-center text-sm transition ${
+      state === 'sel'
+        ? 'border-[#58cc02]/70 bg-duo-soft text-duo'
+        : state === 'locked'
+          ? 'border-emerald-400/50 bg-emerald-400/10 text-emerald-600 opacity-60'
+          : state === 'wrong'
+            ? 'border-red-400 bg-red-50 text-red-500'
+            : 'hover:border-zinc-300'
+    }`
+
+  return (
+    <div className="card p-4">
+      <p className="mb-1 text-xs font-bold uppercase tracking-wide text-duo">连线</p>
+      <p className="mb-4 text-sm text-zinc-500">
+        先点德语，再点中文 · {locked.size}/{batch.pairs.length}
+      </p>
+      <div className="grid grid-cols-2 gap-2">
+        <div className="space-y-2">
+          {batch.left.map((p) => (
+            <button
+              key={p.id}
+              type="button"
+              className={cellCls(locked.has(p.german) ? 'locked' : selWord === p.german ? 'sel' : 'idle')}
+              onClick={() => {
+                if (locked.has(p.german)) return
+                setSelWord(p.german === selWord ? null : p.german)
+                setWrongZh(null)
+              }}
+            >
+              {p.german}
+            </button>
+          ))}
+        </div>
+        <div className="space-y-2">
+          {batch.right.map((zh) => {
+            const pairZh = batch.pairs.find((p) => p.zh === zh)
+            const isLocked = pairZh ? locked.has(pairZh.german) : false
+            return (
+              <button
+                key={zh}
+                type="button"
+                className={cellCls(isLocked ? 'locked' : wrongZh === zh ? 'wrong' : 'idle')}
+                onClick={() => {
+                  if (!selWord || isLocked) return
+                  const result = gradeMatch(selWord, zh, batch.pairs)
+                  if (result === 'correct') {
+                    const word = selWord
+                    const willComplete = locked.size + 1 === batch.pairs.length
+                    setLocked((prev) => new Set(prev).add(word))
+                    setSelWord(null)
+                    if (willComplete) {
+                      const mismatched = [...mismatchedRef.current]
+                      window.setTimeout(() => onDone(mismatched), 450)
+                    }
+                  } else {
+                    mismatchedRef.current.add(selWord)
+                    onMismatch?.(selWord)
+                    setWrongZh(zh)
+                    window.setTimeout(() => setWrongZh(null), 550)
+                    setSelWord(null)
+                  }
+                }}
+              >
+                {zh}
+              </button>
+            )
+          })}
+        </div>
+      </div>
+    </div>
+  )
+}

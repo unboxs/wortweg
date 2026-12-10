@@ -1,6 +1,6 @@
 {
   "id": "a1-scene-bakery",
-  "order": 14,
+  "order": 43,
   "title": "在面包店",
   "hook": "你走进一家德国面包店，想买面包。",
   "tip": "在商店里对店员用 Sie（您），不要用 du。",

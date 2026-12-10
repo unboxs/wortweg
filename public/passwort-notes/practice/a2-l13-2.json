@@ -1,0 +1,510 @@
+{
+  "lessonId": "a2-l13-2",
+  "unitId": "pd-a2-l13-2",
+  "items": [
+    {
+      "id": "pd-a2-l13-2-v1",
+      "german": "die Geburtstagskarte",
+      "zh": "生日贺卡",
+      "sentenceDe": "die Geburtstagskarte",
+      "sentenceZh": "生日贺卡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-2-v2",
+      "german": "der Gutschein",
+      "zh": "有价票证",
+      "sentenceDe": "der Gutschein",
+      "sentenceZh": "有价票证",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-2-v3",
+      "german": "schenken",
+      "zh": "送，赠送",
+      "sentenceDe": "schenken",
+      "sentenceZh": "送，赠送",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-2-v4",
+      "german": "der Glückwunsch",
+      "zh": "祝贺，祝愿",
+      "sentenceDe": "der Glückwunsch",
+      "sentenceZh": "祝贺，祝愿",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-2-v5",
+      "german": "winzig",
+      "zh": "微小的，极小的",
+      "sentenceDe": "winzig",
+      "sentenceZh": "微小的，极小的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-2-v6",
+      "german": "das Grenzgebiet",
+      "zh": "边境地区",
+      "sentenceDe": "das Grenzgebiet",
+      "sentenceZh": "边境地区",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-2-v7",
+      "german": "treiben",
+      "zh": "推动",
+      "sentenceDe": "treiben",
+      "sentenceZh": "推动",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-2-v8",
+      "german": "der Dank",
+      "zh": "感谢，谢意",
+      "sentenceDe": "der Dank",
+      "sentenceZh": "感谢，谢意",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-2-p1",
+      "german": "sich freuen über etwas (A.)",
+      "zh": "对...非常高兴",
+      "sentenceDe": "sich freuen über etwas (A.)",
+      "sentenceZh": "对...非常高兴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p2",
+      "german": "gelten als…",
+      "zh": "被视作...",
+      "sentenceDe": "gelten als…",
+      "sentenceZh": "被视作...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p3",
+      "german": "Goethe galt als der größte Schriftsteller seiner Zeit.",
+      "zh": "歌德被视作他那个年代最伟大的作家。",
+      "sentenceDe": "Goethe galt als der größte Schriftsteller seiner Zeit.",
+      "sentenceZh": "歌德被视作他那个年代最伟大的作家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p4",
+      "german": "jm etwas (A.) schenken",
+      "zh": "送给某人某物 (人三物四)",
+      "sentenceDe": "jm etwas (A.) schenken",
+      "sentenceZh": "送给某人某物 (人三物四)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p5",
+      "german": "Lied: Ich schenke dir die Welt (Die Prinzen)",
+      "zh": "我把整个世界都送给你",
+      "sentenceDe": "Lied: Ich schenke dir die Welt (Die Prinzen)",
+      "sentenceZh": "我把整个世界都送给你",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p6",
+      "german": "Glück ab und gut Land!",
+      "zh": "祝你平安起飞，平安降落！Die Töchter wünschen ihrem Vater “Glück ab und gut Land!”. 女儿们希望父亲平安起飞，平安降落！",
+      "sentenceDe": "Glück ab und gut Land!",
+      "sentenceZh": "祝你平安起飞，平安降落！Die Töchter wünschen ihrem Vater “Glück ab und gut Land!”. 女儿们希望父亲平安起飞，平安降落！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p7",
+      "german": "winzig < klein",
+      "zh": "（笔记短语）",
+      "sentenceDe": "winzig < klein",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p8",
+      "german": "Grenzgebiet = die Grenz (e) + das Gebiet",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Grenzgebiet = die Grenz (e) + das Gebiet",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p9",
+      "german": "Dann lesen wir weiter.",
+      "zh": "接下来我们接着读。",
+      "sentenceDe": "Dann lesen wir weiter.",
+      "sentenceZh": "接下来我们接着读。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p10",
+      "german": "Jetzt hören wir weiter.",
+      "zh": "接下来我们接着听。",
+      "sentenceDe": "Jetzt hören wir weiter.",
+      "sentenceZh": "接下来我们接着听。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p11",
+      "german": "Weiter!",
+      "zh": "请接下去说！",
+      "sentenceDe": "Weiter!",
+      "sentenceZh": "请接下去说！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p12",
+      "german": "Sport machen = Sport treiben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sport machen = Sport treiben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p13",
+      "german": "Ich treibe gern am Wochenende Sport.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich treibe gern am Wochenende Sport.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p14",
+      "german": "Ich habe vielen Dank für alles!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe vielen Dank für alles!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p15",
+      "german": "noch mal (= noch einmal)",
+      "zh": "再一次",
+      "sentenceDe": "noch mal (= noch einmal)",
+      "sentenceZh": "再一次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p16",
+      "german": "Noch mal ganz herzlichen Dank!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Noch mal ganz herzlichen Dank!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p17",
+      "german": "Wir wünschen dir alles Liebe und Gute! (Ich wünsche dir alles Liebe und Gute!)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir wünschen dir alles Liebe und Gute! (Ich wünsche dir alles Liebe und Gute!)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p18",
+      "german": "Alles Liebe zum Geburtstag!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Alles Liebe zum Geburtstag!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p19",
+      "german": "Ich gratuliere dir zum Geburtstag!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich gratuliere dir zum Geburtstag!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p20",
+      "german": "Hoch sollst du leben!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hoch sollst du leben!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p21",
+      "german": "Alles Gute zum neuen Jahr!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Alles Gute zum neuen Jahr!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p22",
+      "german": "Frohe Ostern / Pfingsten!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frohe Ostern / Pfingsten!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p23",
+      "german": "Frohe Weihnachten und ein glückliches neues Jahr.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frohe Weihnachten und ein glückliches neues Jahr.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p24",
+      "german": "Gute Reise. / Gute Fahrt! / Schöne Ferien!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Gute Reise. / Gute Fahrt! / Schöne Ferien!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p25",
+      "german": "Mein (aufrichtiges) Beileid!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein (aufrichtiges) Beileid!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p26",
+      "german": "Das glaub ich gern. Was ist das für ein Industriegebiet da unten?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das glaub ich gern. Was ist das für ein Industriegebiet da unten?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p27",
+      "german": "Was ist das für ein Industriegebiet da unten? = Was für ein Industriegebiet da unten ist das?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was ist das für ein Industriegebiet da unten? = Was für ein Industriegebiet da unten ist das?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p28",
+      "german": "Was für …",
+      "zh": "怎样的一种",
+      "sentenceDe": "Was für …",
+      "sentenceZh": "怎样的一种",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p29",
+      "german": "Leider nein. Der Wind treibt uns in eine andere Richtung.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Leider nein. Der Wind treibt uns in eine andere Richtung.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p30",
+      "german": "in + etwas (A.)",
+      "zh": "表示方向",
+      "sentenceDe": "in + etwas (A.)",
+      "sentenceZh": "表示方向",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p31",
+      "german": "Hallo Julia",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hallo Julia",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p32",
+      "german": "Lieber Herr, Liebe Frau …, / Lieber Tom, Lieber Anna …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Lieber Herr, Liebe Frau …, / Lieber Tom, Lieber Anna …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p33",
+      "german": "Sehr geehrter Herr …, - Sehr geehrte Frau …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sehr geehrter Herr …, - Sehr geehrte Frau …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p34",
+      "german": "zum deinem 60. Geburtstag gratulieren wir dir herzlich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "zum deinem 60. Geburtstag gratulieren wir dir herzlich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p35",
+      "german": "Liebe Grüße, Mit freundlichen Grüßen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Liebe Grüße, Mit freundlichen Grüßen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p36",
+      "german": "deine Charlotte, euer Papa",
+      "zh": "（笔记短语）",
+      "sentenceDe": "deine Charlotte, euer Papa",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p37",
+      "german": "leise: Der leise Wind gefällt mir.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "leise: Der leise Wind gefällt mir.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p38",
+      "german": "toll: Die tolle Aussicht gefällt mir.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "toll: Die tolle Aussicht gefällt mir.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p39",
+      "german": "wahr: Das wahre Glück gefällt mir.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wahr: Das wahre Glück gefällt mir.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p40",
+      "german": "klein: Die kleinen Autos gefallen mir.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "klein: Die kleinen Autos gefallen mir.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p41",
+      "german": "neu: Ich mag den neuen Industriepark.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "neu: Ich mag den neuen Industriepark.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p42",
+      "german": "einsam: Ich mag die einsame Landschaft.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "einsam: Ich mag die einsame Landschaft.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p43",
+      "german": "niederländisch: Ich mag das niederländische Grenzgebiet.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "niederländisch: Ich mag das niederländische Grenzgebiet.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p44",
+      "german": "winzig: Ich mag die winzigen Autos.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "winzig: Ich mag die winzigen Autos.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p45",
+      "german": "(N) Diese tolle Aussicht gefällt mir. Welche tolle Aussicht gefällt dir?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "(N) Diese tolle Aussicht gefällt mir. Welche tolle Aussicht gefällt dir?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p46",
+      "german": "(A) Ich mag diesen neuen Industriepark. Welchen Industriepark magst du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "(A) Ich mag diesen neuen Industriepark. Welchen Industriepark magst du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p47",
+      "german": "teuer: Das ist ein teurer Mantel.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "teuer: Das ist ein teurer Mantel.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p48",
+      "german": "schön: Das ist eine schöne Hose.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "schön: Das ist eine schöne Hose.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p49",
+      "german": "neu: Das ist ein neues Buch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "neu: Das ist ein neues Buch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p50",
+      "german": "alt: Das sind alte Bücher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "alt: Das sind alte Bücher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p51",
+      "german": "teuer: Ich habe einen teuren Mantel.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "teuer: Ich habe einen teuren Mantel.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p52",
+      "german": "schön: Ich habe eine schöne Hose.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "schön: Ich habe eine schöne Hose.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p53",
+      "german": "neu: Ich habe ein neues Buch.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "neu: Ich habe ein neues Buch.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p54",
+      "german": "alt: Ich habe alte Bücher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "alt: Ich habe alte Bücher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-2-p55",
+      "german": "teuer, dunkel, hoch …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "teuer, dunkel, hoch …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

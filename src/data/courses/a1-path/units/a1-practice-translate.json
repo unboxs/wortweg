@@ -1,0 +1,9 @@
+{
+  "id": "a1-practice-translate",
+  "order": 38,
+  "title": "翻译",
+  "hook": "用已经学过的词做中译德拼写和德译中选择。",
+  "tip": "先看中文写出德语，再看德语选出中文意思。",
+  "recap": "你又练习了中德互译。",
+  "kind": "practice-translate"
+}

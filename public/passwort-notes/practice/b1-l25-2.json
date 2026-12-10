@@ -1,0 +1,781 @@
+{
+  "lessonId": "b1-l25-2",
+  "unitId": "pd-b1-l25-2",
+  "items": [
+    {
+      "id": "pd-b1-l25-2-v1",
+      "german": "der Werbetext",
+      "zh": "广告词",
+      "sentenceDe": "der Werbetext",
+      "sentenceZh": "广告词",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v2",
+      "german": "die Werbung",
+      "zh": "广告",
+      "sentenceDe": "die Werbung",
+      "sentenceZh": "广告",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v3",
+      "german": "Kölner",
+      "zh": "科隆的",
+      "sentenceDe": "Kölner",
+      "sentenceZh": "科隆的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l25-2-v4",
+      "german": "der Orient",
+      "zh": "东方",
+      "sentenceDe": "der Orient",
+      "sentenceZh": "东方",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v5",
+      "german": "der Computerklick",
+      "zh": "电脑点击",
+      "sentenceDe": "der Computerklick",
+      "sentenceZh": "电脑点击",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v6",
+      "german": "die Einkaufsmeile",
+      "zh": "购物街",
+      "sentenceDe": "die Einkaufsmeile",
+      "sentenceZh": "购物街",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v7",
+      "german": "Arbeitsplätze schaffen",
+      "zh": "创造就业岗位",
+      "sentenceDe": "Arbeitsplätze schaffen",
+      "sentenceZh": "创造就业岗位"
+    },
+    {
+      "id": "pd-b1-l25-2-v8",
+      "german": "gefragt",
+      "zh": "受欢迎的",
+      "sentenceDe": "gefragt",
+      "sentenceZh": "受欢迎的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l25-2-v9",
+      "german": "die Feinkost",
+      "zh": "精美食品 \"",
+      "sentenceDe": "die Feinkost",
+      "sentenceZh": "精美食品 \"",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v10",
+      "german": "die Öffnungszeiten",
+      "zh": "营业时间",
+      "sentenceDe": "die Öffnungszeiten",
+      "sentenceZh": "营业时间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v11",
+      "german": "das Warenhaus",
+      "zh": "百货商店",
+      "sentenceDe": "das Warenhaus",
+      "sentenceZh": "百货商店",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v12",
+      "german": "die Ware",
+      "zh": "商品",
+      "sentenceDe": "die Ware",
+      "sentenceZh": "商品",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v13",
+      "german": "das Kaufhaus",
+      "zh": "商店",
+      "sentenceDe": "das Kaufhaus",
+      "sentenceZh": "商店",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v14",
+      "german": "die Verkaufsfläche",
+      "zh": "卖场面积",
+      "sentenceDe": "die Verkaufsfläche",
+      "sentenceZh": "卖场面积",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v15",
+      "german": "die Ansammlung",
+      "zh": "聚集",
+      "sentenceDe": "die Ansammlung",
+      "sentenceZh": "聚集",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v16",
+      "german": "die Parfümerie",
+      "zh": "化妆品店",
+      "sentenceDe": "die Parfümerie",
+      "sentenceZh": "化妆品店",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v17",
+      "german": "der Shop",
+      "zh": ") 店铺，商店",
+      "sentenceDe": "der Shop",
+      "sentenceZh": ") 店铺，商店",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v18",
+      "german": "das Zubehör",
+      "zh": "配件，附件",
+      "sentenceDe": "das Zubehör",
+      "sentenceZh": "配件，附件",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v19",
+      "german": "die Etage",
+      "zh": "楼层",
+      "sentenceDe": "die Etage",
+      "sentenceZh": "楼层",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v20",
+      "german": "die Kette (Ladenkette)",
+      "zh": "(此处为) 连锁店",
+      "sentenceDe": "die Kette (Ladenkette)",
+      "sentenceZh": "(此处为) 连锁店",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v21",
+      "german": "die Kette",
+      "zh": "项链",
+      "sentenceDe": "die Kette",
+      "sentenceZh": "项链",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v22",
+      "german": "das Untergeschoss",
+      "zh": "地下室",
+      "sentenceDe": "das Untergeschoss",
+      "sentenceZh": "地下室",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v23",
+      "german": "das Erdgeschoss",
+      "zh": "底楼，一楼",
+      "sentenceDe": "das Erdgeschoss",
+      "sentenceZh": "底楼，一楼",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v24",
+      "german": "das Obergeschoss",
+      "zh": "二楼以上的楼层",
+      "sentenceDe": "das Obergeschoss",
+      "sentenceZh": "二楼以上的楼层",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v25",
+      "german": "der Feinschmecker",
+      "zh": "美食家",
+      "sentenceDe": "der Feinschmecker",
+      "sentenceZh": "美食家",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v26",
+      "german": "der Frischfisch",
+      "zh": "鲜鱼",
+      "sentenceDe": "der Frischfisch",
+      "sentenceZh": "鲜鱼",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v27",
+      "german": "das Brucheis",
+      "zh": "碎冰",
+      "sentenceDe": "das Brucheis",
+      "sentenceZh": "碎冰",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v28",
+      "german": "der Produktbereich",
+      "zh": "产品领域",
+      "sentenceDe": "der Produktbereich",
+      "sentenceZh": "产品领域",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v29",
+      "german": "die Teedose",
+      "zh": "茶叶罐",
+      "sentenceDe": "die Teedose",
+      "sentenceZh": "茶叶罐",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v30",
+      "german": "der Ansteckpin",
+      "zh": "饰针，胸针",
+      "sentenceDe": "der Ansteckpin",
+      "sentenceZh": "饰针，胸针",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v31",
+      "german": "der Pin",
+      "zh": "(英语外来词) 大头针，胸针",
+      "sentenceDe": "der Pin",
+      "sentenceZh": "(英语外来词) 大头针，胸针",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v32",
+      "german": "die Antike",
+      "zh": "古代",
+      "sentenceDe": "die Antike",
+      "sentenceZh": "古代",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v33",
+      "german": "das Vorbild",
+      "zh": "蓝本，模式",
+      "sentenceDe": "das Vorbild",
+      "sentenceZh": "蓝本，模式",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v34",
+      "german": "das Wachs",
+      "zh": "蜡",
+      "sentenceDe": "das Wachs",
+      "sentenceZh": "蜡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v35",
+      "german": "die Fliege",
+      "zh": "苍蝇，蝴蝶领结",
+      "sentenceDe": "die Fliege",
+      "sentenceZh": "苍蝇，蝴蝶领结",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-v36",
+      "german": "die Menge",
+      "zh": "量",
+      "sentenceDe": "die Menge",
+      "sentenceZh": "量",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-p1",
+      "german": "werben",
+      "zh": "为 … 做广告",
+      "sentenceDe": "werben",
+      "sentenceZh": "为 … 做广告",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p2",
+      "german": "Berlinger",
+      "zh": "柏林的",
+      "sentenceDe": "Berlinger",
+      "sentenceZh": "柏林的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p3",
+      "german": "drei Kölner Geschäfte",
+      "zh": "三家科隆的商店",
+      "sentenceDe": "drei Kölner Geschäfte",
+      "sentenceZh": "三家科隆的商店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p4",
+      "german": "orientalisch",
+      "zh": "东方的 In diesem Geschäft gibt es orientalische Kleidung. 在这家商店可以买到东方的衣服。",
+      "sentenceDe": "orientalisch",
+      "sentenceZh": "东方的 In diesem Geschäft gibt es orientalische Kleidung. 在这家商店可以买到东方的衣服。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p5",
+      "german": "per",
+      "zh": "凭借",
+      "sentenceDe": "per",
+      "sentenceZh": "凭借",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p6",
+      "german": "erledigen",
+      "zh": "完成",
+      "sentenceDe": "erledigen",
+      "sentenceZh": "完成",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p7",
+      "german": "an/klicken",
+      "zh": "点击",
+      "sentenceDe": "an/klicken",
+      "sentenceZh": "点击",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p8",
+      "german": "Klicken Sie bitte das Bild an.",
+      "zh": "请您点击这张图片。",
+      "sentenceDe": "Klicken Sie bitte das Bild an.",
+      "sentenceZh": "请您点击这张图片。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p9",
+      "german": "klicken (不及物动词)",
+      "zh": "发出咔嚓声",
+      "sentenceDe": "klicken (不及物动词)",
+      "sentenceZh": "发出咔嚓声",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p10",
+      "german": "Es klickt. (按快门的时候可用)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es klickt. (按快门的时候可用)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p11",
+      "german": "Meile",
+      "zh": "里，英里",
+      "sentenceDe": "Meile",
+      "sentenceZh": "里，英里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p12",
+      "german": "schaffen",
+      "zh": "创造 Mohammed Mahi wollte einen Ort menschlicher Begegnungen schaffen. Mohammed 当时想要创造一个供人们见面交流的地方。",
+      "sentenceDe": "schaffen",
+      "sentenceZh": "创造 Mohammed Mahi wollte einen Ort menschlicher Begegnungen schaffen. Mohammed 当时想要创造一个供人们见面交流的地方。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p13",
+      "german": "er schuf, hat geschaffen",
+      "zh": "表示创造这个意思时的动词变位",
+      "sentenceDe": "er schuf, hat geschaffen",
+      "sentenceZh": "表示创造这个意思时的动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p14",
+      "german": "er schaffte, hat geschafft",
+      "zh": "表示做到这个意思时的动词变位",
+      "sentenceDe": "er schaffte, hat geschafft",
+      "sentenceZh": "表示做到这个意思时的动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p15",
+      "german": "Ich habe das geschafft.",
+      "zh": "我做到了。",
+      "sentenceDe": "Ich habe das geschafft.",
+      "sentenceZh": "我做到了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p16",
+      "german": "ein Werk schaffen",
+      "zh": "创造一部作品",
+      "sentenceDe": "ein Werk schaffen",
+      "sentenceZh": "创造一部作品",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p17",
+      "german": "so",
+      "zh": "+ 形容词 + wie … 同级比较",
+      "sentenceDe": "so",
+      "sentenceZh": "+ 形容词 + wie … 同级比较",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p18",
+      "german": "ebenso (wie)/genauso wie",
+      "zh": "同样，一样",
+      "sentenceDe": "ebenso (wie)/genauso wie",
+      "sentenceZh": "同样，一样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p19",
+      "german": "an/bieten",
+      "zh": "提供 (商品/服务)",
+      "sentenceDe": "an/bieten",
+      "sentenceZh": "提供 (商品/服务)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p20",
+      "german": "öffnen",
+      "zh": "开门",
+      "sentenceDe": "öffnen",
+      "sentenceZh": "开门",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p21",
+      "german": "weltbekannt",
+      "zh": "世界闻名的 Die Hohe Straße ist eine weltbekannte Kölner Straße, eine Einkaufsmeile mit vielen tollen Geschäften. Hohe大街是一条世界闻名的街道，它是一条拥有很多很棒的商店的购物街。",
+      "sentenceDe": "weltbekannt",
+      "sentenceZh": "世界闻名的 Die Hohe Straße ist eine weltbekannte Kölner Straße, eine Einkaufsmeile mit vielen tollen Geschäften. Hohe大街是一条世界闻名的街道，它是一条拥有很多很棒的商店的购物街。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p22",
+      "german": "bekannt in der Welt",
+      "zh": "词组转换",
+      "sentenceDe": "bekannt in der Welt",
+      "sentenceZh": "词组转换",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p23",
+      "german": "m2 = Quadratmeter",
+      "zh": "平方米",
+      "sentenceDe": "m2 = Quadratmeter",
+      "sentenceZh": "平方米",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p24",
+      "german": "etwas (A) als etwas (A) bezeichnen",
+      "zh": "把 … 称作，称为 Der Einkauf dort wird als Erlebnis bezeichnet. 在那里购物称得上是经历和体验。",
+      "sentenceDe": "etwas (A) als etwas (A) bezeichnen",
+      "sentenceZh": "把 … 称作，称为 Der Einkauf dort wird als Erlebnis bezeichnet. 在那里购物称得上是经历和体验。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p25",
+      "german": "Parterre (法语外来词) = das Erdgeschoss (底楼)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Parterre (法语外来词) = das Erdgeschoss (底楼)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p26",
+      "german": "in",
+      "zh": "+ 楼层 = 几楼",
+      "sentenceDe": "in",
+      "sentenceZh": "+ 楼层 = 几楼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p27",
+      "german": "ein Shop neben dem anderen",
+      "zh": "商店一家挨着一家",
+      "sentenceDe": "ein Shop neben dem anderen",
+      "sentenceZh": "商店一家挨着一家",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p28",
+      "german": "Autozubehör",
+      "zh": "汽车配件",
+      "sentenceDe": "Autozubehör",
+      "sentenceZh": "汽车配件",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p29",
+      "german": "Campingzubehör",
+      "zh": "野营配件",
+      "sentenceDe": "Campingzubehör",
+      "sentenceZh": "野营配件",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p30",
+      "german": "in der dritten Etage",
+      "zh": "在四楼",
+      "sentenceDe": "in der dritten Etage",
+      "sentenceZh": "在四楼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p31",
+      "german": "Erdgeschoss",
+      "zh": "底楼",
+      "sentenceDe": "Erdgeschoss",
+      "sentenceZh": "底楼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p32",
+      "german": "fein",
+      "zh": "精细",
+      "sentenceDe": "fein",
+      "sentenceZh": "精细",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p33",
+      "german": "Schmecker",
+      "zh": "> 动词：schmecken 尝",
+      "sentenceDe": "Schmecker",
+      "sentenceZh": "> 动词：schmecken 尝",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p34",
+      "german": "im 10-Minutentakt",
+      "zh": "以每十分钟一次的节奏",
+      "sentenceDe": "im 10-Minutentakt",
+      "sentenceZh": "以每十分钟一次的节奏",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p35",
+      "german": "der frische Fisch",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der frische Fisch",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p36",
+      "german": "(auf) Bergen von Brucheis (在",
+      "zh": ") 由碎冰构成的冰山 (上)",
+      "sentenceDe": "(auf) Bergen von Brucheis (在",
+      "sentenceZh": ") 由碎冰构成的冰山 (上)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p37",
+      "german": "aus aller Welt",
+      "zh": "来自世界各地 Es warten Wurst und Käse aus aller Welt.",
+      "sentenceDe": "aus aller Welt",
+      "sentenceZh": "来自世界各地 Es warten Wurst und Käse aus aller Welt.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p38",
+      "german": "Wurst und Käse",
+      "zh": "这里真正的主语是",
+      "sentenceDe": "Wurst und Käse",
+      "sentenceZh": "这里真正的主语是",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p39",
+      "german": "im Bereich",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im Bereich",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p40",
+      "german": "Dose",
+      "zh": "易拉罐，食品罐",
+      "sentenceDe": "Dose",
+      "sentenceZh": "易拉罐，食品罐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p41",
+      "german": "jm. einen Orden anstecken",
+      "zh": "将勋章别在某人身上",
+      "sentenceDe": "jm. einen Orden anstecken",
+      "sentenceZh": "将勋章别在某人身上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p42",
+      "german": "antik",
+      "zh": "古典的",
+      "sentenceDe": "antik",
+      "sentenceZh": "古典的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p43",
+      "german": "nach",
+      "zh": "根据，按照",
+      "sentenceDe": "nach",
+      "sentenceZh": "根据，按照",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p44",
+      "german": "aus",
+      "zh": "由什么组成",
+      "sentenceDe": "aus",
+      "sentenceZh": "由什么组成",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p45",
+      "german": "lieber als ...",
+      "zh": "比 … 更喜欢",
+      "sentenceDe": "lieber als ...",
+      "sentenceZh": "比 … 更喜欢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p46",
+      "german": "Mindest",
+      "zh": "最低 ...，最少 … Muss man von diesen Artikeln eine Mindestmenge bestellen? 这些物品在购买的时候，有没有最低购买量？",
+      "sentenceDe": "Mindest",
+      "sentenceZh": "最低 ...，最少 … Muss man von diesen Artikeln eine Mindestmenge bestellen? 这些物品在购买的时候，有没有最低购买量？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-v37",
+      "german": "die Orientalisches",
+      "zh": "> (形容词名词化) 来自东方的事物",
+      "sentenceDe": "die Orientalisches",
+      "sentenceZh": "> (形容词名词化) 来自东方的事物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l25-2-p47",
+      "german": "Der fühere Berufsschullehrer wollte nicht einfach ein Geschäft eröffnen, sondern einen Ort menschlicher Begegnung schaffen.",
+      "zh": "这位前职业学校的老师并不想单纯地开一家店，而是想创造一个供人们见面交流的地方。",
+      "sentenceDe": "Der fühere Berufsschullehrer wollte nicht einfach ein Geschäft eröffnen, sondern einen Ort menschlicher Begegnung schaffen.",
+      "sentenceZh": "这位前职业学校的老师并不想单纯地开一家店，而是想创造一个供人们见面交流的地方。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p48",
+      "german": "ein Geschäft eröffnen",
+      "zh": "开店",
+      "sentenceDe": "ein Geschäft eröffnen",
+      "sentenceZh": "开店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p49",
+      "german": "einen Ort schaffen",
+      "zh": "创造一个地方",
+      "sentenceDe": "einen Ort schaffen",
+      "sentenceZh": "创造一个地方",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p50",
+      "german": "Inzwischen ist sein „Tanger\" eine gefragte Adresse für Arabisch sprechende Kunden ebenso wie für Deutsche und eine Quelle für alle, die Orientalisches lieben, erleben oder entdecken möchten.",
+      "zh": "眼下不管是对于那些说阿拉伯语的顾客，还是对德国人来说，他的这家 Tanger 都是一个非常受欢迎的地方，而且它对于那些热爱东方事物，想体验或者发现东方事物的人们来说，也是一个非常好的来源。",
+      "sentenceDe": "Inzwischen ist sein „Tanger\" eine gefragte Adresse für Arabisch sprechende Kunden ebenso wie für Deutsche und eine Quelle für alle, die Orientalisches lieben, erleben oder entdecken möchten.",
+      "sentenceZh": "眼下不管是对于那些说阿拉伯语的顾客，还是对德国人来说，他的这家 Tanger 都是一个非常受欢迎的地方，而且它对于那些热爱东方事物，想体验或者发现东方事物的人们来说，也是一个非常好的来源。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p51",
+      "german": "Dort, wo die beiden weltbekannten Kölner Einkaufsmeilen Hohe Straße und Schildergasse sich treffen, finden Sie die Galeria Kaufhof.",
+      "zh": "世界闻名的两条科隆购物街，也就是 Hohe Straße 和 Schildergasse，它们相交的地方也就是商场 Galeria 的所在。",
+      "sentenceDe": "Dort, wo die beiden weltbekannten Kölner Einkaufsmeilen Hohe Straße und Schildergasse sich treffen, finden Sie die Galeria Kaufhof.",
+      "sentenceZh": "世界闻名的两条科隆购物街，也就是 Hohe Straße 和 Schildergasse，它们相交的地方也就是商场 Galeria 的所在。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p52",
+      "german": "Herz",
+      "zh": "心脏",
+      "sentenceDe": "Herz",
+      "sentenceZh": "心脏",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p53",
+      "german": "im Herzen der Stadt",
+      "zh": "在市中心",
+      "sentenceDe": "im Herzen der Stadt",
+      "sentenceZh": "在市中心",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p54",
+      "german": "Das Warenhaus kann man schon als eine Ansammlung von Fachgeschäften unter einem Dach bezeichnen",
+      "zh": "这个百货商场其实可以被称作为同一屋檐下各类专营商店的大汇聚。",
+      "sentenceDe": "Das Warenhaus kann man schon als eine Ansammlung von Fachgeschäften unter einem Dach bezeichnen",
+      "sentenceZh": "这个百货商场其实可以被称作为同一屋檐下各类专营商店的大汇聚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p55",
+      "german": "etwas als etwas bezeichnen",
+      "zh": "把 ... 称作为 ...",
+      "sentenceDe": "etwas als etwas bezeichnen",
+      "sentenceZh": "把 ... 称作为 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p56",
+      "german": "Eine Parfümerie und die „Schmuckwelt\" im Parterre, Mode in vielen Markenshops von Betty Barclay bis S.Oliver und Jeans aller Marken im ersten Stock.",
+      "zh": "一楼有一个化妆品商店还有一个饰品世界，二楼则是各种时尚名牌精品店，从 Betty Barclay 到 S.Oliver 以及各类品牌的牛仔裤。",
+      "sentenceDe": "Eine Parfümerie und die „Schmuckwelt\" im Parterre, Mode in vielen Markenshops von Betty Barclay bis S.Oliver und Jeans aller Marken im ersten Stock.",
+      "sentenceZh": "一楼有一个化妆品商店还有一个饰品世界，二楼则是各种时尚名牌精品店，从 Betty Barclay 到 S.Oliver 以及各类品牌的牛仔裤。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p57",
+      "german": "im ersten Stock",
+      "zh": "在二层",
+      "sentenceDe": "im ersten Stock",
+      "sentenceZh": "在二层",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p58",
+      "german": "Bei uns finden Sie bestimmt etwas Passendes!",
+      "zh": "在我们这儿您一定可以找到一些适合您的东西！",
+      "sentenceDe": "Bei uns finden Sie bestimmt etwas Passendes!",
+      "sentenceZh": "在我们这儿您一定可以找到一些适合您的东西！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p59",
+      "german": "Bestellen Sie nach Lust und Laune!",
+      "zh": "就请你尽情地购买吧！",
+      "sentenceDe": "Bestellen Sie nach Lust und Laune!",
+      "sentenceZh": "就请你尽情地购买吧！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l25-2-p60",
+      "german": "nach Lust und Laune",
+      "zh": "根据兴趣和心情！",
+      "sentenceDe": "nach Lust und Laune",
+      "sentenceZh": "根据兴趣和心情！",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+{
+  "id": "a2-l11-7",
+  "level": "A2",
+  "lektion": 11,
+  "teil": 7,
+  "title": "Lektion 11-7 Bilder aus dem Studentenleben",
+  "topic": "Bilder aus dem Studentenleben",
+  "excerpt": "Bildbeschreibung",
+  "categories": [
+    "Passwort Deutsch",
+    "A2",
+    "Lektion 11"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A2",
+    "Passwort Deutsch A2 Lektion 11"
+  ],
+  "date": "2014-03-09",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a2/lektion%2011/2014/03/09/lektion-11-7.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a2-l11-7-s01",
+      "order": 1,
+      "heading": "单词讲解",
+      "level": "h2",
+      "heading_path": [
+        "单词讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. die Beschreibung, -en 描述，描绘 Die beiden Bilder haben je eine Beschreibung. 这两幅图每一幅都有相应的描述。\n[note] beschreiben 说明，描述\n[note] Beschreiben Sie das Bild bitte. 请你描述一下这幅图片。\n2. zeigen v. 画的是，展示 Das Bild zeigt einen Mann mit Hut. 图上显示了一个戴着帽子的男人。\n[note] Zeig mir deinen Pass bitte. 请出示一下你的护照。\n3. spielen v. (此处为) 发生在... Die Szene spielt im Winter. 这个场景发生在冬天的时候。\n[note] Die Geschichte spielt im Sommer. 这个故事发生在夏天的时候。\n4. diszipliniert Adj. 守纪律的，有纪律的 Mit der Uniform sieht er besonders ernst und diszipliniert aus. 他穿着制服，看起来特别严肃和守纪。\n[note] undiszipliniert 不守纪律的\n[note] ernst Adj. 严肃的",
+      "notes_zh": "beschreiben 说明，描述\nBeschreiben Sie das Bild bitte. 请你描述一下这幅图片。\nZeig mir deinen Pass bitte. 请出示一下你的护照。\nDie Geschichte spielt im Sommer. 这个故事发生在夏天的时候。\nundiszipliniert 不守纪律的\nernst Adj. 严肃的",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. die Beschreibung, -en 描述，描绘 Die beiden Bilder haben je eine Beschreibung. 这两幅图每一幅都有相应的描述。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "beschreiben 说明，描述"
+            },
+            {
+              "type": "paragraph",
+              "text": "Beschreiben Sie das Bild bitte. 请你描述一下这幅图片。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. zeigen v. 画的是，展示 Das Bild zeigt einen Mann mit Hut. 图上显示了一个戴着帽子的男人。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Zeig mir deinen Pass bitte. 请出示一下你的护照。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. spielen v. (此处为) 发生在... Die Szene spielt im Winter. 这个场景发生在冬天的时候。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Die Geschichte spielt im Sommer. 这个故事发生在夏天的时候。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. diszipliniert Adj. 守纪律的，有纪律的 Mit der Uniform sieht er besonders ernst und diszipliniert aus. 他穿着制服，看起来特别严肃和守纪。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "undiszipliniert 不守纪律的"
+            },
+            {
+              "type": "paragraph",
+              "text": "ernst Adj. 严肃的"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "beschreiben",
+          "zh": "说明，描述",
+          "kind": "word"
+        },
+        {
+          "de": "Beschreiben Sie das Bild bitte.",
+          "zh": "请你描述一下这幅图片。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Zeig mir deinen Pass bitte.",
+          "zh": "请出示一下你的护照。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Geschichte spielt im Sommer.",
+          "zh": "这个故事发生在夏天的时候。",
+          "kind": "sentence"
+        },
+        {
+          "de": "undiszipliniert",
+          "zh": "不守纪律的",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Beschreibung",
+          "article": "die",
+          "plural": "-en",
+          "zh": "描述，描绘",
+          "pos": "noun"
+        },
+        {
+          "lemma": "zeigen",
+          "zh": "画的是，展示",
+          "pos": "v"
+        },
+        {
+          "lemma": "spielen",
+          "zh": "(此处为) 发生在...",
+          "pos": "v"
+        },
+        {
+          "lemma": "diszipliniert",
+          "zh": "守纪律的，有纪律的",
+          "pos": "adj"
+        },
+        {
+          "lemma": "ernst",
+          "zh": "严肃的",
+          "pos": "adj"
+        }
+      ]
+    },
+    {
+      "id": "a2-l11-7-s02",
+      "order": 2,
+      "heading": "穿着",
+      "level": "h3",
+      "heading_path": [
+        "单词讲解",
+        "穿着"
+      ],
+      "kind": "vocab",
+      "body_text": "der Anzug, Anzüge | 西装 | der Mantel, Mäntel | 大衣，风衣\ndas Kleid, -er | 衣服 | der Pullover, - | 套头毛衣\ndas Hemd, -en | 男士衬衫 | die Bluse, -n | 女士衬衫\ndie Jacke, -n | 夹克衫 | der Rock, Röcke | 裙子\ndas Kleid, -er | 连衣裙 | die Krawatte, -n | 领带\nder Gürtel, - | 皮带 | der Handschuh, -e | 手套\nder Hut, Hüte | 帽子 | der Schal, -s | 围巾\ndie Socke, -n | 短袜 |  | ",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "der Anzug, Anzüge",
+              "西装",
+              "der Mantel, Mäntel",
+              "大衣，风衣"
+            ],
+            [
+              "das Kleid, -er",
+              "衣服",
+              "der Pullover, -",
+              "套头毛衣"
+            ],
+            [
+              "das Hemd, -en",
+              "男士衬衫",
+              "die Bluse, -n",
+              "女士衬衫"
+            ],
+            [
+              "die Jacke, -n",
+              "夹克衫",
+              "der Rock, Röcke",
+              "裙子"
+            ],
+            [
+              "das Kleid, -er",
+              "连衣裙",
+              "die Krawatte, -n",
+              "领带"
+            ],
+            [
+              "der Gürtel, -",
+              "皮带",
+              "der Handschuh, -e",
+              "手套"
+            ],
+            [
+              "der Hut, Hüte",
+              "帽子",
+              "der Schal, -s",
+              "围巾"
+            ],
+            [
+              "die Socke, -n",
+              "短袜",
+              "",
+              ""
+            ]
+          ],
+          "n_rows": 8,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "der Anzug, Anzüge",
+                "西装",
+                "der Mantel, Mäntel",
+                "大衣，风衣"
+              ],
+              [
+                "das Kleid, -er",
+                "衣服",
+                "der Pullover, -",
+                "套头毛衣"
+              ],
+              [
+                "das Hemd, -en",
+                "男士衬衫",
+                "die Bluse, -n",
+                "女士衬衫"
+              ],
+              [
+                "die Jacke, -n",
+                "夹克衫",
+                "der Rock, Röcke",
+                "裙子"
+              ],
+              [
+                "das Kleid, -er",
+                "连衣裙",
+                "die Krawatte, -n",
+                "领带"
+              ],
+              [
+                "der Gürtel, -",
+                "皮带",
+                "der Handschuh, -e",
+                "手套"
+              ],
+              [
+                "der Hut, Hüte",
+                "帽子",
+                "der Schal, -s",
+                "围巾"
+              ],
+              [
+                "die Socke, -n",
+                "短袜",
+                "",
+                ""
+              ]
+            ],
+            "n_rows": 8,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": [
+        {
+          "lemma": "Anzug",
+          "article": "der",
+          "plural": "Anzüge",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Mantel",
+          "article": "der",
+          "plural": "Mäntel",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Kleid",
+          "article": "das",
+          "plural": "-er",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Pullover",
+          "article": "der",
+          "plural": "-",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Hemd",
+          "article": "das",
+          "plural": "-en",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Bluse",
+          "article": "die",
+          "plural": "-n",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Jacke",
+          "article": "die",
+          "plural": "-n",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Rock",
+          "article": "der",
+          "plural": "Röcke",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Krawatte",
+          "article": "die",
+          "plural": "-n",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Gürtel",
+          "article": "der",
+          "plural": "-",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Handschuh",
+          "article": "der",
+          "plural": "-e",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Hut",
+          "article": "der",
+          "plural": "Hüte",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Schal",
+          "article": "der",
+          "plural": "-s",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Socke",
+          "article": "die",
+          "plural": "-n",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a2-l11-7-s03",
+      "order": 3,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "mixed",
+      "body_text": "1. Es zeigt eine Szene aus dem Studentenleben um 1805.\n[note] 1. jm. etwas zeigen: 给某人展示某事\n[note] Er hat mir den Brief gezeigt. / Sie zeigt großes Interesse für Geschichte.\n[note] 2. um Präp: (时间) 大概在...的时候；(地点) 在...周围\n[note] Um das Dorf liegen die Felder.\n2. Die Studenten tragen Uniform und reiten auf Pferden. Hier begleiten sie wohl eine Dame. Sie trägt einen schwarzen Mantel und sitzt in einem Pferdeschlitten.\n[note] 1. tragen: 穿着，戴着 VS an/ziehen: 穿上\n[note] Zieh den Mantel an! Es ist kalt.\n3. Die Szene spielt also im Winter. Die Gesellschaft auf diesem Bild wirkt heiter und fröhlich.\n[note] 1. wirken v. 起作用\n[note] Das Medikament wirkt schnell.\n4. Hier ist ein Student in der Uniform einer Studentenverbindung oder Burschenschaft zu sehen.\n[note] einer Studentenverbindung = von einer Studenenverbindung, …",
+      "notes_zh": "1. jm. etwas zeigen: 给某人展示某事\nEr hat mir den Brief gezeigt. / Sie zeigt großes Interesse für Geschichte.\n2. um Präp: (时间) 大概在...的时候；(地点) 在...周围\nUm das Dorf liegen die Felder.\n1. tragen: 穿着，戴着 VS an/ziehen: 穿上\nZieh den Mantel an! Es ist kalt.\n1. wirken v. 起作用\nDas Medikament wirkt schnell.\neiner Studentenverbindung = von einer Studenenverbindung, …",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Es zeigt eine Szene aus dem Studentenleben um 1805."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "1. jm. etwas zeigen: 给某人展示某事"
+            },
+            {
+              "type": "paragraph",
+              "text": "Er hat mir den Brief gezeigt. / Sie zeigt großes Interesse für Geschichte."
+            },
+            {
+              "type": "paragraph",
+              "text": "2. um Präp: (时间) 大概在...的时候；(地点) 在...周围"
+            },
+            {
+              "type": "paragraph",
+              "text": "Um das Dorf liegen die Felder."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Die Studenten tragen Uniform und reiten auf Pferden. Hier begleiten sie wohl eine Dame. Sie trägt einen schwarzen Mantel und sitzt in einem Pferdeschlitten."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "1. tragen: 穿着，戴着 VS an/ziehen: 穿上"
+            },
+            {
+              "type": "paragraph",
+              "text": "Zieh den Mantel an! Es ist kalt."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Die Szene spielt also im Winter. Die Gesellschaft auf diesem Bild wirkt heiter und fröhlich."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "1. wirken v. 起作用"
+            },
+            {
+              "type": "paragraph",
+              "text": "Das Medikament wirkt schnell."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Hier ist ein Student in der Uniform einer Studentenverbindung oder Burschenschaft zu sehen."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "einer Studentenverbindung = von einer Studenenverbindung, …"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Es zeigt eine Szene aus dem Studentenleben um 1805.",
+          "kind": "sentence"
+        },
+        {
+          "de": "jm. etwas zeigen",
+          "zh": "给某人展示某事",
+          "kind": "phrase"
+        },
+        {
+          "de": "Er hat mir den Brief gezeigt. / Sie zeigt großes Interesse für Geschichte.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Um das Dorf liegen die Felder.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Studenten tragen Uniform und reiten auf Pferden. Hier begleiten sie wohl eine Dame. Sie trägt einen schwarzen Mantel und sitzt in einem Pferdeschlitten.",
+          "kind": "sentence"
+        },
+        {
+          "de": "tragen",
+          "zh": "穿着，戴着 VS an/ziehen: 穿上",
+          "kind": "word"
+        },
+        {
+          "de": "Zieh den Mantel an! Es ist kalt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Szene spielt also im Winter. Die Gesellschaft auf diesem Bild wirkt heiter und fröhlich.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Medikament wirkt schnell.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Hier ist ein Student in der Uniform einer Studentenverbindung oder Burschenschaft zu sehen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "einer Studentenverbindung = von einer Studenenverbindung, …",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "um",
+          "zh": "(时间) 大概在...的时候；(地点) 在...周围",
+          "pos": "präp"
+        },
+        {
+          "lemma": "wirken",
+          "zh": "起作用",
+          "pos": "v"
+        }
+      ]
+    },
+    {
+      "id": "a2-l11-7-s04",
+      "order": 4,
+      "heading": "Bildbeschreibung",
+      "level": "h2",
+      "heading_path": [
+        "Bildbeschreibung"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l11-7-s05",
+      "order": 5,
+      "heading": "1. 在图上有什么，在图上能看见什么",
+      "level": "h3",
+      "heading_path": [
+        "Bildbeschreibung",
+        "1. 在图上有什么，在图上能看见什么"
+      ],
+      "kind": "phrases",
+      "body_text": "Auf dem Bild ist … abgebildet. (ein Baum)\nHier ist … zu sehen. (ein Baum)\nDas Bild zeigt … (einen Baum)\nHier sieht man … (einen Baum)",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Auf dem Bild ist … abgebildet. (ein Baum)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hier ist … zu sehen. (ein Baum)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Das Bild zeigt … (einen Baum)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hier sieht man … (einen Baum)"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Auf dem Bild ist … abgebildet. (ein Baum)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Hier ist … zu sehen. (ein Baum)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Das Bild zeigt … (einen Baum)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Hier sieht man … (einen Baum)",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l11-7-s06",
+      "order": 6,
+      "heading": "2. 看起来，显得",
+      "level": "h3",
+      "heading_path": [
+        "Bildbeschreibung",
+        "2. 看起来，显得"
+      ],
+      "kind": "phrases",
+      "body_text": "wirken z.B. Die Personen machen eine Grillparty und sie wirken heiter und fröhlich.\naus/sehen z.B. Der Mann sieht aber ärgerlich aus.",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "wirken z.B. Die Personen machen eine Grillparty und sie wirken heiter und fröhlich."
+        },
+        {
+          "type": "paragraph",
+          "text": "aus/sehen z.B. Der Mann sieht aber ärgerlich aus."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "wirken z.B. Die Personen machen eine Grillparty und sie wirken heiter und fröhlich.",
+          "kind": "sentence"
+        },
+        {
+          "de": "aus/sehen z.B. Der Mann sieht aber ärgerlich aus.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l11-7-s07",
+      "order": 7,
+      "heading": "3. 表示方位在哪一部分可以看到",
+      "level": "h3",
+      "heading_path": [
+        "Bildbeschreibung",
+        "3. 表示方位在哪一部分可以看到"
+      ],
+      "kind": "phrases",
+      "body_text": "Im Vordergrund / Im Hintergrund … 在前面部分，在后面部分\nIn der Mitte 在中间\noben 在上面\nunten 在下面\nAuf der linken Seite / Auf der rechten Seite … 在左边，在右边\n以上方位词或短语可搭配: … sieht man / kann man … erkennen",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Im Vordergrund / Im Hintergrund … 在前面部分，在后面部分"
+        },
+        {
+          "type": "paragraph",
+          "text": "In der Mitte 在中间"
+        },
+        {
+          "type": "paragraph",
+          "text": "oben 在上面"
+        },
+        {
+          "type": "paragraph",
+          "text": "unten 在下面"
+        },
+        {
+          "type": "paragraph",
+          "text": "Auf der linken Seite / Auf der rechten Seite … 在左边，在右边"
+        },
+        {
+          "type": "paragraph",
+          "text": "以上方位词或短语可搭配: … sieht man / kann man … erkennen"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Im Vordergrund / Im Hintergrund …",
+          "zh": "在前面部分，在后面部分",
+          "kind": "sentence"
+        },
+        {
+          "de": "In der Mitte",
+          "zh": "在中间",
+          "kind": "phrase"
+        },
+        {
+          "de": "oben",
+          "zh": "在上面",
+          "kind": "word"
+        },
+        {
+          "de": "unten",
+          "zh": "在下面",
+          "kind": "word"
+        },
+        {
+          "de": "Auf der linken Seite / Auf der rechten Seite …",
+          "zh": "在左边，在右边",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

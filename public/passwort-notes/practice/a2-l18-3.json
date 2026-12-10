@@ -1,0 +1,614 @@
+{
+  "lessonId": "a2-l18-3",
+  "unitId": "pd-a2-l18-3",
+  "items": [
+    {
+      "id": "pd-a2-l18-3-v1",
+      "german": "der Wechsel",
+      "zh": "变化，变更 -> wechseln 动词",
+      "sentenceDe": "der Wechsel",
+      "sentenceZh": "变化，变更 -> wechseln 动词",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v2",
+      "german": "der Vorstand",
+      "zh": "董事会，理事会",
+      "sentenceDe": "der Vorstand",
+      "sentenceZh": "董事会，理事会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v3",
+      "german": "die Karriere",
+      "zh": "职场中成功的升迁",
+      "sentenceDe": "die Karriere",
+      "sentenceZh": "职场中成功的升迁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v4",
+      "german": "die Frist",
+      "zh": "期限规定的一段时间；gerecht 合适的",
+      "sentenceDe": "die Frist",
+      "sentenceZh": "期限规定的一段时间；gerecht 合适的",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v5",
+      "german": "die Heimat",
+      "zh": "背井离乡",
+      "sentenceDe": "die Heimat",
+      "sentenceZh": "背井离乡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v6",
+      "german": "das Land",
+      "zh": "离开祖国",
+      "sentenceDe": "das Land",
+      "sentenceZh": "离开祖国",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v7",
+      "german": "das Zimmer",
+      "zh": "离开房间/离开座位",
+      "sentenceDe": "das Zimmer",
+      "sentenceZh": "离开房间/离开座位",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v8",
+      "german": "die Familien",
+      "zh": "抛妻弃子",
+      "sentenceDe": "die Familien",
+      "sentenceZh": "抛妻弃子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v9",
+      "german": "die Nachfolgerin",
+      "zh": "继承人，接替者",
+      "sentenceDe": "die Nachfolgerin",
+      "sentenceZh": "继承人，接替者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v10",
+      "german": "die Neueinstellung",
+      "zh": "新雇用",
+      "sentenceDe": "die Neueinstellung",
+      "sentenceZh": "新雇用",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v11",
+      "german": "die Bücher",
+      "zh": "把书放到书架里去",
+      "sentenceDe": "die Bücher",
+      "sentenceZh": "把书放到书架里去",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v12",
+      "german": "das Auto",
+      "zh": "这辆车停在车库里",
+      "sentenceDe": "das Auto",
+      "sentenceZh": "这辆车停在车库里",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v13",
+      "german": "das Zeugnis",
+      "zh": "文凭，成绩单",
+      "sentenceDe": "das Zeugnis",
+      "sentenceZh": "文凭，成绩单",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v14",
+      "german": "das Prüfungszeugnis",
+      "zh": "考试成绩单",
+      "sentenceDe": "das Prüfungszeugnis",
+      "sentenceZh": "考试成绩单",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-v15",
+      "german": "die Seltenheit",
+      "zh": "稀有，罕见的事情",
+      "sentenceDe": "die Seltenheit",
+      "sentenceZh": "稀有，罕见的事情",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l18-3-p1",
+      "german": "Wechsel im Management",
+      "zh": "管理变更",
+      "sentenceDe": "Wechsel im Management",
+      "sentenceZh": "管理变更",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p2",
+      "german": "Im Management findet ein Wechsel statt.",
+      "zh": "管理层发生了变动。",
+      "sentenceDe": "Im Management findet ein Wechsel statt.",
+      "sentenceZh": "管理层发生了变动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p3",
+      "german": "statt/finden",
+      "zh": "举行，发生",
+      "sentenceDe": "statt/finden",
+      "sentenceZh": "举行，发生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p4",
+      "german": "Das letzte Konzert fand im Jahr 2000 statt.",
+      "zh": "最后一场演唱会在2000年举行。",
+      "sentenceDe": "Das letzte Konzert fand im Jahr 2000 statt.",
+      "sentenceZh": "最后一场演唱会在2000年举行。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p5",
+      "german": "Der Vorstand wählte bei seiner letzten Sitzung Yoshikatsu Ota zum neuen Präsidenten. Damit wird er Nachfolger von Osamu Kanaya.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Vorstand wählte bei seiner letzten Sitzung Yoshikatsu Ota zum neuen Präsidenten. Damit wird er Nachfolger von Osamu Kanaya.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p6",
+      "german": "der/die Vorsitzende, die Vorsitzenden",
+      "zh": "在俱乐部/党派内的主要负责人，主席",
+      "sentenceDe": "der/die Vorsitzende, die Vorsitzenden",
+      "sentenceZh": "在俱乐部/党派内的主要负责人，主席",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p7",
+      "german": "wählen",
+      "zh": "选择，选取；选定",
+      "sentenceDe": "wählen",
+      "sentenceZh": "选择，选取；选定",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p8",
+      "german": "einen Präsidenten wählen",
+      "zh": "选择一名新总统",
+      "sentenceDe": "einen Präsidenten wählen",
+      "sentenceZh": "选择一名新总统",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p9",
+      "german": "jn zur Vorsitzenden/zum Klassensprecher wählen",
+      "zh": "将某人选为主席/班长",
+      "sentenceDe": "jn zur Vorsitzenden/zum Klassensprecher wählen",
+      "sentenceZh": "将某人选为主席/班长",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p10",
+      "german": "Otas Karriere begann im April 1964 in der Minolta Camera Co. in Japan.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Otas Karriere begann im April 1964 in der Minolta Camera Co. in Japan.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p11",
+      "german": "Karrieren machen",
+      "zh": "渴望在职场中受到承认",
+      "sentenceDe": "Karrieren machen",
+      "sentenceZh": "渴望在职场中受到承认",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p12",
+      "german": "beginnen",
+      "zh": "动词变位：er beginnt, begann, hat begonnen",
+      "sentenceDe": "beginnen",
+      "sentenceZh": "动词变位：er beginnt, begann, hat begonnen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p13",
+      "german": "Seit 1975 leitete er den Kopierervertrieb und seit 1995 war er als geschäftsführender Direktor tätig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Seit 1975 leitete er den Kopierervertrieb und seit 1995 war er als geschäftsführender Direktor tätig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p14",
+      "german": "kommen",
+      "zh": "动词变位：er kommt, kam, ist gekommen",
+      "sentenceDe": "kommen",
+      "sentenceZh": "动词变位：er kommt, kam, ist gekommen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p15",
+      "german": "leiten",
+      "zh": "动词变位：er leitet, leitete, hat geleitet",
+      "sentenceDe": "leiten",
+      "sentenceZh": "动词变位：er leitet, leitete, hat geleitet",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p16",
+      "german": "Die langjährige Leiterin des Bereichs Großkunden Europa, Dr. Susanne Zielicke, verlässt aus privaten Gründen die Minolta Europa GmbH.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die langjährige Leiterin des Bereichs Großkunden Europa, Dr. Susanne Zielicke, verlässt aus privaten Gründen die Minolta Europa GmbH.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p17",
+      "german": "langjährig = viele Jahre = dauernd",
+      "zh": "很多年的，长期的",
+      "sentenceDe": "langjährig = viele Jahre = dauernd",
+      "sentenceZh": "很多年的，长期的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p18",
+      "german": "Sie kündigte fristgerecht zum Ende des Monats.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie kündigte fristgerecht zum Ende des Monats.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p19",
+      "german": "fristgerecht",
+      "zh": "按照规定期限的",
+      "sentenceDe": "fristgerecht",
+      "sentenceZh": "按照规定期限的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p20",
+      "german": "fristgemäß (书面语)，rechtzeitig/pünktlich (口语)",
+      "zh": "同义词",
+      "sentenceDe": "fristgemäß (书面语)，rechtzeitig/pünktlich (口语)",
+      "sentenceZh": "同义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p21",
+      "german": "mich für eine andere verlassen",
+      "zh": "为了别人抛弃了我",
+      "sentenceDe": "mich für eine andere verlassen",
+      "sentenceZh": "为了别人抛弃了我",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p22",
+      "german": "kündigen (主动)",
+      "zh": "离职；(被动) 解雇，被炒鱿鱼",
+      "sentenceDe": "kündigen (主动)",
+      "sentenceZh": "离职；(被动) 解雇，被炒鱿鱼",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p23",
+      "german": "Er ist gekündigt worden.",
+      "zh": "他被炒鱿鱼了。",
+      "sentenceDe": "Er ist gekündigt worden.",
+      "sentenceZh": "他被炒鱿鱼了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p24",
+      "german": "Ich habe bei der Firma gekündigt.",
+      "zh": "我离职了。",
+      "sentenceDe": "Ich habe bei der Firma gekündigt.",
+      "sentenceZh": "我离职了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p25",
+      "german": "Ihre Nachfolgerin ist Julia Geier, die bisher bei Troll & Söhne in Hannover tätig war und zum Monatsanfang bei Minolta beginnt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ihre Nachfolgerin ist Julia Geier, die bisher bei Troll & Söhne in Hannover tätig war und zum Monatsanfang bei Minolta beginnt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p26",
+      "german": "Jochen Wössner bestand mit großem Erfolg seine Abschlussprüfung als Industriekaufmann.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jochen Wössner bestand mit großem Erfolg seine Abschlussprüfung als Industriekaufmann.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p27",
+      "german": "eine Prüfung bestehen",
+      "zh": "表示通过考试",
+      "sentenceDe": "eine Prüfung bestehen",
+      "sentenceZh": "表示通过考试",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p28",
+      "german": "eine Prüfung gut bestehen",
+      "zh": "通过考试 (并且成绩很好)",
+      "sentenceDe": "eine Prüfung gut bestehen",
+      "sentenceZh": "通过考试 (并且成绩很好)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p29",
+      "german": "mit “gut” eine Prüfung bestehen",
+      "zh": "通过考试 (并且得到了一个 “良好”)",
+      "sentenceDe": "mit “gut” eine Prüfung bestehen",
+      "sentenceZh": "通过考试 (并且得到了一个 “良好”)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p30",
+      "german": "mit großem Erfolg eine Prüfung bestehen",
+      "zh": "通过考试 (并带着很大的成功)",
+      "sentenceDe": "mit großem Erfolg eine Prüfung bestehen",
+      "sentenceZh": "通过考试 (并带着很大的成功)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p31",
+      "german": "Der Azubi kam 1978 auf die Welt und beendete 1994 die Realschule. Von 1994 bis 1996 besuchte er eine kaufmännische Berufsfachschule und leistete anschließend seinen Wehrdienst.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Azubi kam 1978 auf die Welt und beendete 1994 die Realschule. Von 1994 bis 1996 besuchte er eine kaufmännische Berufsfachschule und leistete anschließend seinen Wehrdienst.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p32",
+      "german": "auf die Welt kommen",
+      "zh": "来到这个世界，出生",
+      "sentenceDe": "auf die Welt kommen",
+      "sentenceZh": "来到这个世界，出生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p33",
+      "german": "leisten",
+      "zh": "动词变位：er leistet, leistete, hat geleistet",
+      "sentenceDe": "leisten",
+      "sentenceZh": "动词变位：er leistet, leistete, hat geleistet",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p34",
+      "german": "1998 ging er zum Praktikum in die USA. Minolta stellte ihn im Jahr 2000 als Auszubildenden ein. Nach dreijähriger Lehre erhielt er gestern sein Prüfungszeugnis.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "1998 ging er zum Praktikum in die USA. Minolta stellte ihn im Jahr 2000 als Auszubildenden ein. Nach dreijähriger Lehre erhielt er gestern sein Prüfungszeugnis.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p35",
+      "german": "ein/stellen",
+      "zh": "雇佣，雇用",
+      "sentenceDe": "ein/stellen",
+      "sentenceZh": "雇佣，雇用",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p36",
+      "german": "jn ein/stellen",
+      "zh": "雇用某人",
+      "sentenceDe": "jn ein/stellen",
+      "sentenceZh": "雇用某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p37",
+      "german": "ein/stellen",
+      "zh": "把 … 放进来",
+      "sentenceDe": "ein/stellen",
+      "sentenceZh": "把 … 放进来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p38",
+      "german": "dreijährig",
+      "zh": "三年的",
+      "sentenceDe": "dreijährig",
+      "sentenceZh": "三年的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p39",
+      "german": "erhalten",
+      "zh": "得到，拿到",
+      "sentenceDe": "erhalten",
+      "sentenceZh": "得到，拿到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p40",
+      "german": "gehen",
+      "zh": "动词变位：er geht, ging, ist gegangen",
+      "sentenceDe": "gehen",
+      "sentenceZh": "动词变位：er geht, ging, ist gegangen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p41",
+      "german": "ein/stellen",
+      "zh": "动词变位：er stellt ein, stellte ein, hat eingestellt",
+      "sentenceDe": "ein/stellen",
+      "sentenceZh": "动词变位：er stellt ein, stellte ein, hat eingestellt",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p42",
+      "german": "erhalten",
+      "zh": "动词变位：er erhält, erhielt, hat erhalten",
+      "sentenceDe": "erhalten",
+      "sentenceZh": "动词变位：er erhält, erhielt, hat erhalten",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p43",
+      "german": "Elvira Obermann ist stolz auf 25 jahre Betriebszugehörigkeit bei Minolta.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Elvira Obermann ist stolz auf 25 jahre Betriebszugehörigkeit bei Minolta.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p44",
+      "german": "Herr Wössner, ich grüße Sie. Na, wie fühlt man sich als frisch gebackener Industriekaufmann?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Herr Wössner, ich grüße Sie. Na, wie fühlt man sich als frisch gebackener Industriekaufmann?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p45",
+      "german": "sich fühlen",
+      "zh": "感觉到，体会到",
+      "sentenceDe": "sich fühlen",
+      "sentenceZh": "感觉到，体会到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p46",
+      "german": "Ich fühle mich besser.",
+      "zh": "我觉得好多了。",
+      "sentenceDe": "Ich fühle mich besser.",
+      "sentenceZh": "我觉得好多了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p47",
+      "german": "Wie fühlen Sie sich?",
+      "zh": "您觉得怎么样？",
+      "sentenceDe": "Wie fühlen Sie sich?",
+      "sentenceZh": "您觉得怎么样？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p48",
+      "german": "Ich gratuliere Ihnen zu Ihrer Prüfung!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich gratuliere Ihnen zu Ihrer Prüfung!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p49",
+      "german": "jm zu etwas (D) gratulieren",
+      "zh": "祝贺某事",
+      "sentenceDe": "jm zu etwas (D) gratulieren",
+      "sentenceZh": "祝贺某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p50",
+      "german": "Ich gratuliere dir zum Geburtstag.",
+      "zh": "我祝你生日快乐。",
+      "sentenceDe": "Ich gratuliere dir zum Geburtstag.",
+      "sentenceZh": "我祝你生日快乐。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p51",
+      "german": "jm zur bestanden Prüfung gratulieren",
+      "zh": "恭喜通过考试",
+      "sentenceDe": "jm zur bestanden Prüfung gratulieren",
+      "sentenceZh": "恭喜通过考试",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p52",
+      "german": "Gratuliere!",
+      "zh": "恭喜！祝贺！",
+      "sentenceDe": "Gratuliere!",
+      "sentenceZh": "恭喜！祝贺！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p53",
+      "german": "Erst 1978 kam ich zu Minolta, da hatte ich schon zwei Kinder. Ich war also etwa so alt wie Sie heute.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Erst 1978 kam ich zu Minolta, da hatte ich schon zwei Kinder. Ich war also etwa so alt wie Sie heute.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p54",
+      "german": "etwa = ungefähr",
+      "zh": "大约，大概",
+      "sentenceDe": "etwa = ungefähr",
+      "sentenceZh": "大约，大概",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p55",
+      "german": "Ah, zu dieser Zeit war es in Deutschland noch relativ ungewöhnlich, dass Frauen berufstätig waren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ah, zu dieser Zeit war es in Deutschland noch relativ ungewöhnlich, dass Frauen berufstätig waren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p56",
+      "german": "relativ",
+      "zh": "相对的，比较的",
+      "sentenceDe": "relativ",
+      "sentenceZh": "相对的，比较的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p57",
+      "german": "Tja, die Zeiten haben sich geändert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Tja, die Zeiten haben sich geändert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p58",
+      "german": "etwas/jd ändert sich",
+      "zh": "某事改变了，某人改变了",
+      "sentenceDe": "etwas/jd ändert sich",
+      "sentenceZh": "某事改变了，某人改变了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p59",
+      "german": "Du hast dich sehr geändert.",
+      "zh": "你真的变了好多呀。",
+      "sentenceDe": "Du hast dich sehr geändert.",
+      "sentenceZh": "你真的变了好多呀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p60",
+      "german": "In den siebziger Jahren war eine japanische Firma in Deutschland auch eine Seltenheit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In den siebziger Jahren war eine japanische Firma in Deutschland auch eine Seltenheit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l18-3-p61",
+      "german": "selten",
+      "zh": "很少的，稀有的",
+      "sentenceDe": "selten",
+      "sentenceZh": "很少的，稀有的",
+      "pos": "phrase"
+    }
+  ]
+}

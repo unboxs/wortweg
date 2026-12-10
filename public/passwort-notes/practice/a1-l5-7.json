@@ -1,0 +1,189 @@
+{
+  "lessonId": "a1-l5-7",
+  "unitId": "pd-a1-l5-7",
+  "items": [
+    {
+      "id": "pd-a1-l5-7-p1",
+      "german": "Ich liebe dich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich liebe dich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p2",
+      "german": "Du liebst mich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Du liebst mich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p3",
+      "german": "Dich liebe ich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dich liebe ich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p4",
+      "german": "Mich liebst du.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mich liebst du.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-v1",
+      "german": "die Familienidylle",
+      "zh": "理想和谐的家庭生活",
+      "sentenceDe": "die Familienidylle",
+      "sentenceZh": "理想和谐的家庭生活",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-7-v2",
+      "german": "die Idylle",
+      "zh": "田园生活，放松和谐的生活状态。",
+      "sentenceDe": "die Idylle",
+      "sentenceZh": "田园生活，放松和谐的生活状态。",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-7-v3",
+      "german": "die Idealfrau",
+      "zh": "理想妻子",
+      "sentenceDe": "die Idealfrau",
+      "sentenceZh": "理想妻子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-7-v4",
+      "german": "das Glück",
+      "zh": "幸福",
+      "sentenceDe": "das Glück",
+      "sentenceZh": "幸福",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-7-v5",
+      "german": "Glück haben",
+      "zh": "运气好，很幸福",
+      "sentenceDe": "Glück haben",
+      "sentenceZh": "运气好，很幸福"
+    },
+    {
+      "id": "pd-a1-l5-7-p5",
+      "german": "ideal",
+      "zh": "理想的，完美的。",
+      "sentenceDe": "ideal",
+      "sentenceZh": "理想的，完美的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p6",
+      "german": "Ich habe Glück.",
+      "zh": "我运气真好，真幸福。",
+      "sentenceDe": "Ich habe Glück.",
+      "sentenceZh": "我运气真好，真幸福。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p7",
+      "german": "für",
+      "zh": "为了；对于...来说",
+      "sentenceDe": "für",
+      "sentenceZh": "为了；对于...来说",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p8",
+      "german": "ohne",
+      "zh": "没有...",
+      "sentenceDe": "ohne",
+      "sentenceZh": "没有...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p9",
+      "german": "Ich trinke Kaffee ohne Milch.",
+      "zh": "我喝咖啡不加牛奶。",
+      "sentenceDe": "Ich trinke Kaffee ohne Milch.",
+      "sentenceZh": "我喝咖啡不加牛奶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p10",
+      "german": "Wir gehen ins Restaurant ohne die Kinder.",
+      "zh": "我们没有带孩子们一起去饭店。",
+      "sentenceDe": "Wir gehen ins Restaurant ohne die Kinder.",
+      "sentenceZh": "我们没有带孩子们一起去饭店。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p11",
+      "german": "Können die Eltern für ihre Kinder alles machen?",
+      "zh": "父母真的能为孩子做所有的事情吗？",
+      "sentenceDe": "Können die Eltern für ihre Kinder alles machen?",
+      "sentenceZh": "父母真的能为孩子做所有的事情吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p12",
+      "german": "Ich brauche für meine Suppe noch etwas Gemüse.",
+      "zh": "为了我的汤我需要一些蔬菜。",
+      "sentenceDe": "Ich brauche für meine Suppe noch etwas Gemüse.",
+      "sentenceZh": "为了我的汤我需要一些蔬菜。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p13",
+      "german": "ohne",
+      "zh": "或 für 都可接人或物，但注意提问时是不同的。",
+      "sentenceDe": "ohne",
+      "sentenceZh": "或 für 都可接人或物，但注意提问时是不同的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p14",
+      "german": "Wir brauchen Geld für unsere Kinder.",
+      "zh": "为了我们的孩子，我们需要钱。",
+      "sentenceDe": "Wir brauchen Geld für unsere Kinder.",
+      "sentenceZh": "为了我们的孩子，我们需要钱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p15",
+      "german": "auf etw. warten",
+      "zh": "等待",
+      "sentenceDe": "auf etw. warten",
+      "sentenceZh": "等待",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p16",
+      "german": "Ich komme aus China.",
+      "zh": "我来自中国。",
+      "sentenceDe": "Ich komme aus China.",
+      "sentenceZh": "我来自中国。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p17",
+      "german": "Ich fahre nach Berlin.",
+      "zh": "我坐车去柏林。",
+      "sentenceDe": "Ich fahre nach Berlin.",
+      "sentenceZh": "我坐车去柏林。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-7-p18",
+      "german": "Ich lebe in Shanghai.",
+      "zh": "我生活在上海。",
+      "sentenceDe": "Ich lebe in Shanghai.",
+      "sentenceZh": "我生活在上海。",
+      "pos": "phrase"
+    }
+  ]
+}

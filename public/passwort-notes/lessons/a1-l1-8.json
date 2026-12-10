@@ -1,0 +1,572 @@
+{
+  "id": "a1-l1-8",
+  "level": "A1",
+  "lektion": 1,
+  "teil": 8,
+  "title": "Lektion 1-8 Auf Wiedersehen",
+  "topic": "Auf Wiedersehen",
+  "excerpt": "询问别人的信息；祈使句的用法",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 1"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 1"
+  ],
+  "date": "2013-06-16",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%201/2013/06/16/lektion-1-8.html",
+  "images": [
+    {
+      "path": "img/Passwort Deutsch/A1/Lektion 1-8/Visitenkarte.png",
+      "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%201-8/Visitenkarte.png",
+      "local_file": "repo/img/Passwort Deutsch/A1/Lektion 1-8/Visitenkarte.png",
+      "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%201-8/Visitenkarte.png"
+    }
+  ],
+  "sections": [
+    {
+      "id": "a1-l1-8-s01",
+      "order": 1,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "phrases",
+      "body_text": "1. Vielleicht kommt ihr einmal nach Köln.\n句序：副词占住首位，注意动词放第二位，主语紧跟动词。\n2. Oder du kommst mal nach Bremen.\noder 是一个不占位的连词，当它在句子首位时，不算第一位。\n[note] 德语中，邮政编码要写在城市前面，例如：28309, Bremen.",
+      "notes_zh": "德语中，邮政编码要写在城市前面，例如：28309, Bremen.",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Vielleicht kommt ihr einmal nach Köln."
+        },
+        {
+          "type": "paragraph",
+          "text": "句序：副词占住首位，注意动词放第二位，主语紧跟动词。"
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Oder du kommst mal nach Bremen."
+        },
+        {
+          "type": "paragraph",
+          "text": "oder 是一个不占位的连词，当它在句子首位时，不算第一位。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "德语中，邮政编码要写在城市前面，例如：28309, Bremen."
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Vielleicht kommt ihr einmal nach Köln.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Oder du kommst mal nach Bremen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "oder",
+          "zh": "是一个不占位的连词，当它在句子首位时，不算第一位。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-8-s02",
+      "order": 2,
+      "heading": "Visitenkarte (名片)",
+      "level": "h2",
+      "heading_path": [
+        "Visitenkarte (名片)"
+      ],
+      "kind": "other",
+      "body_text": "[image] img/Passwort Deutsch/A1/Lektion 1-8/Visitenkarte.png",
+      "notes_zh": "",
+      "tables": [],
+      "images": [
+        {
+          "path": "img/Passwort Deutsch/A1/Lektion 1-8/Visitenkarte.png",
+          "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%201-8/Visitenkarte.png",
+          "local_file": "repo/img/Passwort Deutsch/A1/Lektion 1-8/Visitenkarte.png",
+          "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%201-8/Visitenkarte.png"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "image": {
+            "path": "img/Passwort Deutsch/A1/Lektion 1-8/Visitenkarte.png",
+            "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%201-8/Visitenkarte.png",
+            "local_file": "repo/img/Passwort Deutsch/A1/Lektion 1-8/Visitenkarte.png"
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-8-s03",
+      "order": 3,
+      "heading": "1. 姓名：der Name -n",
+      "level": "h3",
+      "heading_path": [
+        "Visitenkarte (名片)",
+        "1. 姓名：der Name -n"
+      ],
+      "kind": "phrases",
+      "body_text": "Marlene Steinmann ist ein Name. / Marlene: der Vorname, 名; vor, 在...前面 / Steinmann: der Nachname, 姓; nach, 在...的后面",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Marlene Steinmann ist ein Name. / Marlene: der Vorname, 名; vor, 在...前面 / Steinmann: der Nachname, 姓; nach, 在...的后面"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Marlene Steinmann ist ein Name. / Marlene: der Vorname",
+          "zh": "名; vor, 在...前面 / Steinmann: der Nachname, 姓; nach, 在...的后面",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-8-s04",
+      "order": 4,
+      "heading": "2. 职业：der Beruf -e",
+      "level": "h3",
+      "heading_path": [
+        "Visitenkarte (名片)",
+        "2. 职业：der Beruf -e"
+      ],
+      "kind": "phrases",
+      "body_text": "Marlene Steinmann ist ein Fotografin. / Fotografin ist ein Beruf.",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Marlene Steinmann ist ein Fotografin. / Fotografin ist ein Beruf."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Marlene Steinmann ist ein Fotografin. / Fotografin ist ein Beruf.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-8-s05",
+      "order": 5,
+      "heading": "3. 地址：die Adresse -n",
+      "level": "h3",
+      "heading_path": [
+        "Visitenkarte (名片)",
+        "3. 地址：die Adresse -n"
+      ],
+      "kind": "phrases",
+      "body_text": "Lindenthaler Straße 24 (街名 + 门牌号) / 50935 Köln (邮编 + 城市名) / 50935：die Postleitzahl 邮政编码 = Post 邮政 + leit 引导 + zahl 数字",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lindenthaler Straße 24 (街名 + 门牌号) / 50935 Köln (邮编 + 城市名) / 50935：die Postleitzahl 邮政编码 = Post 邮政 + leit 引导 + zahl 数字"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Lindenthaler Straße",
+          "zh": "24 (街名 + 门牌号) / 50935 Köln (邮编 + 城市名) / 50935：die Postleitzahl 邮政编码 = Post 邮政 + leit 引导 + zahl 数字",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-8-s06",
+      "order": 6,
+      "heading": "4. 电话：die Telefonnummer -n",
+      "level": "h3",
+      "heading_path": [
+        "Visitenkarte (名片)",
+        "4. 电话：die Telefonnummer -n"
+      ],
+      "kind": "phrases",
+      "body_text": "Tel./Fax (电话/传真)：02 21/36 57 91 / 02 21：die Vorwahl 区号 = vor 在...之前 + Wahl 拨号",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tel./Fax (电话/传真)：02 21/36 57 91 / 02 21：die Vorwahl 区号 = vor 在...之前 + Wahl 拨号"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Tel./Fax",
+          "zh": "(电话/传真)：02 21/36 57 91 / 02 21：die Vorwahl 区号 = vor 在...之前 + Wahl 拨号",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-8-s07",
+      "order": 7,
+      "heading": "询问别人信息",
+      "level": "h2",
+      "heading_path": [
+        "询问别人信息"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-8-s08",
+      "order": 8,
+      "heading": "和对方是duzen关系",
+      "level": "h3",
+      "heading_path": [
+        "询问别人信息",
+        "和对方是duzen关系"
+      ],
+      "kind": "phrases",
+      "body_text": "Name:\n- Wie heißt du?\n- Wie ist dein Name?\nBeruf:\n- Was machst du?\n- Was bist du (von Beruf)?\nAdresse:\n- Wo wohnst du?\n- Wie ist deine Adresse?\nTelefonnummer:\n- Wie ist deine Telefonnummer?\n[note] 提问地址，姓名，电话的时候，均用疑问词 \"Wie\"。\n[note] 注：为什么有时候是 dein, 有时候是 deine? 因为 Name 是阳性的，Adresse, Telefonnummer 是阴性的，物主代词需要根据名词的词性，格数变化。",
+      "notes_zh": "提问地址，姓名，电话的时候，均用疑问词 \"Wie\"。\n注：为什么有时候是 dein, 有时候是 deine? 因为 Name 是阳性的，Adresse, Telefonnummer 是阴性的，物主代词需要根据名词的词性，格数变化。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Name:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wie heißt du?",
+              "children": []
+            },
+            {
+              "text": "Wie ist dein Name?",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Beruf:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Was machst du?",
+              "children": []
+            },
+            {
+              "text": "Was bist du (von Beruf)?",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Adresse:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wo wohnst du?",
+              "children": []
+            },
+            {
+              "text": "Wie ist deine Adresse?",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Telefonnummer:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wie ist deine Telefonnummer?",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "提问地址，姓名，电话的时候，均用疑问词 \"Wie\"。"
+            },
+            {
+              "type": "paragraph",
+              "text": "注：为什么有时候是 dein, 有时候是 deine? 因为 Name 是阳性的，Adresse, Telefonnummer 是阴性的，物主代词需要根据名词的词性，格数变化。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie heißt du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist dein Name?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Was machst du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Was bist du (von Beruf)?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo wohnst du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist deine Adresse?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist deine Telefonnummer?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-8-s09",
+      "order": 9,
+      "heading": "祈使句：Imperativsatz (即命令句)",
+      "level": "h2",
+      "heading_path": [
+        "祈使句：Imperativsatz (即命令句)"
+      ],
+      "kind": "mixed",
+      "body_text": "德语中，对象为“您”，“你”，“你们”时，所用的句子是不一样的。\n当对象为“您”时：祈使句：Imperativsatz (Sie)\nPosition I |  | \nVerb (Infinitiv) | Sie | ...\n例句 (Beispiele)：\n- HörenSie bitte die Dialog.\n- BuchstabierenSie das Verb.\n- OrdnenSie die Sätze.\n- AntwortenSie bitte.\n祈使句的构成规律：\n动词原形 + 人称代词 (Sie) + 所需宾语\n[note] 句中可加入 \"bitte\", 让句子更礼貌，位置可变。\n[note] - Hören Sie bitte die Dialog.\n[note] - Bitte hören Sie die Dialog.\n[note] - Hören Sie die Dialog bitte.\n[note] 特殊情况： sein\n[note] Seien Sie bitte ruhig! / ruhig: adj. 安静的 -> ruhig sein 保持安静\n[note] 牢记：sein 是唯一一个特殊情况，对“您”的祈使句中用 seien, 而不用原形 sein。",
+      "notes_zh": "句中可加入 \"bitte\", 让句子更礼貌，位置可变。\nHören Sie bitte die Dialog.\nBitte hören Sie die Dialog.\nHören Sie die Dialog bitte.\n特殊情况： sein\nSeien Sie bitte ruhig! / ruhig: adj. 安静的 -> ruhig sein 保持安静\n牢记：sein 是唯一一个特殊情况，对“您”的祈使句中用 seien, 而不用原形 sein。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Position I",
+              "",
+              ""
+            ],
+            [
+              "Verb (Infinitiv)",
+              "Sie",
+              "..."
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "德语中，对象为“您”，“你”，“你们”时，所用的句子是不一样的。"
+        },
+        {
+          "type": "paragraph",
+          "text": "当对象为“您”时：祈使句：Imperativsatz (Sie)"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Position I",
+                "",
+                ""
+              ],
+              [
+                "Verb (Infinitiv)",
+                "Sie",
+                "..."
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "例句 (Beispiele)："
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "HörenSie bitte die Dialog.",
+              "children": []
+            },
+            {
+              "text": "BuchstabierenSie das Verb.",
+              "children": []
+            },
+            {
+              "text": "OrdnenSie die Sätze.",
+              "children": []
+            },
+            {
+              "text": "AntwortenSie bitte.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "祈使句的构成规律："
+        },
+        {
+          "type": "paragraph",
+          "text": "动词原形 + 人称代词 (Sie) + 所需宾语"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "句中可加入 \"bitte\", 让句子更礼貌，位置可变。"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Hören Sie bitte die Dialog.",
+                  "children": []
+                },
+                {
+                  "text": "Bitte hören Sie die Dialog.",
+                  "children": []
+                },
+                {
+                  "text": "Hören Sie die Dialog bitte.",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "特殊情况： sein"
+            },
+            {
+              "type": "paragraph",
+              "text": "Seien Sie bitte ruhig! / ruhig: adj. 安静的 -> ruhig sein 保持安静"
+            },
+            {
+              "type": "paragraph",
+              "text": "牢记：sein 是唯一一个特殊情况，对“您”的祈使句中用 seien, 而不用原形 sein。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Imperativsatz (Sie)",
+          "zh": "当对象为“您”时：祈使句",
+          "kind": "phrase"
+        },
+        {
+          "de": "HörenSie bitte die Dialog.",
+          "kind": "sentence"
+        },
+        {
+          "de": "BuchstabierenSie das Verb.",
+          "kind": "sentence"
+        },
+        {
+          "de": "OrdnenSie die Sätze.",
+          "kind": "sentence"
+        },
+        {
+          "de": "AntwortenSie bitte.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Hören Sie bitte die Dialog.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Bitte hören Sie die Dialog.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Hören Sie die Dialog bitte.",
+          "kind": "sentence"
+        },
+        {
+          "de": "sein",
+          "zh": "特殊情况",
+          "kind": "word"
+        },
+        {
+          "de": "Seien Sie bitte ruhig! / ruhig: adj.",
+          "zh": "安静的 -> ruhig sein 保持安静",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

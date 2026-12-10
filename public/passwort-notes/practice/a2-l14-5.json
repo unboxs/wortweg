@@ -1,0 +1,334 @@
+{
+  "lessonId": "a2-l14-5",
+  "unitId": "pd-a2-l14-5",
+  "items": [
+    {
+      "id": "pd-a2-l14-5-v1",
+      "german": "die Uni",
+      "zh": "大学",
+      "sentenceDe": "die Uni",
+      "sentenceZh": "大学",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-5-v2",
+      "german": "der Wiederaufbau",
+      "zh": "重建",
+      "sentenceDe": "der Wiederaufbau",
+      "sentenceZh": "重建",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-5-v3",
+      "german": "die Vorbereitung",
+      "zh": "准备工作",
+      "sentenceDe": "die Vorbereitung",
+      "sentenceZh": "准备工作",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-5-v4",
+      "german": "der Denkmalpfleger",
+      "zh": "文物保护者",
+      "sentenceDe": "der Denkmalpfleger",
+      "sentenceZh": "文物保护者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-5-v5",
+      "german": "die Schönheit",
+      "zh": "美，美丽",
+      "sentenceDe": "die Schönheit",
+      "sentenceZh": "美，美丽",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-5-v6",
+      "german": "zurück/geben",
+      "zh": "送还，归还",
+      "sentenceDe": "zurück/geben",
+      "sentenceZh": "送还，归还",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-5-v7",
+      "german": "dazu/kommen",
+      "zh": "来到，出现",
+      "sentenceDe": "dazu/kommen",
+      "sentenceZh": "来到，出现",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-5-v8",
+      "german": "die Vermutung",
+      "zh": "猜测，估计",
+      "sentenceDe": "die Vermutung",
+      "sentenceZh": "猜测，估计",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-5-v9",
+      "german": "vermuten",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "vermuten",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-5-p1",
+      "german": "eine Reportage schreiben",
+      "zh": "写一篇报道",
+      "sentenceDe": "eine Reportage schreiben",
+      "sentenceZh": "写一篇报道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p2",
+      "german": "helfen bei (D)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "helfen bei (D)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p3",
+      "german": "jm. helfen",
+      "zh": "帮助某人",
+      "sentenceDe": "jm. helfen",
+      "sentenceZh": "帮助某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p4",
+      "german": "Zu Hause helfe ich meiner Mutter immer beim Haushalt.",
+      "zh": "我在家总是帮助妈妈做家务。",
+      "sentenceDe": "Zu Hause helfe ich meiner Mutter immer beim Haushalt.",
+      "sentenceZh": "我在家总是帮助妈妈做家务。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p5",
+      "german": "zusammen/setzen",
+      "zh": "装配，使构成整体 Jetzt setzen sie alte und neue Steine zusammen. 现在他们将老的和新的石块装配起来构成一个整体。",
+      "sentenceDe": "zusammen/setzen",
+      "sentenceZh": "装配，使构成整体 Jetzt setzen sie alte und neue Steine zusammen. 现在他们将老的和新的石块装配起来构成一个整体。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p6",
+      "german": "Dresdner (adj.)",
+      "zh": "德累斯顿的 Die Dresdner Frauenkirche ist weltberühmt. 德累斯顿的圣女教堂举世闻名。",
+      "sentenceDe": "Dresdner (adj.)",
+      "sentenceZh": "德累斯顿的 Die Dresdner Frauenkirche ist weltberühmt. 德累斯顿的圣女教堂举世闻名。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p7",
+      "german": "Dresden + er = Dresd(e)ner",
+      "zh": "德累斯顿的",
+      "sentenceDe": "Dresden + er = Dresd(e)ner",
+      "sentenceZh": "德累斯顿的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p8",
+      "german": "wieder auf/bauen",
+      "zh": "重新修建 In Deutschland hat man nach dem Krieg viele Gebäude wieder aufgebaut. 在德国战后人们也重新修建了非常多的建筑。",
+      "sentenceDe": "wieder auf/bauen",
+      "sentenceZh": "重新修建 In Deutschland hat man nach dem Krieg viele Gebäude wieder aufgebaut. 在德国战后人们也重新修建了非常多的建筑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p9",
+      "german": "jm. etwas (A) geben",
+      "zh": "给某人某样东西",
+      "sentenceDe": "jm. etwas (A) geben",
+      "sentenceZh": "给某人某样东西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p10",
+      "german": "Dresdner Bürger hatten die Idee, dieses wunderbare Bauwerk aus seinen Trümmern wiederaufzubauen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dresdner Bürger hatten die Idee, dieses wunderbare Bauwerk aus seinen Trümmern wiederaufzubauen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p11",
+      "german": "Ich habe die Idee. Ich werde Lehrein.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe die Idee. Ich werde Lehrein.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p12",
+      "german": "Ich habe die Idee, Lehrerin zu werden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe die Idee, Lehrerin zu werden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p13",
+      "german": "Ich habe die Idee. Ich kaufe ein neues Auto.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe die Idee. Ich kaufe ein neues Auto.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p14",
+      "german": "Ich habe die Idee, ein neues Auto zu kaufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe die Idee, ein neues Auto zu kaufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p15",
+      "german": "Keiner kann Dresden ohne Spende für den Wiederaufbau verlassen, wenn er die Steine der Frauenkirche berührt hat.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Keiner kann Dresden ohne Spende für den Wiederaufbau verlassen, wenn er die Steine der Frauenkirche berührt hat.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p16",
+      "german": "keiner",
+      "zh": "没有任何人",
+      "sentenceDe": "keiner",
+      "sentenceZh": "没有任何人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p17",
+      "german": "jn./etwas (A) verlassen",
+      "zh": "离开某人/某个地方",
+      "sentenceDe": "jn./etwas (A) verlassen",
+      "sentenceZh": "离开某人/某个地方",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p18",
+      "german": "Ich habe meine Heimat verlassen.",
+      "zh": "我离开了我的故乡。",
+      "sentenceDe": "Ich habe meine Heimat verlassen.",
+      "sentenceZh": "我离开了我的故乡。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p19",
+      "german": "der, dieser, jeder/ein-, welch-, kein-, mein",
+      "zh": "等冠词可以和名词连用，或者单独作为代词 (Pronomen) 出现。",
+      "sentenceDe": "der, dieser, jeder/ein-, welch-, kein-, mein",
+      "sentenceZh": "等冠词可以和名词连用，或者单独作为代词 (Pronomen) 出现。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p20",
+      "german": "Der schwarze Mantel gefällt mir sehr.",
+      "zh": "那件黑色的衣服我非常喜欢。",
+      "sentenceDe": "Der schwarze Mantel gefällt mir sehr.",
+      "sentenceZh": "那件黑色的衣服我非常喜欢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p21",
+      "german": "Das ist keine schlechte Idee.",
+      "zh": "这不是一个糟糕的主意。",
+      "sentenceDe": "Das ist keine schlechte Idee.",
+      "sentenceZh": "这不是一个糟糕的主意。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p22",
+      "german": "A: Ist das dein Haus?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "A: Ist das dein Haus?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p23",
+      "german": "B: Ja, das ist mein(e)s.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "B: Ja, das ist mein(e)s.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p24",
+      "german": "A: Wie schön! Ich möchte auch ein(e)s kaufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "A: Wie schön! Ich möchte auch ein(e)s kaufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p25",
+      "german": "Ich habe keine Hefte bei mir. Kannst du mir welche leihen?",
+      "zh": "我身边没有本子了，你可以借给我一些吗？",
+      "sentenceDe": "Ich habe keine Hefte bei mir. Kannst du mir welche leihen?",
+      "sentenceZh": "我身边没有本子了，你可以借给我一些吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p26",
+      "german": "der, die, das, dieser, diese, dieses",
+      "zh": "是指确定的一样事物，通常放在句首，并且重读。",
+      "sentenceDe": "der, die, das, dieser, diese, dieses",
+      "sentenceZh": "是指确定的一样事物，通常放在句首，并且重读。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p27",
+      "german": "Ich muss eine neue Uhr kaufen - diese hier ist kaputt.",
+      "zh": "我想要买一个钟 - 这里的这个坏掉了。",
+      "sentenceDe": "Ich muss eine neue Uhr kaufen - diese hier ist kaputt.",
+      "sentenceZh": "我想要买一个钟 - 这里的这个坏掉了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p28",
+      "german": "Wo ist Klaus? - Den habe ich schon nicht gesehen. Vielleicht ist er schon weg. Klaus",
+      "zh": "在哪里呢？- 那位 Klaus 我可没有看见。他可能已经走了。",
+      "sentenceDe": "Wo ist Klaus? - Den habe ich schon nicht gesehen. Vielleicht ist er schon weg. Klaus",
+      "sentenceZh": "在哪里呢？- 那位 Klaus 我可没有看见。他可能已经走了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p29",
+      "german": "jeder, alle, keiner",
+      "zh": "通常是指整体中的元素。",
+      "sentenceDe": "jeder, alle, keiner",
+      "sentenceZh": "通常是指整体中的元素。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p30",
+      "german": "Ich habe drei Brüder und ich verstehe mich mit jedem gut.",
+      "zh": "我有三个哥哥，我跟他们的关系都非常的好。",
+      "sentenceDe": "Ich habe drei Brüder und ich verstehe mich mit jedem gut.",
+      "sentenceZh": "我有三个哥哥，我跟他们的关系都非常的好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p31",
+      "german": "Keiner ist bisher verheiratet.",
+      "zh": "到现在他们其中没有任何人结婚。",
+      "sentenceDe": "Keiner ist bisher verheiratet.",
+      "sentenceZh": "到现在他们其中没有任何人结婚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-5-p32",
+      "german": "Hast du alles eingepackt?",
+      "zh": "你把所有的一切都已经打包好了吗？",
+      "sentenceDe": "Hast du alles eingepackt?",
+      "sentenceZh": "你把所有的一切都已经打包好了吗？",
+      "pos": "phrase"
+    }
+  ]
+}

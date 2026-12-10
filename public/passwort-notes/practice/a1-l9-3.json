@@ -1,0 +1,501 @@
+{
+  "lessonId": "a1-l9-3",
+  "unitId": "pd-a1-l9-3",
+  "items": [
+    {
+      "id": "pd-a1-l9-3-v1",
+      "german": "der Verkehr",
+      "zh": "交通",
+      "sentenceDe": "der Verkehr",
+      "sentenceZh": "交通",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v2",
+      "german": "der Stau",
+      "zh": "拥堵， 塞车",
+      "sentenceDe": "der Stau",
+      "sentenceZh": "拥堵， 塞车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v3",
+      "german": "der Verkehrsstau",
+      "zh": "交通拥堵 =",
+      "sentenceDe": "der Verkehrsstau",
+      "sentenceZh": "交通拥堵 =",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v4",
+      "german": "das Pendeln",
+      "zh": "来回奔波",
+      "sentenceDe": "das Pendeln",
+      "sentenceZh": "来回奔波",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v5",
+      "german": "der Pendler",
+      "zh": "(在别处工作) 来回奔波的人",
+      "sentenceDe": "der Pendler",
+      "sentenceZh": "(在别处工作) 来回奔波的人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v6",
+      "german": "das Verkehrsmittel",
+      "zh": "交通工具",
+      "sentenceDe": "das Verkehrsmittel",
+      "sentenceZh": "交通工具",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v7",
+      "german": "der Bus",
+      "zh": "公共汽车",
+      "sentenceDe": "der Bus",
+      "sentenceZh": "公共汽车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v8",
+      "german": "das Tram",
+      "zh": ") 有轨电车",
+      "sentenceDe": "das Tram",
+      "sentenceZh": ") 有轨电车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v9",
+      "german": "die Straßenbahn",
+      "zh": "(德国) 有轨电车",
+      "sentenceDe": "die Straßenbahn",
+      "sentenceZh": "(德国) 有轨电车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v10",
+      "german": "die S-Bahn",
+      "zh": "市内高速铁路",
+      "sentenceDe": "die S-Bahn",
+      "sentenceZh": "市内高速铁路",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v11",
+      "german": "die U-Bahn",
+      "zh": "地铁",
+      "sentenceDe": "die U-Bahn",
+      "sentenceZh": "地铁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v12",
+      "german": "das Motorrad",
+      "zh": "摩托车",
+      "sentenceDe": "das Motorrad",
+      "sentenceZh": "摩托车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v13",
+      "german": "das Velo",
+      "zh": ") 自行车",
+      "sentenceDe": "das Velo",
+      "sentenceZh": ") 自行车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v14",
+      "german": "die Arbeitszeit",
+      "zh": "工作时间",
+      "sentenceDe": "die Arbeitszeit",
+      "sentenceZh": "工作时间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v15",
+      "german": "der Sommer",
+      "zh": "夏季",
+      "sentenceDe": "der Sommer",
+      "sentenceZh": "夏季",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v16",
+      "german": "Spaß machen",
+      "zh": "使愉快， 使高兴",
+      "sentenceDe": "Spaß machen",
+      "sentenceZh": "使愉快， 使高兴"
+    },
+    {
+      "id": "pd-a1-l9-3-v17",
+      "german": "die Vor-",
+      "zh": "利弊",
+      "sentenceDe": "die Vor-",
+      "sentenceZh": "利弊",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-v18",
+      "german": "die Gefahr",
+      "zh": "危险",
+      "sentenceDe": "die Gefahr",
+      "sentenceZh": "危险",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l9-3-p1",
+      "german": "pendeln, pendelt, ist gependelt",
+      "zh": "来回奔波； pendeln (钟摆) 来回摆动， (人) 来回奔波",
+      "sentenceDe": "pendeln, pendelt, ist gependelt",
+      "sentenceZh": "来回奔波； pendeln (钟摆) 来回摆动， (人) 来回奔波",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p2",
+      "german": "um/steigen, er steigt um, ist umgestiegen",
+      "zh": "换乘； steigen 爬山， 向上攀登； um- 交换， 更替",
+      "sentenceDe": "um/steigen, er steigt um, ist umgestiegen",
+      "sentenceZh": "换乘； steigen 爬山， 向上攀登； um- 交换， 更替",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p3",
+      "german": "in die U-Bahn umsteigen",
+      "zh": "换乘地铁",
+      "sentenceDe": "in die U-Bahn umsteigen",
+      "sentenceZh": "换乘地铁",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p4",
+      "german": "bequem",
+      "zh": "舒适的 Das Auto ist aber auch sehr bequem. 这辆车也非常的舒适。",
+      "sentenceDe": "bequem",
+      "sentenceZh": "舒适的 Das Auto ist aber auch sehr bequem. 这辆车也非常的舒适。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p5",
+      "german": "Arbeitszeit = Arbeit + s (接续音) + Zeit",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Arbeitszeit = Arbeit + s (接续音) + Zeit",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p6",
+      "german": "unregelmäßig",
+      "zh": "不规则的 Im Gebirge ist die Landschaft ziemlich unregelmäßig. 大山里的景色是非常没有规律的。",
+      "sentenceDe": "unregelmäßig",
+      "sentenceZh": "不规则的 Im Gebirge ist die Landschaft ziemlich unregelmäßig. 大山里的景色是非常没有规律的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p7",
+      "german": "die Regel",
+      "zh": "规则； -mäßig 按照...",
+      "sentenceDe": "die Regel",
+      "sentenceZh": "规则； -mäßig 按照...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p8",
+      "german": "trotzdem",
+      "zh": "(尽管...) 仍然 Deutsch ist schwer. Trotzdem möchte ich es lernen. 德语很难。 尽管这样我还是想学习德语。",
+      "sentenceDe": "trotzdem",
+      "sentenceZh": "(尽管...) 仍然 Deutsch ist schwer. Trotzdem möchte ich es lernen. 德语很难。 尽管这样我还是想学习德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p9",
+      "german": "aber",
+      "zh": "是零占位连词， 后面用正语序。",
+      "sentenceDe": "aber",
+      "sentenceZh": "是零占位连词， 后面用正语序。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p10",
+      "german": "im = in dem",
+      "zh": "（笔记短语）",
+      "sentenceDe": "im = in dem",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p11",
+      "german": "zwar",
+      "zh": "虽然 Velofahren ist zwar nicht am schnellsten, aber am billigsten. 骑自行车虽然不是最快的， 但是却是最便宜， 成本最低廉的。",
+      "sentenceDe": "zwar",
+      "sentenceZh": "虽然 Velofahren ist zwar nicht am schnellsten, aber am billigsten. 骑自行车虽然不是最快的， 但是却是最便宜， 成本最低廉的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p12",
+      "german": "Zwar ist Velofahren nicht am schnellsten, aber am billigsten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zwar ist Velofahren nicht am schnellsten, aber am billigsten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p13",
+      "german": "zwar",
+      "zh": "在句中占位",
+      "sentenceDe": "zwar",
+      "sentenceZh": "在句中占位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p14",
+      "german": "sportlich",
+      "zh": "爱好运动的 Jan ist sportlich: Er spielt oft Fußball. Jan 非常爱运动： 他经常踢球。",
+      "sentenceDe": "sportlich",
+      "sentenceZh": "爱好运动的 Jan ist sportlich: Er spielt oft Fußball. Jan 非常爱运动： 他经常踢球。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p15",
+      "german": "jm. Spaß machen",
+      "zh": "使某人高兴",
+      "sentenceDe": "jm. Spaß machen",
+      "sentenceZh": "使某人高兴",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p16",
+      "german": "Das macht mir Spaß.",
+      "zh": "这件事给我制造了很多乐趣。",
+      "sentenceDe": "Das macht mir Spaß.",
+      "sentenceZh": "这件事给我制造了很多乐趣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p17",
+      "german": "mit",
+      "zh": "第三格， 作为间接宾语",
+      "sentenceDe": "mit",
+      "sentenceZh": "第三格， 作为间接宾语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p18",
+      "german": "Spaß",
+      "zh": "第四格宾语",
+      "sentenceDe": "Spaß",
+      "sentenceZh": "第四格宾语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p19",
+      "german": "anders",
+      "zh": "不同， 不一样 Können Sie das anders sagen? 你能换一种表达方式吗？",
+      "sentenceDe": "anders",
+      "sentenceZh": "不同， 不一样 Können Sie das anders sagen? 你能换一种表达方式吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p20",
+      "german": "Deutsche essen anders als wir.",
+      "zh": "德国人吃的和我们不一样。",
+      "sentenceDe": "Deutsche essen anders als wir.",
+      "sentenceZh": "德国人吃的和我们不一样。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p21",
+      "german": "anders als...",
+      "zh": "和...不一样",
+      "sentenceDe": "anders als...",
+      "sentenceZh": "和...不一样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p22",
+      "german": "nicht so...wie...",
+      "zh": "与...不一样 Das Velo ist nicht so schnell wie das Auto. 自行车可没有汽车那么快。",
+      "sentenceDe": "nicht so...wie...",
+      "sentenceZh": "与...不一样 Das Velo ist nicht so schnell wie das Auto. 自行车可没有汽车那么快。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p23",
+      "german": "umweltfreundlich",
+      "zh": "对环境无害的， 环保的 Das Straßenbahn ist umweltfreundlich. 有轨电车非常的环保。",
+      "sentenceDe": "umweltfreundlich",
+      "sentenceZh": "对环境无害的， 环保的 Das Straßenbahn ist umweltfreundlich. 有轨电车非常的环保。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p24",
+      "german": "umweltfreundlich = die Umwelt (环境) + freundlich (友好的)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "umweltfreundlich = die Umwelt (环境) + freundlich (友好的)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p25",
+      "german": "gefährlich",
+      "zh": "危险的 Auto und Fahrrad sind wirklich gefährlich als die Straßenbahn. 汽车和自行车真的要比有轨电车更加危险。",
+      "sentenceDe": "gefährlich",
+      "sentenceZh": "危险的 Auto und Fahrrad sind wirklich gefährlich als die Straßenbahn. 汽车和自行车真的要比有轨电车更加危险。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p26",
+      "german": "in Gefahr",
+      "zh": "处于危险中",
+      "sentenceDe": "in Gefahr",
+      "sentenceZh": "处于危险中",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p27",
+      "german": "fahren (不及物) mit dem Zug fahren",
+      "zh": "坐火车",
+      "sentenceDe": "fahren (不及物) mit dem Zug fahren",
+      "sentenceZh": "坐火车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p28",
+      "german": "nehmen",
+      "zh": "(及物 = take) den Zug nehmen",
+      "sentenceDe": "nehmen",
+      "sentenceZh": "(及物 = take) den Zug nehmen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p29",
+      "german": "Ich laufe schneller als Markus. Aber Hans läuft am schnellsten (作状语).",
+      "zh": "我虽然跑得比 Markus 快， 但是 Hans 是跑得最快的。",
+      "sentenceDe": "Ich laufe schneller als Markus. Aber Hans läuft am schnellsten (作状语).",
+      "sentenceZh": "我虽然跑得比 Markus 快， 但是 Hans 是跑得最快的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p30",
+      "german": "Zu Hause ist mein Zimmer am kleinsten (作表语).",
+      "zh": "在家里我的房间最小了。",
+      "sentenceDe": "Zu Hause ist mein Zimmer am kleinsten (作表语).",
+      "sentenceZh": "在家里我的房间最小了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p31",
+      "german": "Welche Frau ist am schönsten (作表语)?",
+      "zh": "哪个女人是最美丽的？",
+      "sentenceDe": "Welche Frau ist am schönsten (作表语)?",
+      "sentenceZh": "哪个女人是最美丽的？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p32",
+      "german": "am + -sten。",
+      "zh": "最高级在句子中作状语或者表语， 则最高级的构成为",
+      "sentenceDe": "am + -sten。",
+      "sentenceZh": "最高级在句子中作状语或者表语， 则最高级的构成为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p33",
+      "german": "groß größten",
+      "zh": "（笔记短语）",
+      "sentenceDe": "groß größten",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p34",
+      "german": "A > B",
+      "zh": "（笔记短语）",
+      "sentenceDe": "A > B",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p35",
+      "german": "Das Auto ist schneller als das Fahrrad.",
+      "zh": "汽车要比自行车快。",
+      "sentenceDe": "Das Auto ist schneller als das Fahrrad.",
+      "sentenceZh": "汽车要比自行车快。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p36",
+      "german": "A = B",
+      "zh": "（笔记短语）",
+      "sentenceDe": "A = B",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p37",
+      "german": "Das Auto ist so schnell wie der Bus.",
+      "zh": "汽车和公共汽车一样快。",
+      "sentenceDe": "Das Auto ist so schnell wie der Bus.",
+      "sentenceZh": "汽车和公共汽车一样快。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p38",
+      "german": "A < B",
+      "zh": "（笔记短语）",
+      "sentenceDe": "A < B",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p39",
+      "german": "Das Auto ist nich so schnell wie die U-Bahn.",
+      "zh": "汽车没有地铁快。",
+      "sentenceDe": "Das Auto ist nich so schnell wie die U-Bahn.",
+      "sentenceZh": "汽车没有地铁快。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p40",
+      "german": "als",
+      "zh": "和 wie 后面所加名词格数， 由比较对象的格数决定。 例句中 U-Bahn 的格数由 das Auto 决定， 所以都是一格。",
+      "sentenceDe": "als",
+      "sentenceZh": "和 wie 后面所加名词格数， 由比较对象的格数决定。 例句中 U-Bahn 的格数由 das Auto 决定， 所以都是一格。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p41",
+      "german": "Ich bin 1,65 Meter groß. Anna ist auch 1,65 Meter groß.",
+      "zh": "我1米65， 安娜也1米65。",
+      "sentenceDe": "Ich bin 1,65 Meter groß. Anna ist auch 1,65 Meter groß.",
+      "sentenceZh": "我1米65， 安娜也1米65。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p42",
+      "german": "Ich bin so groß wie Anna.",
+      "zh": "我和安娜一样高。",
+      "sentenceDe": "Ich bin so groß wie Anna.",
+      "sentenceZh": "我和安娜一样高。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p43",
+      "german": "Ich bin genauso groß wie Anna.",
+      "zh": "我和安娜一模一样高。",
+      "sentenceDe": "Ich bin genauso groß wie Anna.",
+      "sentenceZh": "我和安娜一模一样高。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l9-3-p44",
+      "german": "Ich bin ebenso groß wie Anna.",
+      "zh": "我和安娜一模一样高。",
+      "sentenceDe": "Ich bin ebenso groß wie Anna.",
+      "sentenceZh": "我和安娜一模一样高。",
+      "pos": "phrase"
+    }
+  ]
+}

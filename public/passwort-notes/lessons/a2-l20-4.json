@@ -1,0 +1,925 @@
+{
+  "id": "a2-l20-4",
+  "level": "A2",
+  "lektion": 20,
+  "teil": 4,
+  "title": "Lektion 20-4 Helmut Rivoirs Versicherungen",
+  "topic": "Helmut Rivoirs Versicherungen",
+  "excerpt": "Nebensätze mit um … zu",
+  "categories": [
+    "Passwort Deutsch",
+    "A2",
+    "Lektion 20"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A2",
+    "Passwort Deutsch A2 Lektion 20"
+  ],
+  "date": "2014-09-22",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a2/lektion%2020/2014/09/22/lektion-20-4.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a2-l20-4-s01",
+      "order": 1,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l20-4-s02",
+      "order": 2,
+      "heading": "Nebensätze mit um … zu",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Nebensätze mit um … zu"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l20-4-s03",
+      "order": 3,
+      "heading": "damit 从句",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Nebensätze mit um … zu",
+        "damit 从句"
+      ],
+      "kind": "grammar",
+      "body_text": "- damit 引导目的从句，在句子中可以翻译为 “为了，以便”。\n- damit 引导的从句，遵循一般从句的结构，变位动词放在句尾。\n- damit 引导的从句可以单独成句，但是句子的主语必须为人。\n- 对于 damit 引导的从句部分提问，可以用 wozu。\nHauptsatz | Nebensatz | \nGeh früh ins Bett, | damit du morgen nicht spät in die Schule gehst. | 早点上床睡觉，这样你明天上学才不会迟到。\n提问：Wozu gehe ich früh ins Bett? 我为什么那么早睡觉呢？\n回答：Damit du morgen nicht spät in die Schule gehst.\n- Wozu geben Sie mir eine Spitze? 您为什么给我打针？\n- Damit Sie keine Schmerzen mehr spüren. 为了给你止痛。",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Hauptsatz",
+              "Nebensatz",
+              ""
+            ],
+            [
+              "Geh früh ins Bett,",
+              "damit du morgen nicht spät in die Schule gehst.",
+              "早点上床睡觉，这样你明天上学才不会迟到。"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "damit 引导目的从句，在句子中可以翻译为 “为了，以便”。",
+              "children": []
+            },
+            {
+              "text": "damit 引导的从句，遵循一般从句的结构，变位动词放在句尾。",
+              "children": []
+            },
+            {
+              "text": "damit 引导的从句可以单独成句，但是句子的主语必须为人。",
+              "children": []
+            },
+            {
+              "text": "对于 damit 引导的从句部分提问，可以用 wozu。",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Hauptsatz",
+                "Nebensatz",
+                ""
+              ],
+              [
+                "Geh früh ins Bett,",
+                "damit du morgen nicht spät in die Schule gehst.",
+                "早点上床睡觉，这样你明天上学才不会迟到。"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "提问：Wozu gehe ich früh ins Bett? 我为什么那么早睡觉呢？"
+        },
+        {
+          "type": "paragraph",
+          "text": "回答：Damit du morgen nicht spät in die Schule gehst."
+        },
+        {
+          "type": "paragraph",
+          "text": "- Wozu geben Sie mir eine Spitze? 您为什么给我打针？"
+        },
+        {
+          "type": "paragraph",
+          "text": "- Damit Sie keine Schmerzen mehr spüren. 为了给你止痛。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "damit",
+          "zh": "引导目的从句，在句子中可以翻译为 “为了，以便”。",
+          "kind": "word"
+        },
+        {
+          "de": "damit",
+          "zh": "引导的从句，遵循一般从句的结构，变位动词放在句尾。",
+          "kind": "word"
+        },
+        {
+          "de": "damit",
+          "zh": "引导的从句可以单独成句，但是句子的主语必须为人。",
+          "kind": "word"
+        },
+        {
+          "de": "Geh früh ins Bett, damit du morgen nicht spät in die Schule gehst.",
+          "zh": "早点上床睡觉，这样你明天上学才不会迟到。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wozu geben Sie mir eine Spitze?",
+          "zh": "您为什么给我打针？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Damit Sie keine Schmerzen mehr spüren.",
+          "zh": "为了给你止痛。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l20-4-s04",
+      "order": 4,
+      "heading": "主从句主语相同的时候，可以用 um … zu",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Nebensätze mit um … zu",
+        "主从句主语相同的时候，可以用 um … zu"
+      ],
+      "kind": "grammar",
+      "body_text": "Ich gehe früh ins Bett, damit ich morgen nicht spät in die Schule gehe.\n句型转换：Ich gehe früh ins Bett, um morgen nicht spät in die Schule zu gehen.\n1. um … zu 引导的目的从句，其从句主语必须和主句主语相同，且从句中不出现主语。\nHerr Rivoir hat eine Rentenversicherung, um im Alter eine Rente zu bekommen. Rivoir 先生买了养老保险，以便年纪大了以后可以获得养老金。\n分解：Herr Rivoir hat eine Rentenversicherung.\nEr bekommt im Alter eine Rente.\nEin Autofahrer braucht einen Schlüssel, um den Motor an- und auszumachen. 司机需要钥匙，以便于可以发动或者是停止汽车。\n分解：Ein Autofahrer braucht einen Schlüssel.\nEr macht den Motor an und aus.\n注：可分动词 zu 放在可分前缀和动词词干中间。\n2. um … zu 引导目的从句，zu 后面所接动词，使用动词原形。\nIch arbeite sehr fleißig, um mehr Geld zu verdienen. 为了赚更多的钱，我工作很努力。\n分解：Ich arbeite sehr fleißig.\nIch verdine mehr Geld.\nIch lerne Deutsch, um in Deutschland einfacher zu leben. 为了在德国生活更简单，我学习德语。\n分解：Ich lerne Deutsch.\nIch lebe in Deutschland einfacher.\n3. 如果从句中又多个动词，比如被动语态中有 werden 助动词以及实义动词，或者是情态动词加实义动词，我们将变位动词置于最后。\nIch habe die Klingel abgestellt.\nIch werde nicht gestört.\n转换成从句：\nIch habe die Klingel abgestellt, um nicht gestört zu werden. 为了不被打扰，我把闹铃关掉了。\nIch lerne Deutsch.\nIch kann mit den Deutschen besser reden.\n转换成从句：\nIch lerne Deutsch, um mit den Deutschen besser reden zu können. 为了跟德国人更好的交流，我学习德语。\n4. 当主从句主语相同时，damit 和 um … zu 从句可以相互转换。\nIch arbeite sehr fleißig, um mehr Geld zu verdienen.\n句型转换：Ich arbeite sehr fleißig, damit ich mehr Geld verdiene.\nIch lerne Deutsch, um in Deutschland einfacher zu leben.\n句型转换：Ich lerne Deutsch, damit ich in Deutschland einfacher lebe.\n5. 对 um … zu 从句提问，我们用 warum/wozu。\nIch arbeite sehr fleißig, um mehr Geld zu verdienen. (对划线部分提问)\nWarum/Wozu arbeitest du sehr fleißig?\n对比：\nIch arbeite sehr fleißig, damit ich mehr Geld verdiene. (对划线部分提问)\nWozu arbeitest du sehr fleißig?",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ich gehe früh ins Bett, damit ich morgen nicht spät in die Schule gehe."
+        },
+        {
+          "type": "paragraph",
+          "text": "句型转换：Ich gehe früh ins Bett, um morgen nicht spät in die Schule zu gehen."
+        },
+        {
+          "type": "paragraph",
+          "text": "1. um … zu 引导的目的从句，其从句主语必须和主句主语相同，且从句中不出现主语。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Herr Rivoir hat eine Rentenversicherung, um im Alter eine Rente zu bekommen. Rivoir 先生买了养老保险，以便年纪大了以后可以获得养老金。"
+        },
+        {
+          "type": "paragraph",
+          "text": "分解：Herr Rivoir hat eine Rentenversicherung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Er bekommt im Alter eine Rente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ein Autofahrer braucht einen Schlüssel, um den Motor an- und auszumachen. 司机需要钥匙，以便于可以发动或者是停止汽车。"
+        },
+        {
+          "type": "paragraph",
+          "text": "分解：Ein Autofahrer braucht einen Schlüssel."
+        },
+        {
+          "type": "paragraph",
+          "text": "Er macht den Motor an und aus."
+        },
+        {
+          "type": "paragraph",
+          "text": "注：可分动词 zu 放在可分前缀和动词词干中间。"
+        },
+        {
+          "type": "paragraph",
+          "text": "2. um … zu 引导目的从句，zu 后面所接动词，使用动词原形。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen. 为了赚更多的钱，我工作很努力。"
+        },
+        {
+          "type": "paragraph",
+          "text": "分解：Ich arbeite sehr fleißig."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich verdine mehr Geld."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich lerne Deutsch, um in Deutschland einfacher zu leben. 为了在德国生活更简单，我学习德语。"
+        },
+        {
+          "type": "paragraph",
+          "text": "分解：Ich lerne Deutsch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich lebe in Deutschland einfacher."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. 如果从句中又多个动词，比如被动语态中有 werden 助动词以及实义动词，或者是情态动词加实义动词，我们将变位动词置于最后。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich habe die Klingel abgestellt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich werde nicht gestört."
+        },
+        {
+          "type": "paragraph",
+          "text": "转换成从句："
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich habe die Klingel abgestellt, um nicht gestört zu werden. 为了不被打扰，我把闹铃关掉了。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich lerne Deutsch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich kann mit den Deutschen besser reden."
+        },
+        {
+          "type": "paragraph",
+          "text": "转换成从句："
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich lerne Deutsch, um mit den Deutschen besser reden zu können. 为了跟德国人更好的交流，我学习德语。"
+        },
+        {
+          "type": "paragraph",
+          "text": "4. 当主从句主语相同时，damit 和 um … zu 从句可以相互转换。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen."
+        },
+        {
+          "type": "paragraph",
+          "text": "句型转换：Ich arbeite sehr fleißig, damit ich mehr Geld verdiene."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich lerne Deutsch, um in Deutschland einfacher zu leben."
+        },
+        {
+          "type": "paragraph",
+          "text": "句型转换：Ich lerne Deutsch, damit ich in Deutschland einfacher lebe."
+        },
+        {
+          "type": "paragraph",
+          "text": "5. 对 um … zu 从句提问，我们用 warum/wozu。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen. (对划线部分提问)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Warum/Wozu arbeitest du sehr fleißig?"
+        },
+        {
+          "type": "paragraph",
+          "text": "对比："
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich arbeite sehr fleißig, damit ich mehr Geld verdiene. (对划线部分提问)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wozu arbeitest du sehr fleißig?"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich gehe früh ins Bett, damit ich morgen nicht spät in die Schule gehe.",
+          "kind": "sentence"
+        },
+        {
+          "de": "um … zu",
+          "zh": "引导的目的从句，其从句主语必须和主句主语相同，且从句中不出现主语。",
+          "kind": "phrase"
+        },
+        {
+          "de": "Herr Rivoir hat eine Rentenversicherung, um im Alter eine Rente zu bekommen. Rivoir",
+          "zh": "先生买了养老保险，以便年纪大了以后可以获得养老金。",
+          "kind": "phrase"
+        },
+        {
+          "de": "Er bekommt im Alter eine Rente.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ein Autofahrer braucht einen Schlüssel, um den Motor an- und auszumachen.",
+          "zh": "司机需要钥匙，以便于可以发动或者是停止汽车。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Er macht den Motor an und aus.",
+          "kind": "sentence"
+        },
+        {
+          "de": "um … zu",
+          "zh": "引导目的从句，zu 后面所接动词，使用动词原形。",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen.",
+          "zh": "为了赚更多的钱，我工作很努力。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich arbeite sehr fleißig.",
+          "zh": "分解",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich verdine mehr Geld.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich lerne Deutsch, um in Deutschland einfacher zu leben.",
+          "zh": "为了在德国生活更简单，我学习德语。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich lerne Deutsch.",
+          "zh": "分解",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich lebe in Deutschland einfacher.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe die Klingel abgestellt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich werde nicht gestört.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich habe die Klingel abgestellt, um nicht gestört zu werden.",
+          "zh": "为了不被打扰，我把闹铃关掉了。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich lerne Deutsch.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich kann mit den Deutschen besser reden.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich lerne Deutsch, um mit den Deutschen besser reden zu können.",
+          "zh": "为了跟德国人更好的交流，我学习德语。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich lerne Deutsch, um in Deutschland einfacher zu leben.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich arbeite sehr fleißig, um mehr Geld zu verdienen. (对划线部分提问)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Warum/Wozu arbeitest du sehr fleißig?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich arbeite sehr fleißig, damit ich mehr Geld verdiene. (对划线部分提问)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Wozu arbeitest du sehr fleißig?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l20-4-s05",
+      "order": 5,
+      "heading": "单词讲解",
+      "level": "h2",
+      "heading_path": [
+        "单词讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. die Rentenversicherung, -en 养老保险 Zurzeit wird über Veränderungen bei der Rentenversicherung diskutiert. 目前我们正在讨论养老保险的修订方案。\n[note] über + A diskutieren 讨论关于什么的问题",
+      "notes_zh": "über + A diskutieren 讨论关于什么的问题",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. die Rentenversicherung, -en 养老保险 Zurzeit wird über Veränderungen bei der Rentenversicherung diskutiert. 目前我们正在讨论养老保险的修订方案。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "über + A diskutieren 讨论关于什么的问题"
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": [
+        {
+          "lemma": "Rentenversicherung",
+          "article": "die",
+          "plural": "-en",
+          "zh": "养老保险",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a2-l20-4-s06",
+      "order": 6,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "mixed",
+      "body_text": "1. Wozu hat Herr Rivoir eine Haftpflichtversicherung? Die braucht er, um keinen Schadensersatz zahlen zu müssen.\n[note] der Schadensersatz (nur Sing.) 损失赔偿\n[note] Er muss den Schadensersatz zahlen.\n[note] 否定：Er braucht keinen Schadensersatz zu zahlen.\n2. Wozu hat Herr Rivior eine Rentenversicherung?\n[note] Die hat er, um im Alter, eine Rente zu bekommen.\n[note] im Alter 年纪大了的时候\n3. Wozu hat Herr Rivoir eine Rechtsschutzversicherung? Die hat er, um bei einem Rechtsstreit keine Anwalts- und Gerichtskosten zu haben.\n[note] der Rechtsstreit (nur Sing.) 诉讼，官司\n[note] die Anwaltskosten 律师费\n[note] die Gerichtskosten 诉讼费\n[note] Der Rechtsstreit kostete ihn viel Geld. 诉讼花费了他很多钱。\n4. Wozu hat Herr Rivoir eine Krankenversicherung? Die braucht er, um Arztbesuche und Krankenhausaufenthalte nicht selbst bezahlen zu müssen.\n[note] der Krankenhausaufenthalt, -e 住院 = das Krankenhaus (医院) + der Aufenthalt (停留)\n[note] 句型转换：Mit einer Krankenversicherung braucht er Arztbesuche und Krankenhausaufenthalte nicht selbst zu bezahlen.",
+      "notes_zh": "der Schadensersatz (nur Sing.) 损失赔偿\nEr muss den Schadensersatz zahlen.\n否定：Er braucht keinen Schadensersatz zu zahlen.\nDie hat er, um im Alter, eine Rente zu bekommen.\nim Alter 年纪大了的时候\nder Rechtsstreit (nur Sing.) 诉讼，官司\ndie Anwaltskosten 律师费\ndie Gerichtskosten 诉讼费\nDer Rechtsstreit kostete ihn viel Geld. 诉讼花费了他很多钱。\nder Krankenhausaufenthalt, -e 住院 = das Krankenhaus (医院) + der Aufenthalt (停留)\n句型转换：Mit einer Krankenversicherung braucht er Arztbesuche und Krankenhausaufenthalte nicht selbst zu bezahlen.",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Wozu hat Herr Rivoir eine Haftpflichtversicherung? Die braucht er, um keinen Schadensersatz zahlen zu müssen."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "der Schadensersatz (nur Sing.) 损失赔偿"
+            },
+            {
+              "type": "paragraph",
+              "text": "Er muss den Schadensersatz zahlen."
+            },
+            {
+              "type": "paragraph",
+              "text": "否定：Er braucht keinen Schadensersatz zu zahlen."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Wozu hat Herr Rivior eine Rentenversicherung?"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Die hat er, um im Alter, eine Rente zu bekommen."
+            },
+            {
+              "type": "paragraph",
+              "text": "im Alter 年纪大了的时候"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Wozu hat Herr Rivoir eine Rechtsschutzversicherung? Die hat er, um bei einem Rechtsstreit keine Anwalts- und Gerichtskosten zu haben."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "der Rechtsstreit (nur Sing.) 诉讼，官司"
+            },
+            {
+              "type": "paragraph",
+              "text": "die Anwaltskosten 律师费"
+            },
+            {
+              "type": "paragraph",
+              "text": "die Gerichtskosten 诉讼费"
+            },
+            {
+              "type": "paragraph",
+              "text": "Der Rechtsstreit kostete ihn viel Geld. 诉讼花费了他很多钱。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Wozu hat Herr Rivoir eine Krankenversicherung? Die braucht er, um Arztbesuche und Krankenhausaufenthalte nicht selbst bezahlen zu müssen."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "der Krankenhausaufenthalt, -e 住院 = das Krankenhaus (医院) + der Aufenthalt (停留)"
+            },
+            {
+              "type": "paragraph",
+              "text": "句型转换：Mit einer Krankenversicherung braucht er Arztbesuche und Krankenhausaufenthalte nicht selbst zu bezahlen."
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wozu hat Herr Rivoir eine Haftpflichtversicherung? Die braucht er, um keinen Schadensersatz zahlen zu müssen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Er muss den Schadensersatz zahlen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wozu hat Herr Rivior eine Rentenversicherung?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die hat er, um im Alter, eine Rente zu bekommen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "im Alter",
+          "zh": "年纪大了的时候",
+          "kind": "phrase"
+        },
+        {
+          "de": "Wozu hat Herr Rivoir eine Rechtsschutzversicherung? Die hat er, um bei einem Rechtsstreit keine Anwalts- und Gerichtskosten zu haben.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Der Rechtsstreit kostete ihn viel Geld.",
+          "zh": "诉讼花费了他很多钱。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wozu hat Herr Rivoir eine Krankenversicherung? Die braucht er, um Arztbesuche und Krankenhausaufenthalte nicht selbst bezahlen zu müssen.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Schadensersatz",
+          "article": "der",
+          "zh": "损失赔偿",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Rechtsstreit",
+          "article": "der",
+          "zh": "诉讼，官司",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Anwaltskosten",
+          "article": "die",
+          "zh": "律师费",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Gerichtskosten",
+          "article": "die",
+          "zh": "诉讼费",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Krankenhausaufenthalt",
+          "article": "der",
+          "plural": "-e",
+          "zh": "住院 =",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a2-l20-4-s07",
+      "order": 7,
+      "heading": "接电话",
+      "level": "h3",
+      "heading_path": [
+        "重点讲解",
+        "接电话"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l20-4-s08",
+      "order": 8,
+      "heading": "1. 接电话互报姓名。",
+      "level": "h4",
+      "heading_path": [
+        "重点讲解",
+        "接电话",
+        "1. 接电话互报姓名。"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l20-4-s09",
+      "order": 9,
+      "heading": "2. 有问题要求助或者咨询某个人或者某个机构，措辞需要礼貌，一般都用尊称。",
+      "level": "h4",
+      "heading_path": [
+        "重点讲解",
+        "接电话",
+        "2. 有问题要求助或者咨询某个人或者某个机构，措辞需要礼貌，一般都用尊称。"
+      ],
+      "kind": "phrases",
+      "body_text": "Was kann ich für Sie tun? 我能为您做什么呢？\nIch hätte ein paar Frage XXX\nBin ich bei Ihnen richtig? 你是正确的人吗？\nSind Sie dafuer zuständig, dass … 您是这块的负责人吗？\nKleinen Moment, bitte. / Einen Moment / Augenblick bitte. 请稍等。\nBleiben Sie bitte dran. 请不要离开。\nIch verbinde Sie mit der zuständigen Abteilung. 我帮您转接到负责的部门。\nKönnten Sie mich bitte verbinden? 您能帮我连线一下吗？\nBleiben Sie dran, ich stelle Sie durch … 请别离开，我帮您接通。\n… spricht gerade auf der anderen Leitung. XXX 正在接电话，正在另一条线路中。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Was kann ich für Sie tun? 我能为您做什么呢？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich hätte ein paar Frage XXX"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bin ich bei Ihnen richtig? 你是正确的人吗？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sind Sie dafuer zuständig, dass … 您是这块的负责人吗？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kleinen Moment, bitte. / Einen Moment / Augenblick bitte. 请稍等。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bleiben Sie bitte dran. 请不要离开。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich verbinde Sie mit der zuständigen Abteilung. 我帮您转接到负责的部门。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Könnten Sie mich bitte verbinden? 您能帮我连线一下吗？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bleiben Sie dran, ich stelle Sie durch … 请别离开，我帮您接通。"
+        },
+        {
+          "type": "paragraph",
+          "text": "… spricht gerade auf der anderen Leitung. XXX 正在接电话，正在另一条线路中。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Was kann ich für Sie tun?",
+          "zh": "我能为您做什么呢？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich hätte ein paar Frage XXX",
+          "kind": "phrase"
+        },
+        {
+          "de": "Bin ich bei Ihnen richtig?",
+          "zh": "你是正确的人吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sind Sie dafuer zuständig, dass …",
+          "zh": "您是这块的负责人吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kleinen Moment, bitte. / Einen Moment / Augenblick bitte.",
+          "zh": "请稍等。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Bleiben Sie bitte dran.",
+          "zh": "请不要离开。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich verbinde Sie mit der zuständigen Abteilung.",
+          "zh": "我帮您转接到负责的部门。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Könnten Sie mich bitte verbinden?",
+          "zh": "您能帮我连线一下吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Bleiben Sie dran, ich stelle Sie durch …",
+          "zh": "请别离开，我帮您接通。",
+          "kind": "sentence"
+        },
+        {
+          "de": "… spricht gerade auf der anderen Leitung. XXX",
+          "zh": "正在接电话，正在另一条线路中。",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l20-4-s10",
+      "order": 10,
+      "heading": "3. 第二次打电话时，知道要找的人",
+      "level": "h4",
+      "heading_path": [
+        "重点讲解",
+        "接电话",
+        "3. 第二次打电话时，知道要找的人"
+      ],
+      "kind": "phrases",
+      "body_text": "Ich habe gestern schon mal angerufen. 我昨天已经打过一次电话了。\nKann er/sie mich heute noch zurückrufen? 他今天能给我回一个电话吗？\nIch würde gern mit … sprechen. 我想要跟 XXX 说话。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ich habe gestern schon mal angerufen. 我昨天已经打过一次电话了。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kann er/sie mich heute noch zurückrufen? 他今天能给我回一个电话吗？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich würde gern mit … sprechen. 我想要跟 XXX 说话。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich habe gestern schon mal angerufen.",
+          "zh": "我昨天已经打过一次电话了。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kann er/sie mich heute noch zurückrufen?",
+          "zh": "他今天能给我回一个电话吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich würde gern mit … sprechen.",
+          "zh": "我想要跟 XXX 说话。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l20-4-s11",
+      "order": 11,
+      "heading": "4. 请人转达，并结束电话",
+      "level": "h4",
+      "heading_path": [
+        "重点讲解",
+        "接电话",
+        "4. 请人转达，并结束电话"
+      ],
+      "kind": "phrases",
+      "body_text": "Könnten Sie ihm/ihr vielleicht ausrichten, dass … 您能帮我转达给他/她某事 …\nWie war Ihr Name bitte (noch mal)? 您的名字是？\nKann ich Ihnen weiterhelfen? 我还能帮你什么吗？\nVielen Dank für Ihren Anruf. Auf Wiederhören. 非常感谢你的电话，我们下次再聊。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Könnten Sie ihm/ihr vielleicht ausrichten, dass … 您能帮我转达给他/她某事 …"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wie war Ihr Name bitte (noch mal)? 您的名字是？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kann ich Ihnen weiterhelfen? 我还能帮你什么吗？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vielen Dank für Ihren Anruf. Auf Wiederhören. 非常感谢你的电话，我们下次再聊。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Könnten Sie ihm/ihr vielleicht ausrichten, dass …",
+          "zh": "您能帮我转达给他/她某事 …",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie war Ihr Name bitte (noch mal)?",
+          "zh": "您的名字是？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kann ich Ihnen weiterhelfen?",
+          "zh": "我还能帮你什么吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Vielen Dank für Ihren Anruf. Auf Wiederhören.",
+          "zh": "非常感谢你的电话，我们下次再聊。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

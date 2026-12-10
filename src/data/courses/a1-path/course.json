@@ -1,81 +1,625 @@
 {
   "id": "a1-path",
   "level": "A1",
-  "title": "A1 日常入门",
-  "shortTitle": "A1 入门",
-  "description": "从零基础打招呼到独立点餐购物与安排一周日程：24 课循序渐进，涵盖词句、语法规律、听力故事、情景对话与提取训练。",
+  "title": "走遍德国",
+  "shortTitle": "走遍德国",
+  "description": "以《走遍德国》Lektion 1–30（A1/A2/B1）完整笔记为脊梁，并把基本功插进第 1 课附近，再衔接生活主题词、生活场景与巩固。笔记来自 GermanGarden / 沪江走遍德国，私人学习。",
   "units": [
+    "a1-skill-spell",
+    "pd-a1-l1-1",
+    "pd-a1-l1-2",
+    "pd-a1-l1-3",
+    "pd-a1-l1-4",
+    "pd-a1-l1-5",
+    "pd-a1-l1-6",
+    "pd-a1-l1-7",
+    "a1-skill-numbers",
+    "pd-a1-l1-8",
+    "a1-practice-match",
+    "a1-practice-translate",
+    "a1-practice-sentences",
+    "pd-a1-l2-1",
+    "pd-a1-l2-2",
+    "pd-a1-l2-3",
+    "pd-a1-l2-4",
+    "pd-a1-l2-5",
+    "pd-a1-l2-6",
+    "pd-a1-l3-1",
+    "pd-a1-l3-2",
+    "pd-a1-l3-3",
+    "pd-a1-l3-4",
+    "pd-a1-l3-5",
+    "pd-a1-l3-6",
+    "pd-a1-l3-7",
+    "pd-a1-l3-8",
+    "pd-a1-l4-1",
+    "pd-a1-l4-2",
+    "pd-a1-l4-3",
+    "pd-a1-l4-4",
+    "pd-a1-l4-5",
+    "pd-a1-l4-6",
+    "pd-a1-l5-1",
+    "pd-a1-l5-2",
+    "pd-a1-l5-3",
+    "pd-a1-l5-4",
+    "pd-a1-l5-5",
+    "pd-a1-l5-6",
+    "pd-a1-l5-7",
+    "pd-a1-l6-1",
+    "pd-a1-l6-2",
+    "pd-a1-l6-3",
+    "pd-a1-l6-4",
+    "pd-a1-l6-5",
+    "pd-a1-l7-1",
+    "pd-a1-l7-2",
+    "pd-a1-l7-3",
+    "pd-a1-l7-4",
+    "pd-a1-l7-5",
+    "pd-a1-l8-1",
+    "pd-a1-l8-2",
+    "pd-a1-l8-3",
+    "pd-a1-l8-4",
+    "pd-a1-l8-5",
+    "pd-a1-l9-1",
+    "pd-a1-l9-2",
+    "pd-a1-l9-3",
+    "pd-a1-l9-4",
+    "pd-a1-l9-5",
+    "pd-a1-l10-1",
+    "pd-a1-l10-2",
+    "pd-a1-l10-3",
+    "pd-a1-l10-4",
+    "pd-a1-l10-5",
+    "pd-a2-l11-1",
+    "pd-a2-l11-2",
+    "pd-a2-l11-3",
+    "pd-a2-l11-4",
+    "pd-a2-l11-5",
+    "pd-a2-l11-6",
+    "pd-a2-l11-7",
+    "pd-a2-l12-1",
+    "pd-a2-l12-2",
+    "pd-a2-l12-3",
+    "pd-a2-l12-4",
+    "pd-a2-l12-5",
+    "pd-a2-l13-1",
+    "pd-a2-l13-2",
+    "pd-a2-l13-3",
+    "pd-a2-l13-4",
+    "pd-a2-l13-5",
+    "pd-a2-l13-6",
+    "pd-a2-l14-1",
+    "pd-a2-l14-2",
+    "pd-a2-l14-3",
+    "pd-a2-l14-4",
+    "pd-a2-l14-5",
+    "pd-a2-l14-6",
+    "pd-a2-l15-1",
+    "pd-a2-l15-2",
+    "pd-a2-l15-3",
+    "pd-a2-l15-4",
+    "pd-a2-l15-5",
+    "pd-a2-l16-1",
+    "pd-a2-l16-2",
+    "pd-a2-l16-3",
+    "pd-a2-l16-4",
+    "pd-a2-l16-5",
+    "pd-a2-l16-6",
+    "pd-a2-l17-1",
+    "pd-a2-l17-2",
+    "pd-a2-l17-3",
+    "pd-a2-l17-4",
+    "pd-a2-l17-5",
+    "pd-a2-l17-6",
+    "pd-a2-l18-1",
+    "pd-a2-l18-2",
+    "pd-a2-l18-3",
+    "pd-a2-l18-4",
+    "pd-a2-l18-5",
+    "pd-a2-l18-6",
+    "pd-a2-l19-1",
+    "pd-a2-l19-2",
+    "pd-a2-l19-3",
+    "pd-a2-l19-4",
+    "pd-a2-l19-5",
+    "pd-a2-l19-6",
+    "pd-a2-l20-1",
+    "pd-a2-l20-2",
+    "pd-a2-l20-3",
+    "pd-a2-l20-4",
+    "pd-a2-l20-5",
+    "pd-a2-l20-6",
+    "pd-b1-l21-1",
+    "pd-b1-l21-2",
+    "pd-b1-l21-3",
+    "pd-b1-l21-4",
+    "pd-b1-l21-5",
+    "pd-b1-l21-6",
+    "pd-b1-l21-7",
+    "pd-b1-l21-8",
+    "pd-b1-l22-1",
+    "pd-b1-l22-2",
+    "pd-b1-l22-3",
+    "pd-b1-l22-4",
+    "pd-b1-l22-5",
+    "pd-b1-l22-6",
+    "pd-b1-l23-1",
+    "pd-b1-l23-2",
+    "pd-b1-l23-3",
+    "pd-b1-l23-4",
+    "pd-b1-l23-5",
+    "pd-b1-l23-6",
+    "pd-b1-l23-7",
+    "pd-b1-l24-1",
+    "pd-b1-l24-2",
+    "pd-b1-l24-3",
+    "pd-b1-l24-4",
+    "pd-b1-l24-5",
+    "pd-b1-l24-6",
+    "pd-b1-l24-7",
+    "pd-b1-l25-1",
+    "pd-b1-l25-2",
+    "pd-b1-l25-3",
+    "pd-b1-l25-4",
+    "pd-b1-l25-5",
+    "pd-b1-l25-6",
+    "pd-b1-l25-7",
+    "pd-b1-l26-1",
+    "pd-b1-l26-2",
+    "pd-b1-l26-3",
+    "pd-b1-l26-4",
+    "pd-b1-l26-5",
+    "pd-b1-l26-6",
+    "pd-b1-l27-1",
+    "pd-b1-l27-2",
+    "pd-b1-l27-3",
+    "pd-b1-l27-4",
+    "pd-b1-l27-5",
+    "pd-b1-l27-6",
+    "pd-b1-l28-1",
+    "pd-b1-l28-2",
+    "pd-b1-l28-3",
+    "pd-b1-l28-4",
+    "pd-b1-l28-5",
+    "pd-b1-l28-6",
+    "pd-b1-l28-7",
+    "pd-b1-l29-1",
+    "pd-b1-l29-2",
+    "pd-b1-l29-3",
+    "pd-b1-l29-4",
+    "pd-b1-l29-5",
+    "pd-b1-l29-6",
+    "pd-b1-l30-1",
+    "pd-b1-l30-2",
+    "pd-b1-l30-3",
+    "pd-b1-l30-4",
+    "pd-b1-l30-5",
     "a1-01-greetings",
     "a1-02-courtesy",
-    "a1-scene-greeting",
     "a1-03-pronouns",
     "a1-04-questions",
-    "a1-scene-directions",
     "a1-05-particles",
     "a1-06-time",
-    "a1-skill-spell",
-    "a1-skill-numbers",
-    "a1-practice-match",
-    "a1-practice-sentences",
-    "a1-scene-cafe",
-    "a1-scene-bakery",
-    "a1-scene-bus",
     "a1-07-family",
     "a1-08-verbs",
-    "a1-scene-supermarket",
     "a1-09-food",
     "a1-10-modals",
     "a1-11-home",
-    "a1-scene-restaurant",
     "a1-12-weekdays",
+    "a1-scene-greeting",
+    "a1-scene-directions",
+    "a1-scene-cafe",
+    "a1-scene-bakery",
+    "a1-scene-bus",
+    "a1-scene-supermarket",
+    "a1-scene-restaurant",
     "a1-practice-review"
   ],
   "sections": [
     {
       "id": "stop-1",
-      "title": "第 1 站 · 见面打招呼",
-      "unitIds": ["a1-01-greetings", "a1-02-courtesy", "a1-scene-greeting"]
-    },
-    {
-      "id": "stop-2",
-      "title": "第 2 站 · 把话说清楚",
-      "unitIds": [
-        "a1-03-pronouns",
-        "a1-04-questions",
-        "a1-scene-directions",
-        "a1-05-particles",
-        "a1-06-time"
-      ]
-    },
-    {
-      "id": "stop-3",
-      "title": "第 3 站 · 基本功",
+      "title": "第 1 站 · 走遍德国 Lektion 1",
       "unitIds": [
         "a1-skill-spell",
+        "pd-a1-l1-1",
+        "pd-a1-l1-2",
+        "pd-a1-l1-3",
+        "pd-a1-l1-4",
+        "pd-a1-l1-5",
+        "pd-a1-l1-6",
+        "pd-a1-l1-7",
         "a1-skill-numbers",
+        "pd-a1-l1-8",
         "a1-practice-match",
+        "a1-practice-translate",
         "a1-practice-sentences"
       ]
     },
     {
+      "id": "stop-2",
+      "title": "第 2 站 · 走遍德国 Lektion 2",
+      "unitIds": [
+        "pd-a1-l2-1",
+        "pd-a1-l2-2",
+        "pd-a1-l2-3",
+        "pd-a1-l2-4",
+        "pd-a1-l2-5",
+        "pd-a1-l2-6"
+      ]
+    },
+    {
+      "id": "stop-3",
+      "title": "第 3 站 · 走遍德国 Lektion 3",
+      "unitIds": [
+        "pd-a1-l3-1",
+        "pd-a1-l3-2",
+        "pd-a1-l3-3",
+        "pd-a1-l3-4",
+        "pd-a1-l3-5",
+        "pd-a1-l3-6",
+        "pd-a1-l3-7",
+        "pd-a1-l3-8"
+      ]
+    },
+    {
       "id": "stop-4",
-      "title": "第 4 站 · 出门办事",
-      "unitIds": ["a1-scene-cafe", "a1-scene-bakery", "a1-scene-bus"]
+      "title": "第 4 站 · 走遍德国 Lektion 4",
+      "unitIds": [
+        "pd-a1-l4-1",
+        "pd-a1-l4-2",
+        "pd-a1-l4-3",
+        "pd-a1-l4-4",
+        "pd-a1-l4-5",
+        "pd-a1-l4-6"
+      ]
     },
     {
       "id": "stop-5",
-      "title": "第 5 站 · 家人与核心动词",
-      "unitIds": ["a1-07-family", "a1-08-verbs", "a1-scene-supermarket"]
+      "title": "第 5 站 · 走遍德国 Lektion 5",
+      "unitIds": [
+        "pd-a1-l5-1",
+        "pd-a1-l5-2",
+        "pd-a1-l5-3",
+        "pd-a1-l5-4",
+        "pd-a1-l5-5",
+        "pd-a1-l5-6",
+        "pd-a1-l5-7"
+      ]
     },
     {
       "id": "stop-6",
-      "title": "第 6 站 · 饮食、居家与情态表达",
+      "title": "第 6 站 · 走遍德国 Lektion 6",
       "unitIds": [
+        "pd-a1-l6-1",
+        "pd-a1-l6-2",
+        "pd-a1-l6-3",
+        "pd-a1-l6-4",
+        "pd-a1-l6-5"
+      ]
+    },
+    {
+      "id": "stop-7",
+      "title": "第 7 站 · 走遍德国 Lektion 7",
+      "unitIds": [
+        "pd-a1-l7-1",
+        "pd-a1-l7-2",
+        "pd-a1-l7-3",
+        "pd-a1-l7-4",
+        "pd-a1-l7-5"
+      ]
+    },
+    {
+      "id": "stop-8",
+      "title": "第 8 站 · 走遍德国 Lektion 8",
+      "unitIds": [
+        "pd-a1-l8-1",
+        "pd-a1-l8-2",
+        "pd-a1-l8-3",
+        "pd-a1-l8-4",
+        "pd-a1-l8-5"
+      ]
+    },
+    {
+      "id": "stop-9",
+      "title": "第 9 站 · 走遍德国 Lektion 9",
+      "unitIds": [
+        "pd-a1-l9-1",
+        "pd-a1-l9-2",
+        "pd-a1-l9-3",
+        "pd-a1-l9-4",
+        "pd-a1-l9-5"
+      ]
+    },
+    {
+      "id": "stop-10",
+      "title": "第 10 站 · 走遍德国 Lektion 10",
+      "unitIds": [
+        "pd-a1-l10-1",
+        "pd-a1-l10-2",
+        "pd-a1-l10-3",
+        "pd-a1-l10-4",
+        "pd-a1-l10-5"
+      ]
+    },
+    {
+      "id": "stop-11",
+      "title": "第 11 站 · 走遍德国 Lektion 11",
+      "unitIds": [
+        "pd-a2-l11-1",
+        "pd-a2-l11-2",
+        "pd-a2-l11-3",
+        "pd-a2-l11-4",
+        "pd-a2-l11-5",
+        "pd-a2-l11-6",
+        "pd-a2-l11-7"
+      ]
+    },
+    {
+      "id": "stop-12",
+      "title": "第 12 站 · 走遍德国 Lektion 12",
+      "unitIds": [
+        "pd-a2-l12-1",
+        "pd-a2-l12-2",
+        "pd-a2-l12-3",
+        "pd-a2-l12-4",
+        "pd-a2-l12-5"
+      ]
+    },
+    {
+      "id": "stop-13",
+      "title": "第 13 站 · 走遍德国 Lektion 13",
+      "unitIds": [
+        "pd-a2-l13-1",
+        "pd-a2-l13-2",
+        "pd-a2-l13-3",
+        "pd-a2-l13-4",
+        "pd-a2-l13-5",
+        "pd-a2-l13-6"
+      ]
+    },
+    {
+      "id": "stop-14",
+      "title": "第 14 站 · 走遍德国 Lektion 14",
+      "unitIds": [
+        "pd-a2-l14-1",
+        "pd-a2-l14-2",
+        "pd-a2-l14-3",
+        "pd-a2-l14-4",
+        "pd-a2-l14-5",
+        "pd-a2-l14-6"
+      ]
+    },
+    {
+      "id": "stop-15",
+      "title": "第 15 站 · 走遍德国 Lektion 15",
+      "unitIds": [
+        "pd-a2-l15-1",
+        "pd-a2-l15-2",
+        "pd-a2-l15-3",
+        "pd-a2-l15-4",
+        "pd-a2-l15-5"
+      ]
+    },
+    {
+      "id": "stop-16",
+      "title": "第 16 站 · 走遍德国 Lektion 16",
+      "unitIds": [
+        "pd-a2-l16-1",
+        "pd-a2-l16-2",
+        "pd-a2-l16-3",
+        "pd-a2-l16-4",
+        "pd-a2-l16-5",
+        "pd-a2-l16-6"
+      ]
+    },
+    {
+      "id": "stop-17",
+      "title": "第 17 站 · 走遍德国 Lektion 17",
+      "unitIds": [
+        "pd-a2-l17-1",
+        "pd-a2-l17-2",
+        "pd-a2-l17-3",
+        "pd-a2-l17-4",
+        "pd-a2-l17-5",
+        "pd-a2-l17-6"
+      ]
+    },
+    {
+      "id": "stop-18",
+      "title": "第 18 站 · 走遍德国 Lektion 18",
+      "unitIds": [
+        "pd-a2-l18-1",
+        "pd-a2-l18-2",
+        "pd-a2-l18-3",
+        "pd-a2-l18-4",
+        "pd-a2-l18-5",
+        "pd-a2-l18-6"
+      ]
+    },
+    {
+      "id": "stop-19",
+      "title": "第 19 站 · 走遍德国 Lektion 19",
+      "unitIds": [
+        "pd-a2-l19-1",
+        "pd-a2-l19-2",
+        "pd-a2-l19-3",
+        "pd-a2-l19-4",
+        "pd-a2-l19-5",
+        "pd-a2-l19-6"
+      ]
+    },
+    {
+      "id": "stop-20",
+      "title": "第 20 站 · 走遍德国 Lektion 20",
+      "unitIds": [
+        "pd-a2-l20-1",
+        "pd-a2-l20-2",
+        "pd-a2-l20-3",
+        "pd-a2-l20-4",
+        "pd-a2-l20-5",
+        "pd-a2-l20-6"
+      ]
+    },
+    {
+      "id": "stop-21",
+      "title": "第 21 站 · 走遍德国 Lektion 21",
+      "unitIds": [
+        "pd-b1-l21-1",
+        "pd-b1-l21-2",
+        "pd-b1-l21-3",
+        "pd-b1-l21-4",
+        "pd-b1-l21-5",
+        "pd-b1-l21-6",
+        "pd-b1-l21-7",
+        "pd-b1-l21-8"
+      ]
+    },
+    {
+      "id": "stop-22",
+      "title": "第 22 站 · 走遍德国 Lektion 22",
+      "unitIds": [
+        "pd-b1-l22-1",
+        "pd-b1-l22-2",
+        "pd-b1-l22-3",
+        "pd-b1-l22-4",
+        "pd-b1-l22-5",
+        "pd-b1-l22-6"
+      ]
+    },
+    {
+      "id": "stop-23",
+      "title": "第 23 站 · 走遍德国 Lektion 23",
+      "unitIds": [
+        "pd-b1-l23-1",
+        "pd-b1-l23-2",
+        "pd-b1-l23-3",
+        "pd-b1-l23-4",
+        "pd-b1-l23-5",
+        "pd-b1-l23-6",
+        "pd-b1-l23-7"
+      ]
+    },
+    {
+      "id": "stop-24",
+      "title": "第 24 站 · 走遍德国 Lektion 24",
+      "unitIds": [
+        "pd-b1-l24-1",
+        "pd-b1-l24-2",
+        "pd-b1-l24-3",
+        "pd-b1-l24-4",
+        "pd-b1-l24-5",
+        "pd-b1-l24-6",
+        "pd-b1-l24-7"
+      ]
+    },
+    {
+      "id": "stop-25",
+      "title": "第 25 站 · 走遍德国 Lektion 25",
+      "unitIds": [
+        "pd-b1-l25-1",
+        "pd-b1-l25-2",
+        "pd-b1-l25-3",
+        "pd-b1-l25-4",
+        "pd-b1-l25-5",
+        "pd-b1-l25-6",
+        "pd-b1-l25-7"
+      ]
+    },
+    {
+      "id": "stop-26",
+      "title": "第 26 站 · 走遍德国 Lektion 26",
+      "unitIds": [
+        "pd-b1-l26-1",
+        "pd-b1-l26-2",
+        "pd-b1-l26-3",
+        "pd-b1-l26-4",
+        "pd-b1-l26-5",
+        "pd-b1-l26-6"
+      ]
+    },
+    {
+      "id": "stop-27",
+      "title": "第 27 站 · 走遍德国 Lektion 27",
+      "unitIds": [
+        "pd-b1-l27-1",
+        "pd-b1-l27-2",
+        "pd-b1-l27-3",
+        "pd-b1-l27-4",
+        "pd-b1-l27-5",
+        "pd-b1-l27-6"
+      ]
+    },
+    {
+      "id": "stop-28",
+      "title": "第 28 站 · 走遍德国 Lektion 28",
+      "unitIds": [
+        "pd-b1-l28-1",
+        "pd-b1-l28-2",
+        "pd-b1-l28-3",
+        "pd-b1-l28-4",
+        "pd-b1-l28-5",
+        "pd-b1-l28-6",
+        "pd-b1-l28-7"
+      ]
+    },
+    {
+      "id": "stop-29",
+      "title": "第 29 站 · 走遍德国 Lektion 29",
+      "unitIds": [
+        "pd-b1-l29-1",
+        "pd-b1-l29-2",
+        "pd-b1-l29-3",
+        "pd-b1-l29-4",
+        "pd-b1-l29-5",
+        "pd-b1-l29-6"
+      ]
+    },
+    {
+      "id": "stop-30",
+      "title": "第 30 站 · 走遍德国 Lektion 30",
+      "unitIds": [
+        "pd-b1-l30-1",
+        "pd-b1-l30-2",
+        "pd-b1-l30-3",
+        "pd-b1-l30-4",
+        "pd-b1-l30-5"
+      ]
+    },
+    {
+      "id": "stop-31",
+      "title": "第 31 站 · 生活主题词",
+      "unitIds": [
+        "a1-01-greetings",
+        "a1-02-courtesy",
+        "a1-03-pronouns",
+        "a1-04-questions",
+        "a1-05-particles",
+        "a1-06-time",
+        "a1-07-family",
+        "a1-08-verbs",
         "a1-09-food",
         "a1-10-modals",
         "a1-11-home",
-        "a1-scene-restaurant",
-        "a1-12-weekdays",
+        "a1-12-weekdays"
+      ]
+    },
+    {
+      "id": "stop-32",
+      "title": "第 32 站 · 生活场景",
+      "unitIds": [
+        "a1-scene-greeting",
+        "a1-scene-directions",
+        "a1-scene-cafe",
+        "a1-scene-bakery",
+        "a1-scene-bus",
+        "a1-scene-supermarket",
+        "a1-scene-restaurant"
+      ]
+    },
+    {
+      "id": "stop-33",
+      "title": "第 33 站 · 巩固",
+      "unitIds": [
         "a1-practice-review"
       ]
     }

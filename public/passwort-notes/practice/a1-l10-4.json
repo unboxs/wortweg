@@ -1,0 +1,829 @@
+{
+  "lessonId": "a1-l10-4",
+  "unitId": "pd-a1-l10-4",
+  "items": [
+    {
+      "id": "pd-a1-l10-4-v1",
+      "german": "die Anzeige",
+      "zh": "广告",
+      "sentenceDe": "die Anzeige",
+      "sentenceZh": "广告",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v2",
+      "german": "die Werbung",
+      "zh": "(图像， 声音) 等引起消费者购买欲望的广告",
+      "sentenceDe": "die Werbung",
+      "sentenceZh": "(图像， 声音) 等引起消费者购买欲望的广告",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v3",
+      "german": "das Sonderangebot",
+      "zh": "特价商品",
+      "sentenceDe": "das Sonderangebot",
+      "sentenceZh": "特价商品",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v4",
+      "german": "die Zeichnung",
+      "zh": "图， 图画",
+      "sentenceDe": "die Zeichnung",
+      "sentenceZh": "图， 图画",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v5",
+      "german": "die Packung",
+      "zh": "包",
+      "sentenceDe": "die Packung",
+      "sentenceZh": "包",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v6",
+      "german": "das Glas",
+      "zh": ") 玻璃瓶",
+      "sentenceDe": "das Glas",
+      "sentenceZh": ") 玻璃瓶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v7",
+      "german": "die Werbeanzeige",
+      "zh": "促销广告",
+      "sentenceDe": "die Werbeanzeige",
+      "sentenceZh": "促销广告",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v8",
+      "german": "das Stück",
+      "zh": "块",
+      "sentenceDe": "das Stück",
+      "sentenceZh": "块",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v9",
+      "german": "das Schnitzel",
+      "zh": "肉排",
+      "sentenceDe": "das Schnitzel",
+      "sentenceZh": "肉排",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v10",
+      "german": "die Großfamilie",
+      "zh": "大家庭",
+      "sentenceDe": "die Großfamilie",
+      "sentenceZh": "大家庭",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v11",
+      "german": "die Kleinfamilie",
+      "zh": "小家庭 (三口之家)",
+      "sentenceDe": "die Kleinfamilie",
+      "sentenceZh": "小家庭 (三口之家)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v12",
+      "german": "das Picknick",
+      "zh": "野餐",
+      "sentenceDe": "das Picknick",
+      "sentenceZh": "野餐",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v13",
+      "german": "die Beförderung",
+      "zh": "升职， 升迁",
+      "sentenceDe": "die Beförderung",
+      "sentenceZh": "升职， 升迁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v14",
+      "german": "Fußball spielen gehen",
+      "zh": "去踢球",
+      "sentenceDe": "Fußball spielen gehen",
+      "sentenceZh": "去踢球"
+    },
+    {
+      "id": "pd-a1-l10-4-v15",
+      "german": "das Gramm",
+      "zh": "克， 缩写",
+      "sentenceDe": "das Gramm",
+      "sentenceZh": "克， 缩写",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v16",
+      "german": "das Pfund",
+      "zh": "一斤， 缩写",
+      "sentenceDe": "das Pfund",
+      "sentenceZh": "一斤， 缩写",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v17",
+      "german": "das Kilogramm",
+      "zh": "公斤， 缩写",
+      "sentenceDe": "das Kilogramm",
+      "sentenceZh": "公斤， 缩写",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v18",
+      "german": "das Kilo",
+      "zh": "一公斤苹果",
+      "sentenceDe": "das Kilo",
+      "sentenceZh": "一公斤苹果",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v19",
+      "german": "das Dekagramm",
+      "zh": ") 十克， 奥地利计量单位， 缩写",
+      "sentenceDe": "das Dekagramm",
+      "sentenceZh": ") 十克， 奥地利计量单位， 缩写",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v20",
+      "german": "der Liter",
+      "zh": "一升， 缩写",
+      "sentenceDe": "der Liter",
+      "sentenceZh": "一升， 缩写",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-v21",
+      "german": "der Deziliter",
+      "zh": ") 100毫升， Dezi 十分之一， 瑞士计量单位， 缩写",
+      "sentenceDe": "der Deziliter",
+      "sentenceZh": ") 100毫升， Dezi 十分之一， 瑞士计量单位， 缩写",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l10-4-p1",
+      "german": "an/bieten",
+      "zh": "提供 (服务) 主人向客人提供招待",
+      "sentenceDe": "an/bieten",
+      "sentenceZh": "提供 (服务) 主人向客人提供招待",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p2",
+      "german": "zeichnen",
+      "zh": "画画 (硬笔画)",
+      "sentenceDe": "zeichnen",
+      "sentenceZh": "画画 (硬笔画)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p3",
+      "german": "malen",
+      "zh": "画画 (软笔画)",
+      "sentenceDe": "malen",
+      "sentenceZh": "画画 (软笔画)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p4",
+      "german": "hätte gern = möchte",
+      "zh": "想要",
+      "sentenceDe": "hätte gern = möchte",
+      "sentenceZh": "想要",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p5",
+      "german": "Packung",
+      "zh": "一定量的同种物品， 如： 一包烟， 一包饼干",
+      "sentenceDe": "Packung",
+      "sentenceZh": "一定量的同种物品， 如： 一包烟， 一包饼干",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p6",
+      "german": "eine Packung",
+      "zh": "（笔记短语）",
+      "sentenceDe": "eine Packung",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p7",
+      "german": "Glas",
+      "zh": "玻璃杯； ein Glas Bier 一杯啤酒",
+      "sentenceDe": "Glas",
+      "sentenceZh": "玻璃杯； ein Glas Bier 一杯啤酒",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p8",
+      "german": "sonst",
+      "zh": "此外， 还 Darf es sonst noch etwas sein? 再来一点别的吗？",
+      "sentenceDe": "sonst",
+      "sentenceZh": "此外， 还 Darf es sonst noch etwas sein? 再来一点别的吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p9",
+      "german": "Sonst noch Fragen?",
+      "zh": "此外还有问题吗？",
+      "sentenceDe": "Sonst noch Fragen?",
+      "sentenceZh": "此外还有问题吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p10",
+      "german": "geschnitten",
+      "zh": "切好的， 切小的 Möchten Sie den Käse geschnitten oder am Stück? 这个奶酪您是要切好的， 还是一块一块的呢？",
+      "sentenceDe": "geschnitten",
+      "sentenceZh": "切好的， 切小的 Möchten Sie den Käse geschnitten oder am Stück? 这个奶酪您是要切好的， 还是一块一块的呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p11",
+      "german": "schneiden",
+      "zh": "用刀切， 用剪刀剪",
+      "sentenceDe": "schneiden",
+      "sentenceZh": "用刀切， 用剪刀剪",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p12",
+      "german": "am Stück",
+      "zh": "成块的， 一块一块的",
+      "sentenceDe": "am Stück",
+      "sentenceZh": "成块的， 一块一块的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p13",
+      "german": "ein Stück Land",
+      "zh": "一块地",
+      "sentenceDe": "ein Stück Land",
+      "sentenceZh": "一块地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p14",
+      "german": "ein Stück Schokolade",
+      "zh": "一块巧克力",
+      "sentenceDe": "ein Stück Schokolade",
+      "sentenceZh": "一块巧克力",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p15",
+      "german": "auch (Partikel) (此处为)",
+      "zh": "的确， 确实 Ist der Chef jetzt auch im Büro? 老板确实在办公室里吗？",
+      "sentenceDe": "auch (Partikel) (此处为)",
+      "sentenceZh": "的确， 确实 Ist der Chef jetzt auch im Büro? 老板确实在办公室里吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p16",
+      "german": "auch",
+      "zh": "表达一种语气时， 常用于疑问句中， Sind sie denn auch reif? 那这些梨确实熟了吗？",
+      "sentenceDe": "auch",
+      "sentenceZh": "表达一种语气时， 常用于疑问句中， Sind sie denn auch reif? 那这些梨确实熟了吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p17",
+      "german": "gleichfalls",
+      "zh": "同样的 Schönen Abend noch! - Danke, gleichfalls! 祝你还有美好的夜晚！ - 谢谢， 你也一样哦！",
+      "sentenceDe": "gleichfalls",
+      "sentenceZh": "同样的 Schönen Abend noch! - Danke, gleichfalls! 祝你还有美好的夜晚！ - 谢谢， 你也一样哦！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p18",
+      "german": "Schönen Abend! (四格) = Ich wünsche Ihnen schönen Abend.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Schönen Abend! (四格) = Ich wünsche Ihnen schönen Abend.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p19",
+      "german": "Schönen Tag noch!",
+      "zh": "祝你还有美好的一天！",
+      "sentenceDe": "Schönen Tag noch!",
+      "sentenceZh": "祝你还有美好的一天！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p20",
+      "german": "korrigieren",
+      "zh": "改正， 纠正 Bitte korrigieren Sie. 请您改正。",
+      "sentenceDe": "korrigieren",
+      "sentenceZh": "改正， 纠正 Bitte korrigieren Sie. 请您改正。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p21",
+      "german": "einen Fehler korrigieren",
+      "zh": "改正一个错误",
+      "sentenceDe": "einen Fehler korrigieren",
+      "sentenceZh": "改正一个错误",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p22",
+      "german": "Schnitzel",
+      "zh": "通常指的是猪排",
+      "sentenceDe": "Schnitzel",
+      "sentenceZh": "通常指的是猪排",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p23",
+      "german": "abgeben",
+      "zh": "交还， 还给 Geben Sie das Leergut bitte dort bei meiner Kollegin ab. 请您到那将空的瓶子交给我的同事。",
+      "sentenceDe": "abgeben",
+      "sentenceZh": "交还， 还给 Geben Sie das Leergut bitte dort bei meiner Kollegin ab. 请您到那将空的瓶子交给我的同事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p24",
+      "german": "ab/geben",
+      "zh": "动词变位： er gibt ab, hat abgegeben",
+      "sentenceDe": "ab/geben",
+      "sentenceZh": "动词变位： er gibt ab, hat abgegeben",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p25",
+      "german": "etwas bei jemandem ab/geben",
+      "zh": "把...交给某人",
+      "sentenceDe": "etwas bei jemandem ab/geben",
+      "sentenceZh": "把...交给某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p26",
+      "german": "Die Hausaufgaben beim Lehrer abgeben",
+      "zh": "将作业交给老师",
+      "sentenceDe": "Die Hausaufgaben beim Lehrer abgeben",
+      "sentenceZh": "将作业交给老师",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p27",
+      "german": "am + Tageszeit",
+      "zh": "在... (时间) Sie feiern am Nachmittag ein Fest. 他们在下午庆祝一个节目。",
+      "sentenceDe": "am + Tageszeit",
+      "sentenceZh": "在... (时间) Sie feiern am Nachmittag ein Fest. 他们在下午庆祝一个节目。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p28",
+      "german": "am Morgen",
+      "zh": "早晨",
+      "sentenceDe": "am Morgen",
+      "sentenceZh": "早晨",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p29",
+      "german": "am Vormittag",
+      "zh": "上午",
+      "sentenceDe": "am Vormittag",
+      "sentenceZh": "上午",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p30",
+      "german": "am Mittag",
+      "zh": "中午",
+      "sentenceDe": "am Mittag",
+      "sentenceZh": "中午",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p31",
+      "german": "am Nachmittag",
+      "zh": "下午",
+      "sentenceDe": "am Nachmittag",
+      "sentenceZh": "下午",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p32",
+      "german": "am Abend",
+      "zh": "晚上",
+      "sentenceDe": "am Abend",
+      "sentenceZh": "晚上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p33",
+      "german": "in der Nacht",
+      "zh": "在深夜",
+      "sentenceDe": "in der Nacht",
+      "sentenceZh": "在深夜",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p34",
+      "german": "A gehört zu B (第三格) A",
+      "zh": "是 B 的一部分",
+      "sentenceDe": "A gehört zu B (第三格) A",
+      "sentenceZh": "是 B 的一部分",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p35",
+      "german": "ein Picknik machen",
+      "zh": "去野餐",
+      "sentenceDe": "ein Picknik machen",
+      "sentenceZh": "去野餐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p36",
+      "german": "einkaufen gehen",
+      "zh": "去购物",
+      "sentenceDe": "einkaufen gehen",
+      "sentenceZh": "去购物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p37",
+      "german": "gehen",
+      "zh": "+ 动词原形， 去做什么",
+      "sentenceDe": "gehen",
+      "sentenceZh": "+ 动词原形， 去做什么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p38",
+      "german": "schwimmen gehen",
+      "zh": "去游泳",
+      "sentenceDe": "schwimmen gehen",
+      "sentenceZh": "去游泳",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p39",
+      "german": "eine Packung Reis",
+      "zh": "一包米",
+      "sentenceDe": "eine Packung Reis",
+      "sentenceZh": "一包米",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p40",
+      "german": "ein Kasten Wasser",
+      "zh": "一箱水",
+      "sentenceDe": "ein Kasten Wasser",
+      "sentenceZh": "一箱水",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p41",
+      "german": "eine Schachtel Pralinen",
+      "zh": "一盒夹心巧克力糖",
+      "sentenceDe": "eine Schachtel Pralinen",
+      "sentenceZh": "一盒夹心巧克力糖",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p42",
+      "german": "eine Dose Cola",
+      "zh": "一听可乐",
+      "sentenceDe": "eine Dose Cola",
+      "sentenceZh": "一听可乐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p43",
+      "german": "ein Glas Marmelade",
+      "zh": "一瓶果酱",
+      "sentenceDe": "ein Glas Marmelade",
+      "sentenceZh": "一瓶果酱",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p44",
+      "german": "eine Tüte Bonbons",
+      "zh": "一袋糖果",
+      "sentenceDe": "eine Tüte Bonbons",
+      "sentenceZh": "一袋糖果",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p45",
+      "german": "eine Flasche Mineralwasser",
+      "zh": "一瓶矿泉水",
+      "sentenceDe": "eine Flasche Mineralwasser",
+      "sentenceZh": "一瓶矿泉水",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p46",
+      "german": "ein Paar Schuhe",
+      "zh": "一双鞋",
+      "sentenceDe": "ein Paar Schuhe",
+      "sentenceZh": "一双鞋",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p47",
+      "german": "zwei Dosen Cola",
+      "zh": "两听可乐",
+      "sentenceDe": "zwei Dosen Cola",
+      "sentenceZh": "两听可乐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p48",
+      "german": "drei Kasten Wasser",
+      "zh": "三箱水",
+      "sentenceDe": "drei Kasten Wasser",
+      "sentenceZh": "三箱水",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p49",
+      "german": "Mengenangaben",
+      "zh": "计量单位",
+      "sentenceDe": "Mengenangaben",
+      "sentenceZh": "计量单位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p50",
+      "german": "Einkaufen gehen",
+      "zh": "去购物",
+      "sentenceDe": "Einkaufen gehen",
+      "sentenceZh": "去购物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p51",
+      "german": "Verkäufer",
+      "zh": "营业员",
+      "sentenceDe": "Verkäufer",
+      "sentenceZh": "营业员",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p52",
+      "german": "Kunden",
+      "zh": "顾客",
+      "sentenceDe": "Kunden",
+      "sentenceZh": "顾客",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p53",
+      "german": "Guten Tag. Was möchten Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Guten Tag. Was möchten Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p54",
+      "german": "Guten Tag. Sie wünschen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Guten Tag. Sie wünschen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p55",
+      "german": "Guten Tag. Was bekommen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Guten Tag. Was bekommen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p56",
+      "german": "Guten Tag. Herr... / Frau...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Guten Tag. Herr... / Frau...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p57",
+      "german": "Guten Tag. Ich hätte gern... Sind sie frisch/reif/süß/gut?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Guten Tag. Ich hätte gern... Sind sie frisch/reif/süß/gut?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p58",
+      "german": "Guten Tag. Ich möchte... Sind sie von heute/aus der Schweiz?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Guten Tag. Ich möchte... Sind sie von heute/aus der Schweiz?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p59",
+      "german": "Ja, sie sind... (sie sind gut/frisch)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, sie sind... (sie sind gut/frisch)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p60",
+      "german": "Nein, aber sie sind... (Nei, sie sind nicht von heute, aber sie sind gut)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nein, aber sie sind... (Nei, sie sind nicht von heute, aber sie sind gut)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p61",
+      "german": "Probieren Sie mal!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Probieren Sie mal!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p62",
+      "german": "Wie viel kostet ein Kilo...?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie viel kostet ein Kilo...?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p63",
+      "german": "Wie viel kosten zwei Kilo...?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie viel kosten zwei Kilo...?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p64",
+      "german": "Ein Kilo... kostet 2,50 Euro.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ein Kilo... kostet 2,50 Euro.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p65",
+      "german": "Zwei Kilo... kosten 4,50 Euro.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zwei Kilo... kosten 4,50 Euro.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p66",
+      "german": "Dann bitte... Kilo.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dann bitte... Kilo.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p67",
+      "german": "Ah, jetzt sind es zweieinhalb Kilo. Darf es etwas mehr sein?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ah, jetzt sind es zweieinhalb Kilo. Darf es etwas mehr sein?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p68",
+      "german": "Ja, gern.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, gern.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p69",
+      "german": "Darf es sonst noch etwas sein?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Darf es sonst noch etwas sein?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p70",
+      "german": "Haben Sie sonst noch einen Wunsch?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Haben Sie sonst noch einen Wunsch?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p71",
+      "german": "Sonst noch etwas?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sonst noch etwas?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p72",
+      "german": "Nein, danke, das ist alles.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nein, danke, das ist alles.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p73",
+      "german": "Ja, bitte noch...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, bitte noch...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p74",
+      "german": "Das macht zusammen...Euro",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das macht zusammen...Euro",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p75",
+      "german": "Kann ich bitte eine Tüte haben?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kann ich bitte eine Tüte haben?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p76",
+      "german": "Natürlich, macht 10 Cent.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Natürlich, macht 10 Cent.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p77",
+      "german": "Hier sind...Euro./...Euro, bitte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hier sind...Euro./...Euro, bitte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p78",
+      "german": "Danke. Dann bekommen Sie...zurück. Auf Wiedersehen!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Danke. Dann bekommen Sie...zurück. Auf Wiedersehen!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p79",
+      "german": "Schönen Abend noch!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Schönen Abend noch!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p80",
+      "german": "Schönes Wochenende!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Schönes Wochenende!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p81",
+      "german": "Auf Wiedersehen!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Auf Wiedersehen!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l10-4-p82",
+      "german": "Danke, gleichfalls! Tschüs!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Danke, gleichfalls! Tschüs!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

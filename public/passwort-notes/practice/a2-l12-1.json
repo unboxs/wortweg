@@ -1,0 +1,286 @@
+{
+  "lessonId": "a2-l12-1",
+  "unitId": "pd-a2-l12-1",
+  "items": [
+    {
+      "id": "pd-a2-l12-1-p1",
+      "german": "wütend",
+      "zh": "生气的，恼火的",
+      "sentenceDe": "wütend",
+      "sentenceZh": "生气的，恼火的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p2",
+      "german": "auf diese Weise",
+      "zh": "以这样的方式 Auf diese Weise hat er seinen Zweck erreicht. 通过这种方式他达到了自己的目的。",
+      "sentenceDe": "auf diese Weise",
+      "sentenceZh": "以这样的方式 Auf diese Weise hat er seinen Zweck erreicht. 通过这种方式他达到了自己的目的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p3",
+      "german": "entlang",
+      "zh": "沿着 Gehen Sie die Straße entlang. 请你沿着这条街走。",
+      "sentenceDe": "entlang",
+      "sentenceZh": "沿着 Gehen Sie die Straße entlang. 请你沿着这条街走。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p4",
+      "german": "bekannt sein mit",
+      "zh": "与...相熟 Mit solchen Straßen bin ich gut bekannt. 我对这些路非常的熟悉。",
+      "sentenceDe": "bekannt sein mit",
+      "sentenceZh": "与...相熟 Mit solchen Straßen bin ich gut bekannt. 我对这些路非常的熟悉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p5",
+      "german": "auf der Suche",
+      "zh": "探求，寻求 Wir sind auf der Suche nach Tradition und Gegenwart. 我们正在传统和现代的探求中。",
+      "sentenceDe": "auf der Suche",
+      "sentenceZh": "探求，寻求 Wir sind auf der Suche nach Tradition und Gegenwart. 我们正在传统和现代的探求中。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p6",
+      "german": "voller (voll von)",
+      "zh": "充满着，富于 Wir besuchen heute einen Stadtteil voller Geschichte. 我们今天要去一个富有历史气息的城市区域。",
+      "sentenceDe": "voller (voll von)",
+      "sentenceZh": "充满着，富于 Wir besuchen heute einen Stadtteil voller Geschichte. 我们今天要去一个富有历史气息的城市区域。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-v1",
+      "german": "schwäbisch",
+      "zh": "施瓦本地区的",
+      "sentenceDe": "schwäbisch",
+      "sentenceZh": "施瓦本地区的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l12-1-v2",
+      "german": "die Moschee",
+      "zh": "伊斯兰教堂",
+      "sentenceDe": "die Moschee",
+      "sentenceZh": "伊斯兰教堂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-1-v3",
+      "german": "die Synagoge",
+      "zh": "犹太教会堂",
+      "sentenceDe": "die Synagoge",
+      "sentenceZh": "犹太教会堂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-1-p7",
+      "german": "Ich hab noch einen Koffer in Berlin, deswegen muss ich nächstens wieder hin.",
+      "zh": "我在柏林还留有一个箱子，所以下一次我还要到那里去。",
+      "sentenceDe": "Ich hab noch einen Koffer in Berlin, deswegen muss ich nächstens wieder hin.",
+      "sentenceZh": "我在柏林还留有一个箱子，所以下一次我还要到那里去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p8",
+      "german": "deswegen = deshalb",
+      "zh": "因此，所以",
+      "sentenceDe": "deswegen = deshalb",
+      "sentenceZh": "因此，所以",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p9",
+      "german": "Die Seligkeiten vergangner Zeit sind alle noch in meinem kleinen Koffer drin.",
+      "zh": "过去的幸福，一切都在我的小箱子里。",
+      "sentenceDe": "Die Seligkeiten vergangner Zeit sind alle noch in meinem kleinen Koffer drin.",
+      "sentenceZh": "过去的幸福，一切都在我的小箱子里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p10",
+      "german": "Ich hab noch einen Koffer in Berlin.",
+      "zh": "我在柏林还留有一个小箱子。",
+      "sentenceDe": "Ich hab noch einen Koffer in Berlin.",
+      "sentenceZh": "我在柏林还留有一个小箱子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p11",
+      "german": "Der bleibt auch dort und das hat seinen Sinn.",
+      "zh": "它一直留在了柏林，并且承载着它的意义。",
+      "sentenceDe": "Der bleibt auch dort und das hat seinen Sinn.",
+      "sentenceZh": "它一直留在了柏林，并且承载着它的意义。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p12",
+      "german": "seinen Sinn haben",
+      "zh": "有意义，有原因",
+      "sentenceDe": "seinen Sinn haben",
+      "sentenceZh": "有意义，有原因",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p13",
+      "german": "Auf diese Weise lohnt sich die Reise, denn, wenn ich Sehnsucht hab, dann fahr ich wieder hin.",
+      "zh": "通过这种方式旅行变得有意义，当我渴望回去，我将再一次出发。",
+      "sentenceDe": "Auf diese Weise lohnt sich die Reise, denn, wenn ich Sehnsucht hab, dann fahr ich wieder hin.",
+      "sentenceZh": "通过这种方式旅行变得有意义，当我渴望回去，我将再一次出发。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p14",
+      "german": "sich lohnen",
+      "zh": "值得",
+      "sentenceDe": "sich lohnen",
+      "sentenceZh": "值得",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p15",
+      "german": "Wunderschön ist es in Paris auf der Rue Madeleine.",
+      "zh": "巴黎的玛德琳街非常的漂亮。",
+      "sentenceDe": "Wunderschön ist es in Paris auf der Rue Madeleine.",
+      "sentenceZh": "巴黎的玛德琳街非常的漂亮。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p16",
+      "german": "Schön ist es, im Mai in Rom durch die Stadt zu gehen, oder eine Sommernacht still beim Wein in Wien.",
+      "zh": "能去罗马游览也是一件非常美好的事情，或者在寂静的夜晚在维也纳品尝美酒。",
+      "sentenceDe": "Schön ist es, im Mai in Rom durch die Stadt zu gehen, oder eine Sommernacht still beim Wein in Wien.",
+      "sentenceZh": "能去罗马游览也是一件非常美好的事情，或者在寂静的夜晚在维也纳品尝美酒。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p17",
+      "german": "Doch ich denk, wenn ihr auch lacht, heute noch an Berlin.",
+      "zh": "当你们一起笑的时候，我又再一次想到了柏林。",
+      "sentenceDe": "Doch ich denk, wenn ihr auch lacht, heute noch an Berlin.",
+      "sentenceZh": "当你们一起笑的时候，我又再一次想到了柏林。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p18",
+      "german": "Aus vielen Berliner Orten hat der Schriftsteller Erich Kästner Literatur gemacht: auf der Friedrichstraße, am Potsdamer Platz oder auf dem Kurfürstendamm gehen seine Romanhelden durch das großstädtische Leben der 20er Jahre. 1933 haben die Nazis seine Bücher auf dem Bebelplatz verbrannt. Dort beginnt unsere Reise mit U- und S-Bahn zu Schauplätzen seiner Werke.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aus vielen Berliner Orten hat der Schriftsteller Erich Kästner Literatur gemacht: auf der Friedrichstraße, am Potsdamer Platz oder auf dem Kurfürstendamm gehen seine Romanhelden durch das großstädtische Leben der 20er Jahre. 1933 haben die Nazis seine Bücher auf dem Bebelplatz verbrannt. Dort beginnt unsere Reise mit U- und S-Bahn zu Schauplätzen seiner Werke.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p19",
+      "german": "Literatur aus etwas (D.) machen",
+      "zh": "从...中创作文学",
+      "sentenceDe": "Literatur aus etwas (D.) machen",
+      "sentenceZh": "从...中创作文学",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p20",
+      "german": "U-Bahn (U: unter",
+      "zh": "在...下方): 地铁",
+      "sentenceDe": "U-Bahn (U: unter",
+      "sentenceZh": "在...下方): 地铁",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p21",
+      "german": "S-Bahn (S: Straßen",
+      "zh": "街道): 有轨电车",
+      "sentenceDe": "S-Bahn (S: Straßen",
+      "sentenceZh": "街道): 有轨电车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p22",
+      "german": "Hugenotten, Schlesier, Russen: Immer schon war Berlin eine Stadt der Einwanderer. In Kreuzberg, dem heute buntesten Stadtteil, leben türkische, polnische und schwäbische Berliner; dort stehen Kirchen und Moscheen und man isst Döner Kebab, Käsesplätzle und Buletten. Ist das die multikulturelle Gesellschaft?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hugenotten, Schlesier, Russen: Immer schon war Berlin eine Stadt der Einwanderer. In Kreuzberg, dem heute buntesten Stadtteil, leben türkische, polnische und schwäbische Berliner; dort stehen Kirchen und Moscheen und man isst Döner Kebab, Käsesplätzle und Buletten. Ist das die multikulturelle Gesellschaft?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p23",
+      "german": "eine Stadt der Einwanderer: Einwanderer (复数)",
+      "zh": "为第二格",
+      "sentenceDe": "eine Stadt der Einwanderer: Einwanderer (复数)",
+      "sentenceZh": "为第二格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p24",
+      "german": "Seit dem 17. Jahrhundert war die Spandauer Vorstadt das Zentrum der Berliner Juden - bis die Nazis es zerstörten. Wo war die erste Synagoge? Auf der Suche nach Tradition und Gegenwart entdecken wir jüdisches Leben in dieser Stadt: Centrum Judaicum, jüdische Schule, Kulturerinrichtungen, Restaurants und Cafes.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Seit dem 17. Jahrhundert war die Spandauer Vorstadt das Zentrum der Berliner Juden - bis die Nazis es zerstörten. Wo war die erste Synagoge? Auf der Suche nach Tradition und Gegenwart entdecken wir jüdisches Leben in dieser Stadt: Centrum Judaicum, jüdische Schule, Kulturerinrichtungen, Restaurants und Cafes.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p25",
+      "german": "Spandau",
+      "zh": "地名",
+      "sentenceDe": "Spandau",
+      "sentenceZh": "地名",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p26",
+      "german": "auf der Suche nach etwas (D.)",
+      "zh": "在寻找...的过程中 suchen nach etwas (D.) = search for something",
+      "sentenceDe": "auf der Suche nach etwas (D.)",
+      "sentenceZh": "在寻找...的过程中 suchen nach etwas (D.) = search for something",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p27",
+      "german": "Zwischen Potsdamer Platz, Brandenburger Tor und dem neuen Zentralbahnhof gibt es jetzt eine Regierung und politische Debatten: der Bundestag im Reichstagsgebäude, das Kanzleramt, Ministerien und ausländische Botschaften in einem Stadtteil voller Geschichte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zwischen Potsdamer Platz, Brandenburger Tor und dem neuen Zentralbahnhof gibt es jetzt eine Regierung und politische Debatten: der Bundestag im Reichstagsgebäude, das Kanzleramt, Ministerien und ausländische Botschaften in einem Stadtteil voller Geschichte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p28",
+      "german": "voller + etwas",
+      "zh": "充满... Diese Straße ist voller Geschäfte. 这条街上有很多商店。",
+      "sentenceDe": "voller + etwas",
+      "sentenceZh": "充满... Diese Straße ist voller Geschäfte. 这条街上有很多商店。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p29",
+      "german": "Wo war die Mauer? Diese Frage kann man so viele Jahre nach dem Mauerfall an manchen Stellen fast nicht mehr beantworten. Deshalb markiert man jetzt die ehemalige Grenze. Aber was hat die Teilung tatsächlich bedeutet? Was passiert mit der “Geschichtsmeile” zwischen Checkpoint Charlie und Potsdamer Platz?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo war die Mauer? Diese Frage kann man so viele Jahre nach dem Mauerfall an manchen Stellen fast nicht mehr beantworten. Deshalb markiert man jetzt die ehemalige Grenze. Aber was hat die Teilung tatsächlich bedeutet? Was passiert mit der “Geschichtsmeile” zwischen Checkpoint Charlie und Potsdamer Platz?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p30",
+      "german": "Fragen an jn. stellen",
+      "zh": "给某人提问题 Der Lehrer hat an die Schüler viele Fragen gestellt. 老师给学生提了很多问题。",
+      "sentenceDe": "Fragen an jn. stellen",
+      "sentenceZh": "给某人提问题 Der Lehrer hat an die Schüler viele Fragen gestellt. 老师给学生提了很多问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p31",
+      "german": "antworten auf = beantworten",
+      "zh": "回答... Bitte antworten Sie auf die Frage! 请您回答这个问题！",
+      "sentenceDe": "antworten auf = beantworten",
+      "sentenceZh": "回答... Bitte antworten Sie auf die Frage! 请您回答这个问题！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-1-p32",
+      "german": "Checkpoint",
+      "zh": "关卡，边境检查点",
+      "sentenceDe": "Checkpoint",
+      "sentenceZh": "关卡，边境检查点",
+      "pos": "phrase"
+    }
+  ]
+}

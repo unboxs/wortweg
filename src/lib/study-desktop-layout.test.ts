@@ -16,22 +16,22 @@ function trailUsedWidthPx(viewportWidth: number, remPx = 16): number {
 }
 
 describe('study/course desktop layout (t143u)', () => {
-  it('does not use 100vw / 100dvw for path wash or docked sticky', () => {
+  it('does not use 100vw / 100dvw for the path wash', () => {
     const pathRule = css.match(/\.course-path\s*\{[^}]*\}/)?.[0] ?? ''
-    const dockedRule = css.match(/\.course-path-sticky--docked\s*\{[^}]*\}/)?.[0] ?? ''
     expect(pathRule).toContain('width: 100%')
     expect(pathRule).not.toMatch(/100vw|100dvw|50vw/)
-    expect(dockedRule).toContain('width: 100%')
-    expect(dockedRule).not.toMatch(/100vw|100dvw|50vw/)
     expect(css).not.toMatch(/width:\s*100vw/)
     expect(css).not.toMatch(/width:\s*100dvw/)
   })
 
-  it('caps the path trail and top-bar / docked inners at 32rem', () => {
+  it('caps the path trail and top-bar inner at 32rem', () => {
     expect(css).toMatch(/\.course-path-trail\s*\{[\s\S]*?max-width:\s*32rem/)
     expect(css).toMatch(/\.study-home-topbar-inner\s*\{[\s\S]*?max-width:\s*32rem/)
-    expect(css).toMatch(/\.course-path-sticky--docked \.course-path-sticky-inner\s*\{[\s\S]*?max-width:\s*32rem/)
-    expect(pathComp).toContain('course-path-sticky-inner')
+    expect(css).toMatch(/\.course-path-summary\s*\{[\s\S]*?max-width:\s*32rem/)
+    expect(pathComp).toContain('course-path-summary')
+    expect(pathComp).toContain('course-path-bubble')
+    expect(pathComp).not.toContain('course-path-sticky')
+    expect(css).not.toMatch(/\.course-path-sticky[\s{]/)
   })
 
   it('at 1280 and 1920 the trail used width stays at 32rem, not the viewport', () => {
@@ -96,8 +96,12 @@ describe('study/course desktop layout (t143u)', () => {
     expect(css).toMatch(/\.teach-swiper\s*\{[\s\S]*?max-width:\s*36rem/)
     expect(player).not.toContain('下一张')
     const swiper = readFileSync(join(root, 'src/components/TeachCardSwiper.tsx'), 'utf8')
-    expect(swiper).toContain('simulateTouch')
-    expect(swiper).toContain('grabCursor')
+    expect(swiper).not.toMatch(/from\s+'swiper'/)
+    expect(swiper).not.toContain('EffectCards')
+    expect(swiper).toMatch(/swipeIntent|dragTranslateX/)
+    expect(swiper).toContain('primeDeckAudio')
+    expect(swiper).toContain('unlockMobileSpeech')
+    expect(swiper).toContain('teach-swiper-slide--active')
   })
 })
 
@@ -120,7 +124,7 @@ describe('teach swipe hint pointer wording', () => {
   })
 })
 
-describe('teach card swiper cards-effect retune (t152)', () => {
+describe('teach card swiper plain pager (t152 / COM-26)', () => {
   const swiper = readFileSync(join(root, 'src/components/TeachCardSwiper.tsx'), 'utf8')
   const block = (sel: string) => {
     const i = css.indexOf(sel + ' {')
@@ -131,18 +135,26 @@ describe('teach card swiper cards-effect retune (t152)', () => {
     const outer = block('.teach-swiper')
     expect(outer).toMatch(/max-width:\s*36rem/)
     expect(outer).toMatch(/container-type:\s*size/)
-    const card = block('.teach-swiper .swiper')
+    const card = block('.teach-swiper-viewport')
     expect(card).toMatch(/width:\s*min\(66cqw,\s*calc\(100cqh \* 3 \/ 4\),\s*22rem\)/)
     expect(card).toMatch(/aspect-ratio:\s*3 \/ 4/)
   })
 
-  it('lets the rear stack paint outside the swiper box (overflow visible)', () => {
-    expect(block('.teach-swiper .swiper')).toMatch(/overflow:\s*visible/)
+  it('clips the card frame (overflow hidden) since there is no rear 3D stack anymore', () => {
+    expect(block('.teach-swiper-viewport')).toMatch(/overflow:\s*hidden/)
   })
 
-  it('uses a stronger Cards stack than Swiper defaults, still Effect Cards only', () => {
-    expect(swiper).toMatch(/cardsEffect=\{\{\s*perSlideRotate:\s*4,\s*perSlideOffset:\s*12,\s*rotate:\s*true,\s*slideShadows:\s*true/)
-    expect(swiper).toContain('effect="cards"')
+  it('no longer uses Swiper / EffectCards, and marks the active slide with a BEM class', () => {
+    expect(swiper).not.toMatch(/from\s+'swiper'/)
+    expect(swiper).not.toContain('EffectCards')
+    expect(swiper).not.toContain('effect="cards"')
     expect(swiper).not.toMatch(/EffectCoverflow|EffectCreative/)
+    expect(swiper).toMatch(/swipeIntent|dragTranslateX/)
+    expect(swiper).toContain('teach-swiper-slide--active')
+  })
+
+  it('still primes deck audio and unlocks mobile speech on touch start', () => {
+    expect(swiper).toContain('primeDeckAudio')
+    expect(swiper).toContain('unlockMobileSpeech')
   })
 })

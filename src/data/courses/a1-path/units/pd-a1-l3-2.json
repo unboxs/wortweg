@@ -1,0 +1,174 @@
+{
+  "id": "pd-a1-l3-2",
+  "order": 16,
+  "title": "haben & sein",
+  "hook": "询问姓名，年龄，职业，婚姻状况，子女；haben 和 sein；物主代词mein, dein, Ihr. 我的，你的，您的",
+  "tip": "本课整理自走遍德国笔记：Lektion 3-2 haben & sein",
+  "recap": "你完成本课《haben & sein》的词句整理。",
+  "goal": "掌握本课核心词句（haben & sein）",
+  "grammarFocus": "走遍德国 A1 Lektion 3-2",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l3-2-p00409",
+      "german": "Sie sind also eine Kandidatin für \"Meine Familie und ich\"?",
+      "zh": "您是 \"我和我家\" 节目组的一个候选人吧？",
+      "sentenceDe": "Sie sind also eine Kandidatin für \"Meine Familie und ich\"?",
+      "sentenceZh": "您是 \"我和我家\" 节目组的一个候选人吧？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00414",
+      "german": "Wie alt sind Sie?",
+      "zh": "请问您的年龄是？",
+      "sentenceDe": "Wie alt sind Sie?",
+      "sentenceZh": "请问您的年龄是？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00415",
+      "german": "Ich bin ... jahre alt.",
+      "zh": "子女",
+      "sentenceDe": "Ich bin ... jahre alt.",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00416",
+      "german": "Was sind Sie von Beruf?",
+      "zh": "请问您的职业是？",
+      "sentenceDe": "Was sind Sie von Beruf?",
+      "sentenceZh": "请问您的职业是？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00417",
+      "german": "Ich bin...",
+      "zh": "子女",
+      "sentenceDe": "Ich bin...",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00418",
+      "german": "Wie ist Ihr Familienstand?",
+      "zh": "请问您的婚姻状况是？",
+      "sentenceDe": "Wie ist Ihr Familienstand?",
+      "sentenceZh": "请问您的婚姻状况是？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00419",
+      "german": "Sind Sie verheiratet?",
+      "zh": "请问您是否已婚？",
+      "sentenceDe": "Sind Sie verheiratet?",
+      "sentenceZh": "请问您是否已婚？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00420",
+      "german": "Ja./Nein.",
+      "zh": "子女",
+      "sentenceDe": "Ja./Nein.",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00421",
+      "german": "Haben Sie Kinder?",
+      "zh": "您有孩子吗？",
+      "sentenceDe": "Haben Sie Kinder?",
+      "sentenceZh": "您有孩子吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00422",
+      "german": "Wie alt sind Ihre Kinder?",
+      "zh": "您的孩子几岁？",
+      "sentenceDe": "Wie alt sind Ihre Kinder?",
+      "sentenceZh": "您的孩子几岁？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00423",
+      "german": "Sie sind ...",
+      "zh": "子女",
+      "sentenceDe": "Sie sind ...",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00424",
+      "german": "Wie heißt du?",
+      "zh": "你叫什么名字？",
+      "sentenceDe": "Wie heißt du?",
+      "sentenceZh": "你叫什么名字？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00425",
+      "german": "Wie ist dein Name?",
+      "zh": "子女",
+      "sentenceDe": "Wie ist dein Name?",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00426",
+      "german": "Wie ist dein Familienname?",
+      "zh": "子女",
+      "sentenceDe": "Wie ist dein Familienname?",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00427",
+      "german": "Wie ist dein Vorname?",
+      "zh": "子女",
+      "sentenceDe": "Wie ist dein Vorname?",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00428",
+      "german": "Wie alt bist du?",
+      "zh": "你几岁？",
+      "sentenceDe": "Wie alt bist du?",
+      "sentenceZh": "你几岁？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00429",
+      "german": "Was bist du von Beruf?",
+      "zh": "子女",
+      "sentenceDe": "Was bist du von Beruf?",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00430",
+      "german": "Wie ist dein Familienstand?",
+      "zh": "子女",
+      "sentenceDe": "Wie ist dein Familienstand?",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00431",
+      "german": "Bist du verheiratet?",
+      "zh": "子女",
+      "sentenceDe": "Bist du verheiratet?",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-2-p00432",
+      "german": "Hast du Kinder?",
+      "zh": "子女",
+      "sentenceDe": "Hast du Kinder?",
+      "sentenceZh": "子女",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

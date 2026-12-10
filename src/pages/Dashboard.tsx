@@ -39,7 +39,7 @@ export default function Dashboard() {
     <div className="space-y-8">
       {/* 意义感主卡：已送入长期记忆的词 */}
       <div className="card relative overflow-hidden p-6">
-        <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-amber-400/15 blur-3xl" />
+        <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-duo-soft blur-3xl" />
         <div className="flex flex-wrap items-center justify-between gap-6">
           <div>
             <p className="text-sm text-zinc-500 dark:text-zinc-400">你已经把</p>
@@ -62,10 +62,10 @@ export default function Dashboard() {
               </div>
               {rate !== null && (
                 <div>
-                  蒸馏成功率 <span className="font-semibold text-amber-600 dark:text-amber-300">{Math.round(rate * 100)}%</span>
+                  蒸馏成功率 <span className="font-semibold text-duo">{Math.round(rate * 100)}%</span>
                 </div>
               )}
-              <Link to="/progress" className="inline-flex items-center gap-1 text-amber-600 hover:underline dark:text-amber-300">
+              <Link to="/progress" className="inline-flex items-center gap-1 text-duo hover:underline dark:text-[#89e219]">
                 查看词汇森林 <ArrowRight size={12} />
               </Link>
             </div>
@@ -78,7 +78,7 @@ export default function Dashboard() {
           <SectionTitle right={<span className="text-[11px] text-zinc-400">抄完才开始冷却</span>}>待抄写</SectionTitle>
           <div className="grid gap-3 sm:grid-cols-2">
             {writing.map(({ l }) => (
-              <Link key={l.id} to={`/write/${l.id}`} className="card block border-amber-400/40 p-4 transition hover:border-amber-400">
+              <Link key={l.id} to={`/write/${l.id}`} className="card block border-[#58cc02]/40 p-4 transition hover:border-[#58cc02]">
                 <div className="flex items-center justify-between gap-2">
                   <span className="truncate font-medium">{l.name}</span>
                   <StageBadge stage="writing" />
@@ -97,7 +97,7 @@ export default function Dashboard() {
         <section>
           <SectionTitle right={<span className="text-[11px] text-zinc-400">冷却完毕，可以蒸馏</span>}>
             <span className="inline-flex items-center gap-1.5">
-              <FlaskConical size={14} className="text-amber-500 dark:text-amber-300" /> 可蒸馏
+              <FlaskConical size={14} className="text-duo" /> 可蒸馏
             </span>
           </SectionTitle>
           <div className="grid gap-3 sm:grid-cols-2">
@@ -105,17 +105,17 @@ export default function Dashboard() {
               <motion.div key={l.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.04 }}>
                 <Link
                   to={`/distill/${l.id}`}
-                  className="card block border-amber-400/50 bg-gradient-to-br from-amber-50 to-white p-4 transition hover:border-amber-400 dark:border-amber-400/30 dark:from-amber-400/10 dark:to-zinc-900/60"
+                  className="card block border-[#58cc02]/50 bg-gradient-to-br from-[#e5f8d6] to-white p-4 transition hover:border-[#58cc02] dark:border-[#58cc02]/30 dark:from-[#58cc02]/10 dark:to-zinc-900/60"
                 >
                   <div className="flex items-center justify-between">
                     <span className="font-semibold">{l.name}</span>
-                    <span className="chip border border-amber-400/50 bg-amber-400/10 text-amber-600 dark:text-amber-300">
+                    <span className="chip border border-[#58cc02]/50 bg-duo-soft text-duo">
                       {roundName(l.round)} · 已冷却 {ageDays(l)} 天
                     </span>
                   </div>
                   <div className="mt-2 flex items-center justify-between text-sm text-zinc-500 dark:text-zinc-400">
                     <span>{masteredEntries(l).length} 词已掌握 · 剩 {l.entries.filter((e) => !e.mastered).length} 词</span>
-                    <span className="inline-flex items-center gap-1 font-medium text-amber-600 dark:text-amber-300">
+                    <span className="inline-flex items-center gap-1 font-medium text-duo">
                       开始蒸馏 <ArrowRight size={14} />
                     </span>
                   </div>
@@ -129,7 +129,7 @@ export default function Dashboard() {
       {/* 冷却中 */}
       {cooling.length > 0 && (
         <section>
-          <SectionTitle right={<Link to="/study" className="text-[11px] text-amber-600 hover:underline dark:text-amber-300">冷却期的正事：去学习模式</Link>}>冷却中 —— 这份列表先放下</SectionTitle>
+          <SectionTitle right={<Link to="/study" className="text-[11px] text-duo hover:underline dark:text-[#89e219]">冷却期的正事：去学习模式</Link>}>冷却中 —— 这份列表先放下</SectionTitle>
           <div className="grid gap-3 sm:grid-cols-2">
             {cooling.map(({ l }) => {
               const pct = cooldownProgress(l, settings.cooldownDays)
@@ -157,7 +157,7 @@ export default function Dashboard() {
         <FocusTimer />
         <div className="card flex flex-col justify-between p-5">
           <div className="flex items-center gap-2 text-sm font-semibold text-zinc-500 dark:text-zinc-400">
-            <BookOpen size={16} className="text-amber-500 dark:text-amber-300" /> Goldlist 原则
+            <BookOpen size={16} className="text-duo" /> Goldlist 原则
           </div>
           <ul className="mt-3 space-y-2 text-sm text-zinc-600 dark:text-zinc-300">
             <li>· 每份 Headlist 建议 20–25 词，短一点也可以。抄写完成后再放下这份列表</li>
@@ -200,7 +200,7 @@ function Welcome() {
   return (
     <div className="mx-auto max-w-xl space-y-6">
       <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="card p-8 text-center">
-        <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-400 font-bold text-xl text-zinc-950 shadow-[0_0_30px_-6px_var(--color-amber-500)]">
+        <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#58cc02] font-bold text-xl text-zinc-950 shadow-[0_0_30px_-6px_var(--duo-green, #58cc02)]">
           W
         </div>
         <h1 className="text-2xl font-bold tracking-tight">
@@ -229,7 +229,7 @@ function Welcome() {
           { icon: FlaskConical, t: '3 · 蒸馏', d: '冷却结束后逐条问自己记住了没，只把没记住的留到下一轮' },
         ].map(({ icon: Icon, t, d }) => (
           <div key={t} className="card p-4">
-            <Icon size={18} className="mb-2 text-amber-500 dark:text-amber-300" />
+            <Icon size={18} className="mb-2 text-duo" />
             <div className="text-sm font-semibold">{t}</div>
             <div className="mt-1 text-xs text-zinc-500 dark:text-zinc-400">{d}</div>
           </div>

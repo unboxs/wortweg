@@ -1,0 +1,144 @@
+{
+  "id": "pd-a1-l3-8",
+  "order": 22,
+  "title": "Im Deutschkurs",
+  "hook": "物主代词：我们的，你们的，他们的",
+  "tip": "本课整理自走遍德国笔记：Lektion 3-8 Im Deutschkurs",
+  "recap": "你完成本课《Im Deutschkurs》的词句整理。",
+  "goal": "掌握本课核心词句（Im Deutschkurs）",
+  "grammarFocus": "走遍德国 A1 Lektion 3-8",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l3-8-p00602",
+      "german": "ihr",
+      "zh": "你们",
+      "sentenceDe": "ihr",
+      "sentenceZh": "你们",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p00604",
+      "german": "Welcher Tag ist heute?",
+      "zh": "今天星期几？",
+      "sentenceDe": "Welcher Tag ist heute?",
+      "sentenceZh": "今天星期几？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p00605",
+      "german": "Heute ist Montag.",
+      "zh": "今天星期一",
+      "sentenceDe": "Heute ist Montag.",
+      "sentenceZh": "今天星期一",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p00606",
+      "german": "Heute ist Dienstag.",
+      "zh": "今天星期二",
+      "sentenceDe": "Heute ist Dienstag.",
+      "sentenceZh": "今天星期二",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p00607",
+      "german": "Heute ist Mittwoch.",
+      "zh": "今天星期三",
+      "sentenceDe": "Heute ist Mittwoch.",
+      "sentenceZh": "今天星期三",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p00608",
+      "german": "Heute ist Donnerstag.",
+      "zh": "今天星期四",
+      "sentenceDe": "Heute ist Donnerstag.",
+      "sentenceZh": "今天星期四",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p00609",
+      "german": "Heute ist Freitag.",
+      "zh": "今天星期五",
+      "sentenceDe": "Heute ist Freitag.",
+      "sentenceZh": "今天星期五",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p00610",
+      "german": "Heute ist Samstag.",
+      "zh": "今天星期六",
+      "sentenceDe": "Heute ist Samstag.",
+      "sentenceZh": "今天星期六",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p00611",
+      "german": "Heute ist Sonntag.",
+      "zh": "今天星期日",
+      "sentenceDe": "Heute ist Sonntag.",
+      "sentenceZh": "今天星期日",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-p00613",
+      "german": "am Morgen/Vormittag/Mittag/Nachmittag",
+      "zh": "常用句型",
+      "sentenceDe": "am Morgen/Vormittag/Mittag/Nachmittag",
+      "sentenceZh": "常用句型",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-11",
+      "german": "der Vater",
+      "zh": "阳性名词 -> 不变",
+      "sentenceDe": "der Vater",
+      "sentenceZh": "阳性名词 -> 不变",
+      "gender": "der",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-8-12",
+      "german": "das Kind",
+      "zh": "中性名词 -> 不变",
+      "sentenceDe": "das Kind",
+      "sentenceZh": "中性名词 -> 不变",
+      "gender": "das",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-8-13",
+      "german": "mein Vater",
+      "zh": "我的父亲",
+      "sentenceDe": "mein Vater",
+      "sentenceZh": "我的父亲",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-14",
+      "german": "mein Kind",
+      "zh": "我的孩子",
+      "sentenceDe": "mein Kind",
+      "sentenceZh": "我的孩子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-15",
+      "german": "ihre Eltern",
+      "zh": "她的父母",
+      "sentenceDe": "ihre Eltern",
+      "sentenceZh": "她的父母",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-8-16",
+      "german": "seine Eltern",
+      "zh": "他的/它的父母",
+      "sentenceDe": "seine Eltern",
+      "sentenceZh": "他的/它的父母",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

@@ -1,0 +1,725 @@
+{
+  "lessonId": "b1-l27-5",
+  "unitId": "pd-b1-l27-5",
+  "items": [
+    {
+      "id": "pd-b1-l27-5-p1",
+      "german": "irrealer Wunsch",
+      "zh": "非现实愿望",
+      "sentenceDe": "irrealer Wunsch",
+      "sentenceZh": "非现实愿望",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p2",
+      "german": "irreale Bedingung",
+      "zh": "非现实条件",
+      "sentenceDe": "irreale Bedingung",
+      "sentenceZh": "非现实条件",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p3",
+      "german": "irrealer Vergleich",
+      "zh": "非现实比较",
+      "sentenceDe": "irrealer Vergleich",
+      "sentenceZh": "非现实比较",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p4",
+      "german": "Wenn wir doch keinen Unterricht hätten!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn wir doch keinen Unterricht hätten!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p5",
+      "german": "Wenn wir doch gestern keinen Unterricht gehabt hätten!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn wir doch gestern keinen Unterricht gehabt hätten!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p6",
+      "german": "Wenn wir doch keinen Unterricht hätten!",
+      "zh": "如果今天没有课，那该多好啊！",
+      "sentenceDe": "Wenn wir doch keinen Unterricht hätten!",
+      "sentenceZh": "如果今天没有课，那该多好啊！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p7",
+      "german": "doch",
+      "zh": "语气词，加强表达愿望的语气，同类还有 nur, doch nur, bloß。",
+      "sentenceDe": "doch",
+      "sentenceZh": "语气词，加强表达愿望的语气，同类还有 nur, doch nur, bloß。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p8",
+      "german": "Wenn wir nur/doch nur/bloß keinen Unterricht hätten!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn wir nur/doch nur/bloß keinen Unterricht hätten!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p9",
+      "german": "Wenn wir doch gestern keinen Unterricht gehabt hätten!",
+      "zh": "要是昨天没有课就好了！",
+      "sentenceDe": "Wenn wir doch gestern keinen Unterricht gehabt hätten!",
+      "sentenceZh": "要是昨天没有课就好了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p10",
+      "german": "Hätten wir doch keinen Unterricht!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hätten wir doch keinen Unterricht!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p11",
+      "german": "Hätten wir doch gestern keinen Unterricht gehabt!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hätten wir doch gestern keinen Unterricht gehabt!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p12",
+      "german": "Hätte sich Papa doch wenigstens einmal vorher um unsere Unterkunft gekümmert!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hätte sich Papa doch wenigstens einmal vorher um unsere Unterkunft gekümmert!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p13",
+      "german": "Wenn sich Papa doch wenigstens einmal vorher um unsere Unterkunft gekümmert hätte!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn sich Papa doch wenigstens einmal vorher um unsere Unterkunft gekümmert hätte!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p14",
+      "german": "Wären wir doch bloß nach Italien gefahren!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wären wir doch bloß nach Italien gefahren!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p15",
+      "german": "Wenn wir doch bloß nach Italien gefahren wären!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn wir doch bloß nach Italien gefahren wären!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p16",
+      "german": "Ein Volkslied: Wenn ich ein Vöglein wäre. Und auch zwei Flüglein hätte, flöge ich zu dir",
+      "zh": "如果我是一只小鸟拥有一双小翅膀那我就飞向你",
+      "sentenceDe": "Ein Volkslied: Wenn ich ein Vöglein wäre. Und auch zwei Flüglein hätte, flöge ich zu dir",
+      "sentenceZh": "如果我是一只小鸟拥有一双小翅膀那我就飞向你",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p17",
+      "german": "Weil es aber nicht kann sein. Weil es aber nicht kann sein, bleibe ich allhier.",
+      "zh": "但是这不可能啊，这不可能啊，所以我只能默默留在这里。",
+      "sentenceDe": "Weil es aber nicht kann sein. Weil es aber nicht kann sein, bleibe ich allhier.",
+      "sentenceZh": "但是这不可能啊，这不可能啊，所以我只能默默留在这里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p18",
+      "german": "wenn",
+      "zh": "引导的非现实条件句，主从句都要用第二虚拟。",
+      "sentenceDe": "wenn",
+      "sentenceZh": "引导的非现实条件句，主从句都要用第二虚拟。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p19",
+      "german": "mit wenn",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mit wenn",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p20",
+      "german": "Wenn er eine Wohnung finden würde, zöge er sofort aus.",
+      "zh": "要是他能找到房子，他马上就搬出去了。",
+      "sentenceDe": "Wenn er eine Wohnung finden würde, zöge er sofort aus.",
+      "sentenceZh": "要是他能找到房子，他马上就搬出去了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p21",
+      "german": "zöge ＝ ziehen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "zöge ＝ ziehen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p22",
+      "german": "ohne wenn",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ohne wenn",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p23",
+      "german": "Würde er eine Wohnung finden, zöge er sofort aus.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Würde er eine Wohnung finden, zöge er sofort aus.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p24",
+      "german": "Könnte ich tun, was ich will, würde ich ein Haus kaufen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Könnte ich tun, was ich will, würde ich ein Haus kaufen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p25",
+      "german": "mit wenn",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mit wenn",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p26",
+      "german": "Wenn er die Möglichkeit gehabt hätte, wäre er schon längst umgezogen.",
+      "zh": "他之前要是有机会的话，早就搬出去了。",
+      "sentenceDe": "Wenn er die Möglichkeit gehabt hätte, wäre er schon längst umgezogen.",
+      "sentenceZh": "他之前要是有机会的话，早就搬出去了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p27",
+      "german": "ohne wenn",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ohne wenn",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p28",
+      "german": "Hätte er die Möglichkeit gehabt, wäre er schon längst umgezogen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hätte er die Möglichkeit gehabt, wäre er schon längst umgezogen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p29",
+      "german": "Wären meine Eltern nicht dagegen gewesen, wäre ich ausgezogen.",
+      "zh": "之前要不是我父母反对，我早就搬出去了。",
+      "sentenceDe": "Wären meine Eltern nicht dagegen gewesen, wäre ich ausgezogen.",
+      "sentenceZh": "之前要不是我父母反对，我早就搬出去了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p30",
+      "german": "Bei gutem Wetter würde er mitkommen.",
+      "zh": "要是天气好，他也会一起来的。",
+      "sentenceDe": "Bei gutem Wetter würde er mitkommen.",
+      "sentenceZh": "要是天气好，他也会一起来的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p31",
+      "german": "bei gutem Wetter ＝ Wenn das Wetter gut wäre …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "bei gutem Wetter ＝ Wenn das Wetter gut wäre …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p32",
+      "german": "Ohne die vielen Autos wäre die Luft bestimmt besser.",
+      "zh": "要是没有这么多车的话，我们的空气质量会好很多。",
+      "sentenceDe": "Ohne die vielen Autos wäre die Luft bestimmt besser.",
+      "sentenceZh": "要是没有这么多车的话，我们的空气质量会好很多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p33",
+      "german": "Ohne die vielen Autos = Wenn wir nicht so viele Autos hätten,/Wenn es nicht so viele Autos gäbe",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ohne die vielen Autos = Wenn wir nicht so viele Autos hätten,/Wenn es nicht so viele Autos gäbe",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p34",
+      "german": "Mit mehr Geld hätte ich mir ein Auto gekauft.",
+      "zh": "要是我有更多的钱，我早就买好一辆车了。",
+      "sentenceDe": "Mit mehr Geld hätte ich mir ein Auto gekauft.",
+      "sentenceZh": "要是我有更多的钱，我早就买好一辆车了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p35",
+      "german": "An deiner Stelle wäre ich dort geblieben.",
+      "zh": "要是我是你，我早就呆在那里了。",
+      "sentenceDe": "An deiner Stelle wäre ich dort geblieben.",
+      "sentenceZh": "要是我是你，我早就呆在那里了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p36",
+      "german": "Ich habe wirklich keine Zeit, sonst würde ich kommen.",
+      "zh": "我真的是没有时间，不然我肯定会来的。",
+      "sentenceDe": "Ich habe wirklich keine Zeit, sonst würde ich kommen.",
+      "sentenceZh": "我真的是没有时间，不然我肯定会来的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p37",
+      "german": "Ich hatte wirklich keine Zeit, sonst wäre ich bestimmt gekommen.",
+      "zh": "我之前真的是没有时间，不然我肯定去了！",
+      "sentenceDe": "Ich hatte wirklich keine Zeit, sonst wäre ich bestimmt gekommen.",
+      "sentenceZh": "我之前真的是没有时间，不然我肯定去了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p38",
+      "german": "das Anstrengendste",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Anstrengendste",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p39",
+      "german": "das Beste",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Beste",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p40",
+      "german": "das Letzte",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Letzte",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p41",
+      "german": "das Netteste",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Netteste",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p42",
+      "german": "etwas + Adj + es etwas Interessantes = was Interessantes",
+      "zh": "（笔记短语）",
+      "sentenceDe": "etwas + Adj + es etwas Interessantes = was Interessantes",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p43",
+      "german": "nichts + Adj + es nichts Interessantes",
+      "zh": "（笔记短语）",
+      "sentenceDe": "nichts + Adj + es nichts Interessantes",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p44",
+      "german": "wenig Positives",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wenig Positives",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p45",
+      "german": "viel Interessantes",
+      "zh": "（笔记短语）",
+      "sentenceDe": "viel Interessantes",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p46",
+      "german": "alles Gute",
+      "zh": "（笔记短语）",
+      "sentenceDe": "alles Gute",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p47",
+      "german": "einiges Schöne",
+      "zh": "（笔记短语）",
+      "sentenceDe": "einiges Schöne",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p48",
+      "german": "vieles Neue = viel Neues",
+      "zh": "（笔记短语）",
+      "sentenceDe": "vieles Neue = viel Neues",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p49",
+      "german": "das Wichtigste",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Wichtigste",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p50",
+      "german": "das",
+      "zh": "通常加形容词最高级",
+      "sentenceDe": "das",
+      "sentenceZh": "通常加形容词最高级",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p51",
+      "german": "das Anstrengendste",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Anstrengendste",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p52",
+      "german": "das Beste",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Beste",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p53",
+      "german": "das Netteste",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Netteste",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p54",
+      "german": "das Letzte",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das Letzte",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-v1",
+      "german": "das Unglück",
+      "zh": "不幸，事故",
+      "sentenceDe": "das Unglück",
+      "sentenceZh": "不幸，事故",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-5-v2",
+      "german": "der Pass",
+      "zh": "隘口，山口",
+      "sentenceDe": "der Pass",
+      "sentenceZh": "隘口，山口",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-5-v3",
+      "german": "die Rolle",
+      "zh": "一卷",
+      "sentenceDe": "die Rolle",
+      "sentenceZh": "一卷",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-5-v4",
+      "german": "das Letzte",
+      "zh": "是最糟糕的，形容词做名词",
+      "sentenceDe": "das Letzte",
+      "sentenceZh": "是最糟糕的，形容词做名词",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-5-v5",
+      "german": "das Zeichen",
+      "zh": "信号，手势",
+      "sentenceDe": "das Zeichen",
+      "sentenceZh": "信号，手势",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-5-v6",
+      "german": "Pech haben",
+      "zh": "倒霉，走背运",
+      "sentenceDe": "Pech haben",
+      "sentenceZh": "倒霉，走背运"
+    },
+    {
+      "id": "pd-b1-l27-5-v7",
+      "german": "die Umleitung",
+      "zh": "交通改线，绕道",
+      "sentenceDe": "die Umleitung",
+      "sentenceZh": "交通改线，绕道",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-5-v8",
+      "german": "die Julihitze",
+      "zh": "七月的炎热",
+      "sentenceDe": "die Julihitze",
+      "sentenceZh": "七月的炎热",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-5-p55",
+      "german": "ein/packen",
+      "zh": "把 … 包起来 Nach dem Frühstück haben wir gleich die Zelte eingepackt und sind los Richtung Säntis. 早餐后，我们就把帐篷收拾起来，并且往 Säntis 的方向出发。",
+      "sentenceDe": "ein/packen",
+      "sentenceZh": "把 … 包起来 Nach dem Frühstück haben wir gleich die Zelte eingepackt und sind los Richtung Säntis. 早餐后，我们就把帐篷收拾起来，并且往 Säntis 的方向出发。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p56",
+      "german": "los",
+      "zh": "动身，出发 (kurz für los/gehen, los/fahren usw.)",
+      "sentenceDe": "los",
+      "sentenceZh": "动身，出发 (kurz für los/gehen, los/fahren usw.)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p57",
+      "german": "Richtung ... gehen, fahren usw.",
+      "zh": "向 … 方向去 Wir sind (in die) Richtung Bern gefahren. 我们正朝着伯尔尼的方向行驶。",
+      "sentenceDe": "Richtung ... gehen, fahren usw.",
+      "sentenceZh": "向 … 方向去 Wir sind (in die) Richtung Bern gefahren. 我们正朝着伯尔尼的方向行驶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p58",
+      "german": "rauf/gehen",
+      "zh": "向上 (游) 走 (延伸) Ab Urnäsch ging es dann den Pass rauf. 从 Urnäsch 开始就沿着山口向上了。",
+      "sentenceDe": "rauf/gehen",
+      "sentenceZh": "向上 (游) 走 (延伸) Ab Urnäsch ging es dann den Pass rauf. 从 Urnäsch 开始就沿着山口向上了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p59",
+      "german": "in Höhe",
+      "zh": "在空中，在高空中",
+      "sentenceDe": "in Höhe",
+      "sentenceZh": "在空中，在高空中",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p60",
+      "german": "rollen",
+      "zh": "转动 Die Leihräder rollen schlecht. 借来的自行车骑起来不是特别流畅。",
+      "sentenceDe": "rollen",
+      "sentenceZh": "转动 Die Leihräder rollen schlecht. 借来的自行车骑起来不是特别流畅。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p61",
+      "german": "Der Ball rollt auf die Straße.",
+      "zh": "那个球滚到了马路上去了。",
+      "sentenceDe": "Der Ball rollt auf die Straße.",
+      "sentenceZh": "那个球滚到了马路上去了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p62",
+      "german": "runter/rollen",
+      "zh": "行驶下来",
+      "sentenceDe": "runter/rollen",
+      "sentenceZh": "行驶下来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p63",
+      "german": "Das war echt das Letzte!",
+      "zh": "这真的是最糟糕的事情了！",
+      "sentenceDe": "Das war echt das Letzte!",
+      "sentenceZh": "这真的是最糟糕的事情了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p64",
+      "german": "rauf/fahren",
+      "zh": "向上方驶去 Ich bin allein mit dem Rad raufgefahren. 我一个人骑着自行车向上驶去。",
+      "sentenceDe": "rauf/fahren",
+      "sentenceZh": "向上方驶去 Ich bin allein mit dem Rad raufgefahren. 我一个人骑着自行车向上驶去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p65",
+      "german": "entgegen/kommen",
+      "zh": "向 … 迎面而来 (+D) Plötzlich kommt mir ein Mercedes entgegen und macht mir Zeichen, dass ich anhalten soll. 突然有一辆奔驰朝着我迎面驶来，并且朝我做手势，示意我停下。",
+      "sentenceDe": "entgegen/kommen",
+      "sentenceZh": "向 … 迎面而来 (+D) Plötzlich kommt mir ein Mercedes entgegen und macht mir Zeichen, dass ich anhalten soll. 突然有一辆奔驰朝着我迎面驶来，并且朝我做手势，示意我停下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p66",
+      "german": "jemandem ein Zeichen machen",
+      "zh": "给某人做手势，示意某人。",
+      "sentenceDe": "jemandem ein Zeichen machen",
+      "sentenceZh": "给某人做手势，示意某人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p67",
+      "german": "an/halten",
+      "zh": "停住",
+      "sentenceDe": "an/halten",
+      "sentenceZh": "停住",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p68",
+      "german": "hinterher/fahren",
+      "zh": "跟在 … 后面行驶 (+D) Er ist uns mit dem Auto hinterhergefahren. Das war das Netteste, was mir seit langem passiert ist. 他就这样开着车，跟在我们后面。这是我长久以来，遇到最友善的事情了。",
+      "sentenceDe": "hinterher/fahren",
+      "sentenceZh": "跟在 … 后面行驶 (+D) Er ist uns mit dem Auto hinterhergefahren. Das war das Netteste, was mir seit langem passiert ist. 他就这样开着车，跟在我们后面。这是我长久以来，遇到最友善的事情了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p69",
+      "german": "seit langem",
+      "zh": "许久以来",
+      "sentenceDe": "seit langem",
+      "sentenceZh": "许久以来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p70",
+      "german": "her/kommen",
+      "zh": "过来 Ich möchte unbedingt wieder herkommen. 无论如何，我想再来一次。",
+      "sentenceDe": "her/kommen",
+      "sentenceZh": "过来 Ich möchte unbedingt wieder herkommen. 无论如何，我想再来一次。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p71",
+      "german": "mit/fahren",
+      "zh": "一起乘车去 Willst du nächstes Mal mitfahren? 下一次你想和我一块来吗？",
+      "sentenceDe": "mit/fahren",
+      "sentenceZh": "一起乘车去 Willst du nächstes Mal mitfahren? 下一次你想和我一块来吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p72",
+      "german": "wenn",
+      "zh": "引导的非现实条件状语从句。",
+      "sentenceDe": "wenn",
+      "sentenceZh": "引导的非现实条件状语从句。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p73",
+      "german": "einen Umweg machen",
+      "zh": "绕路",
+      "sentenceDe": "einen Umweg machen",
+      "sentenceZh": "绕路",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p74",
+      "german": "zwingen",
+      "zh": "迫使，强迫",
+      "sentenceDe": "zwingen",
+      "sentenceZh": "迫使，强迫",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p75",
+      "german": "jemanden zu etw (D) zwingen",
+      "zh": "逼迫某人做某事",
+      "sentenceDe": "jemanden zu etw (D) zwingen",
+      "sentenceZh": "逼迫某人做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p76",
+      "german": "nach/fahren",
+      "zh": "跟在 … 后行驶 Der Besitzer ist uns nachgefahren. 店主跟在我们身后行驶呢。",
+      "sentenceDe": "nach/fahren",
+      "sentenceZh": "跟在 … 后行驶 Der Besitzer ist uns nachgefahren. 店主跟在我们身后行驶呢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-v9",
+      "german": "das Anstrengendste",
+      "zh": "形容词做名词，最辛苦的",
+      "sentenceDe": "das Anstrengendste",
+      "sentenceZh": "形容词做名词，最辛苦的",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-5-v10",
+      "german": "das Beste",
+      "zh": "最棒的事情",
+      "sentenceDe": "das Beste",
+      "sentenceZh": "最棒的事情",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-5-p77",
+      "german": "Das war wirklich das Anstrengendste, was ich je gemacht habe!",
+      "zh": "这真的是我做过最累人的事情了！",
+      "sentenceDe": "Das war wirklich das Anstrengendste, was ich je gemacht habe!",
+      "sentenceZh": "这真的是我做过最累人的事情了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p78",
+      "german": "Ich habe jede Menge Fotos gemacht.",
+      "zh": "我拍了很多的照片。",
+      "sentenceDe": "Ich habe jede Menge Fotos gemacht.",
+      "sentenceZh": "我拍了很多的照片。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p79",
+      "german": "jede Menge Fotos ＝ eine Menge Fotos ＝ viele Fotos",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jede Menge Fotos ＝ eine Menge Fotos ＝ viele Fotos",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-5-p80",
+      "german": "Das Beste aber war das Mittagessen in der Gaststätte oben am Pass, da haben wir die leckersten Rösti der Welt gegessen.",
+      "zh": "不过最棒的要数在山上山口处那家餐厅吃的午餐了，在那里我们吃到了最好吃的烤土豆。",
+      "sentenceDe": "Das Beste aber war das Mittagessen in der Gaststätte oben am Pass, da haben wir die leckersten Rösti der Welt gegessen.",
+      "sentenceZh": "不过最棒的要数在山上山口处那家餐厅吃的午餐了，在那里我们吃到了最好吃的烤土豆。",
+      "pos": "phrase"
+    }
+  ]
+}

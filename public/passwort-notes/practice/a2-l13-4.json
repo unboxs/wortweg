@@ -1,0 +1,454 @@
+{
+  "lessonId": "a2-l13-4",
+  "unitId": "pd-a2-l13-4",
+  "items": [
+    {
+      "id": "pd-a2-l13-4-v1",
+      "german": "das Gebäck",
+      "zh": "烘制的蛋糕",
+      "sentenceDe": "das Gebäck",
+      "sentenceZh": "烘制的蛋糕",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-4-v2",
+      "german": "backen",
+      "zh": "烤",
+      "sentenceDe": "backen",
+      "sentenceZh": "烤",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-4-v3",
+      "german": "die Bäckerei",
+      "zh": "面包店",
+      "sentenceDe": "die Bäckerei",
+      "sentenceZh": "面包店",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-4-v4",
+      "german": "ausstellen",
+      "zh": "陈列，展览",
+      "sentenceDe": "ausstellen",
+      "sentenceZh": "陈列，展览",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-4-v5",
+      "german": "die Ausstellung",
+      "zh": "展览会",
+      "sentenceDe": "die Ausstellung",
+      "sentenceZh": "展览会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-4-v6",
+      "german": "formbar",
+      "zh": "可塑的",
+      "sentenceDe": "formbar",
+      "sentenceZh": "可塑的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l13-4-v7",
+      "german": "der Bäckermeister",
+      "zh": "糕点师傅",
+      "sentenceDe": "der Bäckermeister",
+      "sentenceZh": "糕点师傅",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l13-4-v8",
+      "german": "versenden",
+      "zh": "发送，寄发",
+      "sentenceDe": "versenden",
+      "sentenceZh": "发送，寄发",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-4-v9",
+      "german": "erfinden",
+      "zh": "发明创造",
+      "sentenceDe": "erfinden",
+      "sentenceZh": "发明创造",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l13-4-v10",
+      "german": "übermorgen",
+      "zh": "后天",
+      "sentenceDe": "übermorgen",
+      "sentenceZh": "后天",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a2-l13-4-p1",
+      "german": "in Form",
+      "zh": "有 … 形状 Lebkuchen kann man in Form von Herzen backen. 蜂蜜胡椒饼可以烤成心形的形状。",
+      "sentenceDe": "in Form",
+      "sentenceZh": "有 … 形状 Lebkuchen kann man in Form von Herzen backen. 蜂蜜胡椒饼可以烤成心形的形状。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p2",
+      "german": "um … herum …",
+      "zh": "左右，... 前后 Um das Jahr 1800 herum gab es zu wenig Zucker in Deutschland. 在1800年前后德国的糖非常的稀缺。",
+      "sentenceDe": "um … herum …",
+      "sentenceZh": "左右，... 前后 Um das Jahr 1800 herum gab es zu wenig Zucker in Deutschland. 在1800年前后德国的糖非常的稀缺。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p3",
+      "german": "Zungenbrecher (绕口令): In Ulm, um Ulm und um Ulm herum.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zungenbrecher (绕口令): In Ulm, um Ulm und um Ulm herum.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p4",
+      "german": "eine Zeit lang",
+      "zh": "一段时间 Eine Zeit lang hatte man Probleme mit dem Import von Zucker und Honig. 在很长的一段时间里糖和蜂蜜的进口出现了问题。",
+      "sentenceDe": "eine Zeit lang",
+      "sentenceZh": "一段时间 Eine Zeit lang hatte man Probleme mit dem Import von Zucker und Honig. 在很长的一段时间里糖和蜂蜜的进口出现了问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p5",
+      "german": "bar",
+      "zh": "可以...",
+      "sentenceDe": "bar",
+      "sentenceZh": "可以...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p6",
+      "german": "m. Meister",
+      "zh": "师傅，大师，冠军",
+      "sentenceDe": "m. Meister",
+      "sentenceZh": "师傅，大师，冠军",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p7",
+      "german": "Schneidermeister",
+      "zh": "裁缝",
+      "sentenceDe": "Schneidermeister",
+      "sentenceZh": "裁缝",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p8",
+      "german": "Übung macht den Meister.",
+      "zh": "熟能生巧。",
+      "sentenceDe": "Übung macht den Meister.",
+      "sentenceZh": "熟能生巧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p9",
+      "german": "über … hinaus",
+      "zh": "在 … 以外 Man kennt Printen heute weit über Aachen hinaus. 如今人们在除亚琛以外的其他地方也都认识辣味饼。",
+      "sentenceDe": "über … hinaus",
+      "sentenceZh": "在 … 以外 Man kennt Printen heute weit über Aachen hinaus. 如今人们在除亚琛以外的其他地方也都认识辣味饼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p10",
+      "german": "kein / keine … mehr",
+      "zh": "没有 … 了 Eine Zeit lang gab es keinen Zucker mehr. 很长一段时间以来，都不再有糖。",
+      "sentenceDe": "kein / keine … mehr",
+      "sentenceZh": "没有 … 了 Eine Zeit lang gab es keinen Zucker mehr. 很长一段时间以来，都不再有糖。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p11",
+      "german": "Ich habe kein Geld mehr.",
+      "zh": "我再也没有钱了。",
+      "sentenceDe": "Ich habe kein Geld mehr.",
+      "sentenceZh": "我再也没有钱了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p12",
+      "german": "erfindet, hat erfunden",
+      "zh": "动词变位",
+      "sentenceDe": "erfindet, hat erfunden",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p13",
+      "german": "heute",
+      "zh": "今天",
+      "sentenceDe": "heute",
+      "sentenceZh": "今天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p14",
+      "german": "morgen",
+      "zh": "明天",
+      "sentenceDe": "morgen",
+      "sentenceZh": "明天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p15",
+      "german": "gestern",
+      "zh": "昨天",
+      "sentenceDe": "gestern",
+      "sentenceZh": "昨天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p16",
+      "german": "vorgestern",
+      "zh": "前天",
+      "sentenceDe": "vorgestern",
+      "sentenceZh": "前天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p17",
+      "german": "vorvorgestern",
+      "zh": "大前天",
+      "sentenceDe": "vorvorgestern",
+      "sentenceZh": "大前天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p18",
+      "german": "überübergestern",
+      "zh": "大后天",
+      "sentenceDe": "überübergestern",
+      "sentenceZh": "大后天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p19",
+      "german": "eine Frage stellen",
+      "zh": "提一个问题 Stellen Sie Ihrem Nachbarn eine Frage. 请您问您的邻居一个问题。",
+      "sentenceDe": "eine Frage stellen",
+      "sentenceZh": "提一个问题 Stellen Sie Ihrem Nachbarn eine Frage. 请您问您的邻居一个问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p20",
+      "german": "jm. eine Frage stellen",
+      "zh": "给某人提一个问题",
+      "sentenceDe": "jm. eine Frage stellen",
+      "sentenceZh": "给某人提一个问题",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p21",
+      "german": "Ich möchte gerne wissen, wo …",
+      "zh": "我很想知道，... 在哪里",
+      "sentenceDe": "Ich möchte gerne wissen, wo …",
+      "sentenceZh": "我很想知道，... 在哪里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p22",
+      "german": "Ich weiß nicht, wo …",
+      "zh": "我不知道，... 在哪里",
+      "sentenceDe": "Ich weiß nicht, wo …",
+      "sentenceZh": "我不知道，... 在哪里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p23",
+      "german": "Können Sie mir sagen, ob …",
+      "zh": "您是否能告诉我 … / z.B. Können Sie mir sagen, ob wir morgen keinen Unterricht haben? 您能不能告诉我，明天有没有课呢？",
+      "sentenceDe": "Können Sie mir sagen, ob …",
+      "sentenceZh": "您是否能告诉我 … / z.B. Können Sie mir sagen, ob wir morgen keinen Unterricht haben? 您能不能告诉我，明天有没有课呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p24",
+      "german": "Ich weiß auch nicht, ob …",
+      "zh": "我也不知道是否 ...",
+      "sentenceDe": "Ich weiß auch nicht, ob …",
+      "sentenceZh": "我也不知道是否 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p25",
+      "german": "Hast du verstanden, warum …",
+      "zh": "你理解了吗 … / z.B. Hast du verstanden, warum die Menschen Kriege führen? / 比较: Warum führen Menschen Kriege?",
+      "sentenceDe": "Hast du verstanden, warum …",
+      "sentenceZh": "你理解了吗 … / z.B. Hast du verstanden, warum die Menschen Kriege führen? / 比较: Warum führen Menschen Kriege?",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p26",
+      "german": "Ich habe nicht verstanden, warum …",
+      "zh": "我不知道为什么 ...",
+      "sentenceDe": "Ich habe nicht verstanden, warum …",
+      "sentenceZh": "我不知道为什么 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p27",
+      "german": "Ich kann ihr erklären, wie …",
+      "zh": "我可以跟她这么解释 ...",
+      "sentenceDe": "Ich kann ihr erklären, wie …",
+      "sentenceZh": "我可以跟她这么解释 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p28",
+      "german": "Noch heute kann man sich einen Eindruck von den frühen kunstvollen Formen in den “Alt Aachener Kaffeestuben” machen, wo alte Printenmodel zur Besichtigung ausgestellt sind.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Noch heute kann man sich einen Eindruck von den frühen kunstvollen Formen in den “Alt Aachener Kaffeestuben” machen, wo alte Printenmodel zur Besichtigung ausgestellt sind.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p29",
+      "german": "einen … Eindruck machen",
+      "zh": "留下 … 的印象",
+      "sentenceDe": "einen … Eindruck machen",
+      "sentenceZh": "留下 … 的印象",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p30",
+      "german": "Um das Jahr 1800 herum gab es eine Zeit lang Probleme mit dem Import von Zucker und Honig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Um das Jahr 1800 herum gab es eine Zeit lang Probleme mit dem Import von Zucker und Honig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p31",
+      "german": "um … herum",
+      "zh": "大约，在 … 附近",
+      "sentenceDe": "um … herum",
+      "sentenceZh": "大约，在 … 附近",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p32",
+      "german": "Satz 1: Ich weiß noch nicht.",
+      "zh": "我还不知道。",
+      "sentenceDe": "Satz 1: Ich weiß noch nicht.",
+      "sentenceZh": "我还不知道。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p33",
+      "german": "Satz 2: Ich kann dieses Jahr Urlaub machen.",
+      "zh": "今年我可以度假。",
+      "sentenceDe": "Satz 2: Ich kann dieses Jahr Urlaub machen.",
+      "sentenceZh": "今年我可以度假。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p34",
+      "german": "Satz 1: Ich verstehe nicht.",
+      "zh": "我不理解。",
+      "sentenceDe": "Satz 1: Ich verstehe nicht.",
+      "sentenceZh": "我不理解。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p35",
+      "german": "Satz 2: Warum hat sie mich nicht gefragt?",
+      "zh": "为什么她没有来问我呢？",
+      "sentenceDe": "Satz 2: Warum hat sie mich nicht gefragt?",
+      "sentenceZh": "为什么她没有来问我呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p36",
+      "german": "Satz 1: Können Sie mir sagen?",
+      "zh": "您是否能告诉我？",
+      "sentenceDe": "Satz 1: Können Sie mir sagen?",
+      "sentenceZh": "您是否能告诉我？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p37",
+      "german": "Satz 2: Wo ist das Arbeitsamt?",
+      "zh": "劳动局在哪里？",
+      "sentenceDe": "Satz 2: Wo ist das Arbeitsamt?",
+      "sentenceZh": "劳动局在哪里？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p38",
+      "german": "Sag mir bitte. / Wer hat die E-Mail geschrieben?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sag mir bitte. / Wer hat die E-Mail geschrieben?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p39",
+      "german": "Sag mir bitte, wer die E-Mail geschrieben hat.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sag mir bitte, wer die E-Mail geschrieben hat.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p40",
+      "german": "Ich habe mich immer gefragt. / Warum nimmt sie sich nie Urlaub?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe mich immer gefragt. / Warum nimmt sie sich nie Urlaub?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p41",
+      "german": "Ich habe mich immer gefragt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe mich immer gefragt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p42",
+      "german": "sie nie Urlaub",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sie nie Urlaub",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p43",
+      "german": "Viele Leute wissen nicht. / Woher kommt der Kaffee?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Viele Leute wissen nicht. / Woher kommt der Kaffee?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p44",
+      "german": "Viele Leute wissen nicht, woher der Kaffer kommt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Viele Leute wissen nicht, woher der Kaffer kommt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p45",
+      "german": "Ich frage mich. / Ist das Leben in der Schweiz wohl sehr anders?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich frage mich. / Ist das Leben in der Schweiz wohl sehr anders?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l13-4-p46",
+      "german": "Ich frage mich, ob das Leben in der Schweiz wohl sehr anders ist.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich frage mich, ob das Leben in der Schweiz wohl sehr anders ist.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

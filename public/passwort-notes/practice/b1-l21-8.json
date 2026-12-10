@@ -1,0 +1,501 @@
+{
+  "lessonId": "b1-l21-8",
+  "unitId": "pd-b1-l21-8",
+  "items": [
+    {
+      "id": "pd-b1-l21-8-v1",
+      "german": "die Rollenbiografie",
+      "zh": "角色传记",
+      "sentenceDe": "die Rollenbiografie",
+      "sentenceZh": "角色传记",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v2",
+      "german": "der Babysitter",
+      "zh": "受雇临时照看婴儿的人",
+      "sentenceDe": "der Babysitter",
+      "sentenceZh": "受雇临时照看婴儿的人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v3",
+      "german": "die Babysitterin",
+      "zh": "(女性的) 受雇临时照看婴儿的人",
+      "sentenceDe": "die Babysitterin",
+      "sentenceZh": "(女性的) 受雇临时照看婴儿的人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v4",
+      "german": "der Intensivkurs",
+      "zh": "强化班",
+      "sentenceDe": "der Intensivkurs",
+      "sentenceZh": "强化班",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v5",
+      "german": "der Betreuer",
+      "zh": "照顾别人的人，(学校) 导师",
+      "sentenceDe": "der Betreuer",
+      "sentenceZh": "照顾别人的人，(学校) 导师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v6",
+      "german": "die Betreuung (Sg)",
+      "zh": "照料",
+      "sentenceDe": "die Betreuung (Sg)",
+      "sentenceZh": "照料",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v7",
+      "german": "die Ehe",
+      "zh": "婚姻",
+      "sentenceDe": "die Ehe",
+      "sentenceZh": "婚姻",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v8",
+      "german": "der Ehemann",
+      "zh": "丈夫",
+      "sentenceDe": "der Ehemann",
+      "sentenceZh": "丈夫",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v9",
+      "german": "der Auszug",
+      "zh": "移居",
+      "sentenceDe": "der Auszug",
+      "sentenceZh": "移居",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v10",
+      "german": "die Hilfe",
+      "zh": "帮助",
+      "sentenceDe": "die Hilfe",
+      "sentenceZh": "帮助",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v11",
+      "german": "die Schwierigkeit",
+      "zh": "困难",
+      "sentenceDe": "die Schwierigkeit",
+      "sentenceZh": "困难",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v12",
+      "german": "die Schwiegertochter",
+      "zh": "儿媳",
+      "sentenceDe": "die Schwiegertochter",
+      "sentenceZh": "儿媳",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v13",
+      "german": "die Schwiegermuter",
+      "zh": "婆婆，丈母娘",
+      "sentenceDe": "die Schwiegermuter",
+      "sentenceZh": "婆婆，丈母娘",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v14",
+      "german": "Schmerzen ertragen",
+      "zh": "忍受疼痛",
+      "sentenceDe": "Schmerzen ertragen",
+      "sentenceZh": "忍受疼痛"
+    },
+    {
+      "id": "pd-b1-l21-8-v15",
+      "german": "das Altersheim",
+      "zh": "养老院",
+      "sentenceDe": "das Altersheim",
+      "sentenceZh": "养老院",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v16",
+      "german": "das Studentenwohnheim",
+      "zh": "大学宿舍",
+      "sentenceDe": "das Studentenwohnheim",
+      "sentenceZh": "大学宿舍",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v17",
+      "german": "das Kinderheim",
+      "zh": "孤儿院",
+      "sentenceDe": "das Kinderheim",
+      "sentenceZh": "孤儿院",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v18",
+      "german": "das Altersheim",
+      "zh": "缩略为",
+      "sentenceDe": "das Altersheim",
+      "sentenceZh": "缩略为",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-p1",
+      "german": "auf/nehmen",
+      "zh": "接纳 Helga Beimer hat ihren Onkel Franz bei sich aufgenommen. Helga Beimer 让他的 Franz 叔叔住在他家里。",
+      "sentenceDe": "auf/nehmen",
+      "sentenceZh": "接纳 Helga Beimer hat ihren Onkel Franz bei sich aufgenommen. Helga Beimer 让他的 Franz 叔叔住在他家里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p2",
+      "german": "jemanden in eine Universität / die Partei aufnehmen",
+      "zh": "录取某人/让某人入党",
+      "sentenceDe": "jemanden in eine Universität / die Partei aufnehmen",
+      "sentenceZh": "录取某人/让某人入党",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p3",
+      "german": "Er wurde von der Beijing-Universität aufgenommen.",
+      "zh": "他被北京大学录取了。",
+      "sentenceDe": "Er wurde von der Beijing-Universität aufgenommen.",
+      "sentenceZh": "他被北京大学录取了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p4",
+      "german": "zunehmend",
+      "zh": "逐渐的 Seit 1999 ist Onkel Franz zunehmend geistig verwirrt. 自从1999年以来 Franz 叔叔越来越糊涂了。",
+      "sentenceDe": "zunehmend",
+      "sentenceZh": "逐渐的 Seit 1999 ist Onkel Franz zunehmend geistig verwirrt. 自从1999年以来 Franz 叔叔越来越糊涂了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p5",
+      "german": "geistig",
+      "zh": "精神的 (名词：der Geist 精神，灵魂)",
+      "sentenceDe": "geistig",
+      "sentenceZh": "精神的 (名词：der Geist 精神，灵魂)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p6",
+      "german": "verwirrt",
+      "zh": "糊涂的",
+      "sentenceDe": "verwirrt",
+      "sentenceZh": "糊涂的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p7",
+      "german": "Ich bin verwirrt.",
+      "zh": "我越来越糊涂了。",
+      "sentenceDe": "Ich bin verwirrt.",
+      "sentenceZh": "我越来越糊涂了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p8",
+      "german": "intensiv",
+      "zh": "用全副精力 Helga muss sich intensiv um ihn kümmern. Helga 必须把大把的精力花在照顾他上面。",
+      "sentenceDe": "intensiv",
+      "sentenceZh": "用全副精力 Helga muss sich intensiv um ihn kümmern. Helga 必须把大把的精力花在照顾他上面。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p9",
+      "german": "intensiv lernen/arbeiten",
+      "zh": "投入精力学习/工作",
+      "sentenceDe": "intensiv lernen/arbeiten",
+      "sentenceZh": "投入精力学习/工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p10",
+      "german": "betreuen",
+      "zh": "照顾 Er wird zu Hause betreut. 他在家里被照顾。",
+      "sentenceDe": "betreuen",
+      "sentenceZh": "照顾 Er wird zu Hause betreut. 他在家里被照顾。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p11",
+      "german": "ziehen",
+      "zh": "迁往 Hilde zog zu Helga und wohnte eine Zeit lang bei ihr. Hilde 搬到了 Helga 那里，并且在她那儿住了一段时间。",
+      "sentenceDe": "ziehen",
+      "sentenceZh": "迁往 Hilde zog zu Helga und wohnte eine Zeit lang bei ihr. Hilde 搬到了 Helga 那里，并且在她那儿住了一段时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p12",
+      "german": "ein/ziehen",
+      "zh": "搬入",
+      "sentenceDe": "ein/ziehen",
+      "sentenceZh": "搬入",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p13",
+      "german": "aus/ziehen",
+      "zh": "搬出",
+      "sentenceDe": "aus/ziehen",
+      "sentenceZh": "搬出",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p14",
+      "german": "um/ziehen",
+      "zh": "搬家",
+      "sentenceDe": "um/ziehen",
+      "sentenceZh": "搬家",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p15",
+      "german": "versorgen",
+      "zh": "照料 Onkel Franz wird jetzt nur noch von Helga versorgt. 现在只有 Helga 照顾 Franz 叔叔了。",
+      "sentenceDe": "versorgen",
+      "sentenceZh": "照料 Onkel Franz wird jetzt nur noch von Helga versorgt. 现在只有 Helga 照顾 Franz 叔叔了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p16",
+      "german": "versorgen = sich um jemanden kümmern",
+      "zh": "（笔记短语）",
+      "sentenceDe": "versorgen = sich um jemanden kümmern",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p17",
+      "german": "sich scheiden lassen",
+      "zh": "离婚 Deshalb ließen ihr Mann und sie sich scheiden. 所以她和她的丈夫离了婚。",
+      "sentenceDe": "sich scheiden lassen",
+      "sentenceZh": "离婚 Deshalb ließen ihr Mann und sie sich scheiden. 所以她和她的丈夫离了婚。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p18",
+      "german": "hilfsbereit",
+      "zh": "乐于助人的",
+      "sentenceDe": "hilfsbereit",
+      "sentenceZh": "乐于助人的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p19",
+      "german": "von kurzem",
+      "zh": "不久前 Außerdem war Helga vor kurzem krank. 此外 Helga 在不久前还得了一场病。",
+      "sentenceDe": "von kurzem",
+      "sentenceZh": "不久前 Außerdem war Helga vor kurzem krank. 此外 Helga 在不久前还得了一场病。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p20",
+      "german": "vor kurzem = vor kurzer Zeit",
+      "zh": "（笔记短语）",
+      "sentenceDe": "vor kurzem = vor kurzer Zeit",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p21",
+      "german": "für immer",
+      "zh": "永远 Hilde Scholz wollte für immer bei ihrem Sohn bleiben. Hilde Scholz 最好可以永远留在她儿子那里。",
+      "sentenceDe": "für immer",
+      "sentenceZh": "永远 Hilde Scholz wollte für immer bei ihrem Sohn bleiben. Hilde Scholz 最好可以永远留在她儿子那里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p22",
+      "german": "für immer = ewig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "für immer = ewig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p23",
+      "german": "ertragen",
+      "zh": "忍受 Hilde konnte Onkel Franz nicht lange ertragen. Hilde 忍受不了 Franz 叔叔多久了。",
+      "sentenceDe": "ertragen",
+      "sentenceZh": "忍受 Hilde konnte Onkel Franz nicht lange ertragen. Hilde 忍受不了 Franz 叔叔多久了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p24",
+      "german": "erfahren",
+      "zh": "了解，得知 Helga erfährt, dass Hilde zu ihr ziehen will. Helga 获悉 Hilde 想要搬到她这里来。",
+      "sentenceDe": "erfahren",
+      "sentenceZh": "了解，得知 Helga erfährt, dass Hilde zu ihr ziehen will. Helga 获悉 Hilde 想要搬到她这里来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p25",
+      "german": "raten + Dat.",
+      "zh": "建议 Helgas Kinder raten ihr, Onkel Franz in ein Altersheim zu geben. Helga 的孩子们建议她将 Franz 叔叔送进一个养老院里去。",
+      "sentenceDe": "raten + Dat.",
+      "sentenceZh": "建议 Helgas Kinder raten ihr, Onkel Franz in ein Altersheim zu geben. Helga 的孩子们建议她将 Franz 叔叔送进一个养老院里去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p26",
+      "german": "wichtig",
+      "zh": "重要的 Die Familie ist für mich wichtig. 家庭对我来说很重要。",
+      "sentenceDe": "wichtig",
+      "sentenceZh": "重要的 Die Familie ist für mich wichtig. 家庭对我来说很重要。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p27",
+      "german": "jemandem/für jemanden wichtig sein",
+      "zh": "对谁很重要",
+      "sentenceDe": "jemandem/für jemanden wichtig sein",
+      "sentenceZh": "对谁很重要",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-v19",
+      "german": "das Schönste",
+      "zh": "最美好的",
+      "sentenceDe": "das Schönste",
+      "sentenceZh": "最美好的",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-v20",
+      "german": "das Beste",
+      "zh": "最好的",
+      "sentenceDe": "das Beste",
+      "sentenceZh": "最好的",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-8-p28",
+      "german": "Frany Wittich ist 1913 in Herne geboren, lebt aber schon seit vielen Jahren in der Lindenstraße. Franz Wittich",
+      "zh": "1913年出生于 Herne，不过他在橡树街也已经生活很多年了。",
+      "sentenceDe": "Frany Wittich ist 1913 in Herne geboren, lebt aber schon seit vielen Jahren in der Lindenstraße. Franz Wittich",
+      "sentenceZh": "1913年出生于 Herne，不过他在橡树街也已经生活很多年了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p29",
+      "german": "seit vielen Jahren",
+      "zh": "自从很多年以来",
+      "sentenceDe": "seit vielen Jahren",
+      "sentenceZh": "自从很多年以来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p30",
+      "german": "Seit 1999 ist er zunehmend geistig verwirrt und Helga muss ihn jetzt intensiv zu Hause betreuen.",
+      "zh": "自从1999年 Franz 脑子越来越糊涂了，Helga 就必须花很多时间在家里照顾他。",
+      "sentenceDe": "Seit 1999 ist er zunehmend geistig verwirrt und Helga muss ihn jetzt intensiv zu Hause betreuen.",
+      "sentenceZh": "自从1999年 Franz 脑子越来越糊涂了，Helga 就必须花很多时间在家里照顾他。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p31",
+      "german": "jn zu Hause betreuen",
+      "zh": "在家里照顾某人",
+      "sentenceDe": "jn zu Hause betreuen",
+      "sentenceZh": "在家里照顾某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p32",
+      "german": "Sie heiratete 1968 und zog ein paar Jahre später mit ihrem Mann Hans nach München.",
+      "zh": "1968年她结婚了并于若干年后和他的丈夫 Hans 一起搬到了慕尼黑。",
+      "sentenceDe": "Sie heiratete 1968 und zog ein paar Jahre später mit ihrem Mann Hans nach München.",
+      "sentenceZh": "1968年她结婚了并于若干年后和他的丈夫 Hans 一起搬到了慕尼黑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p33",
+      "german": "ein paar",
+      "zh": "一些，若干 = einige, mehrere",
+      "sentenceDe": "ein paar",
+      "sentenceZh": "一些，若干 = einige, mehrere",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p34",
+      "german": "Die Familie ist das Wichigeste für Helga!",
+      "zh": "家庭对于 Helga 来说是最重要的东西。",
+      "sentenceDe": "Die Familie ist das Wichigeste für Helga!",
+      "sentenceZh": "家庭对于 Helga 来说是最重要的东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p35",
+      "german": "Sie konnte den alten Mann aber nicht lange ertragen, weil er begeistert vom Krieg erzählte.",
+      "zh": "但是 Hilde 却无法长时间的忍受这位老先生，因为 Franz 叔叔总是兴奋的跟他讨论战争的事情。",
+      "sentenceDe": "Sie konnte den alten Mann aber nicht lange ertragen, weil er begeistert vom Krieg erzählte.",
+      "sentenceZh": "但是 Hilde 却无法长时间的忍受这位老先生，因为 Franz 叔叔总是兴奋的跟他讨论战争的事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p36",
+      "german": "von etwas (D) erzählen",
+      "zh": "讲述某事",
+      "sentenceDe": "von etwas (D) erzählen",
+      "sentenceZh": "讲述某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p37",
+      "german": "temporal: Wann?",
+      "zh": "时间：何时？",
+      "sentenceDe": "temporal: Wann?",
+      "sentenceZh": "时间：何时？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p38",
+      "german": "kausal: Warum?",
+      "zh": "原因：为何？",
+      "sentenceDe": "kausal: Warum?",
+      "sentenceZh": "原因：为何？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p39",
+      "german": "modal: Wie?",
+      "zh": "情状：如何？",
+      "sentenceDe": "modal: Wie?",
+      "sentenceZh": "情状：如何？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p40",
+      "german": "lokal: Wo?",
+      "zh": "地点：何地？",
+      "sentenceDe": "lokal: Wo?",
+      "sentenceZh": "地点：何地？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p41",
+      "german": "Der alte Mann bekam bald wegen seines Charakters in der ganzen Lindenstraße Probleme.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der alte Mann bekam bald wegen seines Charakters in der ganzen Lindenstraße Probleme.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-8-p42",
+      "german": "Helga muss ihn jetzt intensiv zu Hause betreuen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Helga muss ihn jetzt intensiv zu Hause betreuen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

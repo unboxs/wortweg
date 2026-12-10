@@ -6,6 +6,7 @@ import {
   Check,
   Star,
   Hash,
+  Languages,
   Link2,
   Lock,
   MapPin,
@@ -48,6 +49,8 @@ function KindIcon({ kind }: { kind: CourseUnitKind }) {
       return <Hash {...props} />
     case 'practice-match':
       return <Link2 {...props} />
+    case 'practice-translate':
+      return <Languages {...props} />
     case 'practice-sentences':
       return <AlignLeft {...props} />
     default:
@@ -73,8 +76,6 @@ export default function CoursePath() {
   const nodeRefs = useRef<Map<string, HTMLDivElement>>(new Map())
   const [snakeD, setSnakeD] = useState('')
   const [snakeSize, setSnakeSize] = useState({ w: 0, h: 0 })
-  const [stickyDocked, setStickyDocked] = useState(false)
-  const stickySentinelRef = useRef<HTMLDivElement | null>(null)
 
   const nodes = useMemo(
     () =>
@@ -104,8 +105,9 @@ export default function CoursePath() {
     }
     const w = trail.clientWidth
     const h = trail.clientHeight
-    setSnakeSize({ w, h })
-    setSnakeD(snakePathThroughCenters(points))
+    const d = snakePathThroughCenters(points)
+    setSnakeSize(prev => (prev.w === w && prev.h === h ? prev : { w, h }))
+    setSnakeD(prev => (prev === d ? prev : d))
   }
 
   useLayoutEffect(() => {
@@ -151,76 +153,45 @@ export default function CoursePath() {
     }
   }, [])
 
-  useEffect(() => {
-    const sentinel = stickySentinelRef.current
-    if (!sentinel) return
-    const topbarH = () => {
-      const raw = getComputedStyle(document.documentElement).getPropertyValue('--study-home-topbar-h').trim()
-      const n = parseFloat(raw)
-      return Number.isFinite(n) ? n : 92
-    }
-    const io = new IntersectionObserver(
-      ([entry]) => setStickyDocked(!entry.isIntersecting),
-      { root: null, threshold: 0, rootMargin: `-${topbarH()}px 0px 0px 0px` },
-    )
-    io.observe(sentinel)
-    return () => io.disconnect()
-  }, [])
-
   return (
     <section className="course-path w-full">
-      <div ref={stickySentinelRef} className="course-path-sticky-sentinel" aria-hidden />
-      <div className={`course-path-sticky${stickyDocked ? ' course-path-sticky--docked' : ''}`}>
-        <div className="course-path-sticky-inner">
-          <div className="flex items-center gap-2">
-            <BookOpen size={16} className="text-amber-500 dark:text-amber-300" />
-            <div className="min-w-0">
-              <div className="text-base font-semibold tracking-tight">{course.title}</div>
-            </div>
-          </div>
-          <div className="course-path-progress mt-2">
-            <div className="course-path-progress-track" aria-hidden>
-              <div className="course-path-progress-fill" style={{ width: `${progressPct}%` }} />
-            </div>
-            <div className="mt-1 text-[11px] tabular-nums text-zinc-500">已完成 {done} / {units.length} 课</div>
-          </div>
-
-          {path.kind !== 'done' ? (
-            <Link to={`/course/${path.unitId}`} className="btn btn-gold mt-3 w-full">
-              {path.label}
-            </Link>
-          ) : (
-            <div className="mt-3 rounded-xl bg-emerald-50 px-3 py-2 text-center text-sm text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300">
-              全部完成 · 可以复习或练错题
-            </div>
-          )}
-
-          {reinforce.length > 0 && (
-            <div className="course-path-reinforce mt-2">
-              {reinforce.map((r) => {
-                if (r.kind === 'errors') {
-                  return (
-                    <Link key={r.kind} to="/course/errors" className="course-path-reinforce-chip">
-                      {r.label}（{r.count}）
-                    </Link>
-                  )
-                }
-                if (r.kind === 'due') {
-                  return (
-                    <Link key={r.kind} to="/course/review" className="course-path-reinforce-chip">
-                      {r.label}（{r.count}）
-                    </Link>
-                  )
-                }
+      <div className="course-path-summary">
+        <div className="course-path-summary-head">
+          <BookOpen size={15} className="text-duo" />
+          <span className="course-path-summary-title">{course.title}</span>
+          <span className="course-path-summary-count tabular-nums">已完成 {done} / {units.length} 课</span>
+        </div>
+        <div className="course-path-progress-track" aria-hidden>
+          <div className="course-path-progress-fill" style={{ width: `${progressPct}%` }} />
+        </div>
+        {path.kind === 'done' ? (
+          <div className="course-path-summary-done">全部完成 · 可以复习或练错题</div>
+        ) : null}
+        {reinforce.length > 0 && (
+          <div className="course-path-reinforce">
+            {reinforce.map((r) => {
+              if (r.kind === 'errors') {
                 return (
-                  <Link key={r.kind} to="/course/review" className="course-path-reinforce-chip">
-                    {r.label}
+                  <Link key={r.kind} to="/course/errors" className="course-path-reinforce-chip">
+                    {r.label}（{r.count}）
                   </Link>
                 )
-              })}
-            </div>
-          )}
-        </div>
+              }
+              if (r.kind === 'due') {
+                return (
+                  <Link key={r.kind} to="/course/review" className="course-path-reinforce-chip">
+                    {r.label}（{r.count}）
+                  </Link>
+                )
+              }
+              return (
+                <Link key={r.kind} to="/course/review" className="course-path-reinforce-chip">
+                  {r.label}
+                </Link>
+              )
+            })}
+          </div>
+        )}
       </div>
 
       <div ref={trailRef} className="course-path-trail">
@@ -253,6 +224,7 @@ export default function CoursePath() {
                 setNodeRef={setNodeRef}
                 currentRef={currentRef}
                 pathCtaUnitId={path.kind !== 'done' ? path.unitId : null}
+                bubbleLabel={path.kind !== 'done' && path.unitId === node.unit.id ? path.label : null}
                 stars={node.state === 'completed' ? unitStarsFor(progress, node.unit.id) : null}
               />
             ))}
@@ -269,6 +241,7 @@ function PathStation({
   setNodeRef,
   currentRef,
   pathCtaUnitId,
+  bubbleLabel,
   stars,
 }: {
   node: CoursePathNode
@@ -276,18 +249,27 @@ function PathStation({
   setNodeRef: (id: string, el: HTMLDivElement | null) => void
   currentRef: { current: HTMLDivElement | null }
   pathCtaUnitId: string | null
+  bubbleLabel: string | null
   stars: 1 | 2 | 3 | 4 | 5 | null
 }) {
   const chip = kindChip(node.unit.kind)
   const locked = node.state === 'locked'
   const body = (
     <div
-      className={`course-path-station course-path-station--${node.state}`}
+      className={`course-path-station course-path-station--${node.state} ${
+        bubbleLabel ? 'course-path-station--bubble' : ''
+      }`}
       style={{ ['--path-offset' as string]: `${node.offsetPercent}%` }}
       ref={(el) => {
         if (isFocus) currentRef.current = el
       }}
     >
+      {bubbleLabel ? (
+        <span className="course-path-bubble">
+          <span className="course-path-bubble-label">{bubbleLabel}</span>
+          <span className="course-path-bubble-pointer" aria-hidden />
+        </span>
+      ) : null}
       <div
         className={`course-path-node course-path-node--${node.state} ${
           isFocus ? 'course-path-node--pulse' : ''
@@ -320,9 +302,6 @@ function PathStation({
           <span>{chip}</span>
           {node.midProgress ? <span className="course-path-badge">学习中</span> : null}
         </div>
-        {isFocus && pathCtaUnitId === node.unit.id ? (
-          <span className="course-path-node-cta">继续</span>
-        ) : null}
       </div>
     </div>
   )
@@ -346,5 +325,10 @@ function PathStation({
 
 /** Kept for tests that still look for the home card entry point name. */
 export function CourseHomeCard() {
-  return <CoursePath />
+  return (
+    <div>
+      <CoursePath />
+      <p className="mx-auto mt-3 max-w-lg px-4 text-center text-[11px] text-zinc-400">词句来自 GermanGarden / 沪江《走遍德国》笔记，私人学习</p>
+    </div>
+  )
 }

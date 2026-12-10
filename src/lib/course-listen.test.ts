@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
-import { resolve } from 'node:path'
+import { join, resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { A1_UNITS, findListenRef } from '../data/courses/a1-path'
 import {
@@ -32,44 +32,29 @@ function coversGerman(corpus: string, german: string): boolean {
 }
 
 describe('A1 listen courseware', () => {
-  it('gives every word unit a story + podcast with 3 questions each', () => {
+  it('Passwort word units may omit listen; scenes keep listenQuestions', () => {
     const words = A1_UNITS.filter((u) => u.kind === 'words')
-    expect(words).toHaveLength(12)
-    for (const unit of words) {
-      expect(unit.listen, unit.id).toBeTruthy()
-      expect(unit.listen).toHaveLength(2)
-      expect(unit.listen![0].kind).toBe('story')
-      expect(unit.listen![1].kind).toBe('podcast')
-      for (const piece of unit.listen!) {
-        expect(piece.lines.length).toBeGreaterThan(0)
-        expect(piece.questions).toHaveLength(3)
-        for (const q of piece.questions) {
-          expect(q.options).toHaveLength(3)
-          const ids = q.options.map((o) => o.id)
-          expect(ids).toEqual(['a', 'b', 'c'])
-          expect(new Set(q.options.map((o) => o.text)).size).toBe(3)
-          expect(ids).toContain(q.answerId)
-        }
-      }
+    expect(words.length).toBeGreaterThanOrEqual(22)
+    for (const unit of words.filter((u) => u.id.startsWith('pd-a1-'))) {
+      expect(unit.listen ?? []).toEqual([])
+      expect(unit.practiceRemote).toBe(true)
+      expect(unit.noteLessonId).toBeTruthy()
+      // some note-only lessons legitimately have 0 extractable practice items
+      expect(Array.isArray(unit.items)).toBe(true)
     }
+    const scenes = A1_UNITS.filter((u) => u.kind === 'scene')
+    expect(scenes).toHaveLength(7)
   })
 
-  it('covers each unit item german in story+podcast lines (Sie/sie distinct)', () => {
-    for (const unit of A1_UNITS.filter((u) => u.kind === 'words')) {
-      const corpus = (unit.listen ?? []).flatMap((p) => p.lines.map((l) => l.de)).join('\n')
-      for (const item of unit.items ?? []) {
-        expect(
-          coversGerman(corpus, item.german),
-          `${unit.id} missing ${JSON.stringify(item.german)}`,
-        ).toBe(true)
-      }
-      if (unit.id === 'a1-03-pronouns') {
-        expect(corpus.includes('Sie')).toBe(true)
-        // locked scripts use sentence-initial Sie for 她; lowercase sie may be absent
-        expect(coversGerman(corpus, 'sie')).toBe(true)
-        expect(coversGerman(corpus, 'Sie')).toBe(true)
-      }
-    }
+  it('keeps Die Welt unit on the Passwort spine', () => {
+    const welt = A1_UNITS.find((u) => u.id === 'pd-a1-l1-3')
+    expect(welt?.title).toContain('Welt')
+    expect(welt?.noteLessonId).toBe('a1-l1-3')
+    expect(welt?.practiceRemote).toBe(true)
+    const practice = JSON.parse(
+      readFileSync(resolve(__dirname, '../../public/passwort-notes/practice/a1-l1-3.json'), 'utf8'),
+    ) as { items: { german: string }[] }
+    expect(practice.items.some((i) => /Schweiz|Afrika|Asien/i.test(i.german))).toBe(true)
   })
 
   it('adds listenQuestions to the seven scene units', () => {
@@ -86,22 +71,17 @@ describe('A1 listen courseware', () => {
     }
   })
 
-  it('findListenRef resolves story and scene question ids', () => {
-    const story = findListenRef('a1-01-greetings-story-q1')
-    expect(story?.kind).toBe('piece')
-    if (story?.kind === 'piece') {
-      expect(story.piece.id).toBe('a1-01-greetings-story')
-      expect(story.lines.some((l) => l.de.includes('Anna und Ben sind hier.'))).toBe(true)
-    }
+  it('findListenRef resolves scene question ids on the path', () => {
     const scene = findListenRef('a1-scene-greeting-q1')
     expect(scene?.kind).toBe('scene')
+    expect(findListenRef('a1-01-greetings-story-q1')?.kind).toBe('piece')
   })
 
   it('persists listen mid-progress and still loads old teach/practice snapshots', () => {
     localStorage.clear()
     let s = emptyProgress()
     s = saveWordsInProgress(s, {
-      unitId: 'a1-01-greetings',
+      unitId: 'pd-a1-l1-1',
       step: 'listen',
       teachIdx: 7,
       practiceIdx: 0,
@@ -112,7 +92,7 @@ describe('A1 listen courseware', () => {
     })
     saveCourseProgress(s)
     const loaded = loadCourseProgress()
-    const ip = wordsInProgressFor(loaded, 'a1-01-greetings')
+    const ip = wordsInProgressFor(loaded, 'pd-a1-l1-1')
     expect(ip?.step).toBe('listen')
     expect(ip?.listenPieceIdx).toBe(1)
     expect(ip?.listenPhase).toBe('quiz')
@@ -121,7 +101,7 @@ describe('A1 listen courseware', () => {
     localStorage.clear()
     s = emptyProgress()
     s = saveWordsInProgress(s, {
-      unitId: 'a1-01-greetings',
+      unitId: 'pd-a1-l1-1',
       step: 'listen',
       teachIdx: 7,
       practiceIdx: 0,
@@ -132,13 +112,13 @@ describe('A1 listen courseware', () => {
       listenLineIdx: 3,
     })
     saveCourseProgress(s)
-    const audio = wordsInProgressFor(loadCourseProgress(), 'a1-01-greetings')
+    const audio = wordsInProgressFor(loadCourseProgress(), 'pd-a1-l1-1')
     expect(audio?.listenLineIdx).toBe(3)
     // old snapshot without listenLineIdx still loads
     localStorage.clear()
     s = emptyProgress()
     s = saveWordsInProgress(s, {
-      unitId: 'a1-01-greetings',
+      unitId: 'pd-a1-l1-1',
       step: 'listen',
       teachIdx: 0,
       practiceIdx: 0,
@@ -148,28 +128,28 @@ describe('A1 listen courseware', () => {
       listenQuestionIdx: 0,
     })
     saveCourseProgress(s)
-    expect(wordsInProgressFor(loadCourseProgress(), 'a1-01-greetings')?.step).toBe('listen')
-    expect(wordsInProgressFor(loadCourseProgress(), 'a1-01-greetings')?.listenLineIdx).toBeUndefined()
+    expect(wordsInProgressFor(loadCourseProgress(), 'pd-a1-l1-1')?.step).toBe('listen')
+    expect(wordsInProgressFor(loadCourseProgress(), 'pd-a1-l1-1')?.listenLineIdx).toBeUndefined()
 
     localStorage.clear()
     s = emptyProgress()
     s = saveWordsInProgress(s, {
-      unitId: 'a1-01-greetings',
+      unitId: 'pd-a1-l1-1',
       step: 'teach',
       teachIdx: 2,
       practiceIdx: 0,
       practiceItems: [],
     })
     saveCourseProgress(s)
-    expect(wordsInProgressFor(loadCourseProgress(), 'a1-01-greetings')?.step).toBe('teach')
+    expect(wordsInProgressFor(loadCourseProgress(), 'pd-a1-l1-1')?.step).toBe('teach')
   })
 
   it('addError accepts listen question ids without inventing word SRS', () => {
     let s = emptyProgress()
-    s = addError(s, 'a1-01-greetings-story-q2', 100)
-    expect(unresolvedErrors(s)[0]?.itemId).toBe('a1-01-greetings-story-q2')
-    expect(s.items['a1-01-greetings-story-q2']).toBeUndefined()
-    expect(findListenRef('a1-01-greetings-story-q2')).toBeTruthy()
+    s = addError(s, 'a1-scene-greeting-q2', 100)
+    expect(unresolvedErrors(s)[0]?.itemId).toBe('a1-scene-greeting-q2')
+    expect(s.items['a1-scene-greeting-q2']).toBeUndefined()
+    expect(findListenRef('a1-scene-greeting-q2')).toBeTruthy()
   })
 
   it('does not alter locked scene dialogue source files', () => {
@@ -185,9 +165,8 @@ describe('A1 listen courseware', () => {
     }
   })
 
-  it('locks distinctive greeting story line', () => {
-    const unit = A1_UNITS.find((u) => u.id === 'a1-01-greetings')!
-    const de = unit.listen!.flatMap((p) => p.lines.map((l) => l.de)).join('\n')
-    expect(de).toContain('Anna und Ben sind hier.')
+  it('locks distinctive greeting scene listen question', () => {
+    const scene = findListenRef('a1-scene-greeting-q1')
+    expect(scene?.kind).toBe('scene')
   })
 })

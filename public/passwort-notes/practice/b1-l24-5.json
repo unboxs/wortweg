@@ -1,0 +1,678 @@
+{
+  "lessonId": "b1-l24-5",
+  "unitId": "pd-b1-l24-5",
+  "items": [
+    {
+      "id": "pd-b1-l24-5-v1",
+      "german": "das Bild",
+      "zh": "父亲的形象",
+      "sentenceDe": "das Bild",
+      "sentenceZh": "父亲的形象",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v2",
+      "german": "die Fassade",
+      "zh": "建筑物朝着马路的对面",
+      "sentenceDe": "die Fassade",
+      "sentenceZh": "建筑物朝着马路的对面",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v3",
+      "german": "die Wende",
+      "zh": "转折 (经常用来代表1989-1990两德合并时期)",
+      "sentenceDe": "die Wende",
+      "sentenceZh": "转折 (经常用来代表1989-1990两德合并时期)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v4",
+      "german": "die Grundgebühren",
+      "zh": "基本费用",
+      "sentenceDe": "die Grundgebühren",
+      "sentenceZh": "基本费用",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v5",
+      "german": "der Förderverein",
+      "zh": "促进协会",
+      "sentenceDe": "der Förderverein",
+      "sentenceZh": "促进协会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v6",
+      "german": "die Leipzige",
+      "zh": "莱比锡书展",
+      "sentenceDe": "die Leipzige",
+      "sentenceZh": "莱比锡书展",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v7",
+      "german": "der Zeuge",
+      "zh": "目击者",
+      "sentenceDe": "der Zeuge",
+      "sentenceZh": "目击者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-p1",
+      "german": "Und das verändert den Familienalltag gründlich.",
+      "zh": "而这次得奖彻底改变了这家人的日常生活。",
+      "sentenceDe": "Und das verändert den Familienalltag gründlich.",
+      "sentenceZh": "而这次得奖彻底改变了这家人的日常生活。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p2",
+      "german": "den Familienalltag gründlich verändern",
+      "zh": "彻底改变家庭日常生活",
+      "sentenceDe": "den Familienalltag gründlich verändern",
+      "sentenceZh": "彻底改变家庭日常生活",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p3",
+      "german": "verändern (巨大)",
+      "zh": "改变",
+      "sentenceDe": "verändern (巨大)",
+      "sentenceZh": "改变",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p4",
+      "german": "Aber der Hausbesitzer Buselmeier hat kein Vertändnis für diese Art Haustiere.",
+      "zh": "可是房东 Buselmeier 先生对于这样的宠物根本不能理解。",
+      "sentenceDe": "Aber der Hausbesitzer Buselmeier hat kein Vertändnis für diese Art Haustiere.",
+      "sentenceZh": "可是房东 Buselmeier 先生对于这样的宠物根本不能理解。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p5",
+      "german": "kein Verständnis für + A haben = nicht verstehen",
+      "zh": "不理解",
+      "sentenceDe": "kein Verständnis für + A haben = nicht verstehen",
+      "sentenceZh": "不理解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p6",
+      "german": "So zieht die Familie an den Rand eines Fußballfeldes.",
+      "zh": "于是这家人就搬到了足球场的边上。",
+      "sentenceDe": "So zieht die Familie an den Rand eines Fußballfeldes.",
+      "sentenceZh": "于是这家人就搬到了足球场的边上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p7",
+      "german": "ziehen",
+      "zh": "搬家 = um/ziehen",
+      "sentenceDe": "ziehen",
+      "sentenceZh": "搬家 = um/ziehen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p8",
+      "german": "Hier kann der Vater, ein arbeitsloser Ägyptologe, als Platzwart arbeiten und Rudi in Ruhe Schwein sein.",
+      "zh": "爸爸是一位失业的埃及学者，他可以作为足球场的管理员在这里工作，Rudi 也可以安安心心做它的猪。",
+      "sentenceDe": "Hier kann der Vater, ein arbeitsloser Ägyptologe, als Platzwart arbeiten und Rudi in Ruhe Schwein sein.",
+      "sentenceZh": "爸爸是一位失业的埃及学者，他可以作为足球场的管理员在这里工作，Rudi 也可以安安心心做它的猪。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p9",
+      "german": "in Ruhe = ruhig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "in Ruhe = ruhig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p10",
+      "german": "Doch dann entdeckt Rudi seine wahre Größe als Rennschwein …",
+      "zh": "可是就在那里 Rudi 竟然发现了它作为赛猪的重要意义 …",
+      "sentenceDe": "Doch dann entdeckt Rudi seine wahre Größe als Rennschwein …",
+      "sentenceZh": "可是就在那里 Rudi 竟然发现了它作为赛猪的重要意义 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p11",
+      "german": "Größe",
+      "zh": "厉害，伟大",
+      "sentenceDe": "Größe",
+      "sentenceZh": "厉害，伟大",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p12",
+      "german": "Spannend und mitreißend schildert die Autorin das bisherige Familienleben, das vom Vater bestimmt wurde.",
+      "zh": "女作家营造出紧张的气氛，并且以引人入胜的笔触描述了这个家庭中长期以来由父亲主导的家庭生活。",
+      "sentenceDe": "Spannend und mitreißend schildert die Autorin das bisherige Familienleben, das vom Vater bestimmt wurde.",
+      "sentenceZh": "女作家营造出紧张的气氛，并且以引人入胜的笔触描述了这个家庭中长期以来由父亲主导的家庭生活。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p13",
+      "german": "Das Familienleben wurde vom Vater bestimmt.",
+      "zh": "家庭生活一直由父亲确定。",
+      "sentenceDe": "Das Familienleben wurde vom Vater bestimmt.",
+      "sentenceZh": "家庭生活一直由父亲确定。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p14",
+      "german": "Je mehr sie aus der Perspektive der vierzehnjährigen Tochter erzählt, desto schrecklicher wird das Bild des Vaters.",
+      "zh": "作家从14岁女儿的视角描述的越多，父亲的形象也就变得越加的可怕。",
+      "sentenceDe": "Je mehr sie aus der Perspektive der vierzehnjährigen Tochter erzählt, desto schrecklicher wird das Bild des Vaters.",
+      "sentenceZh": "作家从14岁女儿的视角描述的越多，父亲的形象也就变得越加的可怕。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p15",
+      "german": "je …, desto …",
+      "zh": "越 … 越 …",
+      "sentenceDe": "je …, desto …",
+      "sentenceZh": "越 … 越 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p16",
+      "german": "die vierzehnjährige Tochter",
+      "zh": "14岁的女儿",
+      "sentenceDe": "die vierzehnjährige Tochter",
+      "sentenceZh": "14岁的女儿",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p17",
+      "german": "aus der Perspektive der vierzehnjährigen Tochter",
+      "zh": "从14岁女儿的视角出发",
+      "sentenceDe": "aus der Perspektive der vierzehnjährigen Tochter",
+      "sentenceZh": "从14岁女儿的视角出发",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p18",
+      "german": "Hinter der harmonischen Fassade entdeckt man immer schlimmere Geheimnisse und fragt sich, warum die übrigen Familienmitglieder nicht schon lange gegen dieses Verhalten rebelliert haben.",
+      "zh": "在和谐的表象下，人们发现越来越可怕的秘密，并且忍不住问为什么剩下的家庭成员这么久都没有反抗父亲的这种行为呢。",
+      "sentenceDe": "Hinter der harmonischen Fassade entdeckt man immer schlimmere Geheimnisse und fragt sich, warum die übrigen Familienmitglieder nicht schon lange gegen dieses Verhalten rebelliert haben.",
+      "sentenceZh": "在和谐的表象下，人们发现越来越可怕的秘密，并且忍不住问为什么剩下的家庭成员这么久都没有反抗父亲的这种行为呢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p19",
+      "german": "hinter der Fassade",
+      "zh": "在表象之下",
+      "sentenceDe": "hinter der Fassade",
+      "sentenceZh": "在表象之下",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p20",
+      "german": "Das Wochenhoroskop ruft zur Initiative und so bewirbt sich Lobek mutig bei einer westdeutschen Firma für Zimmerspringbrunnen.",
+      "zh": "星座运程要求 Lobek 先生积极主动，所以他就倒一家室内喷泉的西德公司应聘了。",
+      "sentenceDe": "Das Wochenhoroskop ruft zur Initiative und so bewirbt sich Lobek mutig bei einer westdeutschen Firma für Zimmerspringbrunnen.",
+      "sentenceZh": "星座运程要求 Lobek 先生积极主动，所以他就倒一家室内喷泉的西德公司应聘了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p21",
+      "german": "sich bei einer Firma bewerben",
+      "zh": "应聘某公司",
+      "sentenceDe": "sich bei einer Firma bewerben",
+      "sentenceZh": "应聘某公司",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p22",
+      "german": "Mit viel Humor schildert der Autor komische und tragische Momente der Wende.",
+      "zh": "作者以非常幽默的笔触描述了前东德政权结束也就是两德合并这一重要历史转折时刻，人们生活中各种奇怪悲惨的时刻。",
+      "sentenceDe": "Mit viel Humor schildert der Autor komische und tragische Momente der Wende.",
+      "sentenceZh": "作者以非常幽默的笔触描述了前东德政权结束也就是两德合并这一重要历史转折时刻，人们生活中各种奇怪悲惨的时刻。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p23",
+      "german": "Wir haben hier, im Lesesaal, vor kurzem fünf Internetarbeitsplätze eingerichtet.",
+      "zh": "不久之前我们就在这儿，在阅览室，设立了五台可供上网的电脑。",
+      "sentenceDe": "Wir haben hier, im Lesesaal, vor kurzem fünf Internetarbeitsplätze eingerichtet.",
+      "sentenceZh": "不久之前我们就在这儿，在阅览室，设立了五台可供上网的电脑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p24",
+      "german": "fünf Internetarbeitsplätze einrichten",
+      "zh": "设立五台可供上网的电脑",
+      "sentenceDe": "fünf Internetarbeitsplätze einrichten",
+      "sentenceZh": "设立五台可供上网的电脑",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p25",
+      "german": "im Lesesaal",
+      "zh": "在阅览室",
+      "sentenceDe": "im Lesesaal",
+      "sentenceZh": "在阅览室",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p26",
+      "german": "vor kurzem",
+      "zh": "不久之前",
+      "sentenceDe": "vor kurzem",
+      "sentenceZh": "不久之前",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p27",
+      "german": "Eingerichtet wurden die Internet-Plätze in Zusammenarbeit mit der EDV-Abteilung der Stadt und Jenaer Firmen.",
+      "zh": "这些可以上网的电脑都是通过和 Jena 市数据处理部门和 Jena 的一些公司合作设立的。",
+      "sentenceDe": "Eingerichtet wurden die Internet-Plätze in Zusammenarbeit mit der EDV-Abteilung der Stadt und Jenaer Firmen.",
+      "sentenceZh": "这些可以上网的电脑都是通过和 Jena 市数据处理部门和 Jena 的一些公司合作设立的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p28",
+      "german": "Die Grundgebühren für die Internetnutzung bezahlt der Förderverein der Bibliothek, der Neue Lesehallenverein.",
+      "zh": "而上网的一些基本费用则是由图书馆的一个促进协会 (der Neue Lesehallenverein) 来承担的。",
+      "sentenceDe": "Die Grundgebühren für die Internetnutzung bezahlt der Förderverein der Bibliothek, der Neue Lesehallenverein.",
+      "sentenceZh": "而上网的一些基本费用则是由图书馆的一个促进协会 (der Neue Lesehallenverein) 来承担的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p29",
+      "german": "fördern",
+      "zh": "促进，支持",
+      "sentenceDe": "fördern",
+      "sentenceZh": "促进，支持",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p30",
+      "german": "Die Mitglieder des Vereins verstehen sich als Freunde und Helfer der Ernst-Abbe-Bücherei.",
+      "zh": "这个协会的成员自认为是 Ernst-Abbe 图书馆的朋友和帮手。",
+      "sentenceDe": "Die Mitglieder des Vereins verstehen sich als Freunde und Helfer der Ernst-Abbe-Bücherei.",
+      "sentenceZh": "这个协会的成员自认为是 Ernst-Abbe 图书馆的朋友和帮手。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p31",
+      "german": "verstehen sich als …",
+      "zh": "自认为 …",
+      "sentenceDe": "verstehen sich als …",
+      "sentenceZh": "自认为 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p32",
+      "german": "Wir versuchen zusammen durch besondere Aktionen eine möglichst breite Bevölkerungsschicht zum Lesen zu motivieren.",
+      "zh": "我们一起尝试，想通过特殊的活动来鼓励尽可能多的民众来开始阅读活动。",
+      "sentenceDe": "Wir versuchen zusammen durch besondere Aktionen eine möglichst breite Bevölkerungsschicht zum Lesen zu motivieren.",
+      "sentenceZh": "我们一起尝试，想通过特殊的活动来鼓励尽可能多的民众来开始阅读活动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p33",
+      "german": "jn. zu etwas (D) motivieren",
+      "zh": "鼓励，鼓舞某人去做某事",
+      "sentenceDe": "jn. zu etwas (D) motivieren",
+      "sentenceZh": "鼓励，鼓舞某人去做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p34",
+      "german": "Da stand einen Monat lang das Buch im Mittelpunkt",
+      "zh": "整整一个月，书都是 Jena 这个城市关注的中心。",
+      "sentenceDe": "Da stand einen Monat lang das Buch im Mittelpunkt",
+      "sentenceZh": "整整一个月，书都是 Jena 这个城市关注的中心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p35",
+      "german": "etwas steht im Mittelpunkt",
+      "zh": "某事处于中心点 (某事非常重要)",
+      "sentenceDe": "etwas steht im Mittelpunkt",
+      "sentenceZh": "某事处于中心点 (某事非常重要)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p36",
+      "german": "Während die Straßenbahn durch ganz Jene fuhr, konnte man das Neueste von der Leipziger Buchmesse lesen.",
+      "zh": "当电车行驶在 Jena 的大街小巷时，人们可以阅读到莱比锡书展上最新的作品。",
+      "sentenceDe": "Während die Straßenbahn durch ganz Jene fuhr, konnte man das Neueste von der Leipziger Buchmesse lesen.",
+      "sentenceZh": "当电车行驶在 Jena 的大街小巷时，人们可以阅读到莱比锡书展上最新的作品。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p37",
+      "german": "1977 konnte er dann aber seinen Studienabschluss nicht machen, weil er drei Monate vor dem Examen aus politischen Gründen die Universität verlassen musste.",
+      "zh": "1977年他未能顺利地完成他的大学学业，因为就在他结业考试前三个月他处于政治理由，不得不离开了大学。",
+      "sentenceDe": "1977 konnte er dann aber seinen Studienabschluss nicht machen, weil er drei Monate vor dem Examen aus politischen Gründen die Universität verlassen musste.",
+      "sentenceZh": "1977年他未能顺利地完成他的大学学业，因为就在他结业考试前三个月他处于政治理由，不得不离开了大学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p38",
+      "german": "seinen Studienabschluss machen",
+      "zh": "大学毕业",
+      "sentenceDe": "seinen Studienabschluss machen",
+      "sentenceZh": "大学毕业",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p39",
+      "german": "aus politischen Gründen",
+      "zh": "出于政治理由",
+      "sentenceDe": "aus politischen Gründen",
+      "sentenceZh": "出于政治理由",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p40",
+      "german": "Daraufhin hat er auch Jena verlassen und ist nach Berlin gegangen.",
+      "zh": "随后他也离开了 Jena 到了柏林。",
+      "sentenceDe": "Daraufhin hat er auch Jena verlassen und ist nach Berlin gegangen.",
+      "sentenceZh": "随后他也离开了 Jena 到了柏林。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p41",
+      "german": "verlassen",
+      "zh": "+ 地点，离开某处",
+      "sentenceDe": "verlassen",
+      "sentenceZh": "+ 地点，离开某处",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p42",
+      "german": "Ich finde, er ist ein spanender Zeitzeuge.",
+      "zh": "我认为他是一个有力的时代目击者。",
+      "sentenceDe": "Ich finde, er ist ein spanender Zeitzeuge.",
+      "sentenceZh": "我认为他是一个有力的时代目击者。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-v8",
+      "german": "die Sportart",
+      "zh": "运动项目",
+      "sentenceDe": "die Sportart",
+      "sentenceZh": "运动项目",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v9",
+      "german": "die Fitness",
+      "zh": "身体状况良好",
+      "sentenceDe": "die Fitness",
+      "sentenceZh": "身体状况良好",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v10",
+      "german": "der Behindertensport",
+      "zh": "残疾人运动",
+      "sentenceDe": "der Behindertensport",
+      "sentenceZh": "残疾人运动",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v11",
+      "german": "die Qualifikation",
+      "zh": "资格赛；资质",
+      "sentenceDe": "die Qualifikation",
+      "sentenceZh": "资格赛；资质",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v12",
+      "german": "der Einzug",
+      "zh": "进入",
+      "sentenceDe": "der Einzug",
+      "sentenceZh": "进入",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v13",
+      "german": "das Turnier",
+      "zh": "巡回赛 (时间较久，多次比赛组成)",
+      "sentenceDe": "das Turnier",
+      "sentenceZh": "巡回赛 (时间较久，多次比赛组成)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v14",
+      "german": "der Gürtel",
+      "zh": "腰带",
+      "sentenceDe": "der Gürtel",
+      "sentenceZh": "腰带",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v15",
+      "german": "die Meisterschaft",
+      "zh": "冠军赛",
+      "sentenceDe": "die Meisterschaft",
+      "sentenceZh": "冠军赛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v16",
+      "german": "die Weltmeisterschaft",
+      "zh": "世界级冠军赛",
+      "sentenceDe": "die Weltmeisterschaft",
+      "sentenceZh": "世界级冠军赛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v17",
+      "german": "der Wettkampf",
+      "zh": "竞赛",
+      "sentenceDe": "der Wettkampf",
+      "sentenceZh": "竞赛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v18",
+      "german": "der Wettbewerb",
+      "zh": "比赛，竞赛",
+      "sentenceDe": "der Wettbewerb",
+      "sentenceZh": "比赛，竞赛",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v19",
+      "german": "der Einsatz",
+      "zh": "投入",
+      "sentenceDe": "der Einsatz",
+      "sentenceZh": "投入",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v20",
+      "german": "die Info",
+      "zh": "信息",
+      "sentenceDe": "die Info",
+      "sentenceZh": "信息",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-v21",
+      "german": "das Fitnessteam",
+      "zh": "健身队",
+      "sentenceDe": "das Fitnessteam",
+      "sentenceZh": "健身队",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l24-5-p43",
+      "german": "Sport",
+      "zh": "是不可数名词",
+      "sentenceDe": "Sport",
+      "sentenceZh": "是不可数名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p44",
+      "german": "fit",
+      "zh": "身体状况良好，经常运动",
+      "sentenceDe": "fit",
+      "sentenceZh": "身体状况良好，经常运动",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p45",
+      "german": "der/die Behinderte, -n",
+      "zh": "残疾人 Viele Behinderte treiben Sport, um fit zu bleiben. 很多残疾人做运动是为了保持健康。",
+      "sentenceDe": "der/die Behinderte, -n",
+      "sentenceZh": "残疾人 Viele Behinderte treiben Sport, um fit zu bleiben. 很多残疾人做运动是为了保持健康。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p46",
+      "german": "weiter verbreitet",
+      "zh": "推广的面更广一些",
+      "sentenceDe": "weiter verbreitet",
+      "sentenceZh": "推广的面更广一些",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p47",
+      "german": "das internationale Turnier",
+      "zh": "国际巡回赛",
+      "sentenceDe": "das internationale Turnier",
+      "sentenceZh": "国际巡回赛",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p48",
+      "german": "einen Gürtel tragen",
+      "zh": "系腰带",
+      "sentenceDe": "einen Gürtel tragen",
+      "sentenceZh": "系腰带",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p49",
+      "german": "zusammen/halten",
+      "zh": "绑紧 Der Gürtel hält die Jacke zusammen, damit sie sich nicht öffnet. 腰带可以系紧柔道服，使其不至于敞开。",
+      "sentenceDe": "zusammen/halten",
+      "sentenceZh": "绑紧 Der Gürtel hält die Jacke zusammen, damit sie sich nicht öffnet. 腰带可以系紧柔道服，使其不至于敞开。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p50",
+      "german": "an/zeigen",
+      "zh": "告知，表明 Die Farbe des Gürtels zeigt den Grad des Kämpfers an. 腰带的颜色表明了运动员的等级。",
+      "sentenceDe": "an/zeigen",
+      "sentenceZh": "告知，表明 Die Farbe des Gürtels zeigt den Grad des Kämpfers an. 腰带的颜色表明了运动员的等级。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p51",
+      "german": "an/geben",
+      "zh": "说明，指明",
+      "sentenceDe": "an/geben",
+      "sentenceZh": "说明，指明",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p52",
+      "german": "hervorragend",
+      "zh": "突出的；优秀的 Die enge Zusammenarbeit führte zu hervorragenden Ergebnissen bei nationalen und internationalen Wettkämfpen. 紧密合作的结果是，不管在国内还是国际的大赛上都取得了优异的成绩。",
+      "sentenceDe": "hervorragend",
+      "sentenceZh": "突出的；优秀的 Die enge Zusammenarbeit führte zu hervorragenden Ergebnissen bei nationalen und internationalen Wettkämfpen. 紧密合作的结果是，不管在国内还是国际的大赛上都取得了优异的成绩。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p53",
+      "german": "ausgezeichnet",
+      "zh": "同义词",
+      "sentenceDe": "ausgezeichnet",
+      "sentenceZh": "同义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p54",
+      "german": "führen zu …",
+      "zh": "导致，引起某结果",
+      "sentenceDe": "führen zu …",
+      "sentenceZh": "导致，引起某结果",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p55",
+      "german": "erbringen (Leistung)",
+      "zh": "带来 Die Ringer des TuS Jena erbrachten sehr gute Leistungen. Jena 体育体操的摔跤运动员们获得了非常好的成绩。",
+      "sentenceDe": "erbringen (Leistung)",
+      "sentenceZh": "带来 Die Ringer des TuS Jena erbrachten sehr gute Leistungen. Jena 体育体操的摔跤运动员们获得了非常好的成绩。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p56",
+      "german": "gute Leistungen erbringen",
+      "zh": "获得了优秀的成绩",
+      "sentenceDe": "gute Leistungen erbringen",
+      "sentenceZh": "获得了优秀的成绩",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p57",
+      "german": "weiblich",
+      "zh": "女性的",
+      "sentenceDe": "weiblich",
+      "sentenceZh": "女性的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p58",
+      "german": "bislang",
+      "zh": "迄今为止",
+      "sentenceDe": "bislang",
+      "sentenceZh": "迄今为止",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p59",
+      "german": "bisher",
+      "zh": "同义词",
+      "sentenceDe": "bisher",
+      "sentenceZh": "同义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p60",
+      "german": "ein/setzen",
+      "zh": "把 … 放到 … 里面去",
+      "sentenceDe": "ein/setzen",
+      "sentenceZh": "把 … 放到 … 里面去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p61",
+      "german": "(sich A) fit halten",
+      "zh": "保持健康 Hier könnt ihr euch bei verschiedenen Kursen fit halten. 在这儿您可以在不同的课程保持自己的健康。",
+      "sentenceDe": "(sich A) fit halten",
+      "sentenceZh": "保持健康 Hier könnt ihr euch bei verschiedenen Kursen fit halten. 在这儿您可以在不同的课程保持自己的健康。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p62",
+      "german": "eben",
+      "zh": "刚才 Die eben genannten Kurse finden zwei Mal in der Woche statt. 刚刚提到的这些课程每两周举行两次。",
+      "sentenceDe": "eben",
+      "sentenceZh": "刚才 Die eben genannten Kurse finden zwei Mal in der Woche statt. 刚刚提到的这些课程每两周举行两次。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l24-5-p63",
+      "german": "gerade",
+      "zh": "同义词",
+      "sentenceDe": "gerade",
+      "sentenceZh": "同义词",
+      "pos": "phrase"
+    }
+  ]
+}

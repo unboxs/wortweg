@@ -1,0 +1,357 @@
+{
+  "lessonId": "a2-l15-3",
+  "unitId": "pd-a2-l15-3",
+  "items": [
+    {
+      "id": "pd-a2-l15-3-v1",
+      "german": "der Autor",
+      "zh": "作者，作家",
+      "sentenceDe": "der Autor",
+      "sentenceZh": "作者，作家",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-3-v2",
+      "german": "die Symmetrie",
+      "zh": "对称，对称性",
+      "sentenceDe": "die Symmetrie",
+      "sentenceZh": "对称，对称性",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-3-v3",
+      "german": "Symmetrie haben",
+      "zh": "有对称性",
+      "sentenceDe": "Symmetrie haben",
+      "sentenceZh": "有对称性"
+    },
+    {
+      "id": "pd-a2-l15-3-v4",
+      "german": "wachsen",
+      "zh": "长，生长",
+      "sentenceDe": "wachsen",
+      "sentenceZh": "长，生长",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l15-3-v5",
+      "german": "die Halle",
+      "zh": "大厅，礼堂",
+      "sentenceDe": "die Halle",
+      "sentenceZh": "大厅，礼堂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-3-v6",
+      "german": "die Besonderheit",
+      "zh": "特点，特色",
+      "sentenceDe": "die Besonderheit",
+      "sentenceZh": "特点，特色",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-3-v7",
+      "german": "der Dachgarten",
+      "zh": "屋顶花园",
+      "sentenceDe": "der Dachgarten",
+      "sentenceZh": "屋顶花园",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l15-3-p1",
+      "german": "Autor = Schriftsteller",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Autor = Schriftsteller",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p2",
+      "german": "keine Symmetrie haben",
+      "zh": "没有对称性",
+      "sentenceDe": "keine Symmetrie haben",
+      "sentenceZh": "没有对称性",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p3",
+      "german": "wächst, ist gewachsen",
+      "zh": "动词变位",
+      "sentenceDe": "wächst, ist gewachsen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p4",
+      "german": "Die Einwohnerzahl wächst immer noch.",
+      "zh": "人口数量一直还在增长中。",
+      "sentenceDe": "Die Einwohnerzahl wächst immer noch.",
+      "sentenceZh": "人口数量一直还在增长中。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p5",
+      "german": "passen",
+      "zh": "+ 方向补足语",
+      "sentenceDe": "passen",
+      "sentenceZh": "+ 方向补足语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p6",
+      "german": "zum Glück",
+      "zh": "幸亏，还好 Zum Glück habe ich ein Zimmer bekommen. 幸好我已经有一个房间了。",
+      "sentenceDe": "zum Glück",
+      "sentenceZh": "幸亏，还好 Zum Glück habe ich ein Zimmer bekommen. 幸好我已经有一个房间了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p7",
+      "german": "zum Glück = glücklicherweise (Adv.)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "zum Glück = glücklicherweise (Adv.)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p8",
+      "german": "berichten von etwas (D)",
+      "zh": "就 … 报道",
+      "sentenceDe": "berichten von etwas (D)",
+      "sentenceZh": "就 … 报道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p9",
+      "german": "hätte gern",
+      "zh": "想要",
+      "sentenceDe": "hätte gern",
+      "sentenceZh": "想要",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-v8",
+      "german": "trotzdem",
+      "zh": "(尽管 ...) 仍然",
+      "sentenceDe": "trotzdem",
+      "sentenceZh": "(尽管 ...) 仍然",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a2-l15-3-p10",
+      "german": "“Ein bunter Fleck in der grauen Stadtlandschaft” heißt es in vielen Reiseführern.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "“Ein bunter Fleck in der grauen Stadtlandschaft” heißt es in vielen Reiseführern.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p11",
+      "german": "heißen",
+      "zh": "称为",
+      "sentenceDe": "heißen",
+      "sentenceZh": "称为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p12",
+      "german": "aber für die Bewohner ist das Hundertwasserhaus in der Löwengasse, Wien Mitte, mehr als dieser bunte Fleck.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "aber für die Bewohner ist das Hundertwasserhaus in der Löwengasse, Wien Mitte, mehr als dieser bunte Fleck.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p13",
+      "german": "mehr als …",
+      "zh": "超过于，对于",
+      "sentenceDe": "mehr als …",
+      "sentenceZh": "超过于，对于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p14",
+      "german": "Gasse = Straße",
+      "zh": "大街",
+      "sentenceDe": "Gasse = Straße",
+      "sentenceZh": "大街",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p15",
+      "german": "So haben die anderen Mieter das Gefühl, mitten in der Natur zu leben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "So haben die anderen Mieter das Gefühl, mitten in der Natur zu leben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p16",
+      "german": "Möglichkeiten sich zu treffen gibt es in Gemeinschaftstäumen, auf gemeinsam genutzten Terrassen oder im Cafe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Möglichkeiten sich zu treffen gibt es in Gemeinschaftstäumen, auf gemeinsam genutzten Terrassen oder im Cafe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p17",
+      "german": "Also mir gefällt es hier zu wohnen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Also mir gefällt es hier zu wohnen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p18",
+      "german": "hier zu wohnen",
+      "zh": "为句子的真正主语。",
+      "sentenceDe": "hier zu wohnen",
+      "sentenceZh": "为句子的真正主语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p19",
+      "german": "es",
+      "zh": "为形式主语",
+      "sentenceDe": "es",
+      "sentenceZh": "为形式主语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p20",
+      "german": "Mir gefällt auch die Idee alten Gebäuden, die ihre Funktion verloren haben, eine neue zu geben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mir gefällt auch die Idee alten Gebäuden, die ihre Funktion verloren haben, eine neue zu geben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p21",
+      "german": "Nach 1984 haben sie ihre Funktion als Gaslieferanten für die Stadt verloren, aber seit 2001 sind sie mit Leben gefüllt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nach 1984 haben sie ihre Funktion als Gaslieferanten für die Stadt verloren, aber seit 2001 sind sie mit Leben gefüllt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p22",
+      "german": "mit etwas (D) gefüllt sein",
+      "zh": "被 … 填满了",
+      "sentenceDe": "mit etwas (D) gefüllt sein",
+      "sentenceZh": "被 … 填满了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p23",
+      "german": "Und wenn man trotzdem nach Wien rein möchte, ist das auch kein Problem.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Und wenn man trotzdem nach Wien rein möchte, ist das auch kein Problem.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p24",
+      "german": "Es regnete sehr heftig, trotzdem gingen wir spazieren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es regnete sehr heftig, trotzdem gingen wir spazieren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p25",
+      "german": "Konj.",
+      "zh": "尽管",
+      "sentenceDe": "Konj.",
+      "sentenceZh": "尽管",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p26",
+      "german": "Trotzdem es regnete, gingen wir spazieren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Trotzdem es regnete, gingen wir spazieren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p27",
+      "german": "Die Bewohner sind vor allem jüngere Leute.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Bewohner sind vor allem jüngere Leute.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p28",
+      "german": "Franzi ist Krankenschwester, aber sie wäre lieber Ärztin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Franzi ist Krankenschwester, aber sie wäre lieber Ärztin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p29",
+      "german": "Michael hat einen Hamster, aber es hätte lieber eine Katze.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Michael hat einen Hamster, aber es hätte lieber eine Katze.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p30",
+      "german": "Peter wohnt jetzt in der Innenstadt, aber er würde lieber auf dem Land wohnen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Peter wohnt jetzt in der Innenstadt, aber er würde lieber auf dem Land wohnen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p31",
+      "german": "Ich würde so gern nach Berlin fahren. (Wunsch)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich würde so gern nach Berlin fahren. (Wunsch)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p32",
+      "german": "Könnten Sie vielleicht noch einen Moment warten? (höfliche Bitte)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Könnten Sie vielleicht noch einen Moment warten? (höfliche Bitte)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p33",
+      "german": "Wenn ich etwass wüsste, würde ich dich nicht fragen. (konditionale Sätze)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn ich etwass wüsste, würde ich dich nicht fragen. (konditionale Sätze)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p34",
+      "german": "Ich hätte so gern ein Haus am Meer!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich hätte so gern ein Haus am Meer!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p35",
+      "german": "Ich würde lieber nach Wien ziehen!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich würde lieber nach Wien ziehen!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l15-3-p36",
+      "german": "Ich wäre am liebsten Sportlerin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich wäre am liebsten Sportlerin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

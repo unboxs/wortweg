@@ -1,0 +1,382 @@
+{
+  "lessonId": "b1-l30-1",
+  "unitId": "pd-b1-l30-1",
+  "items": [
+    {
+      "id": "pd-b1-l30-1-v1",
+      "german": "behindert",
+      "zh": "残疾的",
+      "sentenceDe": "behindert",
+      "sentenceZh": "残疾的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l30-1-v2",
+      "german": "das Bild",
+      "zh": "形象",
+      "sentenceDe": "das Bild",
+      "sentenceZh": "形象",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-p1",
+      "german": "Betreut gerne Kinder ab 1,5 Jahren, würde auch ein behindertes Kind betreuen.",
+      "zh": "愿意照顾1岁半以上的孩子，也可以照顾残疾的孩子。",
+      "sentenceDe": "Betreut gerne Kinder ab 1,5 Jahren, würde auch ein behindertes Kind betreuen.",
+      "sentenceZh": "愿意照顾1岁半以上的孩子，也可以照顾残疾的孩子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p2",
+      "german": "Göttingen wäre noch heute ein bedeutungsloses Bauernstädtchen, hätte Kurfürst Georg August nicht 1737 hier eine Universität eröffnet.",
+      "zh": "哥廷根仍是无足轻重的农业小城，如果不是选帝侯乔治二世1737年在这里创建了一所大学。",
+      "sentenceDe": "Göttingen wäre noch heute ein bedeutungsloses Bauernstädtchen, hätte Kurfürst Georg August nicht 1737 hier eine Universität eröffnet.",
+      "sentenceZh": "哥廷根仍是无足轻重的农业小城，如果不是选帝侯乔治二世1737年在这里创建了一所大学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p3",
+      "german": "Chemiker Otto Hahn, den Mediziner Robert Koch oder den Physiker Max Planck? Bis heute bestimmen die Studierenden das Stadtbild von Göttingen.",
+      "zh": "化学家Otto Hahn，医学家Robert Koch 物理学家Max Planck 都是无人不晓的人物。直到今天大学生仍决定了哥廷根的城市形象。",
+      "sentenceDe": "Chemiker Otto Hahn, den Mediziner Robert Koch oder den Physiker Max Planck? Bis heute bestimmen die Studierenden das Stadtbild von Göttingen.",
+      "sentenceZh": "化学家Otto Hahn，医学家Robert Koch 物理学家Max Planck 都是无人不晓的人物。直到今天大学生仍决定了哥廷根的城市形象。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p4",
+      "german": "Chinabild",
+      "zh": "中国形象",
+      "sentenceDe": "Chinabild",
+      "sentenceZh": "中国形象",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p5",
+      "german": "Deutschlandbild",
+      "zh": "德国形象",
+      "sentenceDe": "Deutschlandbild",
+      "sentenceZh": "德国形象",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-v3",
+      "german": "die Wäsche",
+      "zh": "脏衣物",
+      "sentenceDe": "die Wäsche",
+      "sentenceZh": "脏衣物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v4",
+      "german": "die Sprechstunde",
+      "zh": "门诊时间",
+      "sentenceDe": "die Sprechstunde",
+      "sentenceZh": "门诊时间",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v5",
+      "german": "der Kinderarzt",
+      "zh": "儿科医生",
+      "sentenceDe": "der Kinderarzt",
+      "sentenceZh": "儿科医生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v6",
+      "german": "die Zahnpastatube",
+      "zh": "牙膏管",
+      "sentenceDe": "die Zahnpastatube",
+      "sentenceZh": "牙膏管",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v7",
+      "german": "die Haushaltshilfe",
+      "zh": "家务帮工，佣人",
+      "sentenceDe": "die Haushaltshilfe",
+      "sentenceZh": "家务帮工，佣人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v8",
+      "german": "der Haushalt",
+      "zh": "家务",
+      "sentenceDe": "der Haushalt",
+      "sentenceZh": "家务",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v9",
+      "german": "die Hilfe",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Hilfe",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v10",
+      "german": "die Rücksicht",
+      "zh": "顾及，考虑",
+      "sentenceDe": "die Rücksicht",
+      "sentenceZh": "顾及，考虑",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v11",
+      "german": "das Baby",
+      "zh": "喂小孩牛奶",
+      "sentenceDe": "das Baby",
+      "sentenceZh": "喂小孩牛奶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v12",
+      "german": "die Familie",
+      "zh": "养家糊口",
+      "sentenceDe": "die Familie",
+      "sentenceZh": "养家糊口",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v13",
+      "german": "die Sache",
+      "zh": "事情",
+      "sentenceDe": "die Sache",
+      "sentenceZh": "事情",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v14",
+      "german": "der Mund",
+      "zh": "嘴巴",
+      "sentenceDe": "der Mund",
+      "sentenceZh": "嘴巴",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-v15",
+      "german": "die Klausur",
+      "zh": "高校笔试",
+      "sentenceDe": "die Klausur",
+      "sentenceZh": "高校笔试",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-1-p6",
+      "german": "trocknen",
+      "zh": "烘干，使干燥",
+      "sentenceDe": "trocknen",
+      "sentenceZh": "烘干，使干燥",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p7",
+      "german": "aus sein",
+      "zh": "结束 Wenn die Schule aus ist, holt sie die Kinder ab. 放学的时候，她得去接孩子。",
+      "sentenceDe": "aus sein",
+      "sentenceZh": "结束 Wenn die Schule aus ist, holt sie die Kinder ab. 放学的时候，她得去接孩子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p8",
+      "german": "ab/waschen",
+      "zh": "洗干净",
+      "sentenceDe": "ab/waschen",
+      "sentenceZh": "洗干净",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p9",
+      "german": "ab",
+      "zh": "脱离",
+      "sentenceDe": "ab",
+      "sentenceZh": "脱离",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p10",
+      "german": "ab/trocknen",
+      "zh": "擦干 Heute kannst du das Geschirr abwaschen und ich trockne es ab. 今天你负责洗干净餐具，我负责把他们擦干。",
+      "sentenceDe": "ab/trocknen",
+      "sentenceZh": "擦干 Heute kannst du das Geschirr abwaschen und ich trockne es ab. 今天你负责洗干净餐具，我负责把他们擦干。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p11",
+      "german": "Ärzte haben ihre Sprechstunde.",
+      "zh": "医生有门诊时间。",
+      "sentenceDe": "Ärzte haben ihre Sprechstunde.",
+      "sentenceZh": "医生有门诊时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p12",
+      "german": "Sprechstunde",
+      "zh": "对于老师来说，答疑时间",
+      "sentenceDe": "Sprechstunde",
+      "sentenceZh": "对于老师来说，答疑时间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p13",
+      "german": "ein Kinderarzt ist ein Arzt für Kinder.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ein Kinderarzt ist ein Arzt für Kinder.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p14",
+      "german": "ein Arzt, der Kinder untersucht und behandelt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ein Arzt, der Kinder untersucht und behandelt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p15",
+      "german": "eine Tube Zahnpasta",
+      "zh": "一支牙膏",
+      "sentenceDe": "eine Tube Zahnpasta",
+      "sentenceZh": "一支牙膏",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p16",
+      "german": "zu/machen",
+      "zh": "关上 Gestern musste ich die Tube schon wieder für dich zumachen! 昨天我必须又帮你把牙膏盖上。",
+      "sentenceDe": "zu/machen",
+      "sentenceZh": "关上 Gestern musste ich die Tube schon wieder für dich zumachen! 昨天我必须又帮你把牙膏盖上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p17",
+      "german": "Machen Sie die Tür zu.",
+      "zh": "关上门。",
+      "sentenceDe": "Machen Sie die Tür zu.",
+      "sentenceZh": "关上门。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p18",
+      "german": "Machen Sie die Augen zu.",
+      "zh": "闭上眼睛。",
+      "sentenceDe": "Machen Sie die Augen zu.",
+      "sentenceZh": "闭上眼睛。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p19",
+      "german": "Rücksicht auf + jdn. nehmen",
+      "zh": "顾及别人的感受，考虑到别人",
+      "sentenceDe": "Rücksicht auf + jdn. nehmen",
+      "sentenceZh": "顾及别人的感受，考虑到别人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p20",
+      "german": "ernähren",
+      "zh": "喂养，供养 Ich ernähre doch hauptsächlich die Familie. 我主要来供养这个家。",
+      "sentenceDe": "ernähren",
+      "sentenceZh": "喂养，供养 Ich ernähre doch hauptsächlich die Familie. 我主要来供养这个家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p21",
+      "german": "berufstätig",
+      "zh": "在职的，工作的 Wir sind beide berufstätig, deshalb müssen wir die Hausarbeit gerecht teilen. 我们都是上班的，所以家务活儿要公平的分配。",
+      "sentenceDe": "berufstätig",
+      "sentenceZh": "在职的，工作的 Wir sind beide berufstätig, deshalb müssen wir die Hausarbeit gerecht teilen. 我们都是上班的，所以家务活儿要公平的分配。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p22",
+      "german": "gerecht",
+      "zh": "公正的，恰当的",
+      "sentenceDe": "gerecht",
+      "sentenceZh": "公正的，恰当的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p23",
+      "german": "teilen",
+      "zh": "分担，分配",
+      "sentenceDe": "teilen",
+      "sentenceZh": "分担，分配",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p24",
+      "german": "faul",
+      "zh": "懒惰的 So faul bin ich doch gar nicht! 我可没有这么懒！",
+      "sentenceDe": "faul",
+      "sentenceZh": "懒惰的 So faul bin ich doch gar nicht! 我可没有这么懒！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p25",
+      "german": "jds Sache sein …",
+      "zh": "的事 Hausarbeit ist Sache von Frau und Mann! 家务男女都有份！",
+      "sentenceDe": "jds Sache sein …",
+      "sentenceZh": "的事 Hausarbeit ist Sache von Frau und Mann! 家务男女都有份！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p26",
+      "german": "mündlich",
+      "zh": "口头的 Ich mag mündliche Prüfungen nicht. 我不喜欢口试。",
+      "sentenceDe": "mündlich",
+      "sentenceZh": "口头的 Ich mag mündliche Prüfungen nicht. 我不喜欢口试。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p27",
+      "german": "eine mündliche Prüfung",
+      "zh": "口试",
+      "sentenceDe": "eine mündliche Prüfung",
+      "sentenceZh": "口试",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p28",
+      "german": "eine schriftliche Prüfung",
+      "zh": "笔试",
+      "sentenceDe": "eine schriftliche Prüfung",
+      "sentenceZh": "笔试",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p29",
+      "german": "als Erstes",
+      "zh": "先，首先 Als Erstes sollten wir abwaschen. 首先我们应当洗干净。",
+      "sentenceDe": "als Erstes",
+      "sentenceZh": "先，首先 Als Erstes sollten wir abwaschen. 首先我们应当洗干净。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p30",
+      "german": "als Erstes = zuerst",
+      "zh": "（笔记短语）",
+      "sentenceDe": "als Erstes = zuerst",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p31",
+      "german": "über Nacht bleiben",
+      "zh": "过夜，住宿 Zwei Personen bleiben auch über Nacht. 有两个人也要住宿。",
+      "sentenceDe": "über Nacht bleiben",
+      "sentenceZh": "过夜，住宿 Zwei Personen bleiben auch über Nacht. 有两个人也要住宿。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-1-p32",
+      "german": "über",
+      "zh": "越过",
+      "sentenceDe": "über",
+      "sentenceZh": "越过",
+      "pos": "phrase"
+    }
+  ]
+}

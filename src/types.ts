@@ -105,7 +105,7 @@ export interface DistillEvent {
   mastered: number
 }
 
-export type ThemeMode = 'dark' | 'light'
+export type ThemeMode = 'dark' | 'light' | 'auto'
 
 /** 发音源：系统 Web Speech / VoiceRSS / ElevenLabs */
 export type TtsSource = 'system' | 'voicerss' | 'elevenlabs'
@@ -163,6 +163,11 @@ export interface BankEntry {
   german: string
   zh: string
   example?: string
+  /** builtin | garden | builtin+garden — JSON 词库元数据 */
+  source?: string
+  lessonIds?: string[]
+  level?: string
+  confidence?: number
 }
 
 export interface BankCategory {

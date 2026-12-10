@@ -47,7 +47,7 @@ export default function ApkgImporter({
         <p
           className={`rounded-xl border px-3 py-2 text-xs leading-relaxed ${
             result.ok && !result.mediaIncomplete
-              ? 'border-amber-400/40 bg-amber-400/10 text-amber-800 dark:text-amber-100'
+              ? 'border-[#58cc02]/40 bg-duo-soft text-duo-dark dark:text-[#b8f06e]'
               : 'border-red-300 bg-red-50 text-red-700 dark:border-red-500/40 dark:bg-red-500/10 dark:text-red-200'
           }`}
         >

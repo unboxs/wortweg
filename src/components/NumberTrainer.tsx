@@ -105,7 +105,7 @@ export default function NumberTrainer({
             <X size={18} />
           </button>
           <div className="flex items-center gap-2 text-sm font-semibold text-zinc-600 dark:text-zinc-300">
-            <Hash size={16} className="text-amber-500 dark:text-amber-300" />
+            <Hash size={16} className="text-duo" />
             数字训练
           </div>
           <span className="text-xs tabular-nums text-zinc-400">
@@ -124,7 +124,7 @@ export default function NumberTrainer({
               onClick={() => switchDrill(d.id)}
               className={`chip justify-center border text-[12px] ${
                 drill === d.id
-                  ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                  ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                   : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
               }`}
             >
@@ -143,7 +143,7 @@ export default function NumberTrainer({
                 onClick={() => setRangeId(r.id)}
                 className={`chip border text-[11px] ${
                   rangeId === r.id
-                    ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                    ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                     : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
                 }`}
               >
@@ -234,7 +234,7 @@ function NumberCoursePhaseBar({ presented }: { presented: number }) {
             aria-current={state === 'current' ? 'step' : undefined}
             className={`chip justify-center border text-[12px] ${
               state === 'current'
-                ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300'
+                ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
                 : state === 'done'
                   ? 'border-emerald-400/40 text-emerald-600 dark:text-emerald-300'
                   : 'border-zinc-200 text-zinc-400 dark:border-white/10'
@@ -587,7 +587,7 @@ function SequenceDrill({
           <button
             key={n}
             type="button"
-            className={`chip border ${len === n ? 'border-amber-400/60 bg-amber-400/10 text-amber-600 dark:text-amber-300' : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'}`}
+            className={`chip border ${len === n ? 'border-[#58cc02]/60 bg-duo-soft text-duo' : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'}`}
             onClick={() => {
               setLen(n)
               rebuild(n)
@@ -612,7 +612,7 @@ function SequenceDrill({
           <input
             key={i}
             inputMode="numeric"
-            className={`input h-14 w-14 text-center text-xl font-bold ${focus === i ? 'border-amber-400' : ''}`}
+            className={`input h-14 w-14 text-center text-xl font-bold ${focus === i ? 'border-[#58cc02]' : ''}`}
             style={{ fontSize: '18px' }}
             value={answers[i]}
             disabled={phase === 'playing' || phase === 'checked'}
@@ -675,7 +675,7 @@ function TableDrill() {
             key={a.value}
             type="button"
             onClick={() => speak(a.de)}
-            className="card flex flex-col items-start gap-0.5 p-3 text-left transition hover:border-amber-400/50"
+            className="card flex flex-col items-start gap-0.5 p-3 text-left transition hover:border-[#58cc02]/50"
           >
             <span className="text-lg font-bold tabular-nums">{a.value}</span>
             <span className="font-mono text-sm">{a.de}</span>
@@ -685,7 +685,7 @@ function TableDrill() {
       </div>
       <div className="card w-full max-w-md p-4">
         <div className="mb-2 flex items-center gap-2 text-sm font-semibold text-zinc-500 dark:text-zinc-400">
-          <Hash size={15} className="text-amber-500 dark:text-amber-300" /> 查号器（0–9999）
+          <Hash size={15} className="text-duo" /> 查号器（0–9999）
         </div>
         <div className="flex gap-2">
           <input

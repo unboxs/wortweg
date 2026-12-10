@@ -1,0 +1,542 @@
+{
+  "lessonId": "a2-l20-2",
+  "unitId": "pd-a2-l20-2",
+  "items": [
+    {
+      "id": "pd-a2-l20-2-v1",
+      "german": "der Aussiedler",
+      "zh": "移民 -> 动词",
+      "sentenceDe": "der Aussiedler",
+      "sentenceZh": "移民 -> 动词",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v2",
+      "german": "die Staatsbürgerschaft",
+      "zh": "国籍",
+      "sentenceDe": "die Staatsbürgerschaft",
+      "sentenceZh": "国籍",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v3",
+      "german": "das Visum",
+      "zh": "签证",
+      "sentenceDe": "das Visum",
+      "sentenceZh": "签证",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v4",
+      "german": "der Flüchtling",
+      "zh": "难民",
+      "sentenceDe": "der Flüchtling",
+      "sentenceZh": "难民",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v5",
+      "german": "der Asylbewerber",
+      "zh": "申请政治避难者 =",
+      "sentenceDe": "der Asylbewerber",
+      "sentenceZh": "申请政治避难者 =",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v6",
+      "german": "der Gastarbeiter",
+      "zh": "外籍工人 =",
+      "sentenceDe": "der Gastarbeiter",
+      "sentenceZh": "外籍工人 =",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v7",
+      "german": "der Vorfahre",
+      "zh": "祖先",
+      "sentenceDe": "der Vorfahre",
+      "sentenceZh": "祖先",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v8",
+      "german": "die Lebensweise",
+      "zh": "生活方式",
+      "sentenceDe": "die Lebensweise",
+      "sentenceZh": "生活方式",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v9",
+      "german": "das Heimatland",
+      "zh": "祖国 (",
+      "sentenceDe": "das Heimatland",
+      "sentenceZh": "祖国 (",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v10",
+      "german": "die Einreise",
+      "zh": "入境",
+      "sentenceDe": "die Einreise",
+      "sentenceZh": "入境",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v11",
+      "german": "die Aufenthaltsgenehmigung",
+      "zh": "居留许可 =",
+      "sentenceDe": "die Aufenthaltsgenehmigung",
+      "sentenceZh": "居留许可 =",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v12",
+      "german": "die Krise",
+      "zh": "危机",
+      "sentenceDe": "die Krise",
+      "sentenceZh": "危机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v13",
+      "german": "die Sozialversicherung",
+      "zh": "社会保险 =",
+      "sentenceDe": "die Sozialversicherung",
+      "sentenceZh": "社会保险 =",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v14",
+      "german": "die Ausbildungsförderung",
+      "zh": "培训资助 =",
+      "sentenceDe": "die Ausbildungsförderung",
+      "sentenceZh": "培训资助 =",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-v15",
+      "german": "der Zuwanderer",
+      "zh": "移民",
+      "sentenceDe": "der Zuwanderer",
+      "sentenceZh": "移民",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-2-p1",
+      "german": "Wenn Mladen Aussiedler wäre, hätte er die deutsche Staatsbürgerschaft.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn Mladen Aussiedler wäre, hätte er die deutsche Staatsbürgerschaft.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p2",
+      "german": "Wenn sein Heimatland zur EU gehören würde, hätte er automatisch eine Arbeitserlaubnis.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn sein Heimatland zur EU gehören würde, hätte er automatisch eine Arbeitserlaubnis.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p3",
+      "german": "Arbeitserlaubnis",
+      "zh": "工作许可 = die Arbeit (-en, 工作) + die Erlaubnis (-se, 许可) <- 动词：erlauben",
+      "sentenceDe": "Arbeitserlaubnis",
+      "sentenceZh": "工作许可 = die Arbeit (-en, 工作) + die Erlaubnis (-se, 许可) <- 动词：erlauben",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p4",
+      "german": "jm etwas (A) erlauben",
+      "zh": "允许某人做某事",
+      "sentenceDe": "jm etwas (A) erlauben",
+      "sentenceZh": "允许某人做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p5",
+      "german": "Der Arzt erlaubt am Ende dem Kranken das Aufstehen.",
+      "zh": "最终，医生允许病人起床走动。",
+      "sentenceDe": "Der Arzt erlaubt am Ende dem Kranken das Aufstehen.",
+      "sentenceZh": "最终，医生允许病人起床走动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p6",
+      "german": "Erlauben Sie, dass wir hier rauchen?",
+      "zh": "您允许我们在这儿抽烟吗？",
+      "sentenceDe": "Erlauben Sie, dass wir hier rauchen?",
+      "sentenceZh": "您允许我们在这儿抽烟吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p7",
+      "german": "Wenn er die deutsche Staatsbürgerschaft hätte, dürfte er ohne Visum in die Schweiz reisen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn er die deutsche Staatsbürgerschaft hätte, dürfte er ohne Visum in die Schweiz reisen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p8",
+      "german": "Wenn er als Flüchtling in Deutschland leben würde, könnte er problemlos arbeiten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn er als Flüchtling in Deutschland leben würde, könnte er problemlos arbeiten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p9",
+      "german": "Wenn Mladen Asylbewerber wäre, dürfte er in Deutschland wählen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn Mladen Asylbewerber wäre, dürfte er in Deutschland wählen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p10",
+      "german": "Wenn er in seiner Heimat politisch verfolgt wäre, würde er in Deutschland Asyl bekommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn er in seiner Heimat politisch verfolgt wäre, würde er in Deutschland Asyl bekommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p11",
+      "german": "verfolgen",
+      "zh": "迫害，追捕",
+      "sentenceDe": "verfolgen",
+      "sentenceZh": "迫害，追捕",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p12",
+      "german": "Wenn er als Kind von “Gastarbeitern” in Deutschland geboren wäre, würde er jetzt so perfekt Deutsch sprechen wie Jadranka.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn er als Kind von “Gastarbeitern” in Deutschland geboren wäre, würde er jetzt so perfekt Deutsch sprechen wie Jadranka.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p13",
+      "german": "Er ist als Kind von “Gastarbeitern” in Deutschland geboren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er ist als Kind von “Gastarbeitern” in Deutschland geboren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p14",
+      "german": "Wenn er als Kind von “Gastarbeitern” in Deutschland geboren wäre",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn er als Kind von “Gastarbeitern” in Deutschland geboren wäre",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p15",
+      "german": "Aussiedler: Ihre Vorfahren sind vor teilweise mehreren hundert mehreren hundert Jahren aus Deutschland ausgewandert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aussiedler: Ihre Vorfahren sind vor teilweise mehreren hundert mehreren hundert Jahren aus Deutschland ausgewandert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p16",
+      "german": "Vor allem nach Russland, Polen, Urgarn und Rumänien - und haben dort die deutschsprachige Kultur und Lebensweise bis ins 20. Jahrhundert beibehalten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Vor allem nach Russland, Polen, Urgarn und Rumänien - und haben dort die deutschsprachige Kultur und Lebensweise bis ins 20. Jahrhundert beibehalten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p17",
+      "german": "bei/behalten (可分动词)",
+      "zh": "及物动词，保持",
+      "sentenceDe": "bei/behalten (可分动词)",
+      "sentenceZh": "及物动词，保持",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p18",
+      "german": "Die Aussiedler haben die deutsche Kultur und Lebensweise auch im neuen Land beibehalten.",
+      "zh": "就算到了新的国家，迁出的人们还是保留着德国的文化和生活方式。",
+      "sentenceDe": "Die Aussiedler haben die deutsche Kultur und Lebensweise auch im neuen Land beibehalten.",
+      "sentenceZh": "就算到了新的国家，迁出的人们还是保留着德国的文化和生活方式。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p19",
+      "german": "Wenn diese Personen ihre Heimatländer verlassen, um in Deutschland zu leben, erhalten sie die deutsche Staatsangehörigkeit.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn diese Personen ihre Heimatländer verlassen, um in Deutschland zu leben, erhalten sie die deutsche Staatsangehörigkeit.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p20",
+      "german": "um … zu …",
+      "zh": "为了 …",
+      "sentenceDe": "um … zu …",
+      "sentenceZh": "为了 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p21",
+      "german": "erhalten",
+      "zh": "及物动词，获得",
+      "sentenceDe": "erhalten",
+      "sentenceZh": "及物动词，获得",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p22",
+      "german": "etw. (A) von jm",
+      "zh": "从某人处获得某物",
+      "sentenceDe": "etw. (A) von jm",
+      "sentenceZh": "从某人处获得某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p23",
+      "german": "eine Antwort von dir erhalten",
+      "zh": "得到你的答复",
+      "sentenceDe": "eine Antwort von dir erhalten",
+      "sentenceZh": "得到你的答复",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p24",
+      "german": "erhalten/bekommen/kriegen",
+      "zh": "小贴士",
+      "sentenceDe": "erhalten/bekommen/kriegen",
+      "sentenceZh": "小贴士",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p25",
+      "german": "EU-Bürger und Schweizer: Für die Einreise nach Deutschland brauchen sie kein Visum und sie können ohne Arbeitserlaubnis arbeiten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "EU-Bürger und Schweizer: Für die Einreise nach Deutschland brauchen sie kein Visum und sie können ohne Arbeitserlaubnis arbeiten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p26",
+      "german": "Nach drei Monaten müssen sie eine Aufenthaltsgenehmigung beantragen, die sie jedoch problemlos bekommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Nach drei Monaten müssen sie eine Aufenthaltsgenehmigung beantragen, die sie jedoch problemlos bekommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p27",
+      "german": "beantragen",
+      "zh": "申请",
+      "sentenceDe": "beantragen",
+      "sentenceZh": "申请",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p28",
+      "german": "eine Aufenthaltgenehmigung/ein Visum beantragen",
+      "zh": "申请居留许可证/申请签证",
+      "sentenceDe": "eine Aufenthaltgenehmigung/ein Visum beantragen",
+      "sentenceZh": "申请居留许可证/申请签证",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p29",
+      "german": "Flüchtlinge: Menschen, die ihre Heimat z.B. wegen wegen einer politischen Krise oder eines Krieges verlassen haben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Flüchtlinge: Menschen, die ihre Heimat z.B. wegen wegen einer politischen Krise oder eines Krieges verlassen haben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p30",
+      "german": "Wegen des schlechten Wetters wurde der Start verschoben.",
+      "zh": "由于天气不好，起飞推迟了。",
+      "sentenceDe": "Wegen des schlechten Wetters wurde der Start verschoben.",
+      "sentenceZh": "由于天气不好，起飞推迟了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p31",
+      "german": "Wegen seiner Verletzung konnte er nur sehr langsam gehen.",
+      "zh": "由于受伤，他只能走得很慢。",
+      "sentenceDe": "Wegen seiner Verletzung konnte er nur sehr langsam gehen.",
+      "sentenceZh": "由于受伤，他只能走得很慢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p32",
+      "german": "finanzielle Krise = Finanzkrise",
+      "zh": "金融危机",
+      "sentenceDe": "finanzielle Krise = Finanzkrise",
+      "sentenceZh": "金融危机",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p33",
+      "german": "wirtschaftliche Krise = Wirtschaftskrise",
+      "zh": "经济危机",
+      "sentenceDe": "wirtschaftliche Krise = Wirtschaftskrise",
+      "sentenceZh": "经济危机",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p34",
+      "german": "Für sie gelten in Deutschland (wie in vielen anderen Staaten) besondere internationale Regeln wie die “Genfer Flüchtlingskonvention”.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Für sie gelten in Deutschland (wie in vielen anderen Staaten) besondere internationale Regeln wie die “Genfer Flüchtlingskonvention”.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p35",
+      "german": "gelten",
+      "zh": "> 动词变位：er gilt, galt, hat gegolten",
+      "sentenceDe": "gelten",
+      "sentenceZh": "> 动词变位：er gilt, galt, hat gegolten",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p36",
+      "german": "etwas gilt",
+      "zh": "起作用，有效",
+      "sentenceDe": "etwas gilt",
+      "sentenceZh": "起作用，有效",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p37",
+      "german": "Die Fahrkarte gilt eine Woche.",
+      "zh": "车票一周内有效。",
+      "sentenceDe": "Die Fahrkarte gilt eine Woche.",
+      "sentenceZh": "车票一周内有效。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p38",
+      "german": "die Regel, -n",
+      "zh": "规则，规定",
+      "sentenceDe": "die Regel, -n",
+      "sentenceZh": "规则，规定",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p39",
+      "german": "Keine Regel ohne Ausnahme.",
+      "zh": "一切皆有例外。",
+      "sentenceDe": "Keine Regel ohne Ausnahme.",
+      "sentenceZh": "一切皆有例外。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p40",
+      "german": "Bei Arbeitslosigkeit und Sozialhilfe, bei der Sozialversicherung oder bei der Ausbildungsförderung haben sie als anerkannte Asylbewerder ähnlich Rechte wie deutsche Staatsangehörige.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bei Arbeitslosigkeit und Sozialhilfe, bei der Sozialversicherung oder bei der Ausbildungsförderung haben sie als anerkannte Asylbewerder ähnlich Rechte wie deutsche Staatsangehörige.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p41",
+      "german": "junge Künstler/die Wissenschaften fördern",
+      "zh": "资助年轻的艺术家，科学家",
+      "sentenceDe": "junge Künstler/die Wissenschaften fördern",
+      "sentenceZh": "资助年轻的艺术家，科学家",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p42",
+      "german": "Der berühmte Schweizer Schriftsteller Max Frisch sagt es so: “Wir riefen Arbeitskräfte und es kamen Menschen.”",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der berühmte Schweizer Schriftsteller Max Frisch sagt es so: “Wir riefen Arbeitskräfte und es kamen Menschen.”",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p43",
+      "german": "jn/etwas (A) rufen",
+      "zh": "请来",
+      "sentenceDe": "jn/etwas (A) rufen",
+      "sentenceZh": "请来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p44",
+      "german": "den Arzt, die Polizei, die Feuerwehr rufen",
+      "zh": "叫大夫，警察，消防队",
+      "sentenceDe": "den Arzt, die Polizei, die Feuerwehr rufen",
+      "sentenceZh": "叫大夫，警察，消防队",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p45",
+      "german": "Zuwanderer: Zugewanderte Ausländer, die seit mindestens acht Jahren in Deutschland leben, können sich einbügern lassen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Zuwanderer: Zugewanderte Ausländer, die seit mindestens acht Jahren in Deutschland leben, können sich einbügern lassen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p46",
+      "german": "zu/wandern",
+      "zh": "移居，迁来",
+      "sentenceDe": "zu/wandern",
+      "sentenceZh": "移居，迁来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p47",
+      "german": "Das Dorf wächst, weil viele Leute aus der Stadt zuwandern.",
+      "zh": "这个村庄逐渐扩大，因为从城里迁来很多人。",
+      "sentenceDe": "Das Dorf wächst, weil viele Leute aus der Stadt zuwandern.",
+      "sentenceZh": "这个村庄逐渐扩大，因为从城里迁来很多人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p48",
+      "german": "Sie erhalten einen deutschen Pass, wenn sie u.a. eine Aufenthaltserlaubnis besitzen, keine Sozial- oder Arbeitslosenhilfe bekommen, nicht wegen einer Straftat verurteilt worden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sie erhalten einen deutschen Pass, wenn sie u.a. eine Aufenthaltserlaubnis besitzen, keine Sozial- oder Arbeitslosenhilfe bekommen, nicht wegen einer Straftat verurteilt worden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p49",
+      "german": "u.a. = und andere (s)",
+      "zh": "等等，此外",
+      "sentenceDe": "u.a. = und andere (s)",
+      "sentenceZh": "等等，此外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p50",
+      "german": "verurteilen",
+      "zh": "判决",
+      "sentenceDe": "verurteilen",
+      "sentenceZh": "判决",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p51",
+      "german": "jn. zu etwas (D) verurteilen",
+      "zh": "判决某人某刑罚",
+      "sentenceDe": "jn. zu etwas (D) verurteilen",
+      "sentenceZh": "判决某人某刑罚",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-2-p52",
+      "german": "jn. zu zehn Jahren Haft verurteilen",
+      "zh": "判处某人十年监禁",
+      "sentenceDe": "jn. zu zehn Jahren Haft verurteilen",
+      "sentenceZh": "判处某人十年监禁",
+      "pos": "phrase"
+    }
+  ]
+}

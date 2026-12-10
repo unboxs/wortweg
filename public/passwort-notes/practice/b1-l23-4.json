@@ -1,0 +1,462 @@
+{
+  "lessonId": "b1-l23-4",
+  "unitId": "pd-b1-l23-4",
+  "items": [
+    {
+      "id": "pd-b1-l23-4-v1",
+      "german": "das Parlament",
+      "zh": "议会",
+      "sentenceDe": "das Parlament",
+      "sentenceZh": "议会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v2",
+      "german": "die Demokratie",
+      "zh": "民主",
+      "sentenceDe": "die Demokratie",
+      "sentenceZh": "民主",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v3",
+      "german": "die Definition",
+      "zh": "定义",
+      "sentenceDe": "die Definition",
+      "sentenceZh": "定义",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v4",
+      "german": "der Staatsbürger",
+      "zh": "国家公民",
+      "sentenceDe": "der Staatsbürger",
+      "sentenceZh": "国家公民",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v5",
+      "german": "der Bürgermeister",
+      "zh": "市长",
+      "sentenceDe": "der Bürgermeister",
+      "sentenceZh": "市长",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v6",
+      "german": "der Staatsbürger",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Staatsbürger",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v7",
+      "german": "der Fortschritt",
+      "zh": "进步",
+      "sentenceDe": "der Fortschritt",
+      "sentenceZh": "进步",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v8",
+      "german": "die Initiative",
+      "zh": "主观能动性",
+      "sentenceDe": "die Initiative",
+      "sentenceZh": "主观能动性",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v9",
+      "german": "die Bezeichnung",
+      "zh": "名称",
+      "sentenceDe": "die Bezeichnung",
+      "sentenceZh": "名称",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v10",
+      "german": "die Kommune",
+      "zh": "市，村，镇",
+      "sentenceDe": "die Kommune",
+      "sentenceZh": "市，村，镇",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v11",
+      "german": "das Recht",
+      "zh": "权利",
+      "sentenceDe": "das Recht",
+      "sentenceZh": "权利",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v12",
+      "german": "die Bundesregierung",
+      "zh": "联邦政府",
+      "sentenceDe": "die Bundesregierung",
+      "sentenceZh": "联邦政府",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v13",
+      "german": "das Bundesland",
+      "zh": "联邦州",
+      "sentenceDe": "das Bundesland",
+      "sentenceZh": "联邦州",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v14",
+      "german": "das Kabinett",
+      "zh": "内阁",
+      "sentenceDe": "das Kabinett",
+      "sentenceZh": "内阁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v15",
+      "german": "die Stimme (Wahl)",
+      "zh": "(选举时的) 票",
+      "sentenceDe": "die Stimme (Wahl)",
+      "sentenceZh": "(选举时的) 票",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v16",
+      "german": "die Stimme",
+      "zh": "声音",
+      "sentenceDe": "die Stimme",
+      "sentenceZh": "声音",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v17",
+      "german": "der Ministerpräsident",
+      "zh": "州长",
+      "sentenceDe": "der Ministerpräsident",
+      "sentenceZh": "州长",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v18",
+      "german": "die Ebene",
+      "zh": "(国家机关的) 级，层次",
+      "sentenceDe": "die Ebene",
+      "sentenceZh": "(国家机关的) 级，层次",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v19",
+      "german": "die Wasserversorgung",
+      "zh": "供水",
+      "sentenceDe": "die Wasserversorgung",
+      "sentenceZh": "供水",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v20",
+      "german": "die Stadt",
+      "zh": "向城市提供饮用水",
+      "sentenceDe": "die Stadt",
+      "sentenceZh": "向城市提供饮用水",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-p1",
+      "german": "parlamentarisch",
+      "zh": "议会的",
+      "sentenceDe": "parlamentarisch",
+      "sentenceZh": "议会的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p2",
+      "german": "Adj. demokratisch",
+      "zh": "民主的",
+      "sentenceDe": "Adj. demokratisch",
+      "sentenceZh": "民主的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p3",
+      "german": "etwas passt zu etwas (D)",
+      "zh": "某物和某物相匹配",
+      "sentenceDe": "etwas passt zu etwas (D)",
+      "sentenceZh": "某物和某物相匹配",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p4",
+      "german": "etwas (A) als etwas (A) definieren",
+      "zh": "把 … 定义为 ...",
+      "sentenceDe": "etwas (A) als etwas (A) definieren",
+      "sentenceZh": "把 … 定义为 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p5",
+      "german": "gültig (sein)",
+      "zh": "有效的 Ein Gesetz ist eine Regel, die für alle Menschen in einem Staat gültig ist. 法律是对国家所有人都有效的规则。",
+      "sentenceDe": "gültig (sein)",
+      "sentenceZh": "有效的 Ein Gesetz ist eine Regel, die für alle Menschen in einem Staat gültig ist. 法律是对国家所有人都有效的规则。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p6",
+      "german": "wirksam",
+      "zh": "有效的",
+      "sentenceDe": "wirksam",
+      "sentenceZh": "有效的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p7",
+      "german": "gültig",
+      "zh": "强调的时效",
+      "sentenceDe": "gültig",
+      "sentenceZh": "强调的时效",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p8",
+      "german": "Mein Visum ist in diesem Monat noch gültig.",
+      "zh": "我的签证这个月还有效。",
+      "sentenceDe": "Mein Visum ist in diesem Monat noch gültig.",
+      "sentenceZh": "我的签证这个月还有效。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p9",
+      "german": "wirksam",
+      "zh": "效果，功能上的有效",
+      "sentenceDe": "wirksam",
+      "sentenceZh": "效果，功能上的有效",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p10",
+      "german": "Das Medikament ist für mich wirksam.",
+      "zh": "这个药对我来说是有效的。",
+      "sentenceDe": "Das Medikament ist für mich wirksam.",
+      "sentenceZh": "这个药对我来说是有效的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p11",
+      "german": "gültig werden",
+      "zh": "生效",
+      "sentenceDe": "gültig werden",
+      "sentenceZh": "生效",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p12",
+      "german": "gelten",
+      "zh": "动词",
+      "sentenceDe": "gelten",
+      "sentenceZh": "动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p13",
+      "german": "liberal",
+      "zh": "自由的 Wie viel Prozent haben die liberale Partei gewählt? 有多少百分比的选民把票投给了自由党？",
+      "sentenceDe": "liberal",
+      "sentenceZh": "自由的 Wie viel Prozent haben die liberale Partei gewählt? 有多少百分比的选民把票投给了自由党？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p14",
+      "german": "fortschrittlich",
+      "zh": "进步的 In unserer Bürgerinitiative sind viele fortschrittliche Menschen aktiv. 在我们这个市民自发组织里活跃着很多进步人士。",
+      "sentenceDe": "fortschrittlich",
+      "sentenceZh": "进步的 In unserer Bürgerinitiative sind viele fortschrittliche Menschen aktiv. 在我们这个市民自发组织里活跃着很多进步人士。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p15",
+      "german": "einen Fortschritt machen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "einen Fortschritt machen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p16",
+      "german": "etwas (A) als etwas (A) bezeichnen",
+      "zh": "把 … 命名为 …",
+      "sentenceDe": "etwas (A) als etwas (A) bezeichnen",
+      "sentenceZh": "把 … 命名为 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p17",
+      "german": "Adj. kommunal",
+      "zh": "地区的",
+      "sentenceDe": "Adj. kommunal",
+      "sentenceZh": "地区的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p18",
+      "german": "bürokratisch",
+      "zh": "行政机构的，官僚主义的",
+      "sentenceDe": "bürokratisch",
+      "sentenceZh": "行政机构的，官僚主义的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p19",
+      "german": "Ich gehe davon aus, dass wir genug Geld haben.",
+      "zh": "我假设的前提是我们有足够的钱。",
+      "sentenceDe": "Ich gehe davon aus, dass wir genug Geld haben.",
+      "sentenceZh": "我假设的前提是我们有足够的钱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p20",
+      "german": "wahlberechtigt",
+      "zh": "有选举权的 Wahlberechtigt sind alle Deutschen ab 18. 18岁以上的所有德国人都拥有选举权。",
+      "sentenceDe": "wahlberechtigt",
+      "sentenceZh": "有选举权的 Wahlberechtigt sind alle Deutschen ab 18. 18岁以上的所有德国人都拥有选举权。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p21",
+      "german": "jemanden zu etwas (D) berechtigen",
+      "zh": "赋予某人做某事的权利",
+      "sentenceDe": "jemanden zu etwas (D) berechtigen",
+      "sentenceZh": "赋予某人做某事的权利",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p22",
+      "german": "ab",
+      "zh": "+ 年龄：从几岁开始",
+      "sentenceDe": "ab",
+      "sentenceZh": "+ 年龄：从几岁开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p23",
+      "german": "bestehen aus …",
+      "zh": "由 … 组成",
+      "sentenceDe": "bestehen aus …",
+      "sentenceZh": "由 … 组成",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p24",
+      "german": "unabhängig",
+      "zh": "独立的",
+      "sentenceDe": "unabhängig",
+      "sentenceZh": "独立的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p25",
+      "german": "Ich bin nicht mehr von meinen Eltern abhängig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin nicht mehr von meinen Eltern abhängig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p26",
+      "german": "Ich bin unabhängig von meinen Eltern.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin unabhängig von meinen Eltern.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p27",
+      "german": "Du hast eine schöne Stimme.",
+      "zh": "你的声音真好听。",
+      "sentenceDe": "Du hast eine schöne Stimme.",
+      "sentenceZh": "你的声音真好听。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p28",
+      "german": "je …, desto …",
+      "zh": "越 … 越 … Je mehr Stimmen die Regierungspartei hat, desto einfacher ist das Regieren für ist. 执政党获得的选票越多，那么执政这件事对他们来说也就越简单。",
+      "sentenceDe": "je …, desto …",
+      "sentenceZh": "越 … 越 … Je mehr Stimmen die Regierungspartei hat, desto einfacher ist das Regieren für ist. 执政党获得的选票越多，那么执政这件事对他们来说也就越简单。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p29",
+      "german": "je",
+      "zh": "+ 比较级，desto + 比较级",
+      "sentenceDe": "je",
+      "sentenceZh": "+ 比较级，desto + 比较级",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p30",
+      "german": "in Kraft treten",
+      "zh": "生效 Der Bundestag beschließt die Gesetze, die dann in Kraft treten. 联邦议员通过了那些即将生效的法律法规。",
+      "sentenceDe": "in Kraft treten",
+      "sentenceZh": "生效 Der Bundestag beschließt die Gesetze, die dann in Kraft treten. 联邦议员通过了那些即将生效的法律法规。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p31",
+      "german": "in Kraft treten = gültig werden",
+      "zh": "（笔记短语）",
+      "sentenceDe": "in Kraft treten = gültig werden",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p32",
+      "german": "an der Spitze stehen",
+      "zh": "站在 … 的顶端",
+      "sentenceDe": "an der Spitze stehen",
+      "sentenceZh": "站在 … 的顶端",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p33",
+      "german": "Adj. eben",
+      "zh": "平的",
+      "sentenceDe": "Adj. eben",
+      "sentenceZh": "平的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-p34",
+      "german": "jm. mit etwas (D) versorgen",
+      "zh": "为某人供应某物",
+      "sentenceDe": "jm. mit etwas (D) versorgen",
+      "sentenceZh": "为某人供应某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l23-4-v21",
+      "german": "das Interesse",
+      "zh": "兴趣",
+      "sentenceDe": "das Interesse",
+      "sentenceZh": "兴趣",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-v22",
+      "german": "die Interessen",
+      "zh": "利益",
+      "sentenceDe": "die Interessen",
+      "sentenceZh": "利益",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l23-4-p35",
+      "german": "Eine Gruppe von Menschen, die gleiche politische Interessen haben (z.B. konservativ, liberal, fortschrittlich usw.)",
+      "zh": "拥有同样政治利益的一群人 (例如像保守党，自由党，进步党等等)",
+      "sentenceDe": "Eine Gruppe von Menschen, die gleiche politische Interessen haben (z.B. konservativ, liberal, fortschrittlich usw.)",
+      "sentenceZh": "拥有同样政治利益的一群人 (例如像保守党，自由党，进步党等等)",
+      "pos": "phrase"
+    }
+  ]
+}

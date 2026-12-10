@@ -1,0 +1,182 @@
+{
+  "lessonId": "a1-l4-2",
+  "unitId": "pd-a1-l4-2",
+  "items": [
+    {
+      "id": "pd-a1-l4-2-v1",
+      "german": "der Souvenirladen",
+      "zh": "旅游纪念品商店",
+      "sentenceDe": "der Souvenirladen",
+      "sentenceZh": "旅游纪念品商店",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-2-v2",
+      "german": "der Samstagnachmittag",
+      "zh": "周六下午",
+      "sentenceDe": "der Samstagnachmittag",
+      "sentenceZh": "周六下午",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-2-v3",
+      "german": "das Sandwich",
+      "zh": "三明治",
+      "sentenceDe": "das Sandwich",
+      "sentenceZh": "三明治",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-2-v4",
+      "german": "der Münsterturm",
+      "zh": "大教堂塔楼",
+      "sentenceDe": "der Münsterturm",
+      "sentenceZh": "大教堂塔楼",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-2-v5",
+      "german": "der Turm",
+      "zh": "塔楼",
+      "sentenceDe": "der Turm",
+      "sentenceZh": "塔楼",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-2-v6",
+      "german": "der Stadtplan",
+      "zh": "城市地图",
+      "sentenceDe": "der Stadtplan",
+      "sentenceZh": "城市地图",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-2-v7",
+      "german": "die Zeitung",
+      "zh": "报纸",
+      "sentenceDe": "die Zeitung",
+      "sentenceZh": "报纸",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-2-v8",
+      "german": "die Leute",
+      "zh": "人，人们",
+      "sentenceDe": "die Leute",
+      "sentenceZh": "人，人们",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l4-2-p1",
+      "german": "Laden",
+      "zh": "比较小的商店",
+      "sentenceDe": "Laden",
+      "sentenceZh": "比较小的商店",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p2",
+      "german": "Der Laden verkauft Souvenirs.",
+      "zh": "这个商店卖旅游纪念品。",
+      "sentenceDe": "Der Laden verkauft Souvenirs.",
+      "sentenceZh": "这个商店卖旅游纪念品。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p3",
+      "german": "am Samstagnachmittag",
+      "zh": "在周六下午",
+      "sentenceDe": "am Samstagnachmittag",
+      "sentenceZh": "在周六下午",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p4",
+      "german": "wen",
+      "zh": "谁 (四格) Wen fotografiert Timo? Timo 在给谁照相？",
+      "sentenceDe": "wen",
+      "sentenceZh": "谁 (四格) Wen fotografiert Timo? Timo 在给谁照相？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p5",
+      "german": "Wer fotografiert Timo?",
+      "zh": "谁在给 Timo 拍照？",
+      "sentenceDe": "Wer fotografiert Timo?",
+      "sentenceZh": "谁在给 Timo 拍照？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p6",
+      "german": "ein Sandwich essen",
+      "zh": "吃三明治",
+      "sentenceDe": "ein Sandwich essen",
+      "sentenceZh": "吃三明治",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p7",
+      "german": "beobachten",
+      "zh": "观察 Die Frau beobachtet den Platz. 这位女士在观察着这个观察。",
+      "sentenceDe": "beobachten",
+      "sentenceZh": "观察 Die Frau beobachtet den Platz. 这位女士在观察着这个观察。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p8",
+      "german": "Die Frau beobachtet die Kinder.",
+      "zh": "哪位女士在观察着那些孩子们。",
+      "sentenceDe": "Die Frau beobachtet die Kinder.",
+      "sentenceZh": "哪位女士在观察着那些孩子们。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p9",
+      "german": "planen",
+      "zh": "规划，计划；die Landkarte (地貌特征) 地图",
+      "sentenceDe": "planen",
+      "sentenceZh": "规划，计划；die Landkarte (地貌特征) 地图",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p10",
+      "german": "eine Zeitung lesen",
+      "zh": "读一份报纸",
+      "sentenceDe": "eine Zeitung lesen",
+      "sentenceZh": "读一份报纸",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p11",
+      "german": "Mensch",
+      "zh": "人类；Menschen 很多人 = Leute；Person 强调人的数量",
+      "sentenceDe": "Mensch",
+      "sentenceZh": "人类；Menschen 很多人 = Leute；Person 强调人的数量",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p12",
+      "german": "denn",
+      "zh": "究竟 Wen fotografierst du denn? 你到底在拍谁呀？",
+      "sentenceDe": "denn",
+      "sentenceZh": "究竟 Wen fotografierst du denn? 你到底在拍谁呀？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p13",
+      "german": "Was machst du denn?",
+      "zh": "你到底在干嘛呀？(语气不耐烦)",
+      "sentenceDe": "Was machst du denn?",
+      "sentenceZh": "你到底在干嘛呀？(语气不耐烦)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l4-2-p14",
+      "german": "Wie geht's denn?",
+      "zh": "你最近在干嘛呀？(语气友好)",
+      "sentenceDe": "Wie geht's denn?",
+      "sentenceZh": "你最近在干嘛呀？(语气友好)",
+      "pos": "phrase"
+    }
+  ]
+}

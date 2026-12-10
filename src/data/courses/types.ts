@@ -42,6 +42,7 @@ export type CourseUnitKind =
   | 'skill-spell'
   | 'skill-numbers'
   | 'practice-match'
+  | 'practice-translate'
   | 'practice-sentences'
 
 export interface ListenExtraWord {
@@ -98,6 +99,10 @@ export interface CourseUnit {
   listen?: ListenPiece[]
   /** 场景课：基于已有对话的听力题 */
   listenQuestions?: ListenQuestion[]
+  /** GermanGarden lesson id，完整笔记在 /passwort-notes/lessons/<id>.json */
+  noteLessonId?: string
+  /** true：练习词条运行时从 /passwort-notes/practice/<noteLessonId>.json 拉取 */
+  practiceRemote?: boolean
 }
 
 export type CourseStep = 'cover' | 'teach' | 'listen' | 'practice' | 'recap' | 'activity'

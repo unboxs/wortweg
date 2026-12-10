@@ -1,0 +1,1517 @@
+{
+  "id": "a1-l4-6",
+  "level": "A1",
+  "lektion": 4,
+  "teil": 6,
+  "title": "Lektion 4-6 Am Samstag arbeiten?",
+  "topic": "Am Samstag arbeiten?",
+  "excerpt": "情态动词 müssen, können；不定代词 man",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 4"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 4"
+  ],
+  "date": "2013-08-04",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%204/2013/08/04/lektion-4-6.html",
+  "images": [
+    {
+      "path": "img/Passwort Deutsch/A1/Lektion 4-6/mussen-und-konnen-als-Vollverb.png",
+      "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%204-6/mussen-und-konnen-als-Vollverb.png",
+      "local_file": "repo/img/Passwort Deutsch/A1/Lektion 4-6/mussen-und-konnen-als-Vollverb.png",
+      "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%204-6/mussen-und-konnen-als-Vollverb.png"
+    }
+  ],
+  "sections": [
+    {
+      "id": "a1-l4-6-s01",
+      "order": 1,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. ein/kaufen 采购 Ich muss immer am Samstag einkaufen. 周六我总得采购。\n[note] kaufen 购买 ein- 表进来的意思\n[note] einkaufen 常作不及物动词，表示大采购。常用搭配：was/etwas einkaufen\n[note] 具体要购买的物品用：kaufen ein Handy kaufen 买一部手机\n2. auf Deutsch 用德语 \"Computer\" heißt auf Deutsch Rechner. 电脑在德语里叫做 Rechner。\n[note] rechnen 计算\n[note] Wie heißt das auf Deutsch? 这个用德语怎么说呀？",
+      "notes_zh": "kaufen 购买 ein- 表进来的意思\neinkaufen 常作不及物动词，表示大采购。常用搭配：was/etwas einkaufen\n具体要购买的物品用：kaufen ein Handy kaufen 买一部手机\nrechnen 计算\nWie heißt das auf Deutsch? 这个用德语怎么说呀？",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. ein/kaufen 采购 Ich muss immer am Samstag einkaufen. 周六我总得采购。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "kaufen 购买 ein- 表进来的意思"
+            },
+            {
+              "type": "paragraph",
+              "text": "einkaufen 常作不及物动词，表示大采购。常用搭配：was/etwas einkaufen"
+            },
+            {
+              "type": "paragraph",
+              "text": "具体要购买的物品用：kaufen ein Handy kaufen 买一部手机"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. auf Deutsch 用德语 \"Computer\" heißt auf Deutsch Rechner. 电脑在德语里叫做 Rechner。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "rechnen 计算"
+            },
+            {
+              "type": "paragraph",
+              "text": "Wie heißt das auf Deutsch? 这个用德语怎么说呀？"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "ein/kaufen",
+          "zh": "采购 Ich muss immer am Samstag einkaufen. 周六我总得采购。",
+          "kind": "word"
+        },
+        {
+          "de": "kaufen",
+          "zh": "购买 ein- 表进来的意思",
+          "kind": "word"
+        },
+        {
+          "de": "einkaufen",
+          "zh": "常作不及物动词，表示大采购。常用搭配：was/etwas einkaufen",
+          "kind": "word"
+        },
+        {
+          "de": "auf Deutsch",
+          "zh": "用德语 \"Computer\" heißt auf Deutsch Rechner. 电脑在德语里叫做 Rechner。",
+          "kind": "phrase"
+        },
+        {
+          "de": "rechnen",
+          "zh": "计算",
+          "kind": "word"
+        },
+        {
+          "de": "Wie heißt das auf Deutsch?",
+          "zh": "这个用德语怎么说呀？",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s02",
+      "order": 2,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s03",
+      "order": 3,
+      "heading": "Modalverb müssen (情态动词 müssen)",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Modalverb müssen (情态动词 müssen)"
+      ],
+      "kind": "mixed",
+      "body_text": "Beispiel:\n | Verb | Satzmitte | Satzende | \nIch | muss | am Samstag | arbeiten | 我周末必须工作\n[note] muss + 动词原形：构成框架；其他成分放在框架的中间。",
+      "notes_zh": "muss + 动词原形：构成框架；其他成分放在框架的中间。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Verb",
+              "Satzmitte",
+              "Satzende",
+              ""
+            ],
+            [
+              "Ich",
+              "muss",
+              "am Samstag",
+              "arbeiten",
+              "我周末必须工作"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Beispiel:"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "Verb",
+                "Satzmitte",
+                "Satzende",
+                ""
+              ],
+              [
+                "Ich",
+                "muss",
+                "am Samstag",
+                "arbeiten",
+                "我周末必须工作"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "muss + 动词原形：构成框架；其他成分放在框架的中间。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich muss am Samstag arbeiten",
+          "zh": "我周末必须工作",
+          "kind": "phrase"
+        },
+        {
+          "de": "muss",
+          "zh": "+ 动词原形：构成框架；其他成分放在框架的中间。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s04",
+      "order": 4,
+      "heading": "Konjugation von müssen (müssen 的动词变位)",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Konjugation von müssen (müssen 的动词变位)"
+      ],
+      "kind": "grammar",
+      "body_text": "ich | muss | Ich muss heute arbeiten. | 我今天得工作。\ner/sie/es | muss | Meine Mutter muss am Abend einkaufen. | 我妈妈晚上要去采购。\ndu | musst | Wann musst du arbeiten? | 你什么时候得工作呀？\nihr | müsst | Müsst ihr heute auch arbeiten? | 你们今天也得工作吗？\nwir/Sie/sie | müssen | Wir müssen heute nicht arbeiten. | 我们今天不需要工作。\n[note] - ich 和 er/sie/es 共用基本形式：muss\n[note] - 第二人称单数形式只需在基本形式上加 t -> musst\n[note] - ihr 和 wir/Sie/sie 都是规则变化，ihr müsst, wir/Sie/sie müssen",
+      "notes_zh": "ich 和 er/sie/es 共用基本形式：muss\n第二人称单数形式只需在基本形式上加 t -> musst\nihr 和 wir/Sie/sie 都是规则变化，ihr müsst, wir/Sie/sie müssen",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "ich",
+              "muss",
+              "Ich muss heute arbeiten.",
+              "我今天得工作。"
+            ],
+            [
+              "er/sie/es",
+              "muss",
+              "Meine Mutter muss am Abend einkaufen.",
+              "我妈妈晚上要去采购。"
+            ],
+            [
+              "du",
+              "musst",
+              "Wann musst du arbeiten?",
+              "你什么时候得工作呀？"
+            ],
+            [
+              "ihr",
+              "müsst",
+              "Müsst ihr heute auch arbeiten?",
+              "你们今天也得工作吗？"
+            ],
+            [
+              "wir/Sie/sie",
+              "müssen",
+              "Wir müssen heute nicht arbeiten.",
+              "我们今天不需要工作。"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "ich",
+                "muss",
+                "Ich muss heute arbeiten.",
+                "我今天得工作。"
+              ],
+              [
+                "er/sie/es",
+                "muss",
+                "Meine Mutter muss am Abend einkaufen.",
+                "我妈妈晚上要去采购。"
+              ],
+              [
+                "du",
+                "musst",
+                "Wann musst du arbeiten?",
+                "你什么时候得工作呀？"
+              ],
+              [
+                "ihr",
+                "müsst",
+                "Müsst ihr heute auch arbeiten?",
+                "你们今天也得工作吗？"
+              ],
+              [
+                "wir/Sie/sie",
+                "müssen",
+                "Wir müssen heute nicht arbeiten.",
+                "我们今天不需要工作。"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "ich 和 er/sie/es 共用基本形式：muss",
+                  "children": []
+                },
+                {
+                  "text": "第二人称单数形式只需在基本形式上加 t -> musst",
+                  "children": []
+                },
+                {
+                  "text": "ihr 和 wir/Sie/sie 都是规则变化，ihr müsst, wir/Sie/sie müssen",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "ich muss Ich muss heute arbeiten.",
+          "zh": "我今天得工作。",
+          "kind": "sentence"
+        },
+        {
+          "de": "er/sie/es muss Meine Mutter muss am Abend einkaufen.",
+          "zh": "我妈妈晚上要去采购。",
+          "kind": "sentence"
+        },
+        {
+          "de": "du musst Wann musst du arbeiten?",
+          "zh": "你什么时候得工作呀？",
+          "kind": "sentence"
+        },
+        {
+          "de": "ihr müsst Müsst ihr heute auch arbeiten?",
+          "zh": "你们今天也得工作吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "wir/Sie/sie müssen Wir müssen heute nicht arbeiten.",
+          "zh": "我们今天不需要工作。",
+          "kind": "sentence"
+        },
+        {
+          "de": "ich",
+          "zh": "和 er/sie/es 共用基本形式：muss",
+          "kind": "word"
+        },
+        {
+          "de": "ihr",
+          "zh": "和 wir/Sie/sie 都是规则变化，ihr müsst, wir/Sie/sie müssen",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s05",
+      "order": 5,
+      "heading": "Bedeutungen 含义",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Bedeutungen 含义"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s06",
+      "order": 6,
+      "heading": "1. Pflicht 义务",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Bedeutungen 含义",
+        "1. Pflicht 义务"
+      ],
+      "kind": "phrases",
+      "body_text": "Heute muss ich arbeiten. 今天我必须工作。\n[note] 签了劳动合同，上班是义务。\nDie Kinder müssen in die Schule gehen. 孩子们都必须要上学。\n[note] 九年制义务教育，上学是学龄儿童的义务。",
+      "notes_zh": "签了劳动合同，上班是义务。\n九年制义务教育，上学是学龄儿童的义务。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Heute muss ich arbeiten. 今天我必须工作。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "签了劳动合同，上班是义务。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Kinder müssen in die Schule gehen. 孩子们都必须要上学。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "九年制义务教育，上学是学龄儿童的义务。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Heute muss ich arbeiten.",
+          "zh": "今天我必须工作。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Kinder müssen in die Schule gehen.",
+          "zh": "孩子们都必须要上学。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s07",
+      "order": 7,
+      "heading": "2. Befehl 命令",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Bedeutungen 含义",
+        "2. Befehl 命令"
+      ],
+      "kind": "mixed",
+      "body_text": "Sie müssen die Hausaufgaben machen. 您必须好好的做作业。\n[note] die Aufgabe 任务 das Haus 房子\nDu musst die wörter lernen. 你必须要学习单词啊。",
+      "notes_zh": "die Aufgabe 任务 das Haus 房子",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sie müssen die Hausaufgaben machen. 您必须好好的做作业。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "die Aufgabe 任务 das Haus 房子"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Du musst die wörter lernen. 你必须要学习单词啊。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Sie müssen die Hausaufgaben machen.",
+          "zh": "您必须好好的做作业。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Du musst die wörter lernen.",
+          "zh": "你必须要学习单词啊。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Aufgabe",
+          "article": "die",
+          "zh": "任务",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l4-6-s08",
+      "order": 8,
+      "heading": "3. Notwendigkeit 必要性",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Bedeutungen 含义",
+        "3. Notwendigkeit 必要性"
+      ],
+      "kind": "phrases",
+      "body_text": "Wir müssen jetzt gehen. 我们现在得走了。\n[note] 在别人家做客，到了要告别的时候，这个时候只能用 müssen, 不能用 möchten。\nDas Kind muss Wasser trinken. 这个小孩得喝水。",
+      "notes_zh": "在别人家做客，到了要告别的时候，这个时候只能用 müssen, 不能用 möchten。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wir müssen jetzt gehen. 我们现在得走了。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "在别人家做客，到了要告别的时候，这个时候只能用 müssen, 不能用 möchten。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Das Kind muss Wasser trinken. 这个小孩得喝水。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wir müssen jetzt gehen.",
+          "zh": "我们现在得走了。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Kind muss Wasser trinken.",
+          "zh": "这个小孩得喝水。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s09",
+      "order": 9,
+      "heading": "Modalverb können (情态动词 können)",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Modalverb können (情态动词 können)"
+      ],
+      "kind": "mixed",
+      "body_text": "Beispiel:\n | Verb | Satzmitte | Satzende | \nIch | kann | Deutsch | sprechen | 我会说德语\n[note] können 的变位形式在第二位，können 所支配的动词原形在末尾，形成框架结构，其他成分放在框架中间。",
+      "notes_zh": "können 的变位形式在第二位，können 所支配的动词原形在末尾，形成框架结构，其他成分放在框架中间。",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "Verb",
+              "Satzmitte",
+              "Satzende",
+              ""
+            ],
+            [
+              "Ich",
+              "kann",
+              "Deutsch",
+              "sprechen",
+              "我会说德语"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 5,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Beispiel:"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "Verb",
+                "Satzmitte",
+                "Satzende",
+                ""
+              ],
+              [
+                "Ich",
+                "kann",
+                "Deutsch",
+                "sprechen",
+                "我会说德语"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 5,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "können 的变位形式在第二位，können 所支配的动词原形在末尾，形成框架结构，其他成分放在框架中间。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich kann Deutsch sprechen",
+          "zh": "我会说德语",
+          "kind": "phrase"
+        },
+        {
+          "de": "können",
+          "zh": "的变位形式在第二位，können 所支配的动词原形在末尾，形成框架结构，其他成分放在框架中间。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s10",
+      "order": 10,
+      "heading": "Konjugation von können (können 的动词变位)",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Konjugation von können (können 的动词变位)"
+      ],
+      "kind": "grammar",
+      "body_text": "ich | kann | Ich kann Deutsch sprechen. | 我会说德语。\ner/sie/es | kann | Frau Schu kann Deutsch sprechen. | Schu 老师会说德语。\ndu | kannst | Kannst du Deutsch sprechen? | 你会说德语吗？\nihr | könnt | könnt ihr Deutsch sprechen? | 你们会说德语吗？\nwir/Sie/sie | können | Wir könnt auch Deutsch sprechen. | 我们也会说德语。\n[note] - ich 和 er/sie/es 共用基本形式：kann\n[note] - 第二人称单数形式只需在基本形式上加 st -> kannst\n[note] - ihr 和 wir/Sie/sie 都是规则变化，ihr könnt, wir/Sie/sie können",
+      "notes_zh": "ich 和 er/sie/es 共用基本形式：kann\n第二人称单数形式只需在基本形式上加 st -> kannst\nihr 和 wir/Sie/sie 都是规则变化，ihr könnt, wir/Sie/sie können",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "ich",
+              "kann",
+              "Ich kann Deutsch sprechen.",
+              "我会说德语。"
+            ],
+            [
+              "er/sie/es",
+              "kann",
+              "Frau Schu kann Deutsch sprechen.",
+              "Schu 老师会说德语。"
+            ],
+            [
+              "du",
+              "kannst",
+              "Kannst du Deutsch sprechen?",
+              "你会说德语吗？"
+            ],
+            [
+              "ihr",
+              "könnt",
+              "könnt ihr Deutsch sprechen?",
+              "你们会说德语吗？"
+            ],
+            [
+              "wir/Sie/sie",
+              "können",
+              "Wir könnt auch Deutsch sprechen.",
+              "我们也会说德语。"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "ich",
+                "kann",
+                "Ich kann Deutsch sprechen.",
+                "我会说德语。"
+              ],
+              [
+                "er/sie/es",
+                "kann",
+                "Frau Schu kann Deutsch sprechen.",
+                "Schu 老师会说德语。"
+              ],
+              [
+                "du",
+                "kannst",
+                "Kannst du Deutsch sprechen?",
+                "你会说德语吗？"
+              ],
+              [
+                "ihr",
+                "könnt",
+                "könnt ihr Deutsch sprechen?",
+                "你们会说德语吗？"
+              ],
+              [
+                "wir/Sie/sie",
+                "können",
+                "Wir könnt auch Deutsch sprechen.",
+                "我们也会说德语。"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "ich 和 er/sie/es 共用基本形式：kann",
+                  "children": []
+                },
+                {
+                  "text": "第二人称单数形式只需在基本形式上加 st -> kannst",
+                  "children": []
+                },
+                {
+                  "text": "ihr 和 wir/Sie/sie 都是规则变化，ihr könnt, wir/Sie/sie können",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "ich kann Ich kann Deutsch sprechen.",
+          "zh": "我会说德语。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Frau Schu kann Deutsch sprechen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Schu",
+          "zh": "老师会说德语。",
+          "kind": "word"
+        },
+        {
+          "de": "du kannst Kannst du Deutsch sprechen?",
+          "zh": "你会说德语吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "ihr könnt könnt ihr Deutsch sprechen?",
+          "zh": "你们会说德语吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "wir/Sie/sie können Wir könnt auch Deutsch sprechen.",
+          "zh": "我们也会说德语。",
+          "kind": "sentence"
+        },
+        {
+          "de": "ich",
+          "zh": "和 er/sie/es 共用基本形式：kann",
+          "kind": "word"
+        },
+        {
+          "de": "ihr",
+          "zh": "和 wir/Sie/sie 都是规则变化，ihr könnt, wir/Sie/sie können",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s11",
+      "order": 11,
+      "heading": "Bedeutungen 含义",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Bedeutungen 含义"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s12",
+      "order": 12,
+      "heading": "1. Fähigkeit 能力",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Bedeutungen 含义",
+        "1. Fähigkeit 能力"
+      ],
+      "kind": "phrases",
+      "body_text": "Ich kann Auto fahren. 我会开车。\nDas Kind kann noch nicht schreiben. 这个孩子还不会写字。\nKannst du Fußball spielen? 你会踢球吗？",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ich kann Auto fahren. 我会开车。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Das Kind kann noch nicht schreiben. 这个孩子还不会写字。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kannst du Fußball spielen? 你会踢球吗？"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich kann Auto fahren.",
+          "zh": "我会开车。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Kind kann noch nicht schreiben.",
+          "zh": "这个孩子还不会写字。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kannst du Fußball spielen?",
+          "zh": "你会踢球吗？",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s13",
+      "order": 13,
+      "heading": "2. Möglichkeit 可能性",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Bedeutungen 含义",
+        "2. Möglichkeit 可能性"
+      ],
+      "kind": "phrases",
+      "body_text": "Können Sie morgen kommen? 您明天能来吗？\n[note] 您明天能来一趟吗？können 表示的是一种可能性。\nNein, ich kann morgen nicht kommen. Ich muss morgen arbeiten. 明天我不能来，明天我必须工作。",
+      "notes_zh": "您明天能来一趟吗？können 表示的是一种可能性。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Können Sie morgen kommen? 您明天能来吗？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "您明天能来一趟吗？können 表示的是一种可能性。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nein, ich kann morgen nicht kommen. Ich muss morgen arbeiten. 明天我不能来，明天我必须工作。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Können Sie morgen kommen?",
+          "zh": "您明天能来吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Nein, ich kann morgen nicht kommen. Ich muss morgen arbeiten.",
+          "zh": "明天我不能来，明天我必须工作。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s14",
+      "order": 14,
+      "heading": "3. Erlaubnis 许可 (=dürfen)",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Bedeutungen 含义",
+        "3. Erlaubnis 许可 (=dürfen)"
+      ],
+      "kind": "phrases",
+      "body_text": "Können die Kinder ins Kino gehen? 孩子们可以去看电影吗？\nKann ich bei die Show mitmachen? 我能不能来参加这次演出呢？",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Können die Kinder ins Kino gehen? 孩子们可以去看电影吗？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kann ich bei die Show mitmachen? 我能不能来参加这次演出呢？"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Können die Kinder ins Kino gehen?",
+          "zh": "孩子们可以去看电影吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kann ich bei die Show mitmachen?",
+          "zh": "我能不能来参加这次演出呢？",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s15",
+      "order": 15,
+      "heading": "möchten 作为实义动词和情态动词",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "möchten 作为实义动词和情态动词"
+      ],
+      "kind": "phrases",
+      "body_text": "Beispiele:\nIch möchte ein Buch. möchte + 宾语 实义动词\nIch möchte ein Buch kaufen. möchte + 动词不定式 情态动词\n[note] 如果 möchten 后面加动词原形，则 möchten 作为情态动词；反之，则作为实义动词。",
+      "notes_zh": "如果 möchten 后面加动词原形，则 möchten 作为情态动词；反之，则作为实义动词。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich möchte ein Buch. möchte + 宾语 实义动词"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich möchte ein Buch kaufen. möchte + 动词不定式 情态动词"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "如果 möchten 后面加动词原形，则 möchten 作为情态动词；反之，则作为实义动词。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich möchte ein Buch. möchte",
+          "zh": "+ 宾语 实义动词",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich möchte ein Buch kaufen. möchte",
+          "zh": "+ 动词不定式 情态动词",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s16",
+      "order": 16,
+      "heading": "\"müssen\" und \"können\" als Vollverb (\"müssen\" 和 \"können\" 作为实义动词)",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "\"müssen\" und \"können\" als Vollverb (\"müssen\" 和 \"können\" 作为实义动词)"
+      ],
+      "kind": "phrases",
+      "body_text": "[image] img/Passwort Deutsch/A1/Lektion 4-6/mussen-und-konnen-als-Vollverb.png\nBeispiele:\n1. können/müssen + etwas (A)\nMein Vater kann alles gut. 我爸爸什么事都很厉害。\nIch kann Deutsch. 我会说德语。\n[note] können 后面可以直接加语言。\nDas musst du aber nicht. 这个你不需要做的。\n1. können/müssen + irgendwohin (方向说明语)\nDie Kinder müssen in die Schule. 孩子们必须去上学。\n[note] müssen 表示一种义务。\nDie Kinder müssen in die Schule gehen.\n[note] 这句话里的 müssen 用作情态动词。\nMuss ich nach Deutschland? 我必须去德国吗？\nWir können ins Kino. 我们可以去看电影。",
+      "notes_zh": "können 后面可以直接加语言。\nmüssen 表示一种义务。\n这句话里的 müssen 用作情态动词。",
+      "tables": [],
+      "images": [
+        {
+          "path": "img/Passwort Deutsch/A1/Lektion 4-6/mussen-und-konnen-als-Vollverb.png",
+          "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%204-6/mussen-und-konnen-als-Vollverb.png",
+          "local_file": "repo/img/Passwort Deutsch/A1/Lektion 4-6/mussen-und-konnen-als-Vollverb.png",
+          "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%204-6/mussen-und-konnen-als-Vollverb.png"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "image": {
+            "path": "img/Passwort Deutsch/A1/Lektion 4-6/mussen-und-konnen-als-Vollverb.png",
+            "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%204-6/mussen-und-konnen-als-Vollverb.png",
+            "local_file": "repo/img/Passwort Deutsch/A1/Lektion 4-6/mussen-und-konnen-als-Vollverb.png"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. können/müssen + etwas (A)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mein Vater kann alles gut. 我爸爸什么事都很厉害。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich kann Deutsch. 我会说德语。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "können 后面可以直接加语言。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Das musst du aber nicht. 这个你不需要做的。"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. können/müssen + irgendwohin (方向说明语)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Kinder müssen in die Schule. 孩子们必须去上学。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "müssen 表示一种义务。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Kinder müssen in die Schule gehen."
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "这句话里的 müssen 用作情态动词。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Muss ich nach Deutschland? 我必须去德国吗？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wir können ins Kino. 我们可以去看电影。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "können/müssen + etwas (A)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Mein Vater kann alles gut.",
+          "zh": "我爸爸什么事都很厉害。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich kann Deutsch.",
+          "zh": "我会说德语。",
+          "kind": "sentence"
+        },
+        {
+          "de": "können",
+          "zh": "后面可以直接加语言。",
+          "kind": "word"
+        },
+        {
+          "de": "Das musst du aber nicht.",
+          "zh": "这个你不需要做的。",
+          "kind": "sentence"
+        },
+        {
+          "de": "können/müssen + irgendwohin (方向说明语)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Die Kinder müssen in die Schule.",
+          "zh": "孩子们必须去上学。",
+          "kind": "sentence"
+        },
+        {
+          "de": "müssen",
+          "zh": "表示一种义务。",
+          "kind": "word"
+        },
+        {
+          "de": "Die Kinder müssen in die Schule gehen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Muss ich nach Deutschland?",
+          "zh": "我必须去德国吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir können ins Kino.",
+          "zh": "我们可以去看电影。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s17",
+      "order": 17,
+      "heading": "unpersönliches Pronomen \"man\" (不定代词 \"man\")",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "unpersönliches Pronomen \"man\" (不定代词 \"man\")"
+      ],
+      "kind": "phrases",
+      "body_text": "Beispiele:\nKatrin arbeitet im Münster-Cafe. Sie muss am Samstag arbeiten. Katrin 在教堂的咖啡馆工作。她周六都得加班。\nAm Wochenende muss man nicht arbeiten. 周末人们都不需要工作。\n[note] man 一般翻译为 \"人们，我们\"，但是在句中谓语动词用单数。",
+      "notes_zh": "man 一般翻译为 \"人们，我们\"，但是在句中谓语动词用单数。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Katrin arbeitet im Münster-Cafe. Sie muss am Samstag arbeiten. Katrin 在教堂的咖啡馆工作。她周六都得加班。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Am Wochenende muss man nicht arbeiten. 周末人们都不需要工作。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "man 一般翻译为 \"人们，我们\"，但是在句中谓语动词用单数。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Katrin arbeitet im Münster-Cafe. Sie muss am Samstag arbeiten. Katrin",
+          "zh": "在教堂的咖啡馆工作。她周六都得加班。",
+          "kind": "phrase"
+        },
+        {
+          "de": "Am Wochenende muss man nicht arbeiten.",
+          "zh": "周末人们都不需要工作。",
+          "kind": "sentence"
+        },
+        {
+          "de": "man",
+          "zh": "一般翻译为 \"人们，我们\"，但是在句中谓语动词用单数。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s18",
+      "order": 18,
+      "heading": "Vergleich zwischen \"man\" und \"er/sie/er\"",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "unpersönliches Pronomen \"man\" (不定代词 \"man\")",
+        "Vergleich zwischen \"man\" und \"er/sie/er\""
+      ],
+      "kind": "mixed",
+      "body_text": "man | 3. Person | Singular | unpersönliches Pronomen\ner/sie/es | 3. Person | Singular | persönliches Pronomen\n[note] - man 和 er/sie/es 都是按照第三人称单数的形式要求动词变位的\n[note] - er/sie/es 指代前文曾经出现过，或者说话双方都知道的某一个人/物；man 指代的是非特指的人群\nBeispiele:\n- Wie spricht man das aus? 这个怎么读呀？\n- Wie buchstabiert man das? 这个怎么样？\n- Wie schreibt man das? 这个怎么写？\n- Sagt man auf Deutsch auch \"Computer\"? 德语也说 \"Computer\" 吗？\n- Man muss essen. 人必须吃饭。\n- Was kann man hier einkaufen? 这里可以买到什么？\n[note] - 在这些例句里，man 指的是不特指的人群，在中文翻译的时候常常会省略这样的主语\n[note] - man 这个代词只能做主语，不能做宾语",
+      "notes_zh": "man 和 er/sie/es 都是按照第三人称单数的形式要求动词变位的\ner/sie/es 指代前文曾经出现过，或者说话双方都知道的某一个人/物；man 指代的是非特指的人群\n在这些例句里，man 指的是不特指的人群，在中文翻译的时候常常会省略这样的主语\nman 这个代词只能做主语，不能做宾语",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "man",
+              "3. Person",
+              "Singular",
+              "unpersönliches Pronomen"
+            ],
+            [
+              "er/sie/es",
+              "3. Person",
+              "Singular",
+              "persönliches Pronomen"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "man",
+                "3. Person",
+                "Singular",
+                "unpersönliches Pronomen"
+              ],
+              [
+                "er/sie/es",
+                "3. Person",
+                "Singular",
+                "persönliches Pronomen"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "man 和 er/sie/es 都是按照第三人称单数的形式要求动词变位的",
+                  "children": []
+                },
+                {
+                  "text": "er/sie/es 指代前文曾经出现过，或者说话双方都知道的某一个人/物；man 指代的是非特指的人群",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Beispiele:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wie spricht man das aus? 这个怎么读呀？",
+              "children": []
+            },
+            {
+              "text": "Wie buchstabiert man das? 这个怎么样？",
+              "children": []
+            },
+            {
+              "text": "Wie schreibt man das? 这个怎么写？",
+              "children": []
+            },
+            {
+              "text": "Sagt man auf Deutsch auch \"Computer\"? 德语也说 \"Computer\" 吗？",
+              "children": []
+            },
+            {
+              "text": "Man muss essen. 人必须吃饭。",
+              "children": []
+            },
+            {
+              "text": "Was kann man hier einkaufen? 这里可以买到什么？",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "在这些例句里，man 指的是不特指的人群，在中文翻译的时候常常会省略这样的主语",
+                  "children": []
+                },
+                {
+                  "text": "man 这个代词只能做主语，不能做宾语",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "man",
+          "zh": "和 er/sie/es 都是按照第三人称单数的形式要求动词变位的",
+          "kind": "word"
+        },
+        {
+          "de": "er/sie/es",
+          "zh": "指代前文曾经出现过，或者说话双方都知道的某一个人/物；man 指代的是非特指的人群",
+          "kind": "word"
+        },
+        {
+          "de": "Wie spricht man das aus?",
+          "zh": "这个怎么读呀？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie buchstabiert man das?",
+          "zh": "这个怎么样？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie schreibt man das?",
+          "zh": "这个怎么写？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sagt man auf Deutsch auch \"Computer\"?",
+          "zh": "德语也说 \"Computer\" 吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Man muss essen.",
+          "zh": "人必须吃饭。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Was kann man hier einkaufen?",
+          "zh": "这里可以买到什么？",
+          "kind": "sentence"
+        },
+        {
+          "de": "man",
+          "zh": "这个代词只能做主语，不能做宾语",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l4-6-s19",
+      "order": 19,
+      "heading": "Vergleich zwischen \"man\" und \"Mann\"",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "unpersönliches Pronomen \"man\" (不定代词 \"man\")",
+        "Vergleich zwischen \"man\" und \"Mann\""
+      ],
+      "kind": "mixed",
+      "body_text": "man | Pronomen | kleingeschrieben | Singular\nMann | Nomen | großgeschrieben | Singular + Plural\n[note] - man 的首字母是小写的，Mann 的首字母是大写的\n[note] - man 的谓语动词永远是单数形式，而 Mann 的复数形式 Männer, 其谓语动词是复数",
+      "notes_zh": "man 的首字母是小写的，Mann 的首字母是大写的\nman 的谓语动词永远是单数形式，而 Mann 的复数形式 Männer, 其谓语动词是复数",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "man",
+              "Pronomen",
+              "kleingeschrieben",
+              "Singular"
+            ],
+            [
+              "Mann",
+              "Nomen",
+              "großgeschrieben",
+              "Singular + Plural"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "man",
+                "Pronomen",
+                "kleingeschrieben",
+                "Singular"
+              ],
+              [
+                "Mann",
+                "Nomen",
+                "großgeschrieben",
+                "Singular + Plural"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                {
+                  "text": "man 的首字母是小写的，Mann 的首字母是大写的",
+                  "children": []
+                },
+                {
+                  "text": "man 的谓语动词永远是单数形式，而 Mann 的复数形式 Männer, 其谓语动词是复数",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "man",
+          "zh": "的首字母是小写的，Mann 的首字母是大写的",
+          "kind": "word"
+        },
+        {
+          "de": "man",
+          "zh": "的谓语动词永远是单数形式，而 Mann 的复数形式 Männer, 其谓语动词是复数",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

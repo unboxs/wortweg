@@ -1,0 +1,390 @@
+{
+  "lessonId": "a1-l5-1",
+  "unitId": "pd-a1-l5-1",
+  "items": [
+    {
+      "id": "pd-a1-l5-1-p1",
+      "german": "Beruf",
+      "zh": "规律讲解",
+      "sentenceDe": "Beruf",
+      "sentenceZh": "规律讲解",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-v1",
+      "german": "der Koch",
+      "zh": "男厨师",
+      "sentenceDe": "der Koch",
+      "sentenceZh": "男厨师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v2",
+      "german": "die Köchin",
+      "zh": "女厨师",
+      "sentenceDe": "die Köchin",
+      "sentenceZh": "女厨师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v3",
+      "german": "der Arzt",
+      "zh": "男医生",
+      "sentenceDe": "der Arzt",
+      "sentenceZh": "男医生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v4",
+      "german": "die Ärztin",
+      "zh": "女医生",
+      "sentenceDe": "die Ärztin",
+      "sentenceZh": "女医生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v5",
+      "german": "der Lehrer",
+      "zh": "男教师",
+      "sentenceDe": "der Lehrer",
+      "sentenceZh": "男教师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v6",
+      "german": "die Lehrerin",
+      "zh": "女教师",
+      "sentenceDe": "die Lehrerin",
+      "sentenceZh": "女教师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v7",
+      "german": "der Verkäufer",
+      "zh": "男营业员",
+      "sentenceDe": "der Verkäufer",
+      "sentenceZh": "男营业员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v8",
+      "german": "die Verkäuferin",
+      "zh": "女营业员",
+      "sentenceDe": "die Verkäuferin",
+      "sentenceZh": "女营业员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v9",
+      "german": "der Rentner",
+      "zh": "男退休员",
+      "sentenceDe": "der Rentner",
+      "sentenceZh": "男退休员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v10",
+      "german": "die Rentnerin",
+      "zh": "女退休员",
+      "sentenceDe": "die Rentnerin",
+      "sentenceZh": "女退休员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v11",
+      "german": "der Journalist",
+      "zh": "男记者",
+      "sentenceDe": "der Journalist",
+      "sentenceZh": "男记者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v12",
+      "german": "die Journalistin",
+      "zh": "女记者",
+      "sentenceDe": "die Journalistin",
+      "sentenceZh": "女记者",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v13",
+      "german": "der Taxifahrer",
+      "zh": "男出租车司机",
+      "sentenceDe": "der Taxifahrer",
+      "sentenceZh": "男出租车司机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v14",
+      "german": "die Taxifahrerin",
+      "zh": "女出租车司机",
+      "sentenceDe": "die Taxifahrerin",
+      "sentenceZh": "女出租车司机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v15",
+      "german": "der Busfahrer",
+      "zh": "男公共汽车司机",
+      "sentenceDe": "der Busfahrer",
+      "sentenceZh": "男公共汽车司机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v16",
+      "german": "die Busfahrerin",
+      "zh": "女公共汽车司机",
+      "sentenceDe": "die Busfahrerin",
+      "sentenceZh": "女公共汽车司机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v17",
+      "german": "der Fotograf",
+      "zh": "男摄影师",
+      "sentenceDe": "der Fotograf",
+      "sentenceZh": "男摄影师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v18",
+      "german": "die Fotografin",
+      "zh": "女摄影师",
+      "sentenceDe": "die Fotografin",
+      "sentenceZh": "女摄影师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v19",
+      "german": "der Kellner",
+      "zh": "男服务员",
+      "sentenceDe": "der Kellner",
+      "sentenceZh": "男服务员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v20",
+      "german": "die Kellnerin",
+      "zh": "女服务员",
+      "sentenceDe": "die Kellnerin",
+      "sentenceZh": "女服务员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v21",
+      "german": "der Hausmann",
+      "zh": "在家做家务的男人",
+      "sentenceDe": "der Hausmann",
+      "sentenceZh": "在家做家务的男人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v22",
+      "german": "die Hausfrau",
+      "zh": "家庭主妇",
+      "sentenceDe": "die Hausfrau",
+      "sentenceZh": "家庭主妇",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v23",
+      "german": "die Krankenschwester",
+      "zh": "护士",
+      "sentenceDe": "die Krankenschwester",
+      "sentenceZh": "护士",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v24",
+      "german": "der Spaziergang",
+      "zh": "散步",
+      "sentenceDe": "der Spaziergang",
+      "sentenceZh": "散步",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v25",
+      "german": "die Reportage",
+      "zh": "通讯报道",
+      "sentenceDe": "die Reportage",
+      "sentenceZh": "通讯报道",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v26",
+      "german": "der Hunger",
+      "zh": "饥饿",
+      "sentenceDe": "der Hunger",
+      "sentenceZh": "饥饿",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-v27",
+      "german": "die Aalsuppe",
+      "zh": "鳗鱼汤",
+      "sentenceDe": "die Aalsuppe",
+      "sentenceZh": "鳗鱼汤",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l5-1-p2",
+      "german": "spzieren gehen",
+      "zh": "散步 Die Familie geht spazieren. 这家人去散步了。",
+      "sentenceDe": "spzieren gehen",
+      "sentenceZh": "散步 Die Familie geht spazieren. 这家人去散步了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p3",
+      "german": "spazieren",
+      "zh": "不及物动词，表示散步。",
+      "sentenceDe": "spazieren",
+      "sentenceZh": "不及物动词，表示散步。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p4",
+      "german": "gehen + Inf. gehen",
+      "zh": "直接加动词原形。",
+      "sentenceDe": "gehen + Inf. gehen",
+      "sentenceZh": "直接加动词原形。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p5",
+      "german": "einen Spaziergang machen = spazieren gehen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "einen Spaziergang machen = spazieren gehen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p6",
+      "german": "besichtigen",
+      "zh": "参观 Martin Miller besichtigt Hamburg. Martin Miller 在汉堡观光。",
+      "sentenceDe": "besichtigen",
+      "sentenceZh": "参观 Martin Miller besichtigt Hamburg. Martin Miller 在汉堡观光。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p7",
+      "german": "Martin Miller besichtigt eine Kirche. Martin Miller",
+      "zh": "餐馆一座教堂。",
+      "sentenceDe": "Martin Miller besichtigt eine Kirche. Martin Miller",
+      "sentenceZh": "餐馆一座教堂。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p8",
+      "german": "Martin Miller besichtigt ein Rathaus. Martin Miller",
+      "zh": "参观一个市政厅。",
+      "sentenceDe": "Martin Miller besichtigt ein Rathaus. Martin Miller",
+      "sentenceZh": "参观一个市政厅。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p9",
+      "german": "Reportage",
+      "zh": "也可以指出现在电视媒体上的报道。",
+      "sentenceDe": "Reportage",
+      "sentenceZh": "也可以指出现在电视媒体上的报道。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p10",
+      "german": "zuerst",
+      "zh": "首先 Zuerst geht er in die Touristen-Information. 他先去了游客信息服务中心。",
+      "sentenceDe": "zuerst",
+      "sentenceZh": "首先 Zuerst geht er in die Touristen-Information. 他先去了游客信息服务中心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p11",
+      "german": "danach",
+      "zh": "随后 Danach geht er in ein Cafe = Dann geht er in ein Cafe. 然后他就去了一家咖啡馆。",
+      "sentenceDe": "danach",
+      "sentenceZh": "随后 Danach geht er in ein Cafe = Dann geht er in ein Cafe. 然后他就去了一家咖啡馆。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p12",
+      "german": "zuerst...danach",
+      "zh": "首先...然后",
+      "sentenceDe": "zuerst...danach",
+      "sentenceZh": "首先...然后",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p13",
+      "german": "dort",
+      "zh": "在那里 Dort liest er die Prospekte. 他在哪儿看广告说明单。",
+      "sentenceDe": "dort",
+      "sentenceZh": "在那里 Dort liest er die Prospekte. 他在哪儿看广告说明单。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p14",
+      "german": "hier",
+      "zh": "这里 da 这里/那里",
+      "sentenceDe": "hier",
+      "sentenceZh": "这里 da 这里/那里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p15",
+      "german": "schauen",
+      "zh": "看",
+      "sentenceDe": "schauen",
+      "sentenceZh": "看",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p16",
+      "german": "schauen + irgendwohin",
+      "zh": "往哪儿看",
+      "sentenceDe": "schauen + irgendwohin",
+      "sentenceZh": "往哪儿看",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p17",
+      "german": "auf + Akk.",
+      "zh": "在...上 Er schaut auch auf den Stadtplan. 他在看城市地图。",
+      "sentenceDe": "auf + Akk.",
+      "sentenceZh": "在...上 Er schaut auch auf den Stadtplan. 他在看城市地图。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p18",
+      "german": "auf A schauen",
+      "zh": "表示动态的动作",
+      "sentenceDe": "auf A schauen",
+      "sentenceZh": "表示动态的动作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p19",
+      "german": "auf den Markt gehen",
+      "zh": "去市场 Andren geht auf den Markt. Andren 去市场。",
+      "sentenceDe": "auf den Markt gehen",
+      "sentenceZh": "去市场 Andren geht auf den Markt. Andren 去市场。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p20",
+      "german": "Andren geht in den Supermarkt. Andrea",
+      "zh": "去超市。",
+      "sentenceDe": "Andren geht in den Supermarkt. Andrea",
+      "sentenceZh": "去超市。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l5-1-p21",
+      "german": "Suppe",
+      "zh": "汤 Ich möchte eine Suppe essen. 我想要喝一道汤。",
+      "sentenceDe": "Suppe",
+      "sentenceZh": "汤 Ich möchte eine Suppe essen. 我想要喝一道汤。",
+      "pos": "phrase"
+    }
+  ]
+}

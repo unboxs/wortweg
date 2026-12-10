@@ -1,0 +1,326 @@
+{
+  "lessonId": "a2-l14-6",
+  "unitId": "pd-a2-l14-6",
+  "items": [
+    {
+      "id": "pd-a2-l14-6-v1",
+      "german": "die Verantwortung",
+      "zh": "责任，职责",
+      "sentenceDe": "die Verantwortung",
+      "sentenceZh": "责任，职责",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l14-6-v2",
+      "german": "zurück/laufen",
+      "zh": "奔回，向后奔",
+      "sentenceDe": "zurück/laufen",
+      "sentenceZh": "奔回，向后奔",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-6-v3",
+      "german": "töten",
+      "zh": "使丧生",
+      "sentenceDe": "töten",
+      "sentenceZh": "使丧生",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-6-v4",
+      "german": "mit/gehen",
+      "zh": "跟着，随着",
+      "sentenceDe": "mit/gehen",
+      "sentenceZh": "跟着，随着",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-6-v5",
+      "german": "zurück/finden",
+      "zh": "返回",
+      "sentenceDe": "zurück/finden",
+      "sentenceZh": "返回",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-6-v6",
+      "german": "vorwärts/kommen",
+      "zh": "有进展，有进步",
+      "sentenceDe": "vorwärts/kommen",
+      "sentenceZh": "有进展，有进步",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-6-v7",
+      "german": "schaffen",
+      "zh": "办到，使实现",
+      "sentenceDe": "schaffen",
+      "sentenceZh": "办到，使实现",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-6-v8",
+      "german": "weiter/gehen",
+      "zh": "继续下去",
+      "sentenceDe": "weiter/gehen",
+      "sentenceZh": "继续下去",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-6-p1",
+      "german": "zur Auswahl haben",
+      "zh": "可供选择 Sie haben drei Titel zur Auswahl. 您有三个标题可供选择。",
+      "sentenceDe": "zur Auswahl haben",
+      "sentenceZh": "可供选择 Sie haben drei Titel zur Auswahl. 您有三个标题可供选择。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p2",
+      "german": "Kosten/Arbeit übernehmen",
+      "zh": "承担费用/工作",
+      "sentenceDe": "Kosten/Arbeit übernehmen",
+      "sentenceZh": "承担费用/工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p3",
+      "german": "laufen/gehen/fahren/fliegen",
+      "zh": "+ 方向补足语",
+      "sentenceDe": "laufen/gehen/fahren/fliegen",
+      "sentenceZh": "+ 方向补足语",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p4",
+      "german": "in das = ins",
+      "zh": "（笔记短语）",
+      "sentenceDe": "in das = ins",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p5",
+      "german": "nur",
+      "zh": "究竟，到底 Warum dauert das nur so lange? 究竟是为什么这个要持续这么长的时间呢？",
+      "sentenceDe": "nur",
+      "sentenceZh": "究竟，到底 Warum dauert das nur so lange? 究竟是为什么这个要持续这么长的时间呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p6",
+      "german": "tötet, hat getötet",
+      "zh": "动词变位",
+      "sentenceDe": "tötet, hat getötet",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p7",
+      "german": "jm. töten",
+      "zh": "杀死某人",
+      "sentenceDe": "jm. töten",
+      "sentenceZh": "杀死某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p8",
+      "german": "geht mit, ist mitgegangen",
+      "zh": "动词变位",
+      "sentenceDe": "geht mit, ist mitgegangen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p9",
+      "german": "findet zurück, hat zurückgefunden",
+      "zh": "动词变位",
+      "sentenceDe": "findet zurück, hat zurückgefunden",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p10",
+      "german": "kommt vorwärts, ist vorwärtsgekommen",
+      "zh": "动词变位",
+      "sentenceDe": "kommt vorwärts, ist vorwärtsgekommen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p11",
+      "german": "kaum",
+      "zh": "几乎不",
+      "sentenceDe": "kaum",
+      "sentenceZh": "几乎不",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p12",
+      "german": "Du schaffst es/das.",
+      "zh": "你能行的，你可以办到的。",
+      "sentenceDe": "Du schaffst es/das.",
+      "sentenceZh": "你能行的，你可以办到的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-v9",
+      "german": "kaum",
+      "zh": "几乎不，好不容易",
+      "sentenceDe": "kaum",
+      "sentenceZh": "几乎不，好不容易",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a2-l14-6-v10",
+      "german": "schaffen",
+      "zh": "办成",
+      "sentenceDe": "schaffen",
+      "sentenceZh": "办成",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l14-6-p13",
+      "german": "Oder sind es erst fünf Minuten? Meine Augen tun weh und meine Schwester weint.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Oder sind es erst fünf Minuten? Meine Augen tun weh und meine Schwester weint.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p14",
+      "german": "Mein Kopf tut (mir) weh.",
+      "zh": "我的头很疼。",
+      "sentenceDe": "Mein Kopf tut (mir) weh.",
+      "sentenceZh": "我的头很疼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p15",
+      "german": "Das Licht tut den Augen weh.",
+      "zh": "灯光使眼睛有点刺痛。",
+      "sentenceDe": "Das Licht tut den Augen weh.",
+      "sentenceZh": "灯光使眼睛有点刺痛。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p16",
+      "german": "Ich wollte dir nicht weh tun.",
+      "zh": "我不想让你感到伤心。",
+      "sentenceDe": "Ich wollte dir nicht weh tun.",
+      "sentenceZh": "我不想让你感到伤心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p17",
+      "german": "Wir versuchen zwischen den brennenden Häusern zum Elbufer zu kommen, aber es ist kaum noch möglich vorwärts zu kommen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir versuchen zwischen den brennenden Häusern zum Elbufer zu kommen, aber es ist kaum noch möglich vorwärts zu kommen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p18",
+      "german": "versuchen, etwas zu tun",
+      "zh": "将要尝试做某事。",
+      "sentenceDe": "versuchen, etwas zu tun",
+      "sentenceZh": "将要尝试做某事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p19",
+      "german": "Es ist kaum möglich, etwas zu tun.",
+      "zh": "做什么事情几乎是不可能的。",
+      "sentenceDe": "Es ist kaum möglich, etwas zu tun.",
+      "sentenceZh": "做什么事情几乎是不可能的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p20",
+      "german": "Er hat kaum etwas gegessen.",
+      "zh": "他几乎没吃东西。",
+      "sentenceDe": "Er hat kaum etwas gegessen.",
+      "sentenceZh": "他几乎没吃东西。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p21",
+      "german": "Die junge Frau treibt uns weiter: “Wir müssen hier durch, wir müssen es schaffen, eine andere Rettung bleibt uns nicht.”",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die junge Frau treibt uns weiter: “Wir müssen hier durch, wir müssen es schaffen, eine andere Rettung bleibt uns nicht.”",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p22",
+      "german": "Schließlich geht es doch nicht mehr weiter und wir müssen in einen Keller gehen und dort auf den Morgen warten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Schließlich geht es doch nicht mehr weiter und wir müssen in einen Keller gehen und dort auf den Morgen warten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p23",
+      "german": "auf jn./etwas (A.) warten",
+      "zh": "等待...",
+      "sentenceDe": "auf jn./etwas (A.) warten",
+      "sentenceZh": "等待...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p24",
+      "german": "warten",
+      "zh": "不及物",
+      "sentenceDe": "warten",
+      "sentenceZh": "不及物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p25",
+      "german": "Ich warte hier.",
+      "zh": "我在这里等着。",
+      "sentenceDe": "Ich warte hier.",
+      "sentenceZh": "我在这里等着。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p26",
+      "german": "Ich warte hier auf dich.",
+      "zh": "我在这儿等着你。",
+      "sentenceDe": "Ich warte hier auf dich.",
+      "sentenceZh": "我在这儿等着你。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p27",
+      "german": "Hier erleben wir den zweiten Bombenangriff und der ist noch viel schrecklicher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hier erleben wir den zweiten Bombenangriff und der ist noch viel schrecklicher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p28",
+      "german": "viel",
+      "zh": "可以修饰比较级",
+      "sentenceDe": "viel",
+      "sentenceZh": "可以修饰比较级",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p29",
+      "german": "Er ist viel älter als ich.",
+      "zh": "他比我大的多。",
+      "sentenceDe": "Er ist viel älter als ich.",
+      "sentenceZh": "他比我大的多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l14-6-p30",
+      "german": "Jetzt bin ich mit meiner Schwester allein, ohne Eltern, zwischen alten, kranken Menschen und Müttern mit ihren Kindern.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jetzt bin ich mit meiner Schwester allein, ohne Eltern, zwischen alten, kranken Menschen und Müttern mit ihren Kindern.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

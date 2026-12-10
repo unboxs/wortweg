@@ -1,0 +1,614 @@
+{
+  "lessonId": "a2-l20-3",
+  "unitId": "pd-a2-l20-3",
+  "items": [
+    {
+      "id": "pd-a2-l20-3-v1",
+      "german": "das Rot",
+      "zh": "(这里指) 红灯",
+      "sentenceDe": "das Rot",
+      "sentenceZh": "(这里指) 红灯",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-v2",
+      "german": "die Vorfahrt",
+      "zh": "优先行驶权",
+      "sentenceDe": "die Vorfahrt",
+      "sentenceZh": "优先行驶权",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-v3",
+      "german": "der Zebrastreifen",
+      "zh": "人行横道，斑马线",
+      "sentenceDe": "der Zebrastreifen",
+      "sentenceZh": "人行横道，斑马线",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-v4",
+      "german": "der Unfallzeuge",
+      "zh": "事故证人",
+      "sentenceDe": "der Unfallzeuge",
+      "sentenceZh": "事故证人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-v5",
+      "german": "die Zeugin",
+      "zh": "(女) 证人",
+      "sentenceDe": "die Zeugin",
+      "sentenceZh": "(女) 证人",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-v6",
+      "german": "die Hauptsache",
+      "zh": "重要的事情，要紧的事情",
+      "sentenceDe": "die Hauptsache",
+      "sentenceZh": "重要的事情，要紧的事情",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-v7",
+      "german": "das Warndreieck",
+      "zh": "停车警告 (三角) 牌",
+      "sentenceDe": "das Warndreieck",
+      "sentenceZh": "停车警告 (三角) 牌",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-v8",
+      "german": "der Kofferraum",
+      "zh": "行李箱，后备箱",
+      "sentenceDe": "der Kofferraum",
+      "sentenceZh": "行李箱，后备箱",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-v9",
+      "german": "der Warnblinker",
+      "zh": "警告闪光灯",
+      "sentenceDe": "der Warnblinker",
+      "sentenceZh": "警告闪光灯",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-v10",
+      "german": "das Warndreieck",
+      "zh": "放停车警告牌。",
+      "sentenceDe": "das Warndreieck",
+      "sentenceZh": "放停车警告牌。",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-v11",
+      "german": "der Schaden",
+      "zh": "损坏",
+      "sentenceDe": "der Schaden",
+      "sentenceZh": "损坏",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-p1",
+      "german": "Die Ampel stand auf Rot, trotzdem hat Herr Rivoir Gas gegeben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Ampel stand auf Rot, trotzdem hat Herr Rivoir Gas gegeben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p2",
+      "german": "Gas geben",
+      "zh": "加大油门",
+      "sentenceDe": "Gas geben",
+      "sentenceZh": "加大油门",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p3",
+      "german": "Die Ampel steht auf Gelb.",
+      "zh": "黄灯亮了。",
+      "sentenceDe": "Die Ampel steht auf Gelb.",
+      "sentenceZh": "黄灯亮了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p4",
+      "german": "Die Ampel zeigt Gelb.",
+      "zh": "黄灯亮了。",
+      "sentenceDe": "Die Ampel zeigt Gelb.",
+      "sentenceZh": "黄灯亮了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p5",
+      "german": "Die Ampel ist auf Gelb gesprungen.",
+      "zh": "变黄灯了。",
+      "sentenceDe": "Die Ampel ist auf Gelb gesprungen.",
+      "sentenceZh": "变黄灯了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p6",
+      "german": "Er fuhr bei Rot über die Kreuzung.",
+      "zh": "他过交叉路口闯红灯。",
+      "sentenceDe": "Er fuhr bei Rot über die Kreuzung.",
+      "sentenceZh": "他过交叉路口闯红灯。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p7",
+      "german": "Herr Rivoir hat die Vorfahrt nicht beachtet und ist mit Familie Laubensteins Auto zusammengestoßen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Herr Rivoir hat die Vorfahrt nicht beachtet und ist mit Familie Laubensteins Auto zusammengestoßen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p8",
+      "german": "Frau Laubenstein hat gehalten, weil jemand den Zebrastreifen überqueren wollte. Der Fußgänger ist Unfallzeuge.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Frau Laubenstein hat gehalten, weil jemand den Zebrastreifen überqueren wollte. Der Fußgänger ist Unfallzeuge.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p9",
+      "german": "halten (不及物动词)",
+      "zh": "停住",
+      "sentenceDe": "halten (不及物动词)",
+      "sentenceZh": "停住",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p10",
+      "german": "Der Zug hält in 5 Minuten am Bahnhof.",
+      "zh": "火车5分钟后靠站。",
+      "sentenceDe": "Der Zug hält in 5 Minuten am Bahnhof.",
+      "sentenceZh": "火车5分钟后靠站。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p11",
+      "german": "eine Straße / den Fluss überqueren",
+      "zh": "过马路，过河",
+      "sentenceDe": "eine Straße / den Fluss überqueren",
+      "sentenceZh": "过马路，过河",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p12",
+      "german": "Oh je, sind Sie verletzt? Ist alles in Ordung?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Oh je, sind Sie verletzt? Ist alles in Ordung?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p13",
+      "german": "Alles ist in Ordnung.",
+      "zh": "一切正常。",
+      "sentenceDe": "Alles ist in Ordnung.",
+      "sentenceZh": "一切正常。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p14",
+      "german": "Ja, ja, das geht schon. Warum haben Sie denn nicht gebremst?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, ja, das geht schon. Warum haben Sie denn nicht gebremst?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p15",
+      "german": "bremsen",
+      "zh": "刹车",
+      "sentenceDe": "bremsen",
+      "sentenceZh": "刹车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p16",
+      "german": "jd hat gebremst",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jd hat gebremst",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p17",
+      "german": "Der Fahrer hat zu spät gebremst.",
+      "zh": "司机刹车踩太晚了！",
+      "sentenceDe": "Der Fahrer hat zu spät gebremst.",
+      "sentenceZh": "司机刹车踩太晚了！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p18",
+      "german": "Er kann das Auto nicht bremsen.",
+      "zh": "他刹不住车了。",
+      "sentenceDe": "Er kann das Auto nicht bremsen.",
+      "sentenceZh": "他刹不住车了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p19",
+      "german": "Mein Gott, ich bin ja so erschrocken … Hauptsache, Ihnen ist nichts passiert. Ich bin ja Gott sei Dank auch unverletzt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Gott, ich bin ja so erschrocken … Hauptsache, Ihnen ist nichts passiert. Ich bin ja Gott sei Dank auch unverletzt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p20",
+      "german": "Gott sei Dank.",
+      "zh": "感谢上帝，谢天谢地",
+      "sentenceDe": "Gott sei Dank.",
+      "sentenceZh": "感谢上帝，谢天谢地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p21",
+      "german": "erschrecken",
+      "zh": "> 不及物 对某事吃惊害怕；及物 - 主动吓唬某人",
+      "sentenceDe": "erschrecken",
+      "sentenceZh": "> 不及物 对某事吃惊害怕；及物 - 主动吓唬某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p22",
+      "german": "Ich erschrak über ihre Worte.",
+      "zh": "我被他们的话吓了一跳。",
+      "sentenceDe": "Ich erschrak über ihre Worte.",
+      "sentenceZh": "我被他们的话吓了一跳。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p23",
+      "german": "Erschrecke mich nicht!",
+      "zh": "别吓我好么！",
+      "sentenceDe": "Erschrecke mich nicht!",
+      "sentenceZh": "别吓我好么！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p24",
+      "german": "Dann ist es ja gut. Wir sollten jetzt mal das Warndreieck aufstellen und uns den Schaden ansehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dann ist es ja gut. Wir sollten jetzt mal das Warndreieck aufstellen und uns den Schaden ansehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p25",
+      "german": "Mein armes Auto! Der Kofferraum ist komplett verbeult! Und der Scheinwerfer rechts hinten ist auch hinüber …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein armes Auto! Der Kofferraum ist komplett verbeult! Und der Scheinwerfer rechts hinten ist auch hinüber …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p26",
+      "german": "verbeulen (及物动词)",
+      "zh": "使某物凹陷下去",
+      "sentenceDe": "verbeulen (及物动词)",
+      "sentenceZh": "使某物凹陷下去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p27",
+      "german": "Na, schauen Sie sich mal mein Auto an. Was glauben Sie, wie wütend mein Mann sein wird.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Na, schauen Sie sich mal mein Auto an. Was glauben Sie, wie wütend mein Mann sein wird.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p28",
+      "german": "werden",
+      "zh": "在这里做助动词，表示将来：werden + Infinitiv",
+      "sentenceDe": "werden",
+      "sentenceZh": "在这里做助动词，表示将来：werden + Infinitiv",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p29",
+      "german": "Er wird morgen bei mir zu Besuch kommen.",
+      "zh": "他明天将会过来拜访我。",
+      "sentenceDe": "Er wird morgen bei mir zu Besuch kommen.",
+      "sentenceZh": "他明天将会过来拜访我。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p30",
+      "german": "Er kommt morgen bei mir zu Besuch.",
+      "zh": "他明天将会过来拜访我。",
+      "sentenceDe": "Er kommt morgen bei mir zu Besuch.",
+      "sentenceZh": "他明天将会过来拜访我。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p31",
+      "german": "Aber Sie können doch bremsen, wenn ein anderes Auto vor Ihnen auf die Straße fährt. Sie müssen mir doch nicht hinten drauf fahren.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aber Sie können doch bremsen, wenn ein anderes Auto vor Ihnen auf die Straße fährt. Sie müssen mir doch nicht hinten drauf fahren.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p32",
+      "german": "drauf = darauf (auf die Straße)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "drauf = darauf (auf die Straße)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p33",
+      "german": "Also, hören Sie mal, junger Mann. Sie haben einen Fehler gemacht, weil Sie links abgebogen sind und Sie dabei die Vorfahrt nicht beachtet haben. Und jetzt sagen Sie, der Unfall ist passiert, weil ich nicht schnell genug gebremst habe? Also, wir rufen jetzt sofort die Polizei, dann werden wir schon sehen …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Also, hören Sie mal, junger Mann. Sie haben einen Fehler gemacht, weil Sie links abgebogen sind und Sie dabei die Vorfahrt nicht beachtet haben. Und jetzt sagen Sie, der Unfall ist passiert, weil ich nicht schnell genug gebremst habe? Also, wir rufen jetzt sofort die Polizei, dann werden wir schon sehen …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p34",
+      "german": "ab/biegen",
+      "zh": "拐弯",
+      "sentenceDe": "ab/biegen",
+      "sentenceZh": "拐弯",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p35",
+      "german": "(nach) links/rechts ab/biegen",
+      "zh": "向左/向右拐",
+      "sentenceDe": "(nach) links/rechts ab/biegen",
+      "sentenceZh": "向左/向右拐",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p36",
+      "german": "den Warnblinker einschalten",
+      "zh": "打开警告闪光灯。",
+      "sentenceDe": "den Warnblinker einschalten",
+      "sentenceZh": "打开警告闪光灯。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p37",
+      "german": "ein/schalten",
+      "zh": "打开",
+      "sentenceDe": "ein/schalten",
+      "sentenceZh": "打开",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p38",
+      "german": "Bei einem Unfall muss man zuerst den Warnblinker einschalten.",
+      "zh": "发生交通意外以后首先应该打开警告闪光灯。",
+      "sentenceDe": "Bei einem Unfall muss man zuerst den Warnblinker einschalten.",
+      "sentenceZh": "发生交通意外以后首先应该打开警告闪光灯。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p39",
+      "german": "auf/stellen",
+      "zh": "放置",
+      "sentenceDe": "auf/stellen",
+      "sentenceZh": "放置",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p40",
+      "german": "nach Verletzten sehen und erste Hilfe leisten",
+      "zh": "查看受伤者并进行急救。",
+      "sentenceDe": "nach Verletzten sehen und erste Hilfe leisten",
+      "sentenceZh": "查看受伤者并进行急救。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p41",
+      "german": "der/die Verletzte, -n",
+      "zh": "受伤者",
+      "sentenceDe": "der/die Verletzte, -n",
+      "sentenceZh": "受伤者",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p42",
+      "german": "Der Mann ist verletzt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Mann ist verletzt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p43",
+      "german": "Der Mann ist der Verletzte.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Mann ist der Verletzte.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p44",
+      "german": "Der Mann ist ein Verletzter.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Mann ist ein Verletzter.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p45",
+      "german": "Die Polizei hat einen Verletzten gefunden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Polizei hat einen Verletzten gefunden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p46",
+      "german": "den Schaden ansehen",
+      "zh": "查看损坏情况。",
+      "sentenceDe": "den Schaden ansehen",
+      "sentenceZh": "查看损坏情况。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p47",
+      "german": "Der Auto von Herrn Rivior hatte einen großen Schaden. Rivior",
+      "zh": "先生的车子损坏很严重。",
+      "sentenceDe": "Der Auto von Herrn Rivior hatte einen großen Schaden. Rivior",
+      "sentenceZh": "先生的车子损坏很严重。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p48",
+      "german": "eventuell zur Seite fahren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "eventuell zur Seite fahren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p49",
+      "german": "eventuell",
+      "zh": "可能发生的 (多作为形容词使用)",
+      "sentenceDe": "eventuell",
+      "sentenceZh": "可能发生的 (多作为形容词使用)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p50",
+      "german": "Bei eventuellen Schwierigkeiten werde ich dir helfen.",
+      "zh": "一旦发生困难，我会帮你的。",
+      "sentenceDe": "Bei eventuellen Schwierigkeiten werde ich dir helfen.",
+      "sentenceZh": "一旦发生困难，我会帮你的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p51",
+      "german": "mit der Familie telefonieren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mit der Familie telefonieren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p52",
+      "german": "mit jm telefonieren",
+      "zh": "跟某人打电话",
+      "sentenceDe": "mit jm telefonieren",
+      "sentenceZh": "跟某人打电话",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p53",
+      "german": "jn an/rufen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jn an/rufen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p54",
+      "german": "den Unfall der Versicherung melden",
+      "zh": "（笔记短语）",
+      "sentenceDe": "den Unfall der Versicherung melden",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p55",
+      "german": "melden",
+      "zh": "申报",
+      "sentenceDe": "melden",
+      "sentenceZh": "申报",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p56",
+      "german": "etwas jm/bei jm melden",
+      "zh": "向某人申报某事",
+      "sentenceDe": "etwas jm/bei jm melden",
+      "sentenceZh": "向某人申报某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-v12",
+      "german": "der Krankenwagen",
+      "zh": "救护车",
+      "sentenceDe": "der Krankenwagen",
+      "sentenceZh": "救护车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l20-3-p57",
+      "german": "Wozu schaltet man den Warnblinker ein?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wozu schaltet man den Warnblinker ein?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p58",
+      "german": "Man ruft die Polizei, damit sie den Unfall aufnimmt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man ruft die Polizei, damit sie den Unfall aufnimmt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p59",
+      "german": "Mann muss zur Seite fahren, damit der Krankenwagen vorbeifahren kann.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mann muss zur Seite fahren, damit der Krankenwagen vorbeifahren kann.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p60",
+      "german": "Wo zu schaltet man den Warnblinker ein?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo zu schaltet man den Warnblinker ein?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p61",
+      "german": "Damit die anderen Autofahrer aufpassen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Damit die anderen Autofahrer aufpassen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p62",
+      "german": "Man ruft die Polizei, damit sie den Unfall aufnimmt.",
+      "zh": "有人报了警，以便警察可以过来做笔录。",
+      "sentenceDe": "Man ruft die Polizei, damit sie den Unfall aufnimmt.",
+      "sentenceZh": "有人报了警，以便警察可以过来做笔录。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p63",
+      "german": "Man muss zur Seite fahren, damit der Krankenwagen vorbeifahren kann.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man muss zur Seite fahren, damit der Krankenwagen vorbeifahren kann.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l20-3-p64",
+      "german": "Ich habe die Klingel abgestellt, damit ich nicht gestört werde.",
+      "zh": "我把门铃关掉了，以便我不受干扰。",
+      "sentenceDe": "Ich habe die Klingel abgestellt, damit ich nicht gestört werde.",
+      "sentenceZh": "我把门铃关掉了，以便我不受干扰。",
+      "pos": "phrase"
+    }
+  ]
+}

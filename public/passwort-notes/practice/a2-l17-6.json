@@ -1,0 +1,646 @@
+{
+  "lessonId": "a2-l17-6",
+  "unitId": "pd-a2-l17-6",
+  "items": [
+    {
+      "id": "pd-a2-l17-6-v1",
+      "german": "der Galgen",
+      "zh": "绞刑架",
+      "sentenceDe": "der Galgen",
+      "sentenceZh": "绞刑架",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-6-v2",
+      "german": "der Prozess",
+      "zh": "诉讼，起诉",
+      "sentenceDe": "der Prozess",
+      "sentenceZh": "诉讼，起诉",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-6-v3",
+      "german": "die Lage",
+      "zh": "情况，状况",
+      "sentenceDe": "die Lage",
+      "sentenceZh": "情况，状况",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-6-v4",
+      "german": "das Verbot",
+      "zh": "禁令，禁止",
+      "sentenceDe": "das Verbot",
+      "sentenceZh": "禁令，禁止",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-6-v5",
+      "german": "der Nebel",
+      "zh": "迷雾，雾",
+      "sentenceDe": "der Nebel",
+      "sentenceZh": "迷雾，雾",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-6-v6",
+      "german": "der Fall",
+      "zh": "情况，事件",
+      "sentenceDe": "der Fall",
+      "sentenceZh": "情况，事件",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l17-6-p1",
+      "german": "Ja, natürlich, aber nachher kommt die Bedienung und zählt nach, wie viel Brezeln man gegessen hat.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, natürlich, aber nachher kommt die Bedienung und zählt nach, wie viel Brezeln man gegessen hat.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p2",
+      "german": "Er sollte die Fernsehgebüren für drei Monate nachzahlen.",
+      "zh": "他要补交三个月的收视费。",
+      "sentenceDe": "Er sollte die Fernsehgebüren für drei Monate nachzahlen.",
+      "sentenceZh": "他要补交三个月的收视费。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p3",
+      "german": "Es war einmal ein böser Bäcker in der Stadt Urach, der sollte für seine Untaten am Galgen sterben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Es war einmal ein böser Bäcker in der Stadt Urach, der sollte für seine Untaten am Galgen sterben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p4",
+      "german": "vor langer zeit",
+      "zh": "很久以前 = es war einmal …",
+      "sentenceDe": "vor langer zeit",
+      "sentenceZh": "很久以前 = es war einmal …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p5",
+      "german": "Der Verräter wurden zum Tode am Galgen verurteilt.",
+      "zh": "背叛者将被处绞刑。",
+      "sentenceDe": "Der Verräter wurden zum Tode am Galgen verurteilt.",
+      "sentenceZh": "背叛者将被处绞刑。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p6",
+      "german": "Aber beim Prozess hat der Gaf zum Bäcker gesagt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aber beim Prozess hat der Gaf zum Bäcker gesagt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p7",
+      "german": "beim Prozess",
+      "zh": "在诉讼的时候，在审判的时候",
+      "sentenceDe": "beim Prozess",
+      "sentenceZh": "在诉讼的时候，在审判的时候",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p8",
+      "german": "Ich dachte, du weißt nur über Flughunde und Skorpione Bescheid.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich dachte, du weißt nur über Flughunde und Skorpione Bescheid.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p9",
+      "german": "ich dachte",
+      "zh": "我本来以为，以前这么想",
+      "sentenceDe": "ich dachte",
+      "sentenceZh": "我本来以为，以前这么想",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p10",
+      "german": "Bescheid wissen = von etw. Kenntnis haben",
+      "zh": "对某方面知识储备比较多，受过比较好的教育",
+      "sentenceDe": "Bescheid wissen = von etw. Kenntnis haben",
+      "sentenceZh": "对某方面知识储备比较多，受过比较好的教育",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p11",
+      "german": "In der Literatur wusst er überraschend gut Bescheid.",
+      "zh": "在文学方面他的知识储备多到惊人。",
+      "sentenceDe": "In der Literatur wusst er überraschend gut Bescheid.",
+      "sentenceZh": "在文学方面他的知识储备多到惊人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p12",
+      "german": "Jetzt bestellen wir erst einmal etwas zu trinken. Patrick, Trollinger kennen Sie doch, oder? Das schwäbische Nationalgetränk?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jetzt bestellen wir erst einmal etwas zu trinken. Patrick, Trollinger kennen Sie doch, oder? Das schwäbische Nationalgetränk?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p13",
+      "german": "Nationalgetränk",
+      "zh": "全民饮料",
+      "sentenceDe": "Nationalgetränk",
+      "sentenceZh": "全民饮料",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p14",
+      "german": "national",
+      "zh": "民族的，国家的",
+      "sentenceDe": "national",
+      "sentenceZh": "民族的，国家的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p15",
+      "german": "das schwäbische Nationalgetränk",
+      "zh": "施瓦本地区的民族饮料",
+      "sentenceDe": "das schwäbische Nationalgetränk",
+      "sentenceZh": "施瓦本地区的民族饮料",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p16",
+      "german": "Ja, klar. Eine Besenwirtschaft funktioniert so",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, klar. Eine Besenwirtschaft funktioniert so",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p17",
+      "german": "funktionieren",
+      "zh": "起作用，运作",
+      "sentenceDe": "funktionieren",
+      "sentenceZh": "起作用，运作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p18",
+      "german": "etwas funktioniert so",
+      "zh": "介绍某物时用",
+      "sentenceDe": "etwas funktioniert so",
+      "sentenceZh": "介绍某物时用",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p19",
+      "german": "Früher waren sie was ganz Besonderes, das man am Karfreitag gegessen hat; heute kann man sie überall fertig vorbereitet kaufen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Früher waren sie was ganz Besonderes, das man am Karfreitag gegessen hat; heute kann man sie überall fertig vorbereitet kaufen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p20",
+      "german": "fertig vorbereitet",
+      "zh": "已经准备好了的",
+      "sentenceDe": "fertig vorbereitet",
+      "sentenceZh": "已经准备好了的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p21",
+      "german": "Natürlich stimmt das, hör nicht auf sie, Patrick.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Natürlich stimmt das, hör nicht auf sie, Patrick.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p22",
+      "german": "auf jn. hören",
+      "zh": "听某人的话",
+      "sentenceDe": "auf jn. hören",
+      "sentenceZh": "听某人的话",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p23",
+      "german": "auf jmds Rat hören",
+      "zh": "听某人的建议",
+      "sentenceDe": "auf jmds Rat hören",
+      "sentenceZh": "听某人的建议",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p24",
+      "german": "Hör auf seine Mutter.",
+      "zh": "听妈妈的话。",
+      "sentenceDe": "Hör auf seine Mutter.",
+      "sentenceZh": "听妈妈的话。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p25",
+      "german": "Übrigens glauben die meisten Leute, dass die Kehrwoche typisch schwäbisch ist, bloß weil irgend so ein Graf von Württemberg schon in einer uralten Stadtordnung geschrieben hat, dass jeder einmal in der Woche sauber machen soll.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Übrigens glauben die meisten Leute, dass die Kehrwoche typisch schwäbisch ist, bloß weil irgend so ein Graf von Württemberg schon in einer uralten Stadtordnung geschrieben hat, dass jeder einmal in der Woche sauber machen soll.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p26",
+      "german": "bloß (= nur)",
+      "zh": "副词，只是，仅仅",
+      "sentenceDe": "bloß (= nur)",
+      "sentenceZh": "副词，只是，仅仅",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p27",
+      "german": "Das macht er bloß, um dich zu ärgern.",
+      "zh": "他这么做，只是为了惹你生气。",
+      "sentenceDe": "Das macht er bloß, um dich zu ärgern.",
+      "sentenceZh": "他这么做，只是为了惹你生气。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p28",
+      "german": "Er hatte bloß Angst.",
+      "zh": "他只是生气了。",
+      "sentenceDe": "Er hatte bloß Angst.",
+      "sentenceZh": "他只是生气了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p29",
+      "german": "bloß weil …",
+      "zh": "只是因为 …",
+      "sentenceDe": "bloß weil …",
+      "sentenceZh": "只是因为 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p30",
+      "german": "irgend",
+      "zh": "副词，不确定的，经常和 so ein 或者 so etwas 连用，强调不确定性",
+      "sentenceDe": "irgend",
+      "sentenceZh": "副词，不确定的，经常和 so ein 或者 so etwas 连用，强调不确定性",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p31",
+      "german": "Sie hatte eine Erkältung oder irgend so was.",
+      "zh": "她好像感冒了或者类似的什么。",
+      "sentenceDe": "Sie hatte eine Erkältung oder irgend so was.",
+      "sentenceZh": "她好像感冒了或者类似的什么。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p32",
+      "german": "irgend + jemand/etwas",
+      "zh": "任何一个人或者随便什么东西",
+      "sentenceDe": "irgend + jemand/etwas",
+      "sentenceZh": "任何一个人或者随便什么东西",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p33",
+      "german": "Da hat irgend etwas nicht richtig funktioniert.",
+      "zh": "这里有什么东西运作不正常。",
+      "sentenceDe": "Da hat irgend etwas nicht richtig funktioniert.",
+      "sentenceZh": "这里有什么东西运作不正常。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p34",
+      "german": "in einer uralten Stadtordnung",
+      "zh": "（笔记短语）",
+      "sentenceDe": "in einer uralten Stadtordnung",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p35",
+      "german": "uralt = sehr alt",
+      "zh": "极老的，年迈的",
+      "sentenceDe": "uralt = sehr alt",
+      "sentenceZh": "极老的，年迈的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p36",
+      "german": "ur",
+      "zh": "是个很常见的前缀，加名词时多表示原始的，起始的；加形容词时多强调程度。",
+      "sentenceDe": "ur",
+      "sentenceZh": "是个很常见的前缀，加名词时多表示原始的，起始的；加形容词时多强调程度。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p37",
+      "german": "Bei uns in Irland ist sie noch nicht eingeführt worden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bei uns in Irland ist sie noch nicht eingeführt worden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p38",
+      "german": "sie = die Kehrwoche",
+      "zh": "（笔记短语）",
+      "sentenceDe": "sie = die Kehrwoche",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p39",
+      "german": "bei uns in Irland",
+      "zh": "在我们爱尔兰",
+      "sentenceDe": "bei uns in Irland",
+      "sentenceZh": "在我们爱尔兰",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p40",
+      "german": "bei uns in SH",
+      "zh": "在我们上海",
+      "sentenceDe": "bei uns in SH",
+      "sentenceZh": "在我们上海",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p41",
+      "german": "Jetzt bestellen wir aber endlich mal, ich sterbe vor Hunger!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jetzt bestellen wir aber endlich mal, ich sterbe vor Hunger!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p42",
+      "german": "vor Hunger sterben",
+      "zh": "因为饥饿而死",
+      "sentenceDe": "vor Hunger sterben",
+      "sentenceZh": "因为饥饿而死",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p43",
+      "german": "Vor Scham, Langeweile, Neugier sterben",
+      "zh": "羞愧死，丢死人了；无聊死了；好奇心害死人",
+      "sentenceDe": "Vor Scham, Langeweile, Neugier sterben",
+      "sentenceZh": "羞愧死，丢死人了；无聊死了；好奇心害死人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p44",
+      "german": "aber in Wirklichkeit hat mich immer nur eins interessiert: Die Literatur!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "aber in Wirklichkeit hat mich immer nur eins interessiert: Die Literatur!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p45",
+      "german": "in Wirklichkeit",
+      "zh": "事实上，实际上",
+      "sentenceDe": "in Wirklichkeit",
+      "sentenceZh": "事实上，实际上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p46",
+      "german": "tatsächlich, der Wirklichkeit entsprechend",
+      "zh": "同义词",
+      "sentenceDe": "tatsächlich, der Wirklichkeit entsprechend",
+      "sentenceZh": "同义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p47",
+      "german": "eins",
+      "zh": "不定代词，在句子中做 sich interessieren 的四格宾语。",
+      "sentenceDe": "eins",
+      "sentenceZh": "不定代词，在句子中做 sich interessieren 的四格宾语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p48",
+      "german": "Ist das ein Tisch (ein Buch, eine Lampe)?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ist das ein Tisch (ein Buch, eine Lampe)?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p49",
+      "german": "Ja, das ist einer (ein(e)s, eine).",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ja, das ist einer (ein(e)s, eine).",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p50",
+      "german": "Dichter sein oder nicht sein - das war die Frage, die ich mir in jenen Tagen wieder und wieder gestellt habe",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Dichter sein oder nicht sein - das war die Frage, die ich mir in jenen Tagen wieder und wieder gestellt habe",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p51",
+      "german": "wieder und wieder",
+      "zh": "一次又一次",
+      "sentenceDe": "wieder und wieder",
+      "sentenceZh": "一次又一次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p52",
+      "german": "denn Sie müssen sich meine unglückliche Lage vorstellen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "denn Sie müssen sich meine unglückliche Lage vorstellen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p53",
+      "german": "Die militärische Lage ist gespannt.",
+      "zh": "战事十分紧张。",
+      "sentenceDe": "Die militärische Lage ist gespannt.",
+      "sentenceZh": "战事十分紧张。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p54",
+      "german": "In Stuttgart hatte ich Schreibverbot!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In Stuttgart hatte ich Schreibverbot!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p55",
+      "german": "verbieten",
+      "zh": "动词",
+      "sentenceDe": "verbieten",
+      "sentenceZh": "动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p56",
+      "german": "Sollte ich also in der Stadt bleiben oder sollte ich fliehen und im Ausland mein Glück versuchen?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sollte ich also in der Stadt bleiben oder sollte ich fliehen und im Ausland mein Glück versuchen?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p57",
+      "german": "fliehen + irgendwohin",
+      "zh": "逃亡，逃离",
+      "sentenceDe": "fliehen + irgendwohin",
+      "sentenceZh": "逃亡，逃离",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p58",
+      "german": "flieht, ist geflohen",
+      "zh": "动词变位",
+      "sentenceDe": "flieht, ist geflohen",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p59",
+      "german": "nach Deutschland fliehen",
+      "zh": "逃到德国",
+      "sentenceDe": "nach Deutschland fliehen",
+      "sentenceZh": "逃到德国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p60",
+      "german": "mein Glück versuchen",
+      "zh": "试试运气，就是碰运气",
+      "sentenceDe": "mein Glück versuchen",
+      "sentenceZh": "试试运气，就是碰运气",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p61",
+      "german": "Wissen Sie, ich bin damals bei Nacht und Nebel aus Stuttgart geflohen, zuerst nach Mannheim, aber auch in Leipzig, Dresden und Weimar habe ich mich später aufgehalten.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wissen Sie, ich bin damals bei Nacht und Nebel aus Stuttgart geflohen, zuerst nach Mannheim, aber auch in Leipzig, Dresden und Weimar habe ich mich später aufgehalten.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p62",
+      "german": "bei Nacht und Nebel",
+      "zh": "悄悄地，通常指在夜里偷偷地做什么",
+      "sentenceDe": "bei Nacht und Nebel",
+      "sentenceZh": "悄悄地，通常指在夜里偷偷地做什么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p63",
+      "german": "Sie gingen bei Nacht und Nebel über die Grenze.",
+      "zh": "他们深夜悄悄地跑出了疆界。",
+      "sentenceDe": "Sie gingen bei Nacht und Nebel über die Grenze.",
+      "sentenceZh": "他们深夜悄悄地跑出了疆界。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p64",
+      "german": "sich aufhalten",
+      "zh": "表示停留在某处，待在某处",
+      "sentenceDe": "sich aufhalten",
+      "sentenceZh": "表示停留在某处，待在某处",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p65",
+      "german": "hält sich auf, hat sich aufgehalten",
+      "zh": "（笔记短语）",
+      "sentenceDe": "hält sich auf, hat sich aufgehalten",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p66",
+      "german": "Ich habe mich damals auch in Weimar aufgehalten.",
+      "zh": "我当时还在魏玛待过一段时间。",
+      "sentenceDe": "Ich habe mich damals auch in Weimar aufgehalten.",
+      "sentenceZh": "我当时还在魏玛待过一段时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p67",
+      "german": "In all den Wanderjahren konnte ich zwar endlich frei und ungehindert schreiben, aber leider war mein Traumberuf Dichter für mich auch immer mit Geldsorgen verbunden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "In all den Wanderjahren konnte ich zwar endlich frei und ungehindert schreiben, aber leider war mein Traumberuf Dichter für mich auch immer mit Geldsorgen verbunden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p68",
+      "german": "mit etw. (D) verbinden",
+      "zh": "和某事联系在一起",
+      "sentenceDe": "mit etw. (D) verbinden",
+      "sentenceZh": "和某事联系在一起",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p69",
+      "german": "Matthias’ absolute Begeisterung für Musik - das ist wie bei mir die Bücher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Matthias’ absolute Begeisterung für Musik - das ist wie bei mir die Bücher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p70",
+      "german": "bei mir",
+      "zh": "在这里的意思是：以我自身的情况出发，从我这边看，对我来说。",
+      "sentenceDe": "bei mir",
+      "sentenceZh": "在这里的意思是：以我自身的情况出发，从我这边看，对我来说。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p71",
+      "german": "… wie …",
+      "zh": "什么像什么一样",
+      "sentenceDe": "… wie …",
+      "sentenceZh": "什么像什么一样",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p72",
+      "german": "Matthias’ absolute Begeisterung für Musik ist wie bei mir die Begeisterung für die Bücher.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Matthias’ absolute Begeisterung für Musik ist wie bei mir die Begeisterung für die Bücher.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p73",
+      "german": "Für den Fall, dass Sie mal was von mir im Theater anschauen möchten",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Für den Fall, dass Sie mal was von mir im Theater anschauen möchten",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l17-6-p74",
+      "german": "für den Fall",
+      "zh": "为了一种情况",
+      "sentenceDe": "für den Fall",
+      "sentenceZh": "为了一种情况",
+      "pos": "phrase"
+    }
+  ]
+}

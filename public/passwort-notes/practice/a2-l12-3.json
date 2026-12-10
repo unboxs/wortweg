@@ -1,0 +1,374 @@
+{
+  "lessonId": "a2-l12-3",
+  "unitId": "pd-a2-l12-3",
+  "items": [
+    {
+      "id": "pd-a2-l12-3-v1",
+      "german": "das Schild",
+      "zh": "牌子",
+      "sentenceDe": "das Schild",
+      "sentenceZh": "牌子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-3-v2",
+      "german": "das Namenschild",
+      "zh": "名牌",
+      "sentenceDe": "das Namenschild",
+      "sentenceZh": "名牌",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-3-v3",
+      "german": "das Nummerschild",
+      "zh": "车牌",
+      "sentenceDe": "das Nummerschild",
+      "sentenceZh": "车牌",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-3-v4",
+      "german": "der Sektor",
+      "zh": "占领区",
+      "sentenceDe": "der Sektor",
+      "sentenceZh": "占领区",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-3-v5",
+      "german": "die Flucht",
+      "zh": "逃跑",
+      "sentenceDe": "die Flucht",
+      "sentenceZh": "逃跑",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-3-v6",
+      "german": "der Fluchtversuch",
+      "zh": "逃跑尝试",
+      "sentenceDe": "der Fluchtversuch",
+      "sentenceZh": "逃跑尝试",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l12-3-p1",
+      "german": "abholen",
+      "zh": "接 Warum holt er mich nicht ab? 他为什么没来接我呢？",
+      "sentenceDe": "abholen",
+      "sentenceZh": "接 Warum holt er mich nicht ab? 他为什么没来接我呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p2",
+      "german": "jemanden ab/holen",
+      "zh": "接某人",
+      "sentenceDe": "jemanden ab/holen",
+      "sentenceZh": "接某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p3",
+      "german": "etwas ab/holen",
+      "zh": "取某物",
+      "sentenceDe": "etwas ab/holen",
+      "sentenceZh": "取某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p4",
+      "german": "ein Paket von der Post abholen",
+      "zh": "取包裹",
+      "sentenceDe": "ein Paket von der Post abholen",
+      "sentenceZh": "取包裹",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p5",
+      "german": "ein Freund vom Bahnhof/Flughafen abholen",
+      "zh": "从火车站/飞机场接朋友",
+      "sentenceDe": "ein Freund vom Bahnhof/Flughafen abholen",
+      "sentenceZh": "从火车站/飞机场接朋友",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p6",
+      "german": "schwer",
+      "zh": "沉重的 Jetzt muss ich mit meinem schweren Gepäck in den Bus steigen. 现在我要带着很重的行李坐公车。",
+      "sentenceDe": "schwer",
+      "sentenceZh": "沉重的 Jetzt muss ich mit meinem schweren Gepäck in den Bus steigen. 现在我要带着很重的行李坐公车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p7",
+      "german": "steigen",
+      "zh": "+ 方向补足语 -> in den Bus (A.) steigen",
+      "sentenceDe": "steigen",
+      "sentenceZh": "+ 方向补足语 -> in den Bus (A.) steigen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p8",
+      "german": "vorbeikommen",
+      "zh": "经过，路过 Du kommst an allen wichtigen Gebäuden vorbei. 你要经过所有重要的建筑物。",
+      "sentenceDe": "vorbeikommen",
+      "sentenceZh": "经过，路过 Du kommst an allen wichtigen Gebäuden vorbei. 你要经过所有重要的建筑物。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p9",
+      "german": "bei jm. vorbeikommen",
+      "zh": "路过某人处",
+      "sentenceDe": "bei jm. vorbeikommen",
+      "sentenceZh": "路过某人处",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p10",
+      "german": "Komm doch abends bei uns vorbei.",
+      "zh": "晚上顺便来我们这儿一趟。",
+      "sentenceDe": "Komm doch abends bei uns vorbei.",
+      "sentenceZh": "晚上顺便来我们这儿一趟。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p11",
+      "german": "Ein Nummerschild in Shanghai kostet sehr viel.",
+      "zh": "上海的车牌非常昂贵。",
+      "sentenceDe": "Ein Nummerschild in Shanghai kostet sehr viel.",
+      "sentenceZh": "上海的车牌非常昂贵。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p12",
+      "german": "verlassen",
+      "zh": "离开，离去 Sie haben die Stadt 1938 verlassen. 他们1938年的时候离开了这座城市。",
+      "sentenceDe": "verlassen",
+      "sentenceZh": "离开，离去 Sie haben die Stadt 1938 verlassen. 他们1938年的时候离开了这座城市。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p13",
+      "german": "sich auf jemanden verlassen",
+      "zh": "相信某人",
+      "sentenceDe": "sich auf jemanden verlassen",
+      "sentenceZh": "相信某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p14",
+      "german": "Ich kann mich auf ihn verlassen.",
+      "zh": "我可以相信他。",
+      "sentenceDe": "Ich kann mich auf ihn verlassen.",
+      "sentenceZh": "我可以相信他。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p15",
+      "german": "bestehen aus",
+      "zh": "由...组成",
+      "sentenceDe": "bestehen aus",
+      "sentenceZh": "由...组成",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p16",
+      "german": "gar nicht",
+      "zh": "完全不，完全没有 Die Mauer gibt es doch gar nicht mehr. 柏林墙现在完全没有了。",
+      "sentenceDe": "gar nicht",
+      "sentenceZh": "完全不，完全没有 Die Mauer gibt es doch gar nicht mehr. 柏林墙现在完全没有了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p17",
+      "german": "Vielleicht ist es nicht sein erster Fluchtversuch gewesen.",
+      "zh": "可能这已经不是他的第一次逃跑尝试了。",
+      "sentenceDe": "Vielleicht ist es nicht sein erster Fluchtversuch gewesen.",
+      "sentenceZh": "可能这已经不是他的第一次逃跑尝试了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p18",
+      "german": "Wo? Wohin?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo? Wohin?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p19",
+      "german": "auf",
+      "zh": "在...的上面",
+      "sentenceDe": "auf",
+      "sentenceZh": "在...的上面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p20",
+      "german": "unter",
+      "zh": "在...下面",
+      "sentenceDe": "unter",
+      "sentenceZh": "在...下面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p21",
+      "german": "vor",
+      "zh": "在...前面",
+      "sentenceDe": "vor",
+      "sentenceZh": "在...前面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p22",
+      "german": "hinter",
+      "zh": "在...后面",
+      "sentenceDe": "hinter",
+      "sentenceZh": "在...后面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p23",
+      "german": "in",
+      "zh": "在...里面",
+      "sentenceDe": "in",
+      "sentenceZh": "在...里面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p24",
+      "german": "über",
+      "zh": "在...上面 (不接触)",
+      "sentenceDe": "über",
+      "sentenceZh": "在...上面 (不接触)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p25",
+      "german": "neben",
+      "zh": "在...旁边 (不接触)",
+      "sentenceDe": "neben",
+      "sentenceZh": "在...旁边 (不接触)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p26",
+      "german": "zwischen",
+      "zh": "在两者之间",
+      "sentenceDe": "zwischen",
+      "sentenceZh": "在两者之间",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p27",
+      "german": "an",
+      "zh": "在...旁边",
+      "sentenceDe": "an",
+      "sentenceZh": "在...旁边",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p28",
+      "german": "Wo",
+      "zh": "来提问，一般和动词 liegen, stehen, sitzen, sein, hängen 连用，表示静止的状态，介词 + 第三格 Dativ。",
+      "sentenceDe": "Wo",
+      "sentenceZh": "来提问，一般和动词 liegen, stehen, sitzen, sein, hängen 连用，表示静止的状态，介词 + 第三格 Dativ。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p29",
+      "german": "Ein Buch liegt auf dem Tisch. (m.)",
+      "zh": "桌子上有一本书。",
+      "sentenceDe": "Ein Buch liegt auf dem Tisch. (m.)",
+      "sentenceZh": "桌子上有一本书。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p30",
+      "german": "Ein Mann steht hinter dem Brandenburger Tor. (n.)",
+      "zh": "在勃兰登堡门的后面站着一个男人。",
+      "sentenceDe": "Ein Mann steht hinter dem Brandenburger Tor. (n.)",
+      "sentenceZh": "在勃兰登堡门的后面站着一个男人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p31",
+      "german": "Eine Flagge hängt an der Wand. (f.)",
+      "zh": "墙上挂着一面旗子。",
+      "sentenceDe": "Eine Flagge hängt an der Wand. (f.)",
+      "sentenceZh": "墙上挂着一面旗子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p32",
+      "german": "Ich sitze zwischen den Gepäckstücken. (Pl.)",
+      "zh": "我坐在行李之间。",
+      "sentenceDe": "Ich sitze zwischen den Gepäckstücken. (Pl.)",
+      "sentenceZh": "我坐在行李之间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p33",
+      "german": "Wohin",
+      "zh": "来提问，一般和动词 gehen, fahren, fliegen, stellen, hängen 连用，表示动态的过程，往哪里去，介词 + 第四格 Akkusativ。",
+      "sentenceDe": "Wohin",
+      "sentenceZh": "来提问，一般和动词 gehen, fahren, fliegen, stellen, hängen 连用，表示动态的过程，往哪里去，介词 + 第四格 Akkusativ。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p34",
+      "german": "Ich lege mein Buch auf den Tisch. (m.)",
+      "zh": "我把我的书放到桌上去。",
+      "sentenceDe": "Ich lege mein Buch auf den Tisch. (m.)",
+      "sentenceZh": "我把我的书放到桌上去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p35",
+      "german": "Ich stelle den Tisch in das Zimmer. (n.)",
+      "zh": "我把桌子放到房间去。",
+      "sentenceDe": "Ich stelle den Tisch in das Zimmer. (n.)",
+      "sentenceZh": "我把桌子放到房间去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p36",
+      "german": "Er hängt die Flagge an die Wand. (f.)",
+      "zh": "他将旗子挂到墙上。",
+      "sentenceDe": "Er hängt die Flagge an die Wand. (f.)",
+      "sentenceZh": "他将旗子挂到墙上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p37",
+      "german": "Sie stellt den Koffer zwischen die Gepäckstücken. (Pl.)",
+      "zh": "她将箱子放在行李之间。",
+      "sentenceDe": "Sie stellt den Koffer zwischen die Gepäckstücken. (Pl.)",
+      "sentenceZh": "她将箱子放在行李之间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p38",
+      "german": "hängen",
+      "zh": "既可以用第三格也可以用第四格",
+      "sentenceDe": "hängen",
+      "sentenceZh": "既可以用第三格也可以用第四格",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p39",
+      "german": "hängen（第三格）",
+      "zh": "挂着...",
+      "sentenceDe": "hängen（第三格）",
+      "sentenceZh": "挂着...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l12-3-p40",
+      "german": "hängen（第四格）",
+      "zh": "挂到...去",
+      "sentenceDe": "hängen（第四格）",
+      "sentenceZh": "挂到...去",
+      "pos": "phrase"
+    }
+  ]
+}

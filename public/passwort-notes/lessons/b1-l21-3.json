@@ -1,0 +1,775 @@
+{
+  "id": "b1-l21-3",
+  "level": "B1",
+  "lektion": 21,
+  "teil": 3,
+  "title": "Lektion 21-3 Zurück aus Berlin (2)",
+  "topic": "Zurück aus Berlin (2)",
+  "excerpt": "形容词比较级和最高级的变格",
+  "categories": [
+    "Passwort Deutsch",
+    "B1",
+    "Lektion 21"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch B1",
+    "Passwort Deutsch B1 Lektion 21"
+  ],
+  "date": "2014-09-30",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/b1/lektion%2021/2014/09/30/lektion-21-3.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "b1-l21-3-s01",
+      "order": 1,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s02",
+      "order": 2,
+      "heading": "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s03",
+      "order": 3,
+      "heading": "Komparativ von Adjektiven 形容词的比较级",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Komparativ von Adjektiven 形容词的比较级"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s04",
+      "order": 4,
+      "heading": "1. 一般比较级的构成：",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Komparativ von Adjektiven 形容词的比较级",
+        "1. 一般比较级的构成："
+      ],
+      "kind": "phrases",
+      "body_text": "Adj. + er\nMünchen ist interessanter als Berlin. 慕尼黑比柏林有趣。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Adj. + er"
+        },
+        {
+          "type": "paragraph",
+          "text": "München ist interessanter als Berlin. 慕尼黑比柏林有趣。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Adj. + er",
+          "kind": "phrase"
+        },
+        {
+          "de": "München ist interessanter als Berlin.",
+          "zh": "慕尼黑比柏林有趣。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s05",
+      "order": 5,
+      "heading": "2. 含有 a, o, u 元音的单音节形容词比较级的构成：",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Komparativ von Adjektiven 形容词的比较级",
+        "2. 含有 a, o, u 元音的单音节形容词比较级的构成："
+      ],
+      "kind": "phrases",
+      "body_text": "Adj. + 变音 + er\nDas Kulturangebot in München ist größer als in Berlin. 慕尼黑提供的文化活动要比柏林来的多。\ngroß -> größer",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Adj. + 变音 + er"
+        },
+        {
+          "type": "paragraph",
+          "text": "Das Kulturangebot in München ist größer als in Berlin. 慕尼黑提供的文化活动要比柏林来的多。"
+        },
+        {
+          "type": "paragraph",
+          "text": "groß -> größer"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Adj.",
+          "zh": "+ 变音 + er",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Kulturangebot in München ist größer als in Berlin.",
+          "zh": "慕尼黑提供的文化活动要比柏林来的多。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s06",
+      "order": 6,
+      "heading": "3. 倒数第二个字母是 e 的形容词比较级的构成：",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Komparativ von Adjektiven 形容词的比较级",
+        "3. 倒数第二个字母是 e 的形容词比较级的构成："
+      ],
+      "kind": "phrases",
+      "body_text": "teuer -> teuerer -> teurer\nhoch -> höcher -> höher\ndunkel -> dunkeler -> dunkler\nIn München ist alles teurer als in Berlin. 慕尼黑什么东西都要比柏林来的贵。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "teuer -> teuerer -> teurer"
+        },
+        {
+          "type": "paragraph",
+          "text": "hoch -> höcher -> höher"
+        },
+        {
+          "type": "paragraph",
+          "text": "dunkel -> dunkeler -> dunkler"
+        },
+        {
+          "type": "paragraph",
+          "text": "In München ist alles teurer als in Berlin. 慕尼黑什么东西都要比柏林来的贵。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "In München ist alles teurer als in Berlin.",
+          "zh": "慕尼黑什么东西都要比柏林来的贵。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s07",
+      "order": 7,
+      "heading": "4. 不规则变化形容词比较级的构成：",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Komparativ von Adjektiven 形容词的比较级",
+        "4. 不规则变化形容词比较级的构成："
+      ],
+      "kind": "grammar",
+      "body_text": "gut -> besser\ngern -> lieber\nviel / viel -> mehr\nDie Einkaufsmöglichkeiten in Berlin sind besser als in München. 在柏林购物机会要比在慕尼黑来的好。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "gut -> besser"
+        },
+        {
+          "type": "paragraph",
+          "text": "gern -> lieber"
+        },
+        {
+          "type": "paragraph",
+          "text": "viel / viel -> mehr"
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Einkaufsmöglichkeiten in Berlin sind besser als in München. 在柏林购物机会要比在慕尼黑来的好。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Die Einkaufsmöglichkeiten in Berlin sind besser als in München.",
+          "zh": "在柏林购物机会要比在慕尼黑来的好。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s08",
+      "order": 8,
+      "heading": "Die Adjektivdeklination bei Komparativ 形容词比较级的变格",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Die Adjektivdeklination bei Komparativ 形容词比较级的变格"
+      ],
+      "kind": "grammar",
+      "body_text": "- München ist interessanter als Berlin.\n- Das Kulturangebot in München ist größer als in Berlin.\n- In München ist alles teurer als in Berlin.\n- Die Einkaufsmöglichkeiten in Berlin sind besser als in München.\n小贴士：\n- 形容词的比较级做表语成分 (sein + Adj.)，词尾不用变化\n- 形容词的比较级做定语成分 (Adj. + Nomen)，词尾要变化\nMünchen ist eine interessantere Stadt als Berlin. 慕尼黑是一座比柏林更有趣的城市。\nMünchen hat ein größeres Kulturangebot als Berlin. 慕尼黑有比柏林更多的文化活动。\nIn München ist eine teurere Stadt als Berlin. 慕尼黑是一座比柏林更昂贵的城市。\nBerlin bietet bessere Einkaufsmöglichkeiten als München. 柏林提供比慕尼黑更好的购物机会。\nAber:\nIn München gibt es mehr Biergärten als in Berlin. 在慕尼黑有比在柏林更多的啤酒花园。\nIn München gibt es weniger Hochhäuser als in Berlin. 慕尼黑的高楼大厦没有柏林的多。\n小贴士：\n比较级 mehr 和 weniger 即使在作定语时，词尾也不需要变格。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "München ist interessanter als Berlin.",
+              "children": []
+            },
+            {
+              "text": "Das Kulturangebot in München ist größer als in Berlin.",
+              "children": []
+            },
+            {
+              "text": "In München ist alles teurer als in Berlin.",
+              "children": []
+            },
+            {
+              "text": "Die Einkaufsmöglichkeiten in Berlin sind besser als in München.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "小贴士："
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "形容词的比较级做表语成分 (sein + Adj.)，词尾不用变化",
+              "children": []
+            },
+            {
+              "text": "形容词的比较级做定语成分 (Adj. + Nomen)，词尾要变化",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "München ist eine interessantere Stadt als Berlin. 慕尼黑是一座比柏林更有趣的城市。"
+        },
+        {
+          "type": "paragraph",
+          "text": "München hat ein größeres Kulturangebot als Berlin. 慕尼黑有比柏林更多的文化活动。"
+        },
+        {
+          "type": "paragraph",
+          "text": "In München ist eine teurere Stadt als Berlin. 慕尼黑是一座比柏林更昂贵的城市。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Berlin bietet bessere Einkaufsmöglichkeiten als München. 柏林提供比慕尼黑更好的购物机会。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aber:"
+        },
+        {
+          "type": "paragraph",
+          "text": "In München gibt es mehr Biergärten als in Berlin. 在慕尼黑有比在柏林更多的啤酒花园。"
+        },
+        {
+          "type": "paragraph",
+          "text": "In München gibt es weniger Hochhäuser als in Berlin. 慕尼黑的高楼大厦没有柏林的多。"
+        },
+        {
+          "type": "paragraph",
+          "text": "小贴士："
+        },
+        {
+          "type": "paragraph",
+          "text": "比较级 mehr 和 weniger 即使在作定语时，词尾也不需要变格。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "München ist interessanter als Berlin.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Kulturangebot in München ist größer als in Berlin.",
+          "kind": "sentence"
+        },
+        {
+          "de": "In München ist alles teurer als in Berlin.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Einkaufsmöglichkeiten in Berlin sind besser als in München.",
+          "kind": "sentence"
+        },
+        {
+          "de": "München ist eine interessantere Stadt als Berlin.",
+          "zh": "慕尼黑是一座比柏林更有趣的城市。",
+          "kind": "sentence"
+        },
+        {
+          "de": "München hat ein größeres Kulturangebot als Berlin.",
+          "zh": "慕尼黑有比柏林更多的文化活动。",
+          "kind": "sentence"
+        },
+        {
+          "de": "In München ist eine teurere Stadt als Berlin.",
+          "zh": "慕尼黑是一座比柏林更昂贵的城市。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Berlin bietet bessere Einkaufsmöglichkeiten als München.",
+          "zh": "柏林提供比慕尼黑更好的购物机会。",
+          "kind": "sentence"
+        },
+        {
+          "de": "In München gibt es mehr Biergärten als in Berlin.",
+          "zh": "在慕尼黑有比在柏林更多的啤酒花园。",
+          "kind": "sentence"
+        },
+        {
+          "de": "In München gibt es weniger Hochhäuser als in Berlin.",
+          "zh": "慕尼黑的高楼大厦没有柏林的多。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s09",
+      "order": 9,
+      "heading": "Superlativ von Adjektiven 形容词的最高级",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Superlativ von Adjektiven 形容词的最高级"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s10",
+      "order": 10,
+      "heading": "1. 一般最高级的构成：",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Superlativ von Adjektiven 形容词的最高级",
+        "1. 一般最高级的构成："
+      ],
+      "kind": "mixed",
+      "body_text": "am Adj. + sten\n以 -t, -d, -s, -ß, -sch, -x, -z 结尾的形容词：\nam Adj. + esten\nDie Münchner trinken Bier am schnellsten. (做状语) 慕尼黑人喝啤酒喝的最快了。\nDas Bier in München ist am frischesten. (做表语) 慕尼黑的啤酒最新鲜了。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "am Adj. + sten"
+        },
+        {
+          "type": "paragraph",
+          "text": "以 -t, -d, -s, -ß, -sch, -x, -z 结尾的形容词："
+        },
+        {
+          "type": "paragraph",
+          "text": "am Adj. + esten"
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Münchner trinken Bier am schnellsten. (做状语) 慕尼黑人喝啤酒喝的最快了。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Das Bier in München ist am frischesten. (做表语) 慕尼黑的啤酒最新鲜了。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Die Münchner trinken Bier am schnellsten. (做状语)",
+          "zh": "慕尼黑人喝啤酒喝的最快了。",
+          "kind": "phrase"
+        },
+        {
+          "de": "Das Bier in München ist am frischesten. (做表语)",
+          "zh": "慕尼黑的啤酒最新鲜了。",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "am",
+          "pos": "adj"
+        },
+        {
+          "lemma": "am",
+          "pos": "adj"
+        }
+      ]
+    },
+    {
+      "id": "b1-l21-3-s11",
+      "order": 11,
+      "heading": "2. 含有 a, o, u 元音的单音节形容词最高级的构成：",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Superlativ von Adjektiven 形容词的最高级",
+        "2. 含有 a, o, u 元音的单音节形容词最高级的构成："
+      ],
+      "kind": "mixed",
+      "body_text": "am Adj. + 变音 + sten\nDie Mieten in München sind am höchsten. (做表语) 慕尼黑的房租最高了。\n小贴士：\nteuer, hoch, dunkel 最高级，不需要去掉倒数第二个字母。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "am Adj. + 变音 + sten"
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Mieten in München sind am höchsten. (做表语) 慕尼黑的房租最高了。"
+        },
+        {
+          "type": "paragraph",
+          "text": "小贴士："
+        },
+        {
+          "type": "paragraph",
+          "text": "teuer, hoch, dunkel 最高级，不需要去掉倒数第二个字母。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Die Mieten in München sind am höchsten. (做表语)",
+          "zh": "慕尼黑的房租最高了。",
+          "kind": "phrase"
+        },
+        {
+          "de": "teuer, hoch, dunkel",
+          "zh": "最高级，不需要去掉倒数第二个字母。",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "am",
+          "zh": "+ 变音 +",
+          "pos": "adj"
+        }
+      ]
+    },
+    {
+      "id": "b1-l21-3-s12",
+      "order": 12,
+      "heading": "3. 不规则变化形容词最高级的构成：",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Superlativ von Adjektiven 形容词的最高级",
+        "3. 不规则变化形容词最高级的构成："
+      ],
+      "kind": "grammar",
+      "body_text": "gut -> am besten\ngern -> am liebsten\nviele / viel -> am meisten\nnah -> am nächsten\nDie Einkaufsmöglichkeiten in Berlin sind am besten. 柏林的购物机会最棒了。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "gut -> am besten"
+        },
+        {
+          "type": "paragraph",
+          "text": "gern -> am liebsten"
+        },
+        {
+          "type": "paragraph",
+          "text": "viele / viel -> am meisten"
+        },
+        {
+          "type": "paragraph",
+          "text": "nah -> am nächsten"
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Einkaufsmöglichkeiten in Berlin sind am besten. 柏林的购物机会最棒了。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Die Einkaufsmöglichkeiten in Berlin sind am besten.",
+          "zh": "柏林的购物机会最棒了。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s13",
+      "order": 13,
+      "heading": "Die Adjektivdeklination bei Superlativ 形容词最高级的变格",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Die Adjektivdeklination bei Komparativ und Superlativ 形容词比较级和最高级的变格",
+        "Die Adjektivdeklination bei Superlativ 形容词最高级的变格"
+      ],
+      "kind": "grammar",
+      "body_text": "- Das Bier in München ist am frischesten.\n- Die Mieten in München sind am höchsten.\n- Die Einkaufsmöglichkeiten in Berlin sind am besten.\n小贴士：\n- 形容词最高级做表语或状语时，am 不能省略。\n- 形容词放在名词前做定语，不加 am，词尾变格。\nDas Bier in München ist das frischeste Bier in der Welt. 慕尼黑的啤酒是世界上最新鲜的啤酒。\nDie Mieten in München sind die höchsten Mieten. 慕尼黑的房租是最贵的。\nIn Berlin hat man die besten Einkaufsmöglichkeiten. 在柏林人们能拥有最好的购物机会。\n最高级要限定范围，名词前需要用定冠词 der, die, das 或者物主代词。\nDu bist mein bester Freund. 你是我最好的朋友。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "Das Bier in München ist am frischesten.",
+              "children": []
+            },
+            {
+              "text": "Die Mieten in München sind am höchsten.",
+              "children": []
+            },
+            {
+              "text": "Die Einkaufsmöglichkeiten in Berlin sind am besten.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "小贴士："
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "形容词最高级做表语或状语时，am 不能省略。",
+              "children": []
+            },
+            {
+              "text": "形容词放在名词前做定语，不加 am，词尾变格。",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Das Bier in München ist das frischeste Bier in der Welt. 慕尼黑的啤酒是世界上最新鲜的啤酒。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Mieten in München sind die höchsten Mieten. 慕尼黑的房租是最贵的。"
+        },
+        {
+          "type": "paragraph",
+          "text": "In Berlin hat man die besten Einkaufsmöglichkeiten. 在柏林人们能拥有最好的购物机会。"
+        },
+        {
+          "type": "paragraph",
+          "text": "最高级要限定范围，名词前需要用定冠词 der, die, das 或者物主代词。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Du bist mein bester Freund. 你是我最好的朋友。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Das Bier in München ist am frischesten.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Mieten in München sind am höchsten.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Einkaufsmöglichkeiten in Berlin sind am besten.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Bier in München ist das frischeste Bier in der Welt.",
+          "zh": "慕尼黑的啤酒是世界上最新鲜的啤酒。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Mieten in München sind die höchsten Mieten.",
+          "zh": "慕尼黑的房租是最贵的。",
+          "kind": "sentence"
+        },
+        {
+          "de": "In Berlin hat man die besten Einkaufsmöglichkeiten.",
+          "zh": "在柏林人们能拥有最好的购物机会。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Du bist mein bester Freund.",
+          "zh": "你是我最好的朋友。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "b1-l21-3-s14",
+      "order": 14,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "phrases",
+      "body_text": "1. Liebe Evelyn, liber Hans,\n[note] 由此句可以推测：Evelyn 是女生，Hans 是男生。\n[note] 小贴士：\n[note] liebe … / lieber 后面要加逗号，正文首字母 (名词除外) 小写。\n2. jetzt bin ich endlich wieder zu Hause in München, der schönsten Stadt Deutschlands! 我现在终于又回到慕尼黑家里了，又回到了德国最美丽的城市。\n[note] der schönsten Stadt Deutschlands 是 München 的同位语，为第三格。\n3. Das Deutsche Museum für die Geschichte der Technik ist eines der interessantesten Museen, das ich kenne, viel interessanter als euer Pergamon-Museum mit all den alten Steinen. 我们这里用于展示技术发展史的德意志博物馆是我了解的最有趣的博物馆之一，要比你们那里呈现那些古老石头的 Pergamon 博物馆要有趣的多了。\n[note] eines der interessantesten Museen 最有趣的博物馆之一",
+      "notes_zh": "由此句可以推测：Evelyn 是女生，Hans 是男生。\n小贴士：\nliebe … / lieber 后面要加逗号，正文首字母 (名词除外) 小写。\nder schönsten Stadt Deutschlands 是 München 的同位语，为第三格。\neines der interessantesten Museen 最有趣的博物馆之一",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Liebe Evelyn, liber Hans,"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "由此句可以推测：Evelyn 是女生，Hans 是男生。"
+            },
+            {
+              "type": "paragraph",
+              "text": "小贴士："
+            },
+            {
+              "type": "paragraph",
+              "text": "liebe … / lieber 后面要加逗号，正文首字母 (名词除外) 小写。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. jetzt bin ich endlich wieder zu Hause in München, der schönsten Stadt Deutschlands! 我现在终于又回到慕尼黑家里了，又回到了德国最美丽的城市。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "der schönsten Stadt Deutschlands 是 München 的同位语，为第三格。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Das Deutsche Museum für die Geschichte der Technik ist eines der interessantesten Museen, das ich kenne, viel interessanter als euer Pergamon-Museum mit all den alten Steinen. 我们这里用于展示技术发展史的德意志博物馆是我了解的最有趣的博物馆之一，要比你们那里呈现那些古老石头的 Pergamon 博物馆要有趣的多了。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "eines der interessantesten Museen 最有趣的博物馆之一"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Liebe Evelyn, liber Hans",
+          "kind": "phrase"
+        },
+        {
+          "de": "liebe … / lieber",
+          "zh": "后面要加逗号，正文首字母 (名词除外) 小写。",
+          "kind": "phrase"
+        },
+        {
+          "de": "jetzt bin ich endlich wieder zu Hause in München, der schönsten Stadt Deutschlands!",
+          "zh": "我现在终于又回到慕尼黑家里了，又回到了德国最美丽的城市。",
+          "kind": "sentence"
+        },
+        {
+          "de": "der schönsten Stadt Deutschlands",
+          "zh": "是 München 的同位语，为第三格。",
+          "kind": "phrase"
+        },
+        {
+          "de": "Das Deutsche Museum für die Geschichte der Technik ist eines der interessantesten Museen, das ich kenne, viel interessanter als euer Pergamon-Museum mit all den alten Steinen.",
+          "zh": "我们这里用于展示技术发展史的德意志博物馆是我了解的最有趣的博物馆之一，要比你们那里呈现那些古老石头的 Pergamon 博物馆要有趣的多了。",
+          "kind": "sentence"
+        },
+        {
+          "de": "eines der interessantesten Museen",
+          "zh": "最有趣的博物馆之一",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

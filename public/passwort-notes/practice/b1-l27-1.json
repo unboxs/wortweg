@@ -1,0 +1,604 @@
+{
+  "lessonId": "b1-l27-1",
+  "unitId": "pd-b1-l27-1",
+  "items": [
+    {
+      "id": "pd-b1-l27-1-v1",
+      "german": "die Attraktion",
+      "zh": "吸引，魅力",
+      "sentenceDe": "die Attraktion",
+      "sentenceZh": "吸引，魅力",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v2",
+      "german": "der Südwesten",
+      "zh": "西南部",
+      "sentenceDe": "der Südwesten",
+      "sentenceZh": "西南部",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v3",
+      "german": "der Obersee",
+      "zh": "(博登湖的) 上湖区",
+      "sentenceDe": "der Obersee",
+      "sentenceZh": "(博登湖的) 上湖区",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v4",
+      "german": "der Untersee",
+      "zh": "下湖区",
+      "sentenceDe": "der Untersee",
+      "sentenceZh": "下湖区",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v5",
+      "german": "der Obstgarten",
+      "zh": "果园",
+      "sentenceDe": "der Obstgarten",
+      "sentenceZh": "果园",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v6",
+      "german": "das Obst",
+      "zh": "水果，单数集合名词",
+      "sentenceDe": "das Obst",
+      "sentenceZh": "水果，单数集合名词",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v7",
+      "german": "der Weingarten",
+      "zh": "葡萄园",
+      "sentenceDe": "der Weingarten",
+      "sentenceZh": "葡萄园",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v8",
+      "german": "das Weltkulturerbe",
+      "zh": "世界文化遗产",
+      "sentenceDe": "das Weltkulturerbe",
+      "sentenceZh": "世界文化遗产",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v9",
+      "german": "die UNESCO",
+      "zh": "联合国教科文组织",
+      "sentenceDe": "die UNESCO",
+      "sentenceZh": "联合国教科文组织",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v10",
+      "german": "das Luftschiff",
+      "zh": "飞艇",
+      "sentenceDe": "das Luftschiff",
+      "sentenceZh": "飞艇",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v11",
+      "german": "echt",
+      "zh": "真正的",
+      "sentenceDe": "echt",
+      "sentenceZh": "真正的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l27-1-v12",
+      "german": "die Seilbahn",
+      "zh": "缆车",
+      "sentenceDe": "die Seilbahn",
+      "sentenceZh": "缆车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v13",
+      "german": "das Spektakel",
+      "zh": "轰动事件",
+      "sentenceDe": "das Spektakel",
+      "sentenceZh": "轰动事件",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v14",
+      "german": "geboten",
+      "zh": "应有的，适当的",
+      "sentenceDe": "geboten",
+      "sentenceZh": "应有的，适当的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-b1-l27-1-v15",
+      "german": "das Fischerdorf",
+      "zh": "渔村",
+      "sentenceDe": "das Fischerdorf",
+      "sentenceZh": "渔村",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v16",
+      "german": "der Wald",
+      "zh": "森林",
+      "sentenceDe": "der Wald",
+      "sentenceZh": "森林",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v17",
+      "german": "der Hang",
+      "zh": "坡；斜面",
+      "sentenceDe": "der Hang",
+      "sentenceZh": "坡；斜面",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v18",
+      "german": "die Macht",
+      "zh": "权利",
+      "sentenceDe": "die Macht",
+      "sentenceZh": "权利",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-v19",
+      "german": "Meinungen austauschen",
+      "zh": "交流观点",
+      "sentenceDe": "Meinungen austauschen",
+      "sentenceZh": "交流观点"
+    },
+    {
+      "id": "pd-b1-l27-1-v20",
+      "german": "Studenten austauschen",
+      "zh": "交换学生",
+      "sentenceDe": "Studenten austauschen",
+      "sentenceZh": "交换学生"
+    },
+    {
+      "id": "pd-b1-l27-1-p1",
+      "german": "touristisch",
+      "zh": "游客的，旅游的",
+      "sentenceDe": "touristisch",
+      "sentenceZh": "游客的，旅游的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p2",
+      "german": "schmal",
+      "zh": "狭长的，狭窄的 Konstanz liegt an der schmalen Verbindung zwischen Obersee und Untersee, den beiden Teilen des Bodensees. 康斯坦茨这座城市正好位于博登湖两个部分中间狭长的衔接处，这两个部分分别叫做上湖区和下湖区。",
+      "sentenceDe": "schmal",
+      "sentenceZh": "狭长的，狭窄的 Konstanz liegt an der schmalen Verbindung zwischen Obersee und Untersee, den beiden Teilen des Bodensees. 康斯坦茨这座城市正好位于博登湖两个部分中间狭长的衔接处，这两个部分分别叫做上湖区和下湖区。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p3",
+      "german": "gelegen sein",
+      "zh": "坐落在 … 的 Konstanz ist so gelegen, dass es einen idealen Ausgangspunkt für Ausflüge bildet. 康斯坦茨所在的地理位置，使其成为出行游玩一个完美的出发点。",
+      "sentenceDe": "gelegen sein",
+      "sentenceZh": "坐落在 … 的 Konstanz ist so gelegen, dass es einen idealen Ausgangspunkt für Ausflüge bildet. 康斯坦茨所在的地理位置，使其成为出行游玩一个完美的出发点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p4",
+      "german": "Mein Haus ist zentral gelegen.",
+      "zh": "我的房子位于市中心。",
+      "sentenceDe": "Mein Haus ist zentral gelegen.",
+      "sentenceZh": "我的房子位于市中心。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p5",
+      "german": "Mein Haus ist ruhig gelegen.",
+      "zh": "我的房子地处幽静地段。",
+      "sentenceDe": "Mein Haus ist ruhig gelegen.",
+      "sentenceZh": "我的房子地处幽静地段。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p6",
+      "german": "ideal",
+      "zh": "理想的",
+      "sentenceDe": "ideal",
+      "sentenceZh": "理想的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p7",
+      "german": "Ausgangspunkt",
+      "zh": "出发点",
+      "sentenceDe": "Ausgangspunkt",
+      "sentenceZh": "出发点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p8",
+      "german": "… so, dass …",
+      "zh": "因此，所以 ...",
+      "sentenceDe": "… so, dass …",
+      "sentenceZh": "因此，所以 ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p9",
+      "german": "schön",
+      "zh": "和 herrlich 同义词，使用同义词可使得语言更加丰富。",
+      "sentenceDe": "schön",
+      "sentenceZh": "和 herrlich 同义词，使用同义词可使得语言更加丰富。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p10",
+      "german": "Erbe",
+      "zh": "遗产，来自动词 erben 继承。",
+      "sentenceDe": "Erbe",
+      "sentenceZh": "遗产，来自动词 erben 继承。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p11",
+      "german": "gehören zu",
+      "zh": "属于 ...，是 … 的一部分。",
+      "sentenceDe": "gehören zu",
+      "sentenceZh": "属于 ...，是 … 的一部分。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p12",
+      "german": "sanft",
+      "zh": "柔和的，平缓的 Die Farbe ist sanft.",
+      "sentenceDe": "sanft",
+      "sentenceZh": "柔和的，平缓的 Die Farbe ist sanft.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p13",
+      "german": "eine sanfte Farbe",
+      "zh": "柔和的颜色",
+      "sentenceDe": "eine sanfte Farbe",
+      "sentenceZh": "柔和的颜色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p14",
+      "german": "sanfte Blicke",
+      "zh": "温柔的目光。",
+      "sentenceDe": "sanfte Blicke",
+      "sentenceZh": "温柔的目光。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p15",
+      "german": "einzigartig",
+      "zh": "唯一的，无与伦比的 Einzigartig ist das \"schwäbische Venedig”. 施瓦本地区的威尼斯真的是无与伦比，独一无二的。",
+      "sentenceDe": "einzigartig",
+      "sentenceZh": "唯一的，无与伦比的 Einzigartig ist das \"schwäbische Venedig”. 施瓦本地区的威尼斯真的是无与伦比，独一无二的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p16",
+      "german": "Einzigartige Schönheit",
+      "zh": "无与伦比的美丽",
+      "sentenceDe": "Einzigartige Schönheit",
+      "sentenceZh": "无与伦比的美丽",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p17",
+      "german": "schneebedeckt",
+      "zh": "白雪覆盖的 Die Gipfel der Alpen sind schneebedeckt. 阿尔卑斯山山脉的山顶都覆盖着皑皑的白雪。",
+      "sentenceDe": "schneebedeckt",
+      "sentenceZh": "白雪覆盖的 Die Gipfel der Alpen sind schneebedeckt. 阿尔卑斯山山脉的山顶都覆盖着皑皑的白雪。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p18",
+      "german": "bedeckt ...",
+      "zh": "覆盖的，bedeckt von Schnee 被白雪覆盖的",
+      "sentenceDe": "bedeckt ...",
+      "sentenceZh": "覆盖的，bedeckt von Schnee 被白雪覆盖的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p19",
+      "german": "südöstlich",
+      "zh": "东南的，东南方的",
+      "sentenceDe": "südöstlich",
+      "sentenceZh": "东南的，东南方的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p20",
+      "german": "östlich",
+      "zh": "东面的",
+      "sentenceDe": "östlich",
+      "sentenceZh": "东面的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p21",
+      "german": "westlich",
+      "zh": "西面的",
+      "sentenceDe": "westlich",
+      "sentenceZh": "西面的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p22",
+      "german": "südlich",
+      "zh": "南面的",
+      "sentenceDe": "südlich",
+      "sentenceZh": "南面的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p23",
+      "german": "nördlich",
+      "zh": "北面的",
+      "sentenceDe": "nördlich",
+      "sentenceZh": "北面的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p24",
+      "german": "landschaftlich",
+      "zh": "风景的，地区的",
+      "sentenceDe": "landschaftlich",
+      "sentenceZh": "风景的，地区的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p25",
+      "german": "falsch",
+      "zh": "假的",
+      "sentenceDe": "falsch",
+      "sentenceZh": "假的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p26",
+      "german": "das echte Geld",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das echte Geld",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p27",
+      "german": "das falsche Geld",
+      "zh": "假钞",
+      "sentenceDe": "das falsche Geld",
+      "sentenceZh": "假钞",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p28",
+      "german": "mit der Seilbahn fahren",
+      "zh": "坐缆车",
+      "sentenceDe": "mit der Seilbahn fahren",
+      "sentenceZh": "坐缆车",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p29",
+      "german": "spektakulär",
+      "zh": "惊人的，轰动的 Wenn man mit der Seilbahn auf den Bregenzer Hausberg fährt, hat man einen spektakulären Blick über den See. 如果我们乘坐缆车登上 Bregenz 的山的话，就会看到惊艳的湖景。",
+      "sentenceDe": "spektakulär",
+      "sentenceZh": "惊人的，轰动的 Wenn man mit der Seilbahn auf den Bregenzer Hausberg fährt, hat man einen spektakulären Blick über den See. 如果我们乘坐缆车登上 Bregenz 的山的话，就会看到惊艳的湖景。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p30",
+      "german": "auf/führen",
+      "zh": "上演，演出 Jeden Sommer werden Opern und Theaterstücke aufgeführt. 每年夏天都有歌剧和各种戏剧上演。",
+      "sentenceDe": "auf/führen",
+      "sentenceZh": "上演，演出 Jeden Sommer werden Opern und Theaterstücke aufgeführt. 每年夏天都有歌剧和各种戏剧上演。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p31",
+      "german": "hinunter/fahren",
+      "zh": "向下 (游) 行驶 Man kann das Ufer von Stein bis Rorschach hinunterfahren und zahllose kleine Dörfer sehen. 我们可以沿着河岸从 Stein 向 Rorschach 下游驶去，沿岸可以看到无数小村庄。",
+      "sentenceDe": "hinunter/fahren",
+      "sentenceZh": "向下 (游) 行驶 Man kann das Ufer von Stein bis Rorschach hinunterfahren und zahllose kleine Dörfer sehen. 我们可以沿着河岸从 Stein 向 Rorschach 下游驶去，沿岸可以看到无数小村庄。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p32",
+      "german": "zahllos",
+      "zh": "无数的，非常多的",
+      "sentenceDe": "zahllos",
+      "sentenceZh": "无数的，非常多的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p33",
+      "german": "Es handelt sich um … = Es geht dabei um …",
+      "zh": "主题是 …",
+      "sentenceDe": "Es handelt sich um … = Es geht dabei um …",
+      "sentenceZh": "主题是 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p34",
+      "german": "bewaldet",
+      "zh": "被森林覆盖的 Die Ufer des Sees sind teilweise bewaldet. An den Hängen wachsen Bäume. 部分湖边被森林覆盖，在山坡上，长满了树木。",
+      "sentenceDe": "bewaldet",
+      "sentenceZh": "被森林覆盖的 Die Ufer des Sees sind teilweise bewaldet. An den Hängen wachsen Bäume. 部分湖边被森林覆盖，在山坡上，长满了树木。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p35",
+      "german": "hier und dort",
+      "zh": "到处 Hier und dort stehen prächtige Schlösser und Klöster. 到处都建造者雄伟的宫殿和寺庙。",
+      "sentenceDe": "hier und dort",
+      "sentenceZh": "到处 Hier und dort stehen prächtige Schlösser und Klöster. 到处都建造者雄伟的宫殿和寺庙。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p36",
+      "german": "mächtig",
+      "zh": "宏伟的",
+      "sentenceDe": "mächtig",
+      "sentenceZh": "宏伟的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p37",
+      "german": "versäumen",
+      "zh": "耽误，错过 Einen Ausflug zum mächtigen Säntis sollte man nicht versäumen. 宏伟的 Säntis 山可一定要去玩一下。",
+      "sentenceDe": "versäumen",
+      "sentenceZh": "耽误，错过 Einen Ausflug zum mächtigen Säntis sollte man nicht versäumen. 宏伟的 Säntis 山可一定要去玩一下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p38",
+      "german": "Ich habe den Zug versäumt.",
+      "zh": "我错过了这辆火车。",
+      "sentenceDe": "Ich habe den Zug versäumt.",
+      "sentenceZh": "我错过了这辆火车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p39",
+      "german": "Ich habe meinen Zug verpasst.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe meinen Zug verpasst.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p40",
+      "german": "aus/tauschen",
+      "zh": "交流，交换 Tauschen Sie mit Ihren Partnern Informationen aus. 和您的小伙伴们交流一下信息吧。",
+      "sentenceDe": "aus/tauschen",
+      "sentenceZh": "交流，交换 Tauschen Sie mit Ihren Partnern Informationen aus. 和您的小伙伴们交流一下信息吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p41",
+      "german": "tauschen",
+      "zh": "交换，换",
+      "sentenceDe": "tauschen",
+      "sentenceZh": "交换，换",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-v21",
+      "german": "die Kombination",
+      "zh": "的组合",
+      "sentenceDe": "die Kombination",
+      "sentenceZh": "的组合",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l27-1-p42",
+      "german": "Die Universitätsstadt Konstanz ist sicher eine der bekanntesten touristischen Attraktionen im Südwesten Deutschlands.",
+      "zh": "毫无疑问，大学城市康斯坦茨市是德国西南部最著名的旅游城市之一。",
+      "sentenceDe": "Die Universitätsstadt Konstanz ist sicher eine der bekanntesten touristischen Attraktionen im Südwesten Deutschlands.",
+      "sentenceZh": "毫无疑问，大学城市康斯坦茨市是德国西南部最著名的旅游城市之一。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p43",
+      "german": "eine",
+      "zh": "＋ 二格 可替换成 gehören zu …",
+      "sentenceDe": "eine",
+      "sentenceZh": "＋ 二格 可替换成 gehören zu …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p44",
+      "german": "Die Universitätsstadt Konstanz gehört sicher zu den bekanntesten touristischen Attraktionen im Südwesten Deutschlands.",
+      "zh": "因为它的地理位置位于上湖区和下湖区中间狭长的连接处，所以康斯坦茨成为去风景秀丽的周边地区郊游远足的完美出发点。",
+      "sentenceDe": "Die Universitätsstadt Konstanz gehört sicher zu den bekanntesten touristischen Attraktionen im Südwesten Deutschlands.",
+      "sentenceZh": "因为它的地理位置位于上湖区和下湖区中间狭长的连接处，所以康斯坦茨成为去风景秀丽的周边地区郊游远足的完美出发点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p45",
+      "german": "in die herrliche Umgebung",
+      "zh": "后置，修饰前面名词 Ausflüge",
+      "sentenceDe": "in die herrliche Umgebung",
+      "sentenceZh": "后置，修饰前面名词 Ausflüge",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p46",
+      "german": "Die Südseite des Bodensees teilen sich die Schweizer Kantone Thurgau und Sankt Gallen.",
+      "zh": "博登湖的南面，是由瑞士的两个州 Thurgau 和 Sankt Gallen 来共同管理的。",
+      "sentenceDe": "Die Südseite des Bodensees teilen sich die Schweizer Kantone Thurgau und Sankt Gallen.",
+      "sentenceZh": "博登湖的南面，是由瑞士的两个州 Thurgau 和 Sankt Gallen 来共同管理的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p47",
+      "german": "sich",
+      "zh": "三格反身",
+      "sentenceDe": "sich",
+      "sentenceZh": "三格反身",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p48",
+      "german": "Wir teilen uns die Miete.",
+      "zh": "我们共同分摊房租。",
+      "sentenceDe": "Wir teilen uns die Miete.",
+      "sentenceZh": "我们共同分摊房租。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p49",
+      "german": "Dennoch lohnt sich ein Besuch, denn hier befindet sich eines der wichtigsten Klöster Europas.",
+      "zh": "即使 (Sankt Gallen 不在博登湖畔)，但这座城市还是值得一看的，因为欧洲最重要 的寺庙之一就位于此地。",
+      "sentenceDe": "Dennoch lohnt sich ein Besuch, denn hier befindet sich eines der wichtigsten Klöster Europas.",
+      "sentenceZh": "即使 (Sankt Gallen 不在博登湖畔)，但这座城市还是值得一看的，因为欧洲最重要 的寺庙之一就位于此地。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p50",
+      "german": "ein Besuch lohnt sich",
+      "zh": "值得一看的，值得参观的",
+      "sentenceDe": "ein Besuch lohnt sich",
+      "sentenceZh": "值得一看的，值得参观的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p51",
+      "german": "etwas befindet sich",
+      "zh": "位于",
+      "sentenceDe": "etwas befindet sich",
+      "sentenceZh": "位于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p52",
+      "german": "Für das österreichische Seeufer ist die Kombination aus Bergen und Wassern charakteristisch.",
+      "zh": "奥地利境内的博登湖岸，其特色就在于山与水的组合。",
+      "sentenceDe": "Für das österreichische Seeufer ist die Kombination aus Bergen und Wassern charakteristisch.",
+      "sentenceZh": "奥地利境内的博登湖岸，其特色就在于山与水的组合。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p53",
+      "german": "Beeindruckend sind hier auch die Berge.",
+      "zh": "这里令人深刻的还有群山。",
+      "sentenceDe": "Beeindruckend sind hier auch die Berge.",
+      "sentenceZh": "这里令人深刻的还有群山。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l27-1-p54",
+      "german": "beeindruckend",
+      "zh": "令人印象深刻的，来自动词 beeindrucken",
+      "sentenceDe": "beeindruckend",
+      "sentenceZh": "令人印象深刻的，来自动词 beeindrucken",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "lessonId": "a2-l19-3",
+  "unitId": "pd-a2-l19-3",
+  "items": [
+    {
+      "id": "pd-a2-l19-3-p1",
+      "german": "baden",
+      "zh": "游泳 Badest du gern im Meer? 你喜欢在海里游泳么？",
+      "sentenceDe": "baden",
+      "sentenceZh": "游泳 Badest du gern im Meer? 你喜欢在海里游泳么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p2",
+      "german": "badet, hat gebadet",
+      "zh": "动词变位",
+      "sentenceDe": "badet, hat gebadet",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p3",
+      "german": "baden",
+      "zh": "洗澡",
+      "sentenceDe": "baden",
+      "sentenceZh": "洗澡",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p4",
+      "german": "Ich bade mich jeden Abend.",
+      "zh": "我每天晚上都洗澡。",
+      "sentenceDe": "Ich bade mich jeden Abend.",
+      "sentenceZh": "我每天晚上都洗澡。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p5",
+      "german": "baden gehen",
+      "zh": "某事失败了",
+      "sentenceDe": "baden gehen",
+      "sentenceZh": "某事失败了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p6",
+      "german": "frieren",
+      "zh": "感到寒冷 An der Nordsee friere ich oft, weil es so windig ist. 在北海边我经常会觉得冷，因为总是刮着风。",
+      "sentenceDe": "frieren",
+      "sentenceZh": "感到寒冷 An der Nordsee friere ich oft, weil es so windig ist. 在北海边我经常会觉得冷，因为总是刮着风。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p7",
+      "german": "friert, hat gefroren",
+      "zh": "动词变位",
+      "sentenceDe": "friert, hat gefroren",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p8",
+      "german": "Es friert mich.",
+      "zh": "我很冷。",
+      "sentenceDe": "Es friert mich.",
+      "sentenceZh": "我很冷。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p9",
+      "german": "barfuß",
+      "zh": "赤脚，光着脚 Sie liebt es, barfuß am Strand entlang zu gehen. 她喜欢光着脚沿着浅谈走。",
+      "sentenceDe": "barfuß",
+      "sentenceZh": "赤脚，光着脚 Sie liebt es, barfuß am Strand entlang zu gehen. 她喜欢光着脚沿着浅谈走。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p10",
+      "german": "entlang",
+      "zh": "这里做副词，沿着，顺着",
+      "sentenceDe": "entlang",
+      "sentenceZh": "这里做副词，沿着，顺着",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p11",
+      "german": "einen Weg am Ufer entlang",
+      "zh": "一条沿着海岸的路",
+      "sentenceDe": "einen Weg am Ufer entlang",
+      "sentenceZh": "一条沿着海岸的路",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p12",
+      "german": "surfen",
+      "zh": "冲浪 Viele junge Leute surfen, wenn sie am Meer sind. 很多人一来到海边就会冲浪。",
+      "sentenceDe": "surfen",
+      "sentenceZh": "冲浪 Viele junge Leute surfen, wenn sie am Meer sind. 很多人一来到海边就会冲浪。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p13",
+      "german": "im Internet surfen",
+      "zh": "上网冲浪",
+      "sentenceDe": "im Internet surfen",
+      "sentenceZh": "上网冲浪",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p14",
+      "german": "nass",
+      "zh": "湿的 Nach dem Regen war der Sand nass. 雨后的沙子很湿。",
+      "sentenceDe": "nass",
+      "sentenceZh": "湿的 Nach dem Regen war der Sand nass. 雨后的沙子很湿。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p15",
+      "german": "ein nasser Sommer",
+      "zh": "潮湿的夏天",
+      "sentenceDe": "ein nasser Sommer",
+      "sentenceZh": "潮湿的夏天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p16",
+      "german": "nasses Wetter",
+      "zh": "潮湿的天气",
+      "sentenceDe": "nasses Wetter",
+      "sentenceZh": "潮湿的天气",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p17",
+      "german": "glänzend",
+      "zh": "发光的 Er schaut auf das glänzende Wasser. 他看着发光的水面。",
+      "sentenceDe": "glänzend",
+      "sentenceZh": "发光的 Er schaut auf das glänzende Wasser. 他看着发光的水面。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p18",
+      "german": "eine glänzende Zukunft",
+      "zh": "美好的未来",
+      "sentenceDe": "eine glänzende Zukunft",
+      "sentenceZh": "美好的未来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-v1",
+      "german": "die Antwort",
+      "zh": "答案 -> 动词",
+      "sentenceDe": "die Antwort",
+      "sentenceZh": "答案 -> 动词",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-3-v2",
+      "german": "die Sicht",
+      "zh": "挡住视线 (unsichtbar: 不可见的)",
+      "sentenceDe": "die Sicht",
+      "sentenceZh": "挡住视线 (unsichtbar: 不可见的)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-3-v3",
+      "german": "die Richtung",
+      "zh": "迷失方向",
+      "sentenceDe": "die Richtung",
+      "sentenceZh": "迷失方向",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-3-v4",
+      "german": "die Bananenschale",
+      "zh": "香蕉皮",
+      "sentenceDe": "die Bananenschale",
+      "sentenceZh": "香蕉皮",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-3-p19",
+      "german": "Während das Meer sich bei Ebbe zurückzieht",
+      "zh": "当海水退回去的时候",
+      "sentenceDe": "Während das Meer sich bei Ebbe zurückzieht",
+      "sentenceZh": "当海水退回去的时候",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p20",
+      "german": "sich zurück/ziehen",
+      "zh": "退回，退下去",
+      "sentenceDe": "sich zurück/ziehen",
+      "sentenceZh": "退回，退下去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p21",
+      "german": "Während man durch das Watt geht",
+      "zh": "当人们走在浅谈的时候",
+      "sentenceDe": "Während man durch das Watt geht",
+      "sentenceZh": "当人们走在浅谈的时候",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p22",
+      "german": "durch das Watt",
+      "zh": "从起点到终点穿过浅滩",
+      "sentenceDe": "durch das Watt",
+      "sentenceZh": "从起点到终点穿过浅滩",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p23",
+      "german": "Auf die Frage “Was ist Watt” gibt es eine einfache Antwort: Es ist Meeresboden, der bei Ebbe trocken fällt und bei Flut vom Wasser überspült wird. Das geschieht zweimal in 24 Stunden.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Auf die Frage “Was ist Watt” gibt es eine einfache Antwort: Es ist Meeresboden, der bei Ebbe trocken fällt und bei Flut vom Wasser überspült wird. Das geschieht zweimal in 24 Stunden.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p24",
+      "german": "eine Antwort auf die Frage …",
+      "zh": "关于某问题的答案",
+      "sentenceDe": "eine Antwort auf die Frage …",
+      "sentenceZh": "关于某问题的答案",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p25",
+      "german": "auf etwas (A) antworten",
+      "zh": "回答某一个问题",
+      "sentenceDe": "auf etwas (A) antworten",
+      "sentenceZh": "回答某一个问题",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p26",
+      "german": "mit etwas (D) antworten",
+      "zh": "用什么来回答",
+      "sentenceDe": "mit etwas (D) antworten",
+      "sentenceZh": "用什么来回答",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p27",
+      "german": "Auf dei Frage XXX gibt es eine einfache/kurze Antwort.",
+      "zh": "关于某某问题有一个简单的或者简短的答案。",
+      "sentenceDe": "Auf dei Frage XXX gibt es eine einfache/kurze Antwort.",
+      "sentenceZh": "关于某某问题有一个简单的或者简短的答案。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p28",
+      "german": "auf etwas (A) eine Antwort geben/bekommen",
+      "zh": "给出一个答案，得到一个答案",
+      "sentenceDe": "auf etwas (A) eine Antwort geben/bekommen",
+      "sentenceZh": "给出一个答案，得到一个答案",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p29",
+      "german": "Auf seiner Frage bekam er am Ende jenes Tages keine Antwort.",
+      "zh": "直到过完那一天他都没有得到答复。",
+      "sentenceDe": "Auf seiner Frage bekam er am Ende jenes Tages keine Antwort.",
+      "sentenceZh": "直到过完那一天他都没有得到答复。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p30",
+      "german": "geschehen",
+      "zh": "出现，发生",
+      "sentenceDe": "geschehen",
+      "sentenceZh": "出现，发生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p31",
+      "german": "etwas geschieht",
+      "zh": "某事发生了",
+      "sentenceDe": "etwas geschieht",
+      "sentenceZh": "某事发生了",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p32",
+      "german": "Ein Wunder ist geschehen.",
+      "zh": "奇迹发生了。",
+      "sentenceDe": "Ein Wunder ist geschehen.",
+      "sentenceZh": "奇迹发生了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p33",
+      "german": "Ein Unglück geschah.",
+      "zh": "不幸发生了。",
+      "sentenceDe": "Ein Unglück geschah.",
+      "sentenceZh": "不幸发生了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p34",
+      "german": "Danke schön! - Gern geschehen!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Danke schön! - Gern geschehen!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p35",
+      "german": "Während sich das Meer zurückzieht, können Sie auf dem Meeresboden wunderbar spazieren gehen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Während sich das Meer zurückzieht, können Sie auf dem Meeresboden wunderbar spazieren gehen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p36",
+      "german": "Aber Vorsicht! Das Watt ist gefährlich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Aber Vorsicht! Das Watt ist gefährlich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p37",
+      "german": "Vorsicht",
+      "zh": "小心！请注意！",
+      "sentenceDe": "Vorsicht",
+      "sentenceZh": "小心！请注意！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p38",
+      "german": "Vorsicht! Bissiger Hund!",
+      "zh": "小心恶犬。",
+      "sentenceDe": "Vorsicht! Bissiger Hund!",
+      "sentenceZh": "小心恶犬。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p39",
+      "german": "Oft kommt die Flut früher und schneller als erwartet oder Nebel zieht auf und behindert die Sicht. Schon viele Touristen haben bei Nebel die Richtung verloren und sich verlaufen. Nur der Rettungsdienst kann dann noch helfen. Gehen Sie deshalb immer mit einem Wattführer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Oft kommt die Flut früher und schneller als erwartet oder Nebel zieht auf und behindert die Sicht. Schon viele Touristen haben bei Nebel die Richtung verloren und sich verlaufen. Nur der Rettungsdienst kann dann noch helfen. Gehen Sie deshalb immer mit einem Wattführer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p40",
+      "german": "Der Erfolg war größer als erwartet!",
+      "zh": "成功比预期要大很多。",
+      "sentenceDe": "Der Erfolg war größer als erwartet!",
+      "sentenceZh": "成功比预期要大很多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p41",
+      "german": "wie",
+      "zh": "用于同级别的比较",
+      "sentenceDe": "wie",
+      "sentenceZh": "用于同级别的比较",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p42",
+      "german": "Ich habe meinen Pass nicht gefunden. = Ich habe meinen Pass verloren.",
+      "zh": "我护照不见了。",
+      "sentenceDe": "Ich habe meinen Pass nicht gefunden. = Ich habe meinen Pass verloren.",
+      "sentenceZh": "我护照不见了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p43",
+      "german": "sich verlaufen",
+      "zh": "迷路",
+      "sentenceDe": "sich verlaufen",
+      "sentenceZh": "迷路",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p44",
+      "german": "Oft sind sich die Kinder auf der Reise verlaufen.",
+      "zh": "旅游的时候小孩子经常会走丢。",
+      "sentenceDe": "Oft sind sich die Kinder auf der Reise verlaufen.",
+      "sentenceZh": "旅游的时候小孩子经常会走丢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p45",
+      "german": "Manchmal fühlt sich der Boden an wie ein fremder Waldweg, dann wieder ist er nass und sehr fest. Mal ist er sandig und weich wie eine Düne und Sie sinken bis zu und den Knien ein. Mal ist er glitschig und Sie rutschen aus wie auf einer Bananenschale.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Manchmal fühlt sich der Boden an wie ein fremder Waldweg, dann wieder ist er nass und sehr fest. Mal ist er sandig und weich wie eine Düne und Sie sinken bis zu und den Knien ein. Mal ist er glitschig und Sie rutschen aus wie auf einer Bananenschale.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p46",
+      "german": "manchmal = mal",
+      "zh": "有时候",
+      "sentenceDe": "manchmal = mal",
+      "sentenceZh": "有时候",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p47",
+      "german": "an/fühlen",
+      "zh": "通过触摸感觉",
+      "sentenceDe": "an/fühlen",
+      "sentenceZh": "通过触摸感觉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p48",
+      "german": "aus/rutschen",
+      "zh": "滑到",
+      "sentenceDe": "aus/rutschen",
+      "sentenceZh": "滑到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p49",
+      "german": "Das Watt ist natürlich nicht nur ein Wanderparadies für Menschen, sondern auch ein enorm wichtiger Lebensraum. Überall am Boden gibt es wimmelndes Leben.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Das Watt ist natürlich nicht nur ein Wanderparadies für Menschen, sondern auch ein enorm wichtiger Lebensraum. Überall am Boden gibt es wimmelndes Leben.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p50",
+      "german": "enorm",
+      "zh": "非常的，极其不寻常的",
+      "sentenceDe": "enorm",
+      "sentenceZh": "非常的，极其不寻常的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p51",
+      "german": "enorme Schwierigkeiten",
+      "zh": "极大的困难",
+      "sentenceDe": "enorme Schwierigkeiten",
+      "sentenceZh": "极大的困难",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p52",
+      "german": "Sehen kann man auch den Verlauf von Strömungen. Sie formen Rippen oder Wellen. Das Watt sieht dann so aus wie eine Sandwüste oder wie ein altes Waschbrett.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sehen kann man auch den Verlauf von Strömungen. Sie formen Rippen oder Wellen. Das Watt sieht dann so aus wie eine Sandwüste oder wie ein altes Waschbrett.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p53",
+      "german": "aus/sehen",
+      "zh": "看起来",
+      "sentenceDe": "aus/sehen",
+      "sentenceZh": "看起来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p54",
+      "german": "Sie sieht so gut aus.",
+      "zh": "她看起来真心不错。",
+      "sentenceDe": "Sie sieht so gut aus.",
+      "sentenceZh": "她看起来真心不错。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p55",
+      "german": "Während man durch das Watt geht, kann man viele Geräusche hören.",
+      "zh": "当人们走在浅滩上的时候，可以听到很多声响。",
+      "sentenceDe": "Während man durch das Watt geht, kann man viele Geräusche hören.",
+      "sentenceZh": "当人们走在浅滩上的时候，可以听到很多声响。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p56",
+      "german": "während",
+      "zh": "主从句时态相同",
+      "sentenceDe": "während",
+      "sentenceZh": "主从句时态相同",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p57",
+      "german": "Man spürt den Sand an den Füßen, während man barfuß über das Watt wandert.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man spürt den Sand an den Füßen, während man barfuß über das Watt wandert.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p58",
+      "german": "während",
+      "zh": "引导的从句前置，主句动词提前，从句中变位动词置于末尾。",
+      "sentenceDe": "während",
+      "sentenceZh": "引导的从句前置，主句动词提前，从句中变位动词置于末尾。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-3-p59",
+      "german": "Während ich hier arbeite, soll mich bitte niemand stören.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Während ich hier arbeite, soll mich bitte niemand stören.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "lessonId": "b1-l30-2",
+  "unitId": "pd-b1-l30-2",
+  "items": [
+    {
+      "id": "pd-b1-l30-2-v1",
+      "german": "die Unterkunft",
+      "zh": "住宿",
+      "sentenceDe": "die Unterkunft",
+      "sentenceZh": "住宿",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-v2",
+      "german": "der Verdienst",
+      "zh": "(通过工作或者劳动) 获得的报酬",
+      "sentenceDe": "der Verdienst",
+      "sentenceZh": "(通过工作或者劳动) 获得的报酬",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-v3",
+      "german": "die Verpflegung",
+      "zh": "提供食物",
+      "sentenceDe": "die Verpflegung",
+      "sentenceZh": "提供食物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-v4",
+      "german": "die Pflicht",
+      "zh": "义务",
+      "sentenceDe": "die Pflicht",
+      "sentenceZh": "义务",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-v5",
+      "german": "die Familie",
+      "zh": "赚取家庭所需要的开支",
+      "sentenceDe": "die Familie",
+      "sentenceZh": "赚取家庭所需要的开支",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-p1",
+      "german": "Frau Blattner: „Sie können wählen, ob Sie Samstag oder Sonntag freinehmen wollen. Sonntag wäre uns eigentlich lieber, da es samstags immer viel zu erledigen gibt.“ Blattner",
+      "zh": "女士说：”可以自己选择，到底是周六还是周日休息，对我们来说可能你还是周日休息会好一些，因为周六总是有很多活儿要干。“",
+      "sentenceDe": "Frau Blattner: „Sie können wählen, ob Sie Samstag oder Sonntag freinehmen wollen. Sonntag wäre uns eigentlich lieber, da es samstags immer viel zu erledigen gibt.“ Blattner",
+      "sentenceZh": "女士说：”可以自己选择，到底是周六还是周日休息，对我们来说可能你还是周日休息会好一些，因为周六总是有很多活儿要干。“",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p2",
+      "german": "es gibt viel zu erledigen",
+      "zh": "有很多事情要完成",
+      "sentenceDe": "es gibt viel zu erledigen",
+      "sentenceZh": "有很多事情要完成",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p3",
+      "german": "erledigen",
+      "zh": "完成",
+      "sentenceDe": "erledigen",
+      "sentenceZh": "完成",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p4",
+      "german": "freinehmen [口]",
+      "zh": "休假，休息",
+      "sentenceDe": "freinehmen [口]",
+      "sentenceZh": "休假，休息",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p5",
+      "german": "Inna: „Mir ist es eigentlich egal, nehmen wir also Sonntag”. Inna",
+      "zh": "说：“哪一天休息对我来说其实是无所谓的，那我们就周日休息。”",
+      "sentenceDe": "Inna: „Mir ist es eigentlich egal, nehmen wir also Sonntag”. Inna",
+      "sentenceZh": "说：“哪一天休息对我来说其实是无所谓的，那我们就周日休息。”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p6",
+      "german": "es ist mir egal …",
+      "zh": "对我来说无所谓 …",
+      "sentenceDe": "es ist mir egal …",
+      "sentenceZh": "对我来说无所谓 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p7",
+      "german": "Mir ist es egal.",
+      "zh": "可以用来回答 “吃什么、喝什么都无所谓“",
+      "sentenceDe": "Mir ist es egal.",
+      "sentenceZh": "可以用来回答 “吃什么、喝什么都无所谓“",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p8",
+      "german": "Und darf ich noch einmal fragen: Für meine Unterkunft muss ich wirklich nichts bezahlen?",
+      "zh": "“ 对了，我要再问一下，我的住宿真的不要花钱吗？”",
+      "sentenceDe": "Und darf ich noch einmal fragen: Für meine Unterkunft muss ich wirklich nichts bezahlen?",
+      "sentenceZh": "“ 对了，我要再问一下，我的住宿真的不要花钱吗？”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p9",
+      "german": "für die Unterkunft nichts bezahlen",
+      "zh": "住宿不花钱",
+      "sentenceDe": "für die Unterkunft nichts bezahlen",
+      "sentenceZh": "住宿不花钱",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p10",
+      "german": "für etwas nichts bezahlen [网上购物]",
+      "zh": "免单",
+      "sentenceDe": "für etwas nichts bezahlen [网上购物]",
+      "sentenceZh": "免单",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p11",
+      "german": "Frau Blattner: „Nein, nein, die ist frei.” Blattner",
+      "zh": "女士说：“不、不，不用付。",
+      "sentenceDe": "Frau Blattner: „Nein, nein, die ist frei.” Blattner",
+      "sentenceZh": "女士说：“不、不，不用付。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p12",
+      "german": "Die Unterkunft ist frei.",
+      "zh": "疑问句中出现否定词，回答根据事实。词句的完整表达为",
+      "sentenceDe": "Die Unterkunft ist frei.",
+      "sentenceZh": "疑问句中出现否定词，回答根据事实。词句的完整表达为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p13",
+      "german": "Sie können also Ihren Verdienst ganz für private Zwecke ausgeben.",
+      "zh": "你得到的报酬可以自己支配，用于各种用途。",
+      "sentenceDe": "Sie können also Ihren Verdienst ganz für private Zwecke ausgeben.",
+      "sentenceZh": "你得到的报酬可以自己支配，用于各种用途。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p14",
+      "german": "ausgeben für … (A)",
+      "zh": "为 … 花钱",
+      "sentenceDe": "ausgeben für … (A)",
+      "sentenceZh": "为 … 花钱",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p15",
+      "german": "Wie viel Geld gibst du monatlich für das Essen aus?",
+      "zh": "你每个月花在吃上的钱有多少？",
+      "sentenceDe": "Wie viel Geld gibst du monatlich für das Essen aus?",
+      "sentenceZh": "你每个月花在吃上的钱有多少？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p16",
+      "german": "Inna: „ Oh, gut. Also, meine Aufgaben sind die: Ich soll morgens Frühstück für alle machen, Mia anziehen, sie in den Kindergarten bringen und abholen, nachmittags mit ihr spielen und Tom bei den Hausaufgaben helfen. Ab und zu kochen, aufräumen oder Staub saugen. Was mache ich denn, wenn ich mit der Arbeit fertig bin?“ Inna",
+      "zh": "说：“哦，太好了。我的职责是：早晨为大家做早餐，给 Mia 穿衣服，负责 Mia 在幼儿园的接送，并且下午陪她玩，还要辅导 Tom 做作业。偶尔有时也要做做饭，打扫屋子，用吸尘器吸灰。如果这些活儿我都干完了，我可以做些什么呢？”",
+      "sentenceDe": "Inna: „ Oh, gut. Also, meine Aufgaben sind die: Ich soll morgens Frühstück für alle machen, Mia anziehen, sie in den Kindergarten bringen und abholen, nachmittags mit ihr spielen und Tom bei den Hausaufgaben helfen. Ab und zu kochen, aufräumen oder Staub saugen. Was mache ich denn, wenn ich mit der Arbeit fertig bin?“ Inna",
+      "sentenceZh": "说：“哦，太好了。我的职责是：早晨为大家做早餐，给 Mia 穿衣服，负责 Mia 在幼儿园的接送，并且下午陪她玩，还要辅导 Tom 做作业。偶尔有时也要做做饭，打扫屋子，用吸尘器吸灰。如果这些活儿我都干完了，我可以做些什么呢？”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p17",
+      "german": "ab und zu = manchmal",
+      "zh": "有时",
+      "sentenceDe": "ab und zu = manchmal",
+      "sentenceZh": "有时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p18",
+      "german": "mit der Arbeit fertig sein",
+      "zh": "完成工作",
+      "sentenceDe": "mit der Arbeit fertig sein",
+      "sentenceZh": "完成工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p19",
+      "german": "Sie dürfen sich bei uns wie zu Hause fühlen, Sie können fernsehen, im Wohnzimmer sitzen – was Sie wollen.",
+      "zh": "“ 在我们家您不需要拘谨，就跟在自己家一样，您可以看电视，或者在卧室呆着，做您想做的事情。”",
+      "sentenceDe": "Sie dürfen sich bei uns wie zu Hause fühlen, Sie können fernsehen, im Wohnzimmer sitzen – was Sie wollen.",
+      "sentenceZh": "“ 在我们家您不需要拘谨，就跟在自己家一样，您可以看电视，或者在卧室呆着，做您想做的事情。”",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p20",
+      "german": "sich wie zu Hause fühlen",
+      "zh": "像在家里一样的感觉",
+      "sentenceDe": "sich wie zu Hause fühlen",
+      "sentenceZh": "像在家里一样的感觉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p21",
+      "german": "Der Gastgeber stellt dem Au-pair-Beschäftigten innerhalb der Familienwohnung ein eigenes Zimmer sowie Verpflegung kostenlos zur Verfügung.",
+      "zh": "在寄宿家庭住所范围内，寄宿家庭应为寄宿生提供单独的房间以及免费的食物。",
+      "sentenceDe": "Der Gastgeber stellt dem Au-pair-Beschäftigten innerhalb der Familienwohnung ein eigenes Zimmer sowie Verpflegung kostenlos zur Verfügung.",
+      "sentenceZh": "在寄宿家庭住所范围内，寄宿家庭应为寄宿生提供单独的房间以及免费的食物。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p22",
+      "german": "jm. etwas zur Verfügung stellen",
+      "zh": "把某物给某人使用，向某人提供某物",
+      "sentenceDe": "jm. etwas zur Verfügung stellen",
+      "sentenceZh": "把某物给某人使用，向某人提供某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p23",
+      "german": "Der Gastgeber verpflichtet sich, den Au-pair-Beschäftigten in die Familie aufzunehmen.",
+      "zh": "寄宿家庭有义务将寄宿生纳入自己的家庭。",
+      "sentenceDe": "Der Gastgeber verpflichtet sich, den Au-pair-Beschäftigten in die Familie aufzunehmen.",
+      "sentenceZh": "寄宿家庭有义务将寄宿生纳入自己的家庭。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p24",
+      "german": "jn. in die Familie aufzunehmen",
+      "zh": "让某人融入家庭",
+      "sentenceDe": "jn. in die Familie aufzunehmen",
+      "sentenceZh": "让某人融入家庭",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p25",
+      "german": "aufnehmen",
+      "zh": "吸收某人成为自己的一部分",
+      "sentenceDe": "aufnehmen",
+      "sentenceZh": "吸收某人成为自己的一部分",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p26",
+      "german": "Als häusliche Pflichten sind für den Au-pair-Beschäftigten nur zulässig: leichte Haushaltsarbeiten und Kinderbetreuung maximal fünf Stunden pro Tag.",
+      "zh": "对于互惠生来说，在寄宿家庭所承担的义务职责范围只允许：比较轻松的家务，照顾孩子，每天最高不能超过5个小时。",
+      "sentenceDe": "Als häusliche Pflichten sind für den Au-pair-Beschäftigten nur zulässig: leichte Haushaltsarbeiten und Kinderbetreuung maximal fünf Stunden pro Tag.",
+      "sentenceZh": "对于互惠生来说，在寄宿家庭所承担的义务职责范围只允许：比较轻松的家务，照顾孩子，每天最高不能超过5个小时。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p27",
+      "german": "zulässig = erlaubt",
+      "zh": "被许可的",
+      "sentenceDe": "zulässig = erlaubt",
+      "sentenceZh": "被许可的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p28",
+      "german": "ulässig vs. erlaubt",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ulässig vs. erlaubt",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p29",
+      "german": "zulässig",
+      "zh": "从机构获得的许可",
+      "sentenceDe": "zulässig",
+      "sentenceZh": "从机构获得的许可",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p30",
+      "german": "erlaubt",
+      "zh": "用途更加广泛，允许",
+      "sentenceDe": "erlaubt",
+      "sentenceZh": "用途更加广泛，允许",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p31",
+      "german": "er Au-pair-Beschäftigte kann seine Sprachkenntnisse durch Teilnahme an Kursen vervollständigen.",
+      "zh": "作为互惠生可以通过参加各种课程来提高或者完善自己的外语知识。",
+      "sentenceDe": "er Au-pair-Beschäftigte kann seine Sprachkenntnisse durch Teilnahme an Kursen vervollständigen.",
+      "sentenceZh": "作为互惠生可以通过参加各种课程来提高或者完善自己的外语知识。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p32",
+      "german": "vervollständigen = etwas vollständig machen",
+      "zh": "使 … 变完整",
+      "sentenceDe": "vervollständigen = etwas vollständig machen",
+      "sentenceZh": "使 … 变完整",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p33",
+      "german": "vollständig",
+      "zh": "完整的",
+      "sentenceDe": "vollständig",
+      "sentenceZh": "完整的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p34",
+      "german": "Dem Au-pair-Beschäftigten stehen ein freier Tag und mindestens vier freie Abende pro Woche zu.",
+      "zh": "互惠生每周有权休息一天，并且至少有四个晚上的空闲时间可供自己支配。",
+      "sentenceDe": "Dem Au-pair-Beschäftigten stehen ein freier Tag und mindestens vier freie Abende pro Woche zu.",
+      "sentenceZh": "互惠生每周有权休息一天，并且至少有四个晚上的空闲时间可供自己支配。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p35",
+      "german": "etwas steht jm. zu = Jmd. hat das Recht, etwas zu bekommen",
+      "zh": "某人有权力得到某物",
+      "sentenceDe": "etwas steht jm. zu = Jmd. hat das Recht, etwas zu bekommen",
+      "sentenceZh": "某人有权力得到某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p36",
+      "german": "Inna soll/sollte … Inna",
+      "zh": "应该做 …",
+      "sentenceDe": "Inna soll/sollte … Inna",
+      "sentenceZh": "应该做 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p37",
+      "german": "soll",
+      "zh": "按照约定应该做 …",
+      "sentenceDe": "soll",
+      "sentenceZh": "按照约定应该做 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p38",
+      "german": "sollte",
+      "zh": "为 soll 的第二虚拟式，更加委婉",
+      "sentenceDe": "sollte",
+      "sentenceZh": "为 soll 的第二虚拟式，更加委婉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p39",
+      "german": "Inna hat die Aufgabe, ... zu …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Inna hat die Aufgabe, ... zu …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p40",
+      "german": "Inna hat die Pflicht, ... zu …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Inna hat die Pflicht, ... zu …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p41",
+      "german": "Inna verpflichtet sich (dazu), ... zu …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Inna verpflichtet sich (dazu), ... zu …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p42",
+      "german": "Inna ist verpflichtet, ... zu … Inna",
+      "zh": "的义务是 …",
+      "sentenceDe": "Inna ist verpflichtet, ... zu … Inna",
+      "sentenceZh": "的义务是 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p43",
+      "german": "verpflichtet",
+      "zh": "第二分词做形容词",
+      "sentenceDe": "verpflichtet",
+      "sentenceZh": "第二分词做形容词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p44",
+      "german": "Zu Innas Pflichten gehören … Inna",
+      "zh": "的义务范围包括哪些？",
+      "sentenceDe": "Zu Innas Pflichten gehören … Inna",
+      "sentenceZh": "的义务范围包括哪些？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p45",
+      "german": "Die Kinder abholen, wenn die Schule aus ist.",
+      "zh": "放学之后要去接孩子。",
+      "sentenceDe": "Die Kinder abholen, wenn die Schule aus ist.",
+      "sentenceZh": "放学之后要去接孩子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p46",
+      "german": "Die Schule ist aus.",
+      "zh": "放学。",
+      "sentenceDe": "Die Schule ist aus.",
+      "sentenceZh": "放学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p47",
+      "german": "Schwere Dinge besorgen wie Waschmittel, Getränkekisten usw.",
+      "zh": "采购比如像洗涤剂或者成箱饮料这样比较重的物品。",
+      "sentenceDe": "Schwere Dinge besorgen wie Waschmittel, Getränkekisten usw.",
+      "sentenceZh": "采购比如像洗涤剂或者成箱饮料这样比较重的物品。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p48",
+      "german": "besorgen = beschafen",
+      "zh": "搞到，这里指采购、购买 (=einkaufen)",
+      "sentenceDe": "besorgen = beschafen",
+      "sentenceZh": "搞到，这里指采购、购买 (=einkaufen)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p49",
+      "german": "Im Kinderzimmer Staub saugen und aufräumen.",
+      "zh": "打扫整理孩子们的房间。",
+      "sentenceDe": "Im Kinderzimmer Staub saugen und aufräumen.",
+      "sentenceZh": "打扫整理孩子们的房间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p50",
+      "german": "Staub saugen",
+      "zh": "吸灰，清洁",
+      "sentenceDe": "Staub saugen",
+      "sentenceZh": "吸灰，清洁",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p51",
+      "german": "aufräumen",
+      "zh": "整理",
+      "sentenceDe": "aufräumen",
+      "sentenceZh": "整理",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p52",
+      "german": "Hach, wieder einmal das alte Lied.",
+      "zh": "哎，又是老样子。",
+      "sentenceDe": "Hach, wieder einmal das alte Lied.",
+      "sentenceZh": "哎，又是老样子。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p53",
+      "german": "Es ist immer das alte Lied.",
+      "zh": "又是这个老问题。",
+      "sentenceDe": "Es ist immer das alte Lied.",
+      "sentenceZh": "又是这个老问题。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p54",
+      "german": "Das ist immer das gleiche Lied.",
+      "zh": "又是同一首歌。(还是老样子)",
+      "sentenceDe": "Das ist immer das gleiche Lied.",
+      "sentenceZh": "又是同一首歌。(还是老样子)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p55",
+      "german": "Es ist immer das selbe Lied.",
+      "zh": "又是同一首歌。(还是老样子)",
+      "sentenceDe": "Es ist immer das selbe Lied.",
+      "sentenceZh": "又是同一首歌。(还是老样子)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p56",
+      "german": "Ja, Schatz, du hast schon Recht, aber ich bin schließlich voll berufstätig!",
+      "zh": "亲爱的，你说的没错，但是毕竟我是全职工作的呀！",
+      "sentenceDe": "Ja, Schatz, du hast schon Recht, aber ich bin schließlich voll berufstätig!",
+      "sentenceZh": "亲爱的，你说的没错，但是毕竟我是全职工作的呀！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p57",
+      "german": "berufstätig",
+      "zh": "上班的，在职的",
+      "sentenceDe": "berufstätig",
+      "sentenceZh": "上班的，在职的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p58",
+      "german": "voll berufstätig",
+      "zh": "全日制工作的",
+      "sentenceDe": "voll berufstätig",
+      "sentenceZh": "全日制工作的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p59",
+      "german": "Ich habe so eine anstrengende Arbeit, da bin ich abends meist völlig kaputt!",
+      "zh": "我的工作是很辛苦的，因为晚上我总是累坏了。",
+      "sentenceDe": "Ich habe so eine anstrengende Arbeit, da bin ich abends meist völlig kaputt!",
+      "sentenceZh": "我的工作是很辛苦的，因为晚上我总是累坏了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p60",
+      "german": "eine anstrengende Arbeit",
+      "zh": "累人的工作",
+      "sentenceDe": "eine anstrengende Arbeit",
+      "sentenceZh": "累人的工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p61",
+      "german": "kaputt",
+      "zh": "物品破坏、破损",
+      "sentenceDe": "kaputt",
+      "sentenceZh": "物品破坏、破损",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p62",
+      "german": "Zwar arbeite ich nur 75% Teilzeit, aber ich verbringe zusätzlich ungefähr zwei Stunden pro Tag mit Hausarbeit!",
+      "zh": "虽然我工作时间只有75%，但是我每天至少要花2个小时在家务活上。",
+      "sentenceDe": "Zwar arbeite ich nur 75% Teilzeit, aber ich verbringe zusätzlich ungefähr zwei Stunden pro Tag mit Hausarbeit!",
+      "sentenceZh": "虽然我工作时间只有75%，但是我每天至少要花2个小时在家务活上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p63",
+      "german": "zusätzlich",
+      "zh": "额外",
+      "sentenceDe": "zusätzlich",
+      "sentenceZh": "额外",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p64",
+      "german": "Ich bin auch oft müde, aber die Arbeit muss trotzdem gemacht werden!",
+      "zh": "我也很累，但是家里的活儿必须有人做！",
+      "sentenceDe": "Ich bin auch oft müde, aber die Arbeit muss trotzdem gemacht werden!",
+      "sentenceZh": "我也很累，但是家里的活儿必须有人做！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p65",
+      "german": "Na ja, aber ich ernähre doch hauptsächlich die Familie, weil ich mehr verdiene als du.",
+      "zh": "但是家里的主要经济来源还是主要靠我吧，因为我赚的比你多。",
+      "sentenceDe": "Na ja, aber ich ernähre doch hauptsächlich die Familie, weil ich mehr verdiene als du.",
+      "sentenceZh": "但是家里的主要经济来源还是主要靠我吧，因为我赚的比你多。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p66",
+      "german": "ernähren",
+      "zh": "给某人吃的",
+      "sentenceDe": "ernähren",
+      "sentenceZh": "给某人吃的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p67",
+      "german": "Ich bringe den Müll weg, hole die Getränke und … hmm … ich bin eben zuständig für die ganzen körperlich schweren Arbeiten, mache Reparaturen, kümmere mich um das Auto usw.",
+      "zh": "垃圾是我倒了的，饮料是我买的 … 恩 … 家里凡是比较重的体力活儿都是我做的，有些什么东西坏了，修理都是我，还有跟我们的车有关的事，都是我在负责。",
+      "sentenceDe": "Ich bringe den Müll weg, hole die Getränke und … hmm … ich bin eben zuständig für die ganzen körperlich schweren Arbeiten, mache Reparaturen, kümmere mich um das Auto usw.",
+      "sentenceZh": "垃圾是我倒了的，饮料是我买的 … 恩 … 家里凡是比较重的体力活儿都是我做的，有些什么东西坏了，修理都是我，还有跟我们的车有关的事，都是我在负责。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p68",
+      "german": "Reparaturen machen",
+      "zh": "修理",
+      "sentenceDe": "Reparaturen machen",
+      "sentenceZh": "修理",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p69",
+      "german": "Das sind doch alles keine regelmäßigen Arbeiten!",
+      "zh": "你做的这些事情不是规律性的工作！",
+      "sentenceDe": "Das sind doch alles keine regelmäßigen Arbeiten!",
+      "sentenceZh": "你做的这些事情不是规律性的工作！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p70",
+      "german": "regelmäßig",
+      "zh": "有规律的",
+      "sentenceDe": "regelmäßig",
+      "sentenceZh": "有规律的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p71",
+      "german": "Ja, mein Lieber, wir haben zwar Inna im Haus, aber ein Au-pair-Mädchen ist keine Haushaltshilfe, darauf müssen wir Rücksicht nehmen.",
+      "zh": "虽然我们家里有 Inna，但是交流互惠生可不是佣人或者帮工，这一点我们一定要注意。",
+      "sentenceDe": "Ja, mein Lieber, wir haben zwar Inna im Haus, aber ein Au-pair-Mädchen ist keine Haushaltshilfe, darauf müssen wir Rücksicht nehmen.",
+      "sentenceZh": "虽然我们家里有 Inna，但是交流互惠生可不是佣人或者帮工，这一点我们一定要注意。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p72",
+      "german": "Und reg' dich doch nicht immer über die Zahnpastatube auf, Mensch.",
+      "zh": "你就不要老是为了牙膏盖子的事情生气了。",
+      "sentenceDe": "Und reg' dich doch nicht immer über die Zahnpastatube auf, Mensch.",
+      "sentenceZh": "你就不要老是为了牙膏盖子的事情生气了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-v6",
+      "german": "die Wäsche",
+      "zh": "(要清洗的) 衣物",
+      "sentenceDe": "die Wäsche",
+      "sentenceZh": "(要清洗的) 衣物",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-v7",
+      "german": "das Geschirr",
+      "zh": "餐具",
+      "sentenceDe": "das Geschirr",
+      "sentenceZh": "餐具",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-v8",
+      "german": "das Essen",
+      "zh": "饭菜",
+      "sentenceDe": "das Essen",
+      "sentenceZh": "饭菜",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-v9",
+      "german": "die Küche",
+      "zh": "厨房",
+      "sentenceDe": "die Küche",
+      "sentenceZh": "厨房",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-v10",
+      "german": "die Zähne",
+      "zh": "刷牙",
+      "sentenceDe": "die Zähne",
+      "sentenceZh": "刷牙",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-v11",
+      "german": "die Küche",
+      "zh": "整理厨房",
+      "sentenceDe": "die Küche",
+      "sentenceZh": "整理厨房",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-v12",
+      "german": "der Müll",
+      "zh": "垃圾",
+      "sentenceDe": "der Müll",
+      "sentenceZh": "垃圾",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l30-2-p73",
+      "german": "Haushalt (=Hausarbeit",
+      "zh": "家务)",
+      "sentenceDe": "Haushalt (=Hausarbeit",
+      "sentenceZh": "家务)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p74",
+      "german": "den Haushalt/die Hausarbeit machen",
+      "zh": "做家务",
+      "sentenceDe": "den Haushalt/die Hausarbeit machen",
+      "sentenceZh": "做家务",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p75",
+      "german": "auf",
+      "zh": "往上",
+      "sentenceDe": "auf",
+      "sentenceZh": "往上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p76",
+      "german": "etwas noch einmal warm machen",
+      "zh": "重新加热",
+      "sentenceDe": "etwas noch einmal warm machen",
+      "sentenceZh": "重新加热",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p77",
+      "german": "Speisen oder Getränk zum Tisch tragen",
+      "zh": "饭菜或者饮料端到桌子上",
+      "sentenceDe": "Speisen oder Getränk zum Tisch tragen",
+      "sentenceZh": "饭菜或者饮料端到桌子上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p78",
+      "german": "einfrieren：Lebensmittel bei sehr kalten Temporaturen konservieren",
+      "zh": "以低温的办法储存事物",
+      "sentenceDe": "einfrieren：Lebensmittel bei sehr kalten Temporaturen konservieren",
+      "sentenceZh": "以低温的办法储存事物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p79",
+      "german": "putzen vs. wischen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "putzen vs. wischen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p80",
+      "german": "putzen",
+      "zh": "刷子刷某物",
+      "sentenceDe": "putzen",
+      "sentenceZh": "刷子刷某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p81",
+      "german": "wischen",
+      "zh": "用湿布清洁擦拭物体表面",
+      "sentenceDe": "wischen",
+      "sentenceZh": "用湿布清洁擦拭物体表面",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p82",
+      "german": "den Müll trennen",
+      "zh": "将垃圾分类",
+      "sentenceDe": "den Müll trennen",
+      "sentenceZh": "将垃圾分类",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p83",
+      "german": "den Müll runterbringen (下去)",
+      "zh": "倒垃圾",
+      "sentenceDe": "den Müll runterbringen (下去)",
+      "sentenceZh": "倒垃圾",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l30-2-p84",
+      "german": "den Müll wegbringen",
+      "zh": "把垃圾从家里拿走",
+      "sentenceDe": "den Müll wegbringen",
+      "sentenceZh": "把垃圾从家里拿走",
+      "pos": "phrase"
+    }
+  ]
+}

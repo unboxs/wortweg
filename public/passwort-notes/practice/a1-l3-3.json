@@ -1,0 +1,410 @@
+{
+  "lessonId": "a1-l3-3",
+  "unitId": "pd-a1-l3-3",
+  "items": [
+    {
+      "id": "pd-a1-l3-3-v1",
+      "german": "das Hobby",
+      "zh": "兴趣爱好",
+      "sentenceDe": "das Hobby",
+      "sentenceZh": "兴趣爱好",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-3-v2",
+      "german": "Musik hören",
+      "zh": "听音乐",
+      "sentenceDe": "Musik hören",
+      "sentenceZh": "听音乐"
+    },
+    {
+      "id": "pd-a1-l3-3-v3",
+      "german": "Musik spielen",
+      "zh": "演奏音乐",
+      "sentenceDe": "Musik spielen",
+      "sentenceZh": "演奏音乐"
+    },
+    {
+      "id": "pd-a1-l3-3-v4",
+      "german": "Sport machen",
+      "zh": "做运动",
+      "sentenceDe": "Sport machen",
+      "sentenceZh": "做运动"
+    },
+    {
+      "id": "pd-a1-l3-3-v5",
+      "german": "der Montag",
+      "zh": "周一",
+      "sentenceDe": "der Montag",
+      "sentenceZh": "周一",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-3-v6",
+      "german": "die Uhr",
+      "zh": "钟；钟点",
+      "sentenceDe": "die Uhr",
+      "sentenceZh": "钟；钟点",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-3-v7",
+      "german": "Auto fahren",
+      "zh": "开汽车",
+      "sentenceDe": "Auto fahren",
+      "sentenceZh": "开汽车"
+    },
+    {
+      "id": "pd-a1-l3-3-p1",
+      "german": "Was ist dein Hobby?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was ist dein Hobby?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p2",
+      "german": "Was ist Ihr Hobby?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was ist Ihr Hobby?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p3",
+      "german": "ins Kino gehen",
+      "zh": "看电影 Gehen wir ins Kino? Ja, gern.",
+      "sentenceDe": "ins Kino gehen",
+      "sentenceZh": "看电影 Gehen wir ins Kino? Ja, gern.",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p4",
+      "german": "ins = in das",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ins = in das",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p5",
+      "german": "ins Kino gehen = in das Kino gehen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ins Kino gehen = in das Kino gehen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p6",
+      "german": "ziemlich",
+      "zh": "相当 Ich bin ziemlich unsportlich. 我这个人不太擅长运动。",
+      "sentenceDe": "ziemlich",
+      "sentenceZh": "相当 Ich bin ziemlich unsportlich. 我这个人不太擅长运动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p7",
+      "german": "Ich bin sehr unsportlich.",
+      "zh": "我非常不擅长运动。",
+      "sentenceDe": "Ich bin sehr unsportlich.",
+      "sentenceZh": "我非常不擅长运动。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p8",
+      "german": "ziemlich < sehr",
+      "zh": "程度",
+      "sentenceDe": "ziemlich < sehr",
+      "sentenceZh": "程度",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p9",
+      "german": "Die Kirche ist sehr hoch.",
+      "zh": "这座教堂好高呀。",
+      "sentenceDe": "Die Kirche ist sehr hoch.",
+      "sentenceZh": "这座教堂好高呀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p10",
+      "german": "Die Kirche ist ziemlich hoch.",
+      "zh": "这座教堂相当高。",
+      "sentenceDe": "Die Kirche ist ziemlich hoch.",
+      "sentenceZh": "这座教堂相当高。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p11",
+      "german": "am Montag",
+      "zh": "在周一 Kommen Sie am Montag um 10 Uhr. 请您在周一10点钟的时候来。",
+      "sentenceDe": "am Montag",
+      "sentenceZh": "在周一 Kommen Sie am Montag um 10 Uhr. 请您在周一10点钟的时候来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p12",
+      "german": "am = an dem",
+      "zh": "（笔记短语）",
+      "sentenceDe": "am = an dem",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p13",
+      "german": "am Morgen",
+      "zh": "在早晨",
+      "sentenceDe": "am Morgen",
+      "sentenceZh": "在早晨",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p14",
+      "german": "am Nachmittg",
+      "zh": "在下午",
+      "sentenceDe": "am Nachmittg",
+      "sentenceZh": "在下午",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p15",
+      "german": "Uhr (可数)",
+      "zh": "钟；手表",
+      "sentenceDe": "Uhr (可数)",
+      "sentenceZh": "钟；手表",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p16",
+      "german": "Uhr (不可数)",
+      "zh": "点钟",
+      "sentenceDe": "Uhr (不可数)",
+      "sentenceZh": "点钟",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p17",
+      "german": "Wie viel Uhr ist es?",
+      "zh": "问时间的固定句型",
+      "sentenceDe": "Wie viel Uhr ist es?",
+      "sentenceZh": "问时间的固定句型",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p18",
+      "german": "um ... Uhr",
+      "zh": "在...点钟 Um 20 Uhr höre ich die Nachrichten. 晚上八点，我收听新闻。",
+      "sentenceDe": "um ... Uhr",
+      "sentenceZh": "在...点钟 Um 20 Uhr höre ich die Nachrichten. 晚上八点，我收听新闻。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p19",
+      "german": "am Morgen um 6 Uhr",
+      "zh": "早上六点",
+      "sentenceDe": "am Morgen um 6 Uhr",
+      "sentenceZh": "早上六点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p20",
+      "german": "Es ist ... Uhr",
+      "zh": "现在是 ... (表时间)",
+      "sentenceDe": "Es ist ... Uhr",
+      "sentenceZh": "现在是 ... (表时间)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p21",
+      "german": "Es ist 11 Uhr.",
+      "zh": "现在是11点。",
+      "sentenceDe": "Es ist 11 Uhr.",
+      "sentenceZh": "现在是11点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p22",
+      "german": "Es ist 16 Uhr.",
+      "zh": "现在是下午4点。",
+      "sentenceDe": "Es ist 16 Uhr.",
+      "sentenceZh": "现在是下午4点。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p23",
+      "german": "Fahren Sie Auto?",
+      "zh": "您开车吗？",
+      "sentenceDe": "Fahren Sie Auto?",
+      "sentenceZh": "您开车吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p24",
+      "german": "Nein, Ich fahre nicht Auto.",
+      "zh": "我不开车。",
+      "sentenceDe": "Nein, Ich fahre nicht Auto.",
+      "sentenceZh": "我不开车。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p25",
+      "german": "Was ist dein Hobby?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was ist dein Hobby?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p26",
+      "german": "Was machst du gern?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was machst du gern?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p27",
+      "german": "Was ist Ihr Hobby?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was ist Ihr Hobby?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p28",
+      "german": "Was machen Sie gern?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Was machen Sie gern?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p29",
+      "german": "Musik hören",
+      "zh": "固定搭配：听音乐。hören 动词放第二位，Musik 放到句尾，其他状语成分放到两者之间。",
+      "sentenceDe": "Musik hören",
+      "sentenceZh": "固定搭配：听音乐。hören 动词放第二位，Musik 放到句尾，其他状语成分放到两者之间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p30",
+      "german": "Jetzt essen zwei Frauen im Cafe Eis.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Jetzt essen zwei Frauen im Cafe Eis.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p31",
+      "german": "Im Cafe essen zwei Frauen jetzt Eis.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Im Cafe essen zwei Frauen jetzt Eis.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p32",
+      "german": "Ich höre gern Musik.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich höre gern Musik.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p33",
+      "german": "immer",
+      "zh": "总是，一直",
+      "sentenceDe": "immer",
+      "sentenceZh": "总是，一直",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p34",
+      "german": "oft",
+      "zh": "经常，常常",
+      "sentenceDe": "oft",
+      "sentenceZh": "经常，常常",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p35",
+      "german": "manchmal",
+      "zh": "有时",
+      "sentenceDe": "manchmal",
+      "sentenceZh": "有时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p36",
+      "german": "selten",
+      "zh": "很少，偶尔",
+      "sentenceDe": "selten",
+      "sentenceZh": "很少，偶尔",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p37",
+      "german": "nie",
+      "zh": "从不会发生",
+      "sentenceDe": "nie",
+      "sentenceZh": "从不会发生",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p38",
+      "german": "Wie oft ...?",
+      "zh": "多少频繁 (对于频率提问)",
+      "sentenceDe": "Wie oft ...?",
+      "sentenceZh": "多少频繁 (对于频率提问)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p39",
+      "german": "Wie oft machen Sie Sport?",
+      "zh": "您多久做一次运动啊？",
+      "sentenceDe": "Wie oft machen Sie Sport?",
+      "sentenceZh": "您多久做一次运动啊？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p40",
+      "german": "Wie oft lernen Sie Deutsch?",
+      "zh": "您多久学一次德语啊？",
+      "sentenceDe": "Wie oft lernen Sie Deutsch?",
+      "sentenceZh": "您多久学一次德语啊？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p41",
+      "german": "Ich lerne immer Deutsch.",
+      "zh": "我一直在学德语。",
+      "sentenceDe": "Ich lerne immer Deutsch.",
+      "sentenceZh": "我一直在学德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p42",
+      "german": "Ich lerne oft Deutsch.",
+      "zh": "我经常学德语。",
+      "sentenceDe": "Ich lerne oft Deutsch.",
+      "sentenceZh": "我经常学德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p43",
+      "german": "Ich lerne selten Deutsch.",
+      "zh": "我很少学德语。",
+      "sentenceDe": "Ich lerne selten Deutsch.",
+      "sentenceZh": "我很少学德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-3-p44",
+      "german": "Ich lerne nie Deutsch.",
+      "zh": "我从不学德语。",
+      "sentenceDe": "Ich lerne nie Deutsch.",
+      "sentenceZh": "我从不学德语。",
+      "pos": "phrase"
+    }
+  ]
+}

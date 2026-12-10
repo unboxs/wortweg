@@ -1,0 +1,174 @@
+{
+  "id": "pd-a1-l1-2",
+  "order": 2,
+  "title": "Woher kommen Sie?",
+  "hook": "介绍自己的籍贯，国籍，居住地，并针对其提问和回答",
+  "tip": "本课整理自走遍德国笔记：Lektion 1-2 Woher kommen Sie?",
+  "recap": "你完成本课《Woher kommen Sie?》的词句整理。",
+  "goal": "掌握本课核心词句（Woher kommen Sie?）",
+  "grammarFocus": "走遍德国 A1 Lektion 1-2",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l1-2-p00030",
+      "german": "Ich komme aus Beijing.",
+      "zh": "我来自北京。",
+      "sentenceDe": "Ich komme aus Beijing.",
+      "sentenceZh": "我来自北京。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00031",
+      "german": "Ich bin aus Beijing.",
+      "zh": "我是从北京来的。",
+      "sentenceDe": "Ich bin aus Beijing.",
+      "sentenceZh": "我是从北京来的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00034",
+      "german": "aus",
+      "zh": "从…出来",
+      "sentenceDe": "aus",
+      "sentenceZh": "从…出来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00035",
+      "german": "Ich komme aus China.",
+      "zh": "我来自中国。",
+      "sentenceDe": "Ich komme aus China.",
+      "sentenceZh": "我来自中国。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00036",
+      "german": "Ich bin aus China.",
+      "zh": "我是从中国来的。",
+      "sentenceDe": "Ich bin aus China.",
+      "sentenceZh": "我是从中国来的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00037",
+      "german": "Ich wohne in Shanghai.",
+      "zh": "我住在上海。",
+      "sentenceDe": "Ich wohne in Shanghai.",
+      "sentenceZh": "我住在上海。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00038",
+      "german": "Ich bin in Shanghai.",
+      "zh": "所在地",
+      "sentenceDe": "Ich bin in Shanghai.",
+      "sentenceZh": "所在地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00039",
+      "german": "Wie heißen Sie?",
+      "zh": "提问",
+      "sentenceDe": "Wie heißen Sie?",
+      "sentenceZh": "提问",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00040",
+      "german": "Woher kommen Sie?",
+      "zh": "提问",
+      "sentenceDe": "Woher kommen Sie?",
+      "sentenceZh": "提问",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00041",
+      "german": "Wo wohnen Sie?",
+      "zh": "提问",
+      "sentenceDe": "Wo wohnen Sie?",
+      "sentenceZh": "提问",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00043",
+      "german": "Ich heiße Anna Bauer. / Ich heiße Bauer.",
+      "zh": "问与答",
+      "sentenceDe": "Ich heiße Anna Bauer. / Ich heiße Bauer.",
+      "sentenceZh": "问与答",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00045",
+      "german": "Ich komme aus Berlin.",
+      "zh": "我从柏林来。",
+      "sentenceDe": "Ich komme aus Berlin.",
+      "sentenceZh": "我从柏林来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00048",
+      "german": "Wie heißt du?",
+      "zh": "你叫什么名字？",
+      "sentenceDe": "Wie heißt du?",
+      "sentenceZh": "你叫什么名字？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00049",
+      "german": "Ich heiße Anna Bauer.",
+      "zh": "问与答",
+      "sentenceDe": "Ich heiße Anna Bauer.",
+      "sentenceZh": "问与答",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00050",
+      "german": "Woher kommst du?",
+      "zh": "你从哪里来？",
+      "sentenceDe": "Woher kommst du?",
+      "sentenceZh": "你从哪里来？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00051",
+      "german": "Wo wohnst du?",
+      "zh": "问与答",
+      "sentenceDe": "Wo wohnst du?",
+      "sentenceZh": "问与答",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00054",
+      "german": "Sie",
+      "zh": "后的动词为原形",
+      "sentenceDe": "Sie",
+      "sentenceZh": "后的动词为原形",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00055",
+      "german": "Ich komme aus Russland.",
+      "zh": "陈述句",
+      "sentenceDe": "Ich komme aus Russland.",
+      "sentenceZh": "陈述句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00056",
+      "german": "Ich wohne in Frankfurt.",
+      "zh": "陈述句",
+      "sentenceDe": "Ich wohne in Frankfurt.",
+      "sentenceZh": "陈述句",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p00057",
+      "german": "Mein Name ist Hansen.",
+      "zh": "陈述句",
+      "sentenceDe": "Mein Name ist Hansen.",
+      "sentenceZh": "陈述句",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

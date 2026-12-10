@@ -2,8 +2,10 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { A1_UNITS, itemsFromCompletedWords } from '../data/courses/a1-path'
+import { itemsForCompletedPasswort } from '../data/courses/a1-path/passwort-l1-seed'
 import {
   buildCourseSentenceDrills,
+  buildCourseTranslateDrills,
   matchPairsFromCourse,
   spellPoolFromCourse,
 } from './course-pools'
@@ -12,22 +14,41 @@ import { emptyProgress, completeUnit, currentUnitId } from './course-progress'
 const root = join(import.meta.dirname, '../..')
 
 describe('course skill pools from completed words only', () => {
-  it('returns empty pools before any words unit is done', () => {
-    expect(spellPoolFromCourse([])).toEqual([])
+  it('keeps match/translate/sentence empty before any words unit; spell has starter', () => {
+    expect(spellPoolFromCourse([]).length).toBeGreaterThan(0)
+    expect(spellPoolFromCourse([]).every((q) => q.zh && q.zh !== '（笔记短语）')).toBe(true)
     expect(matchPairsFromCourse([])).toEqual([])
     expect(buildCourseSentenceDrills([])).toEqual([])
   })
 
-  it('draws only from completed words units', () => {
-    const completed = ['a1-01-greetings', 'a1-02-courtesy']
+
+  it('thematic + Passwort completions feed spell/match/translate pools', () => {
+    const completed = ['pd-a1-l1-1', 'a1-01-greetings']
     const items = itemsFromCompletedWords(completed)
-    expect(items.every((it) => completed.some((id) => A1_UNITS.find((u) => u.id === id)!.items!.some((x) => x.id === it.id)))).toBe(true)
+    const seed = itemsForCompletedPasswort(completed)
+    expect(items.length).toBeGreaterThan(0)
+    expect(seed.length).toBeGreaterThan(0)
+    expect(spellPoolFromCourse(completed).length).toBeGreaterThan(0)
+    expect(matchPairsFromCourse(completed).length).toBe(seed.length + items.length)
+    const tr = buildCourseTranslateDrills(completed, 8)
+    expect(tr.length).toBeGreaterThan(0)
+    expect(tr.every((d) => d.kind === 'write' || d.kind === 'read')).toBe(true)
+  })
+  it('draws from L1 seed for completed Passwort units plus embedded thematic items', () => {
+    const completed = ['pd-a1-l1-1', 'pd-a1-l1-2']
+    const embedded = itemsFromCompletedWords(completed)
+    // generated pd units have empty items; pool must still be non-empty via L1 seed
+    expect(embedded.length).toBe(0)
+    const seed = itemsForCompletedPasswort(completed)
+    expect(seed.length).toBeGreaterThan(0)
     const pairs = matchPairsFromCourse(completed)
-    expect(pairs.length).toBe(items.length)
-    expect(pairs.every((p) => items.some((it) => it.german === p.german && it.zh === p.zh))).toBe(true)
+    expect(pairs.length).toBe(seed.length)
+    expect(pairs.every((p) => seed.some((it) => it.german === p.german && it.zh === p.zh))).toBe(true)
+    expect(pairs.every((p) => p.zh !== '（笔记短语）')).toBe(true)
     const drills = buildCourseSentenceDrills(completed, 8)
+    expect(drills.length).toBeGreaterThan(0)
     for (const d of drills) {
-      expect(items.some((it) => it.sentenceDe === d.sentence.de)).toBe(true)
+      expect(seed.some((it) => it.sentenceDe === d.sentence.de)).toBe(true)
     }
   })
 })
@@ -53,31 +74,22 @@ describe('study homepage no longer lists standalone tool cards', () => {
 })
 
 describe('migration current unit', () => {
-  it('points at first incomplete after old word completions', () => {
+  it('points at first incomplete after early Passwort completions', () => {
     let s = emptyProgress()
-    s = {
-      ...s,
-      completedUnitIds: [
-        'a1-01-greetings',
-        'a1-02-courtesy',
-        'a1-03-pronouns',
-        'a1-04-questions',
-        'a1-05-particles',
-        'a1-06-time',
-      ],
+    for (const id of ['a1-skill-spell', 'pd-a1-l1-1', 'pd-a1-l1-2']) {
+      s = completeUnit(s, id, 1)
     }
-    expect(currentUnitId(s)).toBe('a1-scene-greeting')
-    s = completeUnit(s, 'a1-scene-greeting', 1)
-    // next incomplete after scene-greeting in path is already completed (pronouns), so skip to first incomplete
-    expect(currentUnitId(s)).toBe('a1-scene-directions')
+    expect(currentUnitId(s)).toBe('pd-a1-l1-3')
+    s = completeUnit(s, 'pd-a1-l1-3', 1)
+    expect(currentUnitId(s)).toBe('pd-a1-l1-4')
   })
 })
 
 describe('sentence drills skip sie/Sie case trap', () => {
   it('does not emit cloze whose display blank case disagrees with headword', () => {
     const completed = [
-      'a1-01-greetings',
-      'a1-02-courtesy',
+      'pd-a1-l1-1',
+      'pd-a1-l1-2',
       'a1-03-pronouns',
       'a1-04-questions',
       'a1-05-particles',

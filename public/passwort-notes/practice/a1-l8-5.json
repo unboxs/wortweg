@@ -1,0 +1,380 @@
+{
+  "lessonId": "a1-l8-5",
+  "unitId": "pd-a1-l8-5",
+  "items": [
+    {
+      "id": "pd-a1-l8-5-v1",
+      "german": "der Zettel",
+      "zh": "纸条",
+      "sentenceDe": "der Zettel",
+      "sentenceZh": "纸条",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-5-v2",
+      "german": "die Notiz",
+      "zh": "记录，笔记",
+      "sentenceDe": "die Notiz",
+      "sentenceZh": "记录，笔记",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-5-v3",
+      "german": "Notizen machen",
+      "zh": "做笔记",
+      "sentenceDe": "Notizen machen",
+      "sentenceZh": "做笔记"
+    },
+    {
+      "id": "pd-a1-l8-5-v4",
+      "german": "der Winter",
+      "zh": "冬季",
+      "sentenceDe": "der Winter",
+      "sentenceZh": "冬季",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-5-v5",
+      "german": "das Internet",
+      "zh": "互联网",
+      "sentenceDe": "das Internet",
+      "sentenceZh": "互联网",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-5-v6",
+      "german": "die Internet-Adresse",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Internet-Adresse",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-5-v7",
+      "german": "Fragen stellen",
+      "zh": "提出问题",
+      "sentenceDe": "Fragen stellen",
+      "sentenceZh": "提出问题"
+    },
+    {
+      "id": "pd-a1-l8-5-p1",
+      "german": "in",
+      "zh": "+ 书/报纸/杂志 schreiben",
+      "sentenceDe": "in",
+      "sentenceZh": "+ 书/报纸/杂志 schreiben",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p2",
+      "german": "auf",
+      "zh": "+ 纸条 schreiben",
+      "sentenceDe": "auf",
+      "sentenceZh": "+ 纸条 schreiben",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p3",
+      "german": "backen",
+      "zh": "烤，烘，焙 Wie backt man Lebkuchen? 德式姜饼是怎么烘烤出来的呢？",
+      "sentenceDe": "backen",
+      "sentenceZh": "烤，烘，焙 Wie backt man Lebkuchen? 德式姜饼是怎么烘烤出来的呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p4",
+      "german": "er backt, hat gebacken",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er backt, hat gebacken",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p5",
+      "german": "im Herbst",
+      "zh": "在秋天",
+      "sentenceDe": "im Herbst",
+      "sentenceZh": "在秋天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p6",
+      "german": "im Winter",
+      "zh": "在冬天",
+      "sentenceDe": "im Winter",
+      "sentenceZh": "在冬天",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p7",
+      "german": "Im Winter isst man Lebkuchen. / Im Winter essen wir Lebkuchen.",
+      "zh": "在冬天吃德式姜饼。",
+      "sentenceDe": "Im Winter isst man Lebkuchen. / Im Winter essen wir Lebkuchen.",
+      "sentenceZh": "在冬天吃德式姜饼。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p8",
+      "german": "stehen (im Prospekt)",
+      "zh": "写着，写有 Das Rezept steht nicht in dem Prospekt. 菜谱可没有写在这本广告小册子里。",
+      "sentenceDe": "stehen (im Prospekt)",
+      "sentenceZh": "写着，写有 Das Rezept steht nicht in dem Prospekt. 菜谱可没有写在这本广告小册子里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p9",
+      "german": "Was steht in der Zeitung / im Buch?",
+      "zh": "报纸/书里有什么？",
+      "sentenceDe": "Was steht in der Zeitung / im Buch?",
+      "sentenceZh": "报纸/书里有什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p10",
+      "german": "Was steht auf dem Zettel?",
+      "zh": "纸条上写的什么？",
+      "sentenceDe": "Was steht auf dem Zettel?",
+      "sentenceZh": "纸条上写的什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p11",
+      "german": "im Internet",
+      "zh": "在网络上",
+      "sentenceDe": "im Internet",
+      "sentenceZh": "在网络上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p12",
+      "german": "Wie ist die Internet-Adresse?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie ist die Internet-Adresse?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p13",
+      "german": "dürfen (被)",
+      "zh": "允许 ich darf, er darf, Was wollen und was dürfen Tamaki, Olaf und Sanjita machen? Tamaki, Olaf 和 Sanjita 他们可以做什么？",
+      "sentenceDe": "dürfen (被)",
+      "sentenceZh": "允许 ich darf, er darf, Was wollen und was dürfen Tamaki, Olaf und Sanjita machen? Tamaki, Olaf 和 Sanjita 他们可以做什么？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p14",
+      "german": "eine Frage stellen",
+      "zh": "提一个问题",
+      "sentenceDe": "eine Frage stellen",
+      "sentenceZh": "提一个问题",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p15",
+      "german": "zur (= zu der)",
+      "zh": "到...去",
+      "sentenceDe": "zur (= zu der)",
+      "sentenceZh": "到...去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p16",
+      "german": "Ich muss jetzt zur Arbeit.",
+      "zh": "我现在得去上班了。 (zur = zu der)",
+      "sentenceDe": "Ich muss jetzt zur Arbeit.",
+      "sentenceZh": "我现在得去上班了。 (zur = zu der)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p17",
+      "german": "Ich muss jetzt ins Büro.",
+      "zh": "我得去办公室了。",
+      "sentenceDe": "Ich muss jetzt ins Büro.",
+      "sentenceZh": "我得去办公室了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p18",
+      "german": "Ich muss jetzt zum Unterricht.",
+      "zh": "我得去上课了。 (zum = zu dem)",
+      "sentenceDe": "Ich muss jetzt zum Unterricht.",
+      "sentenceZh": "我得去上课了。 (zum = zu dem)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p19",
+      "german": "Ich muss jetzt zu Frau Schu.",
+      "zh": "我得去Schu老师那里去。",
+      "sentenceDe": "Ich muss jetzt zu Frau Schu.",
+      "sentenceZh": "我得去Schu老师那里去。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p20",
+      "german": "ich kann..., er/sie/es kann...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ich kann..., er/sie/es kann...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p21",
+      "german": "ich muss..., er/sie/es muss...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "ich muss..., er/sie/es muss...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p22",
+      "german": "starker Wunsch",
+      "zh": "强烈的愿望",
+      "sentenceDe": "starker Wunsch",
+      "sentenceZh": "强烈的愿望",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p23",
+      "german": "Plan",
+      "zh": "计划",
+      "sentenceDe": "Plan",
+      "sentenceZh": "计划",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p24",
+      "german": "Wir wollen ein Interview mit dem Bäcker machen.",
+      "zh": "我们想采访一下那个面包师。",
+      "sentenceDe": "Wir wollen ein Interview mit dem Bäcker machen.",
+      "sentenceZh": "我们想采访一下那个面包师。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p25",
+      "german": "Modalverb (wollen)",
+      "zh": "情态动词放第二位，根据人称变位",
+      "sentenceDe": "Modalverb (wollen)",
+      "sentenceZh": "情态动词放第二位，根据人称变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p26",
+      "german": "Infinitiv (machen)",
+      "zh": "动词原形放句尾，构成框架结构",
+      "sentenceDe": "Infinitiv (machen)",
+      "sentenceZh": "动词原形放句尾，构成框架结构",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p27",
+      "german": "Wir möchten ein Interview mit dem Bäcker machen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir möchten ein Interview mit dem Bäcker machen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p28",
+      "german": "wollen",
+      "zh": "强烈的愿望 (小孩子使用更多)",
+      "sentenceDe": "wollen",
+      "sentenceZh": "强烈的愿望 (小孩子使用更多)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p29",
+      "german": "möchten",
+      "zh": "婉转的表达内心的愿望 (成年人表达愿望使用较多，听起来礼貌客气)",
+      "sentenceDe": "möchten",
+      "sentenceZh": "婉转的表达内心的愿望 (成年人表达愿望使用较多，听起来礼貌客气)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p30",
+      "german": "Ich möchte ein Eis essen. (我想吃一个冰淇淋)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich möchte ein Eis essen. (我想吃一个冰淇淋)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p31",
+      "german": "Ich will ein Eis essen. (我非常想吃一个冰淇淋)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich will ein Eis essen. (我非常想吃一个冰淇淋)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p32",
+      "german": "Was wollen Sie dieses Jahr noch machen?",
+      "zh": "(今年您还有什么计划？)",
+      "sentenceDe": "Was wollen Sie dieses Jahr noch machen?",
+      "sentenceZh": "(今年您还有什么计划？)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p33",
+      "german": "Ich will Deutsch weiter lernen.",
+      "zh": "(我想要继续学习德语。)",
+      "sentenceDe": "Ich will Deutsch weiter lernen.",
+      "sentenceZh": "(我想要继续学习德语。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p34",
+      "german": "Ich will Urlaub machen.",
+      "zh": "(我想要度假。)",
+      "sentenceDe": "Ich will Urlaub machen.",
+      "sentenceZh": "(我想要度假。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p35",
+      "german": "Ich will nach Deutschland fliegen.",
+      "zh": "(我想要去德国。)",
+      "sentenceDe": "Ich will nach Deutschland fliegen.",
+      "sentenceZh": "(我想要去德国。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p36",
+      "german": "dürfen: Erlaubnis",
+      "zh": "许可",
+      "sentenceDe": "dürfen: Erlaubnis",
+      "sentenceZh": "许可",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p37",
+      "german": "dürfen nicht: Verbot",
+      "zh": "禁止",
+      "sentenceDe": "dürfen nicht: Verbot",
+      "sentenceZh": "禁止",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p38",
+      "german": "Man darf im Lebkuchenhaus fotografieren.",
+      "zh": "(在姜饼店人们是被允许拍照。)",
+      "sentenceDe": "Man darf im Lebkuchenhaus fotografieren.",
+      "sentenceZh": "(在姜饼店人们是被允许拍照。)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p39",
+      "german": "Der Bäcker darf das Rezept nicht sagen.",
+      "zh": "(面包师不可以讲出姜饼的菜谱。) (dürfen nicht: 不被允许 = das Verbot)",
+      "sentenceDe": "Der Bäcker darf das Rezept nicht sagen.",
+      "sentenceZh": "(面包师不可以讲出姜饼的菜谱。) (dürfen nicht: 不被允许 = das Verbot)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-5-p40",
+      "german": "Ich darf heute Abend aus gehen.",
+      "zh": "(妈妈允许我晚上出去玩。)",
+      "sentenceDe": "Ich darf heute Abend aus gehen.",
+      "sentenceZh": "(妈妈允许我晚上出去玩。)",
+      "pos": "phrase"
+    }
+  ]
+}

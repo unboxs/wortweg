@@ -99,8 +99,8 @@ export default function ExerciseCard({
   if (solved)
     return (
       <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} className="w-full max-w-xl text-center">
-        <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }} className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-amber-400/15">
-          <Check className="text-amber-500 dark:text-amber-300" />
+        <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }} className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-duo-soft">
+          <Check className="text-duo" />
         </motion.div>
         <DeckImage deckId={entry.sourceDeckId} name={entry.imageName} />
         <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{entry.german}</h2>
@@ -237,7 +237,7 @@ export default function ExerciseCard({
           />
         </div>
         {revealed ? (
-          <div className="mt-3 font-mono text-sm text-amber-600 dark:text-amber-300">提示：{entry.german.slice(0, 2)}…</div>
+          <div className="mt-3 font-mono text-sm text-duo">提示：{entry.german.slice(0, 2)}…</div>
         ) : (
           hintLink('听不出来？看提示')
         )}
@@ -295,7 +295,7 @@ export default function ExerciseCard({
           />
         </div>
         {revealed ? (
-          <div className="mt-3 font-mono text-sm text-amber-600 dark:text-amber-300">提示：{entry.german.slice(0, 2)}…</div>
+          <div className="mt-3 font-mono text-sm text-duo">提示：{entry.german.slice(0, 2)}…</div>
         ) : (
           hintLink('想不起来？看提示')
         )}
@@ -319,7 +319,7 @@ export default function ExerciseCard({
           <button
             key={n}
             onClick={() => setPickedIdx(pickedIdx.filter((x) => x !== i))}
-            className="chip border border-amber-400/50 bg-amber-400/10 font-mono text-amber-600 dark:text-amber-300"
+            className="chip border border-[#58cc02]/50 bg-duo-soft font-mono text-duo"
           >
             {shuffled[i]}
           </button>
@@ -338,7 +338,7 @@ export default function ExerciseCard({
               className={`chip border font-mono ${
                 used
                   ? 'cursor-default border-zinc-200 text-zinc-300 dark:border-white/10 dark:text-zinc-600'
-                  : 'border-zinc-200 text-zinc-600 hover:border-amber-400/60 dark:border-white/10 dark:text-zinc-300'
+                  : 'border-zinc-200 text-zinc-600 hover:border-[#58cc02]/60 dark:border-white/10 dark:text-zinc-300'
               }`}
             >
               {w}

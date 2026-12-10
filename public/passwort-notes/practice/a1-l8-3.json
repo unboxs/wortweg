@@ -1,0 +1,462 @@
+{
+  "lessonId": "a1-l8-3",
+  "unitId": "pd-a1-l8-3",
+  "items": [
+    {
+      "id": "pd-a1-l8-3-p1",
+      "german": "beschreiben",
+      "zh": "描述； der Weg 路，路线",
+      "sentenceDe": "beschreiben",
+      "sentenceZh": "描述； der Weg 路，路线",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p2",
+      "german": "= Excuse me!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "= Excuse me!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p3",
+      "german": "Entschuldigen Sie!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Entschuldigen Sie!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p4",
+      "german": "Verzeihen Sie!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Verzeihen Sie!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p5",
+      "german": "Bitte, ...",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Bitte, ...",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p6",
+      "german": "Wo ist der Hauptbahnhof?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo ist der Hauptbahnhof?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p7",
+      "german": "Wo liegt der Hauptbahnhof?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo liegt der Hauptbahnhof?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p8",
+      "german": "liegen (人)",
+      "zh": "平躺， (建筑物/设施) 位于 / liegen 不适合 \"高，尖\" 的建筑物",
+      "sentenceDe": "liegen (人)",
+      "sentenceZh": "平躺， (建筑物/设施) 位于 / liegen 不适合 \"高，尖\" 的建筑物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p9",
+      "german": "Wo finde ich den Hauptbahnhof?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo finde ich den Hauptbahnhof?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p10",
+      "german": "Gibt es hier einen Bahnhof?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Gibt es hier einen Bahnhof?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p11",
+      "german": "Wie komme ich zum Hauptbahnhof?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie komme ich zum Hauptbahnhof?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p12",
+      "german": "Ich suche den Hauptbahnhof.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich suche den Hauptbahnhof.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p13",
+      "german": "Kennen Sie den Hauptbahnhof?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kennen Sie den Hauptbahnhof?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p14",
+      "german": "Tut mir Leid, ich bin auch nicht von hier.",
+      "zh": "对不起，我也不是这里人。",
+      "sentenceDe": "Tut mir Leid, ich bin auch nicht von hier.",
+      "sentenceZh": "对不起，我也不是这里人。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p15",
+      "german": "Tut mir Leid, ich bin auch fremd hier.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Tut mir Leid, ich bin auch fremd hier.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p16",
+      "german": "Der Hauptbahnhof ist/liegt ...",
+      "zh": "火车总站位于...",
+      "sentenceDe": "Der Hauptbahnhof ist/liegt ...",
+      "sentenceZh": "火车总站位于...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p17",
+      "german": "... auf dem Platz.",
+      "zh": "广场上",
+      "sentenceDe": "... auf dem Platz.",
+      "sentenceZh": "广场上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p18",
+      "german": "... in der Berliner Straße.",
+      "zh": "在柏林大街上",
+      "sentenceDe": "... in der Berliner Straße.",
+      "sentenceZh": "在柏林大街上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p19",
+      "german": "... auf der linken Seite.",
+      "zh": "马路左边",
+      "sentenceDe": "... auf der linken Seite.",
+      "sentenceZh": "马路左边",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p20",
+      "german": "... an der Ecke.",
+      "zh": "拐角上",
+      "sentenceDe": "... an der Ecke.",
+      "sentenceZh": "拐角上",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p21",
+      "german": "... hier.",
+      "zh": "这儿",
+      "sentenceDe": "... hier.",
+      "sentenceZh": "这儿",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p22",
+      "german": "... dort.",
+      "zh": "那儿",
+      "sentenceDe": "... dort.",
+      "sentenceZh": "那儿",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p23",
+      "german": "Gehen Sie ...",
+      "zh": "请您...",
+      "sentenceDe": "Gehen Sie ...",
+      "sentenceZh": "请您...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p24",
+      "german": "... immer geradeaus.",
+      "zh": "一直直走",
+      "sentenceDe": "... immer geradeaus.",
+      "sentenceZh": "一直直走",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p25",
+      "german": "... an der Kreuzung rechts/links.",
+      "zh": "在十字路口右转/左转",
+      "sentenceDe": "... an der Kreuzung rechts/links.",
+      "sentenceZh": "在十字路口右转/左转",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p26",
+      "german": "... an der nächsten Kreuzung links.",
+      "zh": "在下个十字路口左转",
+      "sentenceDe": "... an der nächsten Kreuzung links.",
+      "sentenceZh": "在下个十字路口左转",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p27",
+      "german": "... an der ersten Kreuzung links.",
+      "zh": "在第一个路口左转",
+      "sentenceDe": "... an der ersten Kreuzung links.",
+      "sentenceZh": "在第一个路口左转",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p28",
+      "german": "... an der zweiten Kreuzung links.",
+      "zh": "在第二个路口左转",
+      "sentenceDe": "... an der zweiten Kreuzung links.",
+      "sentenceZh": "在第二个路口左转",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p29",
+      "german": "... an der dritten Kreuzung links.",
+      "zh": "在第三个路口左转",
+      "sentenceDe": "... an der dritten Kreuzung links.",
+      "sentenceZh": "在第三个路口左转",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p30",
+      "german": "... an der Ampel links.",
+      "zh": "在红绿灯左转",
+      "sentenceDe": "... an der Ampel links.",
+      "sentenceZh": "在红绿灯左转",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p31",
+      "german": "... die zweite Straße links.",
+      "zh": "在第二条街左转",
+      "sentenceDe": "... die zweite Straße links.",
+      "sentenceZh": "在第二条街左转",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-v1",
+      "german": "das T-Shirt",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "das T-Shirt",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-3-v2",
+      "german": "der Rock",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Rock",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-3-v3",
+      "german": "die Hose",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die Hose",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-3-p32",
+      "german": "die Kleidung (Sg.)",
+      "zh": "衣服总称",
+      "sentenceDe": "die Kleidung (Sg.)",
+      "sentenceZh": "衣服总称",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p33",
+      "german": "Kleidungsstücke (Pl.)",
+      "zh": "衣服",
+      "sentenceDe": "Kleidungsstücke (Pl.)",
+      "sentenceZh": "衣服",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p34",
+      "german": "das Hemd, -en",
+      "zh": "男士衬衫",
+      "sentenceDe": "das Hemd, -en",
+      "sentenceZh": "男士衬衫",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p35",
+      "german": "der Pullover",
+      "zh": "套衫",
+      "sentenceDe": "der Pullover",
+      "sentenceZh": "套衫",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p36",
+      "german": "das Kleid, -er",
+      "zh": "连衣裙",
+      "sentenceDe": "das Kleid, -er",
+      "sentenceZh": "连衣裙",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p37",
+      "german": "der Mantel, Mäntel",
+      "zh": "大衣",
+      "sentenceDe": "der Mantel, Mäntel",
+      "sentenceZh": "大衣",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p38",
+      "german": "der Schuh, -e",
+      "zh": "鞋子",
+      "sentenceDe": "der Schuh, -e",
+      "sentenceZh": "鞋子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p39",
+      "german": "der Sportschuh",
+      "zh": "运动鞋",
+      "sentenceDe": "der Sportschuh",
+      "sentenceZh": "运动鞋",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p40",
+      "german": "die Jacke, -n",
+      "zh": "夹克",
+      "sentenceDe": "die Jacke, -n",
+      "sentenceZh": "夹克",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p41",
+      "german": "eine Hose)",
+      "zh": "裤子 (一条裤子",
+      "sentenceDe": "eine Hose)",
+      "sentenceZh": "裤子 (一条裤子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p42",
+      "german": "die Bluse, -n",
+      "zh": "女士衬衫",
+      "sentenceDe": "die Bluse, -n",
+      "sentenceZh": "女士衬衫",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p43",
+      "german": "gelb",
+      "zh": "黄色",
+      "sentenceDe": "gelb",
+      "sentenceZh": "黄色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p44",
+      "german": "blau",
+      "zh": "蓝色",
+      "sentenceDe": "blau",
+      "sentenceZh": "蓝色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p45",
+      "german": "grün",
+      "zh": "绿色",
+      "sentenceDe": "grün",
+      "sentenceZh": "绿色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p46",
+      "german": "rot",
+      "zh": "红色",
+      "sentenceDe": "rot",
+      "sentenceZh": "红色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p47",
+      "german": "braun",
+      "zh": "棕色/咖啡色",
+      "sentenceDe": "braun",
+      "sentenceZh": "棕色/咖啡色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p48",
+      "german": "grau",
+      "zh": "灰色",
+      "sentenceDe": "grau",
+      "sentenceZh": "灰色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p49",
+      "german": "weiß",
+      "zh": "白色",
+      "sentenceDe": "weiß",
+      "sentenceZh": "白色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p50",
+      "german": "schwarz",
+      "zh": "黑色",
+      "sentenceDe": "schwarz",
+      "sentenceZh": "黑色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p51",
+      "german": "hell",
+      "zh": "+ 颜色 = 浅...色",
+      "sentenceDe": "hell",
+      "sentenceZh": "+ 颜色 = 浅...色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p52",
+      "german": "dunkel",
+      "zh": "+ 颜色 = 深...色",
+      "sentenceDe": "dunkel",
+      "sentenceZh": "+ 颜色 = 深...色",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p53",
+      "german": "hellblau",
+      "zh": "浅蓝, dunkelblau 深蓝",
+      "sentenceDe": "hellblau",
+      "sentenceZh": "浅蓝, dunkelblau 深蓝",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-3-p54",
+      "german": "Vergleich (对比)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Vergleich (对比)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

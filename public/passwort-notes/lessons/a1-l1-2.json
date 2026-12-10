@@ -1,0 +1,1093 @@
+{
+  "id": "a1-l1-2",
+  "level": "A1",
+  "lektion": 1,
+  "teil": 2,
+  "title": "Lektion 1-2 Woher kommen Sie?",
+  "topic": "Woher kommen Sie?",
+  "excerpt": "介绍自己的籍贯，国籍，居住地，并针对其提问和回答",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 1"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 1"
+  ],
+  "date": "2013-06-02",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%201/2013/06/02/lektion-1-2.html",
+  "images": [
+    {
+      "path": "img/Passwort Deutsch/A1/Lektion 1-2/Frage.png",
+      "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%201-2/Frage.png",
+      "local_file": "repo/img/Passwort Deutsch/A1/Lektion 1-2/Frage.png",
+      "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%201-2/Frage.png"
+    }
+  ],
+  "sections": [
+    {
+      "id": "a1-l1-2-s01",
+      "order": 1,
+      "heading": "sich vorstellen (自我介绍)",
+      "level": "h2",
+      "heading_path": [
+        "sich vorstellen (自我介绍)"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s02",
+      "order": 2,
+      "heading": "如何介绍自己的籍贯：",
+      "level": "h3",
+      "heading_path": [
+        "sich vorstellen (自我介绍)",
+        "如何介绍自己的籍贯："
+      ],
+      "kind": "phrases",
+      "body_text": "- Ich komme aus Beijing.\n- Ich bin aus Beijing.\n[note] aus 与英语 from 的区别：\n[note] - from 可表示从某个空间，方向过来。\n[note] - aus 只可表示从某个空间里出来。",
+      "notes_zh": "aus 与英语 from 的区别：\nfrom 可表示从某个空间，方向过来。\naus 只可表示从某个空间里出来。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ich komme aus Beijing.",
+              "children": []
+            },
+            {
+              "text": "Ich bin aus Beijing.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "aus 与英语 from 的区别："
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "from 可表示从某个空间，方向过来。",
+                  "children": []
+                },
+                {
+                  "text": "aus 只可表示从某个空间里出来。",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich komme aus Beijing.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin aus Beijing.",
+          "kind": "sentence"
+        },
+        {
+          "de": "aus",
+          "zh": "与英语 from 的区别",
+          "kind": "word"
+        },
+        {
+          "de": "from",
+          "zh": "可表示从某个空间，方向过来。",
+          "kind": "word"
+        },
+        {
+          "de": "aus",
+          "zh": "只可表示从某个空间里出来。",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s03",
+      "order": 3,
+      "heading": "如何介绍自己的国籍：",
+      "level": "h3",
+      "heading_path": [
+        "sich vorstellen (自我介绍)",
+        "如何介绍自己的国籍："
+      ],
+      "kind": "phrases",
+      "body_text": "- Ich komme aus China.\n- Ich bin aus China.",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ich komme aus China.",
+              "children": []
+            },
+            {
+              "text": "Ich bin aus China.",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich komme aus China.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin aus China.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s04",
+      "order": 4,
+      "heading": "如何介绍自己的居住地（所在地）：",
+      "level": "h3",
+      "heading_path": [
+        "sich vorstellen (自我介绍)",
+        "如何介绍自己的居住地（所在地）："
+      ],
+      "kind": "phrases",
+      "body_text": "- Ich wohne in Shanghai.\n- Ich bin in Shanghai.",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ich wohne in Shanghai.",
+              "children": []
+            },
+            {
+              "text": "Ich bin in Shanghai.",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich wohne in Shanghai.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich bin in Shanghai.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s05",
+      "order": 5,
+      "heading": "Fragen stellen (提问)",
+      "level": "h2",
+      "heading_path": [
+        "Fragen stellen (提问)"
+      ],
+      "kind": "phrases",
+      "body_text": "- Wie heißen Sie?\n- Woher kommen Sie?\n- Wo wohnen Sie?\n其中，wie，wo，woher 三个疑问词分别对应英语中的 how，where，where...from，意为“怎样”，“在哪里”，“从哪里”。\n[note] 德语中所有的特殊疑问词都是由字母 w 开头的。\n[note] 疑问词 woher 中的 h 并不是作为其前面的字母 o 的长音标志而存在，在这里 h 是要发音的。 woher 可以视为由 wo 和 her (到说话人的地方来) 合成，her 中的 h 是发音的，所以 woher 中 h 也要发音。 另外，与 woher 相对的是 wohin，由 wo 和 hin (到离开说话人的地方) 合成，同样的，wohin 中的 h 也要发音。",
+      "notes_zh": "德语中所有的特殊疑问词都是由字母 w 开头的。\n疑问词 woher 中的 h 并不是作为其前面的字母 o 的长音标志而存在，在这里 h 是要发音的。 woher 可以视为由 wo 和 her (到说话人的地方来) 合成，her 中的 h 是发音的，所以 woher 中 h 也要发音。 另外，与 woher 相对的是 wohin，由 wo 和 hin (到离开说话人的地方) 合成，同样的，wohin 中的 h 也要发音。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Wie heißen Sie?",
+              "children": []
+            },
+            {
+              "text": "Woher kommen Sie?",
+              "children": []
+            },
+            {
+              "text": "Wo wohnen Sie?",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "其中，wie，wo，woher 三个疑问词分别对应英语中的 how，where，where...from，意为“怎样”，“在哪里”，“从哪里”。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "德语中所有的特殊疑问词都是由字母 w 开头的。"
+            },
+            {
+              "type": "paragraph",
+              "text": "疑问词 woher 中的 h 并不是作为其前面的字母 o 的长音标志而存在，在这里 h 是要发音的。 woher 可以视为由 wo 和 her (到说话人的地方来) 合成，her 中的 h 是发音的，所以 woher 中 h 也要发音。 另外，与 woher 相对的是 wohin，由 wo 和 hin (到离开说话人的地方) 合成，同样的，wohin 中的 h 也要发音。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie heißen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Woher kommen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo wohnen Sie?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s06",
+      "order": 6,
+      "heading": "问与答",
+      "level": "h2",
+      "heading_path": [
+        "问与答"
+      ],
+      "kind": "mixed",
+      "body_text": "如何来回答以上三个问题呢？\n双方是 Sie 的关系：\ndie Frage -n 问题 | die Antwort -en 回答 | 备注\nWie heißen Sie? | Ich heiße Anna Bauer. / Ich heiße Bauer. | 动词 heißen 既可以接姓也可以接名\nWoher kommen Sie? | Ich komme aus Berlin. | \nWo wohnen Sie? | Ich wohne in Shanghai. | \n双方是 du 的关系：\ndie Frage -n 问题 | die Antwort -en 回答 | 备注\nWie heißt du? | Ich heiße Anna Bauer. | 虽然是 duzen，但双方也有可能是不认识的，如学生之间。\nWoher kommst du? | Ich komme aus Berlin. | \nWo wohnst du? | Ich wohne in Shanghai. | \n[note] 动词变位的规则：\n[note] - ich 引导的动词都是以 e 结尾\n[note] - du 后的动词大多以 st 结尾\n[note] - Sie 后的动词为原形",
+      "notes_zh": "动词变位的规则：\nich 引导的动词都是以 e 结尾\ndu 后的动词大多以 st 结尾\nSie 后的动词为原形",
+      "tables": [
+        {
+          "header": [
+            "die Frage -n 问题",
+            "die Antwort -en 回答",
+            "备注"
+          ],
+          "rows": [
+            [
+              "die Frage -n 问题",
+              "die Antwort -en 回答",
+              "备注"
+            ],
+            [
+              "Wie heißen Sie?",
+              "Ich heiße Anna Bauer. / Ich heiße Bauer.",
+              "动词 heißen 既可以接姓也可以接名"
+            ],
+            [
+              "Woher kommen Sie?",
+              "Ich komme aus Berlin.",
+              ""
+            ],
+            [
+              "Wo wohnen Sie?",
+              "Ich wohne in Shanghai.",
+              ""
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        },
+        {
+          "header": [
+            "die Frage -n 问题",
+            "die Antwort -en 回答",
+            "备注"
+          ],
+          "rows": [
+            [
+              "die Frage -n 问题",
+              "die Antwort -en 回答",
+              "备注"
+            ],
+            [
+              "Wie heißt du?",
+              "Ich heiße Anna Bauer.",
+              "虽然是 duzen，但双方也有可能是不认识的，如学生之间。"
+            ],
+            [
+              "Woher kommst du?",
+              "Ich komme aus Berlin.",
+              ""
+            ],
+            [
+              "Wo wohnst du?",
+              "Ich wohne in Shanghai.",
+              ""
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "如何来回答以上三个问题呢？"
+        },
+        {
+          "type": "paragraph",
+          "text": "双方是 Sie 的关系："
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "die Frage -n 问题",
+              "die Antwort -en 回答",
+              "备注"
+            ],
+            "rows": [
+              [
+                "die Frage -n 问题",
+                "die Antwort -en 回答",
+                "备注"
+              ],
+              [
+                "Wie heißen Sie?",
+                "Ich heiße Anna Bauer. / Ich heiße Bauer.",
+                "动词 heißen 既可以接姓也可以接名"
+              ],
+              [
+                "Woher kommen Sie?",
+                "Ich komme aus Berlin.",
+                ""
+              ],
+              [
+                "Wo wohnen Sie?",
+                "Ich wohne in Shanghai.",
+                ""
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "双方是 du 的关系："
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "die Frage -n 问题",
+              "die Antwort -en 回答",
+              "备注"
+            ],
+            "rows": [
+              [
+                "die Frage -n 问题",
+                "die Antwort -en 回答",
+                "备注"
+              ],
+              [
+                "Wie heißt du?",
+                "Ich heiße Anna Bauer.",
+                "虽然是 duzen，但双方也有可能是不认识的，如学生之间。"
+              ],
+              [
+                "Woher kommst du?",
+                "Ich komme aus Berlin.",
+                ""
+              ],
+              [
+                "Wo wohnst du?",
+                "Ich wohne in Shanghai.",
+                ""
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "动词变位的规则："
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "ich 引导的动词都是以 e 结尾",
+                  "children": []
+                },
+                {
+                  "text": "du 后的动词大多以 st 结尾",
+                  "children": []
+                },
+                {
+                  "text": "Sie 后的动词为原形",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie heißen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich heiße Anna Bauer. / Ich heiße Bauer.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Woher kommen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich komme aus Berlin.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo wohnen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich wohne in Shanghai.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie heißt du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich heiße Anna Bauer.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Woher kommst du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo wohnst du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "ich",
+          "zh": "引导的动词都是以 e 结尾",
+          "kind": "word"
+        },
+        {
+          "de": "du",
+          "zh": "后的动词大多以 st 结尾",
+          "kind": "word"
+        },
+        {
+          "de": "Sie",
+          "zh": "后的动词为原形",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s07",
+      "order": 7,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "[image] img/Passwort Deutsch/A1/Lektion 1-2/Frage.png\n[note] 两种疑问句的差别：\n[note] 语序不一样：\n[note] - 特殊疑问句 = 特殊疑问词 + 动词 + 主语\n[note] - 一般疑问句 = 动词 + 主语 + 其他部分\n[note] 语音语调不一样：\n[note] - 特殊疑问句用降调\n[note] - 一般疑问句用升调",
+      "notes_zh": "两种疑问句的差别：\n语序不一样：\n特殊疑问句 = 特殊疑问词 + 动词 + 主语\n一般疑问句 = 动词 + 主语 + 其他部分\n语音语调不一样：\n特殊疑问句用降调\n一般疑问句用升调",
+      "tables": [],
+      "images": [
+        {
+          "path": "img/Passwort Deutsch/A1/Lektion 1-2/Frage.png",
+          "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%201-2/Frage.png",
+          "local_file": "repo/img/Passwort Deutsch/A1/Lektion 1-2/Frage.png",
+          "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A1/Lektion%201-2/Frage.png"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "image": {
+            "path": "img/Passwort Deutsch/A1/Lektion 1-2/Frage.png",
+            "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A1/Lektion%201-2/Frage.png",
+            "local_file": "repo/img/Passwort Deutsch/A1/Lektion 1-2/Frage.png"
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "两种疑问句的差别："
+            },
+            {
+              "type": "paragraph",
+              "text": "语序不一样："
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "特殊疑问句 = 特殊疑问词 + 动词 + 主语",
+                  "children": []
+                },
+                {
+                  "text": "一般疑问句 = 动词 + 主语 + 其他部分",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "语音语调不一样："
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "特殊疑问句用降调",
+                  "children": []
+                },
+                {
+                  "text": "一般疑问句用升调",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s08",
+      "order": 8,
+      "heading": "Satzarten und Wortstellung (句型及语序)",
+      "level": "h2",
+      "heading_path": [
+        "Satzarten und Wortstellung (句型及语序)"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s09",
+      "order": 9,
+      "heading": "Aussagesatz (陈述句)",
+      "level": "h3",
+      "heading_path": [
+        "Satzarten und Wortstellung (句型及语序)",
+        "Aussagesatz (陈述句)"
+      ],
+      "kind": "mixed",
+      "body_text": " | Position II | \nIch | komme | aus Russland.\nIch | wohne | in Frankfurt.\nMein Name | ist | Hansen.\n- 句式特点1：叙述一个事实，可以肯定也可以否定，以句号结尾\n- 句式特点2：动词都位于第二位（按句子成分划分），句调为降调",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "",
+            "Position II",
+            ""
+          ],
+          "rows": [
+            [
+              "",
+              "Position II",
+              ""
+            ],
+            [
+              "Ich",
+              "komme",
+              "aus Russland."
+            ],
+            [
+              "Ich",
+              "wohne",
+              "in Frankfurt."
+            ],
+            [
+              "Mein Name",
+              "ist",
+              "Hansen."
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "",
+              "Position II",
+              ""
+            ],
+            "rows": [
+              [
+                "",
+                "Position II",
+                ""
+              ],
+              [
+                "Ich",
+                "komme",
+                "aus Russland."
+              ],
+              [
+                "Ich",
+                "wohne",
+                "in Frankfurt."
+              ],
+              [
+                "Mein Name",
+                "ist",
+                "Hansen."
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "句式特点1：叙述一个事实，可以肯定也可以否定，以句号结尾",
+              "children": []
+            },
+            {
+              "text": "句式特点2：动词都位于第二位（按句子成分划分），句调为降调",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich komme aus Russland.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich wohne in Frankfurt.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Mein Name ist Hansen.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s10",
+      "order": 10,
+      "heading": "W-Frage (特殊疑问句)",
+      "level": "h3",
+      "heading_path": [
+        "Satzarten und Wortstellung (句型及语序)",
+        "W-Frage (特殊疑问句)"
+      ],
+      "kind": "mixed",
+      "body_text": " | Position II | \nWoher | kommst | du?\nWie | heißt | du?\nWo | wohnen | Sie?\n- 句式特点1：动词在第二位，句子末尾降调，以问号结尾\n- 句式特点2：第一位一定是特殊疑问词",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "",
+            "Position II",
+            ""
+          ],
+          "rows": [
+            [
+              "",
+              "Position II",
+              ""
+            ],
+            [
+              "Woher",
+              "kommst",
+              "du?"
+            ],
+            [
+              "Wie",
+              "heißt",
+              "du?"
+            ],
+            [
+              "Wo",
+              "wohnen",
+              "Sie?"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "",
+              "Position II",
+              ""
+            ],
+            "rows": [
+              [
+                "",
+                "Position II",
+                ""
+              ],
+              [
+                "Woher",
+                "kommst",
+                "du?"
+              ],
+              [
+                "Wie",
+                "heißt",
+                "du?"
+              ],
+              [
+                "Wo",
+                "wohnen",
+                "Sie?"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "句式特点1：动词在第二位，句子末尾降调，以问号结尾",
+              "children": []
+            },
+            {
+              "text": "句式特点2：第一位一定是特殊疑问词",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Woher kommst du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie heißt du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo wohnen Sie?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s11",
+      "order": 11,
+      "heading": "Ja-/Nein-Frage (一般疑问句)",
+      "level": "h3",
+      "heading_path": [
+        "Satzarten und Wortstellung (句型及语序)",
+        "Ja-/Nein-Frage (一般疑问句)"
+      ],
+      "kind": "mixed",
+      "body_text": "Position I |  | \nSind | Sie | Herr Bauer?\nKommen | Sie | aus Beijing?\nWohnen | Sie | in Shanghai?\n- 句式特点1：动词位于第一位，句末升调",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "Position I",
+            "",
+            ""
+          ],
+          "rows": [
+            [
+              "Position I",
+              "",
+              ""
+            ],
+            [
+              "Sind",
+              "Sie",
+              "Herr Bauer?"
+            ],
+            [
+              "Kommen",
+              "Sie",
+              "aus Beijing?"
+            ],
+            [
+              "Wohnen",
+              "Sie",
+              "in Shanghai?"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "Position I",
+              "",
+              ""
+            ],
+            "rows": [
+              [
+                "Position I",
+                "",
+                ""
+              ],
+              [
+                "Sind",
+                "Sie",
+                "Herr Bauer?"
+              ],
+              [
+                "Kommen",
+                "Sie",
+                "aus Beijing?"
+              ],
+              [
+                "Wohnen",
+                "Sie",
+                "in Shanghai?"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "句式特点1：动词位于第一位，句末升调",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Sind Sie Herr Bauer?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kommen Sie aus Beijing?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wohnen Sie in Shanghai?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s12",
+      "order": 12,
+      "heading": "Imperativ-Satz (祈使句)",
+      "level": "h3",
+      "heading_path": [
+        "Satzarten und Wortstellung (句型及语序)",
+        "Imperativ-Satz (祈使句)"
+      ],
+      "kind": "mixed",
+      "body_text": "Position I |  | \nHören | Sie | bitte!\nSprechen | Sie | bitte!\n- 句式特点1：祈使句也就是命令句，表达一个命令\n- 句式特点2：动词位于第一位，当对象是“您”的时候，\"Sie\"作为主语一定要出现在句中第二位，加上小品词“bitte”可以舒缓语气，更有礼貌",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "Position I",
+            "",
+            ""
+          ],
+          "rows": [
+            [
+              "Position I",
+              "",
+              ""
+            ],
+            [
+              "Hören",
+              "Sie",
+              "bitte!"
+            ],
+            [
+              "Sprechen",
+              "Sie",
+              "bitte!"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "Position I",
+              "",
+              ""
+            ],
+            "rows": [
+              [
+                "Position I",
+                "",
+                ""
+              ],
+              [
+                "Hören",
+                "Sie",
+                "bitte!"
+              ],
+              [
+                "Sprechen",
+                "Sie",
+                "bitte!"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "句式特点1：祈使句也就是命令句，表达一个命令",
+              "children": []
+            },
+            {
+              "text": "句式特点2：动词位于第一位，当对象是“您”的时候，\"Sie\"作为主语一定要出现在句中第二位，加上小品词“bitte”可以舒缓语气，更有礼貌",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Hören Sie bitte!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sprechen Sie bitte!",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-2-s13",
+      "order": 13,
+      "heading": "补充知识",
+      "level": "h2",
+      "heading_path": [
+        "补充知识"
+      ],
+      "kind": "other",
+      "body_text": "以 -ieren 结尾的动词，重音全部都在 ie 上。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "以 -ieren 结尾的动词，重音全部都在 ie 上。"
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    }
+  ]
+}

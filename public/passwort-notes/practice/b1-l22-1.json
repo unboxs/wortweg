@@ -1,0 +1,533 @@
+{
+  "lessonId": "b1-l22-1",
+  "unitId": "pd-b1-l22-1",
+  "items": [
+    {
+      "id": "pd-b1-l22-1-v1",
+      "german": "das Gesundheitszentrum",
+      "zh": "健康中心",
+      "sentenceDe": "das Gesundheitszentrum",
+      "sentenceZh": "健康中心",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v2",
+      "german": "der Krankengymnast",
+      "zh": "专为病人作医疗体操的护理人员",
+      "sentenceDe": "der Krankengymnast",
+      "sentenceZh": "专为病人作医疗体操的护理人员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v3",
+      "german": "die Gymnastik",
+      "zh": "体操",
+      "sentenceDe": "die Gymnastik",
+      "sentenceZh": "体操",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v4",
+      "german": "der Heilpraktiker",
+      "zh": "(未经国家考核但持有开业执照的) 医师",
+      "sentenceDe": "der Heilpraktiker",
+      "sentenceZh": "(未经国家考核但持有开业执照的) 医师",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v5",
+      "german": "die Praxis",
+      "zh": "实践，诊所",
+      "sentenceDe": "die Praxis",
+      "sentenceZh": "实践，诊所",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v6",
+      "german": "der Praktiker",
+      "zh": "实践家/非专业的开业的医生",
+      "sentenceDe": "der Praktiker",
+      "sentenceZh": "实践家/非专业的开业的医生",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v7",
+      "german": "der Bauernhof",
+      "zh": "农民的田庄",
+      "sentenceDe": "der Bauernhof",
+      "sentenceZh": "农民的田庄",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v8",
+      "german": "der Landwirt",
+      "zh": "农场主",
+      "sentenceDe": "der Landwirt",
+      "sentenceZh": "农场主",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v9",
+      "german": "der Wirt",
+      "zh": "(小饭店，小旅馆的) 店主",
+      "sentenceDe": "der Wirt",
+      "sentenceZh": "(小饭店，小旅馆的) 店主",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v10",
+      "german": "der Ski",
+      "zh": "滑雪板",
+      "sentenceDe": "der Ski",
+      "sentenceZh": "滑雪板",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v11",
+      "german": "Ski fahren",
+      "zh": "滑雪",
+      "sentenceDe": "Ski fahren",
+      "sentenceZh": "滑雪"
+    },
+    {
+      "id": "pd-b1-l22-1-v12",
+      "german": "die Skipiste",
+      "zh": "滑雪道",
+      "sentenceDe": "die Skipiste",
+      "sentenceZh": "滑雪道",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v13",
+      "german": "der Verkehrsverein",
+      "zh": "地方旅行社",
+      "sentenceDe": "der Verkehrsverein",
+      "sentenceZh": "地方旅行社",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v14",
+      "german": "der Verkehr",
+      "zh": "旅游业 (相当于：der Tourismus)",
+      "sentenceDe": "der Verkehr",
+      "sentenceZh": "旅游业 (相当于：der Tourismus)",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v15",
+      "german": "das Verfahren",
+      "zh": "方法",
+      "sentenceDe": "das Verfahren",
+      "sentenceZh": "方法",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v16",
+      "german": "die Unterscheidung",
+      "zh": "区别",
+      "sentenceDe": "die Unterscheidung",
+      "sentenceZh": "区别",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v17",
+      "german": "der Unterschied",
+      "zh": "区别",
+      "sentenceDe": "der Unterschied",
+      "sentenceZh": "区别",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v18",
+      "german": "die Unterscheidung",
+      "zh": "强调区分这个动作",
+      "sentenceDe": "die Unterscheidung",
+      "sentenceZh": "强调区分这个动作",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v19",
+      "german": "das Herkunftsland",
+      "zh": "来源国",
+      "sentenceDe": "das Herkunftsland",
+      "sentenceZh": "来源国",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-v20",
+      "german": "die Herkunft",
+      "zh": "来源",
+      "sentenceDe": "die Herkunft",
+      "sentenceZh": "来源",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-p1",
+      "german": "an/nehmen",
+      "zh": "认为；设想 Ich nehme an, dass im Winter viele Touristen hierher kommen. 我估计冬天有很多游客来到这里。",
+      "sentenceDe": "an/nehmen",
+      "sentenceZh": "认为；设想 Ich nehme an, dass im Winter viele Touristen hierher kommen. 我估计冬天有很多游客来到这里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p2",
+      "german": "wahrscheinlich",
+      "zh": "很可能的 Wahrscheinlich ist es in Pontresina auch im Sommer sehr schön. 可能夏天的 Pontresina 也是非常漂亮的吧。",
+      "sentenceDe": "wahrscheinlich",
+      "sentenceZh": "很可能的 Wahrscheinlich ist es in Pontresina auch im Sommer sehr schön. 可能夏天的 Pontresina 也是非常漂亮的吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p3",
+      "german": "vielleicht",
+      "zh": "近义词",
+      "sentenceDe": "vielleicht",
+      "sentenceZh": "近义词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p4",
+      "german": "wahrscheinlich > vielleicht",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wahrscheinlich > vielleicht",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p5",
+      "german": "heilen (及物动词)",
+      "zh": "治愈",
+      "sentenceDe": "heilen (及物动词)",
+      "sentenceZh": "治愈",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p6",
+      "german": "behandeln",
+      "zh": "治疗 Fabrizia Gadola behandelt gerade einen Patienten. Fabrizia Gadola 正在给一位病人做治疗。",
+      "sentenceDe": "behandeln",
+      "sentenceZh": "治疗 Fabrizia Gadola behandelt gerade einen Patienten. Fabrizia Gadola 正在给一位病人做治疗。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p7",
+      "german": "heilen",
+      "zh": "侧重治愈的结果。",
+      "sentenceDe": "heilen",
+      "sentenceZh": "侧重治愈的结果。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p8",
+      "german": "melken",
+      "zh": "挤奶 Die Kühe müssen jeden Tag gemolken werden. 奶牛们必须每天被挤奶。",
+      "sentenceDe": "melken",
+      "sentenceZh": "挤奶 Die Kühe müssen jeden Tag gemolken werden. 奶牛们必须每天被挤奶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p9",
+      "german": "er milkt, molk, hat gemolken",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er milkt, molk, hat gemolken",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p10",
+      "german": "ein Paar",
+      "zh": "一双，一对，一副",
+      "sentenceDe": "ein Paar",
+      "sentenceZh": "一双，一对，一副",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p11",
+      "german": "ein paar",
+      "zh": "一些 = einige",
+      "sentenceDe": "ein paar",
+      "sentenceZh": "一些 = einige",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p12",
+      "german": "vermitteln",
+      "zh": "把 … 介绍给 Frau Caflisch vermittelt ein Zimmer an einen Feriengast aus Deutschland. Caflisch 女士将这个房间介绍给了前来度假的德国游客。",
+      "sentenceDe": "vermitteln",
+      "sentenceZh": "把 … 介绍给 Frau Caflisch vermittelt ein Zimmer an einen Feriengast aus Deutschland. Caflisch 女士将这个房间介绍给了前来度假的德国游客。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p13",
+      "german": "etwas (A) an jn vermitteln",
+      "zh": "把某物介绍给某人",
+      "sentenceDe": "etwas (A) an jn vermitteln",
+      "sentenceZh": "把某物介绍给某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p14",
+      "german": "vermutlich",
+      "zh": "大概；也许 Vermutlich lebt der Skilehrer in Pontresina. 那个滑雪教练很有可能就是生活在 Pontresina 的吧。",
+      "sentenceDe": "vermutlich",
+      "sentenceZh": "大概；也许 Vermutlich lebt der Skilehrer in Pontresina. 那个滑雪教练很有可能就是生活在 Pontresina 的吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p15",
+      "german": "vermutlich = wahrscheinlich",
+      "zh": "（笔记短语）",
+      "sentenceDe": "vermutlich = wahrscheinlich",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p16",
+      "german": "vermutlich > vielleicht",
+      "zh": "（笔记短语）",
+      "sentenceDe": "vermutlich > vielleicht",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p17",
+      "german": "es handelt sich um",
+      "zh": "涉及到，关系到 Bei welhen Anzeigen handelt es sich wohl um Medizin? 哪些广告的主题可能是和医学有关的？",
+      "sentenceDe": "es handelt sich um",
+      "sentenceZh": "涉及到，关系到 Bei welhen Anzeigen handelt es sich wohl um Medizin? 哪些广告的主题可能是和医学有关的？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p18",
+      "german": "es geht um",
+      "zh": "（笔记短语）",
+      "sentenceDe": "es geht um",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p19",
+      "german": "Es geht in diesem Film um Liebe.",
+      "zh": "这部电影的主题是爱情。",
+      "sentenceDe": "Es geht in diesem Film um Liebe.",
+      "sentenceZh": "这部电影的主题是爱情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p20",
+      "german": "aus/probieren",
+      "zh": "试用，(第一次) 尝试 Was haben Sie selbst schon einmal ausprobiert? 这些里面哪些是您亲自尝试过的呢。",
+      "sentenceDe": "aus/probieren",
+      "sentenceZh": "试用，(第一次) 尝试 Was haben Sie selbst schon einmal ausprobiert? 这些里面哪些是您亲自尝试过的呢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p21",
+      "german": "die Methode",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die Methode",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p22",
+      "german": "unterscheiden vt.",
+      "zh": "区分",
+      "sentenceDe": "unterscheiden vt.",
+      "sentenceZh": "区分",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-v21",
+      "german": "das Rezept",
+      "zh": "药方，处方",
+      "sentenceDe": "das Rezept",
+      "sentenceZh": "药方，处方",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-1-p23",
+      "german": "… aber sonst - super, ehrlich!",
+      "zh": "除此之外都非常的好 - 我说的可是实话哦！",
+      "sentenceDe": "… aber sonst - super, ehrlich!",
+      "sentenceZh": "除此之外都非常的好 - 我说的可是实话哦！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p24",
+      "german": "ehrlich",
+      "zh": "说实话地",
+      "sentenceDe": "ehrlich",
+      "sentenceZh": "说实话地",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p25",
+      "german": "Ja, doch, nehmen Sie die Arbikasalbe weiter, die ist auf jeden Fall förderlich.",
+      "zh": "请您继续使用 Arbika 软膏，这个软膏无论如何都是有帮助的。",
+      "sentenceDe": "Ja, doch, nehmen Sie die Arbikasalbe weiter, die ist auf jeden Fall förderlich.",
+      "sentenceZh": "请您继续使用 Arbika 软膏，这个软膏无论如何都是有帮助的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p26",
+      "german": "auf jeden Fall",
+      "zh": "无论如何",
+      "sentenceDe": "auf jeden Fall",
+      "sentenceZh": "无论如何",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p27",
+      "german": "Und wie gesagt: Aufpassen mit tierischen Eiweiß und Kaffee, dafür mehr Obst, Gemüse und Getreide.",
+      "zh": "我之前已经跟你说过了：动物类的蛋白和咖啡一定要小心，相反要多吃水果，蔬菜和谷物。",
+      "sentenceDe": "Und wie gesagt: Aufpassen mit tierischen Eiweiß und Kaffee, dafür mehr Obst, Gemüse und Getreide.",
+      "sentenceZh": "我之前已经跟你说过了：动物类的蛋白和咖啡一定要小心，相反要多吃水果，蔬菜和谷物。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p28",
+      "german": "auf/passen",
+      "zh": "注意，小心",
+      "sentenceDe": "auf/passen",
+      "sentenceZh": "注意，小心",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p29",
+      "german": "So, und hier ist das Rezept für die D30-Globuli, bitte sehr! Sehe ich Sie nächste Woche dann wieder?",
+      "zh": "这是 D30-Globuli 的药方！下周我还能看到您吗？",
+      "sentenceDe": "So, und hier ist das Rezept für die D30-Globuli, bitte sehr! Sehe ich Sie nächste Woche dann wieder?",
+      "sentenceZh": "这是 D30-Globuli 的药方！下周我还能看到您吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p30",
+      "german": "Ich weiß schon, wir hätten im Voraus buchen sollen.",
+      "zh": "我知道的，我们应该事先预定一下的。",
+      "sentenceDe": "Ich weiß schon, wir hätten im Voraus buchen sollen.",
+      "sentenceZh": "我知道的，我们应该事先预定一下的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p31",
+      "german": "im Voraus",
+      "zh": "事先",
+      "sentenceDe": "im Voraus",
+      "sentenceZh": "事先",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p32",
+      "german": "vielleicht/eventuell",
+      "zh": "第一类 (可能性低/二三成把握)",
+      "sentenceDe": "vielleicht/eventuell",
+      "sentenceZh": "第一类 (可能性低/二三成把握)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p33",
+      "german": "vermutlich/wohl/wahrscheinlich",
+      "zh": "第二类 (可能性稍大/五六成把握)",
+      "sentenceDe": "vermutlich/wohl/wahrscheinlich",
+      "sentenceZh": "第二类 (可能性稍大/五六成把握)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p34",
+      "german": "bestimmt/sicher",
+      "zh": "第三类 (非常确定/把握接近百分之一百)",
+      "sentenceDe": "bestimmt/sicher",
+      "sentenceZh": "第三类 (非常确定/把握接近百分之一百)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p35",
+      "german": "Haben wir heute Regen?",
+      "zh": "今天下雨吗？",
+      "sentenceDe": "Haben wir heute Regen?",
+      "sentenceZh": "今天下雨吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p36",
+      "german": "Wir haben heute bestimmt Regen.",
+      "zh": "今天肯定要下雨。",
+      "sentenceDe": "Wir haben heute bestimmt Regen.",
+      "sentenceZh": "今天肯定要下雨。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p37",
+      "german": "Wir haben heute wahrscheinlich Regen.",
+      "zh": "今天很可能有雨。",
+      "sentenceDe": "Wir haben heute wahrscheinlich Regen.",
+      "sentenceZh": "今天很可能有雨。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p38",
+      "german": "Wir haben heute vielleicht Regen.",
+      "zh": "今天可能会下雨。",
+      "sentenceDe": "Wir haben heute vielleicht Regen.",
+      "sentenceZh": "今天可能会下雨。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p39",
+      "german": "Haben Sie morgen Zeit? Gehen wir zusammen zum Essen?",
+      "zh": "明天你有空吗？我们一起去吃饭吧！",
+      "sentenceDe": "Haben Sie morgen Zeit? Gehen wir zusammen zum Essen?",
+      "sentenceZh": "明天你有空吗？我们一起去吃饭吧！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p40",
+      "german": "Vielleicht habe ich Zeit.",
+      "zh": "我也许大概应该有空吧。",
+      "sentenceDe": "Vielleicht habe ich Zeit.",
+      "sentenceZh": "我也许大概应该有空吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p41",
+      "german": "Vielleicht nimmt der Patient von Fabrizia Gadola das nächste Mal pflanzliche Medikamente.",
+      "zh": "也许 Fabrizia Gadola 的病人下次可以服用这种植物性的药剂。",
+      "sentenceDe": "Vielleicht nimmt der Patient von Fabrizia Gadola das nächste Mal pflanzliche Medikamente.",
+      "sentenceZh": "也许 Fabrizia Gadola 的病人下次可以服用这种植物性的药剂。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p42",
+      "german": "Der Patient von Fabrizia Gadola nimmt vielleicht das nächste Mal pflanzliche Medikamente.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Der Patient von Fabrizia Gadola nimmt vielleicht das nächste Mal pflanzliche Medikamente.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p43",
+      "german": "Wahrscheinlich haben die meisten Einwohner von Pontresina nichts gegen Schnee und Eis.",
+      "zh": "很可能 Pontresina 的大多数居民不会讨厌冰雪吧。",
+      "sentenceDe": "Wahrscheinlich haben die meisten Einwohner von Pontresina nichts gegen Schnee und Eis.",
+      "sentenceZh": "很可能 Pontresina 的大多数居民不会讨厌冰雪吧。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p44",
+      "german": "Die meisten Einwohner von Pontresina haben wahrscheinlich nichts gegen Schnee und Eis.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die meisten Einwohner von Pontresina haben wahrscheinlich nichts gegen Schnee und Eis.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-1-p45",
+      "german": "Regel: Die Modale Angabe steht entweder auf Position 1 oder in der Satzmitte. In der Satzmitte steht die modale Angabe vor der Negation.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Regel: Die Modale Angabe steht entweder auf Position 1 oder in der Satzmitte. In der Satzmitte steht die modale Angabe vor der Negation.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

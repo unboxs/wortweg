@@ -1,0 +1,606 @@
+{
+  "lessonId": "b1-l21-6",
+  "unitId": "pd-b1-l21-6",
+  "items": [
+    {
+      "id": "pd-b1-l21-6-v1",
+      "german": "der Polizeibericht",
+      "zh": "警方报道",
+      "sentenceDe": "der Polizeibericht",
+      "sentenceZh": "警方报道",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v2",
+      "german": "der Diebstahl",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Diebstahl",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v3",
+      "german": "die Achterbahn",
+      "zh": "过山车",
+      "sentenceDe": "die Achterbahn",
+      "sentenceZh": "过山车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v4",
+      "german": "die Freifahrt",
+      "zh": "免费乘坐",
+      "sentenceDe": "die Freifahrt",
+      "sentenceZh": "免费乘坐",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v5",
+      "german": "die Leiter",
+      "zh": "梯子",
+      "sentenceDe": "die Leiter",
+      "sentenceZh": "梯子",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v6",
+      "german": "der Leiter",
+      "zh": "领导",
+      "sentenceDe": "der Leiter",
+      "sentenceZh": "领导",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v7",
+      "german": "das Wechselgeld",
+      "zh": "零钱",
+      "sentenceDe": "das Wechselgeld",
+      "sentenceZh": "零钱",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v8",
+      "german": "der Kassierer",
+      "zh": "收款员",
+      "sentenceDe": "der Kassierer",
+      "sentenceZh": "收款员",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v9",
+      "german": "die Kasse",
+      "zh": "收银台",
+      "sentenceDe": "die Kasse",
+      "sentenceZh": "收银台",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v10",
+      "german": "die Verhaftung",
+      "zh": "逮捕",
+      "sentenceDe": "die Verhaftung",
+      "sentenceZh": "逮捕",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v11",
+      "german": "der Täter",
+      "zh": "作案人；案犯",
+      "sentenceDe": "der Täter",
+      "sentenceZh": "作案人；案犯",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v12",
+      "german": "die Videokamera",
+      "zh": "摄像机",
+      "sentenceDe": "die Videokamera",
+      "sentenceZh": "摄像机",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v13",
+      "german": "der Film",
+      "zh": "电影",
+      "sentenceDe": "der Film",
+      "sentenceZh": "电影",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v14",
+      "german": "die Kriminalstatistik",
+      "zh": "犯罪统计",
+      "sentenceDe": "die Kriminalstatistik",
+      "sentenceZh": "犯罪统计",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v15",
+      "german": "der Vergleich",
+      "zh": "比较",
+      "sentenceDe": "der Vergleich",
+      "sentenceZh": "比较",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v16",
+      "german": "das Vorjahr",
+      "zh": "去年",
+      "sentenceDe": "das Vorjahr",
+      "sentenceZh": "去年",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v17",
+      "german": "der Einbruch",
+      "zh": "入室盗窃",
+      "sentenceDe": "der Einbruch",
+      "sentenceZh": "入室盗窃",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v18",
+      "german": "die Pressekonferenz",
+      "zh": "记者招待会",
+      "sentenceDe": "die Pressekonferenz",
+      "sentenceZh": "记者招待会",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-v19",
+      "german": "die Kriminalitätsstatistik",
+      "zh": "犯罪统计",
+      "sentenceDe": "die Kriminalitätsstatistik",
+      "sentenceZh": "犯罪统计",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l21-6-p1",
+      "german": "ein Bericht zu + D / über + A",
+      "zh": "一篇关于...的报道",
+      "sentenceDe": "ein Bericht zu + D / über + A",
+      "sentenceZh": "一篇关于...的报道",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p2",
+      "german": "liebevoll",
+      "zh": "亲切的 Die Frau hat auf liebevolle Art Geld gestohlen. 那位女士以非常亲切的方式偷取钱财。",
+      "sentenceDe": "liebevoll",
+      "sentenceZh": "亲切的 Die Frau hat auf liebevolle Art Geld gestohlen. 那位女士以非常亲切的方式偷取钱财。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p3",
+      "german": "auf diese Art",
+      "zh": "以这种方式",
+      "sentenceDe": "auf diese Art",
+      "sentenceZh": "以这种方式",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p4",
+      "german": "bemerken",
+      "zh": "意识，察觉到",
+      "sentenceDe": "bemerken",
+      "sentenceZh": "意识，察觉到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p5",
+      "german": "hintereinander",
+      "zh": "一次接一次",
+      "sentenceDe": "hintereinander",
+      "sentenceZh": "一次接一次",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p6",
+      "german": "nieder/schlagen",
+      "zh": "击倒 Ein unzufriedener Gast hat einen Touristen niedergeschlagen. 一名不满的客人将一名游客击倒了。",
+      "sentenceDe": "nieder/schlagen",
+      "sentenceZh": "击倒 Ein unzufriedener Gast hat einen Touristen niedergeschlagen. 一名不满的客人将一名游客击倒了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p7",
+      "german": "betrunken",
+      "zh": "喝醉的 Der Alkohol macht viele Besucher des Oktoberfestes betrunken. 酒精让10月啤酒节的很多游客都喝醉了。",
+      "sentenceDe": "betrunken",
+      "sentenceZh": "喝醉的 Der Alkohol macht viele Besucher des Oktoberfestes betrunken. 酒精让10月啤酒节的很多游客都喝醉了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p8",
+      "german": "sich (A) betrinken",
+      "zh": "喝醉",
+      "sentenceDe": "sich (A) betrinken",
+      "sentenceZh": "喝醉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p9",
+      "german": "an/greifen",
+      "zh": "攻击 Ein Bierzelt-Besucher hat eine Kellnerin angegriffen. 一名啤酒帐篷里的游客攻击了一名女服务生。",
+      "sentenceDe": "an/greifen",
+      "sentenceZh": "攻击 Ein Bierzelt-Besucher hat eine Kellnerin angegriffen. 一名啤酒帐篷里的游客攻击了一名女服务生。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p10",
+      "german": "gegen + Zeitangabe",
+      "zh": "将近，临近 Gegen 7 Uhr morgens sind die letzten Gäste nach Hause gegangen. 早上7点左右，最后一批客人也都回家去了。",
+      "sentenceDe": "gegen + Zeitangabe",
+      "sentenceZh": "将近，临近 Gegen 7 Uhr morgens sind die letzten Gäste nach Hause gegangen. 早上7点左右，最后一批客人也都回家去了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p11",
+      "german": "um Punkt",
+      "zh": "7 在7点整",
+      "sentenceDe": "um Punkt",
+      "sentenceZh": "7 在7点整",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p12",
+      "german": "ein/brechen + in A",
+      "zh": "入室盗窃 Gestern früh ist jemand in den Kassenwagen der Achterbahn eingebrochen. 昨天早上有人进入过山车的收银车进行盗窃。",
+      "sentenceDe": "ein/brechen + in A",
+      "sentenceZh": "入室盗窃 Gestern früh ist jemand in den Kassenwagen der Achterbahn eingebrochen. 昨天早上有人进入过山车的收银车进行盗窃。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p13",
+      "german": "in ein Haus einbrechen",
+      "zh": "上门盗窃",
+      "sentenceDe": "in ein Haus einbrechen",
+      "sentenceZh": "上门盗窃",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p14",
+      "german": "dabei",
+      "zh": "在...的时候 Dabei stahl der Dieb aber kein Geld. 但是在发生入室盗窃这件事的时候贼竟然没有偷任何钱。",
+      "sentenceDe": "dabei",
+      "sentenceZh": "在...的时候 Dabei stahl der Dieb aber kein Geld. 但是在发生入室盗窃这件事的时候贼竟然没有偷任何钱。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p15",
+      "german": "um zu …",
+      "zh": "为了 …",
+      "sentenceDe": "um zu …",
+      "sentenceZh": "为了 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p16",
+      "german": "ein/schlagen",
+      "zh": "打破 Er schlug das Dach ein. 他把房顶打破了。",
+      "sentenceDe": "ein/schlagen",
+      "sentenceZh": "打破 Er schlug das Dach ein. 他把房顶打破了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p17",
+      "german": "wechseln",
+      "zh": "换 (工作，专业，男朋友，衣服)",
+      "sentenceDe": "wechseln",
+      "sentenceZh": "换 (工作，专业，男朋友，衣服)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p18",
+      "german": "seltsamerweise",
+      "zh": "很奇怪地 Seltsamerweise wurde kein Geld gestohlen. 奇怪的是竟然没有钱被偷。",
+      "sentenceDe": "seltsamerweise",
+      "sentenceZh": "很奇怪地 Seltsamerweise wurde kein Geld gestohlen. 奇怪的是竟然没有钱被偷。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p19",
+      "german": "seltsam",
+      "zh": "很奇怪的，和别人不一样的",
+      "sentenceDe": "seltsam",
+      "sentenceZh": "很奇怪的，和别人不一样的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p20",
+      "german": "Er kommt möglich. (错误)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er kommt möglich. (错误)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p21",
+      "german": "Er kommt heute möglicherweise. (正确)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er kommt heute möglicherweise. (正确)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p22",
+      "german": "auf/fallen",
+      "zh": "注意到；发觉 Ist jemandem der Diebstahl aufgefallen? 这个盗窃行为有没有引起任何人的注意呢？",
+      "sentenceDe": "auf/fallen",
+      "sentenceZh": "注意到；发觉 Ist jemandem der Diebstahl aufgefallen? 这个盗窃行为有没有引起任何人的注意呢？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p23",
+      "german": "etwas fällt jemandem auf",
+      "zh": "某物或者某事引起了某人的注意",
+      "sentenceDe": "etwas fällt jemandem auf",
+      "sentenceZh": "某物或者某事引起了某人的注意",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p24",
+      "german": "Das Auto fällt mir auf.",
+      "zh": "这辆车好漂亮呀。",
+      "sentenceDe": "Das Auto fällt mir auf.",
+      "sentenceZh": "这辆车好漂亮呀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p25",
+      "german": "verständigen",
+      "zh": "通知 Die Eltern des Jungen wurden sofort verständigt. 这个男孩的家长马上被告知了。",
+      "sentenceDe": "verständigen",
+      "sentenceZh": "通知 Die Eltern des Jungen wurden sofort verständigt. 这个男孩的家长马上被告知了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p26",
+      "german": "jemanden über A / von D verständigen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "jemanden über A / von D verständigen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p27",
+      "german": "jemanden über die Prüfung / von der Prüfung verständigen",
+      "zh": "通知某人关于考试的事情",
+      "sentenceDe": "jemanden über die Prüfung / von der Prüfung verständigen",
+      "sentenceZh": "通知某人关于考试的事情",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p28",
+      "german": "amerikanisch",
+      "zh": "美国的 Auf Oktoberfest kommen auch viele amerikanische Touristen. 也有很多美国游客来到慕尼黑啤酒节上。",
+      "sentenceDe": "amerikanisch",
+      "sentenceZh": "美国的 Auf Oktoberfest kommen auch viele amerikanische Touristen. 也有很多美国游客来到慕尼黑啤酒节上。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p29",
+      "german": "Amerika",
+      "zh": "美国",
+      "sentenceDe": "Amerika",
+      "sentenceZh": "美国",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p30",
+      "german": "aufs = auf das",
+      "zh": "（笔记短语）",
+      "sentenceDe": "aufs = auf das",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p31",
+      "german": "kurz darauf",
+      "zh": "不久以后 Kurz darauf lief sie weg. 但是没过多久她就跑了。",
+      "sentenceDe": "kurz darauf",
+      "sentenceZh": "不久以后 Kurz darauf lief sie weg. 但是没过多久她就跑了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p32",
+      "german": "erstaunt",
+      "zh": "吃惊的 Der erstaunte Tourist wusste nicht, was passiert war. 那位惊呆了的游客不知道发生了什么事情。",
+      "sentenceDe": "erstaunt",
+      "sentenceZh": "吃惊的 Der erstaunte Tourist wusste nicht, was passiert war. 那位惊呆了的游客不知道发生了什么事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p33",
+      "german": "vt. /vi. erstaunen",
+      "zh": "令人吃惊 (及物)，自己吃惊 (不及物)",
+      "sentenceDe": "vt. /vi. erstaunen",
+      "sentenceZh": "令人吃惊 (及物)，自己吃惊 (不及物)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p34",
+      "german": "stehen lassen",
+      "zh": "让...站着 Sie hatte ihn einfach stehen lassen. 她就让他这样站在那里。",
+      "sentenceDe": "stehen lassen",
+      "sentenceZh": "让...站着 Sie hatte ihn einfach stehen lassen. 她就让他这样站在那里。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p35",
+      "german": "lassen",
+      "zh": "+ 动词原形：完成时为 hat + 动词原形 + lassen",
+      "sentenceDe": "lassen",
+      "sentenceZh": "+ 动词原形：完成时为 hat + 动词原形 + lassen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p36",
+      "german": "verschwinden",
+      "zh": "消失 Die Frau ist plötzlich verschwunden. 这位女士就突然的消失了。",
+      "sentenceDe": "verschwinden",
+      "sentenceZh": "消失 Die Frau ist plötzlich verschwunden. 这位女士就突然的消失了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p37",
+      "german": "Ich muss mal verschwinden.",
+      "zh": "我失陪一下。",
+      "sentenceDe": "Ich muss mal verschwinden.",
+      "sentenceZh": "我失陪一下。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p38",
+      "german": "wenig später",
+      "zh": "一会儿过后 Als er wenig später bezahlen wollte, fehlte seine Geldbörse. 当他过了一会儿想要买单的时候，突然发现钱包不见了。",
+      "sentenceDe": "wenig später",
+      "sentenceZh": "一会儿过后 Als er wenig später bezahlen wollte, fehlte seine Geldbörse. 当他过了一会儿想要买单的时候，突然发现钱包不见了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p39",
+      "german": "verhaften",
+      "zh": "逮捕 Die Frau wurde im Löwenbräuzelt verhaftet. 那名女士在 Löwenbräu 的帐篷中被逮捕了。",
+      "sentenceDe": "verhaften",
+      "sentenceZh": "逮捕 Die Frau wurde im Löwenbräuzelt verhaftet. 那名女士在 Löwenbräu 的帐篷中被逮捕了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p40",
+      "german": "tun",
+      "zh": "做，干 -> die Tat, -en 行为",
+      "sentenceDe": "tun",
+      "sentenceZh": "做，干 -> die Tat, -en 行为",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p41",
+      "german": "entkommen",
+      "zh": "逃脱",
+      "sentenceDe": "entkommen",
+      "sentenceZh": "逃脱",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p42",
+      "german": "sich befinden",
+      "zh": "位于",
+      "sentenceDe": "sich befinden",
+      "sentenceZh": "位于",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p43",
+      "german": "filmen",
+      "zh": "拍摄",
+      "sentenceDe": "filmen",
+      "sentenceZh": "拍摄",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p44",
+      "german": "sich entschuldigen",
+      "zh": "道歉 Der Mechaniker aus Rosenheim entschuldigte sich für seine Tat. 这位来自 Rosenheim 的机械师为自己的行为道歉。",
+      "sentenceDe": "sich entschuldigen",
+      "sentenceZh": "道歉 Der Mechaniker aus Rosenheim entschuldigte sich für seine Tat. 这位来自 Rosenheim 的机械师为自己的行为道歉。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p45",
+      "german": "sich für A entschuldigen",
+      "zh": "为某件事情道歉",
+      "sentenceDe": "sich für A entschuldigen",
+      "sentenceZh": "为某件事情道歉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p46",
+      "german": "im Vergleich zu",
+      "zh": "与...比较 Im Vergleich zum Vorjahr ist die Zahl der Diebstähle gestiegen. 和去年相比盗窃的数据增长了。",
+      "sentenceDe": "im Vergleich zu",
+      "sentenceZh": "与...比较 Im Vergleich zum Vorjahr ist die Zahl der Diebstähle gestiegen. 和去年相比盗窃的数据增长了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p47",
+      "german": "Im Vergleich zu Englisch ist Deutsch schwerer.",
+      "zh": "和英语相比德语更加的难一些。",
+      "sentenceDe": "Im Vergleich zu Englisch ist Deutsch schwerer.",
+      "sentenceZh": "和英语相比德语更加的难一些。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p48",
+      "german": "ab/nehmen",
+      "zh": "下降 Die Zahl der Alkoholvergiftungen hat abgenommen. 酒精中毒的数字下降了。",
+      "sentenceDe": "ab/nehmen",
+      "sentenceZh": "下降 Die Zahl der Alkoholvergiftungen hat abgenommen. 酒精中毒的数字下降了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p49",
+      "german": "zu/nehmen",
+      "zh": "增长",
+      "sentenceDe": "zu/nehmen",
+      "sentenceZh": "增长",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p50",
+      "german": "Die Zahl der Verhaftungen hat in den letzten Jahren stark zugenommen.",
+      "zh": "在过去的几年里逮捕人数明显的增长了。",
+      "sentenceDe": "Die Zahl der Verhaftungen hat in den letzten Jahren stark zugenommen.",
+      "sentenceZh": "在过去的几年里逮捕人数明显的增长了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p51",
+      "german": "ab/nehmen",
+      "zh": "的动词变位：nimmt ab, nahm ab, hat abgenommen",
+      "sentenceDe": "ab/nehmen",
+      "sentenceZh": "的动词变位：nimmt ab, nahm ab, hat abgenommen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p52",
+      "german": "zu/nehmen",
+      "zh": "的动词变位：nimmt zu, nahm zu, hat zugenommen",
+      "sentenceDe": "zu/nehmen",
+      "sentenceZh": "的动词变位：nimmt zu, nahm zu, hat zugenommen",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p53",
+      "german": "sinken",
+      "zh": "下降",
+      "sentenceDe": "sinken",
+      "sentenceZh": "下降",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p54",
+      "german": "sinkt, sank, ist gesunken",
+      "zh": "动词变位",
+      "sentenceDe": "sinkt, sank, ist gesunken",
+      "sentenceZh": "动词变位",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p55",
+      "german": "ein/brechen",
+      "zh": "动词",
+      "sentenceDe": "ein/brechen",
+      "sentenceZh": "动词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l21-6-p56",
+      "german": "in A ein/brechen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "in A ein/brechen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

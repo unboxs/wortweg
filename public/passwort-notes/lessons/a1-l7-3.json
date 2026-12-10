@@ -1,0 +1,1180 @@
+{
+  "id": "a1-l7-3",
+  "level": "A1",
+  "lektion": 7,
+  "teil": 3,
+  "title": "Lektion 7-3 Unterwegs nach Salzburg",
+  "topic": "Unterwegs nach Salzburg",
+  "excerpt": "天气的说法，不可分动词的过去分词",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 7"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 7"
+  ],
+  "date": "2013-10-01",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%207/2013/10/01/lektion-7-3.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l7-3-s01",
+      "order": 1,
+      "heading": "知识补充",
+      "level": "h2",
+      "heading_path": [
+        "知识补充"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l7-3-s02",
+      "order": 2,
+      "heading": "das Wetter 天气",
+      "level": "h3",
+      "heading_path": [
+        "知识补充",
+        "das Wetter 天气"
+      ],
+      "kind": "mixed",
+      "body_text": "Wie ist das Wetter? 天气怎么样？\nDas Wetter ist schön. 天气真不错。\nder Wetterbericht, -e 天气预报\n[note] der Wetterbericht = das Wetter + der Bericht\n[note] Hören Sie den Wetterbericht im Radio. 请听电台里的天气预报。\n[note] den Wetterbericht im Fernsehen sehen 看电视里的天气预报\ndie Temperatur, -en 温度，气温 Die Temperaturen steigen. 气温上升了。",
+      "notes_zh": "der Wetterbericht = das Wetter + der Bericht\nHören Sie den Wetterbericht im Radio. 请听电台里的天气预报。\nden Wetterbericht im Fernsehen sehen 看电视里的天气预报",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wie ist das Wetter? 天气怎么样？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Das Wetter ist schön. 天气真不错。"
+        },
+        {
+          "type": "paragraph",
+          "text": "der Wetterbericht, -e 天气预报"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "der Wetterbericht = das Wetter + der Bericht"
+            },
+            {
+              "type": "paragraph",
+              "text": "Hören Sie den Wetterbericht im Radio. 请听电台里的天气预报。"
+            },
+            {
+              "type": "paragraph",
+              "text": "den Wetterbericht im Fernsehen sehen 看电视里的天气预报"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "die Temperatur, -en 温度，气温 Die Temperaturen steigen. 气温上升了。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie ist das Wetter?",
+          "zh": "天气怎么样？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Das Wetter ist schön.",
+          "zh": "天气真不错。",
+          "kind": "sentence"
+        },
+        {
+          "de": "der Wetterbericht = das Wetter + der Bericht",
+          "kind": "phrase"
+        },
+        {
+          "de": "Hören Sie den Wetterbericht im Radio.",
+          "zh": "请听电台里的天气预报。",
+          "kind": "sentence"
+        },
+        {
+          "de": "den Wetterbericht im Fernsehen sehen",
+          "zh": "看电视里的天气预报",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Wetterbericht",
+          "article": "der",
+          "plural": "-e",
+          "zh": "天气预报",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Temperatur",
+          "article": "die",
+          "plural": "-en",
+          "zh": "温度，气温",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l7-3-s03",
+      "order": 3,
+      "heading": "晴天",
+      "level": "h4",
+      "heading_path": [
+        "知识补充",
+        "das Wetter 天气",
+        "晴天"
+      ],
+      "kind": "mixed",
+      "body_text": "die Sonne 太阳，阳光\n[note] die Sonnen 恒星\nscheinen, hat geschienen 闪耀 Die Sonne scheint. 阳光闪耀。\nsonnig 阳光充足的 ein sonniger Tag 阳光充足的一天\n[note] 大多数天气形容词：名词 + ig\nwarm 温暖的，暖和的 Es wird warm. 天气暖和了。Es ist warm. 今天真暖和。",
+      "notes_zh": "die Sonnen 恒星\n大多数天气形容词：名词 + ig",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "die Sonne 太阳，阳光"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "die Sonnen 恒星"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "scheinen, hat geschienen 闪耀 Die Sonne scheint. 阳光闪耀。"
+        },
+        {
+          "type": "paragraph",
+          "text": "sonnig 阳光充足的 ein sonniger Tag 阳光充足的一天"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "大多数天气形容词：名词 + ig"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "warm 温暖的，暖和的 Es wird warm. 天气暖和了。Es ist warm. 今天真暖和。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "scheinen, hat geschienen",
+          "zh": "闪耀 Die Sonne scheint. 阳光闪耀。",
+          "kind": "phrase"
+        },
+        {
+          "de": "sonnig",
+          "zh": "阳光充足的 ein sonniger Tag 阳光充足的一天",
+          "kind": "word"
+        },
+        {
+          "de": "warm",
+          "zh": "温暖的，暖和的 Es wird warm. 天气暖和了。Es ist warm. 今天真暖和。",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Sonne",
+          "article": "die",
+          "zh": "太阳，阳光",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Sonnen",
+          "article": "die",
+          "zh": "恒星",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l7-3-s04",
+      "order": 4,
+      "heading": "下雨",
+      "level": "h4",
+      "heading_path": [
+        "知识补充",
+        "das Wetter 天气",
+        "下雨"
+      ],
+      "kind": "mixed",
+      "body_text": "der Regen 雨 (不可数)\nder Regenschirm, -e 雨伞\n[note] der Schirm 保护，屏障\n[note] der Bildschirm, -e 屏幕\nregnen 下雨 Es regnet. 下雨了。\n[note] 词干结尾：辅音 + m/n, 第三人称单数 + et。\n[note] Es hat geregnet. 下过雨了。\nEs gibt Regen. 要下雨。\nregnerisch 下雨的，多雨的",
+      "notes_zh": "der Schirm 保护，屏障\nder Bildschirm, -e 屏幕\n词干结尾：辅音 + m/n, 第三人称单数 + et。\nEs hat geregnet. 下过雨了。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "der Regen 雨 (不可数)"
+        },
+        {
+          "type": "paragraph",
+          "text": "der Regenschirm, -e 雨伞"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "der Schirm 保护，屏障"
+            },
+            {
+              "type": "paragraph",
+              "text": "der Bildschirm, -e 屏幕"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "regnen 下雨 Es regnet. 下雨了。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "词干结尾：辅音 + m/n, 第三人称单数 + et。"
+            },
+            {
+              "type": "paragraph",
+              "text": "Es hat geregnet. 下过雨了。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Es gibt Regen. 要下雨。"
+        },
+        {
+          "type": "paragraph",
+          "text": "regnerisch 下雨的，多雨的"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "regnen",
+          "zh": "下雨 Es regnet. 下雨了。",
+          "kind": "word"
+        },
+        {
+          "de": "Es hat geregnet.",
+          "zh": "下过雨了。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Es gibt Regen.",
+          "zh": "要下雨。",
+          "kind": "sentence"
+        },
+        {
+          "de": "regnerisch",
+          "zh": "下雨的，多雨的",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Regen",
+          "article": "der",
+          "zh": "雨 (不可数)",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Regenschirm",
+          "article": "der",
+          "plural": "-e",
+          "zh": "雨伞",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Schirm",
+          "article": "der",
+          "zh": "保护，屏障",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Bildschirm",
+          "article": "der",
+          "plural": "-e",
+          "zh": "屏幕",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l7-3-s05",
+      "order": 5,
+      "heading": "多云",
+      "level": "h4",
+      "heading_path": [
+        "知识补充",
+        "das Wetter 天气",
+        "多云"
+      ],
+      "kind": "mixed",
+      "body_text": "die Wolke, -n 云朵\nder Himmel, - 天空 Wolken am Himmel 天上的云朵\n[note] im Himmel 在天堂里\nwolkig 多云的\nbewölkt 多云的 Es ist bewölkt. 今天多云。\n[note] bewölkt 是 bewölken 的过去分词。",
+      "notes_zh": "im Himmel 在天堂里\nbewölkt 是 bewölken 的过去分词。",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "die Wolke, -n 云朵"
+        },
+        {
+          "type": "paragraph",
+          "text": "der Himmel, - 天空 Wolken am Himmel 天上的云朵"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "im Himmel 在天堂里"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "wolkig 多云的"
+        },
+        {
+          "type": "paragraph",
+          "text": "bewölkt 多云的 Es ist bewölkt. 今天多云。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "bewölkt 是 bewölken 的过去分词。"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "im Himmel",
+          "zh": "在天堂里",
+          "kind": "phrase"
+        },
+        {
+          "de": "wolkig",
+          "zh": "多云的",
+          "kind": "word"
+        },
+        {
+          "de": "bewölkt",
+          "zh": "多云的 Es ist bewölkt. 今天多云。",
+          "kind": "word"
+        },
+        {
+          "de": "bewölkt",
+          "zh": "是 bewölken 的过去分词。",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Wolke",
+          "article": "die",
+          "plural": "-n",
+          "zh": "云朵",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Himmel",
+          "article": "der",
+          "plural": "-",
+          "zh": "天空",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l7-3-s06",
+      "order": 6,
+      "heading": "风",
+      "level": "h4",
+      "heading_path": [
+        "知识补充",
+        "das Wetter 天气",
+        "风"
+      ],
+      "kind": "mixed",
+      "body_text": "der Wind, -e 风 Der Wind weht. 风在吹。\nwindig 有风的，多风的 Es ist windig. 风很大。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "der Wind, -e 风 Der Wind weht. 风在吹。"
+        },
+        {
+          "type": "paragraph",
+          "text": "windig 有风的，多风的 Es ist windig. 风很大。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "windig",
+          "zh": "有风的，多风的 Es ist windig. 风很大。",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Wind",
+          "article": "der",
+          "plural": "-e",
+          "zh": "风",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l7-3-s07",
+      "order": 7,
+      "heading": "温度",
+      "level": "h4",
+      "heading_path": [
+        "知识补充",
+        "das Wetter 天气",
+        "温度"
+      ],
+      "kind": "mixed",
+      "body_text": "Die Temperatur beträgt 25 Grad. 气温在25度。\nbetragen, beträgt, hat betragen 计，为\n[note] 主语是表示数量的名词：高度，温度，深度，面积，人口，价格。\n[note] Das Eis kostet 1 Euro. 冰淇淋1欧元。\n[note] Der Preis beträgt 1 Euro. 价格是1欧元。\ndas Grad, -e 度\nDie Temperatur steigt. 气温上升了。\nWie ist das Wetter bei Ihnen? 您那天气怎么样？\n[note] - Ihnen 是第三格\n[note] - bei + 第三格",
+      "notes_zh": "主语是表示数量的名词：高度，温度，深度，面积，人口，价格。\nDas Eis kostet 1 Euro. 冰淇淋1欧元。\nDer Preis beträgt 1 Euro. 价格是1欧元。\nIhnen 是第三格\nbei + 第三格",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Die Temperatur beträgt 25 Grad. 气温在25度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "betragen, beträgt, hat betragen 计，为"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "主语是表示数量的名词：高度，温度，深度，面积，人口，价格。"
+            },
+            {
+              "type": "paragraph",
+              "text": "Das Eis kostet 1 Euro. 冰淇淋1欧元。"
+            },
+            {
+              "type": "paragraph",
+              "text": "Der Preis beträgt 1 Euro. 价格是1欧元。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "das Grad, -e 度"
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Temperatur steigt. 气温上升了。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wie ist das Wetter bei Ihnen? 您那天气怎么样？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Ihnen 是第三格",
+                  "children": []
+                },
+                {
+                  "text": "bei + 第三格",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Die Temperatur beträgt 25 Grad.",
+          "zh": "气温在25度。",
+          "kind": "sentence"
+        },
+        {
+          "de": "betragen, beträgt, hat betragen",
+          "zh": "计，为",
+          "kind": "phrase"
+        },
+        {
+          "de": "Das Eis kostet 1 Euro.",
+          "zh": "冰淇淋1欧元。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Der Preis beträgt 1 Euro.",
+          "zh": "价格是1欧元。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Temperatur steigt.",
+          "zh": "气温上升了。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wie ist das Wetter bei Ihnen?",
+          "zh": "您那天气怎么样？",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ihnen",
+          "zh": "是第三格",
+          "kind": "word"
+        },
+        {
+          "de": "bei",
+          "zh": "+ 第三格",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Grad",
+          "article": "das",
+          "plural": "-e",
+          "zh": "度",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l7-3-s08",
+      "order": 8,
+      "heading": "重点讲解",
+      "level": "h2",
+      "heading_path": [
+        "重点讲解"
+      ],
+      "kind": "phrases",
+      "body_text": "1. Die Temperaturen liegen bei 18 Grad. 气温在18摄氏度。\n[note] 这句话还可以写成：Die Temperaturen betragen 18 Grad.\n[note] liegen (位于，不及物) + bei = betragen\n2. Bei München hören sie den Wetterbericht für Salzburg. 在慕尼黑附近，他们收听率萨尔茨堡的天气预报。\n[note] bei + 地点：在某个地方的附近，周边\n3. Endlich kommen sie in Salzburg an. 终于他们到达了萨尔茨堡。\n[note] an/kommen 不及物 + in + 地点",
+      "notes_zh": "这句话还可以写成：Die Temperaturen betragen 18 Grad.\nliegen (位于，不及物) + bei = betragen\nbei + 地点：在某个地方的附近，周边\nan/kommen 不及物 + in + 地点",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Die Temperaturen liegen bei 18 Grad. 气温在18摄氏度。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "这句话还可以写成：Die Temperaturen betragen 18 Grad."
+            },
+            {
+              "type": "paragraph",
+              "text": "liegen (位于，不及物) + bei = betragen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Bei München hören sie den Wetterbericht für Salzburg. 在慕尼黑附近，他们收听率萨尔茨堡的天气预报。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "bei + 地点：在某个地方的附近，周边"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Endlich kommen sie in Salzburg an. 终于他们到达了萨尔茨堡。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "an/kommen 不及物 + in + 地点"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Die Temperaturen liegen bei 18 Grad.",
+          "zh": "气温在18摄氏度。",
+          "kind": "sentence"
+        },
+        {
+          "de": "liegen",
+          "zh": "(位于，不及物) + bei = betragen",
+          "kind": "word"
+        },
+        {
+          "de": "Bei München hören sie den Wetterbericht für Salzburg.",
+          "zh": "在慕尼黑附近，他们收听率萨尔茨堡的天气预报。",
+          "kind": "sentence"
+        },
+        {
+          "de": "bei",
+          "zh": "+ 地点：在某个地方的附近，周边",
+          "kind": "word"
+        },
+        {
+          "de": "Endlich kommen sie in Salzburg an.",
+          "zh": "终于他们到达了萨尔茨堡。",
+          "kind": "sentence"
+        },
+        {
+          "de": "an/kommen",
+          "zh": "不及物 + in + 地点",
+          "kind": "word"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l7-3-s09",
+      "order": 9,
+      "heading": "词汇讲解",
+      "level": "h2",
+      "heading_path": [
+        "词汇讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. die Stunde, -n 小时 Wie viele Stunden müssen wir fahren? 我们得开几个小时？\n[note] - Uhr 表示的是时点，如：10点 -> 10 Uhr\n[note] - Stunde 表示的是小时，如：4个小时 -> 4 Stunden\n[note] Stunde 还可以指课时，如：eine Unterrichtsstunde 一节课\n[note] Ich habe zwei Stunden Deutschunterricht. 我有两节德语课。(Stunde 这里做量词)\n2. die Autofahrt, -en 乘汽车旅行。\n[note] mit dem Auto fahren 乘汽车旅行\n3. verlieren, hat verloren 丢失 Er hat den Stadtplan verloren. 他丢了地图。/ Er hat seine Arbeit verloren. 他失业了。",
+      "notes_zh": "Uhr 表示的是时点，如：10点 -> 10 Uhr\nStunde 表示的是小时，如：4个小时 -> 4 Stunden\nStunde 还可以指课时，如：eine Unterrichtsstunde 一节课\nIch habe zwei Stunden Deutschunterricht. 我有两节德语课。(Stunde 这里做量词)\nmit dem Auto fahren 乘汽车旅行",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. die Stunde, -n 小时 Wie viele Stunden müssen wir fahren? 我们得开几个小时？"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Uhr 表示的是时点，如：10点 -> 10 Uhr",
+                  "children": []
+                },
+                {
+                  "text": "Stunde 表示的是小时，如：4个小时 -> 4 Stunden",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Stunde 还可以指课时，如：eine Unterrichtsstunde 一节课"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ich habe zwei Stunden Deutschunterricht. 我有两节德语课。(Stunde 这里做量词)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. die Autofahrt, -en 乘汽车旅行。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "mit dem Auto fahren 乘汽车旅行"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. verlieren, hat verloren 丢失 Er hat den Stadtplan verloren. 他丢了地图。/ Er hat seine Arbeit verloren. 他失业了。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Uhr",
+          "zh": "表示的是时点，如：10点 -> 10 Uhr",
+          "kind": "word"
+        },
+        {
+          "de": "Stunde",
+          "zh": "表示的是小时，如：4个小时 -> 4 Stunden",
+          "kind": "word"
+        },
+        {
+          "de": "Stunde",
+          "zh": "还可以指课时，如：eine Unterrichtsstunde 一节课",
+          "kind": "word"
+        },
+        {
+          "de": "Ich habe zwei Stunden Deutschunterricht.",
+          "zh": "我有两节德语课。(Stunde 这里做量词)",
+          "kind": "sentence"
+        },
+        {
+          "de": "mit dem Auto fahren",
+          "zh": "乘汽车旅行",
+          "kind": "phrase"
+        },
+        {
+          "de": "verlieren, hat verloren",
+          "zh": "丢失 Er hat den Stadtplan verloren. 他丢了地图。/ Er hat seine Arbeit verloren. 他失业了。",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Stunde",
+          "article": "die",
+          "plural": "-n",
+          "zh": "小时",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Autofahrt",
+          "article": "die",
+          "plural": "-en",
+          "zh": "乘汽车旅行。",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a1-l7-3-s10",
+      "order": 10,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l7-3-s11",
+      "order": 11,
+      "heading": "das Partizip Perfekt - untrennbare Verben 不可分动词的过去分词",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "das Partizip Perfekt - untrennbare Verben 不可分动词的过去分词"
+      ],
+      "kind": "mixed",
+      "body_text": "常见的不可分前缀：\nVerben mit Präfix: be-, ge-, ver-, ent-, er-, zer-, 由不可分前缀组成的动词，重音放在第二个音节上。\nbei regelmäßigen Verben 规则动词 |  | \nbesuchen | hat besucht | Präfix + Verbstamm + t\nbezahlen | hat bezahlt | \nerklären | hat erklärt | \nerzählen | hat erzählt | \nunterrichten | hat unterrichtet | \nverkaufen | hat verkauft | \nwiderholen | hat widerholt | \nentdecken | hat entdeckt | \n[note] 带有非重读前缀的规则单词，其过去分词不加 ge。\nbei unregelmäßigen Verben 不规则动词 |  | \nbeginnen | hat begonnen | veränderter Präfix\nverstehen | hat verstanden | \nvergessen | hat vergessen | \nverlieren | hat verloren | \n[note] 带有非重读前缀的不规则动词，其过去分词也不加 ge。\n可分动词和不可分动词的两个区别 |  | \n | 重音 | 前缀\n可分动词 | 在可分前缀上 (第一个音节) | 通常是独立单词\n不可分动词 | 不在前缀上 (第二个音节) | 通常不是独立单词\naber:\nwiederholen | hat wiederholt | untrennbar\nwiedersehen | hat wiedergesehen | trennbar\n[note] wieder 和 unter 既可以作非重读前缀也可以作可分前缀。\n[note] vor/bereiten hat vorbereitet",
+      "notes_zh": "带有非重读前缀的规则单词，其过去分词不加 ge。\n带有非重读前缀的不规则动词，其过去分词也不加 ge。\nwieder 和 unter 既可以作非重读前缀也可以作可分前缀。\nvor/bereiten hat vorbereitet",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "bei regelmäßigen Verben 规则动词",
+              "",
+              ""
+            ],
+            [
+              "besuchen",
+              "hat besucht",
+              "Präfix + Verbstamm + t"
+            ],
+            [
+              "bezahlen",
+              "hat bezahlt",
+              ""
+            ],
+            [
+              "erklären",
+              "hat erklärt",
+              ""
+            ],
+            [
+              "erzählen",
+              "hat erzählt",
+              ""
+            ],
+            [
+              "unterrichten",
+              "hat unterrichtet",
+              ""
+            ],
+            [
+              "verkaufen",
+              "hat verkauft",
+              ""
+            ],
+            [
+              "widerholen",
+              "hat widerholt",
+              ""
+            ],
+            [
+              "entdecken",
+              "hat entdeckt",
+              ""
+            ]
+          ],
+          "n_rows": 9,
+          "n_cols": 3,
+          "has_spans": true,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "bei unregelmäßigen Verben 不规则动词",
+              "",
+              ""
+            ],
+            [
+              "beginnen",
+              "hat begonnen",
+              "veränderter Präfix"
+            ],
+            [
+              "verstehen",
+              "hat verstanden",
+              ""
+            ],
+            [
+              "vergessen",
+              "hat vergessen",
+              ""
+            ],
+            [
+              "verlieren",
+              "hat verloren",
+              ""
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 3,
+          "has_spans": true,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "可分动词和不可分动词的两个区别",
+              "",
+              ""
+            ],
+            [
+              "",
+              "重音",
+              "前缀"
+            ],
+            [
+              "可分动词",
+              "在可分前缀上 (第一个音节)",
+              "通常是独立单词"
+            ],
+            [
+              "不可分动词",
+              "不在前缀上 (第二个音节)",
+              "通常不是独立单词"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": true,
+          "images": []
+        },
+        {
+          "header": null,
+          "rows": [
+            [
+              "wiederholen",
+              "hat wiederholt",
+              "untrennbar"
+            ],
+            [
+              "wiedersehen",
+              "hat wiedergesehen",
+              "trennbar"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "常见的不可分前缀："
+        },
+        {
+          "type": "paragraph",
+          "text": "Verben mit Präfix: be-, ge-, ver-, ent-, er-, zer-, 由不可分前缀组成的动词，重音放在第二个音节上。"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "bei regelmäßigen Verben 规则动词",
+                "",
+                ""
+              ],
+              [
+                "besuchen",
+                "hat besucht",
+                "Präfix + Verbstamm + t"
+              ],
+              [
+                "bezahlen",
+                "hat bezahlt",
+                ""
+              ],
+              [
+                "erklären",
+                "hat erklärt",
+                ""
+              ],
+              [
+                "erzählen",
+                "hat erzählt",
+                ""
+              ],
+              [
+                "unterrichten",
+                "hat unterrichtet",
+                ""
+              ],
+              [
+                "verkaufen",
+                "hat verkauft",
+                ""
+              ],
+              [
+                "widerholen",
+                "hat widerholt",
+                ""
+              ],
+              [
+                "entdecken",
+                "hat entdeckt",
+                ""
+              ]
+            ],
+            "n_rows": 9,
+            "n_cols": 3,
+            "has_spans": true,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "带有非重读前缀的规则单词，其过去分词不加 ge。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "bei unregelmäßigen Verben 不规则动词",
+                "",
+                ""
+              ],
+              [
+                "beginnen",
+                "hat begonnen",
+                "veränderter Präfix"
+              ],
+              [
+                "verstehen",
+                "hat verstanden",
+                ""
+              ],
+              [
+                "vergessen",
+                "hat vergessen",
+                ""
+              ],
+              [
+                "verlieren",
+                "hat verloren",
+                ""
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 3,
+            "has_spans": true,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "带有非重读前缀的不规则动词，其过去分词也不加 ge。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "可分动词和不可分动词的两个区别",
+                "",
+                ""
+              ],
+              [
+                "",
+                "重音",
+                "前缀"
+              ],
+              [
+                "可分动词",
+                "在可分前缀上 (第一个音节)",
+                "通常是独立单词"
+              ],
+              [
+                "不可分动词",
+                "不在前缀上 (第二个音节)",
+                "通常不是独立单词"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": true,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "aber:"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "wiederholen",
+                "hat wiederholt",
+                "untrennbar"
+              ],
+              [
+                "wiedersehen",
+                "hat wiedergesehen",
+                "trennbar"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "wieder 和 unter 既可以作非重读前缀也可以作可分前缀。"
+            },
+            {
+              "type": "paragraph",
+              "text": "vor/bereiten hat vorbereitet"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Verben mit Präfix: be-, ge-, ver-, ent-, er-, zer",
+          "zh": "由不可分前缀组成的动词，重音放在第二个音节上。",
+          "kind": "phrase"
+        },
+        {
+          "de": "bei regelmäßigen Verben",
+          "zh": "规则动词",
+          "kind": "phrase"
+        },
+        {
+          "de": "bei unregelmäßigen Verben",
+          "zh": "不规则动词",
+          "kind": "phrase"
+        },
+        {
+          "de": "wieder",
+          "zh": "和 unter 既可以作非重读前缀也可以作可分前缀。",
+          "kind": "word"
+        },
+        {
+          "de": "vor/bereiten hat vorbereitet",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

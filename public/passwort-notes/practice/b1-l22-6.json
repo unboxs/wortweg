@@ -1,0 +1,443 @@
+{
+  "lessonId": "b1-l22-6",
+  "unitId": "pd-b1-l22-6",
+  "items": [
+    {
+      "id": "pd-b1-l22-6-v1",
+      "german": "die An-",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "die An-",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-v2",
+      "german": "das Heimweh",
+      "zh": "乡愁",
+      "sentenceDe": "das Heimweh",
+      "sentenceZh": "乡愁",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-v3",
+      "german": "die Heimat",
+      "zh": "故乡",
+      "sentenceDe": "die Heimat",
+      "sentenceZh": "故乡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-v4",
+      "german": "die Heimatstaat",
+      "zh": "家乡",
+      "sentenceDe": "die Heimatstaat",
+      "sentenceZh": "家乡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-v5",
+      "german": "der Sonnenschein",
+      "zh": "阳光",
+      "sentenceDe": "der Sonnenschein",
+      "sentenceZh": "阳光",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-v6",
+      "german": "die Felsenspitze",
+      "zh": "崖顶",
+      "sentenceDe": "die Felsenspitze",
+      "sentenceZh": "崖顶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-v7",
+      "german": "das Feuer",
+      "zh": "火",
+      "sentenceDe": "das Feuer",
+      "sentenceZh": "火",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-v8",
+      "german": "die Tanne",
+      "zh": "冷杉",
+      "sentenceDe": "die Tanne",
+      "sentenceZh": "冷杉",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-v9",
+      "german": "das Verlangen",
+      "zh": "意愿",
+      "sentenceDe": "das Verlangen",
+      "sentenceZh": "意愿",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-v10",
+      "german": "die Verfilmung",
+      "zh": "把 … 拍成电影",
+      "sentenceDe": "die Verfilmung",
+      "sentenceZh": "把 … 拍成电影",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-p1",
+      "german": "ab/fahren",
+      "zh": "出发",
+      "sentenceDe": "ab/fahren",
+      "sentenceZh": "出发",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p2",
+      "german": "Heimweh nach etwas (D)/jm haben",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Heimweh nach etwas (D)/jm haben",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p3",
+      "german": "heimatlich",
+      "zh": "故乡的 Sie hatte großes Heimweh, weil sie die heimatlichen Berge verlassen musste. 她有着浓浓的乡愁，因为她不得不离开家乡的那些群山。",
+      "sentenceDe": "heimatlich",
+      "sentenceZh": "故乡的 Sie hatte großes Heimweh, weil sie die heimatlichen Berge verlassen musste. 她有着浓浓的乡愁，因为她不得不离开家乡的那些群山。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p4",
+      "german": "verlassen",
+      "zh": "抛弃，离开",
+      "sentenceDe": "verlassen",
+      "sentenceZh": "抛弃，离开",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p5",
+      "german": "ein/schlafen",
+      "zh": "入睡；睡着",
+      "sentenceDe": "ein/schlafen",
+      "sentenceZh": "入睡；睡着",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p6",
+      "german": "still",
+      "zh": "安静的 Wenn alles still war, fühlte sie sich allein. 万籁俱寂的时候，她就会觉得非常的孤单。",
+      "sentenceDe": "still",
+      "sentenceZh": "安静的 Wenn alles still war, fühlte sie sich allein. 万籁俱寂的时候，她就会觉得非常的孤单。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p7",
+      "german": "still = sehr ruhig",
+      "zh": "（笔记短语）",
+      "sentenceDe": "still = sehr ruhig",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p8",
+      "german": "Die Sonne scheint.",
+      "zh": "阳光闪耀。",
+      "sentenceDe": "Die Sonne scheint.",
+      "sentenceZh": "阳光闪耀。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p9",
+      "german": "feurig",
+      "zh": "火红的，像火一样热情的 Im Traum sah Heidi die roten Felsenspitzen, die im Sonnenschein feurig aussahen. 在梦中 Heidi 看见了阳光下火红的崖顶。",
+      "sentenceDe": "feurig",
+      "sentenceZh": "火红的，像火一样热情的 Im Traum sah Heidi die roten Felsenspitzen, die im Sonnenschein feurig aussahen. 在梦中 Heidi 看见了阳光下火红的崖顶。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p10",
+      "german": "erwachen",
+      "zh": "醒过来",
+      "sentenceDe": "erwachen",
+      "sentenceZh": "醒过来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p11",
+      "german": "ein/schlafen",
+      "zh": "和 erwachen 相对",
+      "sentenceDe": "ein/schlafen",
+      "sentenceZh": "和 erwachen 相对",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p12",
+      "german": "wach",
+      "zh": "醒着的",
+      "sentenceDe": "wach",
+      "sentenceZh": "醒着的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p13",
+      "german": "Ich bin noch wach.",
+      "zh": "我醒着呢。",
+      "sentenceDe": "Ich bin noch wach.",
+      "sentenceZh": "我醒着呢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p14",
+      "german": "hinaus/springen",
+      "zh": "跳出去 Wenn Heidi am Morgen erwachte und voller Freude hinausspringen wollte aus der Hütte, da war sie so weit weg von der Alm. 每当 Heidi 早上醒来，满怀喜悦地跳出她的小茅屋时，她都离她的山上牧场非常的遥远。",
+      "sentenceDe": "hinaus/springen",
+      "sentenceZh": "跳出去 Wenn Heidi am Morgen erwachte und voller Freude hinausspringen wollte aus der Hütte, da war sie so weit weg von der Alm. 每当 Heidi 早上醒来，满怀喜悦地跳出她的小茅屋时，她都离她的山上牧场非常的遥远。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p15",
+      "german": "auf einmal",
+      "zh": "突然；一下子",
+      "sentenceDe": "auf einmal",
+      "sentenceZh": "突然；一下子",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p16",
+      "german": "auf einmal = plötzlich",
+      "zh": "（笔记短语）",
+      "sentenceDe": "auf einmal = plötzlich",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p17",
+      "german": "heim (können)",
+      "zh": "回家 Auf einmal hatte Heidi großes Heimweh, aber sie konnte nicht heim. 一下子 Heidi 就非常的想家了，但是她不能回家。",
+      "sentenceDe": "heim (können)",
+      "sentenceZh": "回家 Auf einmal hatte Heidi großes Heimweh, aber sie konnte nicht heim. 一下子 Heidi 就非常的想家了，但是她不能回家。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p18",
+      "german": "heim (können) = nach Hause (gehen können)",
+      "zh": "（笔记短语）",
+      "sentenceDe": "heim (können) = nach Hause (gehen können)",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p19",
+      "german": "erblicken",
+      "zh": "看到",
+      "sentenceDe": "erblicken",
+      "sentenceZh": "看到",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p20",
+      "german": "erblicken = sehen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "erblicken = sehen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p21",
+      "german": "Tannenbaum",
+      "zh": "冷杉树",
+      "sentenceDe": "Tannenbaum",
+      "sentenceZh": "冷杉树",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p22",
+      "german": "(sich) steigern",
+      "zh": "增长 Ihr Verlangen steigerte sich mit jedem Tag mehr. 她的愿望一天比一天强烈。",
+      "sentenceDe": "(sich) steigern",
+      "sentenceZh": "增长 Ihr Verlangen steigerte sich mit jedem Tag mehr. 她的愿望一天比一天强烈。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p23",
+      "german": "(sich) steigern = (sich) erhöhen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "(sich) steigern = (sich) erhöhen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p24",
+      "german": "verfilmen",
+      "zh": "拍电影",
+      "sentenceDe": "verfilmen",
+      "sentenceZh": "拍电影",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p25",
+      "german": "einen Roman verfilmen",
+      "zh": "把一部小说拍成电影",
+      "sentenceDe": "einen Roman verfilmen",
+      "sentenceZh": "把一部小说拍成电影",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-v11",
+      "german": "Ski fahren",
+      "zh": "滑雪",
+      "sentenceDe": "Ski fahren",
+      "sentenceZh": "滑雪"
+    },
+    {
+      "id": "pd-b1-l22-6-v12",
+      "german": "Snowboard fahren",
+      "zh": "滑雪滑板",
+      "sentenceDe": "Snowboard fahren",
+      "sentenceZh": "滑雪滑板"
+    },
+    {
+      "id": "pd-b1-l22-6-v13",
+      "german": "Schlitten fahren",
+      "zh": "滑雪橇",
+      "sentenceDe": "Schlitten fahren",
+      "sentenceZh": "滑雪橇"
+    },
+    {
+      "id": "pd-b1-l22-6-v14",
+      "german": "die Aussicht",
+      "zh": "享受俯瞰群山的视野",
+      "sentenceDe": "die Aussicht",
+      "sentenceZh": "享受俯瞰群山的视野",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-b1-l22-6-p26",
+      "german": "in den Tiefschnee fallen",
+      "zh": "摔倒深深的积雪里",
+      "sentenceDe": "in den Tiefschnee fallen",
+      "sentenceZh": "摔倒深深的积雪里",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p27",
+      "german": "einen Schneemann bauen",
+      "zh": "堆雪人",
+      "sentenceDe": "einen Schneemann bauen",
+      "sentenceZh": "堆雪人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p28",
+      "german": "sich schneeballen",
+      "zh": "打雪仗",
+      "sentenceDe": "sich schneeballen",
+      "sentenceZh": "打雪仗",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p29",
+      "german": "sich sonnen",
+      "zh": "晒太阳",
+      "sentenceDe": "sich sonnen",
+      "sentenceZh": "晒太阳",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p30",
+      "german": "Renato Freimann arbeitet im Winter als Skilehrer bei der Schneesportschule Pontresina.",
+      "zh": "冬季 Renato Freimann 在 Pontresina 的雪上运动学校担任教师。",
+      "sentenceDe": "Renato Freimann arbeitet im Winter als Skilehrer bei der Schneesportschule Pontresina.",
+      "sentenceZh": "冬季 Renato Freimann 在 Pontresina 的雪上运动学校担任教师。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p31",
+      "german": "arbeiten als …",
+      "zh": "作为 … 工作，职位是 …",
+      "sentenceDe": "arbeiten als …",
+      "sentenceZh": "作为 … 工作，职位是 …",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p32",
+      "german": "Vanessa friert. Vanessa",
+      "zh": "觉得冷死了。",
+      "sentenceDe": "Vanessa friert. Vanessa",
+      "sentenceZh": "觉得冷死了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p33",
+      "german": "frieren",
+      "zh": "不及物动词：感到寒冷",
+      "sentenceDe": "frieren",
+      "sentenceZh": "不及物动词：感到寒冷",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p34",
+      "german": "Allegra! Gerade bin ich voll in den Tiefschnee gefallen - wie peinlich. Wenigstens war’s schön weich.",
+      "zh": "嗨，我刚刚结结实实的摔了一跤，摔在很深的积雪里了 - 我真是倒霉。不过还好积雪非常的柔软。",
+      "sentenceDe": "Allegra! Gerade bin ich voll in den Tiefschnee gefallen - wie peinlich. Wenigstens war’s schön weich.",
+      "sentenceZh": "嗨，我刚刚结结实实的摔了一跤，摔在很深的积雪里了 - 我真是倒霉。不过还好积雪非常的柔软。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p35",
+      "german": "Allegra",
+      "zh": "瑞拓罗曼语 (相当于德语中的 Hallo)",
+      "sentenceDe": "Allegra",
+      "sentenceZh": "瑞拓罗曼语 (相当于德语中的 Hallo)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p36",
+      "german": "Aber in seinem Herzen wurde die Last, die darinnen lag, immer schwerer",
+      "zh": "但是她心里的负担却越来越沉重",
+      "sentenceDe": "Aber in seinem Herzen wurde die Last, die darinnen lag, immer schwerer",
+      "sentenceZh": "但是她心里的负担却越来越沉重",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p37",
+      "german": "es konnte nicht mehr essen und jeden Tag wurde es ein wenig bleicher.",
+      "zh": "她食不下咽，每天都变得更加苍白。",
+      "sentenceDe": "es konnte nicht mehr essen und jeden Tag wurde es ein wenig bleicher.",
+      "sentenceZh": "她食不下咽，每天都变得更加苍白。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p38",
+      "german": "ein wenig = ein bisschen",
+      "zh": "一些，一点",
+      "sentenceDe": "ein wenig = ein bisschen",
+      "sentenceZh": "一些，一点",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p39",
+      "german": "In Frankfurt fühlte sich Heidi nicht wohl.",
+      "zh": "在法兰克福 Heidi 觉得很不舒服。",
+      "sentenceDe": "In Frankfurt fühlte sich Heidi nicht wohl.",
+      "sentenceZh": "在法兰克福 Heidi 觉得很不舒服。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p40",
+      "german": "sich wohl fühlen",
+      "zh": "觉得舒服",
+      "sentenceDe": "sich wohl fühlen",
+      "sentenceZh": "觉得舒服",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-b1-l22-6-p41",
+      "german": "sich nicht wohl fühlen",
+      "zh": "觉得不舒服",
+      "sentenceDe": "sich nicht wohl fühlen",
+      "sentenceZh": "觉得不舒服",
+      "pos": "phrase"
+    }
+  ]
+}

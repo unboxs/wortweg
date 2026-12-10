@@ -1,0 +1,494 @@
+{
+  "lessonId": "a2-l19-5",
+  "unitId": "pd-a2-l19-5",
+  "items": [
+    {
+      "id": "pd-a2-l19-5-v1",
+      "german": "der Text",
+      "zh": "二格时变位",
+      "sentenceDe": "der Text",
+      "sentenceZh": "二格时变位",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-5-v2",
+      "german": "die Hauptaussage",
+      "zh": "中心思想",
+      "sentenceDe": "die Hauptaussage",
+      "sentenceZh": "中心思想",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-5-v3",
+      "german": "die Einzelheit",
+      "zh": "细节",
+      "sentenceDe": "die Einzelheit",
+      "sentenceZh": "细节",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-5-v4",
+      "german": "der Mann",
+      "zh": "工作狂",
+      "sentenceDe": "der Mann",
+      "sentenceZh": "工作狂",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a2-l19-5-p1",
+      "german": "Man will nur die Hauptaussagen eines Textes verstehen. Einzelheiten sind nicht wichtig.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man will nur die Hauptaussagen eines Textes verstehen. Einzelheiten sind nicht wichtig.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p2",
+      "german": "“die Aussage eines Textes verstehen” bedeutet, dass man das versteht, was ein Text aussagen will.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "“die Aussage eines Textes verstehen” bedeutet, dass man das versteht, was ein Text aussagen will.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p3",
+      "german": "Man will nur die Prüfung bestehen. Verwenden ist nicht wichtig.",
+      "zh": "我只要考过就好了，应用不重要。",
+      "sentenceDe": "Man will nur die Prüfung bestehen. Verwenden ist nicht wichtig.",
+      "sentenceZh": "我只要考过就好了，应用不重要。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p4",
+      "german": "Man sucht in einem längeren Text nur nach den Informationen, die man gerade braucht.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Man sucht in einem längeren Text nur nach den Informationen, die man gerade braucht.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p5",
+      "german": "nach etwas (D) suchen",
+      "zh": "寻找某物",
+      "sentenceDe": "nach etwas (D) suchen",
+      "sentenceZh": "寻找某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p6",
+      "german": "Klaus Störtebeker fuhr mit seinen Segelschiffen auf der Nord- und Ostsee und verkaufte den Leuten schlechte Waren für teures Geld. Weil seine Preise so hoch waren, hassten ihn die armen und die reichen Leute an der ganzen Küste. So beschlossen sie Seeräuberschiffe loszuschicken, die gegen Störtebeker und seine Männder kämpfen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Klaus Störtebeker fuhr mit seinen Segelschiffen auf der Nord- und Ostsee und verkaufte den Leuten schlechte Waren für teures Geld. Weil seine Preise so hoch waren, hassten ihn die armen und die reichen Leute an der ganzen Küste. So beschlossen sie Seeräuberschiffe loszuschicken, die gegen Störtebeker und seine Männder kämpfen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p7",
+      "german": "jm etwas (A) verkaufen",
+      "zh": "卖给某人某物",
+      "sentenceDe": "jm etwas (A) verkaufen",
+      "sentenceZh": "卖给某人某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p8",
+      "german": "der arme Mann",
+      "zh": "（笔记短语）",
+      "sentenceDe": "der arme Mann",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p9",
+      "german": "das reiche Mädchen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "das reiche Mädchen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p10",
+      "german": "die arme Frau",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die arme Frau",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p11",
+      "german": "die reichen Leute",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die reichen Leute",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p12",
+      "german": "jemand beschließt etwas zu tun",
+      "zh": "某人决定做某事",
+      "sentenceDe": "jemand beschließt etwas zu tun",
+      "sentenceZh": "某人决定做某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p13",
+      "german": "Wir beschlossen, hier bei HJ Deutsch zu lernen.",
+      "zh": "我们决定在沪江上学德语。",
+      "sentenceDe": "Wir beschlossen, hier bei HJ Deutsch zu lernen.",
+      "sentenceZh": "我们决定在沪江上学德语。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p14",
+      "german": "sie = alle Leute an der Küste",
+      "zh": "海岸边的所有居民",
+      "sentenceDe": "sie = alle Leute an der Küste",
+      "sentenceZh": "海岸边的所有居民",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p15",
+      "german": "die = Seeräuberschiffe",
+      "zh": "（笔记短语）",
+      "sentenceDe": "die = Seeräuberschiffe",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p16",
+      "german": "Klaus Störtebeker war ein berühmter Seeräuber, der in der Nord- und Ostsee die Schiffe der Kaufleute überfiel. Die Handelsherren hassten Störtebeker, aber die armen Leute liebten ihn, denn er brachte ihnen teure Waren für wenig Geld. Schließlich beschlossen die Hamburger Kaufleute mit Kriegsschiffen gegen die Seeräuber zu kämpfen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Klaus Störtebeker war ein berühmter Seeräuber, der in der Nord- und Ostsee die Schiffe der Kaufleute überfiel. Die Handelsherren hassten Störtebeker, aber die armen Leute liebten ihn, denn er brachte ihnen teure Waren für wenig Geld. Schließlich beschlossen die Hamburger Kaufleute mit Kriegsschiffen gegen die Seeräuber zu kämpfen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p17",
+      "german": "denn",
+      "zh": "和 weil 的区别",
+      "sentenceDe": "denn",
+      "sentenceZh": "和 weil 的区别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p18",
+      "german": "weil",
+      "zh": "后面的从句，变位动词要放在句末。",
+      "sentenceDe": "weil",
+      "sentenceZh": "后面的从句，变位动词要放在句末。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p19",
+      "german": "“Gottes Freunde, aller Herren Feinde” - so herrschte Klaus über die Nordsee. Zwischen 1390 und 1394 kaperte er im Auftrag der Städte Wismar und Rostock dänische Handelsschiffe in der Ostsee. Später machte er mit seinen Schiffen die Nordsee unsicher und raubte deutsche, englische und holländische Schiffe aus. Die Beute teilten sich die Seeräuber zu gleichen Teilen. Sie nannten sich deshalb “Likedeeler” (Gleichteiler).",
+      "zh": "（笔记短语）",
+      "sentenceDe": "“Gottes Freunde, aller Herren Feinde” - so herrschte Klaus über die Nordsee. Zwischen 1390 und 1394 kaperte er im Auftrag der Städte Wismar und Rostock dänische Handelsschiffe in der Ostsee. Später machte er mit seinen Schiffen die Nordsee unsicher und raubte deutsche, englische und holländische Schiffe aus. Die Beute teilten sich die Seeräuber zu gleichen Teilen. Sie nannten sich deshalb “Likedeeler” (Gleichteiler).",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p20",
+      "german": "Gottes Freunde = Freunde des Gottes",
+      "zh": "上帝的朋友",
+      "sentenceDe": "Gottes Freunde = Freunde des Gottes",
+      "sentenceZh": "上帝的朋友",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p21",
+      "german": "aller Herren Feinde = Feinde aller Herren",
+      "zh": "所有绅士们的敌人",
+      "sentenceDe": "aller Herren Feinde = Feinde aller Herren",
+      "sentenceZh": "所有绅士们的敌人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p22",
+      "german": "herrschen",
+      "zh": "统治",
+      "sentenceDe": "herrschen",
+      "sentenceZh": "统治",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p23",
+      "german": "Der König der Meere herrschte über die Nordsee!",
+      "zh": "海洋霸王统治着北海。",
+      "sentenceDe": "Der König der Meere herrschte über die Nordsee!",
+      "sentenceZh": "海洋霸王统治着北海。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p24",
+      "german": "Der Herr herschte in diesem Land.",
+      "zh": "这位先生统治着这一片土地。",
+      "sentenceDe": "Der Herr herschte in diesem Land.",
+      "sentenceZh": "这位先生统治着这一片土地。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p25",
+      "german": "kapern",
+      "zh": "抢劫，掠夺 -> kapern + etwas (A)",
+      "sentenceDe": "kapern",
+      "sentenceZh": "抢劫，掠夺 -> kapern + etwas (A)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p26",
+      "german": "von … bis …",
+      "zh": "从什么时候到什么时候",
+      "sentenceDe": "von … bis …",
+      "sentenceZh": "从什么时候到什么时候",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p27",
+      "german": "unsicher machen",
+      "zh": "使什么不稳定，让什么不安全",
+      "sentenceDe": "unsicher machen",
+      "sentenceZh": "使什么不稳定，让什么不安全",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p28",
+      "german": "aus/rauben",
+      "zh": "抢光，洗劫 -> 加了前缀 aus 之后，更强调抢劫的结果。",
+      "sentenceDe": "aus/rauben",
+      "sentenceZh": "抢光，洗劫 -> 加了前缀 aus 之后，更强调抢劫的结果。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p29",
+      "german": "sich etwas (A) teilen",
+      "zh": "把某物分开",
+      "sentenceDe": "sich etwas (A) teilen",
+      "sentenceZh": "把某物分开",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p30",
+      "german": "zu gleichen Teilen",
+      "zh": "平分",
+      "sentenceDe": "zu gleichen Teilen",
+      "sentenceZh": "平分",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p31",
+      "german": "Wenn die Herbstsürme begannen, fuhr Störtebeker mit seinen voll beladenen Schiffen in die Häfen von Emden und Marienhafe ein.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn die Herbstsürme begannen, fuhr Störtebeker mit seinen voll beladenen Schiffen in die Häfen von Emden und Marienhafe ein.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p32",
+      "german": "Die friesischen Küstenbewohner kannten die Piraten schon und liefen ihnen freudig entgegen, denn die “Likedeeler” brachten wertvolle Beute mit und boten sie billig an. Es gab alles, was die armen Leute sonst nicht kaufen konnten: Hamburger Bier, Gewürze, Wein und Schnaps, gesalzenes Fleisch und gesalzenen Fisch, Gold- und Silberschmuck, feine Stoffe.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die friesischen Küstenbewohner kannten die Piraten schon und liefen ihnen freudig entgegen, denn die “Likedeeler” brachten wertvolle Beute mit und boten sie billig an. Es gab alles, was die armen Leute sonst nicht kaufen konnten: Hamburger Bier, Gewürze, Wein und Schnaps, gesalzenes Fleisch und gesalzenen Fisch, Gold- und Silberschmuck, feine Stoffe.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p33",
+      "german": "entgegen/laufen",
+      "zh": "朝着某物的方向跑去",
+      "sentenceDe": "entgegen/laufen",
+      "sentenceZh": "朝着某物的方向跑去",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p34",
+      "german": "entgegen/fahren",
+      "zh": "朝着某物的方向行驶",
+      "sentenceDe": "entgegen/fahren",
+      "sentenceZh": "朝着某物的方向行驶",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p35",
+      "german": "entgegen/fliegen",
+      "zh": "朝着某物的方向飞行",
+      "sentenceDe": "entgegen/fliegen",
+      "sentenceZh": "朝着某物的方向飞行",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p36",
+      "german": "freudig",
+      "zh": "高兴的",
+      "sentenceDe": "freudig",
+      "sentenceZh": "高兴的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p37",
+      "german": "gesalzen",
+      "zh": "腌制的 -> salzen 放盐 -> 文中第二分词做形容词",
+      "sentenceDe": "gesalzen",
+      "sentenceZh": "腌制的 -> salzen 放盐 -> 文中第二分词做形容词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p38",
+      "german": "Wenn alle Waren verkauft waren, luden die Seeräuber zu einem großen Festessen ein. Bis tief in die Nacht brannten dann die Feuer, man aß und trank, tanzte, sang und lachte zusammen. Für die Küstenbewohner waren die Piraten gute Räuber.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wenn alle Waren verkauft waren, luden die Seeräuber zu einem großen Festessen ein. Bis tief in die Nacht brannten dann die Feuer, man aß und trank, tanzte, sang und lachte zusammen. Für die Küstenbewohner waren die Piraten gute Räuber.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p39",
+      "german": "bis tief in die Nacht",
+      "zh": "直到夜的最深处",
+      "sentenceDe": "bis tief in die Nacht",
+      "sentenceZh": "直到夜的最深处",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p40",
+      "german": "Die Kaufleute von Amsterdam bis Hamburg aber hassten den “König der Meere”. Er störte ihren Handel und ihre Geschäfte. Deshalb dachten sich die Hamburger Handelsherren etwas aus: Sie organisierten eine große Menge Kriegsschiffe und brachen damit am 14. August 1400 in Richtung Helgoland auf.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Kaufleute von Amsterdam bis Hamburg aber hassten den “König der Meere”. Er störte ihren Handel und ihre Geschäfte. Deshalb dachten sich die Hamburger Handelsherren etwas aus: Sie organisierten eine große Menge Kriegsschiffe und brachen damit am 14. August 1400 in Richtung Helgoland auf.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p41",
+      "german": "von … bis …",
+      "zh": "从某处到某处",
+      "sentenceDe": "von … bis …",
+      "sentenceZh": "从某处到某处",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p42",
+      "german": "in Richtung",
+      "zh": "+ 地名/G 表示朝着 … 的方向",
+      "sentenceDe": "in Richtung",
+      "sentenceZh": "+ 地名/G 表示朝着 … 的方向",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p43",
+      "german": "in Richtung der Stadt",
+      "zh": "朝着城市的方向走",
+      "sentenceDe": "in Richtung der Stadt",
+      "sentenceZh": "朝着城市的方向走",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p44",
+      "german": "in Richtung des Bergs",
+      "zh": "朝着山的方向走",
+      "sentenceDe": "in Richtung des Bergs",
+      "sentenceZh": "朝着山的方向走",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p45",
+      "german": "eine große Menge",
+      "zh": "+ 名词 大量的某物",
+      "sentenceDe": "eine große Menge",
+      "sentenceZh": "+ 名词 大量的某物",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p46",
+      "german": "eine Menge Kriegsschiffe",
+      "zh": "一定量的战船",
+      "sentenceDe": "eine Menge Kriegsschiffe",
+      "sentenceZh": "一定量的战船",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p47",
+      "german": "eine große Menge Kriegsschiffe",
+      "zh": "一大批的战船",
+      "sentenceDe": "eine große Menge Kriegsschiffe",
+      "sentenceZh": "一大批的战船",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p48",
+      "german": "kleine Menge Silberschmucke",
+      "zh": "少量的银饰",
+      "sentenceDe": "kleine Menge Silberschmucke",
+      "sentenceZh": "少量的银饰",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p49",
+      "german": "Während Störtebeker davon gar nichts wusste und mit seinen Schiffen vor Helgoland auf Beute wartete, näherte sich die Kriegsflotte langsam und unbemerkt. Die Sonne ging unter und es wurde dunkel. Störtebeker schaute noch einmal aufs Meer hinaus. Weit und breit war kein Schiff in Sicht. Er wollte schon in seine Kajüte gehen, als er plötzlich Lichter entdeckte und verstand: “Die Pfeffersäcke! Alle Mann an Deck!”, brüllte er.” Gottes Freunde, aller Herren Feinde!”, schrien die “Likedeeler”, zogen ihre Schwerter und stürzten sich in den Kampf.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Während Störtebeker davon gar nichts wusste und mit seinen Schiffen vor Helgoland auf Beute wartete, näherte sich die Kriegsflotte langsam und unbemerkt. Die Sonne ging unter und es wurde dunkel. Störtebeker schaute noch einmal aufs Meer hinaus. Weit und breit war kein Schiff in Sicht. Er wollte schon in seine Kajüte gehen, als er plötzlich Lichter entdeckte und verstand: “Die Pfeffersäcke! Alle Mann an Deck!”, brüllte er.” Gottes Freunde, aller Herren Feinde!”, schrien die “Likedeeler”, zogen ihre Schwerter und stürzten sich in den Kampf.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p50",
+      "german": "von etwas (D) wissen",
+      "zh": "知道某事",
+      "sentenceDe": "von etwas (D) wissen",
+      "sentenceZh": "知道某事",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p51",
+      "german": "sich nähern",
+      "zh": "靠近",
+      "sentenceDe": "sich nähern",
+      "sentenceZh": "靠近",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p52",
+      "german": "bemerken",
+      "zh": "察觉",
+      "sentenceDe": "bemerken",
+      "sentenceZh": "察觉",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p53",
+      "german": "unbemerkt",
+      "zh": "未曾察觉到的，悄悄的",
+      "sentenceDe": "unbemerkt",
+      "sentenceZh": "未曾察觉到的，悄悄的",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p54",
+      "german": "unter/gehen",
+      "zh": "下沉，沉没",
+      "sentenceDe": "unter/gehen",
+      "sentenceZh": "下沉，沉没",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p55",
+      "german": "auf/gehen",
+      "zh": "上升",
+      "sentenceDe": "auf/gehen",
+      "sentenceZh": "上升",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p56",
+      "german": "Die Schiffe von Klaus Störtebeker gingen am Ende unter. Klaus Störtebeker",
+      "zh": "的船最终沉没了。",
+      "sentenceDe": "Die Schiffe von Klaus Störtebeker gingen am Ende unter. Klaus Störtebeker",
+      "sentenceZh": "的船最终沉没了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l19-5-p57",
+      "german": "in Sicht sein",
+      "zh": "某物在视野中",
+      "sentenceDe": "in Sicht sein",
+      "sentenceZh": "某物在视野中",
+      "pos": "phrase"
+    }
+  ]
+}

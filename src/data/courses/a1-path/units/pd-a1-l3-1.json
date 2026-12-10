@@ -1,0 +1,188 @@
+{
+  "id": "pd-a1-l3-1",
+  "order": 15,
+  "title": "Meine Familie und ich",
+  "hook": "重点词汇",
+  "tip": "本课整理自走遍德国笔记：Lektion 3-1 Meine Familie und ich",
+  "recap": "你完成本课《Meine Familie und ich》的词句整理。",
+  "goal": "掌握本课核心词句（Meine Familie und ich）",
+  "grammarFocus": "走遍德国 A1 Lektion 3-1",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l3-1-v00066",
+      "german": "der Krimi",
+      "zh": "侦探片，侦探小说",
+      "sentenceDe": "Ich sehe gern Krimis im Fernsehen.",
+      "sentenceZh": "我喜欢看电视里播放的侦探片。",
+      "gender": "der",
+      "plural": "-s",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v00068",
+      "german": "die Nachricht",
+      "zh": "新闻",
+      "sentenceDe": "Wir hören jeden Tag die Nachrichten.",
+      "sentenceZh": "我们每天都收听新闻。",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v00069",
+      "german": "Platz nehmen",
+      "zh": "就坐",
+      "sentenceDe": "Bitte nehmen Sie Platz.",
+      "sentenceZh": "请坐。"
+    },
+    {
+      "id": "pd-a1-l3-1-v00070",
+      "german": "die Krankenschwester",
+      "zh": "护士",
+      "sentenceDe": "Ich bin Krankenschwester.",
+      "sentenceZh": "我是一名护士。",
+      "gender": "die",
+      "plural": "-n",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v00071",
+      "german": "die Kranken",
+      "zh": "病人 +",
+      "sentenceDe": "die Kranken",
+      "sentenceZh": "病人 +",
+      "gender": "die",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v00072",
+      "german": "die Hausfrau",
+      "zh": "家庭妇女",
+      "sentenceDe": "Frau Mainka ist Hausfrau.",
+      "sentenceZh": "Mainka 太太是一名家庭妇女。",
+      "gender": "die",
+      "plural": "-en",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v00073",
+      "german": "das Haus",
+      "zh": "房子 +",
+      "sentenceDe": "das Haus",
+      "sentenceZh": "房子 +",
+      "gender": "das",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v00074",
+      "german": "der Moment",
+      "zh": "时刻",
+      "sentenceDe": "Warten Sie bitte einen Moment.",
+      "sentenceZh": "请您稍等。",
+      "gender": "der",
+      "plural": "-e",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v00075",
+      "german": "das Alter",
+      "zh": "(只有单数) 年龄",
+      "sentenceDe": "Und Ihr Alter bitte?",
+      "sentenceZh": "那您的年龄呢？ Ich bin 34 Jahre alt. 我34岁。",
+      "gender": "das",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v00076",
+      "german": "der Familienstand",
+      "zh": "婚姻状况",
+      "sentenceDe": "Wie ist Ihr Familienstand?",
+      "sentenceZh": "您的婚姻状况是？",
+      "gender": "der",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-v00077",
+      "german": "der Stand",
+      "zh": "状况",
+      "sentenceDe": "der Stand",
+      "sentenceZh": "状况",
+      "gender": "der",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l3-1-p00381",
+      "german": "finden + Adj",
+      "zh": "觉得某物...",
+      "sentenceDe": "finden + Adj",
+      "sentenceZh": "觉得某物...",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p00390",
+      "german": "Einen Moment bitte.",
+      "zh": "稍等片刻",
+      "sentenceDe": "Einen Moment bitte. / Moment bitte. / Moment mal.",
+      "sentenceZh": "稍等片刻",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p00391",
+      "german": "im Moment = jetzt",
+      "zh": "眼下，目前",
+      "sentenceDe": "im Moment = jetzt",
+      "sentenceZh": "眼下，目前",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p00394",
+      "german": "weiter/gehen",
+      "zh": "继续走",
+      "sentenceDe": "weiter/gehen",
+      "sentenceZh": "继续走",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p00395",
+      "german": "Gehen wir weiter!",
+      "zh": "我们继续走吧！",
+      "sentenceDe": "Gehen wir weiter!",
+      "sentenceZh": "我们继续走吧！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p00396",
+      "german": "weiter/fahren",
+      "zh": "继续行驶",
+      "sentenceDe": "weiter/fahren",
+      "sentenceZh": "继续行驶",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p00397",
+      "german": "Fahren wir weiter!",
+      "zh": "我们继续开吧！",
+      "sentenceDe": "Fahren wir weiter!",
+      "sentenceZh": "我们继续开吧！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p00399",
+      "german": "natürlich:",
+      "zh": "自然的，天然的；",
+      "sentenceDe": "natürlich: (形容词)",
+      "sentenceZh": "自然的，天然的；",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l3-1-p00401",
+      "german": "Ich sehe gern Krimis im Fernsehen.",
+      "zh": "我喜欢看电视里播放的侦探片。",
+      "sentenceDe": "Ich sehe gern Krimis im Fernsehen.",
+      "sentenceZh": "我喜欢看电视里播放的侦探片。",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

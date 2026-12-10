@@ -1,0 +1,470 @@
+{
+  "lessonId": "a1-l8-4",
+  "unitId": "pd-a1-l8-4",
+  "items": [
+    {
+      "id": "pd-a1-l8-4-v1",
+      "german": "der Anfang",
+      "zh": "开始，开头",
+      "sentenceDe": "der Anfang",
+      "sentenceZh": "开始，开头",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-4-v2",
+      "german": "die Werbung",
+      "zh": "广告，宣传",
+      "sentenceDe": "die Werbung",
+      "sentenceZh": "广告，宣传",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-4-v3",
+      "german": "die Schneiderin",
+      "zh": "女裁缝",
+      "sentenceDe": "die Schneiderin",
+      "sentenceZh": "女裁缝",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-4-v4",
+      "german": "der Schneider",
+      "zh": "男裁缝",
+      "sentenceDe": "der Schneider",
+      "sentenceZh": "男裁缝",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-4-v5",
+      "german": "die Kleidung",
+      "zh": "衣服，服装",
+      "sentenceDe": "die Kleidung",
+      "sentenceZh": "衣服，服装",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-4-v6",
+      "german": "die Kleider",
+      "zh": "连衣裙复数/很多衣服",
+      "sentenceDe": "die Kleider",
+      "sentenceZh": "连衣裙复数/很多衣服",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-4-v7",
+      "german": "wirklich",
+      "zh": "确确实实，真的",
+      "sentenceDe": "wirklich",
+      "sentenceZh": "确确实实，真的",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a1-l8-4-v8",
+      "german": "die Kleider",
+      "zh": "衣服，服装",
+      "sentenceDe": "die Kleider",
+      "sentenceZh": "衣服，服装",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-4-v9",
+      "german": "die Umkleidekabine",
+      "zh": "试衣室",
+      "sentenceDe": "die Umkleidekabine",
+      "sentenceZh": "试衣室",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-4-v10",
+      "german": "der Kassenbon",
+      "zh": "收款凭据",
+      "sentenceDe": "der Kassenbon",
+      "sentenceZh": "收款凭据",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-4-v11",
+      "german": "der Bon",
+      "zh": "发票，凭证",
+      "sentenceDe": "der Bon",
+      "sentenceZh": "发票，凭证",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l8-4-p1",
+      "german": "an/fangen (可分动词)",
+      "zh": "开始",
+      "sentenceDe": "an/fangen (可分动词)",
+      "sentenceZh": "开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p2",
+      "german": "Unser Deutschunterricht fängt wieder an.",
+      "zh": "我们的德语课又开始了。",
+      "sentenceDe": "Unser Deutschunterricht fängt wieder an.",
+      "sentenceZh": "我们的德语课又开始了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p3",
+      "german": "von Anfang an",
+      "zh": "从头开始，从一开始",
+      "sentenceDe": "von Anfang an",
+      "sentenceZh": "从头开始，从一开始",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p4",
+      "german": "Aller Anfang ist schwer",
+      "zh": "万事开头难",
+      "sentenceDe": "Aller Anfang ist schwer",
+      "sentenceZh": "万事开头难",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p5",
+      "german": "wenig, wenige",
+      "zh": "少数的，不多的 Nur wenige Leute haben meinen Laden besucht. 只有很少的人来过我的商店。",
+      "sentenceDe": "wenig, wenige",
+      "sentenceZh": "少数的，不多的 Nur wenige Leute haben meinen Laden besucht. 只有很少的人来过我的商店。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p6",
+      "german": "wenig",
+      "zh": "形容不可数名词， wenige 形容复数名词",
+      "sentenceDe": "wenig",
+      "sentenceZh": "形容不可数名词， wenige 形容复数名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p7",
+      "german": "viel",
+      "zh": "形容不可数名词， viele 形容可数名词",
+      "sentenceDe": "viel",
+      "sentenceZh": "形容不可数名词， viele 形容可数名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p8",
+      "german": "wenig",
+      "zh": "+ 不可数名词",
+      "sentenceDe": "wenig",
+      "sentenceZh": "+ 不可数名词",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p9",
+      "german": "Ich habe wenig Geld.",
+      "zh": "我钱很少。",
+      "sentenceDe": "Ich habe wenig Geld.",
+      "sentenceZh": "我钱很少。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p10",
+      "german": "Ich habe wenig Zeit.",
+      "zh": "我没什么时间。",
+      "sentenceDe": "Ich habe wenig Zeit.",
+      "sentenceZh": "我没什么时间。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p11",
+      "german": "wenige",
+      "zh": "+ 复数",
+      "sentenceDe": "wenige",
+      "sentenceZh": "+ 复数",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p12",
+      "german": "Ich habe wenige Freunde.",
+      "zh": "我朋友很少。",
+      "sentenceDe": "Ich habe wenige Freunde.",
+      "sentenceZh": "我朋友很少。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p13",
+      "german": "Werbung für jn. machen",
+      "zh": "为...做广告",
+      "sentenceDe": "Werbung für jn. machen",
+      "sentenceZh": "为...做广告",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p14",
+      "german": "seit",
+      "zh": "从...以来",
+      "sentenceDe": "seit",
+      "sentenceZh": "从...以来",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p15",
+      "german": "Seit Herbst 2001 (时间点) arbeitet sie hier im Atelier.",
+      "zh": "自从2001年秋天起她就在这家时装店工作。",
+      "sentenceDe": "Seit Herbst 2001 (时间点) arbeitet sie hier im Atelier.",
+      "sentenceZh": "自从2001年秋天起她就在这家时装店工作。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p16",
+      "german": "Seit 3 Jahren (时间段) arbeitet sie hier im Atelier.",
+      "zh": "她在这家时装店工作有三年。",
+      "sentenceDe": "Seit 3 Jahren (时间段) arbeitet sie hier im Atelier.",
+      "sentenceZh": "她在这家时装店工作有三年。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p17",
+      "german": "since",
+      "zh": "引导的时间状语从句用完成时",
+      "sentenceDe": "since",
+      "sentenceZh": "引导的时间状语从句用完成时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p18",
+      "german": "seit",
+      "zh": "引导的时间状语从句用现在时",
+      "sentenceDe": "seit",
+      "sentenceZh": "引导的时间状语从句用现在时",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p19",
+      "german": "schneidern",
+      "zh": "裁剪，缝制衣服",
+      "sentenceDe": "schneidern",
+      "sentenceZh": "裁剪，缝制衣服",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p20",
+      "german": "als",
+      "zh": "作，作为 Sie arbeitet als Schneiderin hier im Atelier. 她在这儿，在时装店是作为女裁缝工作的。",
+      "sentenceDe": "als",
+      "sentenceZh": "作，作为 Sie arbeitet als Schneiderin hier im Atelier. 她在这儿，在时装店是作为女裁缝工作的。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p21",
+      "german": "Ich arbeite als Lehrerin.",
+      "zh": "我是老师。",
+      "sentenceDe": "Ich arbeite als Lehrerin.",
+      "sentenceZh": "我是老师。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p22",
+      "german": "als etwas arbeiten",
+      "zh": "以...工作",
+      "sentenceDe": "als etwas arbeiten",
+      "sentenceZh": "以...工作",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p23",
+      "german": "nähen",
+      "zh": "缝纫 Die Frau näht schnell und gut. (此句中 nähen 没有加宾语) 这位女士她的缝纫手艺是又快又好。",
+      "sentenceDe": "nähen",
+      "sentenceZh": "缝纫 Die Frau näht schnell und gut. (此句中 nähen 没有加宾语) 这位女士她的缝纫手艺是又快又好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p24",
+      "german": "ein Kleid nähen",
+      "zh": "缝制一条连衣裙",
+      "sentenceDe": "ein Kleid nähen",
+      "sentenceZh": "缝制一条连衣裙",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p25",
+      "german": "einen Rock nähen",
+      "zh": "缝制一条半身裙",
+      "sentenceDe": "einen Rock nähen",
+      "sentenceZh": "缝制一条半身裙",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p26",
+      "german": "Kleidung",
+      "zh": "集合名词： 所有衣服的总称",
+      "sentenceDe": "Kleidung",
+      "sentenceZh": "集合名词： 所有衣服的总称",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p27",
+      "german": "Wirklich?",
+      "zh": "真的吗？",
+      "sentenceDe": "Wirklich?",
+      "sentenceZh": "真的吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p28",
+      "german": "wie lange",
+      "zh": "多久 Wie lange gibt es das Atelier schon? 这家时装店存在已经多久了？",
+      "sentenceDe": "wie lange",
+      "sentenceZh": "多久 Wie lange gibt es das Atelier schon? 这家时装店存在已经多久了？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p29",
+      "german": "wie lange = how long",
+      "zh": "（笔记短语）",
+      "sentenceDe": "wie lange = how long",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p30",
+      "german": "Wie lange dauert der Film?",
+      "zh": "那部电影要多长时间？",
+      "sentenceDe": "Wie lange dauert der Film?",
+      "sentenceZh": "那部电影要多长时间？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p31",
+      "german": "Kleider machen Leute.",
+      "zh": "人靠衣装马靠鞍。",
+      "sentenceDe": "Kleider machen Leute.",
+      "sentenceZh": "人靠衣装马靠鞍。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p32",
+      "german": "umkleiden",
+      "zh": "为...换衣服",
+      "sentenceDe": "umkleiden",
+      "sentenceZh": "为...换衣服",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p33",
+      "german": "Kabine",
+      "zh": "更衣室/机舱",
+      "sentenceDe": "Kabine",
+      "sentenceZh": "更衣室/机舱",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p34",
+      "german": "finden",
+      "zh": "觉得，感到 Wie findest du den Rock? 你觉得这条裙子怎么样？",
+      "sentenceDe": "finden",
+      "sentenceZh": "觉得，感到 Wie findest du den Rock? 你觉得这条裙子怎么样？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p35",
+      "german": "finden + A + Adj.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "finden + A + Adj.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p36",
+      "german": "Ich finde den Rock schick.",
+      "zh": "我觉得这条裙子非常漂亮。",
+      "sentenceDe": "Ich finde den Rock schick.",
+      "sentenceZh": "我觉得这条裙子非常漂亮。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p37",
+      "german": "gleich (temporal)",
+      "zh": "马上，立即 Ich probiere ihn gleich an. 我马上来试穿它。",
+      "sentenceDe": "gleich (temporal)",
+      "sentenceZh": "马上，立即 Ich probiere ihn gleich an. 我马上来试穿它。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p38",
+      "german": "gleich = sofort",
+      "zh": "（笔记短语）",
+      "sentenceDe": "gleich = sofort",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p39",
+      "german": "helfen",
+      "zh": "帮忙，帮助 er hilft, hat geholfen Kann ich helfen? Welche Größe haben Sie denn? 我能帮助您吗？您穿几码？",
+      "sentenceDe": "helfen",
+      "sentenceZh": "帮忙，帮助 er hilft, hat geholfen Kann ich helfen? Welche Größe haben Sie denn? 我能帮助您吗？您穿几码？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p40",
+      "german": "helfen jm.",
+      "zh": "帮助某人",
+      "sentenceDe": "helfen jm.",
+      "sentenceZh": "帮助某人",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p41",
+      "german": "Wir haben der Frau geholfen",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir haben der Frau geholfen",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p42",
+      "german": "welch = which",
+      "zh": "(哪一个，哪一些) 后加名词，welch- 的词尾根据名词单复数/阴阳中性发生变化！",
+      "sentenceDe": "welch = which",
+      "sentenceZh": "(哪一个，哪一些) 后加名词，welch- 的词尾根据名词单复数/阴阳中性发生变化！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p43",
+      "german": "Welche Größe hast du?",
+      "zh": "(你穿几码的？) (die Größe)",
+      "sentenceDe": "Welche Größe hast du?",
+      "sentenceZh": "(你穿几码的？) (die Größe)",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p44",
+      "german": "ist billig und gut?",
+      "zh": "哪件大衣价廉物美？",
+      "sentenceDe": "ist billig und gut?",
+      "sentenceZh": "哪件大衣价廉物美？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p45",
+      "german": "sind billig und gut?",
+      "zh": "哪些衣服价廉物美？",
+      "sentenceDe": "sind billig und gut?",
+      "sentenceZh": "哪些衣服价廉物美？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p46",
+      "german": "nimmst du?",
+      "zh": "你买哪件大衣？",
+      "sentenceDe": "nimmst du?",
+      "sentenceZh": "你买哪件大衣？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l8-4-p47",
+      "german": "bist du zufrieden?",
+      "zh": "你对哪件大衣感到满意？",
+      "sentenceDe": "bist du zufrieden?",
+      "sentenceZh": "你对哪件大衣感到满意？",
+      "pos": "phrase"
+    }
+  ]
+}

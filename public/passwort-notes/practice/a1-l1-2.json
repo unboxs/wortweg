@@ -1,0 +1,294 @@
+{
+  "lessonId": "a1-l1-2",
+  "unitId": "pd-a1-l1-2",
+  "items": [
+    {
+      "id": "pd-a1-l1-2-p1",
+      "german": "Ich komme aus Beijing.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich komme aus Beijing.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p2",
+      "german": "Ich bin aus Beijing.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin aus Beijing.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p3",
+      "german": "aus",
+      "zh": "与英语 from 的区别",
+      "sentenceDe": "aus",
+      "sentenceZh": "与英语 from 的区别",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p4",
+      "german": "from",
+      "zh": "可表示从某个空间，方向过来。",
+      "sentenceDe": "from",
+      "sentenceZh": "可表示从某个空间，方向过来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p5",
+      "german": "aus",
+      "zh": "只可表示从某个空间里出来。",
+      "sentenceDe": "aus",
+      "sentenceZh": "只可表示从某个空间里出来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p6",
+      "german": "Ich komme aus China.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich komme aus China.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p7",
+      "german": "Ich bin aus China.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin aus China.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p8",
+      "german": "Ich wohne in Shanghai.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich wohne in Shanghai.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p9",
+      "german": "Ich bin in Shanghai.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich bin in Shanghai.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p10",
+      "german": "Wie heißen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie heißen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p11",
+      "german": "Woher kommen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p12",
+      "german": "Wo wohnen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo wohnen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p13",
+      "german": "Wie heißen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie heißen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p14",
+      "german": "Ich heiße Anna Bauer. / Ich heiße Bauer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich heiße Anna Bauer. / Ich heiße Bauer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p15",
+      "german": "Woher kommen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p16",
+      "german": "Ich komme aus Berlin.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich komme aus Berlin.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p17",
+      "german": "Wo wohnen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo wohnen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p18",
+      "german": "Ich wohne in Shanghai.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich wohne in Shanghai.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p19",
+      "german": "Wie heißt du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie heißt du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p20",
+      "german": "Ich heiße Anna Bauer.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich heiße Anna Bauer.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p21",
+      "german": "Woher kommst du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommst du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p22",
+      "german": "Wo wohnst du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo wohnst du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p23",
+      "german": "ich",
+      "zh": "引导的动词都是以 e 结尾",
+      "sentenceDe": "ich",
+      "sentenceZh": "引导的动词都是以 e 结尾",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p24",
+      "german": "du",
+      "zh": "后的动词大多以 st 结尾",
+      "sentenceDe": "du",
+      "sentenceZh": "后的动词大多以 st 结尾",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p25",
+      "german": "Sie",
+      "zh": "后的动词为原形",
+      "sentenceDe": "Sie",
+      "sentenceZh": "后的动词为原形",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p26",
+      "german": "Ich komme aus Russland.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich komme aus Russland.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p27",
+      "german": "Ich wohne in Frankfurt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich wohne in Frankfurt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p28",
+      "german": "Mein Name ist Hansen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Name ist Hansen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p29",
+      "german": "Woher kommst du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Woher kommst du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p30",
+      "german": "Wie heißt du?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wie heißt du?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p31",
+      "german": "Wo wohnen Sie?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wo wohnen Sie?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p32",
+      "german": "Sind Sie Herr Bauer?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sind Sie Herr Bauer?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p33",
+      "german": "Kommen Sie aus Beijing?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Kommen Sie aus Beijing?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p34",
+      "german": "Wohnen Sie in Shanghai?",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wohnen Sie in Shanghai?",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p35",
+      "german": "Hören Sie bitte!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Hören Sie bitte!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-2-p36",
+      "german": "Sprechen Sie bitte!",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Sprechen Sie bitte!",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    }
+  ]
+}

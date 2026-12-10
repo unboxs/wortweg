@@ -1,0 +1,398 @@
+{
+  "lessonId": "a2-l11-4",
+  "unitId": "pd-a2-l11-4",
+  "items": [
+    {
+      "id": "pd-a2-l11-4-p1",
+      "german": "Mein Lehrer am Gymnasium hat mir ein Studium an der Viadrina empfohlen, weil mich die polnische Kultur interessiert hat.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mein Lehrer am Gymnasium hat mir ein Studium an der Viadrina empfohlen, weil mich die polnische Kultur interessiert hat.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p2",
+      "german": "interessieren + A Die polnische Kultur interessiert mich.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "interessieren + A Die polnische Kultur interessiert mich.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p3",
+      "german": "interessieren refl. Ich interessiere mich für die polnische Kultur.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "interessieren refl. Ich interessiere mich für die polnische Kultur.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p4",
+      "german": "Er hat mir damals von dieser neuen Europa-Universität erzählt. Inzwischen habe ich mein Studium längst beendet und habe eine Stelle an der Uni.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Er hat mir damals von dieser neuen Europa-Universität erzählt. Inzwischen habe ich mein Studium längst beendet und habe eine Stelle an der Uni.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p5",
+      "german": "er = mein Lehrer am Gymnasium",
+      "zh": "（笔记短语）",
+      "sentenceDe": "er = mein Lehrer am Gymnasium",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p6",
+      "german": "erzählen vi.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "erzählen vi.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p7",
+      "german": "Er kann gut erzählen.",
+      "zh": "他讲故事讲得非常好。",
+      "sentenceDe": "Er kann gut erzählen.",
+      "sentenceZh": "他讲故事讲得非常好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p8",
+      "german": "Er hat mir von der Universität erzählt. / Er hat mir über die Universität erzählt.",
+      "zh": "他向我讲述了这所大学的信息。",
+      "sentenceDe": "Er hat mir von der Universität erzählt. / Er hat mir über die Universität erzählt.",
+      "sentenceZh": "他向我讲述了这所大学的信息。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p9",
+      "german": "Ich habe ein Stipendium für die Viadrina und bin ganz begeistert darüber. Auch meine Freunde haben mir gratuliert, weil ich dieses Stipendium bekommen habe. Ich wollte nämlich unbedingt ein Studium mit europäischem Schwerpunkt anfangen.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Ich habe ein Stipendium für die Viadrina und bin ganz begeistert darüber. Auch meine Freunde haben mir gratuliert, weil ich dieses Stipendium bekommen habe. Ich wollte nämlich unbedingt ein Studium mit europäischem Schwerpunkt anfangen.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p10",
+      "german": "begeister",
+      "zh": "相当于形容词，后接介词 über",
+      "sentenceDe": "begeister",
+      "sentenceZh": "相当于形容词，后接介词 über",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p11",
+      "german": "anfang",
+      "zh": "不及物动词，后接介词 mit。Der Unterricht fängt mit der Wiederholung an. 课程开始的时候，我们先进行一个复习。",
+      "sentenceDe": "anfang",
+      "sentenceZh": "不及物动词，后接介词 mit。Der Unterricht fängt mit der Wiederholung an. 课程开始的时候，我们先进行一个复习。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p12",
+      "german": "Wir können jetzt sogar schon ein bisschen Polnisch. Das hilft uns, wenn wir in Slubice einkaufen gehen. Die Eltern von Michel haben uns auch schon hier besucht, …",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Wir können jetzt sogar schon ein bisschen Polnisch. Das hilft uns, wenn wir in Slubice einkaufen gehen. Die Eltern von Michel haben uns auch schon hier besucht, …",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p13",
+      "german": "das",
+      "zh": "指代前面的那一整句话，会波兰语这件事情。",
+      "sentenceDe": "das",
+      "sentenceZh": "指代前面的那一整句话，会波兰语这件事情。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p14",
+      "german": "besuchen vt.",
+      "zh": "参观，拜访 (+A, 人/地点/课程) Am Wochenende besuche ich immer meine Eltern. 周末我总是去拜访我的父母。",
+      "sentenceDe": "besuchen vt.",
+      "sentenceZh": "参观，拜访 (+A, 人/地点/课程) Am Wochenende besuche ich immer meine Eltern. 周末我总是去拜访我的父母。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p15",
+      "german": "Ich komme zu dir zu Besuch.",
+      "zh": "我去拜访你。",
+      "sentenceDe": "Ich komme zu dir zu Besuch.",
+      "sentenceZh": "我去拜访你。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p16",
+      "german": "Die Touristen möchten die Sehenswürdigkeiten besuchen.",
+      "zh": "游客拜访名胜古迹。",
+      "sentenceDe": "Die Touristen möchten die Sehenswürdigkeiten besuchen.",
+      "sentenceZh": "游客拜访名胜古迹。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p17",
+      "german": "Ich besuche jetzt den Deutschkurs.",
+      "zh": "我现在在上德语课。",
+      "sentenceDe": "Ich besuche jetzt den Deutschkurs.",
+      "sentenceZh": "我现在在上德语课。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p18",
+      "german": "… und da haben wir Bigos, eine polnische Spezialität, für sie gekocht. Das hat ihnen sehr gut geschmeckt.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "… und da haben wir Bigos, eine polnische Spezialität, für sie gekocht. Das hat ihnen sehr gut geschmeckt.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p19",
+      "german": "ihnen",
+      "zh": "是 sie 的第三格，指 die Eltern von Michel。",
+      "sentenceDe": "ihnen",
+      "sentenceZh": "是 sie 的第三格，指 die Eltern von Michel。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p20",
+      "german": "schmecken vi.",
+      "zh": "让某人觉得好吃",
+      "sentenceDe": "schmecken vi.",
+      "sentenceZh": "让某人觉得好吃",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p21",
+      "german": "Das Essen schmeckt (gut).",
+      "zh": "这道菜尝起来非常的好。",
+      "sentenceDe": "Das Essen schmeckt (gut).",
+      "sentenceZh": "这道菜尝起来非常的好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p22",
+      "german": "Die Speise schmeckt süß (bitter, sauer, scharf).",
+      "zh": "这道菜尝起来很甜/很苦/很酸/很辣。",
+      "sentenceDe": "Die Speise schmeckt süß (bitter, sauer, scharf).",
+      "sentenceZh": "这道菜尝起来很甜/很苦/很酸/很辣。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p23",
+      "german": "Es schmeckt nach Fisch/nach Vanille.",
+      "zh": "这个尝起来像鱼/像香草。",
+      "sentenceDe": "Es schmeckt nach Fisch/nach Vanille.",
+      "sentenceZh": "这个尝起来像鱼/像香草。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p24",
+      "german": "Unsere Verwandten in Polen wollten uns nicht glauben, dass wir wirklich in Deutschland studieren wollten. Wir studieren jetzt schon zwei Semester hier und sind sehr zufrieden mit unserer Wahl.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Unsere Verwandten in Polen wollten uns nicht glauben, dass wir wirklich in Deutschland studieren wollten. Wir studieren jetzt schon zwei Semester hier und sind sehr zufrieden mit unserer Wahl.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p25",
+      "german": "Mir gefällt es, dass die Uni nicht so überfüllt ist wie viele westdeutsche Universitäten. Zum Beispiel habe ich hier mehr Zeit für die Studienberatung. Allerdings fehlt mir in Frankfurt die Großstadtatmosphäre, die Stadt ist doch recht klein.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Mir gefällt es, dass die Uni nicht so überfüllt ist wie viele westdeutsche Universitäten. Zum Beispiel habe ich hier mehr Zeit für die Studienberatung. Allerdings fehlt mir in Frankfurt die Großstadtatmosphäre, die Stadt ist doch recht klein.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p26",
+      "german": "Mir gefällt es, dass die Uni nicht so überfüllt ist wie viele westdeutsche Universitäten.",
+      "zh": "这句话中的 es 指代的是后面 dass 引导的从句。",
+      "sentenceDe": "Mir gefällt es, dass die Uni nicht so überfüllt ist wie viele westdeutsche Universitäten.",
+      "sentenceZh": "这句话中的 es 指代的是后面 dass 引导的从句。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p27",
+      "german": "Ich helfe dir.",
+      "zh": "我来帮你。",
+      "sentenceDe": "Ich helfe dir.",
+      "sentenceZh": "我来帮你。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p28",
+      "german": "Maria gratuliert ihrer Schwester. Maria",
+      "zh": "对她的姐妹表示祝贺。",
+      "sentenceDe": "Maria gratuliert ihrer Schwester. Maria",
+      "sentenceZh": "对她的姐妹表示祝贺。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p29",
+      "german": "Der neue 007-Film gefällt ihm.",
+      "zh": "他很喜欢新的007电影。",
+      "sentenceDe": "Der neue 007-Film gefällt ihm.",
+      "sentenceZh": "他很喜欢新的007电影。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p30",
+      "german": "Der Lehrer empfiehlt dem Unimitarbeiter die Viadrina.",
+      "zh": "老师为那个工作人员推荐了 Viadrina 这所大学。",
+      "sentenceDe": "Der Lehrer empfiehlt dem Unimitarbeiter die Viadrina.",
+      "sentenceZh": "老师为那个工作人员推荐了 Viadrina 这所大学。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p31",
+      "german": "Der Sekretärin gebe ich das Päckchen.",
+      "zh": "我把包裹给了那位秘书。",
+      "sentenceDe": "Der Sekretärin gebe ich das Päckchen.",
+      "sentenceZh": "我把包裹给了那位秘书。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p32",
+      "german": "Das Päckchen gebe ich der Sekretärin.",
+      "zh": "我把这个包裹给了秘书。",
+      "sentenceDe": "Das Päckchen gebe ich der Sekretärin.",
+      "sentenceZh": "我把这个包裹给了秘书。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p33",
+      "german": "Sie erzählt ihm eine Geschichte.",
+      "zh": "她给他讲了一个故事。",
+      "sentenceDe": "Sie erzählt ihm eine Geschichte.",
+      "sentenceZh": "她给他讲了一个故事。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p34",
+      "german": "Bring mir bitte das Buch.",
+      "zh": "请把这本书带给我。",
+      "sentenceDe": "Bring mir bitte das Buch.",
+      "sentenceZh": "请把这本书带给我。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p35",
+      "german": "Ich gebe es der Sekretärin. (das Päckchen)",
+      "zh": "我把这个包裹给了秘书。",
+      "sentenceDe": "Ich gebe es der Sekretärin. (das Päckchen)",
+      "sentenceZh": "我把这个包裹给了秘书。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p36",
+      "german": "Der Lehrer empfiehlt sie dem Unimitarbeiter. (die Viadrina)",
+      "zh": "老师把这所大学推荐给了大学工作人员。",
+      "sentenceDe": "Der Lehrer empfiehlt sie dem Unimitarbeiter. (die Viadrina)",
+      "sentenceZh": "老师把这所大学推荐给了大学工作人员。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p37",
+      "german": "Hat er es dir schon gesagt?",
+      "zh": "他已经把这件事告诉你了吗？",
+      "sentenceDe": "Hat er es dir schon gesagt?",
+      "sentenceZh": "他已经把这件事告诉你了吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p38",
+      "german": "Ich gebe es ihr.",
+      "zh": "我把这样东西给了她。",
+      "sentenceDe": "Ich gebe es ihr.",
+      "sentenceZh": "我把这样东西给了她。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p39",
+      "german": "Felix kann den Brief nicht lesen. Kannst du ihn ihm übersetzen? Felix",
+      "zh": "无法阅读这封信件。你能帮他来翻译一下这封信件吗？",
+      "sentenceDe": "Felix kann den Brief nicht lesen. Kannst du ihn ihm übersetzen? Felix",
+      "sentenceZh": "无法阅读这封信件。你能帮他来翻译一下这封信件吗？",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-v1",
+      "german": "stellen",
+      "zh": "竖放",
+      "sentenceDe": "stellen",
+      "sentenceZh": "竖放",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l11-4-v2",
+      "german": "gießen",
+      "zh": "浇灌",
+      "sentenceDe": "gießen",
+      "sentenceZh": "浇灌",
+      "pos": "verb"
+    },
+    {
+      "id": "pd-a2-l11-4-v3",
+      "german": "ärgerlich",
+      "zh": "生气的，恼怒的",
+      "sentenceDe": "ärgerlich",
+      "sentenceZh": "生气的，恼怒的",
+      "pos": "adj"
+    },
+    {
+      "id": "pd-a2-l11-4-p40",
+      "german": "stellen",
+      "zh": "+ 方向补足语，这里 vor + A",
+      "sentenceDe": "stellen",
+      "sentenceZh": "+ 方向补足语，这里 vor + A",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p41",
+      "german": "gießen",
+      "zh": "词义补充：倾倒 Es gießt. 现在下起了倾盆大雨。",
+      "sentenceDe": "gießen",
+      "sentenceZh": "词义补充：倾倒 Es gießt. 现在下起了倾盆大雨。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p42",
+      "german": "raus/holen (ugs.)",
+      "zh": "取出来，拿出来 Hol bitte den Grill raus. 请你把烤肉架拿出来。",
+      "sentenceDe": "raus/holen (ugs.)",
+      "sentenceZh": "取出来，拿出来 Hol bitte den Grill raus. 请你把烤肉架拿出来。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p43",
+      "german": "klingen vi.",
+      "zh": "听起来 Das Lied klingt schön. 这首歌很好听。",
+      "sentenceDe": "klingen vi.",
+      "sentenceZh": "听起来 Das Lied klingt schön. 这首歌很好听。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p44",
+      "german": "klingeln",
+      "zh": "发出铃声",
+      "sentenceDe": "klingeln",
+      "sentenceZh": "发出铃声",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p45",
+      "german": "Der Wecker klingelt.",
+      "zh": "闹钟响了。",
+      "sentenceDe": "Der Wecker klingelt.",
+      "sentenceZh": "闹钟响了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a2-l11-4-p46",
+      "german": "ärgerlich auf jn. / ärgerlich über jn. sein",
+      "zh": "对某人感到生气",
+      "sentenceDe": "ärgerlich auf jn. / ärgerlich über jn. sein",
+      "sentenceZh": "对某人感到生气",
+      "pos": "phrase"
+    }
+  ]
+}

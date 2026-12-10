@@ -1,0 +1,358 @@
+{
+  "lessonId": "a1-l2-3",
+  "unitId": "pd-a1-l2-3",
+  "items": [
+    {
+      "id": "pd-a1-l2-3-p1",
+      "german": "Die Kinder spielen Fußball.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Die Kinder spielen Fußball.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p2",
+      "german": "Mein Gott!",
+      "zh": "我的神啊！噢，我的上帝！",
+      "sentenceDe": "Mein Gott!",
+      "sentenceZh": "我的神啊！噢，我的上帝！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p3",
+      "german": "Morgen fahre ich mit dem Auto.",
+      "zh": "（笔记短语）",
+      "sentenceDe": "Morgen fahre ich mit dem Auto.",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p4",
+      "german": "mit dem Auto fahren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mit dem Auto fahren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p5",
+      "german": "mit dem Zug fahren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mit dem Zug fahren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p6",
+      "german": "mit dem Bus fahren",
+      "zh": "（笔记短语）",
+      "sentenceDe": "mit dem Bus fahren",
+      "sentenceZh": "（笔记短语）",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p7",
+      "german": "Das Rathaus ist alt.",
+      "zh": "这个市政厅很古老了。",
+      "sentenceDe": "Das Rathaus ist alt.",
+      "sentenceZh": "这个市政厅很古老了。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p8",
+      "german": "Die Schiffe sind groß.",
+      "zh": "这些船很大。",
+      "sentenceDe": "Die Schiffe sind groß.",
+      "sentenceZh": "这些船很大。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p9",
+      "german": "Ich bin kein.",
+      "zh": "我长得比较娇小。",
+      "sentenceDe": "Ich bin kein.",
+      "sentenceZh": "我长得比较娇小。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p10",
+      "german": "Der Zug fährt schnell.",
+      "zh": "火车开得很快。",
+      "sentenceDe": "Der Zug fährt schnell.",
+      "sentenceZh": "火车开得很快。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p11",
+      "german": "Sie sprechen gut Deutsch.",
+      "zh": "您的德语说得真好。",
+      "sentenceDe": "Sie sprechen gut Deutsch.",
+      "sentenceZh": "您的德语说得真好。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p12",
+      "german": "Das Kind lernt langsam.",
+      "zh": "这个孩子学得慢。",
+      "sentenceDe": "Das Kind lernt langsam.",
+      "sentenceZh": "这个孩子学得慢。",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-v1",
+      "german": "der Platz",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Platz",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v2",
+      "german": "der Fußballplatz",
+      "zh": "（笔记词汇）",
+      "sentenceDe": "der Fußballplatz",
+      "sentenceZh": "（笔记词汇）",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v3",
+      "german": "das Eis",
+      "zh": "冰",
+      "sentenceDe": "das Eis",
+      "sentenceZh": "冰",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v4",
+      "german": "der Kaffe",
+      "zh": "咖啡",
+      "sentenceDe": "der Kaffe",
+      "sentenceZh": "咖啡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v5",
+      "german": "der Eiskaffee",
+      "zh": "冰咖啡",
+      "sentenceDe": "der Eiskaffee",
+      "sentenceZh": "冰咖啡",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v6",
+      "german": "die Zitrone",
+      "zh": "柠檬",
+      "sentenceDe": "die Zitrone",
+      "sentenceZh": "柠檬",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v7",
+      "german": "der Tee",
+      "zh": "茶",
+      "sentenceDe": "der Tee",
+      "sentenceZh": "茶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v8",
+      "german": "der Zitronentee",
+      "zh": "柠檬茶",
+      "sentenceDe": "der Zitronentee",
+      "sentenceZh": "柠檬茶",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v9",
+      "german": "die Banane",
+      "zh": "香蕉",
+      "sentenceDe": "die Banane",
+      "sentenceZh": "香蕉",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v10",
+      "german": "das Eis",
+      "zh": "冰激凌",
+      "sentenceDe": "das Eis",
+      "sentenceZh": "冰激凌",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v11",
+      "german": "das Bananeneis",
+      "zh": "香蕉冰淇淋",
+      "sentenceDe": "das Bananeneis",
+      "sentenceZh": "香蕉冰淇淋",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v12",
+      "german": "die Schokolade",
+      "zh": "巧克力",
+      "sentenceDe": "die Schokolade",
+      "sentenceZh": "巧克力",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v13",
+      "german": "die Torte",
+      "zh": "蛋糕",
+      "sentenceDe": "die Torte",
+      "sentenceZh": "蛋糕",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v14",
+      "german": "die Schokoladentorte",
+      "zh": "巧克力蛋糕",
+      "sentenceDe": "die Schokoladentorte",
+      "sentenceZh": "巧克力蛋糕",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v15",
+      "german": "der Berg",
+      "zh": "山",
+      "sentenceDe": "der Berg",
+      "sentenceZh": "山",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v16",
+      "german": "das Dorf",
+      "zh": "村庄",
+      "sentenceDe": "das Dorf",
+      "sentenceZh": "村庄",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v17",
+      "german": "das Bergdorf",
+      "zh": "山村",
+      "sentenceDe": "das Bergdorf",
+      "sentenceZh": "山村",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v18",
+      "german": "der Hafen",
+      "zh": "港口",
+      "sentenceDe": "der Hafen",
+      "sentenceZh": "港口",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v19",
+      "german": "die Stadt",
+      "zh": "城市",
+      "sentenceDe": "die Stadt",
+      "sentenceZh": "城市",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v20",
+      "german": "die Hafenstadt",
+      "zh": "港口城市",
+      "sentenceDe": "die Hafenstadt",
+      "sentenceZh": "港口城市",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v21",
+      "german": "die Welt",
+      "zh": "世界",
+      "sentenceDe": "die Welt",
+      "sentenceZh": "世界",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v22",
+      "german": "die Karte",
+      "zh": "图片",
+      "sentenceDe": "die Karte",
+      "sentenceZh": "图片",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v23",
+      "german": "die Weltkarte",
+      "zh": "世界地图",
+      "sentenceDe": "die Weltkarte",
+      "sentenceZh": "世界地图",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v24",
+      "german": "der Zug",
+      "zh": "火车",
+      "sentenceDe": "der Zug",
+      "sentenceZh": "火车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v25",
+      "german": "der SchnellZug",
+      "zh": "快火车",
+      "sentenceDe": "der SchnellZug",
+      "sentenceZh": "快火车",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v26",
+      "german": "der Großstadt",
+      "zh": "大城市",
+      "sentenceDe": "der Großstadt",
+      "sentenceZh": "大城市",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v27",
+      "german": "die Kleinstadt",
+      "zh": "小城市",
+      "sentenceDe": "die Kleinstadt",
+      "sentenceZh": "小城市",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-v28",
+      "german": "die Altstadt",
+      "zh": "老城区",
+      "sentenceDe": "die Altstadt",
+      "sentenceZh": "老城区",
+      "pos": "noun"
+    },
+    {
+      "id": "pd-a1-l2-3-p13",
+      "german": "schnell",
+      "zh": "快",
+      "sentenceDe": "schnell",
+      "sentenceZh": "快",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p14",
+      "german": "die groß",
+      "zh": "大",
+      "sentenceDe": "die groß",
+      "sentenceZh": "大",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p15",
+      "german": "klein",
+      "zh": "小",
+      "sentenceDe": "klein",
+      "sentenceZh": "小",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l2-3-p16",
+      "german": "alt",
+      "zh": "老",
+      "sentenceDe": "alt",
+      "sentenceZh": "老",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "pd-a1-l1-7",
+  "order": 7,
+  "title": "wer & Zahlen",
+  "hook": "动词变位 (不规则变化)；wer 引导的特殊疑问句；数字1～100",
+  "tip": "本课整理自走遍德国笔记：Lektion 1-7 wer & Zahlen",
+  "recap": "你完成本课《wer & Zahlen》的词句整理。",
+  "goal": "掌握本课核心词句（wer & Zahlen）",
+  "grammarFocus": "走遍德国 A1 Lektion 1-7",
+  "kind": "words",
+  "items": [
+    {
+      "id": "pd-a1-l1-7-v00014",
+      "german": "bis",
+      "zh": "直到",
+      "sentenceDe": "bis",
+      "sentenceZh": "直到"
+    },
+    {
+      "id": "pd-a1-l1-7-v00015",
+      "german": "bald",
+      "zh": "很快",
+      "sentenceDe": "bald",
+      "sentenceZh": "很快",
+      "pos": "adv"
+    },
+    {
+      "id": "pd-a1-l1-7-p00182",
+      "german": "Danke!",
+      "zh": "谢谢！",
+      "sentenceDe": "danke Int.",
+      "sentenceZh": "谢谢！",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-p00184",
+      "german": "also",
+      "zh": "那么",
+      "sentenceDe": "also Partikel",
+      "sentenceZh": "那么",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-05",
+      "german": "Bitte!",
+      "zh": "不用谢",
+      "sentenceDe": "Bitte!",
+      "sentenceZh": "不用谢",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-06",
+      "german": "null",
+      "zh": "0",
+      "sentenceDe": "null",
+      "sentenceZh": "0",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-07",
+      "german": "eins",
+      "zh": "1",
+      "sentenceDe": "eins",
+      "sentenceZh": "1",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-08",
+      "german": "zwei",
+      "zh": "2",
+      "sentenceDe": "zwei",
+      "sentenceZh": "2",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-09",
+      "german": "drei",
+      "zh": "3",
+      "sentenceDe": "drei",
+      "sentenceZh": "3",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-10",
+      "german": "vier",
+      "zh": "4",
+      "sentenceDe": "vier",
+      "sentenceZh": "4",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-11",
+      "german": "fünf",
+      "zh": "5",
+      "sentenceDe": "fünf",
+      "sentenceZh": "5",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-12",
+      "german": "sechs",
+      "zh": "6",
+      "sentenceDe": "sechs",
+      "sentenceZh": "6",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-13",
+      "german": "sieben",
+      "zh": "7",
+      "sentenceDe": "sieben",
+      "sentenceZh": "7",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-14",
+      "german": "acht",
+      "zh": "8",
+      "sentenceDe": "acht",
+      "sentenceZh": "8",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-15",
+      "german": "neun",
+      "zh": "9",
+      "sentenceDe": "neun",
+      "sentenceZh": "9",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-16",
+      "german": "zehn",
+      "zh": "10",
+      "sentenceDe": "zehn",
+      "sentenceZh": "10",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-17",
+      "german": "elf",
+      "zh": "11",
+      "sentenceDe": "elf",
+      "sentenceZh": "11",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-18",
+      "german": "zwölf",
+      "zh": "12",
+      "sentenceDe": "zwölf",
+      "sentenceZh": "12",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-19",
+      "german": "dreizehn",
+      "zh": "13",
+      "sentenceDe": "dreizehn",
+      "sentenceZh": "13",
+      "pos": "phrase"
+    },
+    {
+      "id": "pd-a1-l1-7-20",
+      "german": "vierzehn",
+      "zh": "14",
+      "sentenceDe": "vierzehn",
+      "sentenceZh": "14",
+      "pos": "phrase"
+    }
+  ],
+  "listen": []
+}

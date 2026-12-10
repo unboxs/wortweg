@@ -1,0 +1,1667 @@
+{
+  "id": "a1-l1-4",
+  "level": "A1",
+  "lektion": 1,
+  "teil": 4,
+  "title": "Lektion 1-4 wo & woher & wohin",
+  "topic": "wo & woher & wohin",
+  "excerpt": "wo, woher, wohin 引导的特殊疑问句及回答",
+  "categories": [
+    "Passwort Deutsch",
+    "A1",
+    "Lektion 1"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A1",
+    "Passwort Deutsch A1 Lektion 1"
+  ],
+  "date": "2013-06-11",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a1/lektion%201/2013/06/11/lektion-1-4.html",
+  "images": [],
+  "sections": [
+    {
+      "id": "a1-l1-4-s01",
+      "order": 1,
+      "heading": "wo引导的特殊疑问句",
+      "level": "h2",
+      "heading_path": [
+        "wo引导的特殊疑问句"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s02",
+      "order": 2,
+      "heading": "句序",
+      "level": "h3",
+      "heading_path": [
+        "wo引导的特殊疑问句",
+        "句序"
+      ],
+      "kind": "grammar",
+      "body_text": "第一位 | 第二位 | 主语及其他成分\nWo | Verb (动词) | Subjekt (主语)...?",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "第一位",
+            "第二位",
+            "主语及其他成分"
+          ],
+          "rows": [
+            [
+              "第一位",
+              "第二位",
+              "主语及其他成分"
+            ],
+            [
+              "Wo",
+              "Verb (动词)",
+              "Subjekt (主语)...?"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "第一位",
+              "第二位",
+              "主语及其他成分"
+            ],
+            "rows": [
+              [
+                "第一位",
+                "第二位",
+                "主语及其他成分"
+              ],
+              [
+                "Wo",
+                "Verb (动词)",
+                "Subjekt (主语)...?"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s03",
+      "order": 3,
+      "heading": "示例",
+      "level": "h3",
+      "heading_path": [
+        "wo引导的特殊疑问句",
+        "示例"
+      ],
+      "kind": "mixed",
+      "body_text": "Wo | wohnen | Sie?\nWo | lernen | Sie Deutsch?\nWo | sprechen | viele Menschen Deutsch?\nWo | liegt | Deutschland?\nWo | ist | die Schweiz?",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Wo",
+              "wohnen",
+              "Sie?"
+            ],
+            [
+              "Wo",
+              "lernen",
+              "Sie Deutsch?"
+            ],
+            [
+              "Wo",
+              "sprechen",
+              "viele Menschen Deutsch?"
+            ],
+            [
+              "Wo",
+              "liegt",
+              "Deutschland?"
+            ],
+            [
+              "Wo",
+              "ist",
+              "die Schweiz?"
+            ]
+          ],
+          "n_rows": 5,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Wo",
+                "wohnen",
+                "Sie?"
+              ],
+              [
+                "Wo",
+                "lernen",
+                "Sie Deutsch?"
+              ],
+              [
+                "Wo",
+                "sprechen",
+                "viele Menschen Deutsch?"
+              ],
+              [
+                "Wo",
+                "liegt",
+                "Deutschland?"
+              ],
+              [
+                "Wo",
+                "ist",
+                "die Schweiz?"
+              ]
+            ],
+            "n_rows": 5,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wo wohnen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo lernen Sie Deutsch?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo sprechen viele Menschen Deutsch?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo liegt Deutschland?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo ist die Schweiz?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s04",
+      "order": 4,
+      "heading": "Fragen & Antworten",
+      "level": "h3",
+      "heading_path": [
+        "wo引导的特殊疑问句",
+        "Fragen & Antworten"
+      ],
+      "kind": "phrases",
+      "body_text": "Fragen | Antworten\nWo liegt Deutschland? | Deutschland liegt in Europa. / In Europa.\nWo liegt Berlin? | Berlin liegt in Deutschland. / In Deutschland.",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "Fragen",
+            "Antworten"
+          ],
+          "rows": [
+            [
+              "Fragen",
+              "Antworten"
+            ],
+            [
+              "Wo liegt Deutschland?",
+              "Deutschland liegt in Europa. / In Europa."
+            ],
+            [
+              "Wo liegt Berlin?",
+              "Berlin liegt in Deutschland. / In Deutschland."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "Fragen",
+              "Antworten"
+            ],
+            "rows": [
+              [
+                "Fragen",
+                "Antworten"
+              ],
+              [
+                "Wo liegt Deutschland?",
+                "Deutschland liegt in Europa. / In Europa."
+              ],
+              [
+                "Wo liegt Berlin?",
+                "Berlin liegt in Deutschland. / In Deutschland."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wo liegt Deutschland?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Deutschland liegt in Europa. / In Europa.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo liegt Berlin?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Berlin liegt in Deutschland. / In Deutschland.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s05",
+      "order": 5,
+      "heading": "针对wo提问的一般疑问句",
+      "level": "h2",
+      "heading_path": [
+        "针对wo提问的一般疑问句"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s06",
+      "order": 6,
+      "heading": "句序 & 示例",
+      "level": "h3",
+      "heading_path": [
+        "针对wo提问的一般疑问句",
+        "句序 & 示例"
+      ],
+      "kind": "grammar",
+      "body_text": "Verb (动词) | Subjekt (主语)...?\nLiegt | Deutschland in Europa?\nLiegt | China in Europa?",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "Verb (动词)",
+            "Subjekt (主语)...?"
+          ],
+          "rows": [
+            [
+              "Verb (动词)",
+              "Subjekt (主语)...?"
+            ],
+            [
+              "Liegt",
+              "Deutschland in Europa?"
+            ],
+            [
+              "Liegt",
+              "China in Europa?"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "Verb (动词)",
+              "Subjekt (主语)...?"
+            ],
+            "rows": [
+              [
+                "Verb (动词)",
+                "Subjekt (主语)...?"
+              ],
+              [
+                "Liegt",
+                "Deutschland in Europa?"
+              ],
+              [
+                "Liegt",
+                "China in Europa?"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Liegt Deutschland in Europa?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Liegt China in Europa?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s07",
+      "order": 7,
+      "heading": "Fragen & Antworten",
+      "level": "h3",
+      "heading_path": [
+        "针对wo提问的一般疑问句",
+        "Fragen & Antworten"
+      ],
+      "kind": "phrases",
+      "body_text": "Fragen | Antworten\nLiegt Deutschland in Europa? | Ja, (Deutschland liegt) in Europa.\nLiegt China in Europa? | Nein, (China liegt) in Asien.",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "Fragen",
+            "Antworten"
+          ],
+          "rows": [
+            [
+              "Fragen",
+              "Antworten"
+            ],
+            [
+              "Liegt Deutschland in Europa?",
+              "Ja, (Deutschland liegt) in Europa."
+            ],
+            [
+              "Liegt China in Europa?",
+              "Nein, (China liegt) in Asien."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "Fragen",
+              "Antworten"
+            ],
+            "rows": [
+              [
+                "Fragen",
+                "Antworten"
+              ],
+              [
+                "Liegt Deutschland in Europa?",
+                "Ja, (Deutschland liegt) in Europa."
+              ],
+              [
+                "Liegt China in Europa?",
+                "Nein, (China liegt) in Asien."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Liegt Deutschland in Europa?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ja, (Deutschland liegt) in Europa.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Liegt China in Europa?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Nein, (China liegt) in Asien.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s08",
+      "order": 8,
+      "heading": "词汇补充",
+      "level": "h2",
+      "heading_path": [
+        "词汇补充"
+      ],
+      "kind": "vocab",
+      "body_text": "- 很多英语里面有 c 的单词，来到德语中往往会用字母 k 来代替\n- 酒精类的饮料大多数都是阳性的 (der), 除了啤酒是中性 (das)\n- 饮料类用复数时大多表示饮料的种类，日常用复数时，比如说给我几瓶啤酒，并不用复数形式\n- 在德语中，大多数以字母 -e 结尾的单词都是阴性，复数多为 -n, 但不绝对",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "很多英语里面有 c 的单词，来到德语中往往会用字母 k 来代替",
+              "children": []
+            },
+            {
+              "text": "酒精类的饮料大多数都是阳性的 (der), 除了啤酒是中性 (das)",
+              "children": []
+            },
+            {
+              "text": "饮料类用复数时大多表示饮料的种类，日常用复数时，比如说给我几瓶啤酒，并不用复数形式",
+              "children": []
+            },
+            {
+              "text": "在德语中，大多数以字母 -e 结尾的单词都是阴性，复数多为 -n, 但不绝对",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s09",
+      "order": 9,
+      "heading": "woher引导的特殊疑问句",
+      "level": "h2",
+      "heading_path": [
+        "woher引导的特殊疑问句"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s10",
+      "order": 10,
+      "heading": "句序",
+      "level": "h3",
+      "heading_path": [
+        "woher引导的特殊疑问句",
+        "句序"
+      ],
+      "kind": "grammar",
+      "body_text": "第一位 | 第二位 | 主语及其他成分\nWoher | Verb (动词) | Subjekt (主语)...?",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "第一位",
+            "第二位",
+            "主语及其他成分"
+          ],
+          "rows": [
+            [
+              "第一位",
+              "第二位",
+              "主语及其他成分"
+            ],
+            [
+              "Woher",
+              "Verb (动词)",
+              "Subjekt (主语)...?"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "第一位",
+              "第二位",
+              "主语及其他成分"
+            ],
+            "rows": [
+              [
+                "第一位",
+                "第二位",
+                "主语及其他成分"
+              ],
+              [
+                "Woher",
+                "Verb (动词)",
+                "Subjekt (主语)...?"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s11",
+      "order": 11,
+      "heading": "示例",
+      "level": "h3",
+      "heading_path": [
+        "woher引导的特殊疑问句",
+        "示例"
+      ],
+      "kind": "mixed",
+      "body_text": "Woher | kommen | Sie?\nWoher | kommen | die Produkte?\nWoher | kommt | das Bier?\nWoher | kommt | der Computer?",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Woher",
+              "kommen",
+              "Sie?"
+            ],
+            [
+              "Woher",
+              "kommen",
+              "die Produkte?"
+            ],
+            [
+              "Woher",
+              "kommt",
+              "das Bier?"
+            ],
+            [
+              "Woher",
+              "kommt",
+              "der Computer?"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Woher",
+                "kommen",
+                "Sie?"
+              ],
+              [
+                "Woher",
+                "kommen",
+                "die Produkte?"
+              ],
+              [
+                "Woher",
+                "kommt",
+                "das Bier?"
+              ],
+              [
+                "Woher",
+                "kommt",
+                "der Computer?"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Woher kommen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Woher kommen die Produkte?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Woher kommt das Bier?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Woher kommt der Computer?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s12",
+      "order": 12,
+      "heading": "Fragen & Antworten",
+      "level": "h3",
+      "heading_path": [
+        "woher引导的特殊疑问句",
+        "Fragen & Antworten"
+      ],
+      "kind": "phrases",
+      "body_text": "Fragen | Antworten\nWoher kommen Sie? | Ich komme aus China. / Aus China.\nWoher kommen die Produkte? | Die Produkte kommen aus China. / Aus China.",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "Fragen",
+            "Antworten"
+          ],
+          "rows": [
+            [
+              "Fragen",
+              "Antworten"
+            ],
+            [
+              "Woher kommen Sie?",
+              "Ich komme aus China. / Aus China."
+            ],
+            [
+              "Woher kommen die Produkte?",
+              "Die Produkte kommen aus China. / Aus China."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "Fragen",
+              "Antworten"
+            ],
+            "rows": [
+              [
+                "Fragen",
+                "Antworten"
+              ],
+              [
+                "Woher kommen Sie?",
+                "Ich komme aus China. / Aus China."
+              ],
+              [
+                "Woher kommen die Produkte?",
+                "Die Produkte kommen aus China. / Aus China."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Woher kommen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich komme aus China. / Aus China.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Woher kommen die Produkte?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Die Produkte kommen aus China. / Aus China.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s13",
+      "order": 13,
+      "heading": "针对woher提问的一般疑问句",
+      "level": "h2",
+      "heading_path": [
+        "针对woher提问的一般疑问句"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s14",
+      "order": 14,
+      "heading": "句序 & 示例",
+      "level": "h3",
+      "heading_path": [
+        "针对woher提问的一般疑问句",
+        "句序 & 示例"
+      ],
+      "kind": "grammar",
+      "body_text": "Verb (动词) | Subjekt (主语)...?\nKommen | die Produkte aus Deutschland?",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "Verb (动词)",
+            "Subjekt (主语)...?"
+          ],
+          "rows": [
+            [
+              "Verb (动词)",
+              "Subjekt (主语)...?"
+            ],
+            [
+              "Kommen",
+              "die Produkte aus Deutschland?"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "Verb (动词)",
+              "Subjekt (主语)...?"
+            ],
+            "rows": [
+              [
+                "Verb (动词)",
+                "Subjekt (主语)...?"
+              ],
+              [
+                "Kommen",
+                "die Produkte aus Deutschland?"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Kommen die Produkte aus Deutschland?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s15",
+      "order": 15,
+      "heading": "Fragen & Antworten",
+      "level": "h3",
+      "heading_path": [
+        "针对woher提问的一般疑问句",
+        "Fragen & Antworten"
+      ],
+      "kind": "phrases",
+      "body_text": "Fragen | Antworten\nKommen die Produkte aus Deutschland? | Ja, (die Produkte kommen) aus Deutschland.\nKommen die Produkte auch aus Deutschland? | Nein, (die Produkte kommen) aus China.",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "Fragen",
+            "Antworten"
+          ],
+          "rows": [
+            [
+              "Fragen",
+              "Antworten"
+            ],
+            [
+              "Kommen die Produkte aus Deutschland?",
+              "Ja, (die Produkte kommen) aus Deutschland."
+            ],
+            [
+              "Kommen die Produkte auch aus Deutschland?",
+              "Nein, (die Produkte kommen) aus China."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "Fragen",
+              "Antworten"
+            ],
+            "rows": [
+              [
+                "Fragen",
+                "Antworten"
+              ],
+              [
+                "Kommen die Produkte aus Deutschland?",
+                "Ja, (die Produkte kommen) aus Deutschland."
+              ],
+              [
+                "Kommen die Produkte auch aus Deutschland?",
+                "Nein, (die Produkte kommen) aus China."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Kommen die Produkte aus Deutschland?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ja, (die Produkte kommen) aus Deutschland.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Kommen die Produkte auch aus Deutschland?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Nein, (die Produkte kommen) aus China.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s16",
+      "order": 16,
+      "heading": "词汇补充",
+      "level": "h2",
+      "heading_path": [
+        "词汇补充"
+      ],
+      "kind": "vocab",
+      "body_text": "1. 方向\n- 东：Osten\n- 南：Süden\n- 西：Westen\n- 北：Norden\n[note] 表示方向的 Norden, Osten, Süden, Westen, 以及它们的组合词 Nordosten, Nordwesten, Südosten, Südwesten 都是阳性的 (der)，且都只有单数 (Singular)。\n2. jeden Tag 每天\nJeden Tag lerne ich Deutsch. 我每天都学德语\n[note] jeden Tag 是词组，是一个成分，占一位，所以不违反陈述句中动词在第二位的原则。这句话等价为：Ich lerne jeden Tag Deutsch.\n3. wohin 去哪里\nwohin 同 woher (从哪里来) 正好相反，表示去的方向，目的地。\n4. nach Präp. 去\n表示往哪个方向去，只能接两类词。一类是东南西北的方向词，另一类是前面不带冠词的国家名称或城市名称。\n5. vielleicht Adv. 也许\nvielleicht 可能性比较低，只有20%~30%左右，用时需注意。",
+      "notes_zh": "表示方向的 Norden, Osten, Süden, Westen, 以及它们的组合词 Nordosten, Nordwesten, Südosten, Südwesten 都是阳性的 (der)，且都只有单数 (Singular)。\njeden Tag 是词组，是一个成分，占一位，所以不违反陈述句中动词在第二位的原则。这句话等价为：Ich lerne jeden Tag Deutsch.",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. 方向"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "东：Osten",
+              "children": []
+            },
+            {
+              "text": "南：Süden",
+              "children": []
+            },
+            {
+              "text": "西：Westen",
+              "children": []
+            },
+            {
+              "text": "北：Norden",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "表示方向的 Norden, Osten, Süden, Westen, 以及它们的组合词 Nordosten, Nordwesten, Südosten, Südwesten 都是阳性的 (der)，且都只有单数 (Singular)。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. jeden Tag 每天"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jeden Tag lerne ich Deutsch. 我每天都学德语"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "jeden Tag 是词组，是一个成分，占一位，所以不违反陈述句中动词在第二位的原则。这句话等价为：Ich lerne jeden Tag Deutsch."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. wohin 去哪里"
+        },
+        {
+          "type": "paragraph",
+          "text": "wohin 同 woher (从哪里来) 正好相反，表示去的方向，目的地。"
+        },
+        {
+          "type": "paragraph",
+          "text": "4. nach Präp. 去"
+        },
+        {
+          "type": "paragraph",
+          "text": "表示往哪个方向去，只能接两类词。一类是东南西北的方向词，另一类是前面不带冠词的国家名称或城市名称。"
+        },
+        {
+          "type": "paragraph",
+          "text": "5. vielleicht Adv. 也许"
+        },
+        {
+          "type": "paragraph",
+          "text": "vielleicht 可能性比较低，只有20%~30%左右，用时需注意。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Osten",
+          "zh": "东",
+          "kind": "word"
+        },
+        {
+          "de": "Süden",
+          "zh": "南",
+          "kind": "word"
+        },
+        {
+          "de": "Westen",
+          "zh": "西",
+          "kind": "word"
+        },
+        {
+          "de": "Norden",
+          "zh": "北",
+          "kind": "word"
+        },
+        {
+          "de": "jeden Tag",
+          "zh": "每天",
+          "kind": "phrase"
+        },
+        {
+          "de": "Jeden Tag lerne ich Deutsch.",
+          "zh": "我每天都学德语",
+          "kind": "sentence"
+        },
+        {
+          "de": "jeden Tag",
+          "zh": "是词组，是一个成分，占一位，所以不违反陈述句中动词在第二位的原则。这句话等价为：Ich lerne jeden Tag Deutsch.",
+          "kind": "phrase"
+        },
+        {
+          "de": "wohin",
+          "zh": "去哪里",
+          "kind": "word"
+        },
+        {
+          "de": "wohin",
+          "zh": "同 woher (从哪里来) 正好相反，表示去的方向，目的地。",
+          "kind": "word"
+        },
+        {
+          "de": "vielleicht",
+          "zh": "可能性比较低，只有20%~30%左右，用时需注意。",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "nach",
+          "zh": "去",
+          "pos": "präp"
+        },
+        {
+          "lemma": "vielleicht",
+          "zh": "也许",
+          "pos": "adv"
+        }
+      ]
+    },
+    {
+      "id": "a1-l1-4-s17",
+      "order": 17,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s18",
+      "order": 18,
+      "heading": "1. Wo",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "1. Wo"
+      ],
+      "kind": "phrases",
+      "body_text": "Ich wohne in Shanghai. Wo wohnen Sie?\nin Shanghai 是静态的地点状语，就是说话人的地方，提问用静态的疑问词 wo, 在哪里。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ich wohne in Shanghai. Wo wohnen Sie?"
+        },
+        {
+          "type": "paragraph",
+          "text": "in Shanghai 是静态的地点状语，就是说话人的地方，提问用静态的疑问词 wo, 在哪里。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich wohne in Shanghai. Wo wohnen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "in Shanghai",
+          "zh": "是静态的地点状语，就是说话人的地方，提问用静态的疑问词 wo, 在哪里。",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s19",
+      "order": 19,
+      "heading": "2. Woher",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "2. Woher"
+      ],
+      "kind": "phrases",
+      "body_text": "Der Tee kommt aus China. Woher kommt der Tee?\naus China 是动态的地点状语，来到说话人的方向，提问用动态的疑问词 woher, 从哪儿来。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Der Tee kommt aus China. Woher kommt der Tee?"
+        },
+        {
+          "type": "paragraph",
+          "text": "aus China 是动态的地点状语，来到说话人的方向，提问用动态的疑问词 woher, 从哪儿来。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Der Tee kommt aus China. Woher kommt der Tee?",
+          "kind": "sentence"
+        },
+        {
+          "de": "aus China",
+          "zh": "是动态的地点状语，来到说话人的方向，提问用动态的疑问词 woher, 从哪儿来。",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s20",
+      "order": 20,
+      "heading": "3. wohin",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "3. wohin"
+      ],
+      "kind": "phrases",
+      "body_text": "Der Zug fährt nach Hangzhou. Wohin fährt der Zug?\nnach Hangzhou 是动态的地点状语，是离开说话人的方向，提问用动态疑问词 wohin, 往哪儿去。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Der Zug fährt nach Hangzhou. Wohin fährt der Zug?"
+        },
+        {
+          "type": "paragraph",
+          "text": "nach Hangzhou 是动态的地点状语，是离开说话人的方向，提问用动态疑问词 wohin, 往哪儿去。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Der Zug fährt nach Hangzhou. Wohin fährt der Zug?",
+          "kind": "sentence"
+        },
+        {
+          "de": "nach Hangzhou",
+          "zh": "是动态的地点状语，是离开说话人的方向，提问用动态疑问词 wohin, 往哪儿去。",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s21",
+      "order": 21,
+      "heading": "4. 总结",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "4. 总结"
+      ],
+      "kind": "table",
+      "body_text": "疑问词 | 动作状态 | 释义 | 提问内容\nwo | 静态 | 在...地方 | 静止的，提问所处位置\nwoher | 动态 | 从...地方来 | 往说话人的地方来\nwohin | 动态 | 往...地方去 | 离开说话人的所在地，往别处去",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "疑问词",
+            "动作状态",
+            "释义",
+            "提问内容"
+          ],
+          "rows": [
+            [
+              "疑问词",
+              "动作状态",
+              "释义",
+              "提问内容"
+            ],
+            [
+              "wo",
+              "静态",
+              "在...地方",
+              "静止的，提问所处位置"
+            ],
+            [
+              "woher",
+              "动态",
+              "从...地方来",
+              "往说话人的地方来"
+            ],
+            [
+              "wohin",
+              "动态",
+              "往...地方去",
+              "离开说话人的所在地，往别处去"
+            ]
+          ],
+          "n_rows": 4,
+          "n_cols": 4,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "疑问词",
+              "动作状态",
+              "释义",
+              "提问内容"
+            ],
+            "rows": [
+              [
+                "疑问词",
+                "动作状态",
+                "释义",
+                "提问内容"
+              ],
+              [
+                "wo",
+                "静态",
+                "在...地方",
+                "静止的，提问所处位置"
+              ],
+              [
+                "woher",
+                "动态",
+                "从...地方来",
+                "往说话人的地方来"
+              ],
+              [
+                "wohin",
+                "动态",
+                "往...地方去",
+                "离开说话人的所在地，往别处去"
+              ]
+            ],
+            "n_rows": 4,
+            "n_cols": 4,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s22",
+      "order": 22,
+      "heading": "wohin引导的特殊疑问句及回答",
+      "level": "h2",
+      "heading_path": [
+        "wohin引导的特殊疑问句及回答"
+      ],
+      "kind": "mixed",
+      "body_text": "第一位 | 第二位 | 主语及其他成分\nWohin | Verb (动词) | Subjekt (主语)...?\nWohin | fahren | Sie?",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": [
+            "第一位",
+            "第二位",
+            "主语及其他成分"
+          ],
+          "rows": [
+            [
+              "第一位",
+              "第二位",
+              "主语及其他成分"
+            ],
+            [
+              "Wohin",
+              "Verb (动词)",
+              "Subjekt (主语)...?"
+            ],
+            [
+              "Wohin",
+              "fahren",
+              "Sie?"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "第一位",
+              "第二位",
+              "主语及其他成分"
+            ],
+            "rows": [
+              [
+                "第一位",
+                "第二位",
+                "主语及其他成分"
+              ],
+              [
+                "Wohin",
+                "Verb (动词)",
+                "Subjekt (主语)...?"
+              ],
+              [
+                "Wohin",
+                "fahren",
+                "Sie?"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wohin fahren Sie?",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s23",
+      "order": 23,
+      "heading": "Fragen & Antworten",
+      "level": "h3",
+      "heading_path": [
+        "wohin引导的特殊疑问句及回答",
+        "Fragen & Antworten"
+      ],
+      "kind": "phrases",
+      "body_text": "Fragen | Antworten\nWohin fahren Sie? | Ich fahre nach Berlin./ Nach Berlin.\nWohin gehst du? | Ich gehe nach Norden. / Nach Norden.\n[note] - 疑问词 Woher 常搭配动词 kommen, Woher kommen Sie?\n[note] - 疑问词 Wohin 常搭配动词 gehen, Wohin gehen Sie?",
+      "notes_zh": "疑问词 Woher 常搭配动词 kommen, Woher kommen Sie?\n疑问词 Wohin 常搭配动词 gehen, Wohin gehen Sie?",
+      "tables": [
+        {
+          "header": [
+            "Fragen",
+            "Antworten"
+          ],
+          "rows": [
+            [
+              "Fragen",
+              "Antworten"
+            ],
+            [
+              "Wohin fahren Sie?",
+              "Ich fahre nach Berlin./ Nach Berlin."
+            ],
+            [
+              "Wohin gehst du?",
+              "Ich gehe nach Norden. / Nach Norden."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": [
+              "Fragen",
+              "Antworten"
+            ],
+            "rows": [
+              [
+                "Fragen",
+                "Antworten"
+              ],
+              [
+                "Wohin fahren Sie?",
+                "Ich fahre nach Berlin./ Nach Berlin."
+              ],
+              [
+                "Wohin gehst du?",
+                "Ich gehe nach Norden. / Nach Norden."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "疑问词 Woher 常搭配动词 kommen, Woher kommen Sie?",
+                  "children": []
+                },
+                {
+                  "text": "疑问词 Wohin 常搭配动词 gehen, Wohin gehen Sie?",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wohin fahren Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich fahre nach Berlin./ Nach Berlin.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wohin gehst du?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Ich gehe nach Norden. / Nach Norden.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a1-l1-4-s24",
+      "order": 24,
+      "heading": "die Schweiz (瑞士) 的特殊性",
+      "level": "h3",
+      "heading_path": [
+        "wohin引导的特殊疑问句及回答",
+        "die Schweiz (瑞士) 的特殊性"
+      ],
+      "kind": "mixed",
+      "body_text": "Woher kommen Sie? | Aus Deutschland. / Aus der Schweiz.\nWo wohnen Sie? | In Deutschland. / In der Schweiz.\nWohin fahren Sie? | Nach Deutschland. / In die Schweiz.\n[note] - Aus der Schweiz 中的 der 是原本阴性 die 的第三格\n[note] - 去瑞士不能用介词 nach, 要用 in 并带上冠词 die",
+      "notes_zh": "Aus der Schweiz 中的 der 是原本阴性 die 的第三格\n去瑞士不能用介词 nach, 要用 in 并带上冠词 die",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Woher kommen Sie?",
+              "Aus Deutschland. / Aus der Schweiz."
+            ],
+            [
+              "Wo wohnen Sie?",
+              "In Deutschland. / In der Schweiz."
+            ],
+            [
+              "Wohin fahren Sie?",
+              "Nach Deutschland. / In die Schweiz."
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Woher kommen Sie?",
+                "Aus Deutschland. / Aus der Schweiz."
+              ],
+              [
+                "Wo wohnen Sie?",
+                "In Deutschland. / In der Schweiz."
+              ],
+              [
+                "Wohin fahren Sie?",
+                "Nach Deutschland. / In die Schweiz."
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "text": "Aus der Schweiz 中的 der 是原本阴性 die 的第三格",
+                  "children": []
+                },
+                {
+                  "text": "去瑞士不能用介词 nach, 要用 in 并带上冠词 die",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Woher kommen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Aus Deutschland. / Aus der Schweiz.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wo wohnen Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "In Deutschland. / In der Schweiz.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wohin fahren Sie?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Nach Deutschland. / In die Schweiz.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Aus der Schweiz",
+          "zh": "中的 der 是原本阴性 die 的第三格",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    }
+  ]
+}

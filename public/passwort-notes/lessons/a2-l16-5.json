@@ -1,0 +1,1233 @@
+{
+  "id": "a2-l16-5",
+  "level": "A2",
+  "lektion": 16,
+  "teil": 5,
+  "title": "Lektion 16-5 Präpositional-Objekt",
+  "topic": "Präpositional-Objekt",
+  "excerpt": "动词带介宾短语",
+  "categories": [
+    "Passwort Deutsch",
+    "A2",
+    "Lektion 16"
+  ],
+  "tags": [
+    "Passwort Deutsch",
+    "Passwort Deutsch A2",
+    "Passwort Deutsch A2 Lektion 16"
+  ],
+  "date": "2014-08-02",
+  "source_url": "https://frederick-s.github.io/GermanGarden/passwort%20deutsch/a2/lektion%2016/2014/08/02/lektion-16-5.html",
+  "images": [
+    {
+      "path": "img/Passwort Deutsch/A2/Lektion 16-5/Verben-mit-Prapositional-Objekt.png",
+      "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A2/Lektion%2016-5/Verben-mit-Prapositional-Objekt.png",
+      "local_file": "repo/img/Passwort Deutsch/A2/Lektion 16-5/Verben-mit-Prapositional-Objekt.png",
+      "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A2/Lektion%2016-5/Verben-mit-Prapositional-Objekt.png"
+    }
+  ],
+  "sections": [
+    {
+      "id": "a2-l16-5-s01",
+      "order": 1,
+      "heading": "语法讲堂",
+      "level": "h2",
+      "heading_path": [
+        "语法讲堂"
+      ],
+      "kind": "grammar",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s02",
+      "order": 2,
+      "heading": "Verben mit Präpositional-Objekt - 动词带介宾短语",
+      "level": "h3",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s03",
+      "order": 3,
+      "heading": "Schreiben und verstehen: Verben mit Präpositional-Objekt",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "Schreiben und verstehen: Verben mit Präpositional-Objekt"
+      ],
+      "kind": "table",
+      "body_text": "Verb + Präposition + Akkusativ | Verb + Präposition + Dativ\nwarten auf | anfangen mit\nsich freuen auf | jemanden einladen zu\nsich gewöhnen an | Angst haben vor\nsich interessieren für | sich treffen mit\nsich ärgern über | jemandem helfen bei",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "Verb + Präposition + Akkusativ",
+              "Verb + Präposition + Dativ"
+            ],
+            [
+              "warten auf",
+              "anfangen mit"
+            ],
+            [
+              "sich freuen auf",
+              "jemanden einladen zu"
+            ],
+            [
+              "sich gewöhnen an",
+              "Angst haben vor"
+            ],
+            [
+              "sich interessieren für",
+              "sich treffen mit"
+            ],
+            [
+              "sich ärgern über",
+              "jemandem helfen bei"
+            ]
+          ],
+          "n_rows": 6,
+          "n_cols": 2,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "Verb + Präposition + Akkusativ",
+                "Verb + Präposition + Dativ"
+              ],
+              [
+                "warten auf",
+                "anfangen mit"
+              ],
+              [
+                "sich freuen auf",
+                "jemanden einladen zu"
+              ],
+              [
+                "sich gewöhnen an",
+                "Angst haben vor"
+              ],
+              [
+                "sich interessieren für",
+                "sich treffen mit"
+              ],
+              [
+                "sich ärgern über",
+                "jemandem helfen bei"
+              ]
+            ],
+            "n_rows": 6,
+            "n_cols": 2,
+            "has_spans": false,
+            "images": []
+          }
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s04",
+      "order": 4,
+      "heading": "德语的主谓宾",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "德语的主谓宾"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s05",
+      "order": 5,
+      "heading": "1. 主语决定谓语",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "德语的主谓宾",
+        "1. 主语决定谓语"
+      ],
+      "kind": "phrases",
+      "body_text": "Wir lernen Deutsch. 我们学德语。\nSie lernt auch Deutsch. 她也学德语。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wir lernen Deutsch. 我们学德语。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sie lernt auch Deutsch. 她也学德语。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wir lernen Deutsch.",
+          "zh": "我们学德语。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Sie lernt auch Deutsch.",
+          "zh": "她也学德语。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s06",
+      "order": 6,
+      "heading": "2. 谓语决定宾语",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "德语的主谓宾",
+        "2. 谓语决定宾语"
+      ],
+      "kind": "phrases",
+      "body_text": "Wir helfen neuem Lernpartner. 我们帮助新的学习搭档。\nWir suchen neuen Lernpartner. 我们寻找新的学习搭档。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wir helfen neuem Lernpartner. 我们帮助新的学习搭档。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wir suchen neuen Lernpartner. 我们寻找新的学习搭档。"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wir helfen neuem Lernpartner.",
+          "zh": "我们帮助新的学习搭档。",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir suchen neuen Lernpartner.",
+          "zh": "我们寻找新的学习搭档。",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s07",
+      "order": 7,
+      "heading": "及物动词 VS 不及物动词",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "及物动词 VS 不及物动词"
+      ],
+      "kind": "other",
+      "body_text": "根据支配关系，动词划分为及物动词和不及物动词。\n及物动词: 可以直接支配四格宾语的动词。\n不及物动词: 不可以直接支配四格宾语的动词。",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "根据支配关系，动词划分为及物动词和不及物动词。"
+        },
+        {
+          "type": "paragraph",
+          "text": "及物动词: 可以直接支配四格宾语的动词。"
+        },
+        {
+          "type": "paragraph",
+          "text": "不及物动词: 不可以直接支配四格宾语的动词。"
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s08",
+      "order": 8,
+      "heading": "不及物动词",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "不及物动词"
+      ],
+      "kind": "other",
+      "body_text": "- 要求三格/二格宾语的动词\n- 要求一格宾语的动词 (系动词)\n- 不需要加宾语的动词\n- 要求介宾短语的动词",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "要求三格/二格宾语的动词",
+              "children": []
+            },
+            {
+              "text": "要求一格宾语的动词 (系动词)",
+              "children": []
+            },
+            {
+              "text": "不需要加宾语的动词",
+              "children": []
+            },
+            {
+              "text": "要求介宾短语的动词",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s09",
+      "order": 9,
+      "heading": "要求介宾短语的动词: Verben mit Präpositional-Objekt",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "要求介宾短语的动词: Verben mit Präpositional-Objekt"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s10",
+      "order": 10,
+      "heading": "1) 概念: 一类需要借助介宾短语来表示完整意思的动词",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "要求介宾短语的动词: Verben mit Präpositional-Objekt",
+        "1) 概念: 一类需要借助介宾短语来表示完整意思的动词"
+      ],
+      "kind": "vocab",
+      "body_text": "[image] img/Passwort Deutsch/A2/Lektion 16-5/Verben-mit-Prapositional-Objekt.png\nder Kollege: 阳性弱变化名词",
+      "notes_zh": "",
+      "tables": [],
+      "images": [
+        {
+          "path": "img/Passwort Deutsch/A2/Lektion 16-5/Verben-mit-Prapositional-Objekt.png",
+          "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A2/Lektion%2016-5/Verben-mit-Prapositional-Objekt.png",
+          "local_file": "repo/img/Passwort Deutsch/A2/Lektion 16-5/Verben-mit-Prapositional-Objekt.png",
+          "appSrc": "/passwort-notes/img/Passwort%20Deutsch/A2/Lektion%2016-5/Verben-mit-Prapositional-Objekt.png"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "image": {
+            "path": "img/Passwort Deutsch/A2/Lektion 16-5/Verben-mit-Prapositional-Objekt.png",
+            "url": "https://frederick-s.github.io/GermanGarden/img/Passwort%20Deutsch/A2/Lektion%2016-5/Verben-mit-Prapositional-Objekt.png",
+            "local_file": "repo/img/Passwort Deutsch/A2/Lektion 16-5/Verben-mit-Prapositional-Objekt.png"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "der Kollege: 阳性弱变化名词"
+        }
+      ],
+      "phrases": [],
+      "vocab": [
+        {
+          "lemma": "Kollege",
+          "article": "der",
+          "zh": "阳性弱变化名词",
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "a2-l16-5-s11",
+      "order": 11,
+      "heading": "2) 常用的支配介宾短语的动词",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "要求介宾短语的动词: Verben mit Präpositional-Objekt",
+        "2) 常用的支配介宾短语的动词"
+      ],
+      "kind": "other",
+      "body_text": "Sie denkt immer an ihre Arbeit. -> denken an + A (四格)\nErinnerst du dich noch an ihn? -> sich erinnern an + A\nSie kümmert sich um ihre Mutter. -> sich kümmern um + A\nIch warte schon lange auf das Essen. -> warten auf + A\nKarla interessiert sich nicht für Fußball. -> sich interessieren für + A\nWann fangen wir mit dem Essen an? -> anfangen mit + D (三格)\nErzähl doch mal von deiner Schulzeit. -> erzählen von + D\n小贴士: erzählen über + A\nSie hilft ihm bei den Hausaufgaben. -> helfen bei + D\nKomm, ich lade dich zum Essen ein. -> einladen zu + D\nRegula hat Angst vor der Dunkelheit. -> Angst haben vor + D",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sie denkt immer an ihre Arbeit. -> denken an + A (四格)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Erinnerst du dich noch an ihn? -> sich erinnern an + A"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sie kümmert sich um ihre Mutter. -> sich kümmern um + A"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich warte schon lange auf das Essen. -> warten auf + A"
+        },
+        {
+          "type": "paragraph",
+          "text": "Karla interessiert sich nicht für Fußball. -> sich interessieren für + A"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wann fangen wir mit dem Essen an? -> anfangen mit + D (三格)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Erzähl doch mal von deiner Schulzeit. -> erzählen von + D"
+        },
+        {
+          "type": "paragraph",
+          "text": "小贴士: erzählen über + A"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sie hilft ihm bei den Hausaufgaben. -> helfen bei + D"
+        },
+        {
+          "type": "paragraph",
+          "text": "Komm, ich lade dich zum Essen ein. -> einladen zu + D"
+        },
+        {
+          "type": "paragraph",
+          "text": "Regula hat Angst vor der Dunkelheit. -> Angst haben vor + D"
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s12",
+      "order": 12,
+      "heading": "要求介宾短语的动词的注意点",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "要求介宾短语的动词的注意点"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s13",
+      "order": 13,
+      "heading": "1. 有些动词可以带两个介宾短语",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "要求介宾短语的动词的注意点",
+        "1. 有些动词可以带两个介宾短语"
+      ],
+      "kind": "phrases",
+      "body_text": "(1) Hast du dich schon bei deiner Freundin für das tolle Geschenk bedankt?\nsich bedanken bei + D für + A 为某事向某人表示谢意\nz.B. sich bei Frau Schumi für ihren Deutschunterricht bedanken\n(2) Spricht mal mit ihm über das Problem.\nsprechen mit + D über + A 跟某人关于某事做讨论\nz.B. mit dem Lehrer über das Deutschlernen sprechen\nmit dem Betreuer über die Bachelorarbeit sprechen",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(1) Hast du dich schon bei deiner Freundin für das tolle Geschenk bedankt?"
+        },
+        {
+          "type": "paragraph",
+          "text": "sich bedanken bei + D für + A 为某事向某人表示谢意"
+        },
+        {
+          "type": "paragraph",
+          "text": "z.B. sich bei Frau Schumi für ihren Deutschunterricht bedanken"
+        },
+        {
+          "type": "paragraph",
+          "text": "(2) Spricht mal mit ihm über das Problem."
+        },
+        {
+          "type": "paragraph",
+          "text": "sprechen mit + D über + A 跟某人关于某事做讨论"
+        },
+        {
+          "type": "paragraph",
+          "text": "z.B. mit dem Lehrer über das Deutschlernen sprechen"
+        },
+        {
+          "type": "paragraph",
+          "text": "mit dem Betreuer über die Bachelorarbeit sprechen"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Hast du dich schon bei deiner Freundin für das tolle Geschenk bedankt?",
+          "kind": "sentence"
+        },
+        {
+          "de": "sich bedanken bei + D für + A",
+          "zh": "为某事向某人表示谢意",
+          "kind": "phrase"
+        },
+        {
+          "de": "Spricht mal mit ihm über das Problem.",
+          "kind": "sentence"
+        },
+        {
+          "de": "sprechen mit + D über + A",
+          "zh": "跟某人关于某事做讨论",
+          "kind": "phrase"
+        },
+        {
+          "de": "mit dem Betreuer über die Bachelorarbeit sprechen",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s14",
+      "order": 14,
+      "heading": "2. 有一些动词在不同的情况下，加不同的介词可以表达不同的意思",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "要求介宾短语的动词的注意点",
+        "2. 有一些动词在不同的情况下，加不同的介词可以表达不同的意思"
+      ],
+      "kind": "phrases",
+      "body_text": "Mit wem unterhältest du dich gern? sich unterhalten mit jm. 和某人讨论\nÜber welches Thema unterhältest du dich am liebsten? sich unterhalten über A 谈论某事\nIch freue mich auf das Wochenende. sich freuen auf + A 期待某事\nIch freue mich über das Geschenk. sich freuen über + A 为某物感到高兴\nIch freue mich sehr über die Verabredung. (错误)\nIch freue mich sehr auf die Verabredung. (正确)\nIch habe die Uhrzeit vergessen. (deutscher Standard)\nIch habe auf die Uhrzeit vergessen. (österreichischer Standard)",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mit wem unterhältest du dich gern? sich unterhalten mit jm. 和某人讨论"
+        },
+        {
+          "type": "paragraph",
+          "text": "Über welches Thema unterhältest du dich am liebsten? sich unterhalten über A 谈论某事"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich freue mich auf das Wochenende. sich freuen auf + A 期待某事"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich freue mich über das Geschenk. sich freuen über + A 为某物感到高兴"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich freue mich sehr über die Verabredung. (错误)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich freue mich sehr auf die Verabredung. (正确)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich habe die Uhrzeit vergessen. (deutscher Standard)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ich habe auf die Uhrzeit vergessen. (österreichischer Standard)"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Mit wem unterhältest du dich gern? sich unterhalten mit jm.",
+          "zh": "和某人讨论",
+          "kind": "sentence"
+        },
+        {
+          "de": "Über welches Thema unterhältest du dich am liebsten? sich unterhalten über A",
+          "zh": "谈论某事",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich freue mich auf das Wochenende. sich freuen auf + A",
+          "zh": "期待某事",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich freue mich über das Geschenk. sich freuen über + A",
+          "zh": "为某物感到高兴",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich freue mich sehr über die Verabredung. (错误)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich freue mich sehr auf die Verabredung. (正确)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich habe die Uhrzeit vergessen. (deutscher Standard)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Ich habe auf die Uhrzeit vergessen. (österreichischer Standard)",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s15",
+      "order": 15,
+      "heading": "3. 背动词要连同介词和格数一起背诵，最好背诵一个例句或者短语",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "要求介宾短语的动词的注意点",
+        "3. 背动词要连同介词和格数一起背诵，最好背诵一个例句或者短语"
+      ],
+      "kind": "other",
+      "body_text": "",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s16",
+      "order": 16,
+      "heading": "4. 常用的介词",
+      "level": "h5",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "要求介宾短语的动词的注意点",
+        "4. 常用的介词"
+      ],
+      "kind": "phrases",
+      "body_text": "加四格的介词: durch, für, gegen, ohne, über, um\n加三格的介词: aus, bei, mit, nach, seit, von, unter, zu\n可加三格也可加四格的介词: an, auf, in",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "加四格的介词: durch, für, gegen, ohne, über, um"
+        },
+        {
+          "type": "paragraph",
+          "text": "加三格的介词: aus, bei, mit, nach, seit, von, unter, zu"
+        },
+        {
+          "type": "paragraph",
+          "text": "可加三格也可加四格的介词: an, auf, in"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "an, auf, in",
+          "zh": "可加三格也可加四格的介词",
+          "kind": "phrase"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s17",
+      "order": 17,
+      "heading": "介宾短语: 如何提问，如何指代",
+      "level": "h4",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "介宾短语: 如何提问，如何指代"
+      ],
+      "kind": "table",
+      "body_text": " | 人 | 物\n第一格 | wer | was\n第四格 | wen | was\n介宾短语该如何提问？如何指代呢？",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "",
+              "人",
+              "物"
+            ],
+            [
+              "第一格",
+              "wer",
+              "was"
+            ],
+            [
+              "第四格",
+              "wen",
+              "was"
+            ]
+          ],
+          "n_rows": 3,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "",
+                "人",
+                "物"
+              ],
+              [
+                "第一格",
+                "wer",
+                "was"
+              ],
+              [
+                "第四格",
+                "wen",
+                "was"
+              ]
+            ],
+            "n_rows": 3,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "介宾短语该如何提问？如何指代呢？"
+        }
+      ],
+      "phrases": [],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s18",
+      "order": 18,
+      "heading": "情况一，当提问或指代的对象是人的时候",
+      "level": "h6",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "介宾短语: 如何提问，如何指代",
+        "情况一，当提问或指代的对象是人的时候"
+      ],
+      "kind": "mixed",
+      "body_text": "Susanne redet mit Jeanette über ihren Chef.\n- Über wen redet ihr denn? (Über Susannes Chef.)\n- Mit wem redet Susanne? (Mit ihrem Kollegin Jeanette.)\n总结: 介词 + 符合介词格数要求的 wer\n一格 | 三格 | 四格\nwer | wem | wen\nMein Chef war gestern unheimlich nervös. Ich habe mich sehr über ihn geärgert.\nViele Menschen kennen den Namen Nietsche, aber wenige haben Bilder von ihm gesehen.\n介词 + 符合介词要求格数的代词",
+      "notes_zh": "",
+      "tables": [
+        {
+          "header": null,
+          "rows": [
+            [
+              "一格",
+              "三格",
+              "四格"
+            ],
+            [
+              "wer",
+              "wem",
+              "wen"
+            ]
+          ],
+          "n_rows": 2,
+          "n_cols": 3,
+          "has_spans": false,
+          "images": []
+        }
+      ],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Susanne redet mit Jeanette über ihren Chef."
+        },
+        {
+          "type": "paragraph",
+          "text": "- Über wen redet ihr denn? (Über Susannes Chef.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "- Mit wem redet Susanne? (Mit ihrem Kollegin Jeanette.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "总结: 介词 + 符合介词格数要求的 wer"
+        },
+        {
+          "type": "table",
+          "table": {
+            "header": null,
+            "rows": [
+              [
+                "一格",
+                "三格",
+                "四格"
+              ],
+              [
+                "wer",
+                "wem",
+                "wen"
+              ]
+            ],
+            "n_rows": 2,
+            "n_cols": 3,
+            "has_spans": false,
+            "images": []
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Mein Chef war gestern unheimlich nervös. Ich habe mich sehr über ihn geärgert."
+        },
+        {
+          "type": "paragraph",
+          "text": "Viele Menschen kennen den Namen Nietsche, aber wenige haben Bilder von ihm gesehen."
+        },
+        {
+          "type": "paragraph",
+          "text": "介词 + 符合介词要求格数的代词"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Susanne redet mit Jeanette über ihren Chef.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Über wen redet ihr denn? (Über Susannes Chef.)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Mit wem redet Susanne? (Mit ihrem Kollegin Jeanette.)",
+          "kind": "sentence"
+        },
+        {
+          "de": "Mein Chef war gestern unheimlich nervös. Ich habe mich sehr über ihn geärgert.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Viele Menschen kennen den Namen Nietsche, aber wenige haben Bilder von ihm gesehen.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s19",
+      "order": 19,
+      "heading": "情况二，当提问或指代的对象是事情或物体的时候",
+      "level": "h6",
+      "heading_path": [
+        "语法讲堂",
+        "Verben mit Präpositional-Objekt - 动词带介宾短语",
+        "介宾短语: 如何提问，如何指代",
+        "情况二，当提问或指代的对象是事情或物体的时候"
+      ],
+      "kind": "phrases",
+      "body_text": "Ich habe jetzt Lust auf ein gutes Essen. (Lust auf + A haben)\nFragen: Worauf hast du jetzt Lust?\nWir reden lange über das Fußballspiel gestern. (über + A reden)\nFragen: Worüber redet ihr denn so lange?\nUm 8 Uhr fangen wir mit dem Essen an. (mit + D anfangen)\nFragen: Womit fangen wir um 8 Uhr an?\n总结: wo + (r) + Präp. (如果介词是以元音开头的，在 wo 和介词之间加 r)\n介宾短语应该如何指代呢？\nAm nächsten Wochenende machen wir ein großes Fest.\nDazu lade ich dich herzlich ein!\nzu + D + ein/laden\nDazu lade ich dich herzlich ein! = Zu dem großen Fest lade ich dich herzlich ein!\nMatthias will seine Ausbildung abbrechen.\nDarüber streitet er sich mit seinen Eltern.\nsich über + A + streiten\n总结: da + (r) + Präp. (如果介词是以元音开头的，在 da 和介词之间加 r)",
+      "notes_zh": "",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ich habe jetzt Lust auf ein gutes Essen. (Lust auf + A haben)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fragen: Worauf hast du jetzt Lust?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wir reden lange über das Fußballspiel gestern. (über + A reden)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fragen: Worüber redet ihr denn so lange?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Um 8 Uhr fangen wir mit dem Essen an. (mit + D anfangen)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fragen: Womit fangen wir um 8 Uhr an?"
+        },
+        {
+          "type": "paragraph",
+          "text": "总结: wo + (r) + Präp. (如果介词是以元音开头的，在 wo 和介词之间加 r)"
+        },
+        {
+          "type": "paragraph",
+          "text": "介宾短语应该如何指代呢？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Am nächsten Wochenende machen wir ein großes Fest."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dazu lade ich dich herzlich ein!"
+        },
+        {
+          "type": "paragraph",
+          "text": "zu + D + ein/laden"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dazu lade ich dich herzlich ein! = Zu dem großen Fest lade ich dich herzlich ein!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Matthias will seine Ausbildung abbrechen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Darüber streitet er sich mit seinen Eltern."
+        },
+        {
+          "type": "paragraph",
+          "text": "sich über + A + streiten"
+        },
+        {
+          "type": "paragraph",
+          "text": "总结: da + (r) + Präp. (如果介词是以元音开头的，在 da 和介词之间加 r)"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich habe jetzt Lust auf ein gutes Essen. (Lust auf + A haben)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Fragen: Worauf hast du jetzt Lust?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Wir reden lange über das Fußballspiel gestern. (über + A reden)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Fragen: Worüber redet ihr denn so lange?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Um 8 Uhr fangen wir mit dem Essen an. (mit + D anfangen)",
+          "kind": "phrase"
+        },
+        {
+          "de": "Fragen: Womit fangen wir um 8 Uhr an?",
+          "kind": "sentence"
+        },
+        {
+          "de": "Am nächsten Wochenende machen wir ein großes Fest.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Dazu lade ich dich herzlich ein!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Dazu lade ich dich herzlich ein! = Zu dem großen Fest lade ich dich herzlich ein!",
+          "kind": "sentence"
+        },
+        {
+          "de": "Matthias will seine Ausbildung abbrechen.",
+          "kind": "sentence"
+        },
+        {
+          "de": "Darüber streitet er sich mit seinen Eltern.",
+          "kind": "sentence"
+        }
+      ],
+      "vocab": []
+    },
+    {
+      "id": "a2-l16-5-s20",
+      "order": 20,
+      "heading": "单词讲解",
+      "level": "h2",
+      "heading_path": [
+        "单词讲解"
+      ],
+      "kind": "vocab",
+      "body_text": "1. merken 察觉到 Ich bin die Neue, wie Sie sicher schon gemerkt haben. 我是新人，大家应该已经注意到了。\n[note] etwas plötzlich merken 突然想起，突然想到\n[note] Merkst du was? 你察觉到什么了吗？/ 你觉得有什么不对了吗？\n[note] sich merken 记住，记牢\n[note] Diese Telefonnummber kann man sich gut merken. 这电话号码真好记。\n2. die Schwäche, -n 弱点；偏爱 Ich telefoniere zu viel - das ist meine große Schwäche. 我太爱煲电话粥了 - 这是我的大软肋。\n[note] die Schwäche 弱项 -> die Stärke 强项\n[note] schwach 虚弱的 -> stark 强壮的\n3. die Zusammenarbeit (nur Sing.) 合作，协作 Die Zusammenarbeit mit ihm funktioniert gut. 和他之间的合作顺利进行中。\n[note] Zusammenarbeit = zusammen (共同) + die Arbeit (工作)\n[note] funktionieren (事情) 正在进行，(器械) 正在运作\n[note] Der Computer funktioniert. 电脑正在运行。\n4. die Pension (hier nur Sing.) 退休 (多指国家公务员) Nach 38 Jahren gehe ich endlich in Pension. 38年过去了，我终于退休了。\n[note] in Pension gehen 退休\n5. aufpassen (auf + Akk) 照料 Meine Frau und ich passen auf unsere Enkel auf. 我老婆和我一起照顾我们的孙子们。\n6. sich Sorgen machen (um + Akk) 担心 Ich mache mir keine Sorgen um die Zukunft. 我一点也不担心我的未来。\n[note] Mach dir bitte darum keine Sorgen. 请不要为这事儿担心了。\n7. schwerhörig 重听的，耳背的 Susanne hat eine schwerhörige Großmutter. Susanne 有一个耳背的奶奶。\n[note] hören (听，听到) -> hörig (听的，听到的)",
+      "notes_zh": "etwas plötzlich merken 突然想起，突然想到\nMerkst du was? 你察觉到什么了吗？/ 你觉得有什么不对了吗？\nsich merken 记住，记牢\nDiese Telefonnummber kann man sich gut merken. 这电话号码真好记。\ndie Schwäche 弱项 -> die Stärke 强项\nschwach 虚弱的 -> stark 强壮的\nZusammenarbeit = zusammen (共同) + die Arbeit (工作)\nfunktionieren (事情) 正在进行，(器械) 正在运作\nDer Computer funktioniert. 电脑正在运行。\nin Pension gehen 退休\nMach dir bitte darum keine Sorgen. 请不要为这事儿担心了。\nhören (听，听到) -> hörig (听的，听到的)",
+      "tables": [],
+      "images": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. merken 察觉到 Ich bin die Neue, wie Sie sicher schon gemerkt haben. 我是新人，大家应该已经注意到了。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "etwas plötzlich merken 突然想起，突然想到"
+            },
+            {
+              "type": "paragraph",
+              "text": "Merkst du was? 你察觉到什么了吗？/ 你觉得有什么不对了吗？"
+            },
+            {
+              "type": "paragraph",
+              "text": "sich merken 记住，记牢"
+            },
+            {
+              "type": "paragraph",
+              "text": "Diese Telefonnummber kann man sich gut merken. 这电话号码真好记。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. die Schwäche, -n 弱点；偏爱 Ich telefoniere zu viel - das ist meine große Schwäche. 我太爱煲电话粥了 - 这是我的大软肋。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "die Schwäche 弱项 -> die Stärke 强项"
+            },
+            {
+              "type": "paragraph",
+              "text": "schwach 虚弱的 -> stark 强壮的"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. die Zusammenarbeit (nur Sing.) 合作，协作 Die Zusammenarbeit mit ihm funktioniert gut. 和他之间的合作顺利进行中。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Zusammenarbeit = zusammen (共同) + die Arbeit (工作)"
+            },
+            {
+              "type": "paragraph",
+              "text": "funktionieren (事情) 正在进行，(器械) 正在运作"
+            },
+            {
+              "type": "paragraph",
+              "text": "Der Computer funktioniert. 电脑正在运行。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. die Pension (hier nur Sing.) 退休 (多指国家公务员) Nach 38 Jahren gehe ich endlich in Pension. 38年过去了，我终于退休了。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "in Pension gehen 退休"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "5. aufpassen (auf + Akk) 照料 Meine Frau und ich passen auf unsere Enkel auf. 我老婆和我一起照顾我们的孙子们。"
+        },
+        {
+          "type": "paragraph",
+          "text": "6. sich Sorgen machen (um + Akk) 担心 Ich mache mir keine Sorgen um die Zukunft. 我一点也不担心我的未来。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Mach dir bitte darum keine Sorgen. 请不要为这事儿担心了。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "7. schwerhörig 重听的，耳背的 Susanne hat eine schwerhörige Großmutter. Susanne 有一个耳背的奶奶。"
+        },
+        {
+          "type": "note",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "hören (听，听到) -> hörig (听的，听到的)"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "de": "merken",
+          "zh": "察觉到 Ich bin die Neue, wie Sie sicher schon gemerkt haben. 我是新人，大家应该已经注意到了。",
+          "kind": "word"
+        },
+        {
+          "de": "etwas plötzlich merken",
+          "zh": "突然想起，突然想到",
+          "kind": "phrase"
+        },
+        {
+          "de": "Merkst du was?",
+          "zh": "你察觉到什么了吗？/ 你觉得有什么不对了吗？",
+          "kind": "sentence"
+        },
+        {
+          "de": "sich merken",
+          "zh": "记住，记牢",
+          "kind": "phrase"
+        },
+        {
+          "de": "Diese Telefonnummber kann man sich gut merken.",
+          "zh": "这电话号码真好记。",
+          "kind": "sentence"
+        },
+        {
+          "de": "schwach",
+          "zh": "虚弱的 -> stark 强壮的",
+          "kind": "word"
+        },
+        {
+          "de": "Zusammenarbeit = zusammen (共同) + die Arbeit (工作)",
+          "kind": "phrase"
+        },
+        {
+          "de": "funktionieren (事情)",
+          "zh": "正在进行，(器械) 正在运作",
+          "kind": "phrase"
+        },
+        {
+          "de": "Der Computer funktioniert.",
+          "zh": "电脑正在运行。",
+          "kind": "sentence"
+        },
+        {
+          "de": "in Pension gehen",
+          "zh": "退休",
+          "kind": "phrase"
+        },
+        {
+          "de": "Mach dir bitte darum keine Sorgen.",
+          "zh": "请不要为这事儿担心了。",
+          "kind": "sentence"
+        },
+        {
+          "de": "schwerhörig",
+          "zh": "重听的，耳背的 Susanne hat eine schwerhörige Großmutter. Susanne 有一个耳背的奶奶。",
+          "kind": "word"
+        },
+        {
+          "de": "hören",
+          "zh": "(听，听到) -> hörig (听的，听到的)",
+          "kind": "word"
+        }
+      ],
+      "vocab": [
+        {
+          "lemma": "Schwäche",
+          "article": "die",
+          "plural": "-n",
+          "zh": "弱点；偏爱",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Schwäche",
+          "article": "die",
+          "zh": "弱项 ->",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Zusammenarbeit",
+          "article": "die",
+          "zh": "合作，协作",
+          "pos": "noun"
+        },
+        {
+          "lemma": "Pension",
+          "article": "die",
+          "zh": "退休 (多指国家公务员)",
+          "pos": "noun"
+        }
+      ]
+    }
+  ]
+}
