@@ -1,6 +1,7 @@
 /** 背单词一轮：挑最多 10 个词，轮转 翻译 / 连线 / 补词 / 默写。 */
 import type { BankCategory, BankEntry } from '../types'
 import { bankLearnedKey, type BankLearnedKey } from './bank-learned'
+import type { BankLetterGapStep } from './bank-letter-gap'
 
 function shuffleWith<T>(arr: T[], rng: () => number = Math.random): T[] {
   const a = [...arr]
@@ -13,7 +14,7 @@ function shuffleWith<T>(arr: T[], rng: () => number = Math.random): T[] {
 
 export const BANK_ROUND_SIZE = 10
 
-export type BankDrillKind = 'translate-mc' | 'translate-write' | 'cloze' | 'dictation' | 'match'
+export type BankDrillKind = 'translate-mc' | 'translate-write' | 'cloze' | 'dictation' | 'match' | 'letter-gap'
 
 export interface BankWordRef {
   key: BankLearnedKey
@@ -64,6 +65,7 @@ export interface BankMatchStep {
 export type BankRoundStep =
   | BankTranslateMcStep
   | BankTranslateWriteStep
+  | BankLetterGapStep
   | BankClozeStep
   | BankDictationStep
   | BankMatchStep
@@ -246,6 +248,8 @@ export function buildBankRound(
 /** Words that should be marked 学过 after a correct primary check. */
 export function keysLearnedFromStep(step: BankRoundStep, correct: boolean): BankLearnedKey[] {
   if (!correct) return []
+  // COM-37: letter-gap is cued recall — correct answers must not write 已学过.
+  if (step.kind === 'letter-gap') return []
   if (step.kind === 'match') return step.words.map((w) => w.key)
   return [step.word.key]
 }

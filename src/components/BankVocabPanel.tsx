@@ -31,7 +31,7 @@ import {
   splitMatchWords,
 } from '../lib/bank-test-unknown'
 import {
-  buildTestStepsForWords,
+  buildPostLearnSteps,
   mergeLearnMarks,
   nextPhaseAfterLearnMarks,
   partitionAfterFilters,
@@ -216,7 +216,8 @@ export default function BankVocabPanel() {
     testFailedRef.current = cleared
     const pool = sessionWords
     if (pool.length === 0) return
-    const steps = buildTestStepsForWords(pool)
+    // COM-37: reinforce still-unknown words with letter/word gaps, then rotating tests.
+    const steps = buildPostLearnSteps(pool, unknown)
     if (steps.length === 0) return
     setTestSteps(steps)
     setStepIdx(0)
@@ -562,14 +563,9 @@ export default function BankVocabPanel() {
             <X size={15} /> 退出测试
           </button>
           <span className="text-sm font-semibold text-zinc-500">
-            {phaseChip('test')} · {stepIdx + 1}/{testSteps.length} · {categoryName}
+            {step.kind === 'letter-gap' ? '强化' : phaseChip('test')} · {stepIdx + 1}/{testSteps.length} · {categoryName}
           </span>
         </div>
-        {unknownWords.length > 0 ? (
-          <p className="mb-3 text-sm text-amber-700 dark:text-amber-300">
-            本轮学习后还不会：{unknownWords.map((w) => w.german).join('、')}
-          </p>
-        ) : null}
         <BankRoundStepView
           step={step}
           play={play}
@@ -609,7 +605,7 @@ export default function BankVocabPanel() {
           <div>
             <h2 className="text-lg font-extrabold tracking-tight">背单词</h2>
             <p className="mt-1 text-sm leading-relaxed text-zinc-500">
-              正序、乱序学一轮，不会的再正序、乱序，然后补词、连线、翻译、默写轮番练。测试答对才标成学过；测试不会会从已学过拿掉。也能挑进 Headlist。
+              正序、乱序学一轮，不会的再正序、乱序；仍不会的先补缺强化，再补词、连线、翻译、默写轮番练。测试答对才标成学过；测试不会会从已学过拿掉。也能挑进 Headlist。
             </p>
           </div>
         </div>
@@ -825,7 +821,11 @@ function BankRoundStepView({
   const [shake, setShake] = useState(false)
 
   const stepKey =
-    step.kind === 'match' ? `match:${step.pairs.map((p) => p.id).join('|')}` : `${step.kind}:${step.word.key}`
+    step.kind === 'match'
+      ? `match:${step.pairs.map((p) => p.id).join('|')}`
+      : step.kind === 'letter-gap'
+        ? `${step.kind}:${step.word.key}:${step.gapIndex}`
+        : `${step.kind}:${step.word.key}`
 
   const inputRef = useRef<HTMLInputElement | null>(null)
   const doneRef = useRef(false)
@@ -849,7 +849,11 @@ function BankRoundStepView({
 
   useEffect(() => {
     // COM-35: 补词/默写 在手机上也自动聚焦；其余题型保持原桌面端门控。
-    if (step.kind === 'cloze' || step.kind === 'dictation') {
+    // COM-37: letter-gap 同样自动聚焦，并朗读完整发音（界面只显示带缺口的 display）。
+    if (step.kind === 'letter-gap') {
+      play(step.speakText)
+      window.setTimeout(() => inputRef.current?.focus(), 0)
+    } else if (step.kind === 'cloze' || step.kind === 'dictation') {
       // 状态已在渲染期间重置，autoFocus 在挂载时同步聚焦；0ms 定时器仅作兜底。
       window.setTimeout(() => inputRef.current?.focus(), 0)
     } else if (step.kind !== 'match' && step.kind !== 'translate-mc' && shouldAutofocusDrillInput()) {
@@ -859,7 +863,11 @@ function BankRoundStepView({
   }, [stepKey])
 
   const typedAnswer =
-    step.kind === 'cloze' ? step.answer : step.kind === 'translate-write' || step.kind === 'dictation' ? step.answerDe : ''
+    step.kind === 'cloze' || step.kind === 'letter-gap'
+      ? step.answer
+      : step.kind === 'translate-write' || step.kind === 'dictation'
+        ? step.answerDe
+        : ''
 
   const succeed = () => {
     if (doneRef.current) return
@@ -870,6 +878,13 @@ function BankRoundStepView({
 
   const markWrong = () => {
     if (doneRef.current) return
+    // COM-37: letter-gap wrong → red shake + retry; never reveal full German / never leave idle.
+    if (step.kind === 'letter-gap') {
+      setShake(true)
+      window.setTimeout(() => setShake(false), 420)
+      play(step.speakText, 1.35)
+      return
+    }
     setStatus('wrong')
     setShake(true)
     window.setTimeout(() => setShake(false), 420)
@@ -897,7 +912,7 @@ function BankRoundStepView({
   }
 
   const replayAudio = () => {
-    if (step.kind === 'dictation') play(step.speakText)
+    if (step.kind === 'dictation' || step.kind === 'letter-gap') play(step.speakText)
     else if (step.kind !== 'match') play(step.word.german)
   }
 
@@ -977,7 +992,11 @@ function BankRoundStepView({
         ? '翻译 · 写出德语'
         : step.kind === 'cloze'
           ? '补词'
-          : '默写'
+          : step.kind === 'letter-gap'
+            ? step.mode === 'letter'
+              ? '强化 · 补字母'
+              : '强化 · 补词'
+            : '默写'
 
   return (
     <div className="card flex flex-col p-5">
@@ -1035,6 +1054,37 @@ function BankRoundStepView({
             onChange={(e) => onTypedChange(e.target.value)}
             onKeyDown={(e) => handleKey(e.nativeEvent, true)}
             placeholder="写出德语…"
+          />
+        </>
+      )}
+
+      {step.kind === 'letter-gap' && (
+        <>
+          <p className="mt-3 text-2xl font-extrabold tracking-wide" lang="de">
+            {step.display}
+          </p>
+          <p className="mt-2 text-sm text-zinc-500">提示：{step.hint}</p>
+          <button type="button" className="btn btn-gold mt-4 min-h-12 w-full" onClick={() => play(step.speakText)}>
+            <Volume2 size={16} /> 听单词
+          </button>
+          <input
+            key={stepKey}
+            autoFocus
+            className={`mt-4 w-full rounded-xl border border-zinc-200 bg-white px-3 py-3 text-lg outline-none focus:border-[#58cc02] dark:border-white/10 dark:bg-zinc-900 ${
+              shake ? 'course-answer-wrong course-answer-shake' : ''
+            }`}
+            lang="de"
+            autoCapitalize="off"
+            autoCorrect="off"
+            spellCheck={false}
+            ref={inputRef}
+            value={typed}
+            disabled={status !== 'idle'}
+            autoComplete="off"
+            enterKeyHint="done"
+            onChange={(e) => onTypedChange(e.target.value)}
+            onKeyDown={(e) => handleKey(e.nativeEvent, true)}
+            placeholder="补上缺的部分…"
           />
         </>
       )}
@@ -1101,7 +1151,7 @@ function BankRoundStepView({
           <p className="font-medium text-red-500 dark:text-red-300">
             正确答案：
             <span lang="de">
-              {step.kind === 'translate-mc' ? step.answerZh : step.kind === 'cloze' ? step.answer : step.answerDe}
+              {step.kind === 'translate-mc' ? step.answerZh : step.kind === 'cloze' || step.kind === 'letter-gap' ? step.answer : step.answerDe}
             </span>
           </p>
           <button type="button" className="btn btn-gold min-h-12 w-full" onClick={onWrongContinue}>
