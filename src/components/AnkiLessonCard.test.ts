@@ -49,3 +49,45 @@ describe('AnkiLessonCard source', () => {
     expect(src).not.toContain('下一张')
   })
 })
+
+describe('Anki lesson shell scoped styles (COM-39)', () => {
+  it('locks the shell to one screen with no page scroll', () => {
+    expect(css).toContain('.anki-lesson-shell.duo-lesson-shell')
+    expect(css).toMatch(/height:\s*100dvh/)
+    expect(css).toMatch(/max-height:\s*100dvh/)
+    expect(css).toMatch(/overflow:\s*hidden/)
+  })
+
+  it('drops the extra bottom p-safe padding so the footer sits on the safe area', () => {
+    expect(css).toContain('.anki-lesson-shell.p-safe')
+    expect(css).toMatch(/padding-bottom:\s*0/)
+  })
+
+  it('gives the main area a definite height and hides its own overflow', () => {
+    expect(css).toContain('.anki-lesson-main.duo-lesson-main')
+    expect(css).toMatch(/min-height:\s*0/)
+    expect(css).toMatch(/overflow:\s*hidden/)
+  })
+
+  it('makes the card fill the middle area and scroll internally', () => {
+    expect(css).toContain('.anki-lesson-card')
+    expect(css).toMatch(/height:\s*100%/)
+    expect(css).toMatch(/overflow-y:\s*auto/)
+  })
+
+  it('lays the footer out as a single non-wrapping row of equal icon buttons', () => {
+    expect(css).toContain('.anki-icon-footer.duo-lesson-footer')
+    expect(css).toMatch(/flex-wrap:\s*nowrap/)
+    expect(css).toMatch(/flex:\s*1 1 0/)
+    expect(css).toMatch(/min-height:\s*48px/)
+  })
+
+  it('hides the ShadowRead capsule text span inside the icon footer only', () => {
+    expect(css).toContain('.anki-icon-footer .teach-capsule > span')
+    expect(css).toMatch(/display:\s*none/)
+  })
+
+  it('keeps the image uncropped', () => {
+    expect(css).toContain('object-fit: contain')
+  })
+})

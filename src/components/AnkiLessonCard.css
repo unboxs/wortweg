@@ -5,3 +5,77 @@
   max-width: 100%;
   object-fit: contain;
 }
+
+/* ---------------------------------------------------------------------------
+   COM-39 Anki 教学外壳：锁一屏、卡牌等高、卡内滚动、底部一行纯图标按钮。
+   这些类由 Study.tsx 的 Anki 教学分支挂载；这里只写作用域样式，
+   用双类特异性覆盖 index.css / duo-site.css 的全局规则。
+   --------------------------------------------------------------------------- */
+
+/* 外壳：固定一屏高，整页不滚动。保留 duo-lesson-shell 的 max-width / 居中。 */
+.anki-lesson-shell.duo-lesson-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+}
+
+/* p-safe 的底部额外 padding 会把底栏顶离屏幕；底栏自带 safe-area，这里去掉底部那份，
+   顶部与左右安全区保留。 */
+.anki-lesson-shell.p-safe {
+  padding-bottom: 0;
+}
+
+/* 中间区域：拿到确定高度并传给卡片，自己不滚（滚动交给卡片内部）。 */
+.anki-lesson-main.duo-lesson-main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  padding-bottom: 0.25rem;
+}
+
+/* 卡片外框撑满中间区域；内容超出时只在卡片内部竖向滚动。内容保持从上往下排列。 */
+.anki-lesson-card {
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+
+/* 底栏：一行五个纯图标按钮，等宽、不换行；窄屏也放得下。 */
+.anki-icon-footer.duo-lesson-footer {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 0.375rem;
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+}
+
+/* 覆盖 .duo-lesson-footer .btn { width: 100% }，让五个按钮并排等分。 */
+.anki-icon-footer.duo-lesson-footer .btn,
+.anki-icon-footer.duo-lesson-footer .btn-gold,
+.anki-icon-footer.duo-lesson-footer .btn-ghost,
+.anki-icon-footer.duo-lesson-footer .teach-capsule {
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+  min-height: 48px;
+  height: auto;
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+  justify-content: center;
+}
+
+/* 隐藏 ShadowRead capsule 内部的文字 span，只留 Mic 图标（弹层走 portal，不受影响）。 */
+.anki-icon-footer .teach-capsule > span {
+  display: none;
+}

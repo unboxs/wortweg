@@ -711,7 +711,7 @@ export default function Study() {
   // Anki 导入牌组教学：duo-lesson-shell + 普通 .card，无横向拖卡（COM-38）
   if (importedDeck) {
     return (
-      <div className="duo-lesson-shell p-safe bg-[var(--duo-bg)]">
+      <div className="anki-lesson-shell duo-lesson-shell p-safe bg-[var(--duo-bg)]">
         <header className="duo-lesson-top flex items-center justify-between gap-3 px-4">
           <button
             type="button"
@@ -744,78 +744,70 @@ export default function Study() {
           </div>
         </header>
 
-        <main className="duo-lesson-main flex flex-1 flex-col px-4">
-          <AnkiLessonCard card={card} loadImage />
+        <main className="anki-lesson-main duo-lesson-main flex flex-1 flex-col px-4">
+          <AnkiLessonCard card={card} loadImage className="anki-lesson-card" />
         </main>
 
-        <div className="duo-lesson-footer mt-auto flex flex-col gap-2 px-4">
-          <div className="flex gap-2">
-            {(() => {
-              const normal = capsuleChrome(speechUi, 'normal', card.audioName ? '牌组原声' : '常速朗读')
-              const slow = capsuleChrome(speechUi, 'slow', card.audioName ? '牌组原声慢放' : '慢速朗读')
-              return (
-                <>
-                  <button
-                    type="button"
-                    onPointerDown={() => primeDeckAudio()}
-                    onClick={() => void speakEntry(card)}
-                    className={`btn flex-1 ${normal.glow ? 'transport-playing' : ''}`}
-                    title={normal.ariaLabel}
-                    aria-label={normal.ariaLabel}
-                  >
-                    <Volume2 size={16} /> 常速
-                    {normal.badge ? <span className="teach-audio-badge" aria-hidden="true" /> : null}
-                  </button>
-                  <button
-                    type="button"
-                    onPointerDown={() => primeDeckAudio()}
-                    onClick={() => void speakEntry(card, settings.slowRate)}
-                    className={`btn flex-1 ${slow.glow ? 'transport-playing' : ''}`}
-                    title={slow.ariaLabel}
-                    aria-label={slow.ariaLabel}
-                  >
-                    <Turtle size={16} /> 慢速
-                    {slow.badge ? <span className="teach-audio-badge" aria-hidden="true" /> : null}
-                  </button>
-                </>
-              )
-            })()}
-            <ShadowRead
-              text={card.german}
-              sourceDeckId={card.sourceDeckId}
-              audioName={card.audioName}
-              sessionKey={sessionKey}
-              capsule
-              label="跟读"
-            />
-          </div>
-
-          <div className="flex gap-2">
-            <button
-              type="button"
-              className="btn btn-ghost flex-1"
-              disabled={idx <= 0}
-              onPointerDown={() => { primeDeckAudio(); unlockMobileSpeech() }}
-              onClick={() => { if (idxRef.current > 0) goToTeachCard(idxRef.current - 1) }}
-            >
-              上一张
-            </button>
-            <button
-              type="button"
-              className="btn btn-gold flex-1"
-              onPointerDown={() => { primeDeckAudio(); unlockMobileSpeech() }}
-              onClick={() => goToTeachCard(idxRef.current + 1 >= pool.length ? pool.length : idxRef.current + 1)}
-            >
-              下一张
-            </button>
-          </div>
-
-          <p className="shortcut-hint text-center text-[11px] text-zinc-400 dark:text-zinc-600">
-            {prefersFinePointer()
-              ? '按 ← / → 翻卡；'
-              : '← / → 翻卡；'}
-            <span className="kbd">S</span> 朗读 <span className="kbd">D</span> 慢速。觉得记住了再切到「练习」。
-          </p>
+        <div className="anki-icon-footer duo-lesson-footer mt-auto flex gap-2 px-4">
+          <button
+            type="button"
+            className="btn btn-ghost"
+            disabled={idx <= 0}
+            aria-label="上一张"
+            title="上一张"
+            onPointerDown={() => { primeDeckAudio(); unlockMobileSpeech() }}
+            onClick={() => { if (idxRef.current > 0) goToTeachCard(idxRef.current - 1) }}
+          >
+            <SkipBack size={20} />
+          </button>
+          {(() => {
+            const normal = capsuleChrome(speechUi, 'normal', card.audioName ? '牌组原声' : '常速朗读')
+            const slow = capsuleChrome(speechUi, 'slow', card.audioName ? '牌组原声慢放' : '慢速朗读')
+            return (
+              <>
+                <button
+                  type="button"
+                  onPointerDown={() => primeDeckAudio()}
+                  onClick={() => void speakEntry(card)}
+                  className={`btn ${normal.glow ? 'transport-playing' : ''}`}
+                  title={normal.ariaLabel}
+                  aria-label={normal.ariaLabel}
+                >
+                  <Volume2 size={20} />
+                  {normal.badge ? <span className="teach-audio-badge" aria-hidden="true" /> : null}
+                </button>
+                <button
+                  type="button"
+                  onPointerDown={() => primeDeckAudio()}
+                  onClick={() => void speakEntry(card, settings.slowRate)}
+                  className={`btn ${slow.glow ? 'transport-playing' : ''}`}
+                  title={slow.ariaLabel}
+                  aria-label={slow.ariaLabel}
+                >
+                  <Turtle size={20} />
+                  {slow.badge ? <span className="teach-audio-badge" aria-hidden="true" /> : null}
+                </button>
+              </>
+            )
+          })()}
+          <ShadowRead
+            text={card.german}
+            sourceDeckId={card.sourceDeckId}
+            audioName={card.audioName}
+            sessionKey={sessionKey}
+            capsule
+            label="跟读"
+          />
+          <button
+            type="button"
+            className="btn btn-gold"
+            aria-label="下一张"
+            title="下一张"
+            onPointerDown={() => { primeDeckAudio(); unlockMobileSpeech() }}
+            onClick={() => goToTeachCard(idxRef.current + 1 >= pool.length ? pool.length : idxRef.current + 1)}
+          >
+            <ArrowRight size={20} />
+          </button>
         </div>
       </div>
     )
