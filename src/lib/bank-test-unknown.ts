@@ -41,3 +41,69 @@ export function splitMatchWords(
   }
   return { clean, mismatched }
 }
+
+/** t180: persisted test-failed set (survives refresh; separate from 已学过). */
+export const BANK_TEST_FAILED_STORAGE_KEY = 'wortweg-bank-test-failed-v1'
+
+export function loadBankTestFailed(
+  storage: Pick<Storage, 'getItem'> = localStorage,
+): Set<BankLearnedKey> {
+  try {
+    const raw = storage.getItem(BANK_TEST_FAILED_STORAGE_KEY)
+    if (!raw) return new Set()
+    const parsed = JSON.parse(raw) as unknown
+    if (!Array.isArray(parsed)) return new Set()
+    return new Set(parsed.filter((k): k is string => typeof k === 'string' && k.includes('::')))
+  } catch {
+    return new Set()
+  }
+}
+
+function saveBankTestFailed(
+  keys: Iterable<BankLearnedKey>,
+  storage: Pick<Storage, 'setItem'>,
+): void {
+  const list = [...new Set(keys)]
+  storage.setItem(BANK_TEST_FAILED_STORAGE_KEY, JSON.stringify(list))
+}
+
+export function addBankTestFailed(
+  keys: BankLearnedKey | BankLearnedKey[],
+  storage: Pick<Storage, 'getItem' | 'setItem'> = localStorage,
+): Set<BankLearnedKey> {
+  const next = loadBankTestFailed(storage)
+  const add = Array.isArray(keys) ? keys : [keys]
+  for (const k of add) next.add(k)
+  saveBankTestFailed(next, storage)
+  return next
+}
+
+export function removeBankTestFailed(
+  keys: BankLearnedKey | BankLearnedKey[],
+  storage: Pick<Storage, 'getItem' | 'setItem'> = localStorage,
+): Set<BankLearnedKey> {
+  const next = loadBankTestFailed(storage)
+  const remove = Array.isArray(keys) ? keys : [keys]
+  for (const k of remove) next.delete(k)
+  saveBankTestFailed(next, storage)
+  return next
+}
+
+/** A correct test answer may mark 学过 only if the word is not in the persisted failed set. */
+export function canMarkLearnedFromTest(
+  key: BankLearnedKey,
+  failed: ReadonlySet<BankLearnedKey>,
+): boolean {
+  return !failed.has(key)
+}
+
+/** Learning passes completed → this batch gets a clean slate for the tests. */
+export function clearTestFailedForWords(
+  words: { key: BankLearnedKey }[],
+  storage: Pick<Storage, 'getItem' | 'setItem'> = localStorage,
+): Set<BankLearnedKey> {
+  return removeBankTestFailed(
+    words.map((w) => w.key),
+    storage,
+  )
+}

@@ -1,13 +1,13 @@
 /**
- * 背单词 · 先学后测流水线（COM-29）
+ * 背单词 · 先学后测流水线（COM-29 / COM-34 / t180）
  *
- * 1) 学习轮 1 · 有序（分类顺序）认识/不认识
- * 2) 学习轮 2 · 无序（同批打乱）
- * 3) 错词过滤再过 2 遍（filter1 / filter2）
- * 4) 过滤结果：学会 / 不会；仅学会的写入 wortweg-bank-learned-v1
- * 5) 然后才解锁连线/翻译/补词/默写测试
+ * 1) 正序（分类顺序）
+ * 2) 乱序（同批打乱）
+ * 3) 不会的单词 · 正序
+ * 4) 不会的单词 · 乱序
+ * 5) 轮番测试：补词 → 连线 → 翻译 → 默写，每个词都轮到
  *
- * Mark learned only after learn+filter clear as known (not when opening a category).
+ * 学习四轮结束不写「已学过」；只有轮番测试答对才写（t180）。
  */
 import type { BankCategory } from '../types'
 import { bankLearnedKey, type BankLearnedKey } from './bank-learned'
@@ -36,28 +36,25 @@ function toRef(categoryId: string, e: { german: string; zh: string; example?: st
   }
 }
 
-export type LearnPhase = 'learn1' | 'learn2' | 'filter1' | 'filter2' | 'summary' | 'test'
+export type LearnPhase = 'learn1' | 'learn2' | 'filter1' | 'filter2' | 'test'
 
 export type LearnPhaseChip =
-  | '学习 1/2 · 有序'
-  | '学习 2/2 · 无序'
-  | '错词复习 1/2'
-  | '错词复习 2/2'
-  | '过滤结果'
+  | '正序'
+  | '乱序'
+  | '不会的单词 · 正序'
+  | '不会的单词 · 乱序'
   | '测试'
 
 export function phaseChip(phase: LearnPhase): LearnPhaseChip {
   switch (phase) {
     case 'learn1':
-      return '学习 1/2 · 有序'
+      return '正序'
     case 'learn2':
-      return '学习 2/2 · 无序'
+      return '乱序'
     case 'filter1':
-      return '错词复习 1/2'
+      return '不会的单词 · 正序'
     case 'filter2':
-      return '错词复习 2/2'
-    case 'summary':
-      return '过滤结果'
+      return '不会的单词 · 乱序'
     case 'test':
       return '测试'
   }
@@ -89,6 +86,11 @@ export function orderedLearnQueue(words: BankWordRef[]): BankWordRef[] {
 
 /** Round 2: permutation of the same batch. */
 export function shuffledLearnQueue(words: BankWordRef[], rng: () => number = Math.random): BankWordRef[] {
+  return shuffleWith(words, rng)
+}
+
+/** Filter2 queue: still-weak words, shuffled (t180: 第二遍错词要打乱). */
+export function shuffledFilterQueue(words: BankWordRef[], rng: () => number = Math.random): BankWordRef[] {
   return shuffleWith(words, rng)
 }
 
@@ -156,9 +158,9 @@ export function partitionAfterFilters(
   return { known, unknown }
 }
 
-/** Tests must not run until learn + filter pipeline finished (summary reached). */
+/** Tests run right after the four learning passes (no blocking summary). */
 export function testsUnlocked(phase: LearnPhase): boolean {
-  return phase === 'summary' || phase === 'test'
+  return phase === 'test'
 }
 
 export function nextPhaseAfterLearnMarks(
@@ -167,110 +169,117 @@ export function nextPhaseAfterLearnMarks(
 ): LearnPhase {
   if (phase === 'learn1') return 'learn2'
   if (phase === 'learn2') {
-    return weakRemaining.length > 0 ? 'filter1' : 'summary'
+    return weakRemaining.length > 0 ? 'filter1' : 'test'
   }
   if (phase === 'filter1') {
-    return weakRemaining.length > 0 ? 'filter2' : 'summary'
+    return weakRemaining.length > 0 ? 'filter2' : 'test'
   }
-  return 'summary'
+  return 'test'
 }
 
-/** Build test drills for a word list (reuse bank-vocab-round builders via lazy import shape). */
+/** Build a 补词 step for every word (short words fall back to a letter-count blank). */
+function buildClozeStep(word: BankWordRef): BankRoundStep {
+  const ex = word.example
+  if (ex && ex.includes(word.german)) {
+    const display = ex.replace(word.german, '____')
+    if (display !== ex) {
+      return { kind: 'cloze', word, display, hint: word.zh, answer: word.german }
+    }
+  }
+  const g = word.german
+  return {
+    kind: 'cloze',
+    word,
+    display: `____（${g.length} 个字母）`,
+    hint: word.zh,
+    answer: g,
+  }
+}
+
+/** Match groups: each <= 8 and (when total >= 2) >= 2 words. */
+function planGroupSizes(n: number): number[] {
+  if (n < 2) return []
+  if (n <= 8) return [n]
+  const k = Math.ceil(n / 8)
+  const base = Math.floor(n / k)
+  const rem = n - base * k
+  const sizes: number[] = []
+  for (let i = 0; i < k; i++) sizes.push(i < rem ? base + 1 : base)
+  return sizes
+}
+
+/**
+ * Split the pool into 连线 groups covering every word exactly once.
+ * Same-zh words are spread across groups (MatchGame needs unique zh per group).
+ */
+function buildMatchGroups(words: BankWordRef[]): BankWordRef[][] {
+  const sizes = planGroupSizes(words.length)
+  if (sizes.length === 0) return []
+  const groups: BankWordRef[][] = sizes.map(() => [])
+  const sorted = [...words].sort((a, b) => a.zh.localeCompare(b.zh))
+  for (const w of sorted) {
+    let idx = groups.findIndex(
+      (g, i) => g.length < (sizes[i] ?? 0) && !g.some((x) => x.zh === w.zh),
+    )
+    if (idx === -1) {
+      idx = groups.findIndex((g, i) => g.length < (sizes[i] ?? 0))
+    }
+    if (idx === -1) {
+      groups.push([w])
+      sizes.push(1)
+    } else {
+      groups[idx]!.push(w)
+    }
+  }
+  return groups.filter((g) => g.length >= 2)
+}
+
+/**
+ * t180 轮番测试：每个词都轮到 补词 → 连线 → 翻译 → 默写。
+ * Steps are built in blocks: 补词 for all, 连线 groups for all,
+ * 翻译 for all, 默写 for all.
+ */
 export function buildTestStepsForWords(
   words: BankWordRef[],
   rng: () => number = Math.random,
 ): BankRoundStep[] {
-  // Local copy of rotating drills so learn module does not force buildBankRound pick.
   const steps: BankRoundStep[] = []
-  if (words.length >= 2) {
-    const matchWords = words.slice(0, Math.min(8, Math.max(4, words.length)))
-    const pairs = matchWords.map((w, i) => ({
+  // 1) 补词 for every word
+  for (const word of words) steps.push(buildClozeStep(word))
+  // 2) 连线 groups covering every word
+  for (const group of buildMatchGroups(words)) {
+    const pairs = group.map((w, i) => ({
       id: w.key || String(i),
       german: w.german,
       zh: w.zh,
     }))
-    const seenZh = new Set<string>()
-    const uniquePairs = pairs.filter((p) => {
-      if (seenZh.has(p.zh)) return false
-      seenZh.add(p.zh)
-      return true
-    })
-    if (uniquePairs.length >= 2) {
-      steps.push({
-        kind: 'match',
-        words: matchWords.filter((w) => uniquePairs.some((p) => p.german === w.german)),
-        pairs: uniquePairs,
-      })
-    }
+    steps.push({ kind: 'match', words: group, pairs })
   }
-
-  const kinds = ['translate-mc', 'dictation', 'cloze', 'translate-write'] as const
-  words.forEach((word, i) => {
-    const kind = kinds[i % kinds.length]
-    if (kind === 'translate-mc') {
-      const others = shuffleWith(
-        words.filter((w) => w.zh !== word.zh),
-        rng,
-      )
-      const opts = shuffleWith([word.zh, ...others.slice(0, 3).map((w) => w.zh)], rng)
-      steps.push({
-        kind: 'translate-mc',
-        word,
-        promptDe: word.german,
-        optionsZh: [...new Set(opts)].slice(0, 4),
-        answerZh: word.zh,
-      })
-    } else if (kind === 'translate-write') {
-      steps.push({
-        kind: 'translate-write',
-        word,
-        promptZh: word.zh,
-        answerDe: word.german,
-      })
-    } else if (kind === 'cloze') {
-      const ex = word.example
-      if (ex && ex.includes(word.german)) {
-        const display = ex.replace(word.german, '____')
-        if (display !== ex) {
-          steps.push({
-            kind: 'cloze',
-            word,
-            display,
-            hint: word.zh,
-            answer: word.german,
-          })
-          return
-        }
-      }
-      const g = word.german
-      if (g.length >= 3) {
-        const display = g.slice(0, 1) + '_'.repeat(Math.max(1, g.length - 2)) + g.slice(-1)
-        steps.push({
-          kind: 'cloze',
-          word,
-          display: `${display}（${g.length} 个字母）`,
-          hint: word.zh,
-          answer: g,
-        })
-      } else {
-        steps.push({
-          kind: 'dictation',
-          word,
-          promptZh: word.zh,
-          answerDe: word.german,
-          speakText: word.german,
-        })
-      }
-    } else {
-      steps.push({
-        kind: 'dictation',
-        word,
-        promptZh: word.zh,
-        answerDe: word.german,
-        speakText: word.german,
-      })
-    }
-  })
+  // 3) 翻译 · 选中文 for every word (distractors from the pool)
+  for (const word of words) {
+    const others = shuffleWith(
+      words.filter((w) => w.key !== word.key && w.zh !== word.zh),
+      rng,
+    )
+    const opts = shuffleWith([word.zh, ...others.slice(0, 3).map((w) => w.zh)], rng)
+    steps.push({
+      kind: 'translate-mc',
+      word,
+      promptDe: word.german,
+      optionsZh: [...new Set(opts)].slice(0, 4),
+      answerZh: word.zh,
+    })
+  }
+  // 4) 默写 for every word
+  for (const word of words) {
+    steps.push({
+      kind: 'dictation',
+      word,
+      promptZh: word.zh,
+      answerDe: word.german,
+      speakText: word.german,
+    })
+  }
   return steps
 }
 

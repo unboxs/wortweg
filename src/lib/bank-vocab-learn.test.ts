@@ -6,7 +6,9 @@ import {
   nextPhaseAfterLearnMarks,
   orderedLearnQueue,
   partitionAfterFilters,
+  phaseChip,
   pickLearnBatch,
+  shuffledFilterQueue,
   shuffledLearnQueue,
   startLearnSession,
   testsUnlocked,
@@ -68,22 +70,35 @@ describe('bank-vocab-learn COM-29', () => {
     expect(merged.get(keys[1])).toBe(false)
   })
 
-  it('tests not available until learn+filter done', () => {
+  it('tests unlock only in test phase (no summary gate)', () => {
     expect(testsUnlocked('learn1')).toBe(false)
     expect(testsUnlocked('learn2')).toBe(false)
     expect(testsUnlocked('filter1')).toBe(false)
     expect(testsUnlocked('filter2')).toBe(false)
-    expect(testsUnlocked('summary')).toBe(true)
     expect(testsUnlocked('test')).toBe(true)
   })
 
-  it('skips filter when no weak words after learn2', () => {
-    expect(nextPhaseAfterLearnMarks('learn2', [])).toBe('summary')
+  it('phase chips use 正序/乱序 labels', () => {
+    expect(phaseChip('learn1')).toBe('正序')
+    expect(phaseChip('learn2')).toBe('乱序')
+    expect(phaseChip('filter1')).toBe('不会的单词 · 正序')
+    expect(phaseChip('filter2')).toBe('不会的单词 · 乱序')
+    expect(phaseChip('test')).toBe('测试')
+  })
+
+  it('skips filter when no weak words after learn2 → test', () => {
+    expect(nextPhaseAfterLearnMarks('learn2', [])).toBe('test')
     expect(nextPhaseAfterLearnMarks('learn2', [{ key: 'x', categoryId: 'd', german: 'a', zh: 'b' }])).toBe(
       'filter1',
     )
-    expect(nextPhaseAfterLearnMarks('filter1', [])).toBe('summary')
-    expect(nextPhaseAfterLearnMarks('filter2', [])).toBe('summary')
+    expect(nextPhaseAfterLearnMarks('filter1', [])).toBe('test')
+    expect(nextPhaseAfterLearnMarks('filter2', [])).toBe('test')
+  })
+
+  it('shuffledFilterQueue returns a permutation of the same words', () => {
+    const { words } = pickLearnBatch(cat, new Set(), 5)
+    const shuffled = shuffledFilterQueue(words, rng)
+    expect(shuffled.map((w) => w.key).sort()).toEqual(words.map((w) => w.key).sort())
   })
 
   it('partitionAfterFilters separates 学会 vs 不会', () => {
@@ -108,10 +123,20 @@ describe('bank-vocab-learn COM-29', () => {
     expect(unknown.map((w) => w.german)).toEqual(['Wort3'])
   })
 
-  it('buildTestStepsForWords creates mixed drills', () => {
+  it('buildTestStepsForWords covers 补词/连线/翻译/默写 for every word', () => {
     const { words } = pickLearnBatch(cat, new Set(), 6)
     const steps = buildTestStepsForWords(words, rng)
-    expect(steps.some((s) => s.kind === 'match')).toBe(true)
-    expect(steps.some((s) => s.kind === 'translate-mc' || s.kind === 'dictation')).toBe(true)
+    const cloze = steps.filter((s) => s.kind === 'cloze')
+    const match = steps.filter((s) => s.kind === 'match')
+    const mc = steps.filter((s) => s.kind === 'translate-mc')
+    const dict = steps.filter((s) => s.kind === 'dictation')
+    expect(cloze).toHaveLength(6)
+    expect(mc).toHaveLength(6)
+    expect(dict).toHaveLength(6)
+    expect(match.length).toBeGreaterThan(0)
+    const matchedKeys = new Set(
+      match.flatMap((s) => (s.kind === 'match' ? s.words.map((w) => w.key) : [])),
+    )
+    for (const w of words) expect(matchedKeys.has(w.key)).toBe(true)
   })
 })

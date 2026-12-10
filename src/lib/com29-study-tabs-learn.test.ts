@@ -28,13 +28,15 @@ describe('COM-29 study tabs + learn-before-test', () => {
     expect(css).toContain('white-space: nowrap')
   })
 
-  it('BankVocabPanel gates tests behind learn+filter summary', () => {
+  it('BankVocabPanel goes learn → rotating tests without summary gate', () => {
     const panel = readFileSync(join(root, 'src/components/BankVocabPanel.tsx'), 'utf8')
     expect(panel).toContain("view === 'learn'")
-    expect(panel).toContain("view === 'summary'")
-    expect(panel).toContain('beginTests')
-    expect(panel).toContain('用学会的词开始测试')
+    expect(panel).toContain('beginTestsAfterLearning')
+    expect(panel).not.toContain("view === 'summary'")
+    expect(panel).not.toContain('用学会的词开始测试')
+    expect(panel).toContain('正序、乱序学一轮')
     expect(testsUnlocked('learn1')).toBe(false)
+    expect(testsUnlocked('test')).toBe(true)
   })
 
   it('startLearnSession ordered then shuffled on real BANK a1', () => {

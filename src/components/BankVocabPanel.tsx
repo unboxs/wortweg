@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { BookA, Check, Library, PlusCircle, Volume2, X } from 'lucide-react'
+import { Modal } from './ui'
 import { useWordBank } from '../hooks/useWordBank'
 import type { BankCategory } from '../types'
 import BankCategoryGroups from './BankCategoryGroups'
@@ -13,17 +14,20 @@ import {
   countLearnedInCategory,
   loadBankLearned,
   markBankLearned,
+  saveBankLearned,
   unmarkBankLearned,
   type BankLearnedKey,
 } from '../lib/bank-learned'
 import {
-  keysLearnedFromStep,
   type BankMatchStep,
   type BankRoundStep,
   type BankWordRef,
 } from '../lib/bank-vocab-round'
 import {
+  addBankTestFailed,
+  clearTestFailedForWords,
   keysToMarkLearnedOnCorrect,
+  loadBankTestFailed,
   splitMatchWords,
 } from '../lib/bank-test-unknown'
 import {
@@ -32,6 +36,7 @@ import {
   nextPhaseAfterLearnMarks,
   partitionAfterFilters,
   phaseChip,
+  shuffledFilterQueue,
   startLearnSession,
   weakQueueFromMarks,
   type LearnPhase,
@@ -45,11 +50,11 @@ import {
   typedAnswerMatches,
 } from '../lib/drill-shortcuts'
 
-type View = 'home' | 'learn' | 'summary' | 'test' | 'learned'
+type View = 'home' | 'learn' | 'test' | 'learned'
 
 /**
- * 学习模式 · 背单词：先学 2 轮（有序→无序）→ 错词再过 2 遍 → 过滤学会/不会 → 再进连线等测试。
- * 学过标记仅在学会词通过过滤后写入（测试答对可再巩固）。
+ * 学习模式 · 背单词：正序 → 乱序 → 不会的正序 → 不会的乱序 → 轮番测试（补词/连线/翻译/默写）。
+ * 四轮学习结束不写「已学过」；只有测试答对才写入。测试不会会从已学过删除，并持久化失败记录。
  */
 export default function BankVocabPanel() {
   const nav = useNavigate()
@@ -63,7 +68,6 @@ export default function BankVocabPanel() {
 
   // Session batch
   const [sessionWords, setSessionWords] = useState<BankWordRef[]>([])
-  const [reviewMode, setReviewMode] = useState(false)
   const [categoryName, setCategoryName] = useState('')
   const [phase, setPhase] = useState<LearnPhase>('learn1')
   const [queue, setQueue] = useState<BankWordRef[]>([])
@@ -83,9 +87,10 @@ export default function BankVocabPanel() {
   const [roundNewLearned, setRoundNewLearned] = useState<BankLearnedKey[]>([])
   const [finished, setFinished] = useState(false)
   const [pickedLearned, setPickedLearned] = useState<Set<BankLearnedKey>>(() => new Set())
+  const [confirmClearLearned, setConfirmClearLearned] = useState(false)
 
-  /** COM-34: keys that failed in the current test round. Reset only by startSession. */
-  const testFailedRef = useRef<Set<BankLearnedKey>>(new Set())
+  /** COM-34 / t180: test-failed keys, hydrated from localStorage so refresh cannot write them back as 学过. */
+  const testFailedRef = useRef<Set<BankLearnedKey>>(loadBankTestFailed())
 
   const refreshLearned = () => setLearned(loadBankLearned())
 
@@ -109,7 +114,6 @@ export default function BankVocabPanel() {
     if (!next) return
     setSelectedCat(cat)
     setSessionWords(next.words)
-    setReviewMode(next.reviewMode)
     setCategoryName(next.categoryName)
     setLearn2QueueCache(next.learn2Queue)
     resetSessionFlags()
@@ -164,8 +168,8 @@ export default function BankVocabPanel() {
       const merged = mergeLearnMarks(nextLearn1, nextLearn2, sessionWords.map((w) => w.key))
       const weak = weakQueueFromMarks(sessionWords, merged)
       const next = nextPhaseAfterLearnMarks('learn2', weak)
-      if (next === 'summary') {
-        finalizePartition(merged, new Map(), new Map())
+      if (next === 'test') {
+        beginTestsAfterLearning(merged, new Map(), new Map())
         return
       }
       setPhase('filter1')
@@ -179,23 +183,28 @@ export default function BankVocabPanel() {
       const originallyWeak = sessionWords.filter((w) => merged.get(w.key) !== true)
       const stillWeak = weakQueueFromMarks(originallyWeak, nextF1)
       const next = nextPhaseAfterLearnMarks('filter1', stillWeak)
-      if (next === 'summary') {
-        finalizePartition(merged, nextF1, new Map())
+      if (next === 'test') {
+        beginTestsAfterLearning(merged, nextF1, new Map())
         return
       }
       setPhase('filter2')
-      setQueue(stillWeak)
+      setQueue(shuffledFilterQueue(stillWeak))
       setCardIdx(0)
       return
     }
 
     if (phase === 'filter2') {
       const merged = mergeLearnMarks(nextLearn1, nextLearn2, sessionWords.map((w) => w.key))
-      finalizePartition(merged, nextF1, nextF2)
+      beginTestsAfterLearning(merged, nextF1, nextF2)
     }
   }
 
-  const finalizePartition = (
+  /**
+   * t180: after the four learning passes, go straight into rotating tests for the
+   * whole session batch. Do NOT write 学过 here. Clear persisted test-failed for
+   * this batch so a fresh learning cycle can earn 学过 again in the upcoming tests.
+   */
+  const beginTestsAfterLearning = (
     learnMarks: Map<BankLearnedKey, boolean>,
     f1: Map<BankLearnedKey, boolean>,
     f2: Map<BankLearnedKey, boolean>,
@@ -203,35 +212,16 @@ export default function BankVocabPanel() {
     const { known, unknown } = partitionAfterFilters(sessionWords, learnMarks, f1, f2)
     setKnownWords(known)
     setUnknownWords(unknown)
-    setPhase('summary')
-    setView('summary')
-    // Persist 学过 only for words that cleared as known
-    // COM-34: words judged 学会 by the learning/filter flow are no longer test-failed
-    for (const w of known) testFailedRef.current.delete(w.key)
-    if (known.length) {
-      const before = loadBankLearned()
-      const keys = known.map((w) => w.key)
-      const fresh = keys.filter((k) => !before.has(k))
-      const next = markBankLearned(keys)
-      setLearned(next)
-      if (fresh.length) setRoundNewLearned(fresh)
-    }
-  }
-
-  const beginTests = (preferKnown: boolean) => {
-    const pool = preferKnown
-      ? knownWords.length > 0
-        ? knownWords
-        : unknownWords
-      : unknownWords.length > 0
-        ? unknownWords
-        : knownWords
+    const cleared = clearTestFailedForWords(sessionWords)
+    testFailedRef.current = cleared
+    const pool = sessionWords
     if (pool.length === 0) return
     const steps = buildTestStepsForWords(pool)
     if (steps.length === 0) return
     setTestSteps(steps)
     setStepIdx(0)
     setRoundCorrect(0)
+    setRoundNewLearned([])
     setFinished(false)
     setPhase('test')
     setView('test')
@@ -256,7 +246,10 @@ export default function BankVocabPanel() {
     setRoundCorrect((n) => n + 1)
     const { clean, mismatched } = splitMatchWords(step, mismatchedGermans)
     for (const w of mismatched) testFailedRef.current.add(w.key)
-    if (mismatched.length) unmarkBankLearned(mismatched.map((w) => w.key))
+    if (mismatched.length) {
+      addBankTestFailed(mismatched.map((w) => w.key))
+      unmarkBankLearned(mismatched.map((w) => w.key))
+    }
     const cleanKeys = clean.map((w) => w.key).filter((k) => !testFailedRef.current.has(k))
     const before = loadBankLearned()
     const fresh = cleanKeys.filter((k) => !before.has(k))
@@ -282,6 +275,7 @@ export default function BankVocabPanel() {
   const recordTestUnknownBatch = (words: BankWordRef[]) => {
     if (words.length === 0) return
     for (const w of words) testFailedRef.current.add(w.key)
+    addBankTestFailed(words.map((w) => w.key))
     const next = unmarkBankLearned(words.map((w) => w.key))
     setLearned(next)
     const keys = new Set(words.map((w) => w.key))
@@ -304,8 +298,7 @@ export default function BankVocabPanel() {
   }
 
   /**
-   * 测试里点「这个不会，记录」：本轮 学会 → 不会；不标学过。
-   * 退出测试回到「过滤结果」时，还不会列表会包含它。
+   * 测试里点「这个不会，记录」：本轮 学会 → 不会；不标学过，并写入持久化失败集。
    */
   const recordTestDontKnow = (step: BankRoundStep) => {
     if (step.kind === 'match') return
@@ -385,7 +378,11 @@ export default function BankVocabPanel() {
               >
                 全选
               </button>
-              <button type="button" className="btn btn-ghost flex-1" onClick={() => setPickedLearned(new Set())}>
+              <button
+                type="button"
+                className="btn btn-ghost flex-1"
+                onClick={() => setConfirmClearLearned(true)}
+              >
                 清空
               </button>
             </div>
@@ -435,6 +432,36 @@ export default function BankVocabPanel() {
             </button>
           </>
         )}
+        <Modal
+          open={confirmClearLearned}
+          title="清空已学过的单词？"
+          onClose={() => setConfirmClearLearned(false)}
+          footer={
+            <>
+              <button
+                type="button"
+                className="btn btn-ghost h-9"
+                onClick={() => setConfirmClearLearned(false)}
+              >
+                取消
+              </button>
+              <button
+                type="button"
+                className="btn btn-danger h-9"
+                onClick={() => {
+                  saveBankLearned([])
+                  setLearned(new Set())
+                  setPickedLearned(new Set())
+                  setConfirmClearLearned(false)
+                }}
+              >
+                确认清空
+              </button>
+            </>
+          }
+        >
+          只会清掉背单词里的「已学过」记录，不会删除 Headlist、课程进度或其他学习数据。
+        </Modal>
       </div>
     )
   }
@@ -468,74 +495,6 @@ export default function BankVocabPanel() {
           onKnown={() => markAndAdvance(true)}
           onUnknown={() => markAndAdvance(false)}
         />
-      </div>
-    )
-  }
-
-  if (view === 'summary') {
-    return (
-      <div className="mx-auto flex w-full max-w-lg flex-col items-center px-4 pb-10 pt-6 text-center">
-        <div className="card w-full space-y-4 p-6">
-          <Library className="mx-auto text-duo" size={28} />
-          <h2 className="text-xl font-extrabold">过滤结果</h2>
-          <p className="text-sm text-zinc-500">
-            学会了 {knownWords.length} 个 · 还不会 {unknownWords.length} 个
-            {reviewMode ? '（本轮含复习）' : ''}
-          </p>
-          {knownWords.length > 0 ? (
-            <p className="text-left text-sm text-zinc-600 dark:text-zinc-300">
-              <span className="font-semibold text-[#58cc02]">学会：</span>
-              {knownWords.map((w) => w.german).join('、')}
-            </p>
-          ) : null}
-          {unknownWords.length > 0 ? (
-            <p className="text-left text-sm text-zinc-600 dark:text-zinc-300">
-              <span className="font-semibold text-amber-600">还不会：</span>
-              {unknownWords.map((w) => w.german).join('、')}
-            </p>
-          ) : null}
-          <div className="space-y-2 pt-2">
-            {knownWords.length > 0 ? (
-              <button type="button" className="btn btn-gold w-full min-h-12" onClick={() => beginTests(true)}>
-                用学会的词开始测试
-              </button>
-            ) : null}
-            {unknownWords.length > 0 ? (
-              <button type="button" className="btn btn-ghost w-full min-h-12" onClick={() => beginTests(false)}>
-                先测还不会的
-              </button>
-            ) : null}
-            {selectedCat ? (
-              <button
-                type="button"
-                className="btn btn-ghost w-full min-h-12"
-                onClick={() => startSession(selectedCat)}
-              >
-                对不会的再学一轮
-              </button>
-            ) : null}
-            <button
-              type="button"
-              className="btn btn-ghost w-full min-h-12"
-              onClick={() => {
-                setView('learned')
-                refreshLearned()
-              }}
-            >
-              查看已学
-            </button>
-            <button
-              type="button"
-              className="btn btn-ghost w-full"
-              onClick={() => {
-                setView('home')
-                setSessionWords([])
-              }}
-            >
-              换分类
-            </button>
-          </div>
-        </div>
       </div>
     )
   }
@@ -595,8 +554,9 @@ export default function BankVocabPanel() {
             type="button"
             className="btn btn-ghost h-9"
             onClick={() => {
-              setView('summary')
-              setPhase('summary')
+              setView('home')
+              setSessionWords([])
+              setFinished(false)
             }}
           >
             <X size={15} /> 退出测试
@@ -605,6 +565,11 @@ export default function BankVocabPanel() {
             {phaseChip('test')} · {stepIdx + 1}/{testSteps.length} · {categoryName}
           </span>
         </div>
+        {unknownWords.length > 0 ? (
+          <p className="mb-3 text-sm text-amber-700 dark:text-amber-300">
+            本轮学习后还不会：{unknownWords.map((w) => w.german).join('、')}
+          </p>
+        ) : null}
         <BankRoundStepView
           step={step}
           play={play}
@@ -644,7 +609,7 @@ export default function BankVocabPanel() {
           <div>
             <h2 className="text-lg font-extrabold tracking-tight">背单词</h2>
             <p className="mt-1 text-sm leading-relaxed text-zinc-500">
-              先学两轮（有序再无序），错词再过两遍，过滤学会与不会后，才解锁连线、翻译、补词、默写。学会的会标成学过，也能挑进 Headlist。
+              正序、乱序学一轮，不会的再正序、乱序，然后补词、连线、翻译、默写轮番练。测试答对才标成学过；测试不会会从已学过拿掉。也能挑进 Headlist。
             </p>
           </div>
         </div>

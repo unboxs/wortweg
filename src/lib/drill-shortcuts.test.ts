@@ -50,7 +50,7 @@ describe('COM-30 live match + shortcuts', () => {
     expect(panel).toContain('recordTestDontKnow')
     // pipeline still present
     expect(panel).toContain('startLearnSession')
-    expect(panel).toContain('过滤结果')
+    expect(panel).toContain('正序、乱序学一轮')
   })
 
   it('CoursePlayer typed write/cloze live-match and no 提交', () => {

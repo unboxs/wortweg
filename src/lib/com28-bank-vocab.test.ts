@@ -41,7 +41,7 @@ describe('COM-28 背单词 tab + bank round', () => {
     expect(panel).toContain('startLearnSession')
     expect(panel).toContain('认识')
     expect(panel).toContain('不认识')
-    expect(panel).toContain('过滤结果')
+    expect(panel).toContain('正序、乱序学一轮')
   })
 
   it('builds a 10-word mixed round from real BANK a1', () => {
