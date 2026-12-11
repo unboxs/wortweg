@@ -23,6 +23,47 @@ export const BANK_PATH_COMPOUND_FALSE_POSITIVES: readonly string[] = [
 const ARTICLE_RE = /^(?:der|die|das|ein|eine)\s+/i
 const CONNECTORS = ['', 's', 'es', 'n', 'en', 'e', 'er'] as const
 
+/**
+ * Minimum length of any compound part. Prevents loose splits such as
+ * "das Wasser" -> was + er or "der Eingang" -> ei + gang.
+ */
+export const BANK_PATH_MIN_PART_LENGTH = 3
+
+/**
+ * Pronouns and articles must never be treated as compound parts (e.g. "er" in
+ * Kritiker/Ordner, "ei"/"ein" in Einkommen/Einreise, "sie" in Eisenbahn).
+ */
+export const BANK_PATH_BLOCKED_PARTS: readonly string[] = [
+  'ich',
+  'du',
+  'er',
+  'sie',
+  'es',
+  'wir',
+  'ihr',
+  'mich',
+  'dich',
+  'ihn',
+  'uns',
+  'euch',
+  'mir',
+  'dir',
+  'ihm',
+  'ihnen',
+  'der',
+  'die',
+  'das',
+  'ein',
+  'eine',
+  'den',
+  'dem',
+  'des',
+]
+
+const BLOCKED_PARTS = new Set<string>(BANK_PATH_BLOCKED_PARTS)
+
+
+
 export function stripBankArticle(german: string): string {
   return german.trim().replace(ARTICLE_RE, '')
 }
@@ -34,6 +75,11 @@ export function normalizeBankHead(german: string): string {
 export interface BankPathWord extends BankWordRef {
   /** 0-based position in the final ordered unique word list */
   orderIndex: number
+  /**
+   * All bankLearnedKey values (across categories) whose normalized head equals
+   * this word's head, including the kept first-occurrence key.
+   */
+  aliasKeys?: string[]
 }
 
 export interface BankPathChapter {
@@ -43,16 +89,23 @@ export interface BankPathChapter {
 }
 
 function stemOf(lemma: string): string | null {
+  // Only infinitives on -en are reduced (wohnen -> wohn, waschen -> wasch).
+  // A bare trailing -n is NOT stripped, otherwise "denn" would yield the part
+  // "den" and "werden" would split as wer + den.
   if (lemma.length >= 4 && lemma.endsWith('en')) return lemma.slice(0, -2)
-  if (lemma.length >= 3 && lemma.endsWith('n')) return lemma.slice(0, -1)
   return null
 }
 
+function isBlockedPart(part: string): boolean {
+  return BLOCKED_PARTS.has(part)
+}
+
 function isBankPart(part: string, lemmaSet: Set<string>): boolean {
+  if (part.length < BANK_PATH_MIN_PART_LENGTH) return false
+  if (isBlockedPart(part)) return false
   if (lemmaSet.has(part)) return true
-  // Stem rule: a part may match a bank infinitive with trailing -en/-n removed
-  // (wohnen -> wohn, waschen -> wasch). Short parts only count as exact lemmas.
-  if (part.length < 3) return false
+  // Stem rule: a part may match a bank infinitive with trailing -en removed
+  // (wohnen -> wohn, waschen -> wasch).
   for (const lemma of lemmaSet) {
     const stem = stemOf(lemma)
     if (stem !== null && stem === part) return true
@@ -85,14 +138,18 @@ function searchParts(
 
 /**
  * Try to split a single-token head into 2+ parts, each of which is a bank
- * lemma (or the stem of a bank infinitive). Fugenlaute (s/es/n/en/e/er) are
- * allowed between parts. Returns null when no valid split exists.
+ * lemma (or the stem of a bank infinitive). Every part is at least
+ * {@link BANK_PATH_MIN_PART_LENGTH} letters and no part is a pronoun or
+ * article. Fugenlaute (s/es/n/en/e/er) are allowed between parts. Returns
+ * null when no valid split exists.
  */
 export function findCompoundParts(
   head: string,
   lemmaSet: Set<string>,
 ): string[] | null {
-  if (head.length < 4 || head.includes(' ')) return null
+ if (head.length < BANK_PATH_MIN_PART_LENGTH * 2 || head.includes(' ')) {
+   return null
+ }
   const parts = searchParts(head, true, lemmaSet)
   return parts && parts.length >= 2 ? parts : null
 }
@@ -142,16 +199,25 @@ export function bankPathTopoSort(
 export function buildBankPathOrder(categories: BankCategory[]): BankPathWord[] {
   // Dedup: walk categories then entries, unique by normalized head, keep first.
   const base: BankWordRef[] = []
+ const aliasMap = new Map<string, string[]>()
   const seen = new Set<string>()
   for (const category of categories) {
     for (const entry of category.entries) {
       const german = entry.german
       if (!german || !entry.zh) continue
       const head = normalizeBankHead(german)
-      if (!head || seen.has(head)) continue
+      if (!head) continue
+      const key = bankLearnedKey(category.id, german)
+      const aliases = aliasMap.get(head)
+      if (aliases) {
+        if (!aliases.includes(key)) aliases.push(key)
+      } else {
+        aliasMap.set(head, [key])
+      }
+      if (seen.has(head)) continue
       seen.add(head)
       base.push({
-        key: bankLearnedKey(category.id, german),
+        key,
         categoryId: category.id,
         german,
         zh: entry.zh,
@@ -167,7 +233,8 @@ export function buildBankPathOrder(categories: BankCategory[]): BankPathWord[] {
   function resolveLemmaIndex(part: string): number | undefined {
     const direct = lemmaIndex.get(part)
     if (direct !== undefined) return direct
-    if (part.length < 3) return undefined
+   if (part.length < BANK_PATH_MIN_PART_LENGTH) return undefined
+   if (isBlockedPart(part)) return undefined
     for (const [lemma, index] of lemmaIndex) {
       const stem = stemOf(lemma)
       if (stem !== null && stem === part) return index
@@ -182,9 +249,13 @@ export function buildBankPathOrder(categories: BankCategory[]): BankPathWord[] {
     let parts: string[] | null = null
     if (headNorm.includes(' ')) {
       parts = headNorm
+       // Phrase tokens: ignore pronouns/articles and tokens shorter than 3.
         .split(/\s+/)
         .map((token) => normalizeBankHead(token).replace(/[^\p{L}\p{M}]/gu, ''))
-        .filter((token) => token.length > 0)
+       .filter(
+         (token) =>
+           token.length >= BANK_PATH_MIN_PART_LENGTH && !isBlockedPart(token),
+       )
     } else {
       parts = findCompoundParts(headNorm, lemmaSet)
     }
@@ -197,7 +268,13 @@ export function buildBankPathOrder(categories: BankCategory[]): BankPathWord[] {
   })
 
   const topo = bankPathTopoSort(base.length, deps)
-  return topo.map((baseIdx, orderIndex) => ({ ...base[baseIdx], orderIndex }))
+  return topo.map((baseIdx, orderIndex) => ({
+    ...base[baseIdx],
+    orderIndex,
+    aliasKeys: aliasMap.get(normalizeBankHead(base[baseIdx].german)) ?? [
+      base[baseIdx].key,
+    ],
+  }))
 }
 
 export function buildBankPathChapters(

@@ -30,6 +30,34 @@ function defaultStorage(): Storage | undefined {
   return undefined
 }
 
+// ---------- alias helpers ----------
+
+/**
+ * All learned-storage keys that refer to this path word: the canonical key plus
+ * every alias key. Missing / empty `aliasKeys` is treated as `[key]`.
+ */
+export function bankPathWordKeys(word: BankPathWord): string[] {
+  const aliases = word.aliasKeys && word.aliasKeys.length > 0 ? word.aliasKeys : []
+  return Array.from(new Set([word.key, ...aliases]))
+}
+
+/**
+ * Given any key (canonical or alias) of a path word, return every key that
+ * refers to the same word. Falls back to `[key]` when the word is unknown.
+ */
+export function expandBankPathLearnedKeys(
+  key: BankLearnedKey,
+  chapters: BankPathChapter[],
+): string[] {
+  for (const ch of chapters) {
+    for (const w of ch.newWords) {
+      const keys = bankPathWordKeys(w)
+      if (keys.includes(key)) return keys
+    }
+  }
+  return [key]
+}
+
 // ---------- day math (local calendar days) ----------
 
 function parseDay(day: string): Date {
@@ -95,21 +123,36 @@ export function markPathWordLearned(
   key: BankLearnedKey,
   today: string,
   storage?: WriteStorage,
+  aliasKeys?: readonly string[],
 ): BankPathReviewState {
   const state = loadBankPathReview(storage as ReadStorage | undefined)
   state.learnedDay[key] = today
-  delete state.immediateRetry?.[key]
+  // Clear retry / assignment on the canonical key and every alias so a stale
+  // alias flag cannot keep resurfacing the word.
+  for (const k of [key, ...(aliasKeys ?? [])]) {
+    delete state.immediateRetry?.[k]
+    delete state.assignedChapter?.[k]
+  }
   if (state.immediateRetry && Object.keys(state.immediateRetry).length === 0) delete state.immediateRetry
-  delete state.assignedChapter?.[key]
   if (state.assignedChapter && Object.keys(state.assignedChapter).length === 0) delete state.assignedChapter
   saveBankPathReview(state, storage)
   return state
 }
 
-export function markPathWordFailed(key: BankLearnedKey, storage?: WriteStorage): BankPathReviewState {
+/**
+ * Clears cooling for the word on its canonical key and (when known) every alias
+ * key, then flags an immediate retry on the canonical key.
+ */
+export function markPathWordFailed(
+  key: BankLearnedKey,
+  storage?: WriteStorage,
+  aliasKeys?: readonly string[],
+): BankPathReviewState {
   const state = loadBankPathReview(storage as ReadStorage | undefined)
-  delete state.learnedDay[key]
-  delete state.assignedChapter?.[key]
+  for (const k of [key, ...(aliasKeys ?? [])]) {
+    delete state.learnedDay[k]
+    delete state.assignedChapter?.[k]
+  }
   if (!state.immediateRetry) state.immediateRetry = {}
   state.immediateRetry[key] = true
   saveBankPathReview(state, storage)
@@ -176,10 +219,48 @@ export interface BankPathChapterPlan {
 
 interface Candidate {
   word: BankPathWord
+  /** canonical key, used for assignment bookkeeping */
   key: string
+  /** canonical + alias keys that refer to this word */
+  allKeys: string[]
   originalChapter: number
   dueDay: string
   immediate: boolean
+}
+
+/** canonical learnedDay wins; otherwise earliest learnedDay among aliases. */
+function resolveLearnedDay(
+  state: BankPathReviewState,
+  allKeys: string[],
+): string | undefined {
+  const canonical = allKeys[0]
+  const direct = state.learnedDay[canonical]
+  if (direct) return direct
+  let earliest: string | undefined
+  for (let i = 1; i < allKeys.length; i++) {
+    const d = state.learnedDay[allKeys[i]]
+    if (d && (earliest === undefined || d < earliest)) earliest = d
+  }
+  return earliest
+}
+
+function resolveImmediate(state: BankPathReviewState, allKeys: string[]): boolean {
+  for (const k of allKeys) {
+    if (state.immediateRetry?.[k] === true) return true
+  }
+  return false
+}
+
+/** assignedChapter may live on the canonical key or an alias; prefer canonical. */
+function resolveAssigned(state: BankPathReviewState, allKeys: string[]): number | undefined {
+  const canonical = allKeys[0]
+  const direct = state.assignedChapter?.[canonical]
+  if (direct !== undefined) return direct
+  for (let i = 1; i < allKeys.length; i++) {
+    const a = state.assignedChapter?.[allKeys[i]]
+    if (a !== undefined) return a
+  }
+  return undefined
 }
 
 export function planBankPathChapters(input: {
@@ -206,17 +287,29 @@ export function planBankPathChapters(input: {
 
   const candidates: Candidate[] = []
   for (const [key, entry] of wordByKey) {
-    const immediate = state.immediateRetry?.[key] === true
-    const learnedDay = state.learnedDay[key]
+    const word = entry.word
+    const allKeys = bankPathWordKeys(word)
+    const immediate = resolveImmediate(state, allKeys)
+    let learnedDay = resolveLearnedDay(state, allKeys)
     if (immediate) {
       // Immediate retries ignore cooling; learnedDay should already be cleared.
       if (learnedDay) continue
     } else {
-      if (!learned.has(key) || !learnedDay || !isReviewDue(learnedDay, today)) continue
+      // Learned under the canonical key or any alias key counts as learned.
+      const isLearned = allKeys.some((k) => learned.has(k))
+      if (!isLearned) continue
+      if (!learnedDay) {
+        // Learned only via an alias (or canonical) with no recorded day: start
+        // cooling from migratedAt so it is not inserted on the migration day.
+        if (state.migratedAt) learnedDay = state.migratedAt
+        else continue
+      }
+      if (!isReviewDue(learnedDay, today)) continue
     }
     candidates.push({
-      word: entry.word,
+      word,
       key,
+      allKeys,
       originalChapter: entry.chapter,
       dueDay: learnedDay ? reviewDueDay(learnedDay) : today,
       immediate,
@@ -243,7 +336,7 @@ export function planBankPathChapters(input: {
   }
 
   for (const cand of candidates) {
-    const prev = state.assignedChapter?.[cand.key]
+    const prev = resolveAssigned(state, cand.allKeys)
     if (prev !== undefined && !completedChapters.has(prev) && prev > cand.originalChapter) {
       // Keep prior assignment if still valid and has room, else reassign.
       if (reviewCount(prev) < BANK_PATH_CHAPTER_REVIEW_CAP) {

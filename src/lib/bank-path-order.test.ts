@@ -4,6 +4,8 @@ import { bankLearnedKey } from './bank-learned'
 import {
   BANK_PATH_CHAPTER_NEW_SIZE,
   BANK_PATH_COMPOUND_FALSE_POSITIVES,
+  BANK_PATH_BLOCKED_PARTS,
+  BANK_PATH_MIN_PART_LENGTH,
   bankPathFromCategories,
   bankPathTopoSort,
   buildBankPathChapters,
@@ -218,4 +220,115 @@ describe('bank-path-order', () => {
     expect(heads(categories)).toEqual(['apfel'])
     expect(stripBankArticle('eine Banane')).toBe('Banane')
   })
+
+ it('does not split das Wasser into was + er', () => {
+   const categories = [
+     cat('a', [
+       { german: 'das Wasser', zh: '水' },
+       { german: 'was', zh: '什么' },
+       { german: 'er', zh: '他' },
+     ]),
+   ]
+   expect(heads(categories)).toEqual(['wasser', 'was', 'er'])
+ })
+
+ it('does not split werden into wer + den (denn stem)', () => {
+   const categories = [
+     cat('a', [
+       { german: 'werden', zh: '成为' },
+       { german: 'wer', zh: '谁' },
+       { german: 'denn', zh: '因为' },
+       { german: 'den', zh: '定冠词' },
+     ]),
+   ]
+   const order = heads(categories)
+   expect(order.indexOf('werden')).toBe(0)
+   expect(findCompoundParts('werden', new Set(['wer', 'denn', 'den']))).toBeNull()
+ })
+
+ it('does not split einfach, Messer or Eingang with short parts', () => {
+   const lemmaSet = new Set(['das Ei', 'die Fach', 'die Mess', 'der Gang'])
+   expect(findCompoundParts('einfach', lemmaSet)).toBeNull()
+   expect(findCompoundParts('messer', lemmaSet)).toBeNull()
+   expect(findCompoundParts('eingang', lemmaSet)).toBeNull()
+ })
+
+ it('does not use pronouns or articles as compound parts', () => {
+   const lemmaSet = new Set([
+     'er',
+     'ei',
+     'ein',
+     'sie',
+     'es',
+     'der',
+     'die',
+     'das',
+     'ich',
+     'du',
+     'es',
+   ])
+   for (const head of [
+     'kritiker',
+     'ordner',
+     'forscher',
+     'raucher',
+     'einkaufen',
+     'einkommen',
+     'einreise',
+     'einsehen',
+     'eisenbahn',
+   ]) {
+     const parts = findCompoundParts(head, lemmaSet)
+     if (parts) {
+       for (const part of parts) {
+         expect(part.length).toBeGreaterThanOrEqual(3)
+         expect(BANK_PATH_BLOCKED_PARTS).not.toContain(part)
+       }
+     }
+   }
+   expect(findCompoundParts('kritiker', lemmaSet)).toBeNull()
+   expect(findCompoundParts('einkommen', lemmaSet)).toBeNull()
+ })
+
+ it('enforces a minimum part length of 3', () => {
+   expect(BANK_PATH_MIN_PART_LENGTH).toBe(3)
+   const lemmaSet = new Set(['ei', 'er', 'es', 'um'])
+   expect(findCompoundParts('eier', lemmaSet)).toBeNull()
+   expect(findCompoundParts('esel', lemmaSet)).toBeNull()
+ })
+
+ it('records aliasKeys for duplicate heads across categories', () => {
+   const categories = [
+     cat('a', [{ german: 'der Ball', zh: '球' }]),
+     cat('b', [{ german: 'die BALL', zh: '球2' }]),
+     cat('c', [{ german: 'Ball', zh: '球3' }]),
+     cat('d', [{ german: 'der Ball', zh: '球4' }]),
+   ]
+   const ordered = buildBankPathOrder(categories)
+   expect(ordered).toHaveLength(1)
+   expect(ordered[0].key).toBe(bankLearnedKey('a', 'der Ball'))
+   expect(ordered[0].aliasKeys).toEqual([
+     bankLearnedKey('a', 'der Ball'),
+     bankLearnedKey('b', 'die BALL'),
+     bankLearnedKey('c', 'Ball'),
+      bankLearnedKey('d', 'der Ball'),
+   ])
+ })
+
+ it('records aliasKeys for a single word', () => {
+   const categories = [cat('a', [{ german: 'der Apfel', zh: '苹果' }])]
+   const ordered = buildBankPathOrder(categories)
+   expect(ordered[0].aliasKeys).toEqual([bankLearnedKey('a', 'der Apfel')])
+ })
+
+ it('ignores pronoun and short tokens in phrases', () => {
+   const categories = [
+     cat('a', [
+       { german: 'Ich habe ein Buch', zh: '我有一本书' },
+       { german: 'das Buch', zh: '书' },
+     ]),
+   ]
+   const order = heads(categories)
+   expect(order.indexOf('buch')).toBeLessThan(order.indexOf('ich habe ein buch'))
+ })
 })

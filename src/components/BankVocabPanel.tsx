@@ -9,6 +9,7 @@ import {
   clearBankPathReview,
   currentChapterNumber,
   ensureReviewMigration,
+  expandBankPathLearnedKeys,
   loadBankPathReview,
   loadCompletedChapters,
   markChapterCompleted,
@@ -282,7 +283,10 @@ export default function BankVocabPanel() {
       const before = loadBankLearned()
       const fresh = keys.filter((k) => !before.has(k))
       const next = markBankLearned(keys)
-      for (const k of keys) markPathWordLearned(k, dayKey())
+      for (const k of keys) {
+        // COM-40: 同一德语词可能以别名分类键被记为学过，标记时带上全部别名键。
+        markPathWordLearned(k, dayKey(), undefined, expandBankPathLearnedKeys(k, chapters))
+      }
       setLearned(next)
       if (fresh.length) setRoundNewLearned((prev) => [...new Set([...prev, ...fresh])])
     }
@@ -296,15 +300,20 @@ export default function BankVocabPanel() {
     for (const w of mismatched) testFailedRef.current.add(w.key)
     if (mismatched.length) {
       addBankTestFailed(mismatched.map((w) => w.key))
-      unmarkBankLearned(mismatched.map((w) => w.key))
-      for (const w of mismatched) markPathWordFailed(w.key)
+      // COM-40: 连错要连别名键一起从已学过移除，并清掉别名的冷静期。
+      unmarkBankLearned(mismatched.flatMap((w) => expandBankPathLearnedKeys(w.key, chapters)))
+      for (const w of mismatched) {
+        markPathWordFailed(w.key, undefined, expandBankPathLearnedKeys(w.key, chapters))
+      }
     }
     const cleanKeys = clean.map((w) => w.key).filter((k) => !testFailedRef.current.has(k))
     const before = loadBankLearned()
     const fresh = cleanKeys.filter((k) => !before.has(k))
     if (cleanKeys.length) {
       markBankLearned(cleanKeys)
-      for (const k of cleanKeys) markPathWordLearned(k, dayKey())
+      for (const k of cleanKeys) {
+        markPathWordLearned(k, dayKey(), undefined, expandBankPathLearnedKeys(k, chapters))
+      }
     }
     setLearned(loadBankLearned())
     const mismatchedKeys = new Set(mismatched.map((w) => w.key))
@@ -328,8 +337,12 @@ export default function BankVocabPanel() {
     if (words.length === 0) return
     for (const w of words) testFailedRef.current.add(w.key)
     addBankTestFailed(words.map((w) => w.key))
-    const next = unmarkBankLearned(words.map((w) => w.key))
-    for (const w of words) markPathWordFailed(w.key)
+    // COM-40: 别名键下学过的同一词也要从已学过移除，并清掉别名的冷静期，
+    // 否则 learnedDay 残留会跳过立即重试。
+    const next = unmarkBankLearned(words.flatMap((w) => expandBankPathLearnedKeys(w.key, chapters)))
+    for (const w of words) {
+      markPathWordFailed(w.key, undefined, expandBankPathLearnedKeys(w.key, chapters))
+    }
     setLearned(next)
     const keys = new Set(words.map((w) => w.key))
     setKnownWords((prev) => prev.filter((k) => !keys.has(k.key)))

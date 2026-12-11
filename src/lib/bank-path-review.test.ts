@@ -17,6 +17,8 @@ import {
   currentChapterNumber,
   planBankPathChapters,
   sessionWordsForChapter,
+  bankPathWordKeys,
+  expandBankPathLearnedKeys,
   type BankPathReviewState,
 } from './bank-path-review'
 
@@ -268,5 +270,193 @@ describe('bank-path-review', () => {
     expect(set.has(2)).toBe(true)
     expect(loadCompletedChapters(storage).has(2)).toBe(true)
     expect(loadCompletedChapters(storage).has(1)).toBe(false)
+  })
+})
+
+describe('bank-path-review alias keys', () => {
+  beforeEach(() => {
+    storage = new MemoryStorage()
+  })
+
+  const aliasChapters = (): BankPathChapter[] => [
+    {
+      chapter: 1,
+      newWords: [{ ...makeWord('bitte', 0), aliasKeys: ['jcalpha::die Bitte'] }],
+    },
+    { chapter: 2, newWords: [makeWord('aber', 1)] },
+    { chapter: 3, newWords: [makeWord('noch', 2)] },
+  ]
+
+  it('bankPathWordKeys treats missing/empty aliasKeys as [key]', () => {
+    expect(bankPathWordKeys(makeWord('jetzt', 0))).toEqual(['jetzt'])
+    expect(bankPathWordKeys({ ...makeWord('jetzt', 0), aliasKeys: [] })).toEqual(['jetzt'])
+    expect(bankPathWordKeys({ ...makeWord('bitte', 0), aliasKeys: ['a1::Bitte'] })).toEqual([
+      'bitte',
+      'a1::Bitte',
+    ])
+  })
+
+  it('expandBankPathLearnedKeys returns canonical + aliases for a matching key', () => {
+    const chapters = aliasChapters()
+    expect(expandBankPathLearnedKeys('jcalpha::die Bitte', chapters)).toEqual([
+      'bitte',
+      'jcalpha::die Bitte',
+    ])
+    expect(expandBankPathLearnedKeys('bitte', chapters)).toEqual([
+      'bitte',
+      'jcalpha::die Bitte',
+    ])
+    // Unknown key falls back to itself.
+    expect(expandBankPathLearnedKeys('nope', chapters)).toEqual(['nope'])
+  })
+
+  it('learned only under alias key counts as learned', () => {
+    const chapters = aliasChapters()
+    const learned = new Set(['jcalpha::die Bitte'])
+    const review: BankPathReviewState = {
+      learnedDay: { 'jcalpha::die Bitte': '2026-11-01' },
+    }
+    // Not due yet.
+    const early = planBankPathChapters({
+      chapters,
+      learned,
+      review,
+      today: '2026-11-10',
+      completedChapters: new Set(),
+    })
+    expect(early.plans.flatMap((p) => p.reviewWords.map((w) => w.key))).not.toContain('bitte')
+
+    // Due on learnedDay + 13.
+    const due = planBankPathChapters({
+      chapters,
+      learned,
+      review,
+      today: '2026-11-14',
+      completedChapters: new Set(),
+    })
+    const ch2 = due.plans.find((p) => p.chapter === 2)!
+    expect(ch2.reviewWords.map((w) => w.key)).toContain('bitte')
+    expect(due.review.assignedChapter?.['bitte']).toBe(2)
+  })
+
+  it('alias-only learned word cools from migratedAt, not inserted on migration day, inserted day 14', () => {
+    const chapters = aliasChapters()
+    // migratedAt already exists from a previous release; no learnedDay anywhere.
+    const review: BankPathReviewState = {
+      learnedDay: {},
+      migratedAt: '2026-12-01',
+    }
+    const learned = new Set(['jcalpha::die Bitte'])
+
+    // Migration day: must NOT be inserted.
+    const day1 = planBankPathChapters({
+      chapters,
+      learned,
+      review,
+      today: '2026-12-01',
+      completedChapters: new Set(),
+    })
+    expect(day1.plans.flatMap((p) => p.reviewWords)).toHaveLength(0)
+
+    // Day 13: still cooling.
+    const day13 = planBankPathChapters({
+      chapters,
+      learned,
+      review,
+      today: '2026-12-13',
+      completedChapters: new Set(),
+    })
+    expect(day13.plans.flatMap((p) => p.reviewWords.map((w) => w.key))).not.toContain('bitte')
+
+    // Day 14: inserted into a later chapter.
+    const day14 = planBankPathChapters({
+      chapters,
+      learned,
+      review,
+      today: '2026-12-14',
+      completedChapters: new Set(),
+    })
+    const ch2 = day14.plans.find((p) => p.chapter === 2)!
+    expect(ch2.reviewWords.map((w) => w.key)).toContain('bitte')
+  })
+
+  it('failure clears alias cooling so it does not look learned again', () => {
+    const chapters = aliasChapters()
+    // Learned via alias, still cooling (not due on 12-02).
+    saveBankPathReview(
+      { learnedDay: { 'jcalpha::die Bitte': '2026-12-01' } },
+      storage,
+    )
+    const review = markPathWordFailed('bitte', storage, ['jcalpha::die Bitte'])
+    expect(review.learnedDay['bitte']).toBeUndefined()
+    expect(review.learnedDay['jcalpha::die Bitte']).toBeUndefined()
+    expect(review.immediateRetry?.['bitte']).toBe(true)
+
+    // Even though `learned` still contains the alias key, the word must resurface
+    // immediately (immediate retry) rather than staying hidden by alias cooling.
+    const { plans } = planBankPathChapters({
+      chapters,
+      learned: new Set(['jcalpha::die Bitte']),
+      review,
+      today: '2026-12-02',
+      completedChapters: new Set(),
+    })
+    const ch2 = plans.find((p) => p.chapter === 2)!
+    expect(ch2.reviewWords.map((w) => w.key)).toContain('bitte')
+  })
+
+  it('markPathWordLearned clears alias retry and assignment', () => {
+    saveBankPathReview(
+      {
+        learnedDay: {},
+        immediateRetry: { 'jcalpha::die Bitte': true },
+        assignedChapter: { 'jcalpha::die Bitte': 2 },
+      },
+      storage,
+    )
+    const review = markPathWordLearned('bitte', '2026-12-05', storage, ['jcalpha::die Bitte'])
+    expect(review.learnedDay['bitte']).toBe('2026-12-05')
+    expect(review.immediateRetry?.['jcalpha::die Bitte']).toBeUndefined()
+    expect(review.assignedChapter?.['jcalpha::die Bitte']).toBeUndefined()
+    expect(review.immediateRetry).toBeUndefined()
+    expect(review.assignedChapter).toBeUndefined()
+  })
+
+  it('immediateRetry set on an alias triggers immediate resurfacing', () => {
+    const chapters = aliasChapters()
+    const review: BankPathReviewState = {
+      learnedDay: {},
+      immediateRetry: { 'jcalpha::die Bitte': true },
+    }
+    const { plans } = planBankPathChapters({
+      chapters,
+      learned: new Set(['jcalpha::die Bitte']),
+      review,
+      today: '2026-12-02',
+      completedChapters: new Set(),
+    })
+    const ch2 = plans.find((p) => p.chapter === 2)!
+    expect(ch2.reviewWords.map((w) => w.key)).toContain('bitte')
+  })
+
+  it('assignedChapter stored on an alias is honoured and not duplicated', () => {
+    const chapters = aliasChapters()
+    const review: BankPathReviewState = {
+      learnedDay: { 'jcalpha::die Bitte': '2026-11-01' },
+      assignedChapter: { 'jcalpha::die Bitte': 3 },
+    }
+    const { plans } = planBankPathChapters({
+      chapters,
+      learned: new Set(['jcalpha::die Bitte']),
+      review,
+      today: '2026-12-01',
+      completedChapters: new Set(),
+    })
+    const ch2 = plans.find((p) => p.chapter === 2)!
+    const ch3 = plans.find((p) => p.chapter === 3)!
+    expect(ch2.reviewWords.map((w) => w.key)).not.toContain('bitte')
+    expect(ch3.reviewWords.map((w) => w.key)).toContain('bitte')
+    const all = plans.flatMap((p) => p.reviewWords.map((w) => w.key))
+    expect(new Set(all).size).toBe(all.length)
   })
 })
