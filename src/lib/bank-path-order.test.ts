@@ -6,6 +6,7 @@ import {
   BANK_PATH_COMPOUND_FALSE_POSITIVES,
   BANK_PATH_BLOCKED_PARTS,
   BANK_PATH_MIN_PART_LENGTH,
+  BANK_PATH_PREFIX_LIKE_PARTS,
   bankPathFromCategories,
   bankPathTopoSort,
   buildBankPathChapters,
@@ -313,6 +314,96 @@ describe('bank-path-order', () => {
      bankLearnedKey('c', 'Ball'),
       bankLearnedKey('d', 'der Ball'),
    ])
+ })
+
+ it('rejects stem-only or prefix-like splits that do not derive meaning', () => {
+   const lemmaSet = new Set([
+    'bei',
+    'spiel',
+    'denken',
+    'mal',
+    'dia',
+    'gramm',
+    'sehen',
+    'sucht',
+    'geben',
+    'rauchen',
+    'mit',
+    'tag',
+  ])
+  expect(findCompoundParts('beispiel', lemmaSet)).toBeNull()
+  expect(findCompoundParts('denkmal', lemmaSet)).toBeNull()
+  expect(findCompoundParts('diagramm', lemmaSet)).toBeNull()
+  expect(findCompoundParts('sehnsucht', lemmaSet)).toBeNull()
+  expect(findCompoundParts('gebrauchen', lemmaSet)).toBeNull()
+  expect(findCompoundParts('mittag', lemmaSet)).toBeNull()
+  expect(BANK_PATH_PREFIX_LIKE_PARTS).toContain('dia')
+  expect(BANK_PATH_BLOCKED_PARTS).toContain('bei')
+  expect(BANK_PATH_BLOCKED_PARTS).toContain('mit')
+ })
+
+ it('does not delay Beispiel, Denkmal, Diagramm, Sehnsucht, gebrauchen or Mittag', () => {
+   const categories = [
+     cat('a', [
+       { german: 'das Beispiel', zh: '例子' },
+       { german: 'das Denkmal', zh: '纪念碑' },
+       { german: 'das Diagramm', zh: '图表' },
+       { german: 'die Sehnsucht', zh: '渴望' },
+       { german: 'gebrauchen', zh: '使用' },
+       { german: 'der Mittag', zh: '中午' },
+       { german: 'bei', zh: '在…旁' },
+       { german: 'das Spiel', zh: '游戏' },
+       { german: 'denken', zh: '想' },
+       { german: 'das Mal', zh: '次' },
+       { german: 'das Dia', zh: '幻灯片' },
+       { german: 'das Gramm', zh: '克' },
+       { german: 'sehen', zh: '看见' },
+       { german: 'die Sucht', zh: '瘾' },
+       { german: 'geben', zh: '给' },
+       { german: 'rauchen', zh: '抽烟' },
+       { german: 'mit', zh: '和' },
+       { german: 'der Tag', zh: '天' },
+     ]),
+   ]
+   const order = heads(categories)
+   expect(order.indexOf('beispiel')).toBe(0)
+   expect(order.indexOf('denkmal')).toBe(1)
+   expect(order.indexOf('diagramm')).toBe(2)
+   expect(order.indexOf('sehnsucht')).toBe(3)
+   expect(order.indexOf('gebrauchen')).toBe(4)
+   expect(order.indexOf('mittag')).toBe(5)
+ })
+
+ it('still accepts real noun compounds after tightening', () => {
+   const lemmaSet = new Set([
+     'eis',
+     'kaffee',
+     'kind',
+     'garten',
+     'wohnen',
+     'zimmer',
+     'kühl',
+     'schrank',
+     'waschen',
+     'maschine',
+     'bahn',
+     'hof',
+   ])
+   expect(findCompoundParts('eiskaffee', lemmaSet)).toEqual(['eis', 'kaffee'])
+   expect(findCompoundParts('kindergarten', lemmaSet)).toEqual([
+     'kind',
+     'garten',
+   ])
+   expect(findCompoundParts('wohnzimmer', lemmaSet)).toEqual(['wohn', 'zimmer'])
+   expect(findCompoundParts('kühlschrank', lemmaSet)).toEqual([
+     'kühl',
+     'schrank',
+   ])
+   expect(findCompoundParts('waschmaschine', lemmaSet)).toEqual([
+     'wasch',
+     'maschine',
+   ])
+   expect(findCompoundParts('bahnhof', lemmaSet)).toEqual(['bahn', 'hof'])
  })
 
  it('records aliasKeys for a single word', () => {

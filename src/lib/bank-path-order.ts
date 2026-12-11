@@ -58,9 +58,48 @@ export const BANK_PATH_BLOCKED_PARTS: readonly string[] = [
   'den',
   'dem',
   'des',
+  // Prepositions and other function words must never be compound parts
+  // (e.g. "bei" in Beispiel, "mit" in Mittag, "nach" in Nachbar).
+  'bei',
+  'mit',
+  'von',
+  'vom',
+  'zum',
+  'zur',
+  'vor',
+  'nach',
+  'für',
+  'über',
+  'unter',
+  'ohne',
+  'gegen',
+  'seit',
+  'ab',
 ]
 
-const BLOCKED_PARTS = new Set<string>(BANK_PATH_BLOCKED_PARTS)
+/**
+ * Greek/Latin prefix-like elements that may coincide with bank lemmas
+ * (e.g. "dia" in Diagramm) but do not help derive the compound's meaning.
+ */
+export const BANK_PATH_PREFIX_LIKE_PARTS: readonly string[] = [
+  'dia',
+  'geo',
+  'auto',
+  'foto',
+  'tele',
+  'anti',
+  'bio',
+  'mono',
+  'poly',
+  'para',
+  'peri',
+  'mega',
+]
+
+const BLOCKED_PARTS = new Set<string>([
+  ...BANK_PATH_BLOCKED_PARTS,
+  ...BANK_PATH_PREFIX_LIKE_PARTS,
+])
 
 
 
@@ -92,7 +131,9 @@ function stemOf(lemma: string): string | null {
   // Only infinitives on -en are reduced (wohnen -> wohn, waschen -> wasch).
   // A bare trailing -n is NOT stripped, otherwise "denn" would yield the part
   // "den" and "werden" would split as wer + den.
-  if (lemma.length >= 4 && lemma.endsWith('en')) return lemma.slice(0, -2)
+  // Stems shorter than 4 letters (sehen -> seh, geben -> geb) are rejected:
+  // they only produce false splits such as Sehnsucht and gebrauchen.
+  if (lemma.length >= 6 && lemma.endsWith('en')) return lemma.slice(0, -2)
   return null
 }
 
@@ -151,7 +192,15 @@ export function findCompoundParts(
    return null
  }
   const parts = searchParts(head, true, lemmaSet)
-  return parts && parts.length >= 2 ? parts : null
+  if (!parts || parts.length < 2) return null
+  // Conservative stem rule: when any part is only the stem of an infinitive
+  // (wohnen -> wohn, waschen -> wasch), every part must be at least 4
+  // letters. This keeps Wohnzimmer and Waschmaschine while rejecting splits
+  // like Denkmal (denk + mal) whose short tail does not help derive the
+  // meaning.
+  const hasStemPart = parts.some((part) => !lemmaSet.has(part))
+  if (hasStemPart && parts.some((part) => part.length < 4)) return null
+  return parts
 }
 
 /**
