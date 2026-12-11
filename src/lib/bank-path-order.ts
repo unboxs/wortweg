@@ -18,6 +18,37 @@ export const BANK_PATH_COMPOUND_FALSE_POSITIVES: readonly string[] = [
   'freitag',
   'sonntag',
   'vielleicht',
+  // Letter-coincidence splits that must never delay a word:
+  // einsteigen is ein + steigen, not einst + eigen.
+  'einsteigen',
+  // der Reisende is the participle of reisen, not Reis + Ende.
+  'reisende',
+  // nachteilig is Nachteil + -ig, not Nacht + eilig.
+  'nachteilig',
+  // romantisch is a loanword, not Roman + Tisch.
+  'romantisch',
+  // Zeitspanne is Zeit + Spanne (Spanne is not a bank lemma; zeit + panne
+  // is a pure letter coincidence).
+  'zeitspanne',
+  // Darsteller is dar + stellen (verb), not dar + Teller.
+  'darsteller',
+  // Auslandseinsatz is Ausland + Einsatz, not ausland + sein + satz.
+  'auslandseinsatz',
+  // Wanderweg is wandern + Weg, not Wand + Weg.
+  'wanderweg',
+  // Führerschein is Führer + Schein; the detected split führ + erschein
+  // (stem of erscheinen) is a letter coincidence.
+  'führerschein',
+  // Wartehalle/Warteschlange/Wartezeit derive from warten, not der Wart.
+  'wartehalle',
+  'warteschlange',
+  'wartezeit',
+  // Ratenzahlung is Rate + Zahlung, not raten (to guess) + Zahlung.
+  'ratenzahlung',
+  // vorhersagen is vor + sagen/her+sagen, not vorher + sagen.
+  'vorhersagen',
+  // "Windrat" (bank typo for Windrad) must not split as Wind + Rat.
+  'windrat',
 ]
 
 const ARTICLE_RE = /^(?:der|die|das|ein|eine)\s+/i
@@ -75,6 +106,13 @@ export const BANK_PATH_BLOCKED_PARTS: readonly string[] = [
   'gegen',
   'seit',
   'ab',
+  // Suffixes that coincide with bank lemmas must never be compound parts:
+  // -bar (dankbar, scheinbar vs. bar = cash), -haft (dauerhaft, ernsthaft
+  // vs. Haft = custody), -weise (normalerweise, sichtweise vs. weise =
+  // wise). These are derivational suffixes, not compounds.
+  'bar',
+  'haft',
+  'weise',
 ]
 
 /**

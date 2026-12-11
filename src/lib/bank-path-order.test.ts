@@ -406,6 +406,116 @@ describe('bank-path-order', () => {
    expect(findCompoundParts('bahnhof', lemmaSet)).toEqual(['bahn', 'hof'])
  })
 
+ it('does not delay letter-coincidence splits (einsteigen, reisende, nachteilig, romantisch)', () => {
+   const categories = [
+     cat('a', [
+       { german: 'einsteigen', zh: '上车' },
+       { german: 'der Reisende', zh: '旅行者' },
+       { german: 'nachteilig', zh: '不利的' },
+       { german: 'romantisch', zh: '浪漫的' },
+       { german: 'einst', zh: '昔日' },
+       { german: 'eigen', zh: '自己的' },
+       { german: 'der Reis', zh: '米' },
+       { german: 'das Ende', zh: '结束' },
+       { german: 'die Nacht', zh: '夜晚' },
+       { german: 'eilig', zh: '急迫的' },
+       { german: 'der Roman', zh: '小说' },
+       { german: 'der Tisch', zh: '桌子' },
+     ]),
+   ]
+   const order = heads(categories)
+   expect(order.indexOf('einsteigen')).toBe(0)
+   expect(order.indexOf('reisende')).toBe(1)
+   expect(order.indexOf('nachteilig')).toBe(2)
+   expect(order.indexOf('romantisch')).toBe(3)
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('einsteigen')
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('reisende')
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('nachteilig')
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('romantisch')
+ })
+
+ it('does not delay zeitspanne, darsteller, auslandseinsatz or wanderweg', () => {
+   const categories = [
+     cat('a', [
+       { german: 'die Zeitspanne', zh: '时间段' },
+       { german: 'der Darsteller', zh: '演员' },
+       { german: 'der Auslandseinsatz', zh: '海外服役' },
+       { german: 'der Wanderweg', zh: '徒步道' },
+       { german: 'die Zeit', zh: '时间' },
+       { german: 'die Panne', zh: '故障' },
+       { german: 'dar', zh: '代副词成分' },
+       { german: 'der Teller', zh: '盘子' },
+       { german: 'das Ausland', zh: '外国' },
+       { german: 'sein', zh: '他的' },
+       { german: 'der Satz', zh: '句子' },
+       { german: 'die Wand', zh: '墙' },
+       { german: 'der Weg', zh: '路' },
+     ]),
+   ]
+   const order = heads(categories)
+   expect(order.indexOf('zeitspanne')).toBe(0)
+   expect(order.indexOf('darsteller')).toBe(1)
+   expect(order.indexOf('auslandseinsatz')).toBe(2)
+   expect(order.indexOf('wanderweg')).toBe(3)
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('zeitspanne')
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('darsteller')
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('auslandseinsatz')
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('wanderweg')
+ })
+
+ it('rejects -bar/-haft/-weise suffix coincidences', () => {
+   const lemmaSet = new Set([
+     'schein',
+     'bar',
+     'dank',
+     'dauer',
+     'haft',
+     'ernst',
+     'normal',
+     'weise',
+     'mangel',
+     'vorteil',
+   ])
+   expect(findCompoundParts('scheinbar', lemmaSet)).toBeNull()
+   expect(findCompoundParts('dankbar', lemmaSet)).toBeNull()
+   expect(findCompoundParts('dauerhaft', lemmaSet)).toBeNull()
+   expect(findCompoundParts('ernsthaft', lemmaSet)).toBeNull()
+   expect(findCompoundParts('mangelhaft', lemmaSet)).toBeNull()
+   expect(findCompoundParts('vorteilhaft', lemmaSet)).toBeNull()
+   expect(findCompoundParts('normalerweise', lemmaSet)).toBeNull()
+   expect(BANK_PATH_BLOCKED_PARTS).toContain('bar')
+   expect(BANK_PATH_BLOCKED_PARTS).toContain('haft')
+   expect(BANK_PATH_BLOCKED_PARTS).toContain('weise')
+ })
+
+ it('still places Briefkasten, Sonnenbrille, Handschuh and Schreibtisch after their parts', () => {
+   const categories = [
+     cat('a', [
+       { german: 'der Briefkasten', zh: '信箱' },
+       { german: 'die Sonnenbrille', zh: '太阳镜' },
+       { german: 'der Handschuh', zh: '手套' },
+       { german: 'der Schreibtisch', zh: '办公桌' },
+       { german: 'der Brief', zh: '信' },
+       { german: 'der Kasten', zh: '箱' },
+       { german: 'die Sonne', zh: '太阳' },
+       { german: 'die Brille', zh: '眼镜' },
+       { german: 'die Hand', zh: '手' },
+       { german: 'der Schuh', zh: '鞋' },
+       { german: 'schreiben', zh: '写' },
+       { german: 'der Tisch', zh: '桌子' },
+     ]),
+   ]
+   const order = heads(categories)
+   expect(order.indexOf('brief')).toBeLessThan(order.indexOf('briefkasten'))
+   expect(order.indexOf('kasten')).toBeLessThan(order.indexOf('briefkasten'))
+   expect(order.indexOf('sonne')).toBeLessThan(order.indexOf('sonnenbrille'))
+   expect(order.indexOf('brille')).toBeLessThan(order.indexOf('sonnenbrille'))
+   expect(order.indexOf('hand')).toBeLessThan(order.indexOf('handschuh'))
+   expect(order.indexOf('schuh')).toBeLessThan(order.indexOf('handschuh'))
+   expect(order.indexOf('schreiben')).toBeLessThan(order.indexOf('schreibtisch'))
+   expect(order.indexOf('tisch')).toBeLessThan(order.indexOf('schreibtisch'))
+ })
+
  it('records aliasKeys for a single word', () => {
    const categories = [cat('a', [{ german: 'der Apfel', zh: '苹果' }])]
    const ordered = buildBankPathOrder(categories)
