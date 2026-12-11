@@ -1,0 +1,295 @@
+import { type BankPathWord, type BankPathChapter } from './bank-path-order'
+import type { BankLearnedKey } from './bank-learned'
+
+export const BANK_PATH_REVIEW_STORAGE_KEY = 'wortweg-bank-path-review-v1'
+export const BANK_PATH_COMPLETED_STORAGE_KEY = 'wortweg-bank-path-completed-v1'
+export const BANK_PATH_REVIEW_COOLING_DAYS = 14
+export const BANK_PATH_CHAPTER_REVIEW_CAP = 20
+
+export interface BankPathReviewState {
+  /** key -> YYYY-MM-DD when marked learned / last successful full review */
+  learnedDay: Record<string, string>
+  /** first open day after feature; used to migrate old learned keys */
+  migratedAt?: string
+  /** key -> chapter number currently assigned for insertion (due or immediate fail retry) */
+  assignedChapter?: Record<string, number>
+  /** keys that must reappear in a later chapter without waiting 14 days */
+  immediateRetry?: Record<string, true>
+}
+
+type ReadStorage = Pick<Storage, 'getItem'>
+type WriteStorage = Pick<Storage, 'setItem'>
+type FullStorage = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>
+
+function defaultStorage(): Storage | undefined {
+  try {
+    if (typeof globalThis.localStorage !== 'undefined') return globalThis.localStorage
+  } catch {
+    /* ignore */
+  }
+  return undefined
+}
+
+// ---------- day math (local calendar days) ----------
+
+function parseDay(day: string): Date {
+  const [y, m, d] = day.split('-').map((n) => Number.parseInt(n, 10))
+  return new Date(y, (m ?? 1) - 1, d ?? 1)
+}
+
+function toDayKey(d: Date): string {
+  const y = d.getFullYear()
+  const m = String(d.getMonth() + 1).padStart(2, '0')
+  const dd = String(d.getDate()).padStart(2, '0')
+  return `${y}-${m}-${dd}`
+}
+
+export function addCalendarDays(day: string, deltaDays: number): string {
+  const d = parseDay(day)
+  d.setDate(d.getDate() + deltaDays)
+  return toDayKey(d)
+}
+
+/** Learned day = day 1; due on day 14 => learnedDay + 13 calendar days. */
+export function reviewDueDay(learnedDay: string): string {
+  return addCalendarDays(learnedDay, BANK_PATH_REVIEW_COOLING_DAYS - 1)
+}
+
+export function isReviewDue(learnedDay: string, today: string): boolean {
+  return today >= reviewDueDay(learnedDay)
+}
+
+// ---------- persistence ----------
+
+export function loadBankPathReview(storage?: ReadStorage): BankPathReviewState {
+  const s = storage ?? defaultStorage()
+  const raw = s?.getItem(BANK_PATH_REVIEW_STORAGE_KEY)
+  if (!raw) return { learnedDay: {} }
+  try {
+    const parsed = JSON.parse(raw) as BankPathReviewState
+    return {
+      learnedDay: parsed.learnedDay ?? {},
+      migratedAt: parsed.migratedAt,
+      assignedChapter: parsed.assignedChapter,
+      immediateRetry: parsed.immediateRetry,
+    }
+  } catch {
+    return { learnedDay: {} }
+  }
+}
+
+export function saveBankPathReview(state: BankPathReviewState, storage?: WriteStorage): void {
+  const s = storage ?? defaultStorage()
+  s?.setItem(BANK_PATH_REVIEW_STORAGE_KEY, JSON.stringify(state))
+}
+
+export function clearBankPathReview(storage?: FullStorage): void {
+  const s = storage ?? defaultStorage()
+  s?.removeItem(BANK_PATH_REVIEW_STORAGE_KEY)
+  s?.removeItem(BANK_PATH_COMPLETED_STORAGE_KEY)
+}
+
+// ---------- core API ----------
+
+export function markPathWordLearned(
+  key: BankLearnedKey,
+  today: string,
+  storage?: WriteStorage,
+): BankPathReviewState {
+  const state = loadBankPathReview(storage as ReadStorage | undefined)
+  state.learnedDay[key] = today
+  delete state.immediateRetry?.[key]
+  if (state.immediateRetry && Object.keys(state.immediateRetry).length === 0) delete state.immediateRetry
+  delete state.assignedChapter?.[key]
+  if (state.assignedChapter && Object.keys(state.assignedChapter).length === 0) delete state.assignedChapter
+  saveBankPathReview(state, storage)
+  return state
+}
+
+export function markPathWordFailed(key: BankLearnedKey, storage?: WriteStorage): BankPathReviewState {
+  const state = loadBankPathReview(storage as ReadStorage | undefined)
+  delete state.learnedDay[key]
+  delete state.assignedChapter?.[key]
+  if (!state.immediateRetry) state.immediateRetry = {}
+  state.immediateRetry[key] = true
+  saveBankPathReview(state, storage)
+  return state
+}
+
+export function ensureReviewMigration(
+  learnedKeys: Iterable<BankLearnedKey>,
+  today: string,
+  storage?: WriteStorage,
+): BankPathReviewState {
+  const state = loadBankPathReview(storage as ReadStorage | undefined)
+  if (!state.migratedAt) {
+    state.migratedAt = today
+    for (const key of learnedKeys) {
+      if (!(key in state.learnedDay)) state.learnedDay[key] = today
+    }
+    saveBankPathReview(state, storage)
+  }
+  return state
+}
+
+export function loadCompletedChapters(storage?: ReadStorage): Set<number> {
+  const s = storage ?? defaultStorage()
+  const raw = s?.getItem(BANK_PATH_COMPLETED_STORAGE_KEY)
+  const out = new Set<number>()
+  if (!raw) return out
+  try {
+    const arr = JSON.parse(raw) as number[]
+    for (const n of arr) out.add(n)
+  } catch {
+    /* ignore */
+  }
+  return out
+}
+
+export function saveCompletedChapters(chapters: Iterable<number>, storage?: WriteStorage): void {
+  const s = storage ?? defaultStorage()
+  const arr = Array.from(new Set(chapters)).sort((a, b) => a - b)
+  s?.setItem(BANK_PATH_COMPLETED_STORAGE_KEY, JSON.stringify(arr))
+}
+
+export function markChapterCompleted(chapter: number, storage?: WriteStorage): Set<number> {
+  const set = loadCompletedChapters(storage as ReadStorage | undefined)
+  set.add(chapter)
+  saveCompletedChapters(set, storage)
+  return set
+}
+
+/** Lowest chapter in 1..total not completed; if all complete, returns totalChapters. */
+export function currentChapterNumber(totalChapters: number, completed: ReadonlySet<number>): number {
+  for (let c = 1; c <= totalChapters; c++) {
+    if (!completed.has(c)) return c
+  }
+  return totalChapters
+}
+
+export interface BankPathChapterPlan {
+  chapter: number
+  newWords: BankPathWord[]
+  reviewWords: Array<BankPathWord & { review: true }>
+  sessionWords: Array<BankPathWord & { review?: boolean }>
+}
+
+interface Candidate {
+  word: BankPathWord
+  key: string
+  originalChapter: number
+  dueDay: string
+  immediate: boolean
+}
+
+export function planBankPathChapters(input: {
+  chapters: BankPathChapter[]
+  learned: ReadonlySet<BankLearnedKey>
+  review: BankPathReviewState
+  today: string
+  completedChapters: ReadonlySet<number>
+}): { plans: BankPathChapterPlan[]; review: BankPathReviewState } {
+  const { chapters, learned, today, completedChapters } = input
+  const state: BankPathReviewState = {
+    learnedDay: { ...input.review.learnedDay },
+    migratedAt: input.review.migratedAt,
+    assignedChapter: { ...(input.review.assignedChapter ?? {}) },
+    immediateRetry: { ...(input.review.immediateRetry ?? {}) },
+  }
+
+  const wordByKey = new Map<string, { word: BankPathWord; chapter: number }>()
+  for (const ch of chapters) {
+    for (const w of ch.newWords) wordByKey.set(w.key, { word: w, chapter: ch.chapter })
+  }
+
+  const maxChapter = chapters.length > 0 ? Math.max(...chapters.map((c) => c.chapter)) : 0
+
+  const candidates: Candidate[] = []
+  for (const [key, entry] of wordByKey) {
+    const immediate = state.immediateRetry?.[key] === true
+    const learnedDay = state.learnedDay[key]
+    if (immediate) {
+      // Immediate retries ignore cooling; learnedDay should already be cleared.
+      if (learnedDay) continue
+    } else {
+      if (!learned.has(key) || !learnedDay || !isReviewDue(learnedDay, today)) continue
+    }
+    candidates.push({
+      word: entry.word,
+      key,
+      originalChapter: entry.chapter,
+      dueDay: learnedDay ? reviewDueDay(learnedDay) : today,
+      immediate,
+    })
+  }
+
+  candidates.sort((a, b) => {
+    if (a.immediate !== b.immediate) return a.immediate ? -1 : 1
+    if (a.dueDay !== b.dueDay) return a.dueDay < b.dueDay ? -1 : 1
+    return a.word.orderIndex - b.word.orderIndex
+  })
+
+  const perChapterReviews = new Map<number, Array<BankPathWord & { review: true }>>()
+  const assigned = new Map<string, number>()
+  const reviewCount = (c: number) => perChapterReviews.get(c)?.length ?? 0
+
+  const findChapter = (minChapter: number): number | null => {
+    for (let c = minChapter + 1; c <= maxChapter; c++) {
+      if (completedChapters.has(c)) continue
+      if (reviewCount(c) >= BANK_PATH_CHAPTER_REVIEW_CAP) continue
+      return c
+    }
+    return null
+  }
+
+  for (const cand of candidates) {
+    const prev = state.assignedChapter?.[cand.key]
+    if (prev !== undefined && !completedChapters.has(prev) && prev > cand.originalChapter) {
+      // Keep prior assignment if still valid and has room, else reassign.
+      if (reviewCount(prev) < BANK_PATH_CHAPTER_REVIEW_CAP) {
+        const list = perChapterReviews.get(prev) ?? []
+        list.push({ ...cand.word, review: true })
+        perChapterReviews.set(prev, list)
+        assigned.set(cand.key, prev)
+        continue
+      }
+    }
+    const target = findChapter(cand.originalChapter)
+    if (target === null) continue
+    const list = perChapterReviews.get(target) ?? []
+    list.push({ ...cand.word, review: true })
+    perChapterReviews.set(target, list)
+    assigned.set(cand.key, target)
+  }
+
+  const plans: BankPathChapterPlan[] = chapters.map((ch) => {
+    const reviewWords = perChapterReviews.get(ch.chapter) ?? []
+    return {
+      chapter: ch.chapter,
+      newWords: ch.newWords,
+      reviewWords,
+      sessionWords: [...ch.newWords, ...reviewWords],
+    }
+  })
+
+  const nextAssigned: Record<string, number> = {}
+  for (const [k, c] of assigned) nextAssigned[k] = c
+
+  const nextRetry = { ...(state.immediateRetry ?? {}) }
+  // Keep immediateRetry flags until markPathWordLearned clears them.
+
+  const next: BankPathReviewState = {
+    learnedDay: state.learnedDay,
+    migratedAt: state.migratedAt,
+    assignedChapter: Object.keys(nextAssigned).length ? nextAssigned : undefined,
+    immediateRetry: Object.keys(nextRetry).length ? nextRetry : undefined,
+  }
+
+  return { plans, review: next }
+}
+
+export function sessionWordsForChapter(
+  plan: BankPathChapterPlan,
+): Array<BankPathWord & { review?: boolean }> {
+  return plan.sessionWords
+}

@@ -1,0 +1,221 @@
+import { describe, expect, it } from 'vitest'
+import type { BankCategory, BankEntry } from '../types'
+import { bankLearnedKey } from './bank-learned'
+import {
+  BANK_PATH_CHAPTER_NEW_SIZE,
+  BANK_PATH_COMPOUND_FALSE_POSITIVES,
+  bankPathFromCategories,
+  bankPathTopoSort,
+  buildBankPathChapters,
+  buildBankPathOrder,
+  findCompoundParts,
+  normalizeBankHead,
+  stripBankArticle,
+} from './bank-path-order'
+
+function cat(id: string, entries: BankEntry[]): BankCategory {
+  return { id, name: id, nameDe: id, entries }
+}
+
+function heads(categories: BankCategory[]): string[] {
+  return buildBankPathOrder(categories).map((w) => normalizeBankHead(w.german))
+}
+
+describe('bank-path-order', () => {
+  it('dedups by normalized head (case/article) and keeps first occurrence', () => {
+    const categories = [
+      cat('a', [
+        { german: 'der Ball', zh: '球' },
+        { german: '', zh: '空' },
+        { german: 'Ball', zh: '球2' },
+        { german: 'Kein Zh', zh: '' },
+      ]),
+      cat('b', [{ german: 'die BALL', zh: '球3' }]),
+    ]
+    const ordered = buildBankPathOrder(categories)
+    expect(ordered).toHaveLength(1)
+    expect(ordered[0].german).toBe('der Ball')
+    expect(ordered[0].zh).toBe('球')
+    expect(ordered[0].categoryId).toBe('a')
+    expect(ordered[0].key).toBe(bankLearnedKey('a', 'der Ball'))
+    expect(ordered[0].orderIndex).toBe(0)
+  })
+
+  it('chunks chapters of 20 with a smaller remainder', () => {
+    const entries: BankEntry[] = Array.from({ length: 45 }, (_, i) => ({
+      german: `Wort${i + 1}`,
+      zh: `词${i + 1}`,
+    }))
+    const chapters = bankPathFromCategories([cat('a', entries)])
+    expect(BANK_PATH_CHAPTER_NEW_SIZE).toBe(20)
+    expect(chapters.map((c) => c.chapter)).toEqual([1, 2, 3])
+    expect(chapters.map((c) => c.newWords.length)).toEqual([20, 20, 5])
+    expect(chapters[0].newWords[0].orderIndex).toBe(0)
+    expect(chapters[2].newWords[4].orderIndex).toBe(44)
+  })
+
+  it('places Eiskaffee after Eis and Kaffee', () => {
+    const categories = [
+      cat('a', [
+        { german: 'der Eiskaffee', zh: '冰咖啡' },
+        { german: 'das Eis', zh: '冰' },
+        { german: 'der Kaffee', zh: '咖啡' },
+      ]),
+    ]
+    expect(heads(categories)).toEqual(['eis', 'kaffee', 'eiskaffee'])
+  })
+
+  it('places Fußballplatz after Fuß, Ball and Platz', () => {
+    const categories = [
+      cat('a', [
+        { german: 'der Fußballplatz', zh: '足球场' },
+        { german: 'der Fuß', zh: '脚' },
+        { german: 'der Ball', zh: '球' },
+        { german: 'der Platz', zh: '场地' },
+      ]),
+    ]
+    const order = heads(categories)
+    expect(order.indexOf('fußballplatz')).toBe(3)
+    expect(order.indexOf('fuß')).toBeLessThan(order.indexOf('fußballplatz'))
+    expect(order.indexOf('ball')).toBeLessThan(order.indexOf('fußballplatz'))
+    expect(order.indexOf('platz')).toBeLessThan(order.indexOf('fußballplatz'))
+  })
+
+  it('places Kindergarten after Kind and Garten', () => {
+    const categories = [
+      cat('a', [
+        { german: 'der Kindergarten', zh: '幼儿园' },
+        { german: 'das Kind', zh: '孩子' },
+        { german: 'der Garten', zh: '花园' },
+      ]),
+    ]
+    expect(heads(categories)).toEqual(['kind', 'garten', 'kindergarten'])
+  })
+
+  it('matches infinitive stems (Wohnzimmer, Waschmaschine)', () => {
+    const categories = [
+      cat('a', [
+        { german: 'das Wohnzimmer', zh: '房间' },
+        { german: 'wohnen', zh: '居住' },
+        { german: 'das Zimmer', zh: '房间' },
+      ]),
+      cat('b', [
+        { german: 'die Waschmaschine', zh: '洗衣机' },
+        { german: 'waschen', zh: '洗' },
+        { german: 'die Maschine', zh: '机器' },
+      ]),
+    ]
+    const order = heads(categories)
+    expect(order.indexOf('wohnzimmer')).toBe(2)
+    expect(order.indexOf('waschmaschine')).toBe(5)
+  })
+
+  it('places Kühlschrank after kühl and Schrank', () => {
+    const categories = [
+      cat('a', [
+        { german: 'der Kühlschrank', zh: '冰箱' },
+        { german: 'kühl', zh: '凉的' },
+        { german: 'der Schrank', zh: '柜子' },
+      ]),
+    ]
+    expect(heads(categories)).toEqual(['kühl', 'schrank', 'kühlschrank'])
+  })
+
+  it('places a phrase containing Morgen after the lemma morgen', () => {
+    const categories = [
+      cat('a', [
+        { german: 'Guten Morgen', zh: '早上好' },
+        { german: 'morgen', zh: '明天' },
+      ]),
+    ]
+    expect(heads(categories)).toEqual(['morgen', 'guten morgen'])
+  })
+
+  it('does not delay known false positives', () => {
+    const categories = [
+      cat('a', [
+        { german: 'das Unternehmen', zh: '企业' },
+        { german: 'unter', zh: '在…下' },
+        { german: 'nehmen', zh: '拿' },
+        { german: 'das Programm', zh: '程序' },
+        { german: 'der Gehalt', zh: '工资' },
+        { german: 'der Nachbar', zh: '邻居' },
+        { german: 'das Besteck', zh: '餐具' },
+        { german: 'der Donnerstag', zh: '星期四' },
+      ]),
+    ]
+    const order = heads(categories)
+    // Without the false-positive list, "unternehmen" would be pushed after
+    // "unter" and "nehmen".
+    expect(order.indexOf('unternehmen')).toBe(0)
+    expect(order.indexOf('programm')).toBe(3)
+    expect(order.indexOf('gehalt')).toBe(4)
+    expect(order.indexOf('nachbar')).toBe(5)
+    expect(order.indexOf('besteck')).toBe(6)
+    expect(order.indexOf('donnerstag')).toBe(7)
+    expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('unternehmen')
+    expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('vielleicht')
+    expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('freitag')
+    expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('sonntag')
+  })
+
+  it('keeps words without bank parts in base position', () => {
+    const categories = [
+      cat('a', [
+        { german: 'die Banane', zh: '香蕉' },
+        { german: 'der Apfel', zh: '苹果' },
+      ]),
+    ]
+    expect(heads(categories)).toEqual(['banane', 'apfel'])
+  })
+
+  it('is stable across repeated calls', () => {
+    const categories = [
+      cat('a', [
+        { german: 'der Eiskaffee', zh: '冰咖啡' },
+        { german: 'das Eis', zh: '冰' },
+        { german: 'der Kaffee', zh: '咖啡' },
+        { german: 'das Wohnzimmer', zh: '房间' },
+        { german: 'wohnen', zh: '居住' },
+        { german: 'das Zimmer', zh: '房间' },
+      ]),
+    ]
+    const first = buildBankPathOrder(categories)
+    const second = buildBankPathOrder(categories)
+    expect(first).toEqual(second)
+  })
+
+  it('breaks synthetic cycles by keeping base order', () => {
+    // 0 depends on 1, 1 depends on 0, 2 is free.
+    const deps = [new Set([1]), new Set([0]), new Set<number>()]
+    expect(bankPathTopoSort(3, deps)).toEqual([2, 0, 1])  // free node first, then base-order cycle break
+    // Longer cycle: 0 -> 2 -> 1 -> 0.
+    const deps2 = [new Set([2]), new Set([0]), new Set([1])]
+    expect(bankPathTopoSort(3, deps2)).toEqual([0, 1, 2])
+  })
+
+  it('chunks chapters of 20 with a remainder last chapter', () => {
+    const entries = Array.from({ length: 45 }, (_, i) => ({
+      german: `Wort${i}`,
+      zh: `词${i}`,
+    }))
+    const chapters = bankPathFromCategories([cat('a', entries)])
+    expect(chapters).toHaveLength(3)
+    expect(chapters[0].newWords).toHaveLength(20)
+    expect(chapters[1].newWords).toHaveLength(20)
+    expect(chapters[2].newWords).toHaveLength(5)
+    expect(chapters[0].chapter).toBe(1)
+    expect(chapters[2].chapter).toBe(3)
+  })
+
+  it('strips ein/eine for dedup', () => {
+    const categories = [
+      cat('a', [
+        { german: 'ein Apfel', zh: '一个苹果' },
+        { german: 'der Apfel', zh: '苹果' },
+      ]),
+    ]
+    expect(heads(categories)).toEqual(['apfel'])
+    expect(stripBankArticle('eine Banane')).toBe('Banane')
+  })
+})

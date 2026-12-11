@@ -49,7 +49,7 @@ describe('COM-30 live match + shortcuts', () => {
     expect(panel).toContain('Alt+U 这个不会，记录')
     expect(panel).toContain('recordTestDontKnow')
     // pipeline still present
-    expect(panel).toContain('startLearnSession')
+    expect(panel).toContain('startChapterSession')
     expect(panel).toContain('正序、乱序学一轮')
   })
 

@@ -3,15 +3,28 @@ import { useNavigate } from 'react-router-dom'
 import { BookA, Check, Library, PlusCircle, Volume2, X } from 'lucide-react'
 import { Modal } from './ui'
 import { useWordBank } from '../hooks/useWordBank'
-import type { BankCategory } from '../types'
-import BankCategoryGroups from './BankCategoryGroups'
+import BankVocabPath from './BankVocabPath'
+import { bankPathFromCategories } from '../lib/bank-path-order'
+import {
+  clearBankPathReview,
+  currentChapterNumber,
+  ensureReviewMigration,
+  loadBankPathReview,
+  loadCompletedChapters,
+  markChapterCompleted,
+  markPathWordFailed,
+  markPathWordLearned,
+  planBankPathChapters,
+  saveBankPathReview,
+  type BankPathChapterPlan,
+} from '../lib/bank-path-review'
+import { dayKey } from '../lib/goldlist'
 import { useSpeech } from '../hooks/useSpeech'
 import { useStore, type NewEntrySeed } from '../store'
 import { transcribed } from '../lib/exercises'
 import { gradeCloze, gradeMatch, makeMatchRound, type MatchRound } from '../lib/practice-games'
 import {
   bankLearnedKey,
-  countLearnedInCategory,
   loadBankLearned,
   markBankLearned,
   saveBankLearned,
@@ -34,10 +47,11 @@ import {
   buildPostLearnSteps,
   mergeLearnMarks,
   nextPhaseAfterLearnMarks,
+  orderedLearnQueue,
   partitionAfterFilters,
   phaseChip,
   shuffledFilterQueue,
-  startLearnSession,
+  shuffledLearnQueue,
   weakQueueFromMarks,
   type LearnPhase,
 } from '../lib/bank-vocab-learn'
@@ -64,7 +78,8 @@ export default function BankVocabPanel() {
   const { categories: BANK, status: bankStatus, error: bankError } = useWordBank()
   const [learned, setLearned] = useState<Set<BankLearnedKey>>(() => loadBankLearned())
   const [view, setView] = useState<View>('home')
-  const [selectedCat, setSelectedCat] = useState<BankCategory | null>(null)
+  const [activeChapter, setActiveChapter] = useState<number | null>(null)
+  const [completedChapters, setCompletedChapters] = useState<Set<number>>(() => loadCompletedChapters())
 
   // Session batch
   const [sessionWords, setSessionWords] = useState<BankWordRef[]>([])
@@ -92,6 +107,34 @@ export default function BankVocabPanel() {
   /** COM-34 / t180: test-failed keys, hydrated from localStorage so refresh cannot write them back as 学过. */
   const testFailedRef = useRef<Set<BankLearnedKey>>(loadBankTestFailed())
 
+  /** COM-40: 章节线路图——每章 20 词，复合词靠后，学过的词按冷静期动态插入后续章节重温。 */
+  const chapters = useMemo(() => bankPathFromCategories(BANK), [BANK])
+
+  const plans = useMemo<BankPathChapterPlan[]>(() => {
+    if (bankStatus !== 'ready' || chapters.length === 0) return []
+    return planBankPathChapters({
+      chapters,
+      learned,
+      review: loadBankPathReview(),
+      today: dayKey(),
+      completedChapters,
+    }).plans
+  }, [bankStatus, chapters, learned, completedChapters])
+
+  // 冷静期迁移 + 分配变化时持久化 review 状态。
+  useEffect(() => {
+    if (bankStatus !== 'ready' || chapters.length === 0) return
+    ensureReviewMigration([...learned], dayKey())
+    const planned = planBankPathChapters({
+      chapters,
+      learned,
+      review: loadBankPathReview(),
+      today: dayKey(),
+      completedChapters,
+    })
+    saveBankPathReview(planned.review)
+  }, [bankStatus, chapters, learned, completedChapters])
+
   const refreshLearned = () => setLearned(loadBankLearned())
 
   const resetSessionFlags = () => {
@@ -109,16 +152,19 @@ export default function BankVocabPanel() {
     setFinished(false)
   }
 
-  const startSession = (cat: BankCategory) => {
-    const next = startLearnSession(cat, loadBankLearned())
-    if (!next) return
-    setSelectedCat(cat)
-    setSessionWords(next.words)
-    setCategoryName(next.categoryName)
-    setLearn2QueueCache(next.learn2Queue)
+  const startChapterSession = (n: number) => {
+    const plan = plans.find((p) => p.chapter === n)
+    if (!plan) return
+    // 已完成章节：重温只放新词；未完成章节：新词 + 到期重温词。
+    const words = completedChapters.has(n) ? plan.newWords : plan.sessionWords
+    if (words.length === 0) return
+    setActiveChapter(n)
+    setSessionWords(words)
+    setCategoryName(`第 ${n} 章`)
+    setLearn2QueueCache(shuffledLearnQueue(words))
     resetSessionFlags()
     setPhase('learn1')
-    setQueue(next.learn1Queue)
+    setQueue(orderedLearnQueue(words))
     setView('learn')
   }
 
@@ -236,6 +282,7 @@ export default function BankVocabPanel() {
       const before = loadBankLearned()
       const fresh = keys.filter((k) => !before.has(k))
       const next = markBankLearned(keys)
+      for (const k of keys) markPathWordLearned(k, dayKey())
       setLearned(next)
       if (fresh.length) setRoundNewLearned((prev) => [...new Set([...prev, ...fresh])])
     }
@@ -250,11 +297,15 @@ export default function BankVocabPanel() {
     if (mismatched.length) {
       addBankTestFailed(mismatched.map((w) => w.key))
       unmarkBankLearned(mismatched.map((w) => w.key))
+      for (const w of mismatched) markPathWordFailed(w.key)
     }
     const cleanKeys = clean.map((w) => w.key).filter((k) => !testFailedRef.current.has(k))
     const before = loadBankLearned()
     const fresh = cleanKeys.filter((k) => !before.has(k))
-    if (cleanKeys.length) markBankLearned(cleanKeys)
+    if (cleanKeys.length) {
+      markBankLearned(cleanKeys)
+      for (const k of cleanKeys) markPathWordLearned(k, dayKey())
+    }
     setLearned(loadBankLearned())
     const mismatchedKeys = new Set(mismatched.map((w) => w.key))
     setKnownWords((prev) => prev.filter((k) => !mismatchedKeys.has(k.key)))
@@ -278,6 +329,7 @@ export default function BankVocabPanel() {
     for (const w of words) testFailedRef.current.add(w.key)
     addBankTestFailed(words.map((w) => w.key))
     const next = unmarkBankLearned(words.map((w) => w.key))
+    for (const w of words) markPathWordFailed(w.key)
     setLearned(next)
     const keys = new Set(words.map((w) => w.key))
     setKnownWords((prev) => prev.filter((k) => !keys.has(k.key)))
@@ -291,6 +343,10 @@ export default function BankVocabPanel() {
 
   const advanceTest = () => {
     if (stepIdx + 1 >= testSteps.length) {
+      if (activeChapter != null) {
+        markChapterCompleted(activeChapter)
+        setCompletedChapters(loadCompletedChapters())
+      }
       setFinished(true)
       refreshLearned()
       return
@@ -353,7 +409,7 @@ export default function BankVocabPanel() {
         tags: [w.categoryId, 'bank-learned'],
       }))
     if (!seeds.length) return
-    const id = createList(`Headlist · ${categoryName}`, seeds, selectedCat?.id)
+    const id = createList(`Headlist · ${categoryName}`, seeds, undefined)
     nav(`/write/${id}`)
   }
 
@@ -368,7 +424,7 @@ export default function BankVocabPanel() {
         </div>
         <p className="text-sm text-zinc-500">勾选后可建成 Headlist 开始抄写冷却。</p>
         {learnedEntries.length === 0 ? (
-          <div className="card p-5 text-center text-sm text-zinc-500">还没有学过的词。先挑一个分类学一轮吧。</div>
+          <div className="card p-5 text-center text-sm text-zinc-500">还没有学过的词。先从线路图里打开一章学一轮吧。</div>
         ) : (
           <>
             <div className="flex gap-2">
@@ -451,8 +507,10 @@ export default function BankVocabPanel() {
                 className="btn btn-danger h-9"
                 onClick={() => {
                   saveBankLearned([])
+                  clearBankPathReview()
                   setLearned(new Set())
                   setPickedLearned(new Set())
+                  setCompletedChapters(new Set())
                   setConfirmClearLearned(false)
                 }}
               >
@@ -511,9 +569,13 @@ export default function BankVocabPanel() {
               做对 {roundCorrect} 题 · 本轮新学过 {roundNewLearned.length} 个词
             </p>
             <div className="mt-6 space-y-2">
-              {selectedCat ? (
-                <button type="button" className="btn btn-gold w-full min-h-12" onClick={() => startSession(selectedCat)}>
-                  再来 10 个
+              {activeChapter != null && plans.some((p) => p.chapter === activeChapter + 1) ? (
+                <button
+                  type="button"
+                  className="btn btn-gold w-full min-h-12"
+                  onClick={() => startChapterSession(activeChapter + 1)}
+                >
+                  下一章
                 </button>
               ) : null}
               {roundNewLearned.length > 0 ? (
@@ -539,7 +601,7 @@ export default function BankVocabPanel() {
                   setSessionWords([])
                 }}
               >
-                换分类
+                回到线路图
               </button>
             </div>
           </div>
@@ -620,29 +682,15 @@ export default function BankVocabPanel() {
       {bankStatus === 'error' ? (
         <p className="px-1 text-sm text-rose-600">{bankError}</p>
       ) : null}
-      <BankCategoryGroups
-        categories={BANK}
-        selectedId={selectedCat?.id}
-        layout="stack"
-        chipClassName={({ selected, disabled }) => {
-          if (disabled)
-            return 'flex w-full cursor-not-allowed items-center justify-between rounded-2xl border border-zinc-200 px-4 py-3 text-left text-sm text-zinc-300 dark:border-white/10'
-          if (selected)
-            return 'flex w-full items-center justify-between rounded-2xl border border-[#58cc02]/60 bg-duo-soft px-4 py-3 text-left text-sm font-semibold text-duo'
-          return 'flex w-full items-center justify-between rounded-2xl border border-zinc-200 px-4 py-3 text-left text-sm font-medium text-zinc-700 transition hover:border-[#58cc02]/60 hover:text-duo dark:border-white/10 dark:text-zinc-200'
-        }}
-        onSelect={(cat) => {
-          setSelectedCat(cat)
-          startSession(cat)
-        }}
-        countFor={(cat) => {
-          const learnedN = countLearnedInCategory(cat.id, cat.entries, learned)
-          const total = cat.entries.length
-          return {
-            label: `${learnedN}/${total} 学过`,
-            disabled: total === 0,
-          }
-        }}
+      <BankVocabPath
+        chapters={plans.map((p) => ({
+          number: p.chapter,
+          newCount: p.newWords.length,
+          reviewCount: p.reviewWords.length,
+        }))}
+        completed={completedChapters}
+        currentChapter={currentChapterNumber(chapters.length, completedChapters)}
+        onSelectChapter={startChapterSession}
       />
     </div>
   )
@@ -663,7 +711,7 @@ function DesktopShortcutHint({ text }: { text: string }) {
 function LearnCard({
   word,
   cardKey,
-  phaseLabel,
+  phaseLabel: phaseLabelProp,
   progressLabel,
   play,
   onKnown,
@@ -681,6 +729,9 @@ function LearnCard({
   const [mismatch, setMismatch] = useState(false)
   const inputRef = useRef<HTMLInputElement | null>(null)
   const doneRef = useRef(false)
+  // COM-40: 到期重温的词在卡片上标出「重温」。
+  const isReview = Boolean((word as BankWordRef & { review?: boolean }).review)
+  const phaseLabel = isReview ? `${phaseLabelProp} · 重温` : phaseLabelProp
 
   useEffect(() => {
     doneRef.current = false
