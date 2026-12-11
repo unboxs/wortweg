@@ -8,8 +8,9 @@ import {
   applyRecognitionConfig,
   captureRoute,
   emptyRecordingNote,
-  initialShadowPhase,
+  initialShadowPhaseForEngine,
   phaseForMediaError,
+  phaseAfterTranscript,
   setShadowDialogOpen,
   shadowPanel,
   stoppedNote,
@@ -17,6 +18,9 @@ import {
 } from '../lib/shadow-session'
 import { stopShadowCaptureNow } from '../lib/shadow-capture'
 import { bindShadowRecognition } from '../lib/shadow-recog'
+import { transcribeRecording } from '../lib/shadow-cloud'
+import { readShadowEngine, saveShadowEngine, type ShadowEngine } from '../lib/shadow-engine-choice'
+import type { AsrFailureCode } from '../../functions/asr-contract.ts'
 import {
   rememberMicPermission,
   syncMicPermissionFromNavigator,
@@ -82,11 +86,13 @@ export function ShadowRead({
   const [open, setOpen] = useState(false)
   const [phase, setPhase] = useState<ShadowPhase>(() => {
     const support = deviceSupport()
-    return initialShadowPhase(support.canRecognize, support.canRecord)
+    return initialShadowPhaseForEngine(readShadowEngine(), support.canRecognize, support.canRecord)
   })
   const [heard, setHeard] = useState('')
   const [notice, setNotice] = useState('')
   const [audioUrl, setAudioUrl] = useState<string | null>(null)
+  const [engine, setEngineState] = useState<ShadowEngine>(() => readShadowEngine())
+  const [cloudCode, setCloudCode] = useState<AsrFailureCode | null>(null)
   const session = useRef(0)
   const recogRef = useRef<Recog | null>(null)
   const recRef = useRef<MediaRecorder | null>(null)
@@ -132,10 +138,11 @@ export function ShadowRead({
     setAudioUrl(null)
     setHeard('')
     setNotice('')
+    setCloudCode(null)
     setOpen(false)
     attemptDoneRef.current = false
     const support = deviceSupport()
-    setPhase(initialShadowPhase(support.canRecognize, support.canRecord))
+    setPhase(initialShadowPhaseForEngine(engine, support.canRecognize, support.canRecord))
     beginSession()
     return () => {
       beginSession()
@@ -174,7 +181,13 @@ export function ShadowRead({
   }, [open])
 
   const support = deviceSupport()
-  const view = shadowPanel(phase, { heard, canRecognize: support.canRecognize, canRecord: support.canRecord })
+  const view = shadowPanel(phase, {
+    heard,
+    canRecognize: support.canRecognize,
+    canRecord: support.canRecord,
+    engine,
+    cloudCode: cloudCode ?? undefined,
+  })
 
   const close = () => {
     beginSession()
@@ -189,13 +202,29 @@ export function ShadowRead({
     setAudioUrl(null)
     setHeard('')
     setNotice('')
-    const phase0 = initialShadowPhase(next.canRecognize, next.canRecord)
+    setCloudCode(null)
+    const phase0 = initialShadowPhaseForEngine(engine, next.canRecognize, next.canRecord)
     setPhase(phase0)
     setOpen(true)
     // 设备不支持时也算一次尝试结束，方便课程说题放行「下一题」
     if (phase0 === 'unsupported' || phase0 === 'unavailable') notifyAttempt()
     // 只查询当前授权，不申请、不开麦。结果留给下一次点「开始聆听」。
     rememberQuery()
+  }
+
+  /** 弹层里切换本地 / 云端识别。选择写入 localStorage，下次沿用。 */
+  const chooseEngine = (next: ShadowEngine) => {
+    if (next === engine) return
+    saveShadowEngine(next)
+    setEngineState(next)
+    beginSession()
+    releaseUrl()
+    setAudioUrl(null)
+    setHeard('')
+    setNotice('')
+    setCloudCode(null)
+    const s = deviceSupport()
+    setPhase(initialShadowPhaseForEngine(next, s.canRecognize, s.canRecord))
   }
 
   const replay = () => {
@@ -209,6 +238,7 @@ export function ShadowRead({
     setAudioUrl(null)
     setHeard('')
     setNotice('')
+    setCloudCode(null)
     const Ctor = recognitionCtor()
     if (!Ctor) {
       setPhase(canRecordAudio() ? 'unsupported' : 'unavailable')
@@ -247,6 +277,7 @@ export function ShadowRead({
     setAudioUrl(null)
     setHeard('')
     setNotice('')
+    setCloudCode(null)
     if (!canRecordAudio()) {
       setPhase('unavailable')
       return
@@ -300,8 +331,86 @@ export function ShadowRead({
     }
   }
 
+  const sendCloudBlob = async (id: number, blob: Blob) => {
+    setPhase('cloudUploading')
+    const outcome = await transcribeRecording(blob)
+    if (session.current !== id) return
+    if (outcome.ok) {
+      setHeard(outcome.text)
+      setPhase(phaseAfterTranscript(text, outcome.text))
+      notifyAttempt()
+      return
+    }
+    setCloudCode(outcome.code)
+    setPhase('cloudFailed')
+    notifyAttempt()
+  }
+
+  /** 云端识别：录一小段（可提前停），POST 到同源 /api/asr，结果走现有比对。 */
+  const startCloudRecording = async () => {
+    stop()
+    const id = beginSession()
+    releaseUrl()
+    setAudioUrl(null)
+    setHeard('')
+    setNotice('')
+    setCloudCode(null)
+    if (!canRecordAudio()) {
+      setPhase('unavailable')
+      return
+    }
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+      rememberMicPermission('granted')
+      if (session.current !== id) {
+        stream.getTracks().forEach((track) => track.stop())
+        return
+      }
+      streamRef.current = stream
+      const rec = new MediaRecorder(stream)
+      recRef.current = rec
+      const chunks: Blob[] = []
+      rec.ondataavailable = (event) => {
+        if (event.data.size) chunks.push(event.data)
+      }
+      rec.onstop = () => {
+        stream.getTracks().forEach((track) => track.stop())
+        if (streamRef.current === stream) streamRef.current = null
+        if (session.current !== id) return
+        captureRunningRef.current = false
+        recRef.current = null
+        const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' })
+        if (!blob.size) {
+          setNotice(emptyRecordingNote())
+          setCloudCode('bad_audio')
+          setPhase('cloudFailed')
+          notifyAttempt()
+          return
+        }
+        // 失败时也保留录音，用户可以自己回放判断。
+        const url = URL.createObjectURL(blob)
+        urlRef.current = url
+        setAudioUrl(url)
+        void sendCloudBlob(id, blob)
+      }
+      setPhase('cloudRecording')
+      captureRunningRef.current = true
+      rec.start()
+      window.setTimeout(() => {
+        if (session.current === id && rec.state === 'recording') rec.stop()
+      }, SHADOW_RECORD_MS)
+    } catch (err) {
+      if (session.current !== id) return
+      const name = err instanceof DOMException ? err.name : ''
+      const next = phaseForMediaError(name)
+      if (next === 'denied') rememberMicPermission('denied')
+      setPhase(next)
+      notifyAttempt()
+    }
+  }
+
   const stopCapture = () => {
-    if (phase === 'recording') {
+    if (phase === 'recording' || phase === 'cloudRecording') {
       const rec = recRef.current
       if (rec && rec.state === 'recording') rec.stop()
       return
@@ -327,6 +436,11 @@ export function ShadowRead({
       return
     }
     if (view.primary === 'listen' || view.primary === 'retry') {
+      if (engine === 'cloud') {
+        if (canRecordAudio()) void startCloudRecording()
+        else setPhase('unavailable')
+        return
+      }
       const route = captureRoute(Boolean(recognitionCtor()), canRecordAudio())
       if (route === 'recognize') startRecognition()
       else if (route === 'record') void startRecording()
@@ -402,6 +516,31 @@ export function ShadowRead({
                   >
                     <X size={16} />
                   </button>
+                </div>
+                <div
+                  role="radiogroup"
+                  aria-label="识别方式"
+                  className="mt-1 flex shrink-0 gap-1 rounded-xl bg-zinc-100 p-1 dark:bg-white/10"
+                >
+                  {(['local', 'cloud'] as const).map((option) => {
+                    const active = engine === option
+                    return (
+                      <button
+                        key={option}
+                        type="button"
+                        role="radio"
+                        aria-checked={active}
+                        onClick={() => chooseEngine(option)}
+                        className={`h-9 flex-1 cursor-pointer rounded-lg text-xs font-semibold ${
+                          active
+                            ? 'bg-white text-duo-dark shadow-sm dark:bg-zinc-800 dark:text-[#89e219]'
+                            : 'text-zinc-500 hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-200'
+                        }`}
+                      >
+                        {option === 'local' ? '本地识别' : '云端识别'}
+                      </button>
+                    )
+                  })}
                 </div>
                 <div className="shadow-sheet-body">
                   <div aria-live="polite">

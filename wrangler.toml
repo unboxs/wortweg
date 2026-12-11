@@ -1,0 +1,13 @@
+# Documentation of the Workers AI binding used by /api/asr (binding name: AI).
+#
+# NOTE: this file deliberately has NO pages_build_output_dir (see README) so it
+# does not overwrite existing Cloudflare Pages dashboard settings. Bindings
+# declared here only apply when deploying via `wrangler pages deploy` with a
+# config; the AI binding must still be confirmed in the Cloudflare dashboard:
+# Pages project → Settings → Bindings → Workers AI, variable name "AI".
+
+name = "wortweg"
+compatibility_date = "2024-12-01"
+
+[ai]
+binding = "AI"

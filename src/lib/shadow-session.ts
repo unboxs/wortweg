@@ -1,4 +1,6 @@
 import { shadowMatch } from './shadow'
+import type { AsrFailureCode } from '../../functions/asr-contract.ts'
+import type { ShadowEngine } from './shadow-engine-choice'
 
 /**
  * 跟读弹层的文案和识别设置。
@@ -52,6 +54,9 @@ export type ShadowPhase =
   | 'recorded'
   | 'unavailable'
   | 'self'
+  | 'cloudRecording'
+  | 'cloudUploading'
+  | 'cloudFailed'
 
 export type ShadowAction = 'listen' | 'retry' | 'record' | 'stop' | 'done'
 
@@ -75,6 +80,8 @@ export interface ShadowPanelOptions {
   heard?: string
   canRecognize?: boolean
   canRecord?: boolean
+  engine?: ShadowEngine
+  cloudCode?: AsrFailureCode
 }
 
 export function formatHeard(heard: string | undefined | null): string | null {
@@ -88,6 +95,34 @@ export function initialShadowPhase(canRecognize: boolean, canRecord: boolean): S
   if (canRecognize) return 'ready'
   if (canRecord) return 'unsupported'
   return 'unavailable'
+}
+
+/** 按识别方式取初始阶段：云端只需要能录音，本地维持原判断。 */
+export function initialShadowPhaseForEngine(
+  engine: ShadowEngine,
+  canRecognize: boolean,
+  canRecord: boolean,
+): ShadowPhase {
+  if (engine === 'cloud') return canRecord ? 'ready' : 'unavailable'
+  return initialShadowPhase(canRecognize, canRecord)
+}
+
+/** 云端识别失败时给用户看的中文原因，不暴露错误堆栈。 */
+export function cloudFailureText(code: AsrFailureCode): string {
+  switch (code) {
+    case 'unavailable':
+      return '云端识别还没有配置好（Cloudflare Workers AI 未绑定）。可以改回本地识别，或录一段自己回放判断。'
+    case 'quota':
+      return '云端识别今天的额度用完了。可以改回本地识别，或录一段自己回放判断。'
+    case 'timeout':
+      return '云端识别超时了。可以改回本地识别，或录一段自己回放判断。'
+    case 'bad_audio':
+      return '这段录音云端没法识别（可能是录音格式问题）。可以改回本地识别，或自己回放判断。'
+    case 'too_large':
+      return '录音太长，云端识别用不了。可以改回本地识别。'
+    default:
+      return '云端识别暂时不可用。可以改回本地识别，或录一段自己回放判断。'
+  }
 }
 
 export type CaptureRoute = 'recognize' | 'record' | 'unavailable'
@@ -168,7 +203,10 @@ export function shadowPanel(phase: ShadowPhase, opts: ShadowPanelOptions = {}): 
           '识别经常听不准。只要采到声音，就会写「系统听成了：…」，接近或偏离都会显示。',
           '偏离了可以马上重试，不会因此翻到下一词。',
         ],
-        message: '识别在这台设备上进行，不会上传。',
+        message:
+          opts.engine === 'cloud'
+            ? '选了云端识别：录音会发送到 Cloudflare 的 Whisper 识别成文字，不会保存你的录音。'
+            : '识别在这台设备上进行，不会上传。',
         primaryLabel: '开始聆听',
         primary: 'listen',
         showReplay: true,
@@ -203,7 +241,11 @@ export function shadowPanel(phase: ShadowPhase, opts: ShadowPanelOptions = {}): 
         hints: [],
         message: '这只是浏览器的粗听，读得顺就可以。想再确认，再听一遍后重试。',
         heardLine,
-        heardNote: heardLine ? '浏览器听到的，不一定准' : null,
+        heardNote: heardLine
+          ? opts.engine === 'cloud'
+            ? '云端识别的结果，不一定准'
+            : '浏览器听到的，不一定准'
+          : null,
         primaryLabel: '再试一次',
         primary: 'retry',
         showReplay: true,
@@ -216,7 +258,11 @@ export function shadowPanel(phase: ShadowPhase, opts: ShadowPanelOptions = {}): 
         hints: [],
         message: '识别经常会听成别的词，不代表你读错了。再听一遍示范，然后重试。',
         heardLine,
-        heardNote: heardLine ? '浏览器听到的，不一定准' : null,
+        heardNote: heardLine
+          ? opts.engine === 'cloud'
+            ? '云端识别的结果，不一定准'
+            : '浏览器听到的，不一定准'
+          : null,
         primaryLabel: '再试一次',
         primary: 'retry',
         showReplay: true,
@@ -300,6 +346,39 @@ export function shadowPanel(phase: ShadowPhase, opts: ShadowPanelOptions = {}): 
         primary: opts.canRecognize ? 'retry' : opts.canRecord ? 'record' : null,
         showReplay: true,
         showAudio: false,
+        listening: false,
+      })
+    case 'cloudRecording':
+      return panel(phase, {
+        title: '正在录音',
+        hints: [],
+        message: '请跟着读。说完可以点「停止」，最长约三秒半。这段录音会发送到云端识别。',
+        primaryLabel: '停止',
+        primary: 'stop',
+        showReplay: false,
+        showAudio: false,
+        listening: true,
+      })
+    case 'cloudUploading':
+      return panel(phase, {
+        title: '正在云端识别',
+        hints: [],
+        message: '录音已发送到 Cloudflare Whisper，稍等一下。',
+        primaryLabel: null,
+        primary: null,
+        showReplay: false,
+        showAudio: false,
+        listening: true,
+      })
+    case 'cloudFailed':
+      return panel(phase, {
+        title: '云端识别没有成功',
+        hints: [],
+        message: cloudFailureText(opts.cloudCode ?? 'error'),
+        primaryLabel: '再试一次',
+        primary: 'retry',
+        showReplay: true,
+        showAudio: true,
         listening: false,
       })
     default:
