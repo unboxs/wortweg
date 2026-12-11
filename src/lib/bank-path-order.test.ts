@@ -522,6 +522,108 @@ describe('bank-path-order', () => {
    expect(ordered[0].aliasKeys).toEqual([bankLearnedKey('a', 'der Apfel')])
  })
 
+ it('does not treat particle prefixes (auf/aus/durch/dar) as compound parts', () => {
+   const lemmaSet = new Set([
+     'auf',
+     'aus',
+     'durch',
+     'dar',
+     'stehen',
+     'gehen',
+     'stellen',
+     'richtig',
+     'gelassen',
+     'weit',
+     'zug',
+     'satz',
+   ])
+   expect(BANK_PATH_BLOCKED_PARTS).toContain('auf')
+   expect(BANK_PATH_BLOCKED_PARTS).toContain('aus')
+   expect(BANK_PATH_BLOCKED_PARTS).toContain('durch')
+   expect(BANK_PATH_BLOCKED_PARTS).toContain('dar')
+   expect(findCompoundParts('aufstehen', lemmaSet)).toBeNull()
+   expect(findCompoundParts('ausgehen', lemmaSet)).toBeNull()
+   expect(findCompoundParts('darstellen', lemmaSet)).toBeNull()
+   expect(findCompoundParts('aufrichtig', lemmaSet)).toBeNull()
+   expect(findCompoundParts('ausgelassen', lemmaSet)).toBeNull()
+   expect(findCompoundParts('durchaus', lemmaSet)).toBeNull()
+   expect(findCompoundParts('weitaus', lemmaSet)).toBeNull()
+   expect(findCompoundParts('aufzug', lemmaSet)).toBeNull()
+   expect(findCompoundParts('aufsatz', lemmaSet)).toBeNull()
+ })
+
+ it('does not delay separable-prefix verbs and particle splits', () => {
+   const categories = [
+     cat('a', [
+       { german: 'aufstehen', zh: '起床' },
+       { german: 'ausgehen', zh: '外出' },
+       { german: 'darstellen', zh: '描述' },
+       { german: 'aufrichtig', zh: '正直的' },
+       { german: 'ausgelassen', zh: '欢天喜地的' },
+       { german: 'durchaus', zh: '完全可以' },
+       { german: 'weitaus', zh: '远为' },
+       { german: 'der Aufzug', zh: '电梯' },
+       { german: 'der Aufsatz', zh: '作文' },
+       { german: 'die Hochzeit', zh: '婚礼' },
+       { german: 'großzügig', zh: '慷慨的' },
+       { german: 'das Wahrzeichen', zh: '地标' },
+       { german: 'auf', zh: '小品词' },
+       { german: 'aus', zh: '小品词' },
+       { german: 'durch', zh: '穿过' },
+       { german: 'dar', zh: '代副词成分' },
+       { german: 'stehen', zh: '站' },
+       { german: 'gehen', zh: '走' },
+       { german: 'stellen', zh: '放' },
+       { german: 'richtig', zh: '对的' },
+       { german: 'gelassen', zh: '从容的' },
+       { german: 'weit', zh: '宽远的' },
+       { german: 'der Zug', zh: '火车' },
+       { german: 'der Satz', zh: '句子' },
+       { german: 'hoch', zh: '高的' },
+       { german: 'die Zeit', zh: '时间' },
+       { german: 'groß', zh: '大的' },
+       { german: 'zügig', zh: '顺畅快速的' },
+       { german: 'wahr', zh: '真实的' },
+       { german: 'das Zeichen', zh: '标志' },
+     ]),
+   ]
+   const order = heads(categories)
+   // None of these may be pushed behind their base position (index 0-11).
+   expect(order.indexOf('aufstehen')).toBe(0)
+   expect(order.indexOf('ausgehen')).toBe(1)
+   expect(order.indexOf('darstellen')).toBe(2)
+   expect(order.indexOf('aufrichtig')).toBe(3)
+   expect(order.indexOf('ausgelassen')).toBe(4)
+   expect(order.indexOf('durchaus')).toBe(5)
+   expect(order.indexOf('weitaus')).toBe(6)
+   expect(order.indexOf('aufzug')).toBe(7)
+   expect(order.indexOf('aufsatz')).toBe(8)
+   expect(order.indexOf('hochzeit')).toBe(9)
+   expect(order.indexOf('großzügig')).toBe(10)
+   expect(order.indexOf('wahrzeichen')).toBe(11)
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('hochzeit')
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('großzügig')
+   expect(BANK_PATH_COMPOUND_FALSE_POSITIVES).toContain('wahrzeichen')
+ })
+
+ it('still places Einkaufstasche and Arbeitsplatz after their parts', () => {
+   const categories = [
+     cat('a', [
+       { german: 'die Einkaufstasche', zh: '购物袋' },
+       { german: 'der Arbeitsplatz', zh: '工作岗位' },
+       { german: 'der Einkauf', zh: '采购' },
+       { german: 'die Tasche', zh: '包' },
+       { german: 'die Arbeit', zh: '工作' },
+       { german: 'der Platz', zh: '位置' },
+     ]),
+   ]
+   const order = heads(categories)
+   expect(order.indexOf('einkauf')).toBeLessThan(order.indexOf('einkaufstasche'))
+   expect(order.indexOf('tasche')).toBeLessThan(order.indexOf('einkaufstasche'))
+   expect(order.indexOf('arbeit')).toBeLessThan(order.indexOf('arbeitsplatz'))
+   expect(order.indexOf('platz')).toBeLessThan(order.indexOf('arbeitsplatz'))
+ })
+
  it('ignores pronoun and short tokens in phrases', () => {
    const categories = [
      cat('a', [

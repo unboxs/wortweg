@@ -49,6 +49,12 @@ export const BANK_PATH_COMPOUND_FALSE_POSITIVES: readonly string[] = [
   'vorhersagen',
   // "Windrat" (bank typo for Windrad) must not split as Wind + Rat.
   'windrat',
+  // Hochzeit (wedding) cannot be derived from hoch + Zeit.
+  'hochzeit',
+  // großzügig: zügig (swift) does not help derive the meaning.
+  'großzügig',
+  // Wahrzeichen (landmark) is not wahr + Zeichen.
+  'wahrzeichen',
 ]
 
 const ARTICLE_RE = /^(?:der|die|das|ein|eine)\s+/i
@@ -106,6 +112,23 @@ export const BANK_PATH_BLOCKED_PARTS: readonly string[] = [
   'gegen',
   'seit',
   'ab',
+  // Separable-verb particles and verb prefixes must never be treated as
+  // compound parts. Simon's rule is about compounds whose meaning can be
+  // derived from simpler bank words; aufstehen, ausgehen, darstellen,
+  // durchaus, weitaus, aufrichtig, ausgelassen, aufzug, Aufsatz etc. must
+  // not be delayed merely because auf/aus/durch/dar can be split off.
+  // Prefer missing a compound over a false delay.
+  'auf',
+  'aus',
+  'dar',
+  'durch',
+  'ent',
+  'fort',
+  'hin',
+  'her',
+  'nieder',
+  'wieder',
+  'zurück',
   // Suffixes that coincide with bank lemmas must never be compound parts:
   // -bar (dankbar, scheinbar vs. bar = cash), -haft (dauerhaft, ernsthaft
   // vs. Haft = custody), -weise (normalerweise, sichtweise vs. weise =
