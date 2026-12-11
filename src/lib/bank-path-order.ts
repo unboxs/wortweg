@@ -202,17 +202,32 @@ function isBlockedPart(part: string): boolean {
   return BLOCKED_PARTS.has(part)
 }
 
+/**
+ * COM-41: stems (infinitive minus -en) are precomputed once per lemma set and
+ * cached by set identity, so isBankPart no longer scans the whole lemma set
+ * for every candidate part. Results are identical to the old per-part scan.
+ */
+const stemSetCache = new WeakMap<object, Set<string>>()
+
+function stemsForLemmaSet(lemmaSet: Set<string>): Set<string> {
+  const cached = stemSetCache.get(lemmaSet)
+  if (cached) return cached
+  const stems = new Set<string>()
+  for (const lemma of lemmaSet) {
+    const stem = stemOf(lemma)
+    if (stem !== null) stems.add(stem)
+  }
+  stemSetCache.set(lemmaSet, stems)
+  return stems
+}
+
 function isBankPart(part: string, lemmaSet: Set<string>): boolean {
   if (part.length < BANK_PATH_MIN_PART_LENGTH) return false
   if (isBlockedPart(part)) return false
   if (lemmaSet.has(part)) return true
   // Stem rule: a part may match a bank infinitive with trailing -en removed
   // (wohnen -> wohn, waschen -> wasch).
-  for (const lemma of lemmaSet) {
-    const stem = stemOf(lemma)
-    if (stem !== null && stem === part) return true
-  }
-  return false
+  return stemsForLemmaSet(lemmaSet).has(part)
 }
 
 function searchParts(
@@ -339,17 +354,20 @@ export function buildBankPathOrder(categories: BankCategory[]): BankPathWord[] {
   const lemmaIndex = new Map<string, number>()
   base.forEach((w, i) => lemmaIndex.set(normalizeBankHead(w.german), i))
   const lemmaSet = new Set(lemmaIndex.keys())
+  // COM-41: precompute stem -> index once (first lemma wins, matching the old
+  // insertion-order scan) instead of scanning every lemma per part.
+  const stemIndex = new Map<string, number>()
+  lemmaIndex.forEach((index, lemma) => {
+    const stem = stemOf(lemma)
+    if (stem !== null && !stemIndex.has(stem)) stemIndex.set(stem, index)
+  })
 
   function resolveLemmaIndex(part: string): number | undefined {
     const direct = lemmaIndex.get(part)
     if (direct !== undefined) return direct
    if (part.length < BANK_PATH_MIN_PART_LENGTH) return undefined
    if (isBlockedPart(part)) return undefined
-    for (const [lemma, index] of lemmaIndex) {
-      const stem = stemOf(lemma)
-      if (stem !== null && stem === part) return index
-    }
-    return undefined
+    return stemIndex.get(part)
   }
 
   const deps: Set<number>[] = base.map(() => new Set<number>())
@@ -402,9 +420,25 @@ export function buildBankPathChapters(
   return chapters
 }
 
+/**
+ * COM-41: the compound ordering pass is expensive (~1s on the full bank), so
+ * results are cached by categories-array identity and chapter size. Re-entering
+ * the bank tab reuses the computed chapters; the ordering itself is unchanged.
+ */
+const bankPathChapterCache = new Map<number, WeakMap<object, BankPathChapter[]>>()
+
 export function bankPathFromCategories(
   categories: BankCategory[],
   size = BANK_PATH_CHAPTER_NEW_SIZE,
 ): BankPathChapter[] {
-  return buildBankPathChapters(buildBankPathOrder(categories), size)
+  let bySize = bankPathChapterCache.get(size)
+  if (!bySize) {
+    bySize = new WeakMap<object, BankPathChapter[]>()
+    bankPathChapterCache.set(size, bySize)
+  }
+  const cached = bySize.get(categories)
+  if (cached) return cached
+  const chapters = buildBankPathChapters(buildBankPathOrder(categories), size)
+  bySize.set(categories, chapters)
+  return chapters
 }

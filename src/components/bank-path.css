@@ -1,0 +1,24 @@
+/* COM-41: bank vocab path only. Buttons shrink-to-fit even with display:block,
+   so make the clickable wrapper fill the row like CoursePath's <a> links.
+   These rules only affect button.course-path-link (bank path); the course path
+   uses <a>/<div> wrappers and is unchanged. */
+button.course-path-link {
+  width: 100%;
+  box-sizing: border-box;
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+}
+button.course-path-link:disabled {
+  cursor: default;
+}
+/* Invisible scroll sentinels used to reveal more chapters while scrolling. */
+.bank-path-sentinel {
+  height: 1px;
+  width: 100%;
+}
