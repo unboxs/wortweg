@@ -54,6 +54,9 @@ export interface BankDictationStep {
   promptZh: string
   answerDe: string
   speakText: string
+  /** 听写第二段「选意思」：中文选项（含正确答案，拼对后才出现） */
+  optionsZh: string[]
+  answerZh: string
 }
 
 export interface BankMatchStep {
@@ -223,6 +226,8 @@ export function buildBankRound(
           promptZh: word.zh,
           answerDe: word.german,
           speakText: word.german,
+          optionsZh: distractorZh(word, words, 4, rng),
+          answerZh: word.zh,
         })
       }
     } else {
@@ -232,6 +237,8 @@ export function buildBankRound(
         promptZh: word.zh,
         answerDe: word.german,
         speakText: word.german,
+        optionsZh: distractorZh(word, words, 4, rng),
+        answerZh: word.zh,
       })
     }
   })

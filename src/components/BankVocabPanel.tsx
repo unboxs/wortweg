@@ -680,7 +680,7 @@ export default function BankVocabPanel() {
           <div>
             <h2 className="text-lg font-extrabold tracking-tight">背单词</h2>
             <p className="mt-1 text-sm leading-relaxed text-zinc-500">
-              正序、乱序学一轮，不会的再正序、乱序；仍不会的先补缺强化，再补词、连线、翻译、默写轮番练。测试答对才标成学过；测试不会会从已学过拿掉。也能挑进 Headlist。
+              正序、乱序学一轮，不会的再正序、乱序；仍不会的先补缺强化，再补词、连线、翻译、听写（听音拼词+选意思）轮番练。测试答对才标成学过；测试不会会从已学过拿掉。也能挑进 Headlist。
             </p>
           </div>
         </div>
@@ -918,6 +918,8 @@ function BankRoundStepView({
       play(step.speakText)
       window.setTimeout(() => inputRef.current?.focus(), 0)
     } else if (step.kind === 'cloze' || step.kind === 'dictation') {
+      // 听写进入即播发音（界面不露词形与释义），单屏内同时拼写与选意思。
+      if (step.kind === 'dictation' && step.optionsZh.length > 0) play(step.speakText)
       // 状态已在渲染期间重置，autoFocus 在挂载时同步聚焦；0ms 定时器仅作兜底。
       window.setTimeout(() => inputRef.current?.focus(), 0)
     } else if (step.kind !== 'match' && step.kind !== 'translate-mc' && shouldAutofocusDrillInput()) {
@@ -956,17 +958,35 @@ function BankRoundStepView({
     else if (step.kind !== 'match') play(step.word.german, 1.35)
   }
 
+  /** 听写单屏：拼写正确且选对意思才 succeed（标学过）；只完成一半时给出提示。 */
+  const dictationSolved = (nextTyped: string, nextChosen: string | null) =>
+    step.kind === 'dictation' &&
+    typedAnswerMatches(nextTyped, step.answerDe) &&
+    (step.optionsZh.length === 0 || nextChosen === step.answerZh)
+
   const onTypedChange = (value: string) => {
     if (doneRef.current || statusRef.current !== 'idle') return
     setTyped(value)
-    if (typedAnswer && typedAnswerMatches(value, typedAnswer)) succeed()
+    if (step.kind === 'dictation') {
+      if (dictationSolved(value, chosen)) succeed()
+    } else if (typedAnswer && typedAnswerMatches(value, typedAnswer)) succeed()
   }
 
   const chooseMc = (zh: string) => {
-    if (step.kind !== 'translate-mc' || statusRef.current !== 'idle' || doneRef.current) return
-    setChosen(zh)
-    if (zh === step.answerZh) succeed()
-    else markWrong()
+    if (statusRef.current !== 'idle' || doneRef.current) return
+    if (step.kind === 'translate-mc') {
+      setChosen(zh)
+      if (zh === step.answerZh) succeed()
+      else markWrong()
+    } else if (step.kind === 'dictation') {
+      if (zh !== step.answerZh) {
+        setChosen(zh)
+        markWrong()
+        return
+      }
+      setChosen(zh)
+      if (dictationSolved(typed, zh)) succeed()
+    }
   }
 
   const dontKnow = () => {
@@ -984,7 +1004,7 @@ function BankRoundStepView({
     const action = classifyDrillKey(e, {
       inTextInput,
       allowUnknown: true,
-      allowMcDigits: step.kind === 'translate-mc',
+      allowMcDigits: step.kind === 'translate-mc' || step.kind === 'dictation',
     })
     if (action === 'replay') {
       e.preventDefault()
@@ -996,7 +1016,7 @@ function BankRoundStepView({
       dontKnow()
       return
     }
-    if (action.startsWith('mc-') && step.kind === 'translate-mc') {
+    if (action.startsWith('mc-') && (step.kind === 'translate-mc' || step.kind === 'dictation')) {
       const idx = Number(action.slice(3)) - 1
       const opt = step.optionsZh[idx]
       if (opt !== undefined) {
@@ -1020,7 +1040,9 @@ function BankRoundStepView({
       })
       if (verdict === 'advance') {
         e.preventDefault()
-        succeed()
+        if (step.kind === 'dictation') {
+          if (dictationSolved(typed, chosen)) succeed()
+        } else succeed()
       } else if (verdict === 'wrong') {
         e.preventDefault()
         markWrong()
@@ -1037,7 +1059,7 @@ function BankRoundStepView({
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [stepKey, typed, status])
+  }, [stepKey, typed, status, chosen])
 
   if (step.kind === 'match') {
     return (
@@ -1060,7 +1082,7 @@ function BankRoundStepView({
             ? step.mode === 'letter'
               ? '强化 · 补字母'
               : '强化 · 补词'
-            : '默写'
+            : '听写'
 
   return (
     <div className="card flex flex-col p-5">
@@ -1183,8 +1205,9 @@ function BankRoundStepView({
 
       {step.kind === 'dictation' && (
         <>
-          <p className="mt-3 text-base text-zinc-600 dark:text-zinc-300">听发音或看释义，默写德语</p>
-          <p className="mt-2 text-lg">{step.promptZh}</p>
+          <p className="mt-3 text-base text-zinc-600 dark:text-zinc-300">
+            听发音拼出单词{step.optionsZh.length > 0 ? '，再选出它的意思' : ''}
+          </p>
           <button type="button" className="btn btn-gold mt-4 min-h-12 w-full" onClick={() => play(step.speakText)}>
             <Volume2 size={16} /> 听单词
           </button>
@@ -1205,8 +1228,46 @@ function BankRoundStepView({
             enterKeyHint="done"
             onChange={(e) => onTypedChange(e.target.value)}
             onKeyDown={(e) => handleKey(e.nativeEvent, true)}
-            placeholder="默写德语…"
+            placeholder="听音拼写…"
           />
+          {step.optionsZh.length > 0 && (
+            <>
+              <p className="mt-4 text-sm text-zinc-500">这个词是什么意思？</p>
+              <div className={`mt-2 grid gap-2 ${shake ? 'course-answer-shake' : ''}`}>
+                {step.optionsZh.map((zh) => {
+                  let cls = 'card w-full p-4 text-left text-base transition hover:border-[#58cc02]/60 disabled:opacity-60'
+                  if (chosen === zh && zh === step.answerZh) cls += ' course-answer-correct'
+                  if (status === 'wrong' && chosen === zh) cls += ' course-answer-wrong'
+                  if (status === 'wrong' && zh === step.answerZh) cls += ' course-answer-correct'
+                  return (
+                    <button
+                      key={zh}
+                      type="button"
+                      disabled={status !== 'idle'}
+                      className={cls}
+                      onClick={() => chooseMc(zh)}
+                    >
+                      <span className="shortcut-hint mr-2 inline-block min-w-5 rounded border border-zinc-300 px-1 text-center text-xs text-zinc-400 dark:border-white/20">
+                        {step.optionsZh.indexOf(zh) + 1}
+                      </span>
+                      {zh}
+                    </button>
+                  )
+                })}
+              </div>
+              {status === 'idle' && step.optionsZh.length > 0 && (
+                <p className="mt-2 text-xs text-zinc-400">
+                  {typedAnswerMatches(typed, step.answerDe)
+                    ? chosen === step.answerZh
+                      ? ''
+                      : '拼写正确 · 再选出意思'
+                    : chosen === step.answerZh
+                      ? '意思选对了 · 把单词拼完整'
+                      : '拼写和意思都对才过关'}
+                </p>
+              )}
+            </>
+          )}
         </>
       )}
 
@@ -1215,7 +1276,13 @@ function BankRoundStepView({
           <p className="font-medium text-red-500 dark:text-red-300">
             正确答案：
             <span lang="de">
-              {step.kind === 'translate-mc' ? step.answerZh : step.kind === 'cloze' || step.kind === 'letter-gap' ? step.answer : step.answerDe}
+              {step.kind === 'translate-mc'
+                ? step.answerZh
+                : step.kind === 'dictation'
+                  ? `${step.answerDe} · ${step.answerZh}`
+                  : step.kind === 'cloze' || step.kind === 'letter-gap'
+                    ? step.answer
+                    : step.answerDe}
             </span>
           </p>
           <button type="button" className="btn btn-gold min-h-12 w-full" onClick={onWrongContinue}>
@@ -1226,7 +1293,9 @@ function BankRoundStepView({
       <button type="button" className="btn btn-ghost mt-4 min-h-12 w-full" onClick={dontKnow}>
         这个不会，记录
       </button>
-      <DesktopShortcutHint text={step.kind === 'translate-mc' ? TEST_MC_HINT : TEST_TYPED_HINT} />
+      <DesktopShortcutHint
+        text={step.kind === 'translate-mc' || step.kind === 'dictation' ? TEST_MC_HINT : TEST_TYPED_HINT}
+      />
     </div>
   )
 }

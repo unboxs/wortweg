@@ -253,6 +253,16 @@ export function buildPostLearnSteps(
   return [...buildLetterGapSteps(unknownAfterLearning), ...buildTestStepsForWords(sessionWords, rng)]
 }
 
+/** 中文四选一：正确答案 + 池内其他词的释义（去重打乱）。 */
+function optionsZhFor(word: BankWordRef, pool: BankWordRef[], rng: () => number): string[] {
+  const others = shuffleWith(
+    pool.filter((w) => w.key !== word.key && w.zh !== word.zh),
+    rng,
+  )
+  const opts = shuffleWith([word.zh, ...others.slice(0, 3).map((w) => w.zh)], rng)
+  return [...new Set(opts)].slice(0, 4)
+}
+
 export function buildTestStepsForWords(
   words: BankWordRef[],
   rng: () => number = Math.random,
@@ -271,20 +281,15 @@ export function buildTestStepsForWords(
   }
   // 3) 翻译 · 选中文 for every word (distractors from the pool)
   for (const word of words) {
-    const others = shuffleWith(
-      words.filter((w) => w.key !== word.key && w.zh !== word.zh),
-      rng,
-    )
-    const opts = shuffleWith([word.zh, ...others.slice(0, 3).map((w) => w.zh)], rng)
     steps.push({
       kind: 'translate-mc',
       word,
       promptDe: word.german,
-      optionsZh: [...new Set(opts)].slice(0, 4),
+      optionsZh: optionsZhFor(word, words, rng),
       answerZh: word.zh,
     })
   }
-  // 4) 默写 for every word
+  // 4) 听写 for every word：听发音拼词 → 选意思（两段都对才算过）
   for (const word of words) {
     steps.push({
       kind: 'dictation',
@@ -292,6 +297,8 @@ export function buildTestStepsForWords(
       promptZh: word.zh,
       answerDe: word.german,
       speakText: word.german,
+      optionsZh: optionsZhFor(word, words, rng),
+      answerZh: word.zh,
     })
   }
   return steps
