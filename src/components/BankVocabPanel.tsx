@@ -8,6 +8,7 @@ import { bankPathFromCategories } from '../lib/bank-path-order'
 import {
   clearBankPathReview,
   currentChapterNumber,
+  dueReviewWords,
   ensureReviewMigration,
   expandBankPathLearnedKeys,
   loadBankPathReview,
@@ -46,6 +47,8 @@ import {
 } from '../lib/bank-test-unknown'
 import {
   buildPostLearnSteps,
+  buildSingleRetryStep,
+  buildTestStepsForWords,
   mergeLearnMarks,
   nextPhaseAfterLearnMarks,
   orderedLearnQueue,
@@ -107,6 +110,8 @@ export default function BankVocabPanel() {
 
   /** COM-34 / t180: test-failed keys, hydrated from localStorage so refresh cannot write them back as 学过. */
   const testFailedRef = useRef<Set<BankLearnedKey>>(loadBankTestFailed())
+  /** 本轮已安排过错题重试的词：每词每轮最多重试一次，答错先重试、再错才记不会。 */
+  const retriedRef = useRef<Set<BankLearnedKey>>(new Set())
 
   /** COM-40: 章节线路图——每章 20 词，复合词靠后，学过的词按冷静期动态插入后续章节重温。 */
   const chapters = useMemo(() => bankPathFromCategories(BANK), [BANK])
@@ -121,6 +126,12 @@ export default function BankVocabPanel() {
       completedChapters,
     }).plans
   }, [bankStatus, chapters, learned, completedChapters])
+
+  /** 阶梯到期词（1/3/7/14/30 天）+ 立即重试词，供顶部「今日到期」直接组测试。 */
+  const dueWords = useMemo(() => {
+    if (bankStatus !== 'ready' || chapters.length === 0) return []
+    return dueReviewWords({ chapters, learned, review: loadBankPathReview(), today: dayKey() })
+  }, [bankStatus, chapters, learned])
 
   // 冷静期迁移 + 分配变化时持久化 review 状态。
   useEffect(() => {
@@ -139,6 +150,7 @@ export default function BankVocabPanel() {
   const refreshLearned = () => setLearned(loadBankLearned())
 
   const resetSessionFlags = () => {
+    retriedRef.current = new Set()
     setCardIdx(0)
     setLearn1Marks(new Map())
     setLearn2Marks(new Map())
@@ -167,6 +179,26 @@ export default function BankVocabPanel() {
     setPhase('learn1')
     setQueue(orderedLearnQueue(words))
     setView('learn')
+  }
+
+  /** 今日到期重温：只测不学，直接用轮番测试步；答对推进阶梯档位，答错走错题重试。 */
+  const startDueSession = () => {
+    const words = dueWords
+    if (words.length === 0) return
+    setActiveChapter(null)
+    setSessionWords(words)
+    setCategoryName('今日到期重温')
+    resetSessionFlags()
+    testFailedRef.current = clearTestFailedForWords(words)
+    const steps = buildTestStepsForWords(words)
+    if (steps.length === 0) return
+    setTestSteps(steps)
+    setStepIdx(0)
+    setRoundCorrect(0)
+    setRoundNewLearned([])
+    setFinished(false)
+    setPhase('test')
+    setView('test')
   }
 
   const play = (text: string, rate?: number) => {
@@ -261,6 +293,7 @@ export default function BankVocabPanel() {
     setUnknownWords(unknown)
     const cleared = clearTestFailedForWords(sessionWords)
     testFailedRef.current = cleared
+    retriedRef.current = new Set()
     const pool = sessionWords
     if (pool.length === 0) return
     // COM-37: reinforce still-unknown words with letter/word gaps, then rotating tests.
@@ -354,8 +387,8 @@ export default function BankVocabPanel() {
     setRoundNewLearned((prev) => prev.filter((k) => !keys.has(k)))
   }
 
-  const advanceTest = () => {
-    if (stepIdx + 1 >= testSteps.length) {
+  const advanceTest = (steps: BankRoundStep[] = testSteps) => {
+    if (stepIdx + 1 >= steps.length) {
       if (activeChapter != null) {
         markChapterCompleted(activeChapter)
         setCompletedChapters(loadCompletedChapters())
@@ -649,7 +682,22 @@ export default function BankVocabPanel() {
             advanceTest()
           }}
           onWrongContinue={() => {
-            if (step.kind !== 'match') recordTestUnknownBatch([step.word])
+            if (step.kind === 'match') {
+              advanceTest()
+              return
+            }
+            const word = step.word
+            // 错题先重试：换题型插到 3 题之后再测一次，对了不算不会；再错才记录。
+            if (!retriedRef.current.has(word.key) && step.kind !== 'letter-gap') {
+              retriedRef.current.add(word.key)
+              const retry = buildSingleRetryStep(word, sessionWords, step.kind)
+              const at = Math.min(stepIdx + 4, testSteps.length)
+              const nextSteps = [...testSteps.slice(0, at), retry, ...testSteps.slice(at)]
+              setTestSteps(nextSteps)
+              advanceTest(nextSteps)
+              return
+            }
+            recordTestUnknownBatch([word])
             advanceTest()
           }}
           onMatchComplete={(_ok, mismatchedGermans) => {
@@ -680,13 +728,18 @@ export default function BankVocabPanel() {
           <div>
             <h2 className="text-lg font-extrabold tracking-tight">背单词</h2>
             <p className="mt-1 text-sm leading-relaxed text-zinc-500">
-              正序、乱序学一轮，不会的再正序、乱序；仍不会的先补缺强化，再补词、连线、翻译、听写（听音拼词+选意思）轮番练。测试答对才标成学过；测试不会会从已学过拿掉。也能挑进 Headlist。
+              正序、乱序学一轮，不会的再正序、乱序；仍不会的先补缺强化，再补词、连线、翻译、听写（听音拼词+选意思）轮番练。测试答对才标成学过，答对后按 1/3/7/14/30 天阶梯到期重温，答错先换题型再测一次；测试不会会从已学过拿掉。也能挑进 Headlist。
             </p>
           </div>
         </div>
         <button type="button" className="btn btn-ghost w-full min-h-11" onClick={() => setView('learned')}>
           已学过 {learned.size} 词 · 管理 / 加入 Headlist
         </button>
+        {dueWords.length > 0 ? (
+          <button type="button" className="btn btn-gold w-full min-h-12" onClick={startDueSession}>
+            今日到期 {dueWords.length} 词 · 只测一轮
+          </button>
+        ) : null}
       </div>
 
       {bankStatus === 'loading' ? (

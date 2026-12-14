@@ -122,8 +122,10 @@ describe('COM-34 follow-up: BankVocabPanel source-level guards', () => {
     'utf8',
   )
 
-  it('onWrongContinue records the word as test-unknown', () => {
-    expect(src).toMatch(/onWrongContinue=\{\(\) => \{\s*\n\s*if \(step\.kind !== 'match'\) recordTestUnknownBatch\(\[step\.word\]\)/)
+  it('onWrongContinue retries once with a rotated step kind, then records test-unknown', () => {
+    expect(src).toContain('buildSingleRetryStep(word, sessionWords, step.kind)')
+    expect(src).toContain('retriedRef.current.add(word.key)')
+    expect(src).toMatch(/recordTestUnknownBatch\(\[word\]\)/)
   })
 
   it('recordTestDontKnow records the word as test-unknown', () => {

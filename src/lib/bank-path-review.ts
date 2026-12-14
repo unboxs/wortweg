@@ -5,10 +5,19 @@ export const BANK_PATH_REVIEW_STORAGE_KEY = 'wortweg-bank-path-review-v1'
 export const BANK_PATH_COMPLETED_STORAGE_KEY = 'wortweg-bank-path-completed-v1'
 export const BANK_PATH_REVIEW_COOLING_DAYS = 14
 export const BANK_PATH_CHAPTER_REVIEW_CAP = 20
+/** 阶梯重温间隔（天）：学过后 1、3、7、14、30 天各到期一次，过完 30 天档即稳固不再到期。 */
+export const BANK_REVIEW_INTERVALS_DAYS = [1, 3, 7, 14, 30] as const
+export const BANK_REVIEW_STABLE_STAGE = BANK_REVIEW_INTERVALS_DAYS.length
 
 export interface BankPathReviewState {
-  /** key -> YYYY-MM-DD when marked learned / last successful full review */
+  /** key -> YYYY-MM-DD when marked learned / last successful review */
   learnedDay: Record<string, string>
+  /** key -> ladder stage index into BANK_REVIEW_INTERVALS_DAYS (>= length = stable) */
+  stage?: Record<string, number>
+  /** key -> next due day (YYYY-MM-DD); absent for stable words */
+  nextDueDay?: Record<string, string>
+  /** key -> day the stage last advanced, so same-day repeat corrects don't skip rungs */
+  stageDay?: Record<string, string>
   /** first open day after feature; used to migrate old learned keys */
   migratedAt?: string
   /** key -> chapter number currently assigned for insertion (due or immediate fail retry) */
@@ -97,6 +106,9 @@ export function loadBankPathReview(storage?: ReadStorage): BankPathReviewState {
     const parsed = JSON.parse(raw) as BankPathReviewState
     return {
       learnedDay: parsed.learnedDay ?? {},
+      stage: parsed.stage,
+      nextDueDay: parsed.nextDueDay,
+      stageDay: parsed.stageDay,
       migratedAt: parsed.migratedAt,
       assignedChapter: parsed.assignedChapter,
       immediateRetry: parsed.immediateRetry,
@@ -126,10 +138,35 @@ export function markPathWordLearned(
   aliasKeys?: readonly string[],
 ): BankPathReviewState {
   const state = loadBankPathReview(storage as ReadStorage | undefined)
+  const allKeys = [key, ...(aliasKeys ?? [])]
+  // Ladder: first success enters stage 0 (due +1d); a success on a later day
+  // advances one rung. Same-day repeat corrects (several test steps per word)
+  // must not skip rungs — stageDay records the day the stage last advanced.
+  const prevStage = firstRecorded(state.stage, allKeys)
+  const prevStageDay = firstRecorded(state.stageDay, allKeys)
+  let stage: number
+  if (prevStage !== undefined && prevStageDay === today) stage = prevStage
+  else if (prevStage === undefined) stage = 0
+  else stage = Math.min(prevStage + 1, BANK_REVIEW_STABLE_STAGE)
+
   state.learnedDay[key] = today
+  if (!state.stage) state.stage = {}
+  if (!state.stageDay) state.stageDay = {}
+  if (!state.nextDueDay) state.nextDueDay = {}
+  // Canonical key owns the ladder records; clear alias copies so they can't win resolution.
+  for (const k of aliasKeys ?? []) {
+    delete state.stage[k]
+    delete state.stageDay[k]
+    delete state.nextDueDay[k]
+  }
+  state.stage[key] = stage
+  state.stageDay[key] = today
+  if (stage >= BANK_REVIEW_STABLE_STAGE) delete state.nextDueDay[key]
+  else state.nextDueDay[key] = addCalendarDays(today, BANK_REVIEW_INTERVALS_DAYS[stage])
+  if (Object.keys(state.nextDueDay).length === 0) delete state.nextDueDay
   // Clear retry / assignment on the canonical key and every alias so a stale
   // alias flag cannot keep resurfacing the word.
-  for (const k of [key, ...(aliasKeys ?? [])]) {
+  for (const k of allKeys) {
     delete state.immediateRetry?.[k]
     delete state.assignedChapter?.[k]
   }
@@ -152,7 +189,13 @@ export function markPathWordFailed(
   for (const k of [key, ...(aliasKeys ?? [])]) {
     delete state.learnedDay[k]
     delete state.assignedChapter?.[k]
+    delete state.stage?.[k]
+    delete state.nextDueDay?.[k]
+    delete state.stageDay?.[k]
   }
+  if (state.stage && Object.keys(state.stage).length === 0) delete state.stage
+  if (state.nextDueDay && Object.keys(state.nextDueDay).length === 0) delete state.nextDueDay
+  if (state.stageDay && Object.keys(state.stageDay).length === 0) delete state.stageDay
   if (!state.immediateRetry) state.immediateRetry = {}
   state.immediateRetry[key] = true
   saveBankPathReview(state, storage)
@@ -167,8 +210,17 @@ export function ensureReviewMigration(
   const state = loadBankPathReview(storage as ReadStorage | undefined)
   if (!state.migratedAt) {
     state.migratedAt = today
+    if (!state.stage) state.stage = {}
+    if (!state.nextDueDay) state.nextDueDay = {}
+    if (!state.stageDay) state.stageDay = {}
     for (const key of learnedKeys) {
-      if (!(key in state.learnedDay)) state.learnedDay[key] = today
+      if (!(key in state.learnedDay)) {
+        state.learnedDay[key] = today
+        // Migrated words keep the old ~14-day cadence: enter at the 14-day rung.
+        state.stage[key] = 3
+        state.stageDay[key] = today
+        state.nextDueDay[key] = addCalendarDays(today, BANK_PATH_REVIEW_COOLING_DAYS - 1)
+      }
     }
     saveBankPathReview(state, storage)
   }
@@ -244,6 +296,36 @@ function resolveLearnedDay(
   return earliest
 }
 
+/** First recorded value across canonical + alias keys (canonical wins). */
+function firstRecorded<T>(rec: Record<string, T> | undefined, allKeys: string[]): T | undefined {
+  if (!rec) return undefined
+  for (const k of allKeys) {
+    if (rec[k] !== undefined) return rec[k]
+  }
+  return undefined
+}
+
+/**
+ * Next due day for a word: explicit nextDueDay wins; otherwise stage ladder
+ * from the last-success day; legacy records (no stage) keep the old +13 cadence.
+ * Stable words (stage beyond the ladder) return undefined = never due.
+ */
+export function resolveNextDueDay(
+  state: BankPathReviewState,
+  allKeys: string[],
+  learnedDay?: string,
+): string | undefined {
+  const explicit = firstRecorded(state.nextDueDay, allKeys)
+  if (explicit) return explicit
+  const stage = firstRecorded(state.stage, allKeys)
+  const base = learnedDay ?? resolveLearnedDay(state, allKeys)
+  if (stage !== undefined) {
+    if (stage >= BANK_REVIEW_STABLE_STAGE || !base) return undefined
+    return addCalendarDays(base, BANK_REVIEW_INTERVALS_DAYS[stage])
+  }
+  return base ? reviewDueDay(base) : undefined
+}
+
 function resolveImmediate(state: BankPathReviewState, allKeys: string[]): boolean {
   for (const k of allKeys) {
     if (state.immediateRetry?.[k] === true) return true
@@ -273,6 +355,9 @@ export function planBankPathChapters(input: {
   const { chapters, learned, today, completedChapters } = input
   const state: BankPathReviewState = {
     learnedDay: { ...input.review.learnedDay },
+    stage: input.review.stage ? { ...input.review.stage } : undefined,
+    nextDueDay: input.review.nextDueDay ? { ...input.review.nextDueDay } : undefined,
+    stageDay: input.review.stageDay ? { ...input.review.stageDay } : undefined,
     migratedAt: input.review.migratedAt,
     assignedChapter: { ...(input.review.assignedChapter ?? {}) },
     immediateRetry: { ...(input.review.immediateRetry ?? {}) },
@@ -304,14 +389,24 @@ export function planBankPathChapters(input: {
         if (state.migratedAt) learnedDay = state.migratedAt
         else continue
       }
-      if (!isReviewDue(learnedDay, today)) continue
+      const nd = resolveNextDueDay(state, allKeys, learnedDay)
+      if (!nd || today < nd) continue
+      candidates.push({
+        word,
+        key,
+        allKeys,
+        originalChapter: entry.chapter,
+        dueDay: nd,
+        immediate,
+      })
+      continue
     }
     candidates.push({
       word,
       key,
       allKeys,
       originalChapter: entry.chapter,
-      dueDay: learnedDay ? reviewDueDay(learnedDay) : today,
+      dueDay: learnedDay ? resolveNextDueDay(state, allKeys, learnedDay) ?? today : today,
       immediate,
     })
   }
@@ -373,12 +468,59 @@ export function planBankPathChapters(input: {
 
   const next: BankPathReviewState = {
     learnedDay: state.learnedDay,
+    stage: state.stage && Object.keys(state.stage).length ? state.stage : undefined,
+    nextDueDay:
+      state.nextDueDay && Object.keys(state.nextDueDay).length ? state.nextDueDay : undefined,
+    stageDay: state.stageDay && Object.keys(state.stageDay).length ? state.stageDay : undefined,
     migratedAt: state.migratedAt,
     assignedChapter: Object.keys(nextAssigned).length ? nextAssigned : undefined,
     immediateRetry: Object.keys(nextRetry).length ? nextRetry : undefined,
   }
 
   return { plans, review: next }
+}
+
+/**
+ * 今日到期（含立即重试）的词池，供「今日到期重温」直接组测试。
+ * 与 planBankPathChapters 的候选口径一致，只是不分配章节。
+ */
+export function dueReviewWords(input: {
+  chapters: BankPathChapter[]
+  learned: ReadonlySet<BankLearnedKey>
+  review: BankPathReviewState
+  today: string
+  limit?: number
+}): BankPathWord[] {
+  const { chapters, learned, today } = input
+  const limit = input.limit ?? BANK_PATH_CHAPTER_REVIEW_CAP
+  const state = input.review
+  const due: Array<{ word: BankPathWord; dueDay: string; immediate: boolean }> = []
+  for (const ch of chapters) {
+    for (const word of ch.newWords) {
+      const allKeys = bankPathWordKeys(word)
+      const immediate = resolveImmediate(state, allKeys)
+      let learnedDay = resolveLearnedDay(state, allKeys)
+      if (immediate) {
+        if (learnedDay) continue
+        due.push({ word, dueDay: today, immediate })
+        continue
+      }
+      if (!allKeys.some((k) => learned.has(k))) continue
+      if (!learnedDay) {
+        if (!state.migratedAt) continue
+        learnedDay = state.migratedAt
+      }
+      const nd = resolveNextDueDay(state, allKeys, learnedDay)
+      if (!nd || today < nd) continue
+      due.push({ word, dueDay: nd, immediate })
+    }
+  }
+  due.sort((a, b) => {
+    if (a.immediate !== b.immediate) return a.immediate ? -1 : 1
+    if (a.dueDay !== b.dueDay) return a.dueDay < b.dueDay ? -1 : 1
+    return a.word.orderIndex - b.word.orderIndex
+  })
+  return due.slice(0, Math.max(0, limit)).map((d) => d.word)
 }
 
 export function sessionWordsForChapter(

@@ -304,6 +304,41 @@ export function buildTestStepsForWords(
   return steps
 }
 
+const RETRY_CYCLE = ['dictation', 'cloze', 'translate-mc'] as const
+
+/**
+ * 错题重试步：换一种题型再测同一词（干扰项仍从本轮词池取）。
+ * failedKind 决定轮换起点；未知题型从 dictation 起。
+ */
+export function buildSingleRetryStep(
+  word: BankWordRef,
+  pool: BankWordRef[],
+  failedKind: string,
+  rng: () => number = Math.random,
+): BankRoundStep {
+  const i = RETRY_CYCLE.indexOf(failedKind as (typeof RETRY_CYCLE)[number])
+  const kind = RETRY_CYCLE[(i + 1) % RETRY_CYCLE.length]
+  if (kind === 'cloze') return buildClozeStep(word)
+  if (kind === 'translate-mc') {
+    return {
+      kind: 'translate-mc',
+      word,
+      promptDe: word.german,
+      optionsZh: optionsZhFor(word, pool.length > 1 ? pool : [word], rng),
+      answerZh: word.zh,
+    }
+  }
+  return {
+    kind: 'dictation',
+    word,
+    promptZh: word.zh,
+    answerDe: word.german,
+    speakText: word.german,
+    optionsZh: optionsZhFor(word, pool.length > 1 ? pool : [word], rng),
+    answerZh: word.zh,
+  }
+}
+
 export interface LearnSessionStart {
   categoryId: string
   categoryName: string

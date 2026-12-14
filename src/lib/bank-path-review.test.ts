@@ -88,7 +88,7 @@ describe('bank-path-review', () => {
     expect(state.immediateRetry?.['jetzt']).toBe(true)
   })
 
-  it('Jetzt: learned day 1, appears in later chapter only on/after day 14', () => {
+  it('Jetzt: learned day 1, ladder due next day (1/3/7/14/30), inserted in a later chapter then', () => {
     const chapters = makeChapters()
     const learned = new Set(['jetzt'])
     const review = markPathWordLearned('jetzt', '2026-12-01', storage)
@@ -97,7 +97,7 @@ describe('bank-path-review', () => {
       chapters,
       learned,
       review,
-      today: '2026-12-13',
+      today: '2026-12-01',
       completedChapters: new Set(),
     })
     expect(early.plans.flatMap((p) => p.reviewWords.map((w) => w.key))).not.toContain('jetzt')
@@ -106,7 +106,7 @@ describe('bank-path-review', () => {
       chapters,
       learned,
       review,
-      today: '2026-12-14',
+      today: '2026-12-02',
       completedChapters: new Set(),
     })
     const ch2 = due.plans.find((p) => p.chapter === 2)!
