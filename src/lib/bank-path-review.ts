@@ -131,21 +131,29 @@ export function clearBankPathReview(storage?: FullStorage): void {
 
 // ---------- core API ----------
 
+/** 作答质量：流利通过正常进档；吃力通过（答对但慢/重播/删改多）不进档、次日再测。答错走 markPathWordFailed。 */
+export type PathWordQuality = 'fluent' | 'effortful'
+
 export function markPathWordLearned(
   key: BankLearnedKey,
   today: string,
   storage?: WriteStorage,
   aliasKeys?: readonly string[],
+  quality: PathWordQuality = 'fluent',
 ): BankPathReviewState {
   const state = loadBankPathReview(storage as ReadStorage | undefined)
   const allKeys = [key, ...(aliasKeys ?? [])]
   // Ladder: first success enters stage 0 (due +1d); a success on a later day
   // advances one rung. Same-day repeat corrects (several test steps per word)
   // must not skip rungs — stageDay records the day the stage last advanced.
+  // Effortful success (correct but slow/replayed/edited) holds the rung and
+  // is due again tomorrow instead of advancing.
   const prevStage = firstRecorded(state.stage, allKeys)
   const prevStageDay = firstRecorded(state.stageDay, allKeys)
+  const effortfulHold = quality === 'effortful' && prevStage !== undefined && prevStage < BANK_REVIEW_STABLE_STAGE
   let stage: number
-  if (prevStage !== undefined && prevStageDay === today) stage = prevStage
+  if (effortfulHold) stage = prevStage
+  else if (prevStage !== undefined && prevStageDay === today) stage = prevStage
   else if (prevStage === undefined) stage = 0
   else stage = Math.min(prevStage + 1, BANK_REVIEW_STABLE_STAGE)
 
@@ -162,6 +170,7 @@ export function markPathWordLearned(
   state.stage[key] = stage
   state.stageDay[key] = today
   if (stage >= BANK_REVIEW_STABLE_STAGE) delete state.nextDueDay[key]
+  else if (effortfulHold) state.nextDueDay[key] = addCalendarDays(today, 1)
   else state.nextDueDay[key] = addCalendarDays(today, BANK_REVIEW_INTERVALS_DAYS[stage])
   if (Object.keys(state.nextDueDay).length === 0) delete state.nextDueDay
   // Clear retry / assignment on the canonical key and every alias so a stale
@@ -480,29 +489,59 @@ export function planBankPathChapters(input: {
   return { plans, review: next }
 }
 
+export type ReviewPoolMode = 'due' | 'lastWeek' | 'all'
+
+/** today 所在周的周一（本地日历周，周一起）。 */
+export function mondayOfDay(day: string): string {
+  const d = parseDay(day)
+  d.setDate(d.getDate() - ((d.getDay() + 6) % 7))
+  return toDayKey(d)
+}
+
 /**
- * 今日到期（含立即重试）的词池，供「今日到期重温」直接组测试。
- * 与 planBankPathChapters 的候选口径一致，只是不分配章节。
+ * 跨章复习词池（不按章节分组）：
+ * - due：到期 + 立即重试，按到期日升序（最逾期先测）；
+ * - lastWeek：最近一次成功日落在上一自然周的词，按成功日倒序；
+ * - all：全部已学词，按词库顺序。
+ * limit 未给时 due 默认截到每批上限，其余模式返回全池（由调用方切批）。
  */
-export function dueReviewWords(input: {
+export function reviewPoolWords(input: {
   chapters: BankPathChapter[]
   learned: ReadonlySet<BankLearnedKey>
   review: BankPathReviewState
   today: string
+  mode?: ReviewPoolMode
   limit?: number
 }): BankPathWord[] {
   const { chapters, learned, today } = input
-  const limit = input.limit ?? BANK_PATH_CHAPTER_REVIEW_CAP
+  const mode = input.mode ?? 'due'
+  const limit = input.limit ?? (mode === 'due' ? BANK_PATH_CHAPTER_REVIEW_CAP : Number.MAX_SAFE_INTEGER)
   const state = input.review
-  const due: Array<{ word: BankPathWord; dueDay: string; immediate: boolean }> = []
+  const monday = mondayOfDay(today)
+  const lastWeekStart = addCalendarDays(monday, -7)
+  const lastWeekEnd = addCalendarDays(monday, -1)
+  const pool: Array<{ word: BankPathWord; dueDay: string; immediate: boolean; lastDay: string }> = []
   for (const ch of chapters) {
     for (const word of ch.newWords) {
       const allKeys = bankPathWordKeys(word)
       const immediate = resolveImmediate(state, allKeys)
       let learnedDay = resolveLearnedDay(state, allKeys)
+      const lastDay = firstRecorded(state.stageDay, allKeys) ?? learnedDay ?? ''
+      if (mode === 'all') {
+        if (allKeys.some((k) => learned.has(k)) || learnedDay) {
+          pool.push({ word, dueDay: today, immediate, lastDay })
+        }
+        continue
+      }
       if (immediate) {
         if (learnedDay) continue
-        due.push({ word, dueDay: today, immediate })
+        if (mode === 'due') pool.push({ word, dueDay: today, immediate, lastDay })
+        continue
+      }
+      if (mode === 'lastWeek') {
+        if (!learnedDay && !lastDay) continue
+        if (lastDay < lastWeekStart || lastDay > lastWeekEnd) continue
+        pool.push({ word, dueDay: lastDay, immediate, lastDay })
         continue
       }
       if (!allKeys.some((k) => learned.has(k))) continue
@@ -512,15 +551,29 @@ export function dueReviewWords(input: {
       }
       const nd = resolveNextDueDay(state, allKeys, learnedDay)
       if (!nd || today < nd) continue
-      due.push({ word, dueDay: nd, immediate })
+      pool.push({ word, dueDay: nd, immediate, lastDay })
     }
   }
-  due.sort((a, b) => {
-    if (a.immediate !== b.immediate) return a.immediate ? -1 : 1
-    if (a.dueDay !== b.dueDay) return a.dueDay < b.dueDay ? -1 : 1
+  pool.sort((a, b) => {
+    if (mode === 'lastWeek' && a.lastDay !== b.lastDay) return a.lastDay < b.lastDay ? 1 : -1
+    if (mode === 'due') {
+      if (a.immediate !== b.immediate) return a.immediate ? -1 : 1
+      if (a.dueDay !== b.dueDay) return a.dueDay < b.dueDay ? -1 : 1
+    }
     return a.word.orderIndex - b.word.orderIndex
   })
-  return due.slice(0, Math.max(0, limit)).map((d) => d.word)
+  return pool.slice(0, Math.max(0, limit)).map((d) => d.word)
+}
+
+/** 今日到期（含立即重试）的词池，供「今日到期重温」直接组测试（默认每批上限）。 */
+export function dueReviewWords(input: {
+  chapters: BankPathChapter[]
+  learned: ReadonlySet<BankLearnedKey>
+  review: BankPathReviewState
+  today: string
+  limit?: number
+}): BankPathWord[] {
+  return reviewPoolWords({ ...input, mode: 'due' })
 }
 
 export function sessionWordsForChapter(

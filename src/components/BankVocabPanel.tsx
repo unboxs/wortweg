@@ -8,7 +8,8 @@ import { bankPathFromCategories } from '../lib/bank-path-order'
 import {
   clearBankPathReview,
   currentChapterNumber,
-  dueReviewWords,
+  reviewPoolWords,
+  type ReviewPoolMode,
   ensureReviewMigration,
   expandBankPathLearnedKeys,
   loadBankPathReview,
@@ -45,6 +46,13 @@ import {
   loadBankTestFailed,
   splitMatchWords,
 } from '../lib/bank-test-unknown'
+import {
+  appendAnswerEvent,
+  baselineFor,
+  classifyAnswer,
+  loadAnswerEvents,
+  type AnswerQuality,
+} from '../lib/bank-answer-events'
 import {
   buildPostLearnSteps,
   buildSingleRetryStep,
@@ -105,6 +113,9 @@ export default function BankVocabPanel() {
   const [roundCorrect, setRoundCorrect] = useState(0)
   const [roundNewLearned, setRoundNewLearned] = useState<BankLearnedKey[]>([])
   const [finished, setFinished] = useState(false)
+  /** 首页复习池筛选（全部到期/上周学过/全部学过）；会话模式用于完成页「下一批」。 */
+  const [reviewMode, setReviewMode] = useState<ReviewPoolMode>('due')
+  const [reviewSessionMode, setReviewSessionMode] = useState<ReviewPoolMode | null>(null)
   const [pickedLearned, setPickedLearned] = useState<Set<BankLearnedKey>>(() => new Set())
   const [confirmClearLearned, setConfirmClearLearned] = useState(false)
 
@@ -127,10 +138,17 @@ export default function BankVocabPanel() {
     }).plans
   }, [bankStatus, chapters, learned, completedChapters])
 
-  /** 阶梯到期词（1/3/7/14/30 天）+ 立即重试词，供顶部「今日到期」直接组测试。 */
-  const dueWords = useMemo(() => {
-    if (bankStatus !== 'ready' || chapters.length === 0) return []
-    return dueReviewWords({ chapters, learned, review: loadBankPathReview(), today: dayKey() })
+  /** 跨章复习池三模式（不限量），供顶部复习区筛选与切批。 */
+  const reviewPools = useMemo(() => {
+    if (bankStatus !== 'ready' || chapters.length === 0) {
+      return { due: [], lastWeek: [], all: [] } as Record<ReviewPoolMode, BankWordRef[]>
+    }
+    const base = { chapters, learned, review: loadBankPathReview(), today: dayKey() }
+    return {
+      due: reviewPoolWords({ ...base, mode: 'due', limit: Number.MAX_SAFE_INTEGER }),
+      lastWeek: reviewPoolWords({ ...base, mode: 'lastWeek' }),
+      all: reviewPoolWords({ ...base, mode: 'all' }),
+    }
   }, [bankStatus, chapters, learned])
 
   // 冷静期迁移 + 分配变化时持久化 review 状态。
@@ -151,6 +169,7 @@ export default function BankVocabPanel() {
 
   const resetSessionFlags = () => {
     retriedRef.current = new Set()
+    setReviewSessionMode(null)
     setCardIdx(0)
     setLearn1Marks(new Map())
     setLearn2Marks(new Map())
@@ -181,14 +200,18 @@ export default function BankVocabPanel() {
     setView('learn')
   }
 
-  /** 今日到期重温：只测不学，直接用轮番测试步；答对推进阶梯档位，答错走错题重试。 */
-  const startDueSession = () => {
-    const words = dueWords
+  /** 跨章复习：只测不学组测试；全部学过模式打乱抽批，答错走错题重试。excludeKeys 供连续批次去重。 */
+  const startReviewSession = (mode: ReviewPoolMode = reviewMode, excludeKeys?: ReadonlySet<string>) => {
+    let pool = reviewPools[mode] ?? []
+    if (excludeKeys) pool = pool.filter((w) => !excludeKeys.has(w.key))
+    if (mode === 'all') pool = shuffledLearnQueue(pool)
+    const words = pool.slice(0, 20)
     if (words.length === 0) return
     setActiveChapter(null)
     setSessionWords(words)
-    setCategoryName('今日到期重温')
+    setCategoryName(mode === 'due' ? '到期复习' : mode === 'lastWeek' ? '上周学过复习' : '全部学过抽测')
     resetSessionFlags()
+    setReviewSessionMode(mode)
     testFailedRef.current = clearTestFailedForWords(words)
     const steps = buildTestStepsForWords(words)
     if (steps.length === 0) return
@@ -308,7 +331,7 @@ export default function BankVocabPanel() {
     setView('test')
   }
 
-  const onStepCorrect = (step: BankRoundStep) => {
+  const onStepCorrect = (step: BankRoundStep, quality: AnswerQuality = 'fluent') => {
     recordStudy(1)
     setRoundCorrect((n) => n + 1)
     const keys = keysToMarkLearnedOnCorrect(step, testFailedRef.current)
@@ -318,7 +341,8 @@ export default function BankVocabPanel() {
       const next = markBankLearned(keys)
       for (const k of keys) {
         // COM-40: 同一德语词可能以别名分类键被记为学过，标记时带上全部别名键。
-        markPathWordLearned(k, dayKey(), undefined, expandBankPathLearnedKeys(k, chapters))
+        // 吃力答对不进档、次日再测（quality=effortful），流利才推进阶梯。
+        markPathWordLearned(k, dayKey(), undefined, expandBankPathLearnedKeys(k, chapters), quality === 'effortful' ? 'effortful' : 'fluent')
       }
       setLearned(next)
       if (fresh.length) setRoundNewLearned((prev) => [...new Set([...prev, ...fresh])])
@@ -606,6 +630,10 @@ export default function BankVocabPanel() {
 
   if (view === 'test' && testSteps.length > 0) {
     if (finished) {
+      const sessionKeySet = new Set(sessionWords.map((w) => w.key))
+      const remainingReview = reviewSessionMode
+        ? reviewPools[reviewSessionMode].filter((w) => !sessionKeySet.has(w.key))
+        : []
       return (
         <div className="mx-auto flex w-full max-w-lg flex-col items-center px-4 pb-10 pt-6 text-center">
           <div className="card w-full p-6">
@@ -615,6 +643,18 @@ export default function BankVocabPanel() {
               做对 {roundCorrect} 题 · 本轮新学过 {roundNewLearned.length} 个词
             </p>
             <div className="mt-6 space-y-2">
+              {reviewSessionMode && remainingReview.length > 0 ? (
+                <button
+                  type="button"
+                  className="btn btn-gold w-full min-h-12"
+                  onClick={() => startReviewSession(reviewSessionMode, sessionKeySet)}
+                >
+                  下一批 · 还剩 {remainingReview.length} 词
+                </button>
+              ) : null}
+              {reviewSessionMode && remainingReview.length === 0 ? (
+                <p className="text-sm text-zinc-500 dark:text-zinc-400">这个池子已经测完啦</p>
+              ) : null}
               {activeChapter != null && plans.some((p) => p.chapter === activeChapter + 1) ? (
                 <button
                   type="button"
@@ -677,8 +717,8 @@ export default function BankVocabPanel() {
         <BankRoundStepView
           step={step}
           play={play}
-          onCorrect={() => {
-            onStepCorrect(step)
+          onCorrect={(quality) => {
+            onStepCorrect(step, quality)
             advanceTest()
           }}
           onWrongContinue={() => {
@@ -735,10 +775,45 @@ export default function BankVocabPanel() {
         <button type="button" className="btn btn-ghost w-full min-h-11" onClick={() => setView('learned')}>
           已学过 {learned.size} 词 · 管理 / 加入 Headlist
         </button>
-        {dueWords.length > 0 ? (
-          <button type="button" className="btn btn-gold w-full min-h-12" onClick={startDueSession}>
-            今日到期 {dueWords.length} 词 · 只测一轮
-          </button>
+        {bankStatus === 'ready' && learned.size > 0 ? (
+          <div className="space-y-2">
+            <p className="text-sm font-semibold">
+              复习 · 到期未复习 {reviewPools.due.length} 词
+              {reviewPools.due.length > 0 ? '（最逾期的先测）' : ''}
+            </p>
+            <div className="flex gap-2" role="tablist" aria-label="复习词池">
+              {(
+                [
+                  ['due', `全部到期 · ${reviewPools.due.length}`],
+                  ['lastWeek', `上周学过 · ${reviewPools.lastWeek.length}`],
+                  ['all', `全部学过 · ${reviewPools.all.length}`],
+                ] as const
+              ).map(([m, label]) => (
+                <button
+                  key={m}
+                  type="button"
+                  role="tab"
+                  aria-selected={reviewMode === m}
+                  className={`flex-1 rounded-xl border px-2 py-2 text-xs transition ${
+                    reviewMode === m
+                      ? 'border-[#58cc02]/60 bg-duo-soft font-bold text-duo'
+                      : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
+                  }`}
+                  onClick={() => setReviewMode(m)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            <button
+              type="button"
+              className="btn btn-gold w-full min-h-12"
+              disabled={reviewPools[reviewMode].length === 0}
+              onClick={() => startReviewSession(reviewMode)}
+            >
+              开始复习 · 本批 {Math.min(20, reviewPools[reviewMode].length)} 词
+            </button>
+          </div>
         ) : null}
       </div>
 
@@ -924,7 +999,8 @@ function BankRoundStepView({
 }: {
   step: BankRoundStep
   play: (text: string, rate?: number) => void
-  onCorrect: () => void
+  /** quality 由作答耗时/重播/删改判定（流利/吃力），决定阶梯是否进档 */
+  onCorrect: (quality: AnswerQuality) => void
   onWrongContinue: () => void
   onMatchComplete: (ok: boolean, mismatchedGermans: string[]) => void
   /** COM-34: 连线连错时立即记为本轮不会（不必等整组连完） */
@@ -946,6 +1022,11 @@ function BankRoundStepView({
 
   const inputRef = useRef<HTMLInputElement | null>(null)
   const doneRef = useRef(false)
+  // 作答计时：题面出现为起点；重播且未输入时重置起点（重播时长不算回忆时间）
+  const startRef = useRef(performance.now())
+  const firstKeyRef = useRef<number | null>(null)
+  const replaysRef = useRef(0)
+  const deletionsRef = useRef(0)
   const statusRef = useRef(status)
   statusRef.current = status
 
@@ -962,6 +1043,10 @@ function BankRoundStepView({
     setChosen(null)
     setShake(false)
     doneRef.current = false
+    startRef.current = performance.now()
+    firstKeyRef.current = null
+    replaysRef.current = 0
+    deletionsRef.current = 0
   }
 
   useEffect(() => {
@@ -988,11 +1073,42 @@ function BankRoundStepView({
         ? step.answerDe
         : ''
 
+  /** 记录本次作答事件并判定质量（连线无单一词、用时不计）。 */
+  const recordAnswer = (correct: boolean): AnswerQuality => {
+    if (step.kind === 'match') return 'fluent'
+    const now = performance.now()
+    const latencyMs = Math.max(0, Math.round(now - startRef.current))
+    const firstKeyMs = Math.max(0, Math.round((firstKeyRef.current ?? now) - startRef.current))
+    const base = baselineFor(step.word.german, loadAnswerEvents())
+    const quality = classifyAnswer({
+      correct,
+      latencyMs,
+      firstKeyMs,
+      replays: replaysRef.current,
+      deletions: deletionsRef.current,
+      baselineMs: base.latencyMs,
+      firstKeyBaselineMs: base.firstKeyMs,
+    })
+    appendAnswerEvent({
+      key: step.word.key,
+      kind: step.kind,
+      correct,
+      quality,
+      latencyMs,
+      firstKeyMs,
+      replays: replaysRef.current,
+      deletions: deletionsRef.current,
+      at: Date.now(),
+    })
+    return quality
+  }
+
   const succeed = () => {
     if (doneRef.current) return
     doneRef.current = true
+    const quality = recordAnswer(true)
     setStatus('correct')
-    onCorrect()
+    onCorrect(quality)
   }
 
   const markWrong = () => {
@@ -1004,6 +1120,7 @@ function BankRoundStepView({
       play(step.speakText, 1.35)
       return
     }
+    recordAnswer(false)
     setStatus('wrong')
     setShake(true)
     window.setTimeout(() => setShake(false), 420)
@@ -1019,6 +1136,8 @@ function BankRoundStepView({
 
   const onTypedChange = (value: string) => {
     if (doneRef.current || statusRef.current !== 'idle') return
+    if (firstKeyRef.current == null && value.length > 0) firstKeyRef.current = performance.now()
+    if (value.length < typed.length) deletionsRef.current += typed.length - value.length
     setTyped(value)
     if (step.kind === 'dictation') {
       if (dictationSolved(value, chosen)) succeed()
@@ -1045,10 +1164,21 @@ function BankRoundStepView({
   const dontKnow = () => {
     if (doneRef.current) return
     doneRef.current = true
+    recordAnswer(false)
     onDontKnow()
   }
 
+  const countReplay = () => {
+    replaysRef.current += 1
+    // 未输入时重播：计时从这次重播后重新起算，不把听音频的时间算成回忆迟缓
+    if (typed === '') {
+      startRef.current = performance.now()
+      firstKeyRef.current = null
+    }
+  }
+
   const replayAudio = () => {
+    countReplay()
     if (step.kind === 'dictation' || step.kind === 'letter-gap') play(step.speakText)
     else if (step.kind !== 'match') play(step.word.german)
   }
@@ -1261,7 +1391,7 @@ function BankRoundStepView({
           <p className="mt-3 text-base text-zinc-600 dark:text-zinc-300">
             听发音拼出单词{step.optionsZh.length > 0 ? '，再选出它的意思' : ''}
           </p>
-          <button type="button" className="btn btn-gold mt-4 min-h-12 w-full" onClick={() => play(step.speakText)}>
+          <button type="button" className="btn btn-gold mt-4 min-h-12 w-full" onClick={() => { countReplay(); play(step.speakText) }}>
             <Volume2 size={16} /> 听单词
           </button>
           <input

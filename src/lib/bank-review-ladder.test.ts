@@ -3,10 +3,13 @@ import type { BankPathChapter, BankPathWord } from './bank-path-order'
 import {
   dueReviewWords,
   ensureReviewMigration,
+  loadBankPathReview,
   markPathWordFailed,
   markPathWordLearned,
+  mondayOfDay,
   planBankPathChapters,
   resolveNextDueDay,
+  reviewPoolWords,
   type BankPathReviewState,
 } from './bank-path-review'
 import { buildSingleRetryStep } from './bank-vocab-learn'
@@ -67,6 +70,32 @@ describe('阶梯重温 1/3/7/14/30', () => {
     expect(s.stage?.['jetzt']).toBe(5)
     expect(s.nextDueDay?.['jetzt']).toBeUndefined()
     expect(resolveNextDueDay(s, ['jetzt'])).toBeUndefined()
+  })
+
+  it('吃力答对不进档、次日到期；次日流利通过才进档', () => {
+    const storage = new MemoryStorage()
+    markPathWordLearned('jetzt', '2026-12-01', storage) // stage 0, due 12-02
+    let s = markPathWordLearned('jetzt', '2026-12-02', storage, undefined, 'effortful')
+    expect(s.stage?.['jetzt']).toBe(0)
+    expect(s.nextDueDay?.['jetzt']).toBe('2026-12-03')
+    // 次日再流利答对：stageDay 是 12-02，12-03 已是新的一天，进一档
+    s = markPathWordLearned('jetzt', '2026-12-03', storage, undefined, 'fluent')
+    expect(s.stage?.['jetzt']).toBe(1)
+    expect(s.nextDueDay?.['jetzt']).toBe('2026-12-06')
+  })
+
+  it('稳固词吃力答对不复活到期', () => {
+    const storage = new MemoryStorage()
+    markPathWordLearned('jetzt', '2026-12-01', storage)
+    markPathWordLearned('jetzt', '2026-12-02', storage)
+    markPathWordLearned('jetzt', '2026-12-05', storage)
+    markPathWordLearned('jetzt', '2026-12-12', storage)
+    markPathWordLearned('jetzt', '2026-12-26', storage)
+    const s = markPathWordLearned('jetzt', '2027-01-25', storage) // stage 5 stable
+    expect(s.stage?.['jetzt']).toBe(5)
+    const s2 = markPathWordLearned('jetzt', '2027-03-01', storage, undefined, 'effortful')
+    expect(s2.stage?.['jetzt']).toBe(5)
+    expect(s2.nextDueDay?.['jetzt']).toBeUndefined()
   })
 
   it('答错清档位与到期日，并置立即重试', () => {
@@ -132,6 +161,41 @@ describe('阶梯重温 1/3/7/14/30', () => {
       completedChapters: new Set(),
     })
     expect(nextDay.plans.find((p) => p.chapter === 2)!.reviewWords.map((w) => w.key)).toContain('jetzt')
+  })
+})
+
+describe('跨章复习池模式', () => {
+  it('mondayOfDay: 周一为本周起点', () => {
+    expect(mondayOfDay('2026-12-07')).toBe('2026-12-07') // Monday
+    expect(mondayOfDay('2026-12-06')).toBe('2026-11-30') // Sunday -> previous Monday
+    expect(mondayOfDay('2026-12-02')).toBe('2026-11-30')
+  })
+
+  it('lastWeek 只含上周一至上周日成功过的词；all 含全部已学', () => {
+    const storage = new MemoryStorage()
+    // 上周三（2026-12-02）学过 jetzt；上周日 und；本周一（12-07）aber 不入上周池
+    markPathWordLearned('jetzt', '2026-12-02', storage)
+    markPathWordLearned('und', '2026-12-06', storage)
+    markPathWordLearned('aber', '2026-12-07', storage)
+    const review = loadBankPathReview(storage)
+    const learned = new Set(['jetzt', 'und', 'aber'])
+    const lastWeek = reviewPoolWords({
+      chapters: makeChapters(),
+      learned,
+      review,
+      today: '2026-12-07',
+      mode: 'lastWeek',
+    })
+    // 按成功日倒序：und (12-06) 在 jetzt (12-02) 前
+    expect(lastWeek.map((w) => w.key)).toEqual(['und', 'jetzt'])
+    const all = reviewPoolWords({
+      chapters: makeChapters(),
+      learned,
+      review,
+      today: '2026-12-07',
+      mode: 'all',
+    })
+    expect(all.map((w) => w.key)).toEqual(['jetzt', 'und', 'aber'])
   })
 })
 
