@@ -14,7 +14,7 @@ import { prefersFinePointer } from '../lib/teach-swipe-hint'
 import { speakSequence, unlockMobileSpeech } from '../lib/tts'
 import { pickSpellQuestion, spellable, toSpelling, type SpellQ } from '../lib/spell-dictation'
 import { numberToGerman, type RangeId } from '../lib/numbers'
-import { normalizeDe } from '../lib/goldlist'
+import { dayKey } from '../lib/goldlist'
 import { buildExercise, shuffle, type ExEntry } from '../lib/exercises'
 import { takeInDeckOrder } from '../lib/apkg/order'
 import { listNotes } from '../lib/apkg/storage'
@@ -56,6 +56,17 @@ import {
 import { revokeDeckObjectUrls } from '../lib/apkg/playback'
 import { commitDeckRemoval } from '../lib/apkg/remove-deck'
 import { deleteDeck } from '../lib/apkg/storage'
+import { BANK_LEARNED_CHANGED_EVENT, loadBankLearned } from '../lib/bank-learned'
+import { bankPathFromCategories } from '../lib/bank-path-order'
+import {
+  currentChapterNumber,
+  loadBankPathReview,
+  loadCompletedChapters,
+  reviewPoolWords,
+} from '../lib/bank-path-review'
+import { activeCourseIdOf, currentUnitId, loadCourseProgress } from '../lib/course-progress'
+import { ALL_UNITS } from '../data/courses/catalog'
+import { masteredHeads, wordHeadKey } from '../lib/word-mastery'
 
 /**
  * 学习区（全屏沉浸）：冷却期里唯一该待的地方。
@@ -173,7 +184,58 @@ export default function Study() {
   }, [importedDecks, decksReady])
 
   const mastered = useMemo(() => lists.flatMap((l) => l.entries).filter((e) => e.mastered), [lists])
-  const used = useMemo(() => new Set(lists.flatMap((l) => l.entries.map((e) => normalizeDe(e.german)))), [lists])
+  // 统一词形「已会」集合：Goldlist 在册词 + 背单词已学键。Anki 外来卡与词库探索
+  // 都按词形键去重（der Käse 与 Käse 视为同一词），背单词新标记时经事件刷新。
+  const [bankLearnedTick, setBankLearnedTick] = useState(0)
+  useEffect(() => {
+    const onChange = () => setBankLearnedTick((n) => n + 1)
+    window.addEventListener(BANK_LEARNED_CHANGED_EVENT, onChange)
+    return () => window.removeEventListener(BANK_LEARNED_CHANGED_EVENT, onChange)
+  }, [])
+  const knownHeads = useMemo(
+    () =>
+      masteredHeads({
+        bankLearned: loadBankLearned(),
+        goldlistGerman: lists.flatMap((l) => l.entries.map((e) => e.german)),
+      }),
+    // bankLearnedTick 变化表示背单词已学集合已变，需重算
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [lists, bankLearnedTick],
+  )
+  /** 每套牌组里已会的张数（按统一词形计），供书架展示，不改变外来内容。 */
+  const deckKnownCounts = useMemo(() => {
+    const out: Record<string, { known: number; total: number }> = {}
+    for (const deck of importedDecks) {
+      const notes = noteBank.get(deck.id) ?? []
+      out[deck.id] = {
+        known: notes.filter((n) => knownHeads.has(wordHeadKey(n.german))).length,
+        total: notes.length,
+      }
+    }
+    return out
+  }, [importedDecks, noteBank, knownHeads])
+
+  /** 今日计划：到期复习数（背单词阶梯池）+ 当前课程单元 + 当前背单词章节。 */
+  const todayPlan = useMemo(() => {
+    const dueCount =
+      BANK.length > 0
+        ? reviewPoolWords({
+            chapters: bankPathFromCategories(BANK),
+            learned: loadBankLearned(),
+            review: loadBankPathReview(),
+            today: dayKey(),
+            mode: 'due',
+            limit: Number.MAX_SAFE_INTEGER,
+          }).length
+        : 0
+    const progress = loadCourseProgress()
+    const unitId = currentUnitId(progress, activeCourseIdOf(progress))
+    const unit = unitId ? ALL_UNITS.find((u) => u.id === unitId) : undefined
+    const chapters = bankPathFromCategories(BANK)
+    const chapter = chapters.length ? currentChapterNumber(chapters.length, loadCompletedChapters()) : 0
+    return { dueCount, unitId, unitTitle: unit?.title, chapter }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [BANK, bankLearnedTick, homeTab])
 
   const speakFirstFromGesture = (cards: StudyCard[]) => {
     // 练习模式的题型要等渲染后才知道该不该读，避免在点击里泄题
@@ -209,7 +271,7 @@ export default function Study() {
   const startExplore = (themeId: string) => {
     const cat = BANK.find((c) => c.id === themeId)
     if (!cat) return
-    const fresh = cat.entries.filter((e) => !used.has(normalizeDe(e.german)))
+    const fresh = cat.entries.filter((e) => !knownHeads.has(wordHeadKey(e.german)))
     const next = shuffle(fresh).slice(0, 25).map((entry) => ({ german: entry.german, zh: entry.zh, example: entry.example, tags: [themeId] }))
     setMode('explore')
     setTheme(themeId)
@@ -226,7 +288,7 @@ export default function Study() {
     const deck = importedDecks.find((item) => item.id === deckId)
     const notes = noteBank.get(deckId)
     if (!deck || !notes) return
-    const fresh = notes.filter((note) => !used.has(normalizeDe(note.german)))
+    const fresh = notes.filter((note) => !knownHeads.has(wordHeadKey(note.german)))
     const next = takeInDeckOrder(fresh, deck.guids, 25, afterGuid).map((note) => {
       const seed = noteToSeed(note, deck.name)
       return { ...seed, fromImport: true }
@@ -530,6 +592,39 @@ export default function Study() {
             homeTab === 'course' ? 'pt-0' : 'pt-3'
           } ${homeTab === 'anki' ? 'max-w-lg space-y-4 px-4' : ''}`}
         >
+          <div className={`mx-auto mb-4 w-full max-w-lg px-4 ${homeTab === 'course' ? 'pt-3' : ''} ${homeTab === 'anki' ? 'px-0' : ''}`}>
+            <div className="card space-y-2 p-4">
+              <p className="text-sm font-semibold">今日计划</p>
+              <div className="flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  className="btn btn-gold min-h-11 flex-1 text-sm"
+                  onClick={() => setHomeTab('bank')}
+                >
+                  到期复习 {todayPlan.dueCount} 词
+                </button>
+                {todayPlan.unitId ? (
+                  <button
+                    type="button"
+                    className="btn btn-ghost min-h-11 flex-1 text-sm"
+                    onClick={() => nav(`/course/${todayPlan.unitId}`)}
+                  >
+                    <span className="min-w-0 truncate">继续课程 · {todayPlan.unitTitle}</span>
+                  </button>
+                ) : null}
+                {todayPlan.chapter > 0 ? (
+                  <button
+                    type="button"
+                    className="btn btn-ghost min-h-11 flex-1 text-sm"
+                    onClick={() => setHomeTab('bank')}
+                  >
+                    第 {todayPlan.chapter} 章新词
+                  </button>
+                ) : null}
+              </div>
+              <p className="text-xs text-zinc-400">先清到期，再学新词，最后推进一节课程。</p>
+            </div>
+          </div>
           {homeTab === 'quest' ? (
             <div
               role="tabpanel"
@@ -570,6 +665,7 @@ export default function Study() {
                 decks={importedDecks}
                 catalogReady={decksReady}
                 ready={decksReady && notesReady}
+                knownCounts={deckKnownCounts}
                 onOpen={(deckId) => startImported(deckId)}
               />
             </div>
@@ -939,11 +1035,14 @@ function MyDecksCourseEntries({
   decks,
   catalogReady,
   ready,
+  knownCounts,
   onOpen,
 }: {
   decks: { id: string; name: string; level?: string; noteCount: number }[]
   catalogReady: boolean
   ready: boolean
+  /** 按统一词形已会的张数（外来卡牌只做展示与去重，不改内容） */
+  knownCounts?: Record<string, { known: number; total: number }>
   onOpen: (deckId: string) => void
 }) {
   const view = ankiStudyView(catalogReady, decks.length)
@@ -1009,7 +1108,12 @@ function MyDecksCourseEntries({
                   <span className="anki-book-title">{deck.name}</span>
                   {deck.level ? <span className="anki-book-level">{deck.level}</span> : null}
                 </button>
-                <div className="anki-book-caption">{deck.noteCount} 张</div>
+                <div className="anki-book-caption">
+                  {deck.noteCount} 张
+                  {knownCounts?.[deck.id] && knownCounts[deck.id].known > 0
+                    ? ` · 已会 ${knownCounts[deck.id].known}`
+                    : ''}
+                </div>
                 <button
                   type="button"
                   className="btn btn-ghost anki-book-delete h-11 text-sm text-red-600 dark:text-red-300"

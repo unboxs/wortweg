@@ -98,6 +98,42 @@ export function baselineFor(
   }
 }
 
+export interface RetentionStats {
+  /** 与上次作答间隔 ≥20 小时的作答次数（真正的间隔再答） */
+  returning: number
+  /** 其中答对次数 */
+  returningCorrect: number
+  /** 全部答对作答中吃力作答占比 0-1 */
+  effortfulShare: number
+}
+
+/** 间隔保持率：同词两次作答间隔 ≥20 小时才算一次再答，首答不计。 */
+export function retentionStats(events: readonly AnswerEvent[]): RetentionStats {
+  const sorted = [...events].sort((a, b) => a.at - b.at)
+  const prevByKey = new Map<string, number>()
+  let returning = 0
+  let returningCorrect = 0
+  let correct = 0
+  let effortful = 0
+  for (const e of sorted) {
+    if (e.correct) {
+      correct++
+      if (e.quality === 'effortful') effortful++
+    }
+    const prev = prevByKey.get(e.key)
+    if (prev !== undefined && e.at - prev >= 20 * 3600 * 1000) {
+      returning++
+      if (e.correct) returningCorrect++
+    }
+    prevByKey.set(e.key, e.at)
+  }
+  return {
+    returning,
+    returningCorrect,
+    effortfulShare: correct > 0 ? effortful / correct : 0,
+  }
+}
+
 export interface ClassifyInput {
   correct: boolean
   latencyMs: number

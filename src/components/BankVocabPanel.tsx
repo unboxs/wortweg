@@ -51,8 +51,10 @@ import {
   baselineFor,
   classifyAnswer,
   loadAnswerEvents,
+  retentionStats,
   type AnswerQuality,
 } from '../lib/bank-answer-events'
+import { ShadowRead } from './ShadowRead'
 import {
   buildPostLearnSteps,
   buildSingleRetryStep,
@@ -150,6 +152,9 @@ export default function BankVocabPanel() {
       all: reviewPoolWords({ ...base, mode: 'all' }),
     }
   }, [bankStatus, chapters, learned])
+
+  /** 间隔保持率（作答事件统计）：间隔 ≥20 小时的再答正确率，样本够了才展示。 */
+  const retention = useMemo(() => retentionStats(loadAnswerEvents()), [learned])
 
   // 冷静期迁移 + 分配变化时持久化 review 状态。
   useEffect(() => {
@@ -813,6 +818,12 @@ export default function BankVocabPanel() {
             >
               开始复习 · 本批 {Math.min(20, reviewPools[reviewMode].length)} 词
             </button>
+            {retention.returning >= 10 ? (
+              <p className="text-xs text-zinc-400">
+                间隔再答正确率 {Math.round((retention.returningCorrect / retention.returning) * 100)}% ·
+                吃力作答 {Math.round(retention.effortfulShare * 100)}%（样本 {retention.returning} 次）
+              </p>
+            ) : null}
           </div>
         ) : null}
       </div>
@@ -1413,6 +1424,12 @@ function BankRoundStepView({
             onKeyDown={(e) => handleKey(e.nativeEvent, true)}
             placeholder="听音拼写…"
           />
+          {typedAnswerMatches(typed, step.answerDe) && status === 'idle' ? (
+            <div className="mt-3 flex items-center gap-2">
+              <span className="text-sm text-zinc-500">拼对了，读一遍：</span>
+              <ShadowRead text={step.answerDe} sessionKey={stepKey} capsule label="跟读" />
+            </div>
+          ) : null}
           {step.optionsZh.length > 0 && (
             <>
               <p className="mt-4 text-sm text-zinc-500">这个词是什么意思？</p>

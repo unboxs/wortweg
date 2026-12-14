@@ -4,6 +4,7 @@ import {
   baselineFor,
   classifyAnswer,
   loadAnswerEvents,
+  retentionStats,
   type AnswerEvent,
 } from './bank-answer-events'
 
@@ -77,6 +78,21 @@ describe('baselineFor 与事件存储', () => {
     // 无样本：800 + 350*len
     expect(baselineFor('Haus', []).latencyMs).toBe(800 + 350 * 4)
     expect(baselineFor('die Schule', []).latencyMs).toBe(800 + 350 * 6)
+  })
+
+  it('retentionStats 只计间隔 ≥20 小时的再答，并算吃力占比', () => {
+    const h = 3600 * 1000
+    const events = [
+      ev({ key: 'a1::Haus', at: 0, correct: true }),
+      ev({ key: 'a1::Haus', at: 2 * h, correct: true }), // 同日，不计再答
+      ev({ key: 'a1::Haus', at: 30 * h, correct: true, quality: 'effortful' }), // 再答对（吃力）
+      ev({ key: 'a1::Haus', at: 60 * h, correct: false, quality: 'fail' }), // 再答错
+      ev({ key: 'a1::Baum', at: 0, correct: true }), // 首答不计
+    ]
+    const s = retentionStats(events)
+    expect(s.returning).toBe(2)
+    expect(s.returningCorrect).toBe(1)
+    expect(s.effortfulShare).toBeCloseTo(0.25) // 4 次答对里 1 次吃力
   })
 
   it('appendAnswerEvent 持久化并截断到最近 500 条', () => {
