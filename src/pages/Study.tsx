@@ -1,7 +1,7 @@
 import { startTransition, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { ArrowRight, BookA, BookOpen, Gem, Headphones, Hash, Keyboard, Layers, Link2, ListOrdered, Map as MapIcon, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, Swords, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
+import { ArrowRight, BookA, BookOpen, CalendarCheck, Gem, Headphones, Hash, Keyboard, Layers, Link2, ListOrdered, Map as MapIcon, MapPin, PlusCircle, RefreshCw, Shuffle, SkipBack, Swords, TextCursorInput, Turtle, Volume2, X } from 'lucide-react'
 import { useStore, type NewEntrySeed } from '../store'
 import type { Entry } from '../types'
 import { useSpeech } from '../hooks/useSpeech'
@@ -133,6 +133,7 @@ export default function Study() {
 
   const [mode, setMode] = useState<Mode | null>(null)
   const [homeTab, setHomeTab] = useState<'quest' | 'course' | 'bank' | 'anki'>('course')
+  const [planOpen, setPlanOpen] = useState(false)
   const [spellBoot, setSpellBoot] = useState<{ q: SpellQ; alreadyPlaying: boolean } | null>(null)
   const [numberBoot, setNumberBoot] = useState<{ n: number; rangeId: RangeId; alreadyPlaying: boolean } | null>(null)
   const [theme, setTheme] = useState<string | null>(null)
@@ -512,9 +513,22 @@ export default function Study() {
                 <Headphones size={20} className="text-[#58cc02]" />
                 学习模式
               </div>
-              <button type="button" onClick={() => nav('/')} className="btn btn-ghost h-9">
-                <X size={15} /> 退出
-              </button>
+              <div className="flex shrink-0 items-center gap-1">
+                {homeTab !== 'bank' ? (
+                  <button
+                    type="button"
+                    className="btn btn-ghost h-9 text-xs"
+                    aria-label="今日计划"
+                    onClick={() => setPlanOpen(true)}
+                  >
+                    <CalendarCheck size={15} />
+                    今日计划{todayPlan.dueCount > 0 ? ` · 到期${todayPlan.dueCount}` : ''}
+                  </button>
+                ) : null}
+                <button type="button" onClick={() => nav('/')} className="btn btn-ghost h-9">
+                  <X size={15} /> 退出
+                </button>
+              </div>
             </div>
             <div className="study-home-tabs" role="tablist" aria-label="学习模式分区">
               <button
@@ -592,39 +606,6 @@ export default function Study() {
             homeTab === 'course' ? 'pt-0' : 'pt-3'
           } ${homeTab === 'anki' ? 'max-w-lg space-y-4 px-4' : ''}`}
         >
-          <div className={`mx-auto mb-4 w-full max-w-lg px-4 ${homeTab === 'course' ? 'pt-3' : ''} ${homeTab === 'anki' ? 'px-0' : ''}`}>
-            <div className="card space-y-2 p-4">
-              <p className="text-sm font-semibold">今日计划</p>
-              <div className="flex flex-wrap gap-2">
-                <button
-                  type="button"
-                  className="btn btn-gold min-h-11 flex-1 text-sm"
-                  onClick={() => setHomeTab('bank')}
-                >
-                  到期复习 {todayPlan.dueCount} 词
-                </button>
-                {todayPlan.unitId ? (
-                  <button
-                    type="button"
-                    className="btn btn-ghost min-h-11 flex-1 text-sm"
-                    onClick={() => nav(`/course/${todayPlan.unitId}`)}
-                  >
-                    <span className="min-w-0 truncate">继续课程 · {todayPlan.unitTitle}</span>
-                  </button>
-                ) : null}
-                {todayPlan.chapter > 0 ? (
-                  <button
-                    type="button"
-                    className="btn btn-ghost min-h-11 flex-1 text-sm"
-                    onClick={() => setHomeTab('bank')}
-                  >
-                    第 {todayPlan.chapter} 章新词
-                  </button>
-                ) : null}
-              </div>
-              <p className="text-xs text-zinc-400">先清到期，再学新词，最后推进一节课程。</p>
-            </div>
-          </div>
           {homeTab === 'quest' ? (
             <div
               role="tabpanel"
@@ -671,6 +652,47 @@ export default function Study() {
             </div>
           )}
         </motion.div>
+
+        <Modal open={planOpen} title="今日计划" onClose={() => setPlanOpen(false)}>
+          <div className="space-y-2">
+            <p className="text-xs text-zinc-400">先清到期，再学新词，最后推进一节课程。</p>
+            <button
+              type="button"
+              className="btn btn-gold min-h-12 w-full"
+              disabled={todayPlan.dueCount === 0}
+              onClick={() => {
+                setPlanOpen(false)
+                setHomeTab('bank')
+              }}
+            >
+              到期复习 {todayPlan.dueCount} 词
+            </button>
+            {todayPlan.chapter > 0 ? (
+              <button
+                type="button"
+                className="btn btn-ghost min-h-12 w-full"
+                onClick={() => {
+                  setPlanOpen(false)
+                  setHomeTab('bank')
+                }}
+              >
+                第 {todayPlan.chapter} 章新词
+              </button>
+            ) : null}
+            {todayPlan.unitId ? (
+              <button
+                type="button"
+                className="btn btn-ghost min-h-12 w-full"
+                onClick={() => {
+                  setPlanOpen(false)
+                  nav(`/course/${todayPlan.unitId}`)
+                }}
+              >
+                <span className="min-w-0 truncate">继续课程 · {todayPlan.unitTitle}</span>
+              </button>
+            ) : null}
+          </div>
+        </Modal>
       </div>
     )
 
