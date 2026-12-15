@@ -663,6 +663,7 @@ export default function BankVocabPanel() {
           phaseLabel={phaseChip(phase)}
           progressLabel={`${cardIdx + 1} / ${queue.length} · ${categoryName}`}
           play={play}
+          recall={phase !== 'learn1'}
           onKnown={() => markAndAdvance(true)}
           onUnknown={() => markAndAdvance(false)}
         />
@@ -958,6 +959,7 @@ function LearnCard({
   phaseLabel: phaseLabelProp,
   progressLabel,
   play,
+  recall = false,
   onKnown,
   onUnknown,
 }: {
@@ -966,11 +968,15 @@ function LearnCard({
   phaseLabel: string
   progressLabel: string
   play: (text: string, rate?: number) => void
+  /** 重复轮（乱序/不会轮）：遮挡词形，凭释义+发音先提取，想不出才揭晓；揭晓后打对仍记不会 */
+  recall?: boolean
   onKnown: () => void
   onUnknown: () => void
 }) {
   const [typed, setTyped] = useState('')
   const [mismatch, setMismatch] = useState(false)
+  const [revealed, setRevealed] = useState(!recall)
+  const [attempts, setAttempts] = useState(0)
   const inputRef = useRef<HTMLInputElement | null>(null)
   const doneRef = useRef(false)
   // COM-40: 到期重温的词在卡片上标出「重温」。
@@ -981,6 +987,8 @@ function LearnCard({
     doneRef.current = false
     setTyped('')
     setMismatch(false)
+    setRevealed(!recall)
+    setAttempts(0)
     play(word.german)
     if (shouldAutofocusDrillInput()) inputRef.current?.focus()
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -996,11 +1004,19 @@ function LearnCard({
   }
 
   // Live match: only a full match advances; prefixes never count as wrong.
+  // 遮挡轮只有揭晓前打对才算「认识」；揭晓后照打对仍记不会（进筛选轮再提取）。
   const onTypedChange = (value: string) => {
     if (doneRef.current) return
     setTyped(value)
     setMismatch(false)
-    if (typedAnswerMatches(value, word.german)) finish(true)
+    if (typedAnswerMatches(value, word.german)) finish(!recall || !revealed)
+  }
+
+  const revealForRetry = () => {
+    setRevealed(true)
+    setAttempts(0)
+    setMismatch(false)
+    inputRef.current?.focus()
   }
 
   const handleKey = (e: KeyboardEvent | ReactKeyboardEvent<HTMLInputElement>, inTextInput: boolean) => {
@@ -1012,7 +1028,8 @@ function LearnCard({
     }
     if (action === 'unknown') {
       e.preventDefault()
-      finish(false)
+      if (recall && !revealed) revealForRetry()
+      else finish(false)
       return
     }
     if (action === 'enter' && inTextInput) {
@@ -1024,11 +1041,20 @@ function LearnCard({
       })
       if (verdict === 'advance') {
         e.preventDefault()
-        finish(true)
+        finish(!recall || !revealed)
       } else if (verdict === 'wrong') {
         e.preventDefault()
-        // Learn pass: do not mark 不认识 automatically; let the learner retry.
+        // Learn pass: do not mark 不认识 on first miss; let the learner retry.
+        // 遮挡轮第二次错才揭晓原词，之后照打确认（仍记不会）。
         setMismatch(true)
+        if (recall && !revealed) {
+          const next = attempts + 1
+          setAttempts(next)
+          if (next >= 2) {
+            setRevealed(true)
+            setMismatch(false)
+          }
+        }
       }
     }
   }
@@ -1041,17 +1067,32 @@ function LearnCard({
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cardKey, typed])
+  }, [cardKey, typed, revealed, attempts])
 
   return (
     <div className="card flex flex-col p-5">
       <p className="text-xs font-bold uppercase tracking-wide text-duo">{phaseLabel}</p>
       <p className="mt-1 text-sm text-zinc-500">{progressLabel}</p>
-      <p className="mt-4 text-3xl font-extrabold tracking-tight" lang="de">
-        {word.german}
-      </p>
+      {revealed ? (
+        <p className="mt-4 text-3xl font-extrabold tracking-tight" lang="de">
+          {word.german}
+        </p>
+      ) : (
+        <p className="mt-4 text-3xl font-extrabold tracking-widest text-zinc-300 dark:text-zinc-600" aria-label="词形遮挡">
+          ？？？
+        </p>
+      )}
       <p className="mt-2 text-lg text-zinc-700 dark:text-zinc-200">{word.zh}</p>
-      {word.example ? (
+      {!recall || revealed ? (
+        <p className="mt-1 text-xs text-zinc-400 dark:text-zinc-500">
+          {recall ? '已显示原词，照着打一遍确认（本轮仍记为还没记住）' : '先看着读，再照着打一遍'}
+        </p>
+      ) : (
+        <p className="mt-1 text-xs text-zinc-400 dark:text-zinc-500">
+          先在脑中想词形，再打出来；错两次或点「不会」会显示原词。
+        </p>
+      )}
+      {word.example && revealed ? (
         <p className="mt-3 rounded-xl bg-zinc-50 p-3 text-sm text-zinc-600 dark:bg-white/5 dark:text-zinc-300" lang="de">
           {word.example}
         </p>
@@ -1060,7 +1101,7 @@ function LearnCard({
         <Volume2 size={16} /> 听单词
       </button>
       <label className="mt-4 block text-sm font-semibold text-zinc-600 dark:text-zinc-300" htmlFor={`learn-type-${word.key}`}>
-        照着上面的德语打一遍
+        {recall && !revealed ? '凭发音和释义，写出这个德语词' : '照着上面的德语打一遍'}
       </label>
       <input
         id={`learn-type-${word.key}`}
@@ -1081,11 +1122,20 @@ function LearnCard({
       />
       {mismatch ? (
         <p role="alert" className="mt-2 text-sm font-medium text-red-600 dark:text-red-300">
-          还没对上。对照上面的德语再打一次；不会可以点「这个不会，记录」。
+          {recall && !revealed
+            ? '还没打对。再想一次发音和拼写；第二次错会显示原词。'
+            : '还没对上。对照上面的德语再打一次；不会可以点「这个不会，记录」。'}
         </p>
       ) : null}
-      <button type="button" className="btn btn-ghost mt-4 min-h-12 w-full" onClick={() => finish(false)}>
-        这个不会，记录
+      <button
+        type="button"
+        className="btn btn-ghost mt-4 min-h-12 w-full"
+        onClick={() => {
+          if (recall && !revealed) revealForRetry()
+          else finish(false)
+        }}
+      >
+        {recall && !revealed ? '不会 · 显示原词' : '这个不会，记录'}
       </button>
       <DesktopShortcutHint text={LEARN_HINT} />
     </div>
