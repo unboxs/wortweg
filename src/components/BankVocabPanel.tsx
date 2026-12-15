@@ -738,19 +738,10 @@ export default function BankVocabPanel() {
     }
 
     const step = testSteps[stepIdx]
+    const pct = Math.min(100, Math.round(((stepIdx + 1) / Math.max(1, testSteps.length)) * 100))
     return (
       <div className="mx-auto w-full max-w-lg px-4 pb-8">
         {fx ? <div key={fx.key} className={`fx-overlay fx-${fx.kind}`} aria-hidden="true" /> : null}
-        {streak >= 3 ? (
-          <div
-            key={`streak-${streak}`}
-            role="status"
-            className="fx-streak-pill fixed left-1/2 z-40 flex items-center gap-1.5 rounded-full bg-[#58cc02] px-3.5 py-1.5 text-sm font-bold text-white shadow-lg"
-            style={{ top: '7.5rem' }}
-          >
-            <Flame size={16} /> 连对 x{streak} · {streakCheer(streak)}
-          </div>
-        ) : null}
         <div className="mb-3 flex items-center justify-between gap-2">
           <button
             type="button"
@@ -764,8 +755,44 @@ export default function BankVocabPanel() {
             <X size={15} /> 退出测试
           </button>
           <span className="text-sm font-semibold text-zinc-500">
-            {step.kind === 'letter-gap' ? '强化' : phaseChip('test')} · {stepIdx + 1}/{testSteps.length} · {categoryName}
+            {step.kind === 'letter-gap' ? '强化' : phaseChip('test')} · {categoryName}
           </span>
+        </div>
+        <div className="mb-3">
+          <div
+            className="relative h-3 overflow-hidden rounded-full bg-zinc-200 dark:bg-white/10"
+            role="progressbar"
+            aria-valuemin={0}
+            aria-valuemax={testSteps.length}
+            aria-valuenow={stepIdx + 1}
+            aria-valuetext={`第 ${stepIdx + 1} 题，共 ${testSteps.length} 题`}
+          >
+            <div
+              className="h-full rounded-full transition-all duration-300"
+              style={{
+                width: `${pct}%`,
+                background:
+                  streak >= 5
+                    ? 'linear-gradient(90deg,#58cc02,#f59e0b)'
+                    : streak >= 3
+                      ? 'linear-gradient(90deg,#8ee000,#58cc02)'
+                      : '#58cc02',
+                boxShadow: streak >= 3 ? '0 0 8px rgba(88,204,2,0.65)' : undefined,
+              }}
+            />
+          </div>
+          <div className="mt-1 flex items-center justify-between gap-2 text-xs tabular-nums text-zinc-500 dark:text-zinc-400">
+            {streak >= 3 ? (
+              <span key={`streak-${streak}`} role="status" className="fx-streak-pill inline-flex items-center gap-1 font-bold text-[#58cc02]">
+                <Flame size={13} /> 连对 x{streak} · {streakCheer(streak)}
+              </span>
+            ) : (
+              <span>加油，稳住节奏</span>
+            )}
+            <span>
+              {stepIdx + 1} / {testSteps.length} · {pct}%
+            </span>
+          </div>
         </div>
         <BankRoundStepView
           step={step}

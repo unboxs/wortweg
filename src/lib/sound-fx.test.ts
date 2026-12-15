@@ -52,6 +52,8 @@ describe('sound-fx 答题音效', () => {
     expect(panel).toContain('fx-streak-pill')
     expect(panel).toContain('连对 x{streak}')
     expect(panel).toContain('function streakCheer')
+    expect(panel).toContain('role="progressbar"')
+    expect(panel).not.toContain('fx-streak-pill fixed')
     const css = readFileSync(new URL('../index.css', import.meta.url), 'utf8')
     expect(css).toContain('@keyframes fx-flash-kf')
     expect(css).toContain('.fx-correct')
