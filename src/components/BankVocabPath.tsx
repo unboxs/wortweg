@@ -111,11 +111,11 @@ export default function BankVocabPath({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chapters.length, range.start, range.end])
 
-  // 进入 tab 时滚到当前章。
+  // 进入 tab 时把当前章定位到屏幕中心（不是滚到刚好可见的边缘）。
   useEffect(() => {
     const el = currentRef.current
     if (!el) return
-    el.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
+    el.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' })
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chapters.length, currentChapter])
 
