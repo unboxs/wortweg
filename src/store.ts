@@ -98,6 +98,7 @@ const defaultSettings: Settings = {
   writeMode: false,
   dailyGoal: 25,
   schedulerModel: 'shadow',
+  soundFx: true,
   theme: 'dark',
 }
 

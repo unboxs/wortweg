@@ -56,6 +56,7 @@ import {
 } from '../lib/bank-answer-events'
 import { ShadowRead } from './ShadowRead'
 import { gradeForAnswer, priorStability, recallProbability, schedulerModelOf } from '../lib/bank-scheduler'
+import { playCorrectSound, playWrongSound } from '../lib/sound-fx'
 import {
   buildPostLearnSteps,
   buildSingleRetryStep,
@@ -900,8 +901,10 @@ function LearnCard({
   const finish = (known: boolean) => {
     if (doneRef.current) return
     doneRef.current = true
-    if (known) onKnown()
-    else onUnknown()
+    if (known) {
+      if (useStore.getState().settings.soundFx !== false) playCorrectSound()
+      onKnown()
+    } else onUnknown()
   }
 
   // Live match: only a full match advances; prefixes never count as wrong.
@@ -1135,6 +1138,7 @@ function BankRoundStepView({
   const succeed = () => {
     if (doneRef.current) return
     doneRef.current = true
+    if (useStore.getState().settings.soundFx !== false) playCorrectSound()
     const { quality, grade } = recordAnswer(true)
     setStatus('correct')
     onCorrect(quality, grade)
@@ -1150,6 +1154,7 @@ function BankRoundStepView({
       return
     }
     recordAnswer(false)
+    if (useStore.getState().settings.soundFx !== false) playWrongSound()
     setStatus('wrong')
     setShake(true)
     window.setTimeout(() => setShake(false), 420)
@@ -1594,6 +1599,7 @@ function InlineMatchStep({
                   if (!selWord || isLocked) return
                   const result = gradeMatch(selWord, zh, batch.pairs)
                   if (result === 'correct') {
+                    if (useStore.getState().settings.soundFx !== false) playCorrectSound()
                     const word = selWord
                     const willComplete = locked.size + 1 === batch.pairs.length
                     setLocked((prev) => new Set(prev).add(word))
@@ -1603,6 +1609,7 @@ function InlineMatchStep({
                       window.setTimeout(() => onDone(mismatched), 450)
                     }
                   } else {
+                    if (useStore.getState().settings.soundFx !== false) playWrongSound()
                     mismatchedRef.current.add(selWord)
                     onMismatch?.(selWord)
                     setWrongZh(zh)

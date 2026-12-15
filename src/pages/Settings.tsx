@@ -200,6 +200,21 @@ export default function Settings() {
               </p>
             ) : null}
           </div>
+          <div className="flex items-center justify-between gap-3">
+            <div>
+              <p className="text-sm font-medium">答题音效</p>
+              <p className="mt-1 text-[11px] text-zinc-400 dark:text-zinc-500">
+                背单词答对升调、答错低音，不用看屏幕也能感知正误。
+              </p>
+            </div>
+            <input
+              type="checkbox"
+              className="h-5 w-5 shrink-0 accent-duo"
+              checked={settings.soundFx !== false}
+              onChange={(e) => setSettings({ soundFx: e.target.checked })}
+              aria-label="答题音效"
+            />
+          </div>
         </div>
       </section>
 

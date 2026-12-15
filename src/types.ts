@@ -140,6 +140,8 @@ export interface Settings {
   dailyGoal: number
   /** 背单词复习调度模型（新用户默认 shadow：调度与阶梯一致，仅旁路预测） */
   schedulerModel: SchedulerModel
+  /** 答题音效（答对升调/答错低音）；缺省视为开 */
+  soundFx: boolean
   theme: ThemeMode
 }
 
