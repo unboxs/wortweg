@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { BookA, Check, Library, PlusCircle, Volume2, X } from 'lucide-react'
+import { BookA, Check, Flame, Library, PlusCircle, Volume2, X } from 'lucide-react'
 import { Modal } from './ui'
 import { useWordBank } from '../hooks/useWordBank'
 import BankVocabPath from './BankVocabPath'
@@ -120,6 +120,13 @@ export default function BankVocabPanel() {
   const [testSteps, setTestSteps] = useState<BankRoundStep[]>([])
   const [stepIdx, setStepIdx] = useState(0)
   const [roundCorrect, setRoundCorrect] = useState(0)
+  const [streak, setStreak] = useState(0)
+  const [fx, setFx] = useState<{ kind: 'correct' | 'wrong'; key: number } | null>(null)
+  const fxKeyRef = useRef(0)
+  const flashFx = (kind: 'correct' | 'wrong') => {
+    fxKeyRef.current++
+    setFx({ kind, key: fxKeyRef.current })
+  }
   const [roundNewLearned, setRoundNewLearned] = useState<BankLearnedKey[]>([])
   const [finished, setFinished] = useState(false)
   /** 首页复习池筛选（全部到期/上周学过/全部学过）；会话模式用于完成页「下一批」。 */
@@ -207,6 +214,8 @@ export default function BankVocabPanel() {
     setTestSteps([])
     setStepIdx(0)
     setRoundCorrect(0)
+    setStreak(0)
+    setFx(null)
     setRoundNewLearned([])
     setFinished(false)
   }
@@ -360,6 +369,8 @@ export default function BankVocabPanel() {
 
   const onStepCorrect = (step: BankRoundStep, quality: AnswerQuality = 'fluent', grade = 3) => {
     recordStudy(1)
+    flashFx('correct')
+    setStreak((n) => n + 1)
     setRoundCorrect((n) => n + 1)
     const keys = keysToMarkLearnedOnCorrect(step, testFailedRef.current)
     if (keys.length) {
@@ -379,6 +390,10 @@ export default function BankVocabPanel() {
   /** COM-34: 连线整组完成——连错过的按测试不会处理，没连错的标学过。 */
   const handleMatchComplete = (step: BankMatchStep, mismatchedGermans: string[]) => {
     recordStudy(1)
+    if (mismatchedGermans.length === 0) {
+      flashFx('correct')
+      setStreak((n) => n + 1)
+    }
     setRoundCorrect((n) => n + 1)
     const { clean, mismatched } = splitMatchWords(step, mismatchedGermans)
     for (const w of mismatched) testFailedRef.current.add(w.key)
@@ -725,6 +740,17 @@ export default function BankVocabPanel() {
     const step = testSteps[stepIdx]
     return (
       <div className="mx-auto w-full max-w-lg px-4 pb-8">
+        {fx ? <div key={fx.key} className={`fx-overlay fx-${fx.kind}`} aria-hidden="true" /> : null}
+        {streak >= 3 ? (
+          <div
+            key={`streak-${streak}`}
+            role="status"
+            className="fx-streak-pill fixed left-1/2 z-40 flex items-center gap-1.5 rounded-full bg-[#58cc02] px-3.5 py-1.5 text-sm font-bold text-white shadow-lg"
+            style={{ top: '7.5rem' }}
+          >
+            <Flame size={16} /> 连对 x{streak} · {streakCheer(streak)}
+          </div>
+        ) : null}
         <div className="mb-3 flex items-center justify-between gap-2">
           <button
             type="button"
@@ -748,6 +774,10 @@ export default function BankVocabPanel() {
           onCorrect={(quality, grade) => {
             onStepCorrect(step, quality, grade)
             advanceTest()
+          }}
+          onWrong={() => {
+            flashFx('wrong')
+            setStreak(0)
           }}
           onWrongContinue={() => {
             if (step.kind === 'match') {
@@ -774,10 +804,14 @@ export default function BankVocabPanel() {
           }}
           onMatchMismatch={(german) => {
             if (step.kind !== 'match') return
+            flashFx('wrong')
+            setStreak(0)
             const word = step.words.find((w) => w.german === german)
             if (word) recordTestUnknownBatch([word])
           }}
           onDontKnow={() => {
+            flashFx('wrong')
+            setStreak(0)
             recordTestDontKnow(step)
             advanceTest()
           }}
@@ -876,6 +910,13 @@ const LEARN_HINT = '打对即下一词 · Enter 判断 · Alt+R 重播 · Alt+U 
 const TEST_TYPED_HINT = '输入正确即下一词 · Enter 判断 · Alt+R 重播 · Alt+U 这个不会，记录'
 const TEST_MC_HINT = '1–4 选答案 · 答错后 Enter 继续 · Alt+R 重播 · Alt+U 这个不会，记录'
 
+function streakCheer(n: number): string {
+  if (n >= 12) return '完美节奏'
+  if (n >= 8) return '势如破竹'
+  if (n >= 5) return '太棒了'
+  return '继续保持'
+}
+
 function DesktopShortcutHint({ text }: { text: string }) {
   return (
     <p className="shortcut-hint mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-500" aria-hidden>
@@ -922,7 +963,7 @@ function LearnCard({
     if (doneRef.current) return
     doneRef.current = true
     if (known) {
-      if (useStore.getState().settings.soundFx !== false) playCorrectSound()
+      if (useStore.getState().settings.soundFx !== false) playCorrectSound(250)
       onKnown()
     } else onUnknown()
   }
@@ -1030,6 +1071,7 @@ function BankRoundStepView({
   play,
   schedulerModel = 'ladder',
   onCorrect,
+  onWrong,
   onWrongContinue,
   onMatchComplete,
   onMatchMismatch,
@@ -1040,6 +1082,8 @@ function BankRoundStepView({
   schedulerModel?: import('../lib/bank-scheduler').SchedulerModel
   /** quality 由作答耗时/重播/删改判定（流利/吃力），grade 决定阶梯/稳定性更新幅度 */
   onCorrect: (quality: AnswerQuality, grade: number) => void
+  /** 答错瞬间通知父级：红闪 + 连对清零（补字母内部重试不触发） */
+  onWrong?: () => void
   onWrongContinue: () => void
   onMatchComplete: (ok: boolean, mismatchedGermans: string[]) => void
   /** COM-34: 连线连错时立即记为本轮不会（不必等整组连完） */
@@ -1158,7 +1202,7 @@ function BankRoundStepView({
   const succeed = () => {
     if (doneRef.current) return
     doneRef.current = true
-    if (useStore.getState().settings.soundFx !== false) playCorrectSound()
+    if (useStore.getState().settings.soundFx !== false) playCorrectSound(300)
     const { quality, grade } = recordAnswer(true)
     setStatus('correct')
     onCorrect(quality, grade)
@@ -1174,7 +1218,9 @@ function BankRoundStepView({
       return
     }
     recordAnswer(false)
-    if (useStore.getState().settings.soundFx !== false) playWrongSound()
+    onWrong?.()
+    // 错音延 650ms：先让正确答案的发音播完开头，再给否定音，避免叠音
+    if (useStore.getState().settings.soundFx !== false) playWrongSound(650)
     setStatus('wrong')
     setShake(true)
     window.setTimeout(() => setShake(false), 420)

@@ -32,4 +32,30 @@ describe('sound-fx 答题音效', () => {
     expect(src).toContain('playWrongSound()')
     expect(src).toContain("settings.soundFx !== false")
   })
+
+  it('音效延时错开朗读：对延 300ms、错延 650ms', () => {
+    const src = readFileSync(
+      fileURLToPath(new URL('../components/BankVocabPanel.tsx', import.meta.url)),
+      'utf8',
+    )
+    expect(src).toContain('playCorrectSound(300)')
+    expect(src).toContain('playWrongSound(650)')
+    expect(() => playSound('wrong', 650)).not.toThrow()
+  })
+
+  it('全屏红绿闪光 + 连对鼓励药丸已接入测试视图', () => {
+    const panel = readFileSync(
+      fileURLToPath(new URL('../components/BankVocabPanel.tsx', import.meta.url)),
+      'utf8',
+    )
+    expect(panel).toContain('fx-overlay')
+    expect(panel).toContain('fx-streak-pill')
+    expect(panel).toContain('连对 x{streak}')
+    expect(panel).toContain('function streakCheer')
+    const css = readFileSync(new URL('../index.css', import.meta.url), 'utf8')
+    expect(css).toContain('@keyframes fx-flash-kf')
+    expect(css).toContain('.fx-correct')
+    expect(css).toContain('.fx-wrong')
+    expect(css).toContain('prefers-reduced-motion')
+  })
 })

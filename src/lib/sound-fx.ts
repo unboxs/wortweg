@@ -44,11 +44,11 @@ function audioContext(): AudioContext | null {
   }
 }
 
-export function playSound(kind: SoundKind): void {
+export function playSound(kind: SoundKind, delayMs = 0): void {
   try {
     const ac = audioContext()
     if (!ac) return
-    const t0 = ac.currentTime
+    const t0 = ac.currentTime + Math.max(0, delayMs) / 1000
     for (const tone of toneSpec(kind)) {
       const osc = ac.createOscillator()
       const g = ac.createGain()
@@ -68,10 +68,11 @@ export function playSound(kind: SoundKind): void {
   }
 }
 
-export function playCorrectSound(): void {
-  playSound('correct')
+/** delayMs：与德语朗读错开——答对延 300ms、答错延 650ms 让发音先行。 */
+export function playCorrectSound(delayMs = 0): void {
+  playSound('correct', delayMs)
 }
 
-export function playWrongSound(): void {
-  playSound('wrong')
+export function playWrongSound(delayMs = 0): void {
+  playSound('wrong', delayMs)
 }
