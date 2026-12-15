@@ -22,10 +22,22 @@ type NoteSection = {
   heading?: string
   kind?: string
   body_text?: string
-  notes_zh?: string[]
+  /** 生成数据里实际是整段字符串（少数旧数据为数组），渲染时统一归一为段落列表 */
+  notes_zh?: string | string[]
   blocks?: NoteBlock[]
   tables?: NoteTable[]
   images?: NoteImage[]
+}
+
+/** notes_zh 归一：字符串按空行切段、数组取字符串项、其它给空数组（绝不抛错）。 */
+export function asStringList(v: unknown): string[] {
+  if (Array.isArray(v)) return v.filter((x): x is string => typeof x === 'string' && x.trim().length > 0)
+  if (typeof v === 'string') return v.split(/\n+/).map((s) => s.trim()).filter(Boolean)
+  return []
+}
+
+function asArray<T>(v: unknown): T[] {
+  return Array.isArray(v) ? (v as T[]) : []
 }
 
 type NoteLesson = {
@@ -43,8 +55,8 @@ function imgSrc(img: NoteImage | undefined): string | null {
 }
 
 function renderTable(table: NoteTable, key: string) {
-  const headers = table.headers ?? table.header ?? []
-  const rows = table.rows ?? []
+  const headers = asArray<string>(table.headers ?? table.header)
+  const rows = asArray<string[]>(table.rows)
   return (
     <div key={key} className="my-3 overflow-x-auto rounded-lg border border-zinc-200 dark:border-zinc-700">
       {table.caption ? <p className="px-3 pt-2 text-xs text-zinc-500">{table.caption}</p> : null}
@@ -95,7 +107,7 @@ function renderBlock(block: NoteBlock, key: string) {
     )
   }
   if (block.type === 'list') {
-    const items = (block as { items?: { text: string }[] }).items ?? []
+    const items = asArray<{ text: string }>((block as { items?: unknown }).items)
     const Tag = (block as { ordered?: boolean }).ordered ? 'ol' : 'ul'
     return (
       <Tag key={key} className="my-2 list-inside list-disc space-y-1 text-sm text-zinc-700 dark:text-zinc-300">
@@ -172,26 +184,26 @@ export default function PasswortNoteReader({ lessonId }: { lessonId: string }) {
         {lesson.excerpt ? <p className="mt-1 text-xs text-zinc-500">{lesson.excerpt}</p> : null}
       </header>
 
-      {(lesson.images ?? []).map((img, i) => {
+      {(asArray<NoteImage>(lesson.images)).map((img, i) => {
         const src = imgSrc(img)
         return src ? (
           <img key={`top-${i}`} src={src} alt={img.alt || ''} className="mb-3 max-h-64 w-full rounded-lg object-contain" />
         ) : null
       })}
 
-      {(lesson.sections ?? []).map((sec) => (
+      {asArray<NoteSection>(lesson.sections).map((sec) => (
         <section key={sec.id} className="mb-4">
           {sec.heading ? (
             <h3 className="mb-2 text-sm font-semibold text-zinc-800 dark:text-zinc-100">{sec.heading}</h3>
           ) : null}
-          {(sec.notes_zh ?? []).map((n, i) => (
+          {asStringList(sec.notes_zh).map((n, i) => (
             <p key={`nz-${i}`} className="mb-2 text-xs leading-relaxed text-zinc-500">
               {n}
             </p>
           ))}
-          {(sec.blocks ?? []).map((b, i) => renderBlock(b, `${sec.id}-b-${i}`))}
-          {(sec.tables ?? []).map((tb, i) => renderTable(tb, `${sec.id}-t-${i}`))}
-          {(sec.images ?? []).map((img, i) => {
+          {asArray<NoteBlock>(sec.blocks).map((b, i) => renderBlock(b, `${sec.id}-b-${i}`))}
+          {asArray<NoteTable>(sec.tables).map((tb, i) => renderTable(tb, `${sec.id}-t-${i}`))}
+          {asArray<NoteImage>(sec.images).map((img, i) => {
             const src = imgSrc(img)
             return src ? (
               <img
