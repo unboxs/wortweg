@@ -19,6 +19,8 @@ import {
   markPathWordLearned,
   planBankPathChapters,
   saveBankPathReview,
+  BANK_REVIEW_INTERVALS_DAYS,
+  BANK_REVIEW_STABLE_STAGE,
   type BankPathChapterPlan,
 } from '../lib/bank-path-review'
 import { dayKey } from '../lib/goldlist'
@@ -57,6 +59,8 @@ import {
 import { ShadowRead } from './ShadowRead'
 import { gradeForAnswer, priorStability, recallProbability, schedulerModelOf } from '../lib/bank-scheduler'
 import { playCorrectSound, playWrongSound } from '../lib/sound-fx'
+import MemoryCurve from './MemoryCurve'
+import { medianOf } from '../lib/memory-curve'
 import {
   buildPostLearnSteps,
   buildSingleRetryStep,
@@ -158,6 +162,21 @@ export default function BankVocabPanel() {
 
   /** 间隔保持率（作答事件统计）：间隔 ≥20 小时的再答正确率，样本够了才展示。 */
   const retention = useMemo(() => retentionStats(loadAnswerEvents()), [learned])
+
+  /** 词库稳定性中位数：优先真实 stabS，无则用阶梯档位折算（稳固档按 90 天）。 */
+  const stabilityStats = useMemo(() => {
+    const review = loadBankPathReview()
+    const values: number[] = []
+    for (const key of Object.keys(review.learnedDay)) {
+      const s = review.stabS?.[key]
+      if (s !== undefined) values.push(s)
+      else {
+        const st = review.stage?.[key]
+        if (st !== undefined) values.push(st >= BANK_REVIEW_STABLE_STAGE ? 90 : BANK_REVIEW_INTERVALS_DAYS[st])
+      }
+    }
+    return { median: medianOf(values), count: values.length }
+  }, [learned])
 
   // 冷静期迁移 + 分配变化时持久化 review 状态。
   useEffect(() => {
@@ -828,6 +847,7 @@ export default function BankVocabPanel() {
                 吃力作答 {Math.round(retention.effortfulShare * 100)}%（样本 {retention.returning} 次）
               </p>
             ) : null}
+            <MemoryCurve medianS={stabilityStats.median} sampleCount={stabilityStats.count} />
           </div>
         ) : null}
       </div>
