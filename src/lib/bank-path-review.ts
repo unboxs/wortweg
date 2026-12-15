@@ -1,5 +1,7 @@
 import { type BankPathWord, type BankPathChapter } from './bank-path-order'
 import type { BankLearnedKey } from './bank-learned'
+import { intervalForRetention, schedulerModelOf, updateStability } from './bank-scheduler'
+import type { SchedulerModel } from '../types'
 
 export const BANK_PATH_REVIEW_STORAGE_KEY = 'wortweg-bank-path-review-v1'
 export const BANK_PATH_COMPLETED_STORAGE_KEY = 'wortweg-bank-path-completed-v1'
@@ -18,6 +20,12 @@ export interface BankPathReviewState {
   nextDueDay?: Record<string, string>
   /** key -> day the stage last advanced, so same-day repeat corrects don't skip rungs */
   stageDay?: Record<string, string>
+  /** key -> FSRS 式稳定性（天），shadow/stability 模式维护 */
+  stabS?: Record<string, number>
+  /** key -> FSRS 式难度 1-10 */
+  stabD?: Record<string, number>
+  /** key -> 稳定性上次更新日（同日多次答对只更新一次） */
+  stabDay?: Record<string, string>
   /** first open day after feature; used to migrate old learned keys */
   migratedAt?: string
   /** key -> chapter number currently assigned for insertion (due or immediate fail retry) */
@@ -109,6 +117,9 @@ export function loadBankPathReview(storage?: ReadStorage): BankPathReviewState {
       stage: parsed.stage,
       nextDueDay: parsed.nextDueDay,
       stageDay: parsed.stageDay,
+      stabS: parsed.stabS,
+      stabD: parsed.stabD,
+      stabDay: parsed.stabDay,
       migratedAt: parsed.migratedAt,
       assignedChapter: parsed.assignedChapter,
       immediateRetry: parsed.immediateRetry,
@@ -140,9 +151,13 @@ export function markPathWordLearned(
   storage?: WriteStorage,
   aliasKeys?: readonly string[],
   quality: PathWordQuality = 'fluent',
+  modelParam: SchedulerModel = 'ladder',
+  grade?: number,
 ): BankPathReviewState {
   const state = loadBankPathReview(storage as ReadStorage | undefined)
+  const model = schedulerModelOf(modelParam)
   const allKeys = [key, ...(aliasKeys ?? [])]
+  const prevSuccessDay = resolveLearnedDay(state, allKeys)
   // Ladder: first success enters stage 0 (due +1d); a success on a later day
   // advances one rung. Same-day repeat corrects (several test steps per word)
   // must not skip rungs — stageDay records the day the stage last advanced.
@@ -172,6 +187,46 @@ export function markPathWordLearned(
   if (stage >= BANK_REVIEW_STABLE_STAGE) delete state.nextDueDay[key]
   else if (effortfulHold) state.nextDueDay[key] = addCalendarDays(today, 1)
   else state.nextDueDay[key] = addCalendarDays(today, BANK_REVIEW_INTERVALS_DAYS[stage])
+
+  // 稳定性模型：shadow 只旁路更新 S/D（到期仍走阶梯）；stability 用 S 反解到期日。
+  if (model !== 'ladder') {
+    const german = key.split('::').slice(1).join('::') || key
+    const categoryId = key.split('::')[0]
+    const prevS = firstRecorded(state.stabS, allKeys)
+    const prevD = firstRecorded(state.stabD, allKeys)
+    const alreadyToday = firstRecorded(state.stabDay, allKeys) === today
+    if (!alreadyToday) {
+      const elapsed = prevSuccessDay
+        ? Math.max(0, Math.round((parseDay(today).getTime() - parseDay(prevSuccessDay).getTime()) / 86_400_000))
+        : 0
+      const updated = updateStability(
+        prevS !== undefined ? { s: prevS, d: prevD ?? 5 } : undefined,
+        grade ?? (quality === 'effortful' ? 2 : 3),
+        elapsed,
+        german,
+        categoryId,
+      )
+      if (!state.stabS) state.stabS = {}
+      if (!state.stabD) state.stabD = {}
+      if (!state.stabDay) state.stabDay = {}
+      for (const k of aliasKeys ?? []) {
+        delete state.stabS[k]
+        delete state.stabD[k]
+        delete state.stabDay[k]
+      }
+      state.stabS[key] = updated.s
+      state.stabD[key] = updated.d
+      state.stabDay[key] = today
+      if (model === 'stability') {
+        if (!state.nextDueDay) state.nextDueDay = {}
+        state.nextDueDay[key] = addCalendarDays(today, intervalForRetention(updated.s))
+      }
+    } else if (model === 'stability' && prevS !== undefined) {
+      // 同日后续答对不重复涨 S，但到期仍按今日已更新的 S（别被阶梯分支覆盖回阶梯日）
+      if (!state.nextDueDay) state.nextDueDay = {}
+      state.nextDueDay[key] = addCalendarDays(today, intervalForRetention(prevS))
+    }
+  }
   if (Object.keys(state.nextDueDay).length === 0) delete state.nextDueDay
   // Clear retry / assignment on the canonical key and every alias so a stale
   // alias flag cannot keep resurfacing the word.
@@ -201,10 +256,16 @@ export function markPathWordFailed(
     delete state.stage?.[k]
     delete state.nextDueDay?.[k]
     delete state.stageDay?.[k]
+    delete state.stabS?.[k]
+    delete state.stabD?.[k]
+    delete state.stabDay?.[k]
   }
   if (state.stage && Object.keys(state.stage).length === 0) delete state.stage
   if (state.nextDueDay && Object.keys(state.nextDueDay).length === 0) delete state.nextDueDay
   if (state.stageDay && Object.keys(state.stageDay).length === 0) delete state.stageDay
+  if (state.stabS && Object.keys(state.stabS).length === 0) delete state.stabS
+  if (state.stabD && Object.keys(state.stabD).length === 0) delete state.stabD
+  if (state.stabDay && Object.keys(state.stabDay).length === 0) delete state.stabDay
   if (!state.immediateRetry) state.immediateRetry = {}
   state.immediateRetry[key] = true
   saveBankPathReview(state, storage)
@@ -367,6 +428,9 @@ export function planBankPathChapters(input: {
     stage: input.review.stage ? { ...input.review.stage } : undefined,
     nextDueDay: input.review.nextDueDay ? { ...input.review.nextDueDay } : undefined,
     stageDay: input.review.stageDay ? { ...input.review.stageDay } : undefined,
+    stabS: input.review.stabS ? { ...input.review.stabS } : undefined,
+    stabD: input.review.stabD ? { ...input.review.stabD } : undefined,
+    stabDay: input.review.stabDay ? { ...input.review.stabDay } : undefined,
     migratedAt: input.review.migratedAt,
     assignedChapter: { ...(input.review.assignedChapter ?? {}) },
     immediateRetry: { ...(input.review.immediateRetry ?? {}) },
@@ -481,6 +545,9 @@ export function planBankPathChapters(input: {
     nextDueDay:
       state.nextDueDay && Object.keys(state.nextDueDay).length ? state.nextDueDay : undefined,
     stageDay: state.stageDay && Object.keys(state.stageDay).length ? state.stageDay : undefined,
+    stabS: state.stabS && Object.keys(state.stabS).length ? state.stabS : undefined,
+    stabD: state.stabD && Object.keys(state.stabD).length ? state.stabD : undefined,
+    stabDay: state.stabDay && Object.keys(state.stabDay).length ? state.stabDay : undefined,
     migratedAt: state.migratedAt,
     assignedChapter: Object.keys(nextAssigned).length ? nextAssigned : undefined,
     immediateRetry: Object.keys(nextRetry).length ? nextRetry : undefined,

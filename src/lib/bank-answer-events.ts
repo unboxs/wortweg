@@ -21,6 +21,8 @@ export interface AnswerEvent {
   replays: number
   deletions: number
   at: number
+  /** 调度模型预测的答对概率（shadow/stability 模式下记录，用于验证误差） */
+  predR?: number
 }
 
 type ReadStorage = Pick<Storage, 'getItem'>
@@ -131,6 +133,38 @@ export function retentionStats(events: readonly AnswerEvent[]): RetentionStats {
     returning,
     returningCorrect,
     effortfulShare: correct > 0 ? effortful / correct : 0,
+  }
+}
+
+export interface ShadowStats {
+  /** 带预测的作答样本数 */
+  samples: number
+  /** Brier 分数：mean((predR − 实际对错)²)，越低越准（0.25 ≈ 乱猜水平线） */
+  brier: number
+  /** 平均预测概率 */
+  meanPred: number
+  /** 实际答对率 */
+  actualRate: number
+}
+
+/** 影子模式预测质量：带 predR 的事件越多、brier 越低，模型越值得切换。 */
+export function shadowStats(events: readonly AnswerEvent[]): ShadowStats {
+  const scored = events.filter((e) => typeof e.predR === 'number')
+  if (scored.length === 0) return { samples: 0, brier: 0, meanPred: 0, actualRate: 0 }
+  let brier = 0
+  let meanPred = 0
+  let correct = 0
+  for (const e of scored) {
+    const p = e.predR!
+    brier += (p - (e.correct ? 1 : 0)) ** 2
+    meanPred += p
+    if (e.correct) correct++
+  }
+  return {
+    samples: scored.length,
+    brier: brier / scored.length,
+    meanPred: meanPred / scored.length,
+    actualRate: correct / scored.length,
   }
 }
 

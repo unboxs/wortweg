@@ -97,6 +97,7 @@ const defaultSettings: Settings = {
   autoSpeak: true,
   writeMode: false,
   dailyGoal: 25,
+  schedulerModel: 'shadow',
   theme: 'dark',
 }
 
@@ -440,15 +441,19 @@ export const useStore = create<Store>()(
     }),
     {
       name: 'wortweg-storage',
-      version: 3,
+      version: 4,
       migrate: (persisted) => {
         const state = persisted as {
-          settings?: { ttsSource?: string; cooldownDays?: number }
+          settings?: { ttsSource?: string; cooldownDays?: number; schedulerModel?: string }
           daily?: { day?: string; count?: number; practice?: number }
           lists?: GList[]
         }
         if (state?.settings) {
           state.settings.ttsSource = migrateTtsSource(state.settings.ttsSource)
+          // 旧用户默认固定阶梯，行为不变；新模型在设置页自选开启。
+          if (state.settings.schedulerModel !== 'stability' && state.settings.schedulerModel !== 'shadow') {
+            state.settings.schedulerModel = 'ladder'
+          }
           if (typeof state.settings.cooldownDays === 'number')
             state.settings.cooldownDays = clampCooldown(state.settings.cooldownDays)
         }

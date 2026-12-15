@@ -55,6 +55,7 @@ import {
   type AnswerQuality,
 } from '../lib/bank-answer-events'
 import { ShadowRead } from './ShadowRead'
+import { gradeForAnswer, priorStability, recallProbability, schedulerModelOf } from '../lib/bank-scheduler'
 import {
   buildPostLearnSteps,
   buildSingleRetryStep,
@@ -88,6 +89,7 @@ export default function BankVocabPanel() {
   const nav = useNavigate()
   const createList = useStore((s) => s.createList)
   const recordStudy = useStore((s) => s.recordStudy)
+  const schedulerModel = schedulerModelOf(useStore((s) => s.settings.schedulerModel))
   const { speak } = useSpeech()
   const { categories: BANK, status: bankStatus, error: bankError } = useWordBank()
   const [learned, setLearned] = useState<Set<BankLearnedKey>>(() => loadBankLearned())
@@ -336,7 +338,7 @@ export default function BankVocabPanel() {
     setView('test')
   }
 
-  const onStepCorrect = (step: BankRoundStep, quality: AnswerQuality = 'fluent') => {
+  const onStepCorrect = (step: BankRoundStep, quality: AnswerQuality = 'fluent', grade = 3) => {
     recordStudy(1)
     setRoundCorrect((n) => n + 1)
     const keys = keysToMarkLearnedOnCorrect(step, testFailedRef.current)
@@ -347,7 +349,7 @@ export default function BankVocabPanel() {
       for (const k of keys) {
         // COM-40: 同一德语词可能以别名分类键被记为学过，标记时带上全部别名键。
         // 吃力答对不进档、次日再测（quality=effortful），流利才推进阶梯。
-        markPathWordLearned(k, dayKey(), undefined, expandBankPathLearnedKeys(k, chapters), quality === 'effortful' ? 'effortful' : 'fluent')
+        markPathWordLearned(k, dayKey(), undefined, expandBankPathLearnedKeys(k, chapters), quality === 'effortful' ? 'effortful' : 'fluent', schedulerModel, grade)
       }
       setLearned(next)
       if (fresh.length) setRoundNewLearned((prev) => [...new Set([...prev, ...fresh])])
@@ -722,8 +724,9 @@ export default function BankVocabPanel() {
         <BankRoundStepView
           step={step}
           play={play}
-          onCorrect={(quality) => {
-            onStepCorrect(step, quality)
+          schedulerModel={schedulerModel}
+          onCorrect={(quality, grade) => {
+            onStepCorrect(step, quality, grade)
             advanceTest()
           }}
           onWrongContinue={() => {
@@ -1002,6 +1005,7 @@ function LearnCard({
 function BankRoundStepView({
   step,
   play,
+  schedulerModel = 'ladder',
   onCorrect,
   onWrongContinue,
   onMatchComplete,
@@ -1010,8 +1014,9 @@ function BankRoundStepView({
 }: {
   step: BankRoundStep
   play: (text: string, rate?: number) => void
-  /** quality 由作答耗时/重播/删改判定（流利/吃力），决定阶梯是否进档 */
-  onCorrect: (quality: AnswerQuality) => void
+  schedulerModel?: import('../lib/bank-scheduler').SchedulerModel
+  /** quality 由作答耗时/重播/删改判定（流利/吃力），grade 决定阶梯/稳定性更新幅度 */
+  onCorrect: (quality: AnswerQuality, grade: number) => void
   onWrongContinue: () => void
   onMatchComplete: (ok: boolean, mismatchedGermans: string[]) => void
   /** COM-34: 连线连错时立即记为本轮不会（不必等整组连完） */
@@ -1085,8 +1090,8 @@ function BankRoundStepView({
         : ''
 
   /** 记录本次作答事件并判定质量（连线无单一词、用时不计）。 */
-  const recordAnswer = (correct: boolean): AnswerQuality => {
-    if (step.kind === 'match') return 'fluent'
+  const recordAnswer = (correct: boolean): { quality: AnswerQuality; grade: number } => {
+    if (step.kind === 'match') return { quality: 'fluent', grade: 3 }
     const now = performance.now()
     const latencyMs = Math.max(0, Math.round(now - startRef.current))
     const firstKeyMs = Math.max(0, Math.round((firstKeyRef.current ?? now) - startRef.current))
@@ -1100,6 +1105,18 @@ function BankRoundStepView({
       baselineMs: base.latencyMs,
       firstKeyBaselineMs: base.firstKeyMs,
     })
+    const grade = gradeForAnswer(quality, base.latencyMs > 0 ? latencyMs / base.latencyMs : 1)
+    // shadow/stability：记录模型预测概率，事后用 shadowStats 验证误差
+    let predR: number | undefined
+    if (schedulerModel !== 'ladder') {
+      const review = loadBankPathReview()
+      const s = review.stabS?.[step.word.key] ?? priorStability(step.word.german, step.word.categoryId)
+      const lastDay = review.stageDay?.[step.word.key] ?? review.learnedDay[step.word.key]
+      const elapsed = lastDay
+        ? Math.max(0, (Date.now() - new Date(`${lastDay}T00:00:00`).getTime()) / 86_400_000)
+        : 0
+      predR = Math.round(recallProbability(elapsed, s) * 1000) / 1000
+    }
     appendAnswerEvent({
       key: step.word.key,
       kind: step.kind,
@@ -1110,16 +1127,17 @@ function BankRoundStepView({
       replays: replaysRef.current,
       deletions: deletionsRef.current,
       at: Date.now(),
+      predR,
     })
-    return quality
+    return { quality, grade }
   }
 
   const succeed = () => {
     if (doneRef.current) return
     doneRef.current = true
-    const quality = recordAnswer(true)
+    const { quality, grade } = recordAnswer(true)
     setStatus('correct')
-    onCorrect(quality)
+    onCorrect(quality, grade)
   }
 
   const markWrong = () => {

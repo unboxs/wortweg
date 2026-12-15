@@ -12,7 +12,9 @@ import { PROXY_STATUS_EVENT, armProxyPreview, isMobileSpeechDevice, readProxySta
 import { ELEVEN_VOICES, VOICERSS_VOICES, voiceForSource } from '../../functions/tts-contract.ts'
 import { Modal, SectionTitle } from '../components/ui'
 import { useWordBank } from '../hooks/useWordBank'
-import type { TtsSource } from '../types'
+import type { SchedulerModel, TtsSource } from '../types'
+import { schedulerModelOf } from '../lib/bank-scheduler'
+import { loadAnswerEvents, shadowStats } from '../lib/bank-answer-events'
 
 const VOICE_LABEL: Record<string, string> = {
   Hanna: 'Hanna（女）',
@@ -61,6 +63,8 @@ export default function Settings() {
   const { categories: BANK, total: bankTotal, status: bankStatus, error: bankError } = useWordBank()
 
   const settings = useStore((s) => s.settings)
+  const scheduler = schedulerModelOf(settings.schedulerModel)
+  const shadow = shadowStats(loadAnswerEvents())
   const setSettings = useStore((s) => s.setSettings)
   const importData = useStore((s) => s.importData)
   const resetAll = useStore((s) => s.resetAll)
@@ -157,6 +161,44 @@ export default function Settings() {
             <p className="mt-1.5 text-[11px] text-zinc-400 dark:text-zinc-500">
               内置词库以中文释义为主；手动创建的词条可同时填英文，选择 English 时优先显示。
             </p>
+          </div>
+          <div>
+            <label className="mb-2 block text-sm font-medium">背单词复习算法</label>
+            <div className="flex flex-wrap gap-2">
+              {(
+                [
+                  ['ladder', '固定阶梯'],
+                  ['shadow', '影子对比'],
+                  ['stability', '稳定性模型'],
+                ] as Array<[SchedulerModel, string]>
+              ).map(([k, label]) => (
+                <button
+                  key={k}
+                  onClick={() => setSettings({ schedulerModel: k })}
+                  className={`chip border ${
+                    scheduler === k
+                      ? 'border-[#58cc02]/60 bg-duo-soft text-duo'
+                      : 'border-zinc-200 text-zinc-500 dark:border-white/10 dark:text-zinc-400'
+                  }`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            <p className="mt-1.5 text-[11px] leading-relaxed text-zinc-400 dark:text-zinc-500">
+              {scheduler === 'ladder' &&
+                '所有词按 1/3/7/14/30 天固定阶梯到期重温。'}
+              {scheduler === 'shadow' &&
+                '调度仍走固定阶梯，稳定性模型在旁预测你是否还记得（记录在作答事件里），先验证预测准不准再切换，不改变现有复习安排。'}
+              {scheduler === 'stability' &&
+                '按遗忘曲线为每个词维护稳定性与难度，到期日由目标保持率 90% 反解；答对越费力、忘得越快时想起来，稳定性涨幅越大。'}
+            </p>
+            {scheduler !== 'ladder' && shadow.samples > 0 ? (
+              <p className="mt-1 text-[11px] text-zinc-400 dark:text-zinc-500">
+                模型预测 {shadow.samples} 次 · Brier 误差 {shadow.brier.toFixed(3)}（越低越准，0.25 约为乱猜）·
+                平均预测答对 {Math.round(shadow.meanPred * 100)}% / 实际 {Math.round(shadow.actualRate * 100)}%
+              </p>
+            ) : null}
           </div>
         </div>
       </section>

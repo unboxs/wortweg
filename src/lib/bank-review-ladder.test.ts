@@ -199,6 +199,36 @@ describe('跨章复习池模式', () => {
   })
 })
 
+describe('调度模型切换（shadow / stability）', () => {
+  it('shadow：到期仍走阶梯（次日），同时旁路记录稳定性', () => {
+    const storage = new MemoryStorage()
+    const s = markPathWordLearned('jetzt', '2026-12-01', storage, undefined, 'fluent', 'shadow', 3)
+    expect(s.stage?.['jetzt']).toBe(0)
+    expect(s.nextDueDay?.['jetzt']).toBe('2026-12-02')
+    expect(s.stabS?.['jetzt']).toBeGreaterThan(1)
+    expect(s.stabD?.['jetzt']).toBe(5)
+  })
+
+  it('stability：到期由稳定性反解（首学 S=1.6 → +2 天），同日重复答对不重复涨', () => {
+    const storage = new MemoryStorage()
+    let s = markPathWordLearned('jetzt', '2026-12-01', storage, undefined, 'fluent', 'stability', 3)
+    expect(s.stabS?.['jetzt']).toBeCloseTo(1.6)
+    expect(s.nextDueDay?.['jetzt']).toBe('2026-12-03')
+    s = markPathWordLearned('jetzt', '2026-12-01', storage, undefined, 'fluent', 'stability', 3)
+    expect(s.stabS?.['jetzt']).toBeCloseTo(1.6)
+    expect(s.nextDueDay?.['jetzt']).toBe('2026-12-03')
+  })
+
+  it('stability 答错清稳定性并回落次日重试池', () => {
+    const storage = new MemoryStorage()
+    markPathWordLearned('jetzt', '2026-12-01', storage, undefined, 'fluent', 'stability', 3)
+    const s = markPathWordFailed('jetzt', storage)
+    expect(s.stabS?.['jetzt']).toBeUndefined()
+    expect(s.nextDueDay?.['jetzt']).toBeUndefined()
+    expect(s.immediateRetry?.['jetzt']).toBe(true)
+  })
+})
+
 describe('错题重试步', () => {
   const words: BankWordRef[] = [
     { key: 'd::Apfel', categoryId: 'd', german: 'Apfel', zh: '苹果' },

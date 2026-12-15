@@ -5,6 +5,7 @@ import {
   classifyAnswer,
   loadAnswerEvents,
   retentionStats,
+  shadowStats,
   type AnswerEvent,
 } from './bank-answer-events'
 
@@ -93,6 +94,18 @@ describe('baselineFor 与事件存储', () => {
     expect(s.returning).toBe(2)
     expect(s.returningCorrect).toBe(1)
     expect(s.effortfulShare).toBeCloseTo(0.25) // 4 次答对里 1 次吃力
+  })
+
+  it('shadowStats 只计带 predR 的样本并算 Brier', () => {
+    const events = [
+      ev({ at: 0, correct: true, predR: 0.9 }),
+      ev({ at: 1, correct: false, predR: 0.5 }),
+      ev({ at: 2, correct: true }), // 无预测不计
+    ]
+    const s = shadowStats(events)
+    expect(s.samples).toBe(2)
+    expect(s.brier).toBeCloseTo(((0.9 - 1) ** 2 + (0.5 - 0) ** 2) / 2)
+    expect(s.actualRate).toBe(0.5)
   })
 
   it('appendAnswerEvent 持久化并截断到最近 500 条', () => {

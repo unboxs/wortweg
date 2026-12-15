@@ -110,6 +110,9 @@ export type ThemeMode = 'dark' | 'light' | 'auto'
 /** 发音源：系统 Web Speech / VoiceRSS / ElevenLabs */
 export type TtsSource = 'system' | 'voicerss' | 'elevenlabs'
 
+/** 背单词复习调度模型：固定阶梯 / 稳定性模型（FSRS 式）/ 影子模式（阶梯调度+模型旁预测） */
+export type SchedulerModel = 'ladder' | 'stability' | 'shadow'
+
 export type OnlineVoice = 'Hanna' | 'Lina' | 'Jonas' | 'Lily' | 'Charlotte' | 'Daniel'
 
 export interface Settings {
@@ -135,6 +138,8 @@ export interface Settings {
   writeMode: boolean
   /** 每日目标：蒸馏检视的词条数 */
   dailyGoal: number
+  /** 背单词复习调度模型（新用户默认 shadow：调度与阶梯一致，仅旁路预测） */
+  schedulerModel: SchedulerModel
   theme: ThemeMode
 }
 
