@@ -25,7 +25,7 @@ import { dayKey } from '../lib/goldlist'
 import { useSpeech } from '../hooks/useSpeech'
 import { useStore, type NewEntrySeed } from '../store'
 import { transcribed } from '../lib/exercises'
-import { gradeCloze, gradeMatch, makeMatchRound, type MatchRound } from '../lib/practice-games'
+import { gradeCloze, gradeMatch, makeMatchRound, MATCH_LEFT_KEYS, MATCH_RIGHT_KEYS, matchKeySelection, type MatchRound } from '../lib/practice-games'
 import {
   bankLearnedKey,
   loadBankLearned,
@@ -1534,19 +1534,83 @@ function InlineMatchStep({
 }) {
   const [batch, setBatch] = useState<MatchRound | null>(null)
   const [locked, setLocked] = useState<Set<string>>(() => new Set())
-  const [selWord, setSelWord] = useState<string | null>(null)
-  const [wrongZh, setWrongZh] = useState<string | null>(null)
+  // 双向选择：任一侧先点即选中，点同侧另一项换选，点对侧另一项判定
+  const [sel, setSel] = useState<{ side: 'de' | 'zh'; value: string } | null>(null)
+  const [wrongPair, setWrongPair] = useState<{ de: string; zh: string } | null>(null)
   const mismatchedRef = useRef<Set<string>>(new Set())
 
   const pairsKey = pairs.map((p) => p.id).join('|')
   useEffect(() => {
     setBatch(makeMatchRound(pairs, []))
     setLocked(new Set())
-    setSelWord(null)
-    setWrongZh(null)
+    setSel(null)
+    setWrongPair(null)
     mismatchedRef.current = new Set()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pairsKey])
+
+  /** 点任意一侧：无选中→选中；同侧→换选/取消；对侧→判定配对。 */
+  const pick = (side: 'de' | 'zh', value: string) => {
+    if (!batch) return
+    const isLocked =
+      side === 'de'
+        ? locked.has(value)
+        : locked.has(batch.pairs.find((p) => p.zh === value)?.german ?? '')
+    if (isLocked) return
+    if (!sel) {
+      setSel({ side, value })
+      return
+    }
+    if (sel.side === side) {
+      setSel(sel.value === value ? null : { side, value })
+      return
+    }
+    const german = side === 'de' ? value : sel.value
+    const zh = side === 'zh' ? value : sel.value
+    const result = gradeMatch(german, zh, batch.pairs)
+    if (result === 'correct') {
+      if (useStore.getState().settings.soundFx !== false) playCorrectSound()
+      const willComplete = locked.size + 1 === batch.pairs.length
+      setLocked((prev) => new Set(prev).add(german))
+      setSel(null)
+      if (willComplete) {
+        const mismatched = [...mismatchedRef.current]
+        window.setTimeout(() => onDone(mismatched), 450)
+      }
+    } else if (result === 'wrong') {
+      if (useStore.getState().settings.soundFx !== false) playWrongSound()
+      mismatchedRef.current.add(german)
+      onMismatch?.(german)
+      setWrongPair({ de: german, zh })
+      setSel(null)
+      window.setTimeout(
+        () => setWrongPair((prev) => (prev && prev.de === german && prev.zh === zh ? null : prev)),
+        550,
+      )
+    }
+  }
+
+  const pickRef = useRef(pick)
+  pickRef.current = pick
+  const batchRef = useRef(batch)
+  batchRef.current = batch
+
+  // PC 键盘快捷选择：左列 1–8、右列 Q W E R T Z U I
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return
+      if (isTextInputTarget(e.target)) return
+      const b = batchRef.current
+      if (!b) return
+      const target = matchKeySelection(e.key, b.left.length, b.right.length)
+      if (!target) return
+      e.preventDefault()
+      if (target.side === 'de') pickRef.current('de', b.left[target.index].german)
+      else pickRef.current('zh', b.right[target.index])
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [])
 
   if (!batch) {
     return <p className="text-sm text-zinc-500">准备连线…</p>
@@ -1567,63 +1631,61 @@ function InlineMatchStep({
     <div className="card p-4">
       <p className="mb-1 text-xs font-bold uppercase tracking-wide text-duo">连线</p>
       <p className="mb-4 text-sm text-zinc-500">
-        先点德语，再点中文 · {locked.size}/{batch.pairs.length}
+        点任意一侧，再点另一侧配对 · {locked.size}/{batch.pairs.length}
       </p>
       <div className="grid grid-cols-2 gap-2">
         <div className="space-y-2">
-          {batch.left.map((p) => (
+          {batch.left.map((p, i) => (
             <button
               key={p.id}
               type="button"
-              className={cellCls(locked.has(p.german) ? 'locked' : selWord === p.german ? 'sel' : 'idle')}
-              onClick={() => {
-                if (locked.has(p.german)) return
-                setSelWord(p.german === selWord ? null : p.german)
-                setWrongZh(null)
-              }}
+              className={cellCls(
+                locked.has(p.german)
+                  ? 'locked'
+                  : wrongPair?.de === p.german
+                    ? 'wrong'
+                    : sel?.side === 'de' && sel.value === p.german
+                      ? 'sel'
+                      : 'idle',
+              )}
+              onClick={() => pick('de', p.german)}
             >
+              <span className="shortcut-hint mr-2 inline-block min-w-5 rounded border border-zinc-300 px-1 text-center text-xs text-zinc-400 dark:border-white/20">
+                {MATCH_LEFT_KEYS[i] ?? ''}
+              </span>
               {p.german}
             </button>
           ))}
         </div>
         <div className="space-y-2">
-          {batch.right.map((zh) => {
+          {batch.right.map((zh, i) => {
             const pairZh = batch.pairs.find((p) => p.zh === zh)
             const isLocked = pairZh ? locked.has(pairZh.german) : false
             return (
               <button
                 key={zh}
                 type="button"
-                className={cellCls(isLocked ? 'locked' : wrongZh === zh ? 'wrong' : 'idle')}
-                onClick={() => {
-                  if (!selWord || isLocked) return
-                  const result = gradeMatch(selWord, zh, batch.pairs)
-                  if (result === 'correct') {
-                    if (useStore.getState().settings.soundFx !== false) playCorrectSound()
-                    const word = selWord
-                    const willComplete = locked.size + 1 === batch.pairs.length
-                    setLocked((prev) => new Set(prev).add(word))
-                    setSelWord(null)
-                    if (willComplete) {
-                      const mismatched = [...mismatchedRef.current]
-                      window.setTimeout(() => onDone(mismatched), 450)
-                    }
-                  } else {
-                    if (useStore.getState().settings.soundFx !== false) playWrongSound()
-                    mismatchedRef.current.add(selWord)
-                    onMismatch?.(selWord)
-                    setWrongZh(zh)
-                    window.setTimeout(() => setWrongZh(null), 550)
-                    setSelWord(null)
-                  }
-                }}
+                className={cellCls(
+                  isLocked
+                    ? 'locked'
+                    : wrongPair?.zh === zh
+                      ? 'wrong'
+                      : sel?.side === 'zh' && sel.value === zh
+                        ? 'sel'
+                        : 'idle',
+                )}
+                onClick={() => pick('zh', zh)}
               >
+                <span className="shortcut-hint mr-2 inline-block min-w-5 rounded border border-zinc-300 px-1 text-center text-xs text-zinc-400 dark:border-white/20">
+                  {(MATCH_RIGHT_KEYS[i] ?? '').toUpperCase()}
+                </span>
                 {zh}
               </button>
             )
           })}
         </div>
       </div>
+      <DesktopShortcutHint text="键盘：左侧 1–8 · 右侧 Q W E R T Z U I，依次选词配对" />
     </div>
   )
 }

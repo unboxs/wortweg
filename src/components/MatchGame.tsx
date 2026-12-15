@@ -1,9 +1,11 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { motion } from 'framer-motion'
 import { Link2, X } from 'lucide-react'
 import { useStore } from '../store'
 import { addError, loadCourseProgress, saveCourseProgress } from '../lib/course-progress'
-import { uniqueMatchPairs, makeMatchRound, gradeMatch, type MatchRound } from '../lib/practice-games'
+import { uniqueMatchPairs, makeMatchRound, gradeMatch, MATCH_LEFT_KEYS, MATCH_RIGHT_KEYS, matchKeySelection, type MatchRound } from '../lib/practice-games'
+import { isTextInputTarget } from '../lib/drill-shortcuts'
+import { playCorrectSound, playWrongSound } from '../lib/sound-fx'
 import { usePracticePool, type PracticeSource } from '../hooks/usePracticePool'
 import PracticeSourcePicker from './PracticeSourcePicker'
 
@@ -31,8 +33,8 @@ export default function MatchGame({
   const [batch, setBatch] = useState<MatchRound | null>(null)
   const [usedIds, setUsedIds] = useState<string[]>([])
   const [locked, setLocked] = useState<Set<string>>(new Set())
-  const [selWord, setSelWord] = useState<string | null>(null)
-  const [wrongZh, setWrongZh] = useState<string | null>(null)
+  const [sel, setSel] = useState<{ side: 'de' | 'zh'; value: string } | null>(null)
+  const [wrongPair, setWrongPair] = useState<{ de: string; zh: string } | null>(null)
   const [complete, setComplete] = useState(false)
 
   const allPairs = courseMode
@@ -49,8 +51,8 @@ export default function MatchGame({
     const next = makeMatchRound(pairs, used)
     setBatch(next)
     setLocked(new Set())
-    setSelWord(null)
-    setWrongZh(null)
+    setSel(null)
+    setWrongPair(null)
     setComplete(false)
     return next
   }
@@ -81,44 +83,79 @@ export default function MatchGame({
     setRound(0)
     setUsedIds([])
     setLocked(new Set())
-    setSelWord(null)
-    setWrongZh(null)
+    setSel(null)
+    setWrongPair(null)
     setComplete(false)
   }
 
-  const tapWord = (g: string) => {
-    if (complete || locked.has(g)) return
-    setSelWord(g === selWord ? null : g)
-    setWrongZh(null)
-  }
-
-  const tapZh = (zh: string) => {
-    if (complete || !selWord || !batch) return
-    const result = gradeMatch(selWord, zh, batch.pairs)
+  // 双向选择：任一侧先点即选中，同侧换选/取消，对侧判定（与背单词测试连线一致）
+  const pick = (side: 'de' | 'zh', value: string) => {
+    if (complete || !batch) return
+    const isLocked =
+      side === 'de'
+        ? locked.has(value)
+        : locked.has(batch.pairs.find((p) => p.zh === value)?.german ?? '')
+    if (isLocked) return
+    if (!sel) {
+      setSel({ side, value })
+      return
+    }
+    if (sel.side === side) {
+      setSel(sel.value === value ? null : { side, value })
+      return
+    }
+    const german = side === 'de' ? value : sel.value
+    const zh = side === 'zh' ? value : sel.value
+    const result = gradeMatch(german, zh, batch.pairs)
     if (result === 'correct') {
+      if (useStore.getState().settings.soundFx !== false) playCorrectSound()
       const willComplete = locked.size + 1 === batch.pairs.length
-      const word = selWord
       setLocked((prev) => {
         const next = new Set(prev)
-        next.add(word)
+        next.add(german)
         return next
       })
-      setSelWord(null)
+      setSel(null)
       recordStudy(1)
       if (willComplete) setComplete(true)
     } else if (result === 'wrong') {
-      if (courseMode && selWord) {
-        const pair = (fixedEntries ?? []).find((p) => p.german === selWord)
+      if (useStore.getState().settings.soundFx !== false) playWrongSound()
+      if (courseMode) {
+        const pair = (fixedEntries ?? []).find((p) => p.german === german)
         if (pair?.id) {
           const next = addError(loadCourseProgress(), pair.id)
           saveCourseProgress(next)
         }
       }
-      setWrongZh(zh)
-      window.setTimeout(() => setWrongZh(null), 550)
-      setSelWord(null)
+      setWrongPair({ de: german, zh })
+      window.setTimeout(
+        () => setWrongPair((prev) => (prev && prev.de === german && prev.zh === zh ? null : prev)),
+        550,
+      )
+      setSel(null)
     }
   }
+
+  const pickRef = useRef(pick)
+  pickRef.current = pick
+  const batchRef = useRef(batch)
+  batchRef.current = batch
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return
+      if (isTextInputTarget(e.target)) return
+      const b = batchRef.current
+      if (!b) return
+      const target = matchKeySelection(e.key, b.left.length, b.right.length)
+      if (!target) return
+      e.preventDefault()
+      if (target.side === 'de') pickRef.current('de', b.left[target.index].german)
+      else pickRef.current('zh', b.right[target.index])
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [])
 
   const nextRound = () => {
     if (!batch) return
@@ -162,7 +199,7 @@ export default function MatchGame({
       <div className="drill-shell mx-auto flex min-h-dvh w-full max-w-lg flex-col">
         {header('连线')}
         <p className="mt-3 text-center text-xs text-zinc-400 dark:text-zinc-500">
-          先点一个德语词，再点它对应的释义。一轮 5–8 对，词少也可以更少。
+          点任意一侧，再点另一侧配对。一轮 5–8 对，词少也可以更少。
         </p>
         <div className="mt-6 flex-1">
           <PracticeSourcePicker value={source} onChange={chooseSource} mode="match" />
@@ -228,7 +265,7 @@ export default function MatchGame({
       )}
 
       <p className="mt-3 text-center text-xs text-zinc-400 dark:text-zinc-500">
-        {courseMode ? '课程词' : pool.label} · 先点一个德语词，再点它对应的释义
+        {courseMode ? '课程词' : pool.label} · 点任意一侧，再点另一侧配对
       </p>
 
       {complete ? (
@@ -252,20 +289,23 @@ export default function MatchGame({
       ) : (
         <div className="mt-6 grid flex-1 grid-cols-2 content-start gap-2">
           <div className="space-y-2">
-            {batch.left.map((p) => (
+            {batch.left.map((p, i) => (
               <motion.button
                 type="button"
                 key={p.id}
                 layout
-                onClick={() => tapWord(p.german)}
-                className={`${cellCls(locked.has(p.german) ? 'locked' : selWord === p.german ? 'sel' : 'idle')} block w-full`}
+                onClick={() => pick('de', p.german)}
+                className={`${cellCls(locked.has(p.german) ? 'locked' : wrongPair?.de === p.german ? 'wrong' : sel?.side === 'de' && sel.value === p.german ? 'sel' : 'idle')} block w-full`}
               >
+                <span className="shortcut-hint mr-2 inline-block min-w-5 rounded border border-zinc-300 px-1 text-center text-xs text-zinc-400 dark:border-white/20">
+                  {MATCH_LEFT_KEYS[i] ?? ''}
+                </span>
                 {p.german}
               </motion.button>
             ))}
           </div>
           <div className="space-y-2">
-            {batch.right.map((zh) => {
+            {batch.right.map((zh, i) => {
               const pairZh = batch.pairs.find((p) => p.zh === zh)
               const isLocked = pairZh ? locked.has(pairZh.german) : false
               return (
@@ -273,9 +313,12 @@ export default function MatchGame({
                   type="button"
                   key={zh}
                   layout
-                  onClick={() => tapZh(zh)}
-                  className={`${cellCls(isLocked ? 'locked' : wrongZh === zh ? 'wrong' : 'idle')} block w-full`}
+                  onClick={() => pick('zh', zh)}
+                  className={`${cellCls(isLocked ? 'locked' : wrongPair?.zh === zh ? 'wrong' : sel?.side === 'zh' && sel.value === zh ? 'sel' : 'idle')} block w-full`}
                 >
+                  <span className="shortcut-hint mr-2 inline-block min-w-5 rounded border border-zinc-300 px-1 text-center text-xs text-zinc-400 dark:border-white/20">
+                    {(MATCH_RIGHT_KEYS[i] ?? '').toUpperCase()}
+                  </span>
                   {zh}
                 </motion.button>
               )
@@ -283,6 +326,11 @@ export default function MatchGame({
           </div>
         </div>
       )}
+      {!complete ? (
+        <p className="shortcut-hint mt-3 text-center text-[11px] text-zinc-400 dark:text-zinc-500">
+          键盘：左侧 1–8 · 右侧 Q W E R T Z U I，依次选词配对
+        </p>
+      ) : null}
     </div>
   )
 }

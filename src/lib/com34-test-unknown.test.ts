@@ -137,6 +137,13 @@ describe('COM-34 follow-up: BankVocabPanel source-level guards', () => {
   })
 
   it('InlineMatchStep reports a mismatch immediately via onMismatch', () => {
-    expect(src).toMatch(/mismatchedRef\.current\.add\(selWord\)\s*\n\s*onMismatch\?\.\(selWord\)/)
+    expect(src).toMatch(/mismatchedRef\.current\.add\(german\)\s*\n\s*onMismatch\?\.\(german\)/)
+  })
+
+  it('InlineMatchStep bidirectional pick + PC keyboard selection', () => {
+    expect(src).toContain("pick('de', p.german)")
+    expect(src).toContain("pick('zh', zh)")
+    expect(src).toContain('matchKeySelection(e.key, b.left.length, b.right.length)')
+    expect(src).not.toContain('selWord')
   })
 })

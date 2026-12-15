@@ -90,6 +90,24 @@ export function gradeMatch(
   return ok ? 'correct' : 'wrong'
 }
 
+/** 连线键盘快捷键：左列数字键 1–8、自上而下；右列字母键（德式 QWERTZ 顶排）。 */
+export const MATCH_LEFT_KEYS = ['1', '2', '3', '4', '5', '6', '7', '8'] as const
+export const MATCH_RIGHT_KEYS = ['q', 'w', 'e', 'r', 't', 'z', 'u', 'i'] as const
+
+/** 把一次按键解析为某列的第几项；不在映射内或越界返回 null。 */
+export function matchKeySelection(
+  key: string,
+  leftCount: number,
+  rightCount: number,
+): { side: 'de' | 'zh'; index: number } | null {
+  const k = key.toLowerCase()
+  const li = (MATCH_LEFT_KEYS as readonly string[]).indexOf(k)
+  if (li >= 0 && li < leftCount) return { side: 'de', index: li }
+  const ri = (MATCH_RIGHT_KEYS as readonly string[]).indexOf(k)
+  if (ri >= 0 && ri < rightCount) return { side: 'zh', index: ri }
+  return null
+}
+
 // ---------------------------------------------------------------------------
 // 2. 可用例句（Usable example sentences）
 // ---------------------------------------------------------------------------

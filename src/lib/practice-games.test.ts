@@ -5,6 +5,7 @@ import {
   matchRoundSize,
   makeMatchRound,
   gradeMatch,
+  matchKeySelection,
   firstUsableSentence,
   entriesWithSentences,
   tokenizeSentence,
@@ -320,5 +321,22 @@ describe('gradeTileOrder / tilesCompleteAndCorrect', () => {
   it('tilesCompleteAndCorrect 与 gradeTileOrder 行为一致', () => {
     expect(tilesCompleteAndCorrect(['Ich', 'gehe', 'nach', 'Hause.'], answer)).toBe(true)
     expect(tilesCompleteAndCorrect(['Ich', 'gehe', 'Hause.', 'nach'], answer)).toBe(false)
+  })
+})
+
+describe('matchKeySelection 连线键盘快捷键', () => {
+  it('左列数字键、右列字母键按序映射，大小写不敏感', () => {
+    expect(matchKeySelection('1', 4, 4)).toEqual({ side: 'de', index: 0 })
+    expect(matchKeySelection('4', 4, 4)).toEqual({ side: 'de', index: 3 })
+    expect(matchKeySelection('q', 4, 4)).toEqual({ side: 'zh', index: 0 })
+    expect(matchKeySelection('T', 5, 5)).toEqual({ side: 'zh', index: 4 })
+    expect(matchKeySelection('Z', 8, 8)).toEqual({ side: 'zh', index: 5 })
+  })
+
+  it('越界与无关按键返回 null', () => {
+    expect(matchKeySelection('5', 4, 4)).toBeNull()
+    expect(matchKeySelection('e', 4, 2)).toBeNull()
+    expect(matchKeySelection('x', 8, 8)).toBeNull()
+    expect(matchKeySelection('Enter', 8, 8)).toBeNull()
   })
 })
