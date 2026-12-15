@@ -53,7 +53,7 @@ export function spellPoolFromCourse(
   completedUnitIds: string[],
   courseId?: CourseId,
 ): SpellQ[] {
-  // 字母听写在路径最前，首次到访无已完成课，故始终并入起步词池。
+  // 字母听写已后移为选修：到访时一般已有已完成词课，仍并入起步词池兜底。
   return [...SPELL_STARTER, ...courseDrillItems(completedUnitIds, courseId)]
     .map((it) => spellable({ german: it.german, zh: it.zh }))
     .filter((q): q is SpellQ => q !== null)

@@ -300,6 +300,7 @@ function PathStation({
         <div className="course-path-kindline">
           <KindIcon kind={node.unit.kind} />
           <span>{chip}</span>
+          {node.unit.elective ? <span className="course-path-badge">选修</span> : null}
           {node.midProgress ? <span className="course-path-badge">学习中</span> : null}
         </div>
       </div>

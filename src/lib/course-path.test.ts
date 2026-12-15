@@ -32,11 +32,10 @@ describe('course path offsets and sections', () => {
     expect(sections[32].title).toBe('第 33 站 · 巩固')
     expect(sections.every((s) => !s.title.includes('基本功'))).toBe(true)
     expect([...sections[0].unitIds]).toEqual([
-      'a1-skill-spell',
       'pd-a1-l1-1','pd-a1-l1-2','pd-a1-l1-3','pd-a1-l1-4','pd-a1-l1-5','pd-a1-l1-6','pd-a1-l1-7',
       'a1-skill-numbers',
       'pd-a1-l1-8',
-      'a1-practice-match','a1-practice-translate','a1-practice-sentences',
+      'a1-practice-match','a1-practice-translate','a1-practice-sentences','a1-skill-spell',
     ])
     expect(A1_COURSE.units).toContain('pd-a2-l11-1')
     expect(A1_COURSE.units).toContain('pd-b1-l21-1')
@@ -47,21 +46,20 @@ describe('course path offsets and sections', () => {
 
 describe('course path nodes', () => {
   it('marks locked / current / completed and mid-progress; every node has a title', () => {
-    const completed = ['a1-skill-spell']
+    const completed: string[] = []
     const current = 'pd-a1-l1-1'
     const nodes = buildCoursePathNodes({
       units: A1_UNITS,
       completedUnitIds: completed,
       currentUnitId: current,
-      isUnlocked: (id) => id === 'a1-skill-spell' || id === 'pd-a1-l1-1',
+      isUnlocked: (id) => id === 'pd-a1-l1-1',
       midProgressUnitId: 'pd-a1-l1-1',
     })
-    expect(nodes[0].state).toBe('completed')
-    expect(nodes[1].state).toBe('current')
-    expect(nodes[1].midProgress).toBe(true)
-    expect(nodes[2].state).toBe('locked')
+    expect(nodes[0].state).toBe('current')
+    expect(nodes[0].midProgress).toBe(true)
+    expect(nodes[1].state).toBe('locked')
     expect(nodes.every((n) => n.title.length > 0)).toBe(true)
-    expect(nodes[2].title).toBe(A1_UNITS[2].title)
+    expect(nodes[1].title).toBe(A1_UNITS[1].title)
     expect(nodes.map((n, i) => n.offsetPercent)).toEqual(
       nodes.map((_, i) => COURSE_PATH_OFFSETS[i % COURSE_PATH_OFFSETS.length]),
     )
@@ -69,7 +67,7 @@ describe('course path nodes', () => {
 
     const sections = buildCoursePathSections(nodes)
     expect(sections).toHaveLength(33)
-    expect(sections[0].completedInSection).toBe(1)
+    expect(sections[0].completedInSection).toBe(0)
     expect(sections[0].totalInSection).toBe(13)
   })
 

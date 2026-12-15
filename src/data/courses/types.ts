@@ -92,6 +92,8 @@ export interface CourseUnit {
   goal?: string
   /** 核心语法/规律锚点（封面及复盘高亮） */
   grammarFocus?: string
+  /** 选修单元：不完成不阻挡后续单元解锁，当前课推荐跳过（字母听写等基本功） */
+  elective?: boolean
   kind: CourseUnitKind
   items?: CourseItem[]
   sceneId?: string

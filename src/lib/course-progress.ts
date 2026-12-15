@@ -175,9 +175,14 @@ export function isUnitCompleted(state: CourseProgressState, unitId: string): boo
   return state.completedUnitIds.includes(unitId)
 }
 
+/** 选修单元（elective）：不完成不阻挡后续解锁，当前课推荐跳过。 */
+export function isElectiveUnit(unitId: string): boolean {
+  return ALL_UNITS.find((u) => u.id === unitId)?.elective === true
+}
+
 /**
- * 可进入：自由模式下全部解锁；否则已完成课可重玩，未完成课须同课程更早的每一课均已完成。
- * 每门课程第 1 课默认解锁。
+ * 可进入：自由模式下全部解锁；否则已完成课可重玩，未完成课须同课程更早的必修课均已完成。
+ * 每门课程第 1 节必修课默认解锁。
  */
 export function isUnitUnlocked(state: CourseProgressState, unitId: string): boolean {
   const course = courseOfUnit(unitId)
@@ -187,18 +192,20 @@ export function isUnitUnlocked(state: CourseProgressState, unitId: string): bool
   const idx = course.units.indexOf(unitId)
   if (idx < 0) return false
   for (let i = 0; i < idx; i++) {
+    if (isElectiveUnit(course.units[i])) continue
     if (!isUnitCompleted(state, course.units[i])) return false
   }
   return true
 }
 
-/** 指定课程中当前应继续的课（第一个未完成且已解锁的单元）。 */
+/** 指定课程中当前应继续的课（第一个未完成且已解锁的必修单元；选修不作为当前推荐）。 */
 export function currentUnitId(
   state: CourseProgressState,
   courseId: CourseId = 'a1-path',
 ): string | null {
   const course = courseById(courseId)
   for (const id of course.units) {
+    if (isElectiveUnit(id)) continue
     if (!isUnitCompleted(state, id) && isUnitUnlocked(state, id)) return id
   }
   return null

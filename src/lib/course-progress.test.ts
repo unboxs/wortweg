@@ -46,10 +46,24 @@ function completeWords(unitId: string, now = Date.now()) {
 describe('course sequential unlock (15 mixed units)', () => {
   it('unlocks only the first unit initially; completed stay replayable', () => {
     const s = emptyProgress()
-    expect(isUnitUnlocked(s, 'a1-skill-spell')).toBe(true)
-    expect(isUnitUnlocked(s, 'pd-a1-l1-1')).toBe(false)
+    // 字母听写已后移为选修：开局当前课是 L1-1，选修课未到其位置不解锁
+    expect(isUnitUnlocked(s, 'a1-skill-spell')).toBe(false)
+    expect(isUnitUnlocked(s, 'pd-a1-l1-1')).toBe(true)
     expect(isUnitUnlocked(s, 'pd-a1-l1-2')).toBe(false)
-    expect(currentUnitId(s)).toBe('a1-skill-spell')
+    expect(currentUnitId(s)).toBe('pd-a1-l1-1')
+  })
+
+  it('elective spell unit does not block later units once its prerequisites are done', () => {
+    let s = emptyProgress()
+    for (const id of A1_COURSE.units) {
+      if (id === 'a1-skill-spell') break
+      s = completeUnit(s, id, 1000)
+    }
+    // 选修课到位可进入；不做它，下一节必修课同样解锁、当前推荐也是下一节必修
+    expect(isUnitUnlocked(s, 'a1-skill-spell')).toBe(true)
+    expect(isUnitCompleted(s, 'a1-skill-spell')).toBe(false)
+    expect(isUnitUnlocked(s, 'pd-a1-l2-1')).toBe(true)
+    expect(currentUnitId(s)).toBe('pd-a1-l2-1')
   })
 
   it('treats early Passwort completions and advances current unit', () => {
@@ -189,8 +203,10 @@ describe('home CTA priority', () => {
     expect(A1_UNITS).toHaveLength(209)
     expect(A1_COURSE.units).toEqual(A1_UNITS.map((u) => u.id))
     expect(A1_UNITS.map((u) => u.kind).filter((k) => k === 'words')).toHaveLength(196)
-    expect(A1_UNITS[0].id).toBe('a1-skill-spell')
-    expect(A1_UNITS[1].id).toBe('pd-a1-l1-1')
+    expect(A1_UNITS[0].id).toBe('pd-a1-l1-1')
+    expect(A1_UNITS[1].id).toBe('pd-a1-l1-2')
+    expect(A1_UNITS.find((u) => u.id === 'a1-skill-spell')?.elective).toBe(true)
+    expect(A1_COURSE.units.indexOf('a1-skill-spell')).toBeGreaterThan(A1_COURSE.units.indexOf('a1-practice-sentences'))
     expect(A1_COURSE.units).toContain('pd-a1-l1-3')
     expect(A1_COURSE.units).toContain('a1-01-greetings')
   })

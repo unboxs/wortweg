@@ -144,10 +144,10 @@ for (let i = 0; i < A1_COURSE.units.length; i++) {
   const id = A1_COURSE.units[i]
   const unit = UNIT_FILES.find((u) => u.id === id)
   if (!unit) throw new Error(`缺少单元文件：${id}`)
-  // Extra units keep their own order field from JSON; rewrite to path order.
-  const normalized: CourseUnit = unit.id.startsWith('pd-')
-    ? unit
-    : { ...unit, order: i + 1 }
+  // All units (incl. pd-* spine) take their order from the path list, so
+  // reordering course-meta.json (e.g. moving a unit to elective later) never
+  // desyncs from the generated files' stale order fields.
+  const normalized: CourseUnit = { ...unit, order: i + 1 }
   assertUnit(normalized, id, i + 1)
   byId.set(id, normalized)
 }
