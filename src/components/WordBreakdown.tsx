@@ -1,4 +1,4 @@
-import { analyzeWord, type SegmentKind } from '../lib/word-structure'
+import { analyzeWord, articleOf, type SegmentKind, type WordMaps } from '../lib/word-structure'
 
 const KIND_STYLE: Record<SegmentKind, { text: string; border: string }> = {
   'article-m': { text: 'text-sky-500', border: '#38bdf8' },
@@ -6,28 +6,33 @@ const KIND_STYLE: Record<SegmentKind, { text: string; border: string }> = {
   'article-n': { text: 'text-amber-500', border: '#f59e0b' },
   stem: { text: 'text-zinc-500 dark:text-zinc-400', border: '#a1a1aa' },
   connector: { text: 'text-zinc-400', border: '#d4d4d8' },
+  prefix: { text: 'text-teal-500', border: '#14b8a6' },
   diminutive: { text: 'text-violet-500', border: '#8b5cf6' },
-  'verb-ending': { text: 'text-violet-500', border: '#8b5cf6' },
-  'adj-ending': { text: 'text-violet-500', border: '#8b5cf6' },
+  'noun-suffix': { text: 'text-violet-500', border: '#8b5cf6' },
+  'adj-suffix': { text: 'text-fuchsia-500', border: '#d946ef' },
+  'verb-ending': { text: 'text-purple-500', border: '#a855f7' },
+  'adj-ending': { text: 'text-fuchsia-500', border: '#d946ef' },
+  plural: { text: 'text-orange-500', border: '#f97316' },
 }
 
 /**
  * 单词下方的不换行结构标注：每段一列（词段在上、下划线区分、标签+小释义在下）。
- * 冠词按性别着色（阳蓝/阴红/中黄），词尾统一紫色，复合词词根带中文小释义。
+ * 冠词按性别着色（阳蓝/阴红/中黄），派生前缀青、词尾紫，复合词末词根标出决定冠词的性别。
  * 只有一段时不渲染（大字本身已展示）。
  */
 export default function WordBreakdown({
   german,
-  lemmaSet,
-  glosses,
-  stems,
+  wordMaps,
 }: {
   german: string
-  lemmaSet?: ReadonlySet<string>
-  glosses?: ReadonlyMap<string, string>
-  stems?: ReadonlySet<string>
+  wordMaps?: WordMaps
 }) {
-  const segments = analyzeWord(german, { lemmaSet, glosses, stems })
+  const segments = analyzeWord(german, {
+    lemmaSet: wordMaps?.lemmaSet,
+    glosses: wordMaps?.glosses,
+    stems: wordMaps?.stems,
+    genders: wordMaps?.genders,
+  })
   if (segments.length < 2) return null
   return (
     <div
@@ -36,7 +41,7 @@ export default function WordBreakdown({
       aria-label={`构词：${segments.map((s) => `${s.text}，${s.label}`).join('；')}`}
     >
       {segments.map((seg, i) => {
-        const style = KIND_STYLE[seg.kind]
+        const style = KIND_STYLE[seg.kind] ?? KIND_STYLE.stem
         return (
           <span key={i} className="inline-flex flex-col items-center">
             <span
@@ -48,6 +53,7 @@ export default function WordBreakdown({
             </span>
             <span className={`whitespace-nowrap text-[10px] leading-tight ${style.text}`}>
               {seg.label}
+              {seg.gender ? ` · ${articleOf(seg.gender)}` : ''}
               {seg.gloss ? ` · ${seg.gloss}` : ''}
             </span>
           </span>

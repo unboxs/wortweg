@@ -1119,14 +1119,7 @@ function LearnCard({
           <p className="mt-4 text-3xl font-extrabold tracking-tight" lang="de">
             {word.german}
           </p>
-          {wordMaps ? (
-            <WordBreakdown
-              german={word.german}
-              lemmaSet={wordMaps.lemmaSet}
-              glosses={wordMaps.glosses}
-              stems={wordMaps.stems}
-            />
-          ) : null}
+          {wordMaps ? <WordBreakdown german={word.german} wordMaps={wordMaps} /> : null}
           {synonyms && synonyms.length > 0 ? (
             <p className="mt-1 text-center text-xs text-zinc-400 dark:text-zinc-500">
               中文「{word.zh}」也可以说：{synonyms.join('、')}

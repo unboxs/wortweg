@@ -978,7 +978,7 @@ export default function Study() {
               <div className="teach-poker-body">
                 <DeckImage deckId={c.sourceDeckId} name={c.imageName} load={shouldRenderTeachCardMedia(i, mediaIdx)} />
                 <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{c.german}</h2>
-                <WordBreakdown german={c.german} lemmaSet={wordMaps.lemmaSet} glosses={wordMaps.glosses} stems={wordMaps.stems} />
+                <WordBreakdown german={c.german} wordMaps={wordMaps} />
                 <IpaLine text={c.german} ipa={c.ipa} fromImport={c.fromImport} />
                 <div className="teach-poker-reveal mt-4">
                   <Gloss>{c.zh}</Gloss>
