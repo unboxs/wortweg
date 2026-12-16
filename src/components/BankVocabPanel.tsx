@@ -57,6 +57,8 @@ import {
   type AnswerQuality,
 } from '../lib/bank-answer-events'
 import { ShadowRead } from './ShadowRead'
+import WordBreakdown from './WordBreakdown'
+import { buildWordMaps, type WordMaps } from '../lib/word-structure'
 import { gradeForAnswer, priorStability, recallProbability, schedulerModelOf } from '../lib/bank-scheduler'
 import { playCorrectSound, playWrongSound } from '../lib/sound-fx'
 import MemoryCurve from './MemoryCurve'
@@ -184,6 +186,12 @@ export default function BankVocabPanel() {
     }
     return { median: medianOf(values), count: values.length }
   }, [learned])
+
+  /** 构词拆分词典（全词库词形/释义/动词词干），供学习卡词素标注。 */
+  const wordMaps = useMemo(
+    () => buildWordMaps(BANK.flatMap((c) => c.entries.map((e) => ({ categoryId: c.id, german: e.german, zh: e.zh })))),
+    [BANK],
+  )
 
   // 冷静期迁移 + 分配变化时持久化 review 状态。
   useEffect(() => {
@@ -664,6 +672,7 @@ export default function BankVocabPanel() {
           progressLabel={`${cardIdx + 1} / ${queue.length} · ${categoryName}`}
           play={play}
           recall={phase !== 'learn1'}
+          wordMaps={wordMaps}
           onKnown={() => markAndAdvance(true)}
           onUnknown={() => markAndAdvance(false)}
         />
@@ -960,6 +969,7 @@ function LearnCard({
   progressLabel,
   play,
   recall = false,
+  wordMaps,
   onKnown,
   onUnknown,
 }: {
@@ -968,6 +978,8 @@ function LearnCard({
   phaseLabel: string
   progressLabel: string
   play: (text: string, rate?: number) => void
+  /** 构词拆分词典；缺省不显示拆分标注 */
+  wordMaps?: WordMaps
   /** 重复轮（乱序/不会轮）：遮挡词形，凭释义+发音先提取，想不出才揭晓；揭晓后打对仍记不会 */
   recall?: boolean
   onKnown: () => void
@@ -1074,9 +1086,19 @@ function LearnCard({
       <p className="text-xs font-bold uppercase tracking-wide text-duo">{phaseLabel}</p>
       <p className="mt-1 text-sm text-zinc-500">{progressLabel}</p>
       {revealed ? (
-        <p className="mt-4 text-3xl font-extrabold tracking-tight" lang="de">
-          {word.german}
-        </p>
+        <>
+          <p className="mt-4 text-3xl font-extrabold tracking-tight" lang="de">
+            {word.german}
+          </p>
+          {wordMaps ? (
+            <WordBreakdown
+              german={word.german}
+              lemmaSet={wordMaps.lemmaSet}
+              glosses={wordMaps.glosses}
+              stems={wordMaps.stems}
+            />
+          ) : null}
+        </>
       ) : (
         <p className="mt-4 text-3xl font-extrabold tracking-widest text-zinc-300 dark:text-zinc-600" aria-label="词形遮挡">
           ？？？

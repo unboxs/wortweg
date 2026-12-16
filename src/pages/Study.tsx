@@ -40,6 +40,8 @@ import SpellDictation from '../components/SpellDictation'
 import SentencePractice from '../components/SentencePractice'
 import BankCategoryGroups from '../components/BankCategoryGroups'
 import BankVocabPanel from '../components/BankVocabPanel'
+import WordBreakdown from '../components/WordBreakdown'
+import { buildWordMaps } from '../lib/word-structure'
 import ApkgImporter from '../components/ApkgImporter'
 import {
   ANKI_STUDY_EMPTY,
@@ -117,6 +119,10 @@ const typingIn = (e: KeyboardEvent): boolean => {
 
 export default function Study() {
   const { categories: BANK } = useWordBank()
+  const wordMaps = useMemo(
+    () => buildWordMaps(BANK.flatMap((c) => c.entries.map((e) => ({ categoryId: c.id, german: e.german, zh: e.zh })))),
+    [BANK],
+  )
 
   const nav = useNavigate()
   const lists = useStore((s) => s.lists)
@@ -972,6 +978,7 @@ export default function Study() {
               <div className="teach-poker-body">
                 <DeckImage deckId={c.sourceDeckId} name={c.imageName} load={shouldRenderTeachCardMedia(i, mediaIdx)} />
                 <h2 className="px-2 text-4xl font-bold tracking-tight sm:text-5xl">{c.german}</h2>
+                <WordBreakdown german={c.german} lemmaSet={wordMaps.lemmaSet} glosses={wordMaps.glosses} stems={wordMaps.stems} />
                 <IpaLine text={c.german} ipa={c.ipa} fromImport={c.fromImport} />
                 <div className="teach-poker-reveal mt-4">
                   <Gloss>{c.zh}</Gloss>
