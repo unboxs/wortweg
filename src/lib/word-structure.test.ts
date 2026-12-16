@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest'
+import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import { analyzeWord, buildWordMaps } from './word-structure'
 
 const maps = buildWordMaps([
@@ -86,5 +88,17 @@ describe('analyzeWord 词素拆分', () => {
     expect(maps.stems.has('spiel')).toBe(true)
     expect(maps.genders.get('garten')).toBe('m')
     expect(maps.genders.get('wohnung')).toBe('f')
+  })
+
+  it('WordBreakdown 用 SVG 引线、整体左对齐且词段不换行', () => {
+    const src = readFileSync(
+      fileURLToPath(new URL('../components/WordBreakdown.tsx', import.meta.url)),
+      'utf8',
+    )
+    expect(src).toContain('<svg')
+    expect(src).toContain('justify-start')
+    expect(src).not.toContain('justify-center')
+    expect(src).toContain('flex-nowrap')
+    expect(src).toContain('whitespace-nowrap')
   })
 })

@@ -16,8 +16,9 @@ const KIND_STYLE: Record<SegmentKind, { text: string; border: string }> = {
 }
 
 /**
- * 单词下方的不换行结构标注：每段一列（词段在上、下划线区分、标签+小释义在下）。
- * 冠词按性别着色（阳蓝/阴红/中黄），派生前缀青、词尾紫，复合词末词根标出决定冠词的性别。
+ * 单词下方的引线式结构标注（左对齐、词不换行）：
+ * 每段一列，词段在上，SVG 折线从词段左端垂直下落再向右引出，标签挂在引线末端。
+ * 冠词按性别着色（阳蓝/阴红/中黄），派生前缀青、词尾紫，连接音虚线。
  * 只有一段时不渲染（大字本身已展示）。
  */
 export default function WordBreakdown({
@@ -36,22 +37,31 @@ export default function WordBreakdown({
   if (segments.length < 2) return null
   return (
     <div
-      className="mt-1 flex flex-wrap items-start justify-center gap-x-1.5"
+      className="mt-1 flex w-full max-w-full flex-nowrap items-start justify-start gap-x-2.5 overflow-x-auto pb-0.5 text-left"
       role="note"
       aria-label={`构词：${segments.map((s) => `${s.text}，${s.label}`).join('；')}`}
     >
       {segments.map((seg, i) => {
         const style = KIND_STYLE[seg.kind] ?? KIND_STYLE.stem
         return (
-          <span key={i} className="inline-flex flex-col items-center">
+          <span key={i} className="inline-flex shrink-0 flex-col items-start">
             <span
-              className={`whitespace-nowrap border-b-2 px-0.5 text-[15px] font-semibold leading-tight ${style.text}`}
-              style={{ borderColor: style.border, borderBottomStyle: seg.kind === 'connector' ? 'dashed' : 'solid' }}
+              className={`whitespace-nowrap px-0.5 text-[15px] font-semibold leading-tight ${style.text}`}
               lang="de"
             >
               {seg.text}
             </span>
-            <span className={`whitespace-nowrap text-[10px] leading-tight ${style.text}`}>
+            {/* 引线：从词段左端垂直下落，再向右拐到标签起点 */}
+            <svg width="18" height="9" viewBox="0 0 18 9" aria-hidden className="mt-0.5 shrink-0">
+              <path
+                d="M1 0 V5 H17"
+                fill="none"
+                stroke={style.border}
+                strokeWidth="1"
+                strokeDasharray={seg.kind === 'connector' ? '2 2' : undefined}
+              />
+            </svg>
+            <span className={`-mt-px whitespace-nowrap pl-[18px] text-[10px] leading-tight ${style.text}`}>
               {seg.label}
               {seg.gender ? ` · ${articleOf(seg.gender)}` : ''}
               {seg.gloss ? ` · ${seg.gloss}` : ''}
