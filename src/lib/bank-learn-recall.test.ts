@@ -15,9 +15,17 @@ describe('背单词学习轮遮挡回忆', () => {
   })
 
   it('揭晓前打对才记认识；错两次或点不会才揭晓，揭晓照打仍记不会', () => {
-    expect(src).toContain('finish(!recall || !revealed)')
+    expect(src).toContain('knownOnCorrect')
     expect(src).toContain('if (next >= 2)')
     expect(src).toContain('setRevealed(true)')
     expect(src).toContain('revealForRetry')
+  })
+
+  it('绑定轮走纯中文提取：不自动播发音，靠发音答对不算绑定，同义词接受', () => {
+    expect(src).toContain('if (!recall) play(word.german)')
+    expect(src).toContain('!revealed && !heard')
+    expect(src).toContain('matchesAnswer')
+    expect(src).toContain('synonymsByZh')
+    expect(src).toContain('也可以说')
   })
 })

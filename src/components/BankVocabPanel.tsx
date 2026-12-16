@@ -4,7 +4,7 @@ import { BookA, Check, Flame, Library, PlusCircle, Volume2, X } from 'lucide-rea
 import { Modal } from './ui'
 import { useWordBank } from '../hooks/useWordBank'
 import BankVocabPath from './BankVocabPath'
-import { bankPathFromCategories } from '../lib/bank-path-order'
+import { bankPathFromCategories, stripBankArticle } from '../lib/bank-path-order'
 import {
   clearBankPathReview,
   currentChapterNumber,
@@ -192,6 +192,21 @@ export default function BankVocabPanel() {
     () => buildWordMaps(BANK.flatMap((c) => c.entries.map((e) => ({ categoryId: c.id, german: e.german, zh: e.zh })))),
     [BANK],
   )
+
+  /** 同一中文义的其他德语说法（如「想要」→ möchten/wollen）：遮挡轮打对同义词也算绑定成功 */
+  const synonymsByZh = useMemo(() => {
+    const m = new Map<string, string[]>()
+    for (const c of BANK) {
+      for (const e of c.entries) {
+        const bare = stripBankArticle(e.german)
+        if (!bare) continue
+        const arr = m.get(e.zh) ?? []
+        if (!arr.includes(bare)) arr.push(bare)
+        m.set(e.zh, arr)
+      }
+    }
+    return m
+  }, [BANK])
 
   // 冷静期迁移 + 分配变化时持久化 review 状态。
   useEffect(() => {
@@ -673,6 +688,7 @@ export default function BankVocabPanel() {
           play={play}
           recall={phase !== 'learn1'}
           wordMaps={wordMaps}
+          synonyms={(synonymsByZh.get(word.zh) ?? []).filter((s) => s !== stripBankArticle(word.german))}
           onKnown={() => markAndAdvance(true)}
           onUnknown={() => markAndAdvance(false)}
         />
@@ -970,6 +986,7 @@ function LearnCard({
   play,
   recall = false,
   wordMaps,
+  synonyms,
   onKnown,
   onUnknown,
 }: {
@@ -980,6 +997,8 @@ function LearnCard({
   play: (text: string, rate?: number) => void
   /** 构词拆分词典；缺省不显示拆分标注 */
   wordMaps?: WordMaps
+  /** 同一中文义的其他德语说法（裸词形，不含冠词） */
+  synonyms?: string[]
   /** 重复轮（乱序/不会轮）：遮挡词形，凭释义+发音先提取，想不出才揭晓；揭晓后打对仍记不会 */
   recall?: boolean
   onKnown: () => void
@@ -989,6 +1008,7 @@ function LearnCard({
   const [mismatch, setMismatch] = useState(false)
   const [revealed, setRevealed] = useState(!recall)
   const [attempts, setAttempts] = useState(0)
+  const [heard, setHeard] = useState(false)
   const inputRef = useRef<HTMLInputElement | null>(null)
   const doneRef = useRef(false)
   // COM-40: 到期重温的词在卡片上标出「重温」。
@@ -1001,7 +1021,9 @@ function LearnCard({
     setMismatch(false)
     setRevealed(!recall)
     setAttempts(0)
-    play(word.german)
+    setHeard(false)
+    // 遮挡轮不自动播发音：先走中文→词形提取，听音拼写留给听写步（靠发音答对不算绑定）
+    if (!recall) play(word.german)
     if (shouldAutofocusDrillInput()) inputRef.current?.focus()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [cardKey])
@@ -1015,13 +1037,19 @@ function LearnCard({
     } else onUnknown()
   }
 
+  const matchesAnswer = (value: string) =>
+    typedAnswerMatches(value, word.german) ||
+    (synonyms ?? []).some((s) => typedAnswerMatches(value, s))
+  /** 绑定成功条件：非遮挡轮照打即算；遮挡轮须未揭晓且未靠发音 */
+  const knownOnCorrect = () => !recall || (!revealed && !heard)
+
   // Live match: only a full match advances; prefixes never count as wrong.
   // 遮挡轮只有揭晓前打对才算「认识」；揭晓后照打对仍记不会（进筛选轮再提取）。
   const onTypedChange = (value: string) => {
     if (doneRef.current) return
     setTyped(value)
     setMismatch(false)
-    if (typedAnswerMatches(value, word.german)) finish(!recall || !revealed)
+    if (matchesAnswer(value)) finish(knownOnCorrect())
   }
 
   const revealForRetry = () => {
@@ -1035,6 +1063,7 @@ function LearnCard({
     const action = classifyDrillKey(e, { inTextInput, allowUnknown: true, allowMcDigits: false })
     if (action === 'replay') {
       e.preventDefault()
+      if (recall && !revealed) setHeard(true)
       play(word.german)
       return
     }
@@ -1051,9 +1080,9 @@ function LearnCard({
         wrongShowing: false,
         isComposing: Boolean((e as { isComposing?: boolean }).isComposing || (e as KeyboardEvent).isComposing),
       })
-      if (verdict === 'advance') {
+      if (verdict === 'advance' || matchesAnswer(typed)) {
         e.preventDefault()
-        finish(!recall || !revealed)
+        finish(knownOnCorrect())
       } else if (verdict === 'wrong') {
         e.preventDefault()
         // Learn pass: do not mark 不认识 on first miss; let the learner retry.
@@ -1079,7 +1108,7 @@ function LearnCard({
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cardKey, typed, revealed, attempts])
+  }, [cardKey, typed, revealed, attempts, heard])
 
   return (
     <div className="card flex flex-col p-5">
@@ -1098,6 +1127,11 @@ function LearnCard({
               stems={wordMaps.stems}
             />
           ) : null}
+          {synonyms && synonyms.length > 0 ? (
+            <p className="mt-1 text-center text-xs text-zinc-400 dark:text-zinc-500">
+              中文「{word.zh}」也可以说：{synonyms.join('、')}
+            </p>
+          ) : null}
         </>
       ) : (
         <p className="mt-4 text-3xl font-extrabold tracking-widest text-zinc-300 dark:text-zinc-600" aria-label="词形遮挡">
@@ -1111,7 +1145,7 @@ function LearnCard({
         </p>
       ) : (
         <p className="mt-1 text-xs text-zinc-400 dark:text-zinc-500">
-          先在脑中想词形，再打出来；错两次或点「不会」会显示原词。
+          先凭中文想出德语词形，尽量别点听发音（靠发音写出不算绑定住）；错两次会显示原词。
         </p>
       )}
       {word.example && revealed ? (
@@ -1119,7 +1153,14 @@ function LearnCard({
           {word.example}
         </p>
       ) : null}
-      <button type="button" className="btn btn-gold mt-5 min-h-12 w-full" onClick={() => play(word.german)}>
+      <button
+        type="button"
+        className="btn btn-gold mt-5 min-h-12 w-full"
+        onClick={() => {
+          if (recall && !revealed) setHeard(true)
+          play(word.german)
+        }}
+      >
         <Volume2 size={16} /> 听单词
       </button>
       <label className="mt-4 block text-sm font-semibold text-zinc-600 dark:text-zinc-300" htmlFor={`learn-type-${word.key}`}>

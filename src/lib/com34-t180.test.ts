@@ -73,7 +73,7 @@ describe('COM-34 / t180: clear learned + training order + persisted test-failed'
     expect(out.map((w) => w.key).sort()).toEqual(words.map((w) => w.key).sort())
   })
 
-  it('buildTestStepsForWords rotates 补词 → 连线 → 翻译 → 默写 covering each word', () => {
+  it('buildTestStepsForWords rotates 连线 → 翻译 → 听写 → 补词 covering each word', () => {
     const words = [
       makeWord('d', 'Apfel', '苹果', 'Ich esse Apfel.'),
       makeWord('d', 'Brot', '面包', 'Ich esse Brot.'),
@@ -85,15 +85,15 @@ describe('COM-34 / t180: clear learned + training order + persisted test-failed'
     expect(steps.filter((s) => s.kind === 'translate-mc')).toHaveLength(4)
     expect(steps.filter((s) => s.kind === 'dictation')).toHaveLength(4)
     expect(steps.some((s) => s.kind === 'match')).toBe(true)
-    // Block order: cloze block first, then match, then mc, then dictation
+    // Block order: match → mc → dictation → cloze (先绑定认词，补词无提示产出最后)
     const kinds = steps.map((s) => s.kind)
     const firstCloze = kinds.indexOf('cloze')
     const firstMatch = kinds.indexOf('match')
     const firstMc = kinds.indexOf('translate-mc')
     const firstDict = kinds.indexOf('dictation')
-    expect(firstCloze).toBeLessThan(firstMatch)
     expect(firstMatch).toBeLessThan(firstMc)
     expect(firstMc).toBeLessThan(firstDict)
+    expect(firstDict).toBeLessThan(firstCloze)
   })
 
   it('persisted test-failed survives reload and blocks mark-learned', () => {

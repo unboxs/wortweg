@@ -6,7 +6,7 @@
  * 3) 不会的单词 · 正序
  * 4) 不会的单词 · 乱序
  * 5) 不会的单词 · 补字母/补词强化（letter-gap，COM-37）
- * 6) 轮番测试：补词 → 连线 → 翻译 → 默写，每个词都轮到
+ * 6) 轮番测试：连线 → 翻译 → 听写 → 补词（认→听音拼→无提示语境产出），每个词都轮到
  *
  * 学习四轮结束不写「已学过」；只有轮番测试答对才写（t180）。letter-gap 答对也不写。
  */
@@ -237,7 +237,7 @@ function buildMatchGroups(words: BankWordRef[]): BankWordRef[][] {
 }
 
 /**
- * t180 轮番测试：每个词都轮到 补词 → 连线 → 翻译 → 默写。
+ * t180 轮番测试：每个词都轮到 连线 → 翻译 → 听写 → 补词（先绑定后无提示产出）。
  * Steps are built in blocks: 补词 for all, 连线 groups for all,
  * 翻译 for all, 默写 for all.
  */
@@ -268,9 +268,8 @@ export function buildTestStepsForWords(
   rng: () => number = Math.random,
 ): BankRoundStep[] {
   const steps: BankRoundStep[] = []
-  // 1) 补词 for every word
-  for (const word of words) steps.push(buildClozeStep(word))
-  // 2) 连线 groups covering every word
+  // 顺序按「绑定→产出」递进：连线（认）→ 翻译选中文（认）→ 听写（听音拼+选义）→ 补词（无发音、纯语境产出，放最后）
+  // 1) 连线 groups covering every word
   for (const group of buildMatchGroups(words)) {
     const pairs = group.map((w, i) => ({
       id: w.key || String(i),
@@ -279,7 +278,7 @@ export function buildTestStepsForWords(
     }))
     steps.push({ kind: 'match', words: group, pairs })
   }
-  // 3) 翻译 · 选中文 for every word (distractors from the pool)
+  // 2) 翻译 · 选中文 for every word (distractors from the pool)
   for (const word of words) {
     steps.push({
       kind: 'translate-mc',
@@ -289,7 +288,7 @@ export function buildTestStepsForWords(
       answerZh: word.zh,
     })
   }
-  // 4) 听写 for every word：听发音拼词 → 选意思（两段都对才算过）
+  // 3) 听写 for every word：听发音拼词 → 选意思（两段都对才算过）
   for (const word of words) {
     steps.push({
       kind: 'dictation',
@@ -301,6 +300,8 @@ export function buildTestStepsForWords(
       answerZh: word.zh,
     })
   }
+  // 4) 补词 for every word（例句语境 + 中文提示、无发音：含义→词形的最终绑定检验）
+  for (const word of words) steps.push(buildClozeStep(word))
   return steps
 }
 
