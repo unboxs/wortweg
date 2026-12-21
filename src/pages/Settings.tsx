@@ -15,6 +15,16 @@ import { useWordBank } from '../hooks/useWordBank'
 import type { SchedulerModel, TtsSource } from '../types'
 import { schedulerModelOf } from '../lib/bank-scheduler'
 import { loadAnswerEvents, shadowStats } from '../lib/bank-answer-events'
+import {
+  SYNC_CODE_STORAGE_KEY,
+  SYNC_LAST_STORAGE_KEY,
+  collectProgressSnapshot,
+  describeSnapshot,
+  restoreProgressSnapshot,
+  type ProgressSnapshot,
+} from '../lib/progress-sync'
+import { downloadProgress, uploadProgress } from '../lib/sync-client'
+import { generateSyncCode, normalizeSyncCode } from '../lib/sync-crypto'
 
 const VOICE_LABEL: Record<string, string> = {
   Hanna: 'Hanna（女）',
@@ -81,6 +91,42 @@ export default function Settings() {
   const [confirmReset, setConfirmReset] = useState(false)
   const [resetError, setResetError] = useState<string | null>(null)
   const masteredCount = lists.flatMap((l) => l.entries).filter((e) => e.mastered).length
+
+  // ── 跨设备同步 ──
+  const [syncCode, setSyncCode] = useState(() => localStorage.getItem(SYNC_CODE_STORAGE_KEY) ?? '')
+  const [syncInput, setSyncInput] = useState(() => localStorage.getItem(SYNC_CODE_STORAGE_KEY) ?? '')
+  const [syncMsg, setSyncMsg] = useState<string | null>(null)
+  const [syncBusy, setSyncBusy] = useState<null | 'up' | 'down'>(null)
+  const [pendingSnapshot, setPendingSnapshot] = useState<ProgressSnapshot | null>(null)
+  const [confirmNewCode, setConfirmNewCode] = useState(false)
+  const lastSync = localStorage.getItem(SYNC_LAST_STORAGE_KEY)
+
+  const rememberCode = (code: string) => {
+    const normalized = code.trim()
+    setSyncCode(normalized)
+    setSyncInput(normalized)
+    if (normalized) localStorage.setItem(SYNC_CODE_STORAGE_KEY, normalized)
+    else localStorage.removeItem(SYNC_CODE_STORAGE_KEY)
+  }
+
+  const doUpload = async () => {
+    if (!syncCode || syncBusy) return
+    setSyncBusy('up')
+    setSyncMsg(null)
+    const r = await uploadProgress(syncCode)
+    setSyncBusy(null)
+    setSyncMsg(r.ok ? `✓ 已上传本机进度（${Object.keys(collectProgressSnapshot().entries).length} 项）。另一台设备输入同一个码即可恢复。` : r.error ?? '上传失败')
+  }
+
+  const doDownload = async () => {
+    if (!syncCode || syncBusy) return
+    setSyncBusy('down')
+    setSyncMsg(null)
+    const r = await downloadProgress(syncCode)
+    setSyncBusy(null)
+    if (r.ok && r.snapshot) setPendingSnapshot(r.snapshot)
+    else setSyncMsg(r.error ?? '下载失败')
+  }
 
   const onFile = async (f: File) => {
     const raw = await f.text()
@@ -385,6 +431,82 @@ export default function Settings() {
         <AnkiPanel />
       </Suspense>
 
+      {/* 跨设备同步 */}
+      <section>
+        <SectionTitle>跨设备同步（手机 ↔ 电脑）</SectionTitle>
+        <div className="card space-y-3 p-5">
+          <p className="text-[11px] leading-relaxed text-zinc-400 dark:text-zinc-500">
+            同步码是唯一钥匙：进度用同步码在你的浏览器里加密后才上传，服务端只存密文、看不到码也解不开。
+            同一码在另一台设备输入即可恢复；丢了码谁都找不回。Anki 牌组音频/图片不同步。
+          </p>
+          <div className="flex gap-2">
+            <input
+              className="w-full min-w-0 rounded-xl border border-zinc-200 bg-white px-3 py-2 font-mono text-sm outline-none focus:border-[#58cc02] dark:border-white/10 dark:bg-zinc-900"
+              value={syncInput}
+              onChange={(e) => setSyncInput(e.target.value)}
+              placeholder="输入或粘贴同步码"
+              autoCapitalize="characters"
+              autoCorrect="off"
+              spellCheck={false}
+              aria-label="同步码"
+            />
+            <button
+              type="button"
+              className="btn btn-ghost shrink-0"
+              disabled={normalizeSyncCode(syncInput).length === 0}
+              onClick={() => {
+                rememberCode(syncInput)
+                setSyncMsg('同步码已保存到本机。')
+              }}
+            >
+              使用
+            </button>
+          </div>
+          {syncCode ? (
+            <>
+              <p className="break-all font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                当前同步码：{syncCode}
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <button type="button" className="btn btn-gold h-9" disabled={syncBusy !== null} onClick={() => void doUpload()}>
+                  {syncBusy === 'up' ? '上传中…' : '上传本机进度'}
+                </button>
+                <button type="button" className="btn btn-ghost h-9" disabled={syncBusy !== null} onClick={() => void doDownload()}>
+                  {syncBusy === 'down' ? '下载中…' : '从云端恢复'}
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-ghost h-9"
+                  onClick={() => void navigator.clipboard?.writeText(syncCode)}
+                >
+                  复制
+                </button>
+                <button type="button" className="btn btn-ghost h-9 text-red-600 dark:text-red-300" onClick={() => setConfirmNewCode(true)}>
+                  换新码
+                </button>
+              </div>
+              {lastSync ? (
+                <p className="text-[11px] text-zinc-400 dark:text-zinc-500">
+                  上次上传：{new Date(lastSync).toLocaleString('zh-CN')}
+                </p>
+              ) : null}
+            </>
+          ) : (
+            <button
+              type="button"
+              className="btn btn-gold"
+              onClick={() => {
+                rememberCode(generateSyncCode())
+                setSyncMsg('已生成同步码。先在这台设备点「上传本机进度」，再到另一台设备输入同一个码恢复。')
+              }}
+            >
+              生成同步码
+            </button>
+          )}
+          {syncMsg ? <p className="text-xs leading-relaxed text-duo">{syncMsg}</p> : null}
+        </div>
+      </section>
+
       {/* 数据 */}
       <section>
         <SectionTitle>数据（学习记录在 localStorage，牌组媒体在 IndexedDB）</SectionTitle>
@@ -455,6 +577,59 @@ export default function Settings() {
           <p className="text-xs">v1.0 · 学习数据只在本机。在线发音经本站 Cloudflare 代理，密钥不在浏览器里。</p>
         </div>
       </section>
+
+      <Modal
+        open={pendingSnapshot !== null}
+        title="用云端进度覆盖这台设备？"
+        onClose={() => setPendingSnapshot(null)}
+        footer={
+          <>
+            <button className="btn btn-ghost h-9" onClick={() => setPendingSnapshot(null)}>
+              取消
+            </button>
+            <button
+              className="btn btn-danger h-9"
+              onClick={() => {
+                if (!pendingSnapshot) return
+                const n = restoreProgressSnapshot(pendingSnapshot)
+                setPendingSnapshot(null)
+                setSyncMsg(`✓ 已恢复 ${n} 项数据，正在刷新…`)
+                window.setTimeout(() => window.location.reload(), 400)
+              }}
+            >
+              覆盖并刷新
+            </button>
+          </>
+        }
+      >
+        {pendingSnapshot ? describeSnapshot(pendingSnapshot) : ''}
+        。本机现有进度会被替换（不可撤销），Anki 牌组媒体不受影响。
+      </Modal>
+
+      <Modal
+        open={confirmNewCode}
+        title="换一个新的同步码？"
+        onClose={() => setConfirmNewCode(false)}
+        footer={
+          <>
+            <button className="btn btn-ghost h-9" onClick={() => setConfirmNewCode(false)}>
+              取消
+            </button>
+            <button
+              className="btn btn-danger h-9"
+              onClick={() => {
+                rememberCode(generateSyncCode())
+                setConfirmNewCode(false)
+                setSyncMsg('已换新码。旧码下的云端数据不会自动迁移；需要时可以先从旧码恢复再上传。')
+              }}
+            >
+              换新码
+            </button>
+          </>
+        }
+      >
+        换码后旧同步码下的云端进度不会自动迁移到新码，也不会被删除。
+      </Modal>
 
       <Modal
         open={confirmReset}

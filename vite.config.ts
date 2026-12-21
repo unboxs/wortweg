@@ -3,6 +3,7 @@ import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { handleTtsRequest, type TtsEnv } from './functions/tts-handler.ts'
+import { handleSyncRequest } from './functions/sync-handler.ts'
 
 const DEV_SECRET_KEYS = [
   'VOICERSS_API_KEY',
@@ -78,6 +79,52 @@ function ttsDevProxy(): Plugin {
   }
 }
 
+/** Local stand-in for /api/sync: in-memory KV so dev can round-trip without Cloudflare. */
+function syncDevProxy(): Plugin {
+  const store = new Map<string, string>()
+  const kv = {
+    get: async (key: string) => store.get(key) ?? null,
+    put: async (key: string, value: string) => {
+      store.set(key, value)
+    },
+  }
+  return {
+    name: 'wortweg-sync-proxy',
+    configureServer(server) {
+      server.middlewares.use(async (req, res, next) => {
+        const url = req.url ?? ''
+        if (!url.startsWith('/api/sync')) return next()
+        try {
+          const hostHeader = req.headers.host
+          const host = (Array.isArray(hostHeader) ? hostHeader[0] : hostHeader) || 'localhost'
+          let body: Uint8Array | undefined
+          if (req.method === 'PUT') {
+            const chunks: Buffer[] = []
+            for await (const chunk of req) chunks.push(Buffer.from(chunk as Buffer))
+            body = new Uint8Array(Buffer.concat(chunks))
+          }
+          const headers = new Headers()
+          const ct = req.headers['content-type']
+          if (typeof ct === 'string') headers.set('content-type', ct)
+          const request = new Request(new URL(url, `http://${host}`), {
+            method: req.method || 'GET',
+            headers,
+            body: body as unknown as BodyInit | undefined,
+          })
+          const response = await handleSyncRequest(request, { SYNC: kv })
+          res.statusCode = response.status
+          response.headers.forEach((value, key) => res.setHeader(key, value))
+          res.end(Buffer.from(await response.arrayBuffer()))
+        } catch {
+          res.statusCode = 500
+          res.setHeader('content-type', 'application/json; charset=utf-8')
+          res.end(JSON.stringify({ error: 'sync proxy failed' }))
+        }
+      })
+    },
+  }
+}
+
 export default defineConfig({
-  plugins: [react(), tailwindcss(), ttsDevProxy()],
+  plugins: [react(), tailwindcss(), ttsDevProxy(), syncDevProxy()],
 })

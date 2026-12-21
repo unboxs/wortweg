@@ -135,6 +135,17 @@ VoiceRSS 免费档大约每天 350 次请求，ElevenLabs 免费档每月约 10,
 
 仓库里故意没有带 `pages_build_output_dir` 的 Wrangler 配置，避免一次推送把现有 Pages 项目的控制台设置覆盖掉。Function 由 Pages 的 git 集成按 `functions/` 目录自动挂上。
 
+## 跨设备同步（同步码 + KV）
+
+同一网页在不同浏览器里进度互不影响（local-first）。要在家手机和公司电脑之间接续，用设置页的「跨设备同步」：
+
+1. 在一台设备生成同步码，先「上传本机进度」；
+2. 另一台设备粘贴同一个码，点「从云端恢复」并确认覆盖。
+
+同步码是唯一钥匙：数据在浏览器里用同步码派生的 AES-GCM 密钥加密后才上传，服务端只按 `SHA-256(同步码)` 存取密文，既看不到码也解不开内容；换码不会迁移旧数据。Anki 牌组的音频/图片（IndexedDB）不参与同步，需要时在另一台设备重新导入牌组。
+
+部署需要在 Cloudflare Pages 项目里绑定一个 KV namespace，**变量名 `SYNC`**（Settings → Functions → KV namespace bindings；或用 `wrangler` 时取消 `wrangler.toml` 里注释的 `kv_namespaces`）。未绑定时 `/api/sync` 返回 503，界面会提示「同步服务未配置」。本地 `npm run dev` 用内存 KV 模拟同一个接口，无需任何配置。
+
 ## 项目结构
 
 ```

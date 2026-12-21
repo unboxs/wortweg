@@ -11,3 +11,10 @@ compatibility_date = "2024-12-01"
 
 [ai]
 binding = "AI"
+
+# Cross-device progress sync (/api/sync) needs a KV namespace.
+# Dashboard is the source of truth for Pages; uncomment only when deploying
+# with this config via wrangler:
+# [kv_namespaces]
+# binding = "SYNC"
+# id = "<your-kv-namespace-id>"
