@@ -113,6 +113,22 @@ describe('makeMatchRound', () => {
     expect(JSON.stringify(pairs)).toBe(snapshot)
   })
 
+  it('同一中文（同义词）每轮只保留一对，右列不出现两个「说」', () => {
+    const pairs: MatchPair[] = [
+      { id: '0', german: 'sagen', zh: '说' },
+      { id: '1', german: 'sprechen', zh: '说' },
+      { id: '2', german: 'gehen', zh: '走' },
+      { id: '3', german: 'laufen', zh: '跑' },
+    ]
+    const round = makeMatchRound(pairs)
+    expect(round).not.toBeNull()
+    expect(round!.pairs).toHaveLength(3)
+    expect(new Set(round!.pairs.map((p) => p.zh)).size).toBe(3)
+    expect(round!.right).toHaveLength(3)
+    expect(new Set(round!.right).size).toBe(3)
+    expect(round!.right).toContain('说')
+  })
+
   it('全部用过时回收完整列表', () => {
     const pairs: MatchPair[] = [
       { id: '0', german: 'a', zh: '1' },

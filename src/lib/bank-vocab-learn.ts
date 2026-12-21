@@ -233,7 +233,19 @@ function buildMatchGroups(words: BankWordRef[]): BankWordRef[][] {
       groups[idx]!.push(w)
     }
   }
-  return groups.filter((g) => g.length >= 2)
+  // 同义词（两个德语一个中文）无法在同一组里区分，每组按中文去重后再判断是否够 2 对；
+  // 被去掉的词仍会在翻译/听写/补词步里出现。
+  return groups
+    .map((g) => {
+      const seen = new Set<string>()
+      return g.filter((w) => {
+        const zh = w.zh.trim()
+        if (seen.has(zh)) return false
+        seen.add(zh)
+        return true
+      })
+    })
+    .filter((g) => g.length >= 2)
 }
 
 /**

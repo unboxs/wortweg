@@ -139,4 +139,21 @@ describe('bank-vocab-learn COM-29', () => {
     )
     for (const w of words) expect(matchedKeys.has(w.key)).toBe(true)
   })
+
+  it('连线组内同义中文去重：sagen / sprechen 都是「说」只留一对', () => {
+    const words = [
+      { key: 'd::sagen', categoryId: 'd', german: 'sagen', zh: '说' },
+      { key: 'd::sprechen', categoryId: 'd', german: 'sprechen', zh: '说' },
+      { key: 'd::gehen', categoryId: 'd', german: 'gehen', zh: '走' },
+      { key: 'd::laufen', categoryId: 'd', german: 'laufen', zh: '跑' },
+    ]
+    const steps = buildTestStepsForWords(words, rng)
+    for (const s of steps) {
+      if (s.kind !== 'match') continue
+      const zhs = s.pairs.map((p) => p.zh)
+      expect(new Set(zhs).size).toBe(zhs.length)
+      const germans = new Set(s.words.map((w) => w.german))
+      for (const p of s.pairs) expect(germans.has(p.german)).toBe(true)
+    }
+  })
 })

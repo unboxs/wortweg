@@ -74,9 +74,19 @@ export function makeMatchRound(
   const size = matchRoundSize(eligible.length)
   if (size === 0) return null
   const drawn = shuffle(eligible).slice(0, size)
-  const left = shuffle(drawn.slice())
-  const right = shuffle(drawn.map((p) => p.zh))
-  return { pairs: drawn, left, right }
+  // 同一中文（如 sagen / sprechen 都是「说」）每轮只保留一对：
+  // 右列是字符串无法区分两个「说」，否则点一个会把两格都锁死或重复计数。
+  const seenZh = new Set<string>()
+  const unique = drawn.filter((p) => {
+    const zh = p.zh.trim()
+    if (!zh || seenZh.has(zh)) return false
+    seenZh.add(zh)
+    return true
+  })
+  if (unique.length < 2) return null
+  const left = shuffle(unique.slice())
+  const right = shuffle(unique.map((p) => p.zh))
+  return { pairs: unique, left, right }
 }
 
 /** 判定一次连线选择：两侧都选了且构成一对才正确 */
