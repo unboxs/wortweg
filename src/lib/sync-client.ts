@@ -5,6 +5,8 @@
 import { decryptSnapshot, encryptSnapshot, syncCodeId, type EncryptedPayload } from './sync-crypto'
 import {
   collectProgressSnapshot,
+  snapshotHash,
+  SYNC_HASH_STORAGE_KEY,
   type ProgressSnapshot,
 } from './progress-sync'
 
@@ -26,7 +28,8 @@ function errorForStatus(status: number, action: string): string {
 
 export async function uploadProgress(code: string, fetchImpl: FetchLike = fetch): Promise<SyncResult> {
   const id = await syncCodeId(code)
-  const payload = await encryptSnapshot(code, collectProgressSnapshot())
+  const snapshot = collectProgressSnapshot()
+  const payload = await encryptSnapshot(code, snapshot)
   const res = await fetchImpl(`${SYNC_API}?id=${id}`, {
     method: 'PUT',
     headers: { 'content-type': 'application/json' },
@@ -35,6 +38,8 @@ export async function uploadProgress(code: string, fetchImpl: FetchLike = fetch)
   if (!res.ok) return { ok: false, error: errorForStatus(res.status, '上传') }
   const last = new Date().toISOString()
   localStorage.setItem('wortweg-sync-last', last)
+  // 记下已同步内容的哈希：自动拉取据此判断本机有没有未上传改动
+  localStorage.setItem(SYNC_HASH_STORAGE_KEY, await snapshotHash(snapshot))
   return { ok: true }
 }
 

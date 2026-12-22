@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { useStore } from './store'
 import { initVoices } from './lib/tts'
+import { useAutoSync } from './hooks/useAutoSync'
 import { normalizeTheme, resolveDark } from './lib/theme-mode'
 import { recordAppOpen } from './lib/open-days'
 import Layout from './components/Layout'
@@ -34,6 +35,7 @@ export default function App() {
   const setSettings = useStore((s) => s.setSettings)
   // 打开 App 即记录今天（包括直接进入学习/课程等无侧栏页面）
   useState(() => recordAppOpen())
+  useAutoSync()
   useEffect(() => {
     void ensureWordBank().catch(() => {
       /* 词库错误在背单词页展示 */

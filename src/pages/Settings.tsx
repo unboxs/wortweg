@@ -16,11 +16,15 @@ import type { SchedulerModel, TtsSource } from '../types'
 import { schedulerModelOf } from '../lib/bank-scheduler'
 import { loadAnswerEvents, shadowStats } from '../lib/bank-answer-events'
 import {
+  SYNC_AUTO_STORAGE_KEY,
   SYNC_CODE_STORAGE_KEY,
+  SYNC_HASH_STORAGE_KEY,
   SYNC_LAST_STORAGE_KEY,
+  autoSyncEnabled,
   collectProgressSnapshot,
   describeSnapshot,
   restoreProgressSnapshot,
+  snapshotHash,
   type ProgressSnapshot,
 } from '../lib/progress-sync'
 import { downloadProgress, uploadProgress } from '../lib/sync-client'
@@ -99,6 +103,7 @@ export default function Settings() {
   const [syncBusy, setSyncBusy] = useState<null | 'up' | 'down'>(null)
   const [pendingSnapshot, setPendingSnapshot] = useState<ProgressSnapshot | null>(null)
   const [confirmNewCode, setConfirmNewCode] = useState(false)
+  const [autoOn, setAutoOn] = useState(() => autoSyncEnabled())
   const lastSync = localStorage.getItem(SYNC_LAST_STORAGE_KEY)
 
   const rememberCode = (code: string) => {
@@ -467,6 +472,25 @@ export default function Settings() {
               <p className="break-all font-mono text-xs text-zinc-500 dark:text-zinc-400">
                 当前同步码：{syncCode}
               </p>
+              <div className="flex items-center justify-between gap-3 rounded-xl border border-zinc-100 px-3 py-2 dark:border-white/5">
+                <div>
+                  <p className="text-sm font-medium">自动同步</p>
+                  <p className="mt-0.5 text-[11px] text-zinc-400 dark:text-zinc-500">
+                    本机改动 4 秒后自动上传；打开应用时若本机无新改动，自动拉取云端。
+                  </p>
+                </div>
+                <input
+                  type="checkbox"
+                  className="h-5 w-5 shrink-0 accent-duo"
+                  checked={autoOn}
+                  onChange={(e) => {
+                    const on = e.target.checked
+                    localStorage.setItem(SYNC_AUTO_STORAGE_KEY, on ? 'on' : 'off')
+                    setAutoOn(on)
+                  }}
+                  aria-label="自动同步"
+                />
+              </div>
               <div className="flex flex-wrap gap-2">
                 <button type="button" className="btn btn-gold h-9" disabled={syncBusy !== null} onClick={() => void doUpload()}>
                   {syncBusy === 'up' ? '上传中…' : '上传本机进度'}
@@ -591,10 +615,14 @@ export default function Settings() {
               className="btn btn-danger h-9"
               onClick={() => {
                 if (!pendingSnapshot) return
-                const n = restoreProgressSnapshot(pendingSnapshot)
+                const snap = pendingSnapshot
+                const n = restoreProgressSnapshot(snap)
                 setPendingSnapshot(null)
-                setSyncMsg(`✓ 已恢复 ${n} 项数据，正在刷新…`)
-                window.setTimeout(() => window.location.reload(), 400)
+                void snapshotHash(snap).then((h) => {
+                  localStorage.setItem(SYNC_HASH_STORAGE_KEY, h)
+                  setSyncMsg(`✓ 已恢复 ${n} 项数据，正在刷新…`)
+                  window.setTimeout(() => window.location.reload(), 400)
+                })
               }}
             >
               覆盖并刷新
