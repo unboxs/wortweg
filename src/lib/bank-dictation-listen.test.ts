@@ -70,7 +70,23 @@ describe('背单词听写：听音拼词 → 选意思', () => {
     // 两项都对才 succeed
     expect(src).toContain('if (dictationSolved(typed, zh)) succeed()')
     // 半途提示引导补齐另一半
-    expect(src).toContain('拼写正确 · 再选出意思')
+    expect(src).toContain('拼写正确 · 按 1–4 或点选意思')
     expect(src).toContain('意思选对了 · 把单词拼完整')
+  })
+
+  it('键盘流：拼对失焦让数字键选意思，输入框内数字键也直达选项', () => {
+    const src = readFileSync(
+      fileURLToPath(new URL('../components/BankVocabPanel.tsx', import.meta.url)),
+      'utf8',
+    )
+    // 拼对且意思未选 → 失焦
+    expect(src).toContain('else if (step.optionsZh.length > 0 && typedAnswerMatches(value, step.answerDe)) inputRef.current?.blur()')
+    // Enter 拼对但意思未选 → 同样失焦
+    expect(src).toContain('else if (step.optionsZh.length > 0) inputRef.current?.blur()')
+    // 输入框聚焦时按 1–4 也直接选意思（还不会拼、或先选中文）
+    expect(src).toContain('/^[1-4]$/.test(e.key)')
+    expect(src).toContain('chooseMc(opt)')
+    // 先选对中文 → 焦点回到拼写框继续打完
+    expect(src).toContain('else if (!typedAnswerMatches(typed, step.answerDe)) inputRef.current?.focus()')
   })
 })

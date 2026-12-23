@@ -1438,6 +1438,8 @@ function BankRoundStepView({
     setTyped(value)
     if (step.kind === 'dictation') {
       if (dictationSolved(value, chosen)) succeed()
+      // 拼对后失焦：数字键 1–4 才能直达意思选项（输入框聚焦时数字会被打进框里）
+      else if (step.optionsZh.length > 0 && typedAnswerMatches(value, step.answerDe)) inputRef.current?.blur()
     } else if (typedAnswer && typedAnswerMatches(value, typedAnswer)) succeed()
   }
 
@@ -1455,6 +1457,8 @@ function BankRoundStepView({
       }
       setChosen(zh)
       if (dictationSolved(typed, zh)) succeed()
+      // 先选了意思：把焦点还给拼写框，方便继续把词打完整
+      else if (!typedAnswerMatches(typed, step.answerDe)) inputRef.current?.focus()
     }
   }
 
@@ -1522,6 +1526,7 @@ function BankRoundStepView({
         e.preventDefault()
         if (step.kind === 'dictation') {
           if (dictationSolved(typed, chosen)) succeed()
+          else if (step.optionsZh.length > 0) inputRef.current?.blur()
         } else succeed()
       } else if (verdict === 'wrong') {
         e.preventDefault()
@@ -1707,7 +1712,24 @@ function BankRoundStepView({
             autoComplete="off"
             enterKeyHint="done"
             onChange={(e) => onTypedChange(e.target.value)}
-            onKeyDown={(e) => handleKey(e.nativeEvent, true)}
+            onKeyDown={(e) => {
+              // 数字键 1–4 随时可选意思（德语词不含数字）：即使还不会拼、或想先选中文
+              if (
+                step.optionsZh.length > 0 &&
+                /^[1-4]$/.test(e.key) &&
+                !e.ctrlKey &&
+                !e.altKey &&
+                !e.metaKey
+              ) {
+                const opt = step.optionsZh[Number(e.key) - 1]
+                if (opt !== undefined) {
+                  e.preventDefault()
+                  chooseMc(opt)
+                  return
+                }
+              }
+              handleKey(e.nativeEvent, true)
+            }}
             placeholder="听音拼写…"
           />
           {typedAnswerMatches(typed, step.answerDe) && status === 'idle' ? (
@@ -1746,7 +1768,7 @@ function BankRoundStepView({
                   {typedAnswerMatches(typed, step.answerDe)
                     ? chosen === step.answerZh
                       ? ''
-                      : '拼写正确 · 再选出意思'
+                      : '拼写正确 · 按 1–4 或点选意思'
                     : chosen === step.answerZh
                       ? '意思选对了 · 把单词拼完整'
                       : '拼写和意思都对才过关'}
