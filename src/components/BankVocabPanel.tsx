@@ -703,10 +703,21 @@ export default function BankVocabPanel() {
                       key={it.german}
                       className="flex items-baseline justify-between gap-3 rounded-lg px-2 py-1 odd:bg-zinc-50 dark:odd:bg-white/5"
                     >
-                      <span className="shrink-0 font-semibold" lang="de">
-                        {it.german}
+                      <span className="flex min-w-0 items-center gap-1.5">
+                        <button
+                          type="button"
+                          className="shrink-0 rounded-md p-1 text-zinc-400 transition hover:text-duo"
+                          aria-label={`朗读 ${it.german}`}
+                          title="朗读"
+                          onClick={() => play(it.german)}
+                        >
+                          <Volume2 size={14} />
+                        </button>
+                        <span className="truncate font-semibold" lang="de">
+                          {it.german}
+                        </span>
                       </span>
-                      <span className="min-w-0 truncate text-right text-xs text-zinc-500 dark:text-zinc-400">
+                      <span className="min-w-0 shrink-0 truncate text-right text-xs text-zinc-500 dark:text-zinc-400">
                         {it.zh}
                         {it.review ? ' · 重温' : ''}
                       </span>
@@ -1550,6 +1561,7 @@ function BankRoundStepView({
     return (
       <InlineMatchStep
         pairs={step.pairs}
+        play={play}
         onDone={(mismatched) => onMatchComplete(true, mismatched)}
         onMismatch={onMatchMismatch}
       />
@@ -1812,10 +1824,13 @@ function InlineMatchStep({
   pairs,
   onDone,
   onMismatch,
+  play,
 }: {
   pairs: { id: string; german: string; zh: string }[]
   onDone: (mismatchedGermans: string[]) => void
   onMismatch?: (german: string) => void
+  /** 点德语词即朗读，加深读音印象 */
+  play?: (text: string, rate?: number) => void
 }) {
   const [batch, setBatch] = useState<MatchRound | null>(null)
   const [locked, setLocked] = useState<Set<string>>(() => new Set())
@@ -1842,6 +1857,8 @@ function InlineMatchStep({
         ? locked.has(value)
         : locked.has(batch.pairs.find((p) => p.zh === value)?.german ?? '')
     if (isLocked) return
+    // 选中德语侧就朗读（鼠标与键盘路径都经过这里）
+    if (side === 'de') play?.(value)
     if (!sel) {
       setSel({ side, value })
       return

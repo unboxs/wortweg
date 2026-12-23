@@ -7,6 +7,7 @@ import { uniqueMatchPairs, makeMatchRound, gradeMatch, MATCH_LEFT_KEYS, MATCH_RI
 import { isTextInputTarget } from '../lib/drill-shortcuts'
 import { playCorrectSound, playWrongSound } from '../lib/sound-fx'
 import { usePracticePool, type PracticeSource } from '../hooks/usePracticePool'
+import { useSpeech } from '../hooks/useSpeech'
 import PracticeSourcePicker from './PracticeSourcePicker'
 
 /**
@@ -25,6 +26,10 @@ export default function MatchGame({
   onCourseComplete?: () => void
 }) {
   const recordStudy = useStore((s) => s.recordStudy)
+  const { speak } = useSpeech()
+  const speakWord = (text: string) => {
+    void speak(text)
+  }
   const courseMode = Boolean(fixedEntries)
   const [source, setSource] = useState<PracticeSource | null>(null)
   const [picking, setPicking] = useState(!courseMode)
@@ -96,6 +101,8 @@ export default function MatchGame({
         ? locked.has(value)
         : locked.has(batch.pairs.find((p) => p.zh === value)?.german ?? '')
     if (isLocked) return
+    // 选中德语侧即朗读（鼠标与键盘路径都经过这里）
+    if (side === 'de') speakWord(value)
     if (!sel) {
       setSel({ side, value })
       return
