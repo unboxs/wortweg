@@ -59,6 +59,7 @@ import {
 import { ShadowRead } from './ShadowRead'
 import WordBreakdown from './WordBreakdown'
 import { buildWordMaps, type WordMaps } from '../lib/word-structure'
+import { groupForOverview } from '../lib/word-classify'
 import { gradeForAnswer, priorStability, recallProbability, schedulerModelOf } from '../lib/bank-scheduler'
 import { playCorrectSound, playWrongSound } from '../lib/sound-fx'
 import MemoryCurve from './MemoryCurve'
@@ -86,7 +87,7 @@ import {
   typedAnswerMatches,
 } from '../lib/drill-shortcuts'
 
-type View = 'home' | 'learn' | 'test' | 'learned'
+type View = 'home' | 'overview' | 'learn' | 'test' | 'learned'
 
 /**
  * 学习模式 · 背单词：正序 → 乱序 → 不会的正序 → 不会的乱序 → 轮番测试（补词/连线/翻译/默写）。
@@ -254,8 +255,14 @@ export default function BankVocabPanel() {
     setCategoryName(`第 ${n} 章`)
     setLearn2QueueCache(shuffledLearnQueue(words))
     resetSessionFlags()
+    // 先给本章概览（按性别/词性分组），确认后再开始学习
+    setView('overview')
+  }
+
+  const startChapterLearning = () => {
+    if (sessionWords.length === 0) return
     setPhase('learn1')
-    setQueue(orderedLearnQueue(words))
+    setQueue(orderedLearnQueue(sessionWords))
     setView('learn')
   }
 
@@ -656,6 +663,63 @@ export default function BankVocabPanel() {
         >
           只会清掉背单词里的「已学过」记录，不会删除 Headlist、课程进度或其他学习数据。
         </Modal>
+      </div>
+    )
+  }
+
+  if (view === 'overview') {
+    const groups = groupForOverview(
+      sessionWords.map((w) => ({
+        german: w.german,
+        zh: w.zh,
+        review: Boolean((w as BankWordRef & { review?: boolean }).review),
+      })),
+      wordMaps,
+    )
+    return (
+      <div className="mx-auto w-full max-w-lg px-4 pb-8">
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <button type="button" className="btn btn-ghost h-9" onClick={() => setView('home')}>
+            <X size={15} /> 返回
+          </button>
+          <span className="text-sm font-semibold text-zinc-500">
+            {categoryName} · {sessionWords.length} 词
+          </span>
+        </div>
+        <div className="card p-5">
+          <h2 className="text-lg font-extrabold tracking-tight">本章单词概览</h2>
+          <p className="mt-1 text-sm text-zinc-500">
+            按冠词性别和词性分组。先扫一眼整体，再进入正序学习；名词记住性别和词一起记。
+          </p>
+          <div className="mt-4 space-y-4">
+            {groups.map((g) => (
+              <section key={g.id}>
+                <p className="text-xs font-bold uppercase tracking-wide text-duo">
+                  {g.title} · {g.items.length}
+                </p>
+                <ul className="mt-1.5 space-y-1">
+                  {g.items.map((it) => (
+                    <li
+                      key={it.german}
+                      className="flex items-baseline justify-between gap-3 rounded-lg px-2 py-1 odd:bg-zinc-50 dark:odd:bg-white/5"
+                    >
+                      <span className="shrink-0 font-semibold" lang="de">
+                        {it.german}
+                      </span>
+                      <span className="min-w-0 truncate text-right text-xs text-zinc-500 dark:text-zinc-400">
+                        {it.zh}
+                        {it.review ? ' · 重温' : ''}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </div>
+          <button type="button" className="btn btn-gold mt-6 min-h-12 w-full" onClick={startChapterLearning}>
+            开始学习本章
+          </button>
+        </div>
       </div>
     )
   }
