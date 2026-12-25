@@ -831,21 +831,31 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
         if (catalogUnit && catalogUnit !== unit) catalogUnit.items = usable
         setLiveItems(usable)
         setPracticeLoading(false)
+        // 旧存档的 teachIdx/practiceItems 按过滤前的词条数生成，下标可能越界导致白屏：
+        // 远程课一律按过滤后的词条重建练习，并把下标夹回范围内。
+        setTeachIdx((prev) => (usable.length > 0 ? Math.min(prev, usable.length - 1) : 0))
+        if (usable.length === 0) setStep('cover')
         const hydrated = { ...unit, items: usable }
-        if (!(restoredPractice && restoredPractice.length > 0)) {
-          setPractice(buildUnitPractice(hydrated))
-        }
+        const freshPractice = buildUnitPractice(hydrated)
+        setPractice(freshPractice)
+        setPracticeIdx((prev) => Math.max(0, Math.min(prev, Math.max(0, freshPractice.length - 1))))
       })
       .catch((err: unknown) => {
         if (cancelled) return
         setPracticeLoadError(err instanceof Error ? err.message : '练习词条加载失败')
         setPracticeLoading(false)
+        // 加载失败时停在封面显示错误，不要停在无词条的教学/练习页白屏。
+        setStep('cover')
       })
     return () => {
       cancelled = true
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [unit.id, unit.practiceRemote, unit.noteLessonId])
+  // 存档下标越界时夹回最后一项（TeachPane 取不到词会渲染空，整页白屏）。
+  useEffect(() => {
+    if (liveItems.length > 0 && teachIdx > liveItems.length - 1) setTeachIdx(liveItems.length - 1)
+  }, [liveItems, teachIdx])
   const { speak, speakLesson, stop, speechUi } = useSpeech()
   const slowRate = useStore((s) => s.settings.slowRate)
   const autoSpeak = useStore((s) => s.settings.autoSpeak)
@@ -1161,7 +1171,11 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
           />
         )}
 
-        {step === 'practice' && (
+        {step === 'practice' && practiceLoading && (
+          <p className="mt-8 text-center text-sm text-zinc-500">正在加载练习…</p>
+        )}
+
+        {step === 'practice' && !practiceLoading && (
           <PracticePane
             unit={unit}
             items={practice}
