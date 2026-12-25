@@ -138,7 +138,7 @@ export interface Settings {
   writeMode: boolean
   /** 每日目标：蒸馏检视的词条数 */
   dailyGoal: number
-  /** 背单词复习调度模型（新用户默认 shadow：调度与阶梯一致，仅旁路预测） */
+  /** 背单词复习调度模型（新用户默认 stability：按稳定性反解间隔，词不会在 55 天后永久停排） */
   schedulerModel: SchedulerModel
   /** 答题音效（答对升调/答错低音）；缺省视为开 */
   soundFx: boolean
@@ -169,6 +169,8 @@ export interface DistillResult {
 export interface BankEntry {
   german: string
   zh: string
+  /** 名词复数形式（含冠词，如 die Bücher）；没有就不写，不猜 */
+  plural?: string
   example?: string
   /** builtin | garden | builtin+garden — JSON 词库元数据 */
   source?: string

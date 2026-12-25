@@ -346,10 +346,28 @@ export function buildBankPathOrder(categories: BankCategory[]): BankPathWord[] {
         categoryId: category.id,
         german,
         zh: entry.zh,
+        plural: entry.plural,
+        level: entry.level,
         example: entry.example,
       })
     }
   }
+
+  // 按级别排序（稳定）：A1 → A2 → B1（走遍德国笔记）→ 其余主题词（B1–B2）→ 教材附录。
+  // 原顺序是数据来源顺序，A1 教材词会被排到 B1 抽象词之后。
+  const levelRank = (w: BankWordRef): number => {
+    const lv = (w.level ?? '').toUpperCase()
+    if (lv.startsWith('A1')) return 0
+    if (lv.startsWith('A2')) return 1
+    if (lv.startsWith('B1')) return 2
+    if (lv.startsWith('B2')) return 3
+    if (w.categoryId === 'a1' || w.categoryId === 'garden-a1') return 0
+    if (w.categoryId === 'a2' || w.categoryId === 'garden-a2') return 1
+    if (w.categoryId === 'garden-b1') return 2
+    if (w.categoryId.startsWith('jc')) return 4
+    return 3
+  }
+  base.sort((a, b) => levelRank(a) - levelRank(b))
 
   const lemmaIndex = new Map<string, number>()
   base.forEach((w, i) => lemmaIndex.set(normalizeBankHead(w.german), i))

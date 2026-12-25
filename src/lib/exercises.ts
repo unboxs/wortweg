@@ -111,12 +111,9 @@ export interface Exercise {
   speakOnEnter: boolean
 }
 
-/** 冠词家族：主格形式，按性别给答案。mein/dein/sein/unser 同 ein 型变化。 */
+/** 冠词家族：只出定冠词三选一。ein/kein/mein 型阳中同形、只有两项，测不出性别区别。 */
 const FAMILIES: { name: string; options: string[]; answerFor: Record<Gender, string> }[] = [
   { name: '定冠词', options: ['der', 'die', 'das'], answerFor: { m: 'der', f: 'die', n: 'das' } },
-  { name: '不定冠词', options: ['ein', 'eine'], answerFor: { m: 'ein', f: 'eine', n: 'ein' } },
-  { name: '否定冠词', options: ['kein', 'keine'], answerFor: { m: 'kein', f: 'keine', n: 'kein' } },
-  { name: '物主冠词', options: ['mein', 'meine'], answerFor: { m: 'mein', f: 'meine', n: 'mein' } },
 ]
 
 const pick = <T,>(arr: T[]): T => arr[Math.floor(Math.random() * arr.length)]
@@ -181,9 +178,11 @@ export function entryExampleText(entry: ExEntry): string | undefined {
 }
 
 function buildCloze(example: string, base: string): string | null {
-  const i = example.toLowerCase().indexOf(base.toLowerCase())
-  if (i === -1) return null
-  return example.slice(0, i) + '＿＿＿' + example.slice(i + base.length)
+  // 按整词匹配：子串查找会把目标挖进别的词中间（如 Hand → be＿＿＿elt）
+  const escaped = base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const m = new RegExp(`(?<![A-Za-zÄÖÜäöüß])${escaped}(?![A-Za-zÄÖÜäöüß])`, 'i').exec(example)
+  if (!m) return null
+  return example.slice(0, m.index) + '＿＿＿' + example.slice(m.index + base.length)
 }
 
 function buildSentence(example: string): { shuffled: string[]; answer: string } | null {

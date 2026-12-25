@@ -138,7 +138,10 @@ export default function Study() {
   const skipAutoRef = useRef(false)
 
   const [mode, setMode] = useState<Mode | null>(null)
-  const [homeTab, setHomeTab] = useState<'quest' | 'course' | 'bank' | 'anki'>('course')
+  const [homeTab, setHomeTab] = useState<'quest' | 'course' | 'bank' | 'anki'>(() => {
+    const tab = typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('tab') : null
+    return tab === 'bank' || tab === 'quest' || tab === 'anki' ? tab : 'course'
+  })
   const [planOpen, setPlanOpen] = useState(false)
   const [spellBoot, setSpellBoot] = useState<{ q: SpellQ; alreadyPlaying: boolean } | null>(null)
   const [numberBoot, setNumberBoot] = useState<{ n: number; rangeId: RangeId; alreadyPlaying: boolean } | null>(null)

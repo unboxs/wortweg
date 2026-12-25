@@ -99,13 +99,13 @@
         {
           "id": "a1-08-verbs-story-l2",
           "speaker": "Ben",
-          "de": "Ich will heißen? Nein, wir müssen heißen sagen: Ich heiße Ben!",
-          "zh": "（口误练习）对，用 heißen：我叫本！"
+          "de": "Ich heiße Ben! Und du?",
+          "zh": "我叫本！你呢？"
         },
         {
           "id": "a1-08-verbs-story-l3",
           "speaker": "Anna",
-          "de": "Super! Woher willst du kommen? Oh, ich meine: Woher kommst du?",
+          "de": "Super! Woher kommst du?",
           "zh": "棒！你从哪里来？"
         },
         {
@@ -129,8 +129,8 @@
         {
           "id": "a1-08-verbs-story-l7",
           "speaker": "旁白",
-          "de": "Beide wollen sein und haben, wohnen und arbeiten gut verstehen.",
-          "zh": "两人都想把 sein、haben、wohnen 和 arbeiten 掌握扎实。"
+          "de": "Beide wollen wohnen und arbeiten gut verstehen.",
+          "zh": "两人都想把 wohnen 和 arbeiten 掌握扎实。"
         }
       ],
       "questions": [
@@ -181,7 +181,7 @@
         {
           "id": "a1-08-verbs-podcast-l1",
           "speaker": "Lina",
-          "de": "Hallo! Wir sind heute im Studio. Max, wo wohnen Sie oder wohnst du?",
+          "de": "Hallo! Wir sind heute im Studio. Max, wo wohnst du?",
           "zh": "你好！今天我们在播音室。马克斯，你住在哪里？"
         },
         {

@@ -410,7 +410,11 @@ export default function BankVocabPanel() {
       for (const k of keys) {
         // COM-40: 同一德语词可能以别名分类键被记为学过，标记时带上全部别名键。
         // 吃力答对不进档、次日再测（quality=effortful），流利才推进阶梯。
-        markPathWordLearned(k, dayKey(), undefined, expandBankPathLearnedKeys(k, chapters), quality === 'effortful' ? 'effortful' : 'fluent', schedulerModel, grade)
+        // 到期重温词本轮已错过一次又答对：刚看过答案，不升档（仍记为学过）。
+        const w = step.kind === 'match' ? undefined : step.word
+        const wasRetried =
+          !!w && retriedRef.current.has(w.key) && Boolean((w as BankWordRef & { review?: boolean }).review)
+        markPathWordLearned(k, dayKey(), undefined, expandBankPathLearnedKeys(k, chapters), quality === 'effortful' || wasRetried ? 'effortful' : 'fluent', schedulerModel, grade)
       }
       setLearned(next)
       if (fresh.length) setRoundNewLearned((prev) => [...new Set([...prev, ...fresh])])
@@ -440,8 +444,11 @@ export default function BankVocabPanel() {
     const fresh = cleanKeys.filter((k) => !before.has(k))
     if (cleanKeys.length) {
       markBankLearned(cleanKeys)
-      for (const k of cleanKeys) {
-        markPathWordLearned(k, dayKey(), undefined, expandBankPathLearnedKeys(k, chapters))
+      for (const w of clean) {
+        if (testFailedRef.current.has(w.key)) continue
+        // 连线两列都可见，只是识别证据：到期重温词不靠连线升档，等后面的产出题判定。
+        if ((w as BankWordRef & { review?: boolean }).review) continue
+        markPathWordLearned(w.key, dayKey(), undefined, expandBankPathLearnedKeys(w.key, chapters))
       }
     }
     setLearned(loadBankLearned())
@@ -1195,6 +1202,11 @@ function LearnCard({
             {word.german}
           </p>
           {wordMaps ? <WordBreakdown german={word.german} wordMaps={wordMaps} /> : null}
+          {word.plural ? (
+            <p className="mt-1 text-xs text-zinc-400 dark:text-zinc-500">
+              复数：<span lang="de">{word.plural}</span>
+            </p>
+          ) : null}
           {synonyms && synonyms.length > 0 ? (
             <p className="mt-1 text-center text-xs text-zinc-400 dark:text-zinc-500">
               中文「{word.zh}」也可以说：{synonyms.join('、')}

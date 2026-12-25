@@ -445,7 +445,8 @@
     "kind": "words",
     "noteLessonId": "a1-l5-4",
     "practiceRemote": true,
-    "items": []
+    "items": [],
+    "elective": true
   },
   {
     "id": "pd-a1-l5-5",
@@ -543,7 +544,8 @@
     "kind": "words",
     "noteLessonId": "a1-l6-4",
     "practiceRemote": true,
-    "items": []
+    "items": [],
+    "elective": true
   },
   {
     "id": "pd-a1-l6-5",

@@ -9,91 +9,91 @@
         {
           "german": "Hallo",
           "zh": "你好",
-          "example": "",
+          "example": "Hallo!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Guten Morgen",
           "zh": "早上好",
-          "example": "",
+          "example": "Guten Morgen!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Guten Tag",
           "zh": "你好（日间通用）",
-          "example": "",
+          "example": "Guten Tag!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Guten Abend",
           "zh": "晚上好",
-          "example": "",
+          "example": "Guten Abend!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Gute Nacht",
           "zh": "晚安",
-          "example": "",
+          "example": "Gute Nacht!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Tschüss",
           "zh": "再见（口语）",
-          "example": "",
+          "example": "Tschüss!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Bis bald",
           "zh": "回头见",
-          "example": "",
+          "example": "Bis bald!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Bis morgen",
           "zh": "明天见",
-          "example": "",
+          "example": "Bis morgen!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Danke",
           "zh": "谢谢",
-          "example": "",
+          "example": "Danke!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Danke schön",
           "zh": "多谢",
-          "example": "",
+          "example": "Danke schön!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Bitte",
           "zh": "请；不客气",
-          "example": "",
+          "example": "Bitte!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Entschuldigung",
           "zh": "打扰一下；对不起",
-          "example": "",
+          "example": "Entschuldigung!",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "Es tut mir leid",
           "zh": "很抱歉",
-          "example": "",
+          "example": "Es tut mir leid.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -107,7 +107,7 @@
         {
           "german": "Mir geht es gut",
           "zh": "我很好",
-          "example": "",
+          "example": "Mir geht es gut.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -163,49 +163,49 @@
         {
           "german": "ich",
           "zh": "我",
-          "example": "",
+          "example": "Ich bin Anna.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "du",
           "zh": "你",
-          "example": "",
+          "example": "Du bist Ben.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "er",
           "zh": "他",
-          "example": "",
+          "example": "Er ist hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "sie",
           "zh": "她",
-          "example": "",
+          "example": "Sie ist hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "es",
           "zh": "它",
-          "example": "",
+          "example": "Es ist gut.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "wir",
           "zh": "我们",
-          "example": "",
+          "example": "Wir sind hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "ihr",
           "zh": "你们",
-          "example": "",
+          "example": "Ihr seid hier.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -233,14 +233,7 @@
         {
           "german": "sein",
           "zh": "他的",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "ihr",
-          "zh": "她的；他们的",
-          "example": "",
+          "example": "Wir sind Studenten.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -261,56 +254,56 @@
         {
           "german": "wer",
           "zh": "谁",
-          "example": "",
+          "example": "Wer bist du?",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "was",
           "zh": "什么",
-          "example": "",
+          "example": "Was ist das?",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "wo",
           "zh": "在哪里",
-          "example": "",
+          "example": "Wo bist du?",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "woher",
           "zh": "从哪里来",
-          "example": "",
+          "example": "Woher kommst du?",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "wohin",
           "zh": "到哪里去",
-          "example": "",
+          "example": "Wohin gehst du?",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "wann",
           "zh": "什么时候",
-          "example": "",
+          "example": "Wann ist das?",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "warum",
           "zh": "为什么",
-          "example": "",
+          "example": "Warum bist du hier?",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "wie",
           "zh": "怎样",
-          "example": "",
+          "example": "Wie heißt du?",
           "source": "builtin",
           "lessonIds": []
         },
@@ -338,42 +331,42 @@
         {
           "german": "ja",
           "zh": "是的",
-          "example": "",
+          "example": "Ja.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "nein",
           "zh": "不是",
-          "example": "",
+          "example": "Nein.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "nicht",
           "zh": "不（否定）",
-          "example": "",
+          "example": "Das ist nicht gut.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "auch",
           "zh": "也",
-          "example": "",
+          "example": "Ich bin auch hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "nur",
           "zh": "只",
-          "example": "",
+          "example": "Nur du bist hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "sehr",
           "zh": "很",
-          "example": "",
+          "example": "Das ist sehr gut.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -387,7 +380,7 @@
         {
           "german": "hier",
           "zh": "这里",
-          "example": "",
+          "example": "Ich bin hier.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -401,63 +394,63 @@
         {
           "german": "dort",
           "zh": "那边",
-          "example": "",
+          "example": "Er ist dort.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "heute",
           "zh": "今天",
-          "example": "",
+          "example": "Heute bin ich hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "morgen",
           "zh": "明天",
-          "example": "",
+          "example": "Morgen bin ich hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "gestern",
           "zh": "昨天",
-          "example": "",
+          "example": "Gestern war ich hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "jetzt",
           "zh": "现在",
-          "example": "",
+          "example": "Ich bin jetzt hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "immer",
           "zh": "总是",
-          "example": "",
+          "example": "Ich bin immer hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "oft",
           "zh": "经常",
-          "example": "",
+          "example": "Ich bin oft hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "manchmal",
           "zh": "有时候",
-          "example": "",
+          "example": "Ich bin manchmal hier.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "nie",
           "zh": "从不",
-          "example": "",
+          "example": "Ich bin nie dort.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -477,7 +470,8 @@
             "a1-l5-3",
             "a1-l7-4"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Nächte"
         },
         {
           "german": "der Morgen",
@@ -524,7 +518,7 @@
         {
           "german": "der Montag",
           "zh": "星期一",
-          "example": "",
+          "example": "Am Montag beginnt der Kurs.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l3-3"
@@ -541,7 +535,7 @@
         {
           "german": "der Mittwoch",
           "zh": "星期三",
-          "example": "",
+          "example": "Am Mittwoch habe ich Zeit.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -555,7 +549,7 @@
         {
           "german": "der Freitag",
           "zh": "星期五",
-          "example": "",
+          "example": "Am Freitag arbeiten wir kurz.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -576,28 +570,21 @@
         {
           "german": "zu Hause",
           "zh": "在家",
-          "example": "",
+          "example": "Ich bleibe heute zu Hause.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "nach Hause",
           "zh": "回家",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "sein",
-          "zh": "是",
-          "example": "",
+          "example": "Wir gehen jetzt nach Hause.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "haben",
           "zh": "有",
-          "example": "",
+          "example": "Ich habe heute Zeit.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -611,14 +598,14 @@
         {
           "german": "heißen",
           "zh": "名叫",
-          "example": "",
+          "example": "Wie heißen Sie?",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "wohnen",
           "zh": "居住",
-          "example": "",
+          "example": "Ich wohne in München.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l9-2"
@@ -628,14 +615,14 @@
         {
           "german": "kommen",
           "zh": "来",
-          "example": "",
+          "example": "Er kommt aus Deutschland.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "gehen",
           "zh": "走；去",
-          "example": "",
+          "example": "Wir gehen nach Hause.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -652,14 +639,14 @@
         {
           "german": "arbeiten",
           "zh": "工作",
-          "example": "",
+          "example": "Mein Bruder arbeitet viel.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "lernen",
           "zh": "学习",
-          "example": "",
+          "example": "Anna lernt jeden Tag Deutsch.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -673,14 +660,14 @@
         {
           "german": "lesen",
           "zh": "读",
-          "example": "",
+          "example": "Er liest gern ein Buch.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "schreiben",
           "zh": "写",
-          "example": "",
+          "example": "Sie schreibt eine E-Mail.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -694,21 +681,21 @@
         {
           "german": "essen",
           "zh": "吃",
-          "example": "",
+          "example": "Wir essen gern zusammen.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "trinken",
           "zh": "喝",
-          "example": "",
+          "example": "Sie trinken Tee oder Kaffee.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "schlafen",
           "zh": "睡觉",
-          "example": "",
+          "example": "Ich schlafe acht Stunden.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -740,7 +727,7 @@
         {
           "german": "kochen",
           "zh": "烹饪",
-          "example": "",
+          "example": "Wir kochen heute Abend zusammen.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -796,7 +783,7 @@
         {
           "german": "brauchen",
           "zh": "需要",
-          "example": "",
+          "example": "Ich brauche heute eine Pause.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -876,49 +863,49 @@
         {
           "german": "können",
           "zh": "能；会",
-          "example": "",
+          "example": "Ich kann ein bisschen Deutsch sprechen.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "müssen",
           "zh": "必须",
-          "example": "",
+          "example": "Wir müssen morgen früh arbeiten.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "wollen",
           "zh": "想要",
-          "example": "",
+          "example": "Er will nach Berlin fahren.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "dürfen",
           "zh": "被允许",
-          "example": "",
+          "example": "Darf man hier fotografieren?",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "sollen",
           "zh": "应该",
-          "example": "",
+          "example": "Du sollst viel Wasser trinken.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "möchten",
           "zh": "想要（礼貌）",
-          "example": "",
+          "example": "Ich möchte einen Tee trinken.",
           "source": "builtin",
           "lessonIds": []
         },
         {
           "german": "mögen",
           "zh": "喜欢",
-          "example": "",
+          "example": "Ich mag Musik und Kaffee.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -931,7 +918,8 @@
             "a1-l2-2",
             "a2-l19-5"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Männer"
         },
         {
           "german": "die Frau",
@@ -941,18 +929,20 @@
           "lessonIds": [
             "a1-l2-2"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Frauen"
         },
         {
           "german": "das Kind",
           "zh": "孩子",
-          "example": "",
+          "example": "Das Kind ist klein.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l3-6",
             "a1-l9-1"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Kinder"
         },
         {
           "german": "der Junge",
@@ -966,38 +956,42 @@
           "zh": "女孩",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Mädchen"
         },
         {
           "german": "die Familie",
           "zh": "家庭",
-          "example": "",
+          "example": "Die Familie ist groß.",
           "source": "builtin+garden",
           "lessonIds": [
             "b1-l30-1",
             "b1-l30-2"
           ],
-          "level": "B1"
+          "level": "B1",
+          "plural": "die Familien"
         },
         {
           "german": "der Vater",
           "zh": "父亲",
-          "example": "",
+          "example": "Mein Vater ist hier.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l3-7"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Väter"
         },
         {
           "german": "die Mutter",
           "zh": "母亲",
-          "example": "",
+          "example": "Meine Mutter wohnt in Berlin.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l3-7"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Mütter"
         },
         {
           "german": "die Eltern",
@@ -1012,45 +1006,49 @@
         {
           "german": "der Bruder",
           "zh": "兄弟",
-          "example": "",
+          "example": "Der Bruder heißt Tom.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l3-7"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Brüder"
         },
         {
           "german": "die Schwester",
           "zh": "姐妹",
-          "example": "",
+          "example": "Die Schwester lernt Deutsch.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l3-7"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Schwestern"
         },
         {
           "german": "der Freund",
           "zh": "朋友；男友",
-          "example": "",
+          "example": "Der Freund kommt aus China.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l5-3",
             "a1-l9-5",
             "a2-l13-3"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Freunde"
         },
         {
           "german": "die Freundin",
           "zh": "朋友；女友",
-          "example": "",
+          "example": "Die Freundin ist sehr nett.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l5-3",
             "a2-l13-3"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Freundinnen"
         },
         {
           "german": "der Nachbar",
@@ -1126,26 +1124,28 @@
         {
           "german": "das Haus",
           "zh": "房子",
-          "example": "",
+          "example": "Das Haus ist sehr alt.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l3-1",
             "a1-l10-1",
             "b1-l25-5"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Häuser"
         },
         {
           "german": "das Zimmer",
           "zh": "房间",
-          "example": "",
+          "example": "Mein Zimmer ist hell.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l10-1",
             "a2-l18-3",
             "b1-l28-3"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Zimmer"
         },
         {
           "german": "die Stadt",
@@ -1156,7 +1156,8 @@
             "a1-l2-3",
             "b1-l23-4"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Städte"
         },
         {
           "german": "das Land",
@@ -1184,7 +1185,8 @@
           "lessonIds": [
             "b1-l29-1"
           ],
-          "level": "B1"
+          "level": "B1",
+          "plural": "die Handys"
         },
         {
           "german": "der Computer",
@@ -1199,13 +1201,14 @@
         {
           "german": "das Buch",
           "zh": "书",
-          "example": "",
+          "example": "Das Buch liegt auf dem Tisch.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l10-5",
             "b1-l25-3"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Bücher"
         },
         {
           "german": "das Papier",
@@ -1227,12 +1230,13 @@
             "a1-l7-1",
             "a2-l16-2"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Karten"
         },
         {
           "german": "das Wasser",
           "zh": "水",
-          "example": "",
+          "example": "Ich trinke gern Wasser.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l4-4"
@@ -1249,7 +1253,7 @@
         {
           "german": "das Fleisch",
           "zh": "肉",
-          "example": "",
+          "example": "Das Fleisch schmeckt gut.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -2048,7 +2052,8 @@
           "zh": "店铺",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Läden"
         },
         {
           "german": "die Größe",
@@ -2058,7 +2063,8 @@
           "lessonIds": [
             "a2-l14-4"
           ],
-          "level": "A2"
+          "level": "A2",
+          "plural": "die Größen"
         },
         {
           "german": "die Mode",
@@ -2099,7 +2105,8 @@
           "zh": "购物袋",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Einkaufstaschen"
         },
         {
           "german": "der Herd",
@@ -2160,7 +2167,8 @@
           "lessonIds": [
             "a1-l7-3"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Winde"
         },
         {
           "german": "der Himmel",
@@ -2177,7 +2185,8 @@
           "zh": "职业",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Berufe"
         },
         {
           "german": "der Kindergarten",
@@ -2318,7 +2327,8 @@
             "a1-l7-1",
             "b1-l30-4"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Konzerte"
         },
         {
           "german": "der Film",
@@ -2329,7 +2339,8 @@
             "a1-l3-4",
             "b1-l21-6"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Filme"
         },
         {
           "german": "die Serie",
@@ -2798,7 +2809,8 @@
           "lessonIds": [
             "a1-l10-1"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Wohnungen"
         },
         {
           "german": "die Miete",
@@ -2808,7 +2820,8 @@
           "lessonIds": [
             "a1-l9-2"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Mieten"
         },
         {
           "german": "der Vermieter",
@@ -2849,7 +2862,8 @@
           "lessonIds": [
             "a1-l10-1"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Balkone"
         },
         {
           "german": "der Keller",
@@ -2950,7 +2964,8 @@
             "a2-l15-5",
             "b1-l30-2"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Küchen"
         },
         {
           "german": "das Wohnzimmer",
@@ -3687,7 +3702,8 @@
             "a2-l14-4",
             "b1-l22-1"
           ],
-          "level": "A2"
+          "level": "A2",
+          "plural": "die Rezepte"
         },
         {
           "german": "kochen",
@@ -3967,7 +3983,7 @@
         {
           "german": "der Kaffee",
           "zh": "咖啡",
-          "example": "",
+          "example": "Der Kaffee ist heiß.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -3994,9 +4010,10 @@
         {
           "german": "das Brot",
           "zh": "面包",
-          "example": "",
+          "example": "Das Brot ist frisch.",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Brote"
         },
         {
           "german": "das Brötchen",
@@ -4070,7 +4087,7 @@
         {
           "german": "die Milch",
           "zh": "牛奶",
-          "example": "",
+          "example": "Die Milch ist im Kühlschrank.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l4-4",
@@ -4194,9 +4211,10 @@
         {
           "german": "der Apfel",
           "zh": "苹果",
-          "example": "",
+          "example": "Der Apfel ist rot und süß.",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Äpfel"
         },
         {
           "german": "die Banane",
@@ -4414,7 +4432,8 @@
           "zh": "街道",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Straßen"
         },
         {
           "german": "die Ecke",
@@ -4466,7 +4485,8 @@
           "zh": "求职申请",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Bewerbungen"
         },
         {
           "german": "sich bewerben",
@@ -4483,7 +4503,8 @@
           "lessonIds": [
             "a1-l6-5"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Lebensläufe"
         },
         {
           "german": "das Zeugnis",
@@ -4895,7 +4916,8 @@
           "zh": "商讨会",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Besprechungen"
         },
         {
           "german": "die Sitzung",
@@ -5025,28 +5047,11 @@
           "level": "A1"
         },
         {
-          "german": "das Notizbuch",
-          "zh": "笔记本",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
           "german": "notieren",
           "zh": "记下",
           "example": "",
           "source": "builtin",
           "lessonIds": []
-        },
-        {
-          "german": "die Notiz",
-          "zh": "笔记",
-          "example": "",
-          "source": "builtin+garden",
-          "lessonIds": [
-            "a1-l8-5"
-          ],
-          "level": "A1"
         },
         {
           "german": "der Zettel",
@@ -5120,7 +5125,8 @@
             "b1-l26-2",
             "b1-l29-4"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Nachrichten"
         },
         {
           "german": "die Mitteilung",
@@ -5527,7 +5533,8 @@
             "a2-l18-1",
             "b1-l30-5"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Aufgaben"
         },
         {
           "german": "die Pflicht",
@@ -5890,7 +5897,8 @@
           "zh": "经验",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Erfahrungen"
         },
         {
           "german": "erfahren",
@@ -6708,7 +6716,8 @@
           "zh": "火车站",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Bahnhöfe"
         },
         {
           "german": "das Gleis",
@@ -9117,7 +9126,8 @@
             "a1-l9-2",
             "a2-l13-3"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Meinungen"
         },
         {
           "german": "meiner Meinung nach",
@@ -10073,14 +10083,16 @@
           "zh": "优点",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Vorteile"
         },
         {
           "german": "der Nachteil",
           "zh": "缺点",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Nachteile"
         },
         {
           "german": "die Stärke",
@@ -10955,7 +10967,8 @@
           "lessonIds": [
             "a1-l8-1"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Ergebnisse"
         },
         {
           "german": "resultieren aus etwas",
@@ -11237,7 +11250,8 @@
           "zh": "原因；理由",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Gründe"
         },
         {
           "german": "die Erklärung",
@@ -11968,7 +11982,8 @@
           "lessonIds": [
             "b1-l29-1"
           ],
-          "level": "B1"
+          "level": "B1",
+          "plural": "die Ziele"
         },
         {
           "german": "anstreben",
@@ -12223,7 +12238,8 @@
           "lessonIds": [
             "a1-l2-4"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Schulen"
         },
         {
           "german": "der Unterricht",
@@ -13165,7 +13181,8 @@
             "a1-l2-5",
             "b1-l22-4"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Probleme"
         },
         {
           "german": "die Schwierigkeit",
@@ -13251,7 +13268,8 @@
           "zh": "解决办法",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Lösungen"
         },
         {
           "german": "das Rätsel",
@@ -13307,7 +13325,8 @@
             "a1-l5-1",
             "a2-l14-4"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Ärzte"
         },
         {
           "german": "die Ärztin",
@@ -14531,7 +14550,8 @@
           "zh": "社会",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Gesellschaften"
         },
         {
           "german": "gesellschaftlich",
@@ -15781,7 +15801,8 @@
           "zh": "能源；精力",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Energien"
         },
         {
           "german": "energiesparend",
@@ -16866,12 +16887,13 @@
         {
           "german": "die Uhr",
           "zh": "钟表",
-          "example": "",
+          "example": "Es ist acht Uhr.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l3-3"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Uhren"
         },
         {
           "german": "die Stunde",
@@ -17109,18 +17131,19 @@
         {
           "german": "die Woche",
           "zh": "星期",
-          "example": "",
+          "example": "Die Woche hat sieben Tage.",
           "source": "builtin+garden",
           "lessonIds": [
             "a1-l6-3",
             "b1-l28-5"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Wochen"
         },
         {
           "german": "das Wochenende",
           "zh": "周末",
-          "example": "",
+          "example": "Das Wochenende ist ruhig.",
           "source": "builtin",
           "lessonIds": []
         },
@@ -17848,7 +17871,8 @@
           "zh": "约定时间",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Termine"
         },
         {
           "german": "die Uhrzeit",
@@ -18014,7 +18038,8 @@
           "lessonIds": [
             "a1-l6-1"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Einladungen"
         },
         {
           "german": "empfangen",
@@ -20608,14 +20633,14 @@
           "lessonIds": []
         },
         {
-          "german": "Lkw, -s",
+          "german": "Lkw",
           "zh": "货车（= der Lastkraftwagen, -）",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "PC, -s",
+          "german": "PC",
           "zh": "个人电脑（= der Personalcomputer, -）",
           "example": "",
           "source": "builtin",
@@ -20639,7 +20664,7 @@
           "lessonIds": []
         },
         {
-          "german": "WC, -s",
+          "german": "WC",
           "zh": "厕所；卫生间（= das Wasserklosett, -s）",
           "example": "",
           "source": "builtin",
@@ -20756,7 +20781,7 @@
           "level": "A1"
         },
         {
-          "german": "der/die Verwandte",
+          "german": "der Verwandte",
           "zh": "亲戚",
           "example": "",
           "source": "builtin",
@@ -20772,13 +20797,6 @@
         {
           "german": "verheiratet",
           "zh": "已婚的",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "getrennt / geschieden",
-          "zh": "分离的/离婚的",
           "example": "",
           "source": "builtin",
           "lessonIds": []
@@ -20909,14 +20927,14 @@
       "nameDe": "Berufe",
       "entries": [
         {
-          "german": "der/die Angestellte",
+          "german": "der Angestellte",
           "zh": "职员",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "der/die Auszubildende",
+          "german": "der Auszubildende",
           "zh": "实习生",
           "example": "",
           "source": "builtin",
@@ -21275,7 +21293,7 @@
           "lessonIds": []
         },
         {
-          "german": "der/die Deutsche",
+          "german": "der Deutsche",
           "zh": "德国人",
           "example": "",
           "source": "builtin",
@@ -21553,29 +21571,8 @@
       "nameDe": "Zeit & Maße",
       "entries": [
         {
-          "german": "1 Euro = 100 Cent",
-          "zh": "1 欧元=100 分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "1 Franke = 100 Rappen",
-          "zh": "1 瑞士法郎=100 分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
           "german": "1 m",
           "zh": "1 米",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "1,50 m = ein Meter fünfzig",
-          "zh": "1.5 米",
           "example": "",
           "source": "builtin",
           "lessonIds": []
@@ -21604,27 +21601,6 @@
         {
           "german": "1 l",
           "zh": "1 升",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "1848 = achtzehnhundertachtundvierzig",
-          "zh": "1848 年",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "Heute ist der 20.2.2012 = der zwanzigste zweite (Februar) zweitausendzwölf",
-          "zh": "2012 年 2 月 20 日",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "Berlin, 14.3.2013 = vierzehnter dritter zweitausenddreizehn",
-          "zh": "2013 年 3 月 14 日",
           "example": "",
           "source": "builtin",
           "lessonIds": []
@@ -21891,83 +21867,6 @@
           "lessonIds": []
         },
         {
-          "german": "07.03 = sieben Uhr drei",
-          "zh": "七时零三分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "3.15 = drei Uhr fünfzehn",
-          "zh": "三时十五分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "15.30 = fünfzehn Uhr dreißig / halb vier",
-          "zh": "十五时三十分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "24.00 = vierundzwanzig Uhr",
-          "zh": "二十四时整",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "13.00 = dreizehn Uhr / ein Uhr",
-          "zh": "十三时整",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "11.30 = halb zwölf",
-          "zh": "十一时三十分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "14.05 = vierzehn Uhr fünf / fünf nach zwei",
-          "zh": "十四时零五分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "14.55 = vierzehn Uhr fünfundfünfzig / fünf vor drei",
-          "zh": "十四时五十五分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "10.15 = viertel nach zehn",
-          "zh": "十时十五分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "6.45 = viertel vor sieben",
-          "zh": "六时四十五分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "20.40 = zwanzig Uhr vierzig / zwanzig vor neun",
-          "zh": "二十时四十分",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
           "german": "am Wochenende",
           "zh": "在周末",
           "example": "",
@@ -22019,13 +21918,6 @@
         {
           "german": "sonntags, am Sonntag",
           "zh": "在星期日",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "Arbeitstag/Werktag",
-          "zh": "工作日",
           "example": "",
           "source": "builtin",
           "lessonIds": []
@@ -22293,56 +22185,49 @@
           "lessonIds": []
         },
         {
-          "german": "der/die erste",
+          "german": "der erste",
           "zh": "第一",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "der/die zweite",
+          "german": "der zweite",
           "zh": "第二",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "der/die dritte",
+          "german": "der dritte",
           "zh": "第三",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "der/ die vierte",
-          "zh": "第四",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "1. erstens",
+          "german": "erstens",
           "zh": "第一",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "2. zweitens",
+          "german": "zweitens",
           "zh": "第二",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "3. drittens",
+          "german": "drittens",
           "zh": "第三",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "4. viertens",
+          "german": "viertens",
           "zh": "第四",
           "example": "",
           "source": "builtin",
@@ -22405,7 +22290,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Achtung Sg.",
+          "german": "die Achtung",
           "zh": "重视；注意",
           "example": "",
           "source": "builtin",
@@ -22447,7 +22332,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Alter Sg.",
+          "german": "das Alter",
           "zh": "年龄",
           "example": "",
           "source": "builtin",
@@ -22513,22 +22398,12 @@
           "lessonIds": []
         },
         {
-          "german": "die Anzeige",
-          "zh": "报端)启事",
-          "example": "",
-          "source": "builtin+garden",
-          "lessonIds": [
-            "a1-l10-4",
-            "a2-l11-2"
-          ],
-          "level": "A1"
-        },
-        {
           "german": "die Apotheke",
           "zh": "药房，药店",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Apotheken"
         },
         {
           "german": "der Apparat",
@@ -22572,13 +22447,6 @@
           "lessonIds": []
         },
         {
-          "german": "auf jeden/auf keinen Fall",
-          "zh": "无论如何",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
           "german": "aufregend",
           "zh": "令人兴奋的",
           "example": "",
@@ -22610,7 +22478,7 @@
           "level": "A2"
         },
         {
-          "german": "das Ausland Sg.",
+          "german": "das Ausland",
           "zh": "外国",
           "example": "",
           "source": "builtin",
@@ -22710,7 +22578,8 @@
           "lessonIds": [
             "a1-l7-1"
           ],
-          "level": "A1"
+          "level": "A1",
+          "plural": "die Bäder"
         },
         {
           "german": "baden",
@@ -22828,7 +22697,7 @@
           "lessonIds": []
         },
         {
-          "german": "der/die Bekannte",
+          "german": "der Bekannte",
           "zh": "熟人",
           "example": "",
           "source": "builtin",
@@ -22974,7 +22843,7 @@
           "lessonIds": []
         },
         {
-          "german": "der/das Blog",
+          "german": "der Blog",
           "zh": "博客",
           "example": "",
           "source": "builtin",
@@ -23057,7 +22926,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Butter Sg.",
+          "german": "die Butter",
           "zh": "黄油",
           "example": "",
           "source": "builtin",
@@ -23092,7 +22961,7 @@
           "lessonIds": []
         },
         {
-          "german": "der/das Comic",
+          "german": "der Comic",
           "zh": "连环画",
           "example": "",
           "source": "builtin",
@@ -23120,13 +22989,6 @@
           "lessonIds": []
         },
         {
-          "german": "dafür/dagegen sein",
-          "zh": "赞同/反对",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
           "german": "die Dame",
           "zh": "女士",
           "example": "",
@@ -23144,7 +23006,7 @@
           "lessonIds": []
         },
         {
-          "german": "der Dank Sg.",
+          "german": "der Dank",
           "zh": "感谢",
           "example": "",
           "source": "builtin",
@@ -23364,7 +23226,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Eis Sg.",
+          "german": "das Eis",
           "zh": "冰",
           "example": "",
           "source": "builtin",
@@ -23431,7 +23293,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Erlaubnis Sg.",
+          "german": "die Erlaubnis",
           "zh": "同意，允许",
           "example": "",
           "source": "builtin",
@@ -23452,7 +23314,7 @@
           "lessonIds": []
         },
         {
-          "german": "der/die Erwachsene",
+          "german": "der Erwachsene",
           "zh": "成人",
           "example": "",
           "source": "builtin",
@@ -23540,7 +23402,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Ferien Pl.",
+          "german": "die Ferien",
           "zh": "假期",
           "example": "",
           "source": "builtin",
@@ -23589,7 +23451,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Fieber Sg.",
+          "german": "das Fieber",
           "zh": "发烧",
           "example": "",
           "source": "builtin",
@@ -23603,7 +23465,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Fleisch Sg.",
+          "german": "das Fleisch",
           "zh": "肉",
           "example": "",
           "source": "builtin",
@@ -23641,7 +23503,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Freizeit Sg.",
+          "german": "die Freizeit",
           "zh": "闲暇时间",
           "example": "",
           "source": "builtin",
@@ -23689,7 +23551,7 @@
           "level": "A1"
         },
         {
-          "german": "das Frühstück Sg.",
+          "german": "das Frühstück",
           "zh": "早餐",
           "example": "",
           "source": "builtin",
@@ -23721,7 +23583,7 @@
           "level": "A1"
         },
         {
-          "german": "die Fundsachen Pl.",
+          "german": "die Fundsachen",
           "zh": "失物招领",
           "example": "",
           "source": "builtin",
@@ -23812,7 +23674,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Geld Sg.",
+          "german": "das Geld",
           "zh": "金钱",
           "example": "",
           "source": "builtin",
@@ -23826,7 +23688,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Gemüse Sg.",
+          "german": "das Gemüse",
           "zh": "蔬菜",
           "example": "",
           "source": "builtin",
@@ -23850,7 +23712,7 @@
           "level": "B1"
         },
         {
-          "german": "das Gepäck Sg.",
+          "german": "das Gepäck",
           "zh": "行李",
           "example": "",
           "source": "builtin",
@@ -23881,7 +23743,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Geschirr Sg.",
+          "german": "das Geschirr",
           "zh": "餐具",
           "example": "",
           "source": "builtin",
@@ -23905,7 +23767,7 @@
           "level": "A1"
         },
         {
-          "german": "die Gesundheit Sg.",
+          "german": "die Gesundheit",
           "zh": "健康",
           "example": "",
           "source": "builtin",
@@ -23951,7 +23813,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Glück Sg.",
+          "german": "das Glück",
           "zh": "幸运；幸福",
           "example": "",
           "source": "builtin",
@@ -23982,7 +23844,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Grippe Sg.",
+          "german": "die Grippe",
           "zh": "流感",
           "example": "",
           "source": "builtin",
@@ -24096,29 +23958,8 @@
           "lessonIds": []
         },
         {
-          "german": "die Heimat Sg.",
+          "german": "die Heimat",
           "zh": "家乡",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "her/her-/-her",
-          "zh": "到这儿来",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "heraus/raus",
-          "zh": "出来；出于",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "herein/rein",
-          "zh": "进来",
           "example": "",
           "source": "builtin",
           "lessonIds": []
@@ -24138,22 +23979,15 @@
           "lessonIds": []
         },
         {
-          "german": "die Hilfe Sg.",
+          "german": "die Hilfe",
           "zh": "帮助",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "der Himmel Sg.",
+          "german": "der Himmel",
           "zh": "天空",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "hin/hin-/-hin",
-          "zh": "向，往那里",
           "example": "",
           "source": "builtin",
           "lessonIds": []
@@ -24215,7 +24049,7 @@
           "level": "B1"
         },
         {
-          "german": "der Hunger Sg.",
+          "german": "der Hunger",
           "zh": "饥饿",
           "example": "",
           "source": "builtin",
@@ -24292,14 +24126,14 @@
           "lessonIds": []
         },
         {
-          "german": "das Internet Sg.",
+          "german": "das Internet",
           "zh": "互联网",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "die Jeans Pl.",
+          "german": "die Jeans",
           "zh": "牛仔裤",
           "example": "",
           "source": "builtin",
@@ -24334,7 +24168,7 @@
           "lessonIds": []
         },
         {
-          "german": "der/die Jugendliche",
+          "german": "der Jugendliche",
           "zh": "青少年",
           "example": "",
           "source": "builtin",
@@ -24348,7 +24182,7 @@
           "lessonIds": []
         },
         {
-          "german": "der Käse Sg.",
+          "german": "der Käse",
           "zh": "奶酪",
           "example": "",
           "source": "builtin",
@@ -24387,7 +24221,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Kenntnisse Pl.",
+          "german": "die Kenntnisse",
           "zh": "知识，学问",
           "example": "",
           "source": "builtin",
@@ -24445,7 +24279,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Kleidung Sg.",
+          "german": "die Kleidung",
           "zh": "衣服，服装",
           "example": "",
           "source": "builtin",
@@ -24479,7 +24313,7 @@
           "level": "A1"
         },
         {
-          "german": "die Kosmetik Sg.",
+          "german": "die Kosmetik",
           "zh": "化妆",
           "example": "",
           "source": "builtin",
@@ -24519,13 +24353,6 @@
         {
           "german": "lange",
           "zh": "长时间地",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "der/das Laptop",
-          "zh": "笔记本电脑",
           "example": "",
           "source": "builtin",
           "lessonIds": []
@@ -24571,7 +24398,7 @@
           "level": "A1"
         },
         {
-          "german": "die Lebensmittel Pl.",
+          "german": "die Lebensmittel",
           "zh": "食物",
           "example": "",
           "source": "builtin",
@@ -24580,13 +24407,6 @@
         {
           "german": "legen",
           "zh": "放，摆；安置",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "leidtun/leid tun",
-          "zh": "使感到抱歉",
           "example": "",
           "source": "builtin",
           "lessonIds": []
@@ -24606,7 +24426,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Leute Pl.",
+          "german": "die Leute",
           "zh": "人们，大家",
           "example": "",
           "source": "builtin",
@@ -24665,7 +24485,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Lust Sg.",
+          "german": "die Lust",
           "zh": "欲望；兴致",
           "example": "",
           "source": "builtin",
@@ -24681,13 +24501,6 @@
         {
           "german": "die Mailbox",
           "zh": "邮箱",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "mal / das Mal",
-          "zh": "次，回",
           "example": "",
           "source": "builtin",
           "lessonIds": []
@@ -24770,14 +24583,14 @@
           "level": "A1"
         },
         {
-          "german": "die Milch Sg.",
+          "german": "die Milch",
           "zh": "奶，牛奶",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "das Mineralwasser Sg.",
+          "german": "das Mineralwasser",
           "zh": "矿泉水",
           "example": "",
           "source": "builtin",
@@ -24805,7 +24618,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Möbel Pl.",
+          "german": "die Möbel",
           "zh": "家具",
           "example": "",
           "source": "builtin",
@@ -24836,7 +24649,7 @@
           "lessonIds": []
         },
         {
-          "german": "der Müll Sg.",
+          "german": "der Müll",
           "zh": "垃圾",
           "example": "",
           "source": "builtin",
@@ -24853,7 +24666,7 @@
           "level": "B1"
         },
         {
-          "german": "die Musik Sg.",
+          "german": "die Musik",
           "zh": "音乐",
           "example": "",
           "source": "builtin",
@@ -24877,14 +24690,14 @@
           "lessonIds": []
         },
         {
-          "german": "die Nähe Sg.",
+          "german": "die Nähe",
           "zh": "附近",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "die Natur Sg.",
+          "german": "die Natur",
           "zh": "自然",
           "example": "",
           "source": "builtin",
@@ -24978,7 +24791,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Obst Sg.",
+          "german": "das Obst",
           "zh": "水果",
           "example": "",
           "source": "builtin",
@@ -25040,7 +24853,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Papiere Pl.",
+          "german": "die Papiere",
           "zh": "证件",
           "example": "",
           "source": "builtin",
@@ -25143,21 +24956,21 @@
           "lessonIds": []
         },
         {
-          "german": "die Polizei Sg.",
+          "german": "die Polizei",
           "zh": "警察；警局",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "die Pommes frites Pl.",
+          "german": "die Pommes frites",
           "zh": "炸薯条",
           "example": "",
           "source": "builtin",
           "lessonIds": []
         },
         {
-          "german": "die Post Sg.",
+          "german": "die Post",
           "zh": "邮局",
           "example": "",
           "source": "builtin",
@@ -25199,7 +25012,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Quiz Sg.",
+          "german": "das Quiz",
           "zh": "知识测验",
           "example": "",
           "source": "builtin",
@@ -25275,7 +25088,7 @@
           "lessonIds": []
         },
         {
-          "german": "der Regen Sg.",
+          "german": "der Regen",
           "zh": "雨",
           "example": "",
           "source": "builtin",
@@ -25296,7 +25109,7 @@
           "lessonIds": []
         },
         {
-          "german": "der Reis Sg.",
+          "german": "der Reis",
           "zh": "稻米",
           "example": "",
           "source": "builtin",
@@ -25324,7 +25137,7 @@
           "lessonIds": []
         },
         {
-          "german": "de Rentner",
+          "german": "der Rentner",
           "zh": "领养老金者, 退休者",
           "example": "",
           "source": "builtin",
@@ -25386,7 +25199,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Ruhe Sg.",
+          "german": "die Ruhe",
           "zh": "安静；平静；休息",
           "example": "",
           "source": "builtin",
@@ -25487,7 +25300,7 @@
           "lessonIds": []
         },
         {
-          "german": "der Schnee Sg.",
+          "german": "der Schnee",
           "zh": "雪",
           "example": "",
           "source": "builtin",
@@ -25501,7 +25314,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Schokolade Sg.",
+          "german": "die Schokolade",
           "zh": "巧克力",
           "example": "",
           "source": "builtin",
@@ -25567,15 +25380,8 @@
           "lessonIds": []
         },
         {
-          "german": "die See Sg",
+          "german": "die See",
           "zh": "海，海洋",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
-          "german": "an sein / aus sein",
-          "zh": "（灯）开着/关着",
           "example": "",
           "source": "builtin",
           "lessonIds": []
@@ -25620,7 +25426,7 @@
           "lessonIds": []
         },
         {
-          "german": "der Service Sg.",
+          "german": "der Service",
           "zh": "服务",
           "example": "",
           "source": "builtin",
@@ -25686,7 +25492,7 @@
           "lessonIds": []
         },
         {
-          "german": "der SpaßSg.",
+          "german": "der Spaß",
           "zh": "乐趣",
           "example": "",
           "source": "builtin",
@@ -25734,7 +25540,7 @@
           "level": "A2"
         },
         {
-          "german": "der Sport Sg.",
+          "german": "der Sport",
           "zh": "体育，运动",
           "example": "",
           "source": "builtin",
@@ -25831,7 +25637,7 @@
           "level": "A1"
         },
         {
-          "german": "der Stress Sg.",
+          "german": "der Stress",
           "zh": "压力",
           "example": "",
           "source": "builtin",
@@ -25845,7 +25651,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Studium Sg.",
+          "german": "das Studium",
           "zh": "学业",
           "example": "",
           "source": "builtin",
@@ -25876,7 +25682,7 @@
           "lessonIds": []
         },
         {
-          "german": "die Süßigkeiten Pl.",
+          "german": "die Süßigkeiten",
           "zh": "甜食",
           "example": "",
           "source": "builtin",
@@ -25904,7 +25710,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Taschengeld Sg.",
+          "german": "das Taschengeld",
           "zh": "零钱",
           "example": "",
           "source": "builtin",
@@ -25929,7 +25735,8 @@
           "zh": "小组，运动队",
           "example": "",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Teams"
         },
         {
           "german": "teilen",
@@ -25952,7 +25759,7 @@
           "level": "A2"
         },
         {
-          "german": "das Tennis Sg.",
+          "german": "das Tennis",
           "zh": "网球",
           "example": "",
           "source": "builtin",
@@ -25996,9 +25803,10 @@
         {
           "german": "der Tisch",
           "zh": "桌子",
-          "example": "",
+          "example": "Der Tisch steht im Zimmer.",
           "source": "builtin",
-          "lessonIds": []
+          "lessonIds": [],
+          "plural": "die Tische"
         },
         {
           "german": "der Titel",
@@ -26212,7 +26020,7 @@
           "lessonIds": []
         },
         {
-          "german": "der Unterricht Sg.",
+          "german": "der Unterricht",
           "zh": "课，课时",
           "example": "",
           "source": "builtin",
@@ -26243,13 +26051,6 @@
           "level": "A1"
         },
         {
-          "german": "verbieten / verboten sein",
-          "zh": "禁止",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
           "german": "der Verein",
           "zh": "协会，社团",
           "example": "",
@@ -26264,7 +26065,7 @@
           "lessonIds": []
         },
         {
-          "german": "der Verkehr Sg.",
+          "german": "der Verkehr",
           "zh": "交通，运输",
           "example": "",
           "source": "builtin",
@@ -26389,7 +26190,7 @@
           "lessonIds": []
         },
         {
-          "german": "das Wasser Sg.",
+          "german": "das Wasser",
           "zh": "水",
           "example": "",
           "source": "builtin",
@@ -26474,7 +26275,7 @@
           "level": "A2"
         },
         {
-          "german": "das Wetter Sg.",
+          "german": "das Wetter",
           "zh": "天气",
           "example": "",
           "source": "builtin",
@@ -26592,13 +26393,6 @@
           "level": "A1"
         },
         {
-          "german": "an-/ausziehen",
-          "zh": "穿上/脱下",
-          "example": "",
-          "source": "builtin",
-          "lessonIds": []
-        },
-        {
           "german": "der Zirkus",
           "zh": "马戏团；马戏表演",
           "example": "",
@@ -26630,7 +26424,7 @@
           "lessonIds": []
         },
         {
-          "german": "der Zucker Sg.",
+          "german": "der Zucker",
           "zh": "糖",
           "example": "",
           "source": "builtin",
@@ -26701,16 +26495,6 @@
             "a1-l2-1",
             "b1-l21-1",
             "b1-l25-5"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "der Fußballplatz",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l2-3"
           ],
           "level": "A1"
         },
@@ -27079,7 +26863,7 @@
         },
         {
           "german": "der Menschen",
-          "zh": "人；人类。Menschen 可以泛指人们 ->",
+          "zh": "人；人类。Menschen 可以泛指人们",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -27379,16 +27163,6 @@
           "level": "A1"
         },
         {
-          "german": "das Abendessen",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l5-3"
-          ],
-          "level": "A1"
-        },
-        {
           "german": "der Dialog",
           "zh": "(人工/人为创建的) 对话",
           "example": "",
@@ -27582,16 +27356,6 @@
           "level": "A1"
         },
         {
-          "german": "die Geburt",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l6-3"
-          ],
-          "level": "A1"
-        },
-        {
           "german": "Geburtstag haben",
           "zh": "过生日",
           "example": "",
@@ -27744,16 +27508,6 @@
         {
           "german": "der Besitzer",
           "zh": "(此处为) 店主",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l7-1"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "der Hotelbesitzer",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -28025,16 +27779,6 @@
           "level": "A1"
         },
         {
-          "german": "die Kommunistische",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l8-1"
-          ],
-          "level": "A1"
-        },
-        {
           "german": "der Reichsparteitag",
           "zh": "全国党代表大会",
           "example": "",
@@ -28057,16 +27801,6 @@
         {
           "german": "das Hauptproblem",
           "zh": "主要问题",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l8-1"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "das Atelier",
-          "zh": ") 时装店，工作室",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -28156,26 +27890,6 @@
           "level": "A1"
         },
         {
-          "german": "Notizen machen",
-          "zh": "做笔记",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l8-5"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "die Internet-Adresse",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l8-5"
-          ],
-          "level": "A1"
-        },
-        {
           "german": "Fragen stellen",
           "zh": "提出问题",
           "example": "",
@@ -28188,16 +27902,6 @@
         {
           "german": "das Dreiländereck",
           "zh": "三国交汇处",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l9-1"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "das Eck",
-          "zh": "角 (",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -28360,28 +28064,8 @@
           "level": "A1"
         },
         {
-          "german": "das Tram",
-          "zh": ") 有轨电车",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l9-3"
-          ],
-          "level": "A1"
-        },
-        {
           "german": "das Motorrad",
           "zh": "摩托车",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l9-3"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "das Velo",
-          "zh": ") 自行车",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -28442,16 +28126,6 @@
         {
           "german": "das Umland",
           "zh": "(城市的) 周边地区",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l9-4"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "die Fahrt",
-          "zh": "的名词) 开车/坐车的行程",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -28550,16 +28224,6 @@
             "a2-l13-3",
             "a2-l19-1",
             "b1-l29-2"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "die Stockwerke",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l10-1"
           ],
           "level": "A1"
         },
@@ -28665,16 +28329,6 @@
           "level": "A1"
         },
         {
-          "german": "der Weihnachtsmann",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l10-1"
-          ],
-          "level": "A1"
-        },
-        {
           "german": "die Bildunterschrift",
           "zh": "图片的文字说明",
           "example": "",
@@ -28717,16 +28371,6 @@
         {
           "german": "die Tagesschicht",
           "zh": "日班",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l10-3"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "die Stewardess",
-          "zh": ") 空中小姐",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -28785,16 +28429,6 @@
           "lessonIds": [
             "a1-l10-3",
             "b1-l30-4"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "die Jeanshose",
-          "zh": ") 牛仔裤",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l10-3"
           ],
           "level": "A1"
         },
@@ -28910,28 +28544,8 @@
           "level": "A1"
         },
         {
-          "german": "das Dekagramm",
-          "zh": ") 十克， 奥地利计量单位， 缩写",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l10-4"
-          ],
-          "level": "A1"
-        },
-        {
           "german": "der Liter",
           "zh": "一升， 缩写",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a1-l10-4"
-          ],
-          "level": "A1"
-        },
-        {
-          "german": "der Deziliter",
-          "zh": ") 100毫升， Dezi 十分之一， 瑞士计量单位， 缩写",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -29039,36 +28653,6 @@
         {
           "german": "der Einrichtungsgegenstand",
           "zh": "用于布置的物品",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l11-2"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "die Spüle",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l11-2"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "der Kochtopf",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l11-2"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "der Mülleimer",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -29219,48 +28803,8 @@
           "level": "A2"
         },
         {
-          "german": "die Begegung",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l11-3"
-          ],
-          "level": "A2"
-        },
-        {
           "german": "die Fakultät",
           "zh": "大学学科，院系",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l11-3"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "die Fachhochschule",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l11-3"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "das Studienfach",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l11-3"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "die Professorin",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -29282,16 +28826,6 @@
         {
           "german": "die Dimension",
           "zh": "维度，规模，重要性",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l11-3"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "die Sensibilität",
-          "zh": ") 敏感性",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -29423,16 +28957,6 @@
         {
           "german": "diszipliniert",
           "zh": "守纪律的，有纪律的",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l11-7"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "die Krawatte",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -29597,17 +29121,6 @@
           "source": "garden",
           "lessonIds": [
             "a2-l12-4"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "das Heimatland",
-          "zh": "家乡 (国家)；祖国 (",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l12-4",
-            "a2-l20-2"
           ],
           "level": "A2"
         },
@@ -29924,7 +29437,7 @@
           "level": "A2"
         },
         {
-          "german": "los/gehen",
+          "german": "losgehen",
           "zh": "开始",
           "example": "",
           "source": "garden",
@@ -29936,16 +29449,6 @@
         {
           "german": "der Bau",
           "zh": "建造，建筑；> 高速公路的建设；房子的建设；高速公路的建设",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l13-3"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "das Gewerbegebiet",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -30095,7 +29598,7 @@
           "level": "A2"
         },
         {
-          "german": "ein/setzen",
+          "german": "einsetzen",
           "zh": "插入，添入",
           "example": "",
           "source": "garden",
@@ -30105,7 +29608,7 @@
           "level": "A2"
         },
         {
-          "german": "auf/zählen",
+          "german": "aufzählen",
           "zh": "列举，枚举",
           "example": "",
           "source": "garden",
@@ -30115,7 +29618,7 @@
           "level": "A2"
         },
         {
-          "german": "ein/marschieren",
+          "german": "einmarschieren",
           "zh": "入场，进场",
           "example": "",
           "source": "garden",
@@ -30176,7 +29679,7 @@
           "level": "A2"
         },
         {
-          "german": "vor/haben",
+          "german": "vorhaben",
           "zh": "计划，打算",
           "example": "",
           "source": "garden",
@@ -30216,7 +29719,7 @@
           "level": "A2"
         },
         {
-          "german": "ein/fallen",
+          "german": "einfallen",
           "zh": "想起",
           "example": "",
           "source": "garden",
@@ -30266,7 +29769,7 @@
           "level": "A2"
         },
         {
-          "german": "vor/kommen",
+          "german": "vorkommen",
           "zh": "出现",
           "example": "",
           "source": "garden",
@@ -30276,7 +29779,7 @@
           "level": "A2"
         },
         {
-          "german": "an/schauen",
+          "german": "anschauen",
           "zh": "看，凝视",
           "example": "",
           "source": "garden",
@@ -30286,7 +29789,7 @@
           "level": "A2"
         },
         {
-          "german": "stehen/bleiben",
+          "german": "stehenbleiben",
           "zh": "站住，停住",
           "example": "",
           "source": "garden",
@@ -30317,38 +29820,8 @@
           "level": "A2"
         },
         {
-          "german": "weh/tun",
-          "zh": "疼",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l14-4"
-          ],
-          "level": "A2"
-        },
-        {
           "german": "verschreiben",
           "zh": "开 (处方)",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l14-4"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "unter/suchen",
-          "zh": "检查",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l14-4"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "krank/schreiben",
-          "zh": "给 … 开病假 (单)",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -30377,28 +29850,8 @@
           "level": "A2"
         },
         {
-          "german": "an/rufen",
+          "german": "anrufen",
           "zh": "打电话",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l14-4"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "über/nehmen",
-          "zh": "承担，接受",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l14-4"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "der Kranke",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -30458,7 +29911,7 @@
           "level": "A2"
         },
         {
-          "german": "zurück/geben",
+          "german": "zurückgeben",
           "zh": "送还，归还",
           "example": "",
           "source": "garden",
@@ -30468,17 +29921,7 @@
           "level": "A2"
         },
         {
-          "german": "dazu/kommen",
-          "zh": "来到，出现",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l14-5"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "zurück/laufen",
+          "german": "zurücklaufen",
           "zh": "奔回，向后奔",
           "example": "",
           "source": "garden",
@@ -30498,7 +29941,7 @@
           "level": "A2"
         },
         {
-          "german": "mit/gehen",
+          "german": "mitgehen",
           "zh": "跟着，随着",
           "example": "",
           "source": "garden",
@@ -30508,7 +29951,7 @@
           "level": "A2"
         },
         {
-          "german": "zurück/finden",
+          "german": "zurückfinden",
           "zh": "返回",
           "example": "",
           "source": "garden",
@@ -30518,17 +29961,7 @@
           "level": "A2"
         },
         {
-          "german": "vorwärts/kommen",
-          "zh": "有进展，有进步",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l14-6"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "weiter/gehen",
+          "german": "weitergehen",
           "zh": "继续下去",
           "example": "",
           "source": "garden",
@@ -30678,7 +30111,7 @@
           "level": "A2"
         },
         {
-          "german": "ein/richten",
+          "german": "einrichten",
           "zh": "布置",
           "example": "",
           "source": "garden",
@@ -30740,16 +30173,6 @@
         {
           "german": "der Selbstbedienungsautomat",
           "zh": "自动售卖机 =",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l16-2"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "der Auszugsdrucker",
-          "zh": "对账单打印机；对账单) +",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -30938,16 +30361,6 @@
           "level": "A2"
         },
         {
-          "german": "das Hintergebäode",
-          "zh": "(在...后面) + das Gebäude (建筑物)",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l17-1"
-          ],
-          "level": "A2"
-        },
-        {
           "german": "die Feinmechanik",
           "zh": "精密机械学",
           "example": "",
@@ -30990,16 +30403,6 @@
         {
           "german": "unangenehm",
           "zh": "令人不快的",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l17-2"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "das Navigationssystem",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -31090,16 +30493,6 @@
         {
           "german": "das Altpapier",
           "zh": "废纸",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "a2-l17-4"
-          ],
-          "level": "A2"
-        },
-        {
-          "german": "der Container",
-          "zh": ") 集装箱",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -31671,7 +31064,7 @@
           "level": "A2"
         },
         {
-          "german": "die Entstehungsgeschiechte",
+          "german": "die Entstehungsgeschichte",
           "zh": "产生史，动词",
           "example": "",
           "source": "garden",
@@ -31893,7 +31286,7 @@
         },
         {
           "german": "der Aussiedler",
-          "zh": "移民 -> 动词",
+          "zh": "移民",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -32485,16 +31878,6 @@
           "level": "B1"
         },
         {
-          "german": "der Diebstahl",
-          "zh": "小偷) +",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l21-6"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "die Achterbahn",
           "zh": "过山车",
           "example": "",
@@ -33050,16 +32433,6 @@
           "level": "B1"
         },
         {
-          "german": "die Arbeitbedingung",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l22-3"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "Feierabend haben",
           "zh": "下班",
           "example": "",
@@ -33128,26 +32501,6 @@
           "source": "garden",
           "lessonIds": [
             "b1-l22-4",
-            "b1-l22-6"
-          ],
-          "level": "B1"
-        },
-        {
-          "german": "die SMS-Nachricht",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l22-5"
-          ],
-          "level": "B1"
-        },
-        {
-          "german": "die An-",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
             "b1-l22-6"
           ],
           "level": "B1"
@@ -33686,16 +33039,6 @@
           "level": "B1"
         },
         {
-          "german": "das Pony",
-          "zh": ") 小马",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l23-5"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "die Einfahrt",
           "zh": "入口",
           "example": "",
@@ -33974,16 +33317,6 @@
           "source": "garden",
           "lessonIds": [
             "b1-l24-1"
-          ],
-          "level": "B1"
-        },
-        {
-          "german": "das Lebenlang",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l24-2"
           ],
           "level": "B1"
         },
@@ -34870,16 +34203,6 @@
           "level": "B1"
         },
         {
-          "german": "der Shop",
-          "zh": ") 店铺，商店",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l25-2"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "das Zubehör",
           "zh": "配件，附件",
           "example": "",
@@ -35534,16 +34857,6 @@
           "level": "B1"
         },
         {
-          "german": "die Hörszene",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l25-7"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "die Szene",
           "zh": "情景",
           "example": "",
@@ -35637,7 +34950,7 @@
         },
         {
           "german": "die Neutralität",
-          "zh": "中立 ->",
+          "zh": "中立",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -36087,7 +35400,7 @@
         },
         {
           "german": "Pech haben",
-          "zh": "倒霉 <->；倒霉，走背运",
+          "zh": "倒霉 <",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -36179,16 +35492,6 @@
         {
           "german": "der Nachname",
           "zh": "姓氏",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l26-6"
-          ],
-          "level": "B1"
-        },
-        {
-          "german": "der Tod",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -37111,16 +36414,6 @@
           "level": "B1"
         },
         {
-          "german": "fort/schreiten",
-          "zh": "进步",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l28-5"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "der Spezialkurs",
           "zh": "特别班，专业班",
           "example": "",
@@ -37311,17 +36604,7 @@
           "level": "B1"
         },
         {
-          "german": "an/kommen",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l28-5"
-          ],
-          "level": "B1"
-        },
-        {
-          "german": "ab/fahren",
+          "german": "abfahren",
           "zh": "出发",
           "example": "",
           "source": "garden",
@@ -37391,16 +36674,6 @@
           "level": "B1"
         },
         {
-          "german": "das ZDF",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l28-7"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "das Sendezentrum",
           "zh": "发射中心",
           "example": "",
@@ -37441,16 +36714,6 @@
           "level": "B1"
         },
         {
-          "german": "der Kick",
-          "zh": ") 乐趣",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l28-7"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "der Pop",
           "zh": "流行音乐，通俗音乐",
           "example": "",
@@ -37461,28 +36724,8 @@
           "level": "B1"
         },
         {
-          "german": "das Abonnement",
-          "zh": ") 订阅，预定",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l28-7"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "der Vorzugspreis",
           "zh": "特价，优惠价格",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l28-7"
-          ],
-          "level": "B1"
-        },
-        {
-          "german": "der Vorzug",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -37511,38 +36754,8 @@
           "level": "B1"
         },
         {
-          "german": "der Laptop",
-          "zh": "笔记本",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l29-1"
-          ],
-          "level": "B1"
-        },
-        {
-          "german": "der DVD-Player",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l29-1"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "die Diskette",
           "zh": "软盘",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l29-1"
-          ],
-          "level": "B1"
-        },
-        {
-          "german": "die DVD",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -37953,16 +37166,6 @@
         {
           "german": "die Nichte",
           "zh": "侄女，外甥女",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l29-5"
-          ],
-          "level": "B1"
-        },
-        {
-          "german": "der Neffe",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [
@@ -38621,28 +37824,8 @@
           "level": "B1"
         },
         {
-          "german": "die Stellung",
-          "zh": "（笔记）",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l30-5"
-          ],
-          "level": "B1"
-        },
-        {
           "german": "der Bogen",
           "zh": "纸张",
-          "example": "",
-          "source": "garden",
-          "lessonIds": [
-            "b1-l30-5"
-          ],
-          "level": "B1"
-        },
-        {
-          "german": "die Ergebnisse",
-          "zh": "（笔记）",
           "example": "",
           "source": "garden",
           "lessonIds": [

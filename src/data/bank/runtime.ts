@@ -34,6 +34,7 @@ function toBankCategories(file: WordBankFile): BankCategory[] {
     entries: cat.entries.map((e) => ({
       german: e.german,
       zh: e.zh,
+      plural: e.plural,
       example: e.example,
       source: e.source,
       lessonIds: e.lessonIds,

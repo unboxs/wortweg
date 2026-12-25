@@ -88,7 +88,7 @@ export function explainConjugation(
   ) {
     glueE = true;
     shownEnding = 'e' + ending;
-    title = '词干以 t/d 结尾 · 中间加 e';
+    title = '辅音相遇时加 e 润滑';
   } else if (verb.ruleType === 'drop-s' && pid === 'du') {
     swallowedS = true;
     shownEnding = 't';

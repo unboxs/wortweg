@@ -20,11 +20,12 @@ export function shadowMatch(target: string, heard: string): boolean {
   const t = normalizeShadowText(target)
   const h = normalizeShadowText(heard)
   if (!t || !h) return false
-  if (h.includes(t) || t.includes(h)) return true
+  // 只认“识别文本包含目标”；反过来（只说出目标中的一个词）不算接近。
+  if (h.includes(t)) return true
   // geht's → gehts，另一侧若是 "geht s"，去掉空格后仍应算接近。
   const tTight = t.replace(/ /g, '')
   const hTight = h.replace(/ /g, '')
-  if (hTight.includes(tTight) || tTight.includes(hTight)) return true
+  if (hTight.includes(tTight)) return true
   const words = t.split(' ').filter((w) => w.length > 2 && !SKIP.has(w))
   return words.length > 0 && words.every((w) => h.includes(w) || hTight.includes(w))
 }

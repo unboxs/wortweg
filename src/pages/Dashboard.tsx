@@ -180,7 +180,7 @@ function LevelPaths() {
     <section className="card p-5">
       <div className="text-sm font-semibold">B1 和《走遍德国》</div>
       <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
-        备考 Goethe / telc B1，或正在学《走遍德国》，都可以从这里建 Headlist。词库含 A1、A2 和 B1–B2，不是只有 B2。按课次对齐的词表还没做。
+        备考 Goethe / telc B1，或正在学《走遍德国》，都可以从这里建 Headlist。词库含 A1、A2 和 B1–B2，不是只有 B2。按课次对齐的课程已备好，在学习模式的「课程」里。
       </p>
       <div className="mt-3 flex flex-wrap gap-2">
         <Link to="/new?from=b1" className="btn btn-gold h-9">
@@ -210,14 +210,14 @@ function Welcome() {
           面向准备 Goethe / telc B1 的成人，也适合已经在冲 B2 的人。Goldlist 还是三步：认真抄写，冷却大约两周，再蒸馏。词库里有 A1、A2 和 B1–B2，不是只收 B2。
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
-          <Link to="/new?from=b1" className="btn btn-gold">
-            <PlusCircle size={16} /> 我在备考 B1
+          <Link to="/study" className="btn btn-gold">
+            <PlusCircle size={16} /> 从课程第 1 课开始
           </Link>
-          <Link to="/new?from=zoubian" className="btn btn-ghost">
-            我在学《走遍德国》
+          <Link to="/study?tab=bank" className="btn btn-ghost">
+            背单词 · 从第 1 章开始
           </Link>
-          <Link to="/new" className="btn btn-ghost">
-            自己从词库挑
+          <Link to="/new?from=b1" className="btn btn-ghost">
+            我在备考 B1（按主题挑词）
           </Link>
         </div>
       </motion.div>

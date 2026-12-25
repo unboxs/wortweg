@@ -97,7 +97,7 @@ const defaultSettings: Settings = {
   autoSpeak: true,
   writeMode: false,
   dailyGoal: 25,
-  schedulerModel: 'shadow',
+  schedulerModel: 'stability',
   soundFx: true,
   theme: 'dark',
 }

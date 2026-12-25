@@ -47,10 +47,11 @@ function parseBuildCalls(src) {
       const line = lm[2];
       if (!line || !line.includes('|')) continue;
       const parts = line.split('|').map((s) => s.trim());
-      const german = parts[0];
-      const zh = parts[1] ?? '';
+      const german = cleanGermanWord(parts[0]);
+      const zh = (parts[1] ?? '').split(/->|→/)[0].trim();
       const example = parts[2] ?? '';
-      if (!german) continue;
+      if (!german || /[=+]/.test(german) || german.includes('/')) continue;
+      if (!zhUsable(zh)) continue;
       entries.push({ german, zh, example });
     }
     categories.push({ id, name, nameDe, entries });
@@ -94,6 +95,34 @@ function parseAllBanks() {
 // ---------- garden vocab merge ----------
 
 const ARTICLES = ['der', 'die', 'das', 'ein', 'eine', 'einen', 'einem', 'einer', 'eines'];
+
+const GERMAN_FIXES = {
+  'de Rentner': 'der Rentner',
+  'die Entstehungsgeschiechte': 'die Entstehungsgeschichte',
+  'das Hintergebäode': 'das Hintergebäude',
+};
+const SEPARABLE_PREFIXES = new Set(['an', 'ab', 'auf', 'aus', 'ein', 'mit', 'nach', 'vor', 'zu', 'los', 'weiter', 'zurück', 'stehen', 'gehen', 'kommen', 'fahren', 'fallen', 'rufen', 'schauen', 'suchen', 'tun', 'geben', 'finden', 'richten', 'marschieren', 'zählen', 'haben', 'setzen', 'schreiben', 'nehmen', 'schreiten']);
+
+/** 清洗词形：去掉教材标记（die Milch Sg. / Lkw, -s）、句首序号、der/die 并列冠词；可分动词 an/kommen → ankommen。 */
+function cleanGermanWord(raw) {
+  let g = String(raw ?? '').trim();
+  if (GERMAN_FIXES[g]) g = GERMAN_FIXES[g];
+  g = g.replace(/^\d+\.\s+(?=[A-Za-zÄÖÜäöüß])/, '');
+  g = g.replace(/^(der|die|das)\/(der|die|das)\s+(.+)$/i, '$1 $3');
+  const sp = g.match(/^([A-Za-zÄÖÜäöüß]+)\/([A-Za-zÄÖÜäöüß]+)$/);
+  if (sp && SEPARABLE_PREFIXES.has(sp[1].toLowerCase())) g = sp[1] + sp[2];
+  g = g.replace(/\s*(?:Sg|Pl)\.?\s*$/i, '').trim();
+  g = g.replace(/\s*,\s*-\w+\s*$/, '').trim();
+  return g;
+}
+
+function zhUsable(zh) {
+  const z = String(zh ?? '').trim();
+  if (!z || /笔记/.test(z)) return false;
+  const count = (re) => (z.match(re) || []).length;
+  if (count(/（/g) !== count(/）/g) || count(/\(/g) !== count(/\)/g)) return false;
+  return true;
+}
 
 function normalizeKey(s) {
   if (!s) return '';
@@ -157,7 +186,8 @@ function mergeGarden(categories) {
   for (const v of vocabList) {
     const lemma = v.lemma ?? v.de;
     if (!lemma || !String(lemma).trim()) continue;
-    const german = (v.article ? v.article + ' ' : '') + String(lemma).trim();
+    const german = cleanGermanWord((v.article ? v.article + ' ' : '') + String(lemma).trim());
+    if (!german || /[=+]/.test(german) || german.includes('/')) continue;
     const keys = makeKeys(german);
 
     const zh = Array.isArray(v.zh_list) && v.zh_list.length ? v.zh_list.join('；') : '（笔记）';
@@ -184,6 +214,7 @@ function mergeGarden(categories) {
       if (!entry.level && level) entry.level = level;
       if (confidence !== undefined) entry.confidence = confidence;
     } else {
+      if (!zhUsable(zh)) continue;
       added += 1;
       const catId = gardenCategoryId(v.levels);
       const entry = {

@@ -21,6 +21,8 @@ export interface BankWordRef {
   categoryId: string
   german: string
   zh: string
+  plural?: string
+  level?: string
   example?: string
 }
 
@@ -88,6 +90,8 @@ function toRef(categoryId: string, e: BankEntry): BankWordRef {
     categoryId,
     german: e.german.trim(),
     zh: e.zh.trim(),
+    plural: e.plural?.trim() || undefined,
+    level: e.level?.trim() || undefined,
     example: e.example?.trim() || undefined,
   }
 }

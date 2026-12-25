@@ -542,6 +542,16 @@ function ListenQuizBlock({
   const [replaying, setReplaying] = useState(false)
   const playToken = useRef(0)
   const current = questions[index]
+  // 选项顺序每题随机打乱：数据里正确答案固定在第一项，不打乱即可被猜中。
+  const shuffledOptions = useMemo(() => {
+    const opts = [...(current?.options ?? [])]
+    for (let i = opts.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1))
+      ;[opts[i], opts[j]] = [opts[j], opts[i]]
+    }
+    return opts
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [current?.id])
 
   const clearPlay = useCallback(() => {
     playToken.current += 1
@@ -701,7 +711,7 @@ function ListenQuizBlock({
           </p>
           <p className="mt-2 text-base font-medium leading-relaxed">{current.promptZh}</p>
           <div className={`mt-4 flex flex-col gap-2 ${status === 'wrong' ? 'course-answer-shake' : ''}`}>
-            {current.options.map((opt) => {
+            {shuffledOptions.map((opt) => {
               const selected = picked === opt.id
               let cls =
                 'btn btn-ghost w-full justify-start px-4 py-3 text-left whitespace-normal h-auto min-h-11'

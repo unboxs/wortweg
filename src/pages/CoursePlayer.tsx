@@ -4,7 +4,7 @@ import QuestBridgeBanner from '../components/QuestBridgeBanner'
 import PasswortNoteReader from '../components/PasswortNoteReader'
 import { shouldOfferVerbQuest } from '../data/courses/a1-path/buildPasswortUnit'
 import { BookOpen, Check, ListOrdered, Star, Turtle, Volume2, X } from 'lucide-react'
-import { unitById, courseOfUnit } from '../data/courses/catalog'
+import { ALL_UNITS, unitById, courseOfUnit } from '../data/courses/catalog'
 import type { CourseItem, CourseStep, CourseUnit } from '../data/courses/types'
 import { IpaLine } from '../components/IpaLine'
 import { ShadowRead } from '../components/ShadowRead'
@@ -817,9 +817,21 @@ function WordsCourseFlow({ unit }: { unit: CourseUnit }) {
       })
       .then((remoteItems) => {
         if (cancelled) return
-        setLiveItems(remoteItems)
+        // 笔记抽出的词条约 1/3 是占位释义或整段笔记，过滤后再教；写回目录单元，
+        // 否则 course-progress 在静态目录里找不到词条，错题进不了错题本、复习盒子为空。
+        const usable = remoteItems.filter((it) => {
+          const zh = (it.zh ?? '').trim()
+          const szh = (it.sentenceZh ?? '').trim()
+          if (!zh || /笔记短语|笔记词汇/.test(zh) || /笔记短语|笔记词汇/.test(szh)) return false
+          if (zh.length > 20 || szh.length > 20) return false
+          return true
+        })
+        unit.items = usable
+        const catalogUnit = ALL_UNITS.find((u) => u.id === unit.id)
+        if (catalogUnit && catalogUnit !== unit) catalogUnit.items = usable
+        setLiveItems(usable)
         setPracticeLoading(false)
-        const hydrated = { ...unit, items: remoteItems }
+        const hydrated = { ...unit, items: usable }
         if (!(restoredPractice && restoredPractice.length > 0)) {
           setPractice(buildUnitPractice(hydrated))
         }

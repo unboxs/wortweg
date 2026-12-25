@@ -28,12 +28,13 @@ function shuffleWith<T>(arr: T[], rng: () => number = Math.random): T[] {
   return a
 }
 
-function toRef(categoryId: string, e: { german: string; zh: string; example?: string }): BankWordRef {
+function toRef(categoryId: string, e: { german: string; zh: string; plural?: string; example?: string }): BankWordRef {
   return {
     key: bankLearnedKey(categoryId, e.german),
     categoryId,
     german: e.german.trim(),
     zh: e.zh.trim(),
+    plural: e.plural?.trim() || undefined,
     example: e.example?.trim() || undefined,
   }
 }
