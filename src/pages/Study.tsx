@@ -67,6 +67,8 @@ import {
   reviewPoolWords,
 } from '../lib/bank-path-review'
 import { activeCourseIdOf, currentUnitId, loadCourseProgress } from '../lib/course-progress'
+import { graduatedHeads } from '../lib/word-mastery-score'
+import { loadWordSkillStats } from '../lib/bank-answer-events'
 import { ALL_UNITS } from '../data/courses/catalog'
 import { masteredHeads, wordHeadKey } from '../lib/word-mastery'
 
@@ -202,12 +204,15 @@ export default function Study() {
     window.addEventListener(BANK_LEARNED_CHANGED_EVENT, onChange)
     return () => window.removeEventListener(BANK_LEARNED_CHANGED_EVENT, onChange)
   }, [])
-  const knownHeads = useMemo(
-    () =>
-      masteredHeads({
-        bankLearned: loadBankLearned(),
-        goldlistGerman: lists.flatMap((l) => l.entries.map((e) => e.german)),
-      }),
+  const knownHeads = useMemo(() => {
+    const heads = masteredHeads({
+      bankLearned: loadBankLearned(),
+      goldlistGerman: lists.flatMap((l) => l.entries.map((e) => e.german)),
+    })
+    // 掌握分达标词（正确率 + 记忆保持率）也算已会，不再作为新词出现。
+    for (const h of graduatedHeads(loadWordSkillStats(), loadBankPathReview())) heads.add(h)
+    return heads
+  },
     // bankLearnedTick 变化表示背单词已学集合已变，需重算
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [lists, bankLearnedTick],

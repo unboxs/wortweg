@@ -5,6 +5,10 @@ import { SPELL_STARTER } from '../data/courses/a1-path/spell-starter'
 import { spellable, type SpellQ } from './spell-dictation'
 import { buildCloze, buildSentenceTiles, tokenizeSentence, type PracticeSentence } from './practice-games'
 import { shuffle, transcribed } from './exercises'
+import { loadWordSkillStats } from './bank-answer-events'
+import { graduatedHeads } from './word-mastery-score'
+import { wordHeadKey } from './word-mastery'
+import { loadBankPathReview } from './bank-path-review'
 
 const PLACEHOLDER = '（笔记短语）'
 
@@ -23,9 +27,12 @@ function courseDrillItems(completedUnitIds: string[], courseId?: CourseId): Cour
   const embedded = itemsFromCompletedWords(completedUnitIds, courseId)
   const seed = itemsForCompletedPasswort(completedUnitIds)
   const merged = [...seed, ...embedded]
+  // 掌握达标词退出课程基本功题池（起步词 SPELL_STARTER 在 spellPoolFromCourse 里同样过滤）。
+  const graduated = graduatedHeads(loadWordSkillStats(), loadBankPathReview())
   const seen = new Set<string>()
   return merged.filter((it) => {
     if (!hasRealZh(it) || seen.has(it.id)) return false
+    if (graduated.has(wordHeadKey(it.german))) return false
     seen.add(it.id)
     return true
   })
@@ -53,8 +60,10 @@ export function spellPoolFromCourse(
   completedUnitIds: string[],
   courseId?: CourseId,
 ): SpellQ[] {
-  // 字母听写已后移为选修：到访时一般已有已完成词课，仍并入起步词池兜底。
-  return [...SPELL_STARTER, ...courseDrillItems(completedUnitIds, courseId)]
+  // 字母听写已后移为选修：到访时一般已有已完成词课，仍并入起步词池兜底（已达标的起步词除外）。
+  const graduated = graduatedHeads(loadWordSkillStats(), loadBankPathReview())
+  const starter = SPELL_STARTER.filter((it) => !graduated.has(wordHeadKey(it.german)))
+  return [...starter, ...courseDrillItems(completedUnitIds, courseId)]
     .map((it) => spellable({ german: it.german, zh: it.zh }))
     .filter((q): q is SpellQ => q !== null)
 }

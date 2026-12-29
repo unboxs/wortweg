@@ -28,6 +28,7 @@ import {
   recordUnitStars,
   type CourseWordsInProgress,
 } from '../lib/course-progress'
+import { appendAnswerEvent } from '../lib/bank-answer-events'
 import {
   buildUnitPractice,
   type CoursePracticeItem,
@@ -1477,6 +1478,7 @@ function PracticePane({
   const autoSpeak = useStore((s) => s.settings.autoSpeak)
   const [missSet, setMissSet] = useState<Set<string>>(() => new Set())
   const missRef = useRef<Set<string>>(new Set())
+  const recordedRef = useRef<Set<number>>(new Set())
   const advanceTimer = useRef<number | null>(null)
   const finishedRef = useRef(false)
   const typedActions = useRef({
@@ -1535,7 +1537,36 @@ function PracticePane({
     return null
   }
 
+  /** 每道题首次判定即记一笔分项正确率（听/读/写），供掌握分判断；同一题不重复记。 */
+  const recordLessonAnswer = (correct: boolean) => {
+    if (recordedRef.current.has(index)) return
+    recordedRef.current.add(index)
+    const item = unit.items?.find((it) => it.id === current.itemId)
+    const german =
+      item?.german ??
+      (current.kind === 'write' || current.kind === 'cloze'
+        ? current.answer
+        : current.kind === 'article'
+          ? current.bareWord
+          : current.kind === 'tiles'
+            ? current.answer.join(' ')
+            : '')
+    if (!german) return
+    appendAnswerEvent({
+      key: `course::${german}`,
+      kind: current.kind,
+      correct,
+      quality: correct ? 'fluent' : 'fail',
+      latencyMs: 0,
+      firstKeyMs: 0,
+      replays: 0,
+      deletions: 0,
+      at: Date.now(),
+    })
+  }
+
   const markWrong = () => {
+    recordLessonAnswer(false)
     setStatus('wrong')
     setShake(true)
     courseWrongHaptic()
@@ -1555,6 +1586,7 @@ function PracticePane({
   }
 
   const markCorrect = () => {
+    recordLessonAnswer(true)
     setStatus('correct')
     recordStudy(1)
     if (advanceTimer.current) window.clearTimeout(advanceTimer.current)
@@ -1562,6 +1594,7 @@ function PracticePane({
   }
   /** COM-30: typed write/cloze correct → next immediately (no success delay). Same scoring as markCorrect. */
   const markCorrectNow = () => {
+    recordLessonAnswer(true)
     recordStudy(1)
     if (advanceTimer.current) {
       window.clearTimeout(advanceTimer.current)

@@ -1,6 +1,9 @@
 import { type BankPathWord, type BankPathChapter } from './bank-path-order'
 import type { BankLearnedKey } from './bank-learned'
 import { intervalForRetention, schedulerModelOf, updateStability } from './bank-scheduler'
+import { loadWordSkillStats } from './bank-answer-events'
+import { graduatedHeads } from './word-mastery-score'
+import { wordHeadKey } from './word-mastery'
 import type { SchedulerModel } from '../types'
 
 export const BANK_PATH_REVIEW_STORAGE_KEY = 'wortweg-bank-path-review-v1'
@@ -443,6 +446,9 @@ export function planBankPathChapters(input: {
 
   const maxChapter = chapters.length > 0 ? Math.max(...chapters.map((c) => c.chapter)) : 0
 
+  // 掌握分达标（正确率 + 记忆保持率）的词退出复习：不插入任何章节；刚答错的立即重试不滤。
+  const graduated = graduatedHeads(loadWordSkillStats(), input.review, today)
+
   const candidates: Candidate[] = []
   for (const [key, entry] of wordByKey) {
     const word = entry.word
@@ -453,6 +459,7 @@ export function planBankPathChapters(input: {
       // Immediate retries ignore cooling; learnedDay should already be cleared.
       if (learnedDay) continue
     } else {
+      if (graduated.has(wordHeadKey(word.german))) continue
       // Learned under the canonical key or any alias key counts as learned.
       const isLearned = allKeys.some((k) => learned.has(k))
       if (!isLearned) continue
@@ -584,6 +591,8 @@ export function reviewPoolWords(input: {
   const mode = input.mode ?? 'due'
   const limit = input.limit ?? (mode === 'due' ? BANK_PATH_CHAPTER_REVIEW_CAP : Number.MAX_SAFE_INTEGER)
   const state = input.review
+  // due 池滤掉掌握达标词（正确率 + 保持率）；all/lastWeek 是用户主动选的池子，不滤。
+  const graduated = mode === 'due' ? graduatedHeads(loadWordSkillStats(), state, today) : new Set<string>()
   const monday = mondayOfDay(today)
   const lastWeekStart = addCalendarDays(monday, -7)
   const lastWeekEnd = addCalendarDays(monday, -1)
@@ -605,6 +614,7 @@ export function reviewPoolWords(input: {
         if (mode === 'due') pool.push({ word, dueDay: today, immediate, lastDay })
         continue
       }
+      if (graduated.has(wordHeadKey(word.german))) continue
       if (mode === 'lastWeek') {
         if (!learnedDay && !lastDay) continue
         if (lastDay < lastWeekStart || lastDay > lastWeekEnd) continue

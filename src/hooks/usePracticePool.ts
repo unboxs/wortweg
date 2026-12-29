@@ -5,6 +5,10 @@ import { useImportedDecks } from './useImportedDecks'
 import { listNotes } from '../lib/apkg/storage'
 import { noteToSeed } from '../lib/apkg/seed'
 import { stageOf } from '../lib/goldlist'
+import { loadWordSkillStats } from '../lib/bank-answer-events'
+import { graduatedHeads } from '../lib/word-mastery-score'
+import { wordHeadKey } from '../lib/word-mastery'
+import { loadBankPathReview } from '../lib/bank-path-review'
 
 export type PracticeSource =
   | { kind: 'mastered' }
@@ -78,6 +82,11 @@ export function usePracticePool(source: PracticeSource | null): {
     if (!source) {
       return { entries: [], loading: false, label: '', emptyHint: '请先选择一个词源' }
     }
+    // 掌握达标的词（正确率 + 记忆保持率）退出自由练习池；「已掌握」源是用户主动温习，不滤。
+    const graduated =
+      source.kind === 'mastered' ? new Set<string>() : graduatedHeads(loadWordSkillStats(), loadBankPathReview())
+    const notGraduated = (entries: PracticeEntry[]) =>
+      graduated.size === 0 ? entries : entries.filter((e) => !graduated.has(wordHeadKey(e.german)))
 
     if (source.kind === 'mastered') {
       const entries: PracticeEntry[] = []
@@ -108,11 +117,13 @@ export function usePracticePool(source: PracticeSource | null): {
       if (!theme) {
         return { entries: [], loading: false, label: '', emptyHint: '这个主题暂时没有词' }
       }
-      const entries: PracticeEntry[] = theme.entries.map((e) => ({
-        german: e.german,
-        zh: e.zh,
-        example: e.example,
-      }))
+      const entries: PracticeEntry[] = notGraduated(
+        theme.entries.map((e) => ({
+          german: e.german,
+          zh: e.zh,
+          example: e.example,
+        })),
+      )
       return {
         entries,
         loading: false,
@@ -123,7 +134,7 @@ export function usePracticePool(source: PracticeSource | null): {
 
     if (source.kind === 'import') {
       return {
-        entries: importEntries,
+        entries: notGraduated(importEntries),
         loading: !ready || importLoading,
         label: importDeck?.name ?? '已导入',
         emptyHint: ready ? '这份牌组是空的' : '正在载入…',
@@ -134,14 +145,16 @@ export function usePracticePool(source: PracticeSource | null): {
     if (!list) {
       return { entries: [], loading: false, label: '', emptyHint: '这份列表不存在了' }
     }
-    const entries: PracticeEntry[] = list.entries.map((e) => ({
-      german: e.german,
-      zh: e.zh,
-      example: e.example,
-      examples: e.examples,
-      sourceDeckId: e.sourceDeckId,
-      audioName: e.audioName,
-    }))
+    const entries: PracticeEntry[] = notGraduated(
+      list.entries.map((e) => ({
+        german: e.german,
+        zh: e.zh,
+        example: e.example,
+        examples: e.examples,
+        sourceDeckId: e.sourceDeckId,
+        audioName: e.audioName,
+      })),
+    )
     return {
       entries,
       loading: false,

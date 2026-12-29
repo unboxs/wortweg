@@ -399,7 +399,11 @@ export function dueItems(state: CourseProgressState, now = Date.now()): string[]
     if (!unit) continue
     for (const item of unit.items ?? []) {
       const prog = state.items[item.id]
-      if (prog && prog.dueAt <= now) ids.push(item.id)
+      if (!prog || prog.dueAt > now) continue
+      // 盒子到顶且正确率足够高（平滑≥85%、样本≥4）视为掌握，退出到期复习，不再每 14 天重复到期。
+      const total = prog.correctCount + prog.wrongCount
+      if (prog.box >= 3 && total >= 4 && (prog.correctCount + 3) / (total + 4) >= 0.85) continue
+      ids.push(item.id)
     }
   }
   return ids

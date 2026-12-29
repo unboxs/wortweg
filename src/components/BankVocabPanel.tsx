@@ -53,9 +53,11 @@ import {
   baselineFor,
   classifyAnswer,
   loadAnswerEvents,
+  loadWordSkillStats,
   retentionStats,
   type AnswerQuality,
 } from '../lib/bank-answer-events'
+import { graduatedHeads } from '../lib/word-mastery-score'
 import { ShadowRead } from './ShadowRead'
 import WordBreakdown from './WordBreakdown'
 import { buildWordMaps, type WordMaps } from '../lib/word-structure'
@@ -172,6 +174,12 @@ export default function BankVocabPanel() {
 
   /** 间隔保持率（作答事件统计）：间隔 ≥20 小时的再答正确率，样本够了才展示。 */
   const retention = useMemo(() => retentionStats(loadAnswerEvents()), [learned])
+
+  /** 已达掌握标准（分项正确率 + 记忆保持率）的词数：这些词已退出出题池。 */
+  const graduatedCount = useMemo(
+    () => graduatedHeads(loadWordSkillStats(), loadBankPathReview()).size,
+    [learned],
+  )
 
   /** 词库稳定性中位数：优先真实 stabS，无则用阶梯档位折算（稳固档按 90 天）。 */
   const stabilityStats = useMemo(() => {
@@ -1014,6 +1022,11 @@ export default function BankVocabPanel() {
               <p className="text-xs text-zinc-400">
                 间隔再答正确率 {Math.round((retention.returningCorrect / retention.returning) * 100)}% ·
                 吃力作答 {Math.round(retention.effortfulShare * 100)}%（样本 {retention.returning} 次）
+              </p>
+            ) : null}
+            {graduatedCount > 0 ? (
+              <p className="text-xs text-zinc-400">
+                已达掌握标准不再出题 {graduatedCount} 个词（分项正确率 + 记忆保持率达标）
               </p>
             ) : null}
             <MemoryCurve medianS={stabilityStats.median} sampleCount={stabilityStats.count} />

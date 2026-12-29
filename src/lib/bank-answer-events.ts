@@ -4,7 +4,10 @@
  * 基线用用户自己历史的中位数（按词长分桶），避免拿绝对秒数误判长复合词。
  */
 
+import { wordHeadKey } from './word-mastery'
+
 export const BANK_ANSWER_EVENTS_KEY = 'wortweg-bank-answer-events-v1'
+export const WORD_SKILL_STATS_KEY = 'wortweg-word-skill-stats-v1'
 const MAX_EVENTS = 500
 
 export type AnswerQuality = 'fluent' | 'effortful' | 'fail'
@@ -49,6 +52,73 @@ export function loadAnswerEvents(storage?: ReadStorage): AnswerEvent[] {
   }
 }
 
+export type WordSkill = 'listen' | 'read' | 'write' | 'speak'
+
+/** 题型 → 技能维度：听写/听力=听，选义/冠词=读，拼写/补缺/组句=写，跟读=说。 */
+export function skillOfKind(kind: string): WordSkill {
+  switch (kind) {
+    case 'listen':
+    case 'dictation':
+    case 'letter-gap':
+      return 'listen'
+    case 'write':
+    case 'cloze':
+    case 'translate-write':
+    case 'tiles':
+    case 'sentence':
+    case 'copy':
+    case 'letters':
+    case 'recall':
+      return 'write'
+    case 'speak':
+    case 'shadow':
+    case 'shadow-read':
+      return 'speak'
+    default:
+      return 'read'
+  }
+}
+
+/** 每词每技能 [答对次数, 总次数] 的长期账本（事件日志只留最近 500 条，达标判断不能靠它）。 */
+export type WordSkillStats = Record<
+  string,
+  { listen: [number, number]; read: [number, number]; write: [number, number]; speak: [number, number]; lastAt: number }
+>
+
+export function loadWordSkillStats(storage?: ReadStorage): WordSkillStats {
+  const s = storage ?? defaultStorage()
+  if (!s) return {}
+  try {
+    const raw = s.getItem(WORD_SKILL_STATS_KEY)
+    if (!raw) return {}
+    const parsed = JSON.parse(raw) as WordSkillStats
+    return parsed && typeof parsed === 'object' ? parsed : {}
+  } catch {
+    return {}
+  }
+}
+
+function bumpWordSkillStats(event: AnswerEvent, storage?: WriteStorage & ReadStorage): void {
+  const s = storage ?? defaultStorage()
+  if (!s) return
+  try {
+    const idx = event.key.indexOf('::')
+    const german = idx >= 0 ? event.key.slice(idx + 2) : event.key
+    const head = wordHeadKey(german)
+    if (!head) return
+    const all = loadWordSkillStats(storage as ReadStorage | undefined)
+    const entry = all[head] ?? { listen: [0, 0], read: [0, 0], write: [0, 0], speak: [0, 0], lastAt: 0 }
+    const skill = skillOfKind(event.kind)
+    entry[skill][1] += 1
+    if (event.correct) entry[skill][0] += 1
+    entry.lastAt = Math.max(entry.lastAt, event.at)
+    all[head] = entry
+    s.setItem(WORD_SKILL_STATS_KEY, JSON.stringify(all))
+  } catch {
+    /* best-effort signal */
+  }
+}
+
 export function appendAnswerEvent(
   event: AnswerEvent,
   storage?: WriteStorage & ReadStorage,
@@ -60,6 +130,7 @@ export function appendAnswerEvent(
   } catch {
     /* storage full/blocked: events are best-effort signals */
   }
+  bumpWordSkillStats(event, storage)
   return next
 }
 
