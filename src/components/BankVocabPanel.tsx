@@ -104,6 +104,12 @@ export default function BankVocabPanel() {
   const { categories: BANK, status: bankStatus, error: bankError } = useWordBank()
   const [learned, setLearned] = useState<Set<BankLearnedKey>>(() => loadBankLearned())
   const [view, setView] = useState<View>('home')
+
+  // 章节概览/学习/测试是页内视图切换（不走路由），全局 ScrollToTop 不触发：
+  // 切到新视图时回到顶部，否则会停在上一页的滚动位置（新页更短时被钳在底部）。
+  useEffect(() => {
+    if (view !== 'home' && typeof window !== 'undefined') window.scrollTo(0, 0)
+  }, [view])
   const [activeChapter, setActiveChapter] = useState<number | null>(null)
   const [completedChapters, setCompletedChapters] = useState<Set<number>>(() => loadCompletedChapters())
 
