@@ -1260,7 +1260,7 @@ function LearnCard({
           play(word.german)
         }}
       >
-        <Volume2 size={16} /> 听单词
+        <Volume2 size={16} /> 听单词 <span className="shortcut-hint ml-1 rounded border border-white/40 px-1 text-[11px] font-normal">Alt+R</span>
       </button>
       <label className="mt-4 block text-sm font-semibold text-zinc-600 dark:text-zinc-300" htmlFor={`learn-type-${word.key}`}>
         {recall && !revealed ? '凭发音和释义，写出这个德语词' : '照着上面的德语打一遍'}
@@ -1622,7 +1622,7 @@ function BankRoundStepView({
             {step.promptDe}
           </p>
           <button type="button" className="btn btn-gold mt-4 min-h-12 w-full" onClick={() => play(step.promptDe)}>
-            <Volume2 size={16} /> 听单词
+            <Volume2 size={16} /> 听单词 <span className="shortcut-hint ml-1 rounded border border-white/40 px-1 text-[11px] font-normal">Alt+R</span>
           </button>
           <div className={`mt-4 grid gap-2 ${shake ? 'course-answer-shake' : ''}`}>
             {step.optionsZh.map((zh) => {
@@ -1679,7 +1679,7 @@ function BankRoundStepView({
           </p>
           <p className="mt-2 text-sm text-zinc-500">提示：{step.hint}</p>
           <button type="button" className="btn btn-gold mt-4 min-h-12 w-full" onClick={() => play(step.speakText)}>
-            <Volume2 size={16} /> 听单词
+            <Volume2 size={16} /> 听单词 <span className="shortcut-hint ml-1 rounded border border-white/40 px-1 text-[11px] font-normal">Alt+R</span>
           </button>
           <input
             key={stepKey}
@@ -1737,7 +1737,7 @@ function BankRoundStepView({
             听发音拼出单词{step.optionsZh.length > 0 ? '，再选出它的意思' : ''}
           </p>
           <button type="button" className="btn btn-gold mt-4 min-h-12 w-full" onClick={() => { countReplay(); play(step.speakText) }}>
-            <Volume2 size={16} /> 听单词
+            <Volume2 size={16} /> 听单词 <span className="shortcut-hint ml-1 rounded border border-white/40 px-1 text-[11px] font-normal">Alt+R</span>
           </button>
           <input
             key={stepKey}
